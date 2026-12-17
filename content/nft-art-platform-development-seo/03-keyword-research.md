@@ -26,9 +26,9 @@ What is an NFT art platform? · Does buying an NFT give copyright? · Are NFT ar
 
 | Keyword | Owner |
 |---|---|
-| NFT development company, NFT development services, NFT marketplace development (generic), white-label NFT marketplace | `/service/nft-development-company` |
-| NFT marketplace smart contract, NFT auction contract code | `/service/nft-marketplace-smart-contract` |
-| NFT royalties, EIP-2981 / ERC-2981 how it works, royalty enforcement architecture | `/process/nft-royalty-mechanics` (and legacy `/service/nft-royalty-enforcement-architecture`) |
+| NFT development company, NFT development services, NFT marketplace development (generic), white-label NFT marketplace | `/services/nft-development-company` |
+| NFT marketplace smart contract, NFT auction contract code | `/services/nft-marketplace-smart-contract` |
+| NFT royalties, EIP-2981 / ERC-2981 how it works, royalty enforcement architecture | `/process/nft-royalty-mechanics` (and legacy `/services/nft-royalty-enforcement-architecture`) |
 | NFT development cost, NFT marketplace cost | `/cost/nft-development-cost` (starting points repeated and linked) |
 | IPFS vs Arweave, NFT metadata storage comparison | `/comparison/ipfs-vs-arweave-vs-on-chain-nft` |
 | best blockchain for NFTs | `/listicles/best-blockchain-for-nfts` |
@@ -37,6 +37,6 @@ What is an NFT art platform? · Does buying an NFT give copyright? · Are NFT ar
 | NFT development FAQ | `/faqs/nft-development-faq` |
 | NFT rarity | `/calculators/nft-rarity-calculator` |
 | blockchain for media and entertainment, music royalties | `/industries/blockchain-development-media` |
-| fractional art / art tokenization as an investment | `/service/asset-tokenization-platform` (not linked; the page advises against fractional sales outside a regulated offering) |
+| fractional art / art tokenization as an investment | `/services/asset-tokenization-platform` (not linked; the page advises against fractional sales outside a regulated offering) |
 
 "Art" stays in every heading that touches marketplaces, royalties or storage so that the page competes only on art-qualified queries, and each generic topic links to its owner.

@@ -39,7 +39,7 @@ export function generateStaticParams() {
 /**
  * Most technology pages are "<Platform> Development Services" pages. Guide-style
  * entries need their own title, both to describe the page accurately and to
- * avoid duplicating the /service hub title ("Blockchain Development Services").
+ * avoid duplicating the /services hub title ("Blockchain Development Services").
  */
 const TITLE_OVERRIDES: Record<string, string> = {
   "what-is-blockchain": "What Is Blockchain? A Business Leader's Guide",

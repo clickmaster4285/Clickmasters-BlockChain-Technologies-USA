@@ -31,8 +31,8 @@ Place it in `<head>` or at the end of `<body>`. If the site template already out
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": "https://clickmastersblockchaintechnologies.com/service/asset-tokenization-platform#webpage",
-      "url": "https://clickmastersblockchaintechnologies.com/service/asset-tokenization-platform",
+      "@id": "https://clickmastersblockchaintechnologies.com/services/asset-tokenization-platform#webpage",
+      "url": "https://clickmastersblockchaintechnologies.com/services/asset-tokenization-platform",
       "name": "Asset Tokenization Platform Development Company | ClickMasters",
       "description": "Asset tokenization platform development for real estate, funds, private credit and commodities: ERC-3643 tokens, KYC, registers, distributions and APIs.",
       "inLanguage": "en-US",
@@ -40,10 +40,10 @@ Place it in `<head>` or at the end of `<body>`. If the site template already out
         "@id": "https://clickmastersblockchaintechnologies.com/#website"
       },
       "about": {
-        "@id": "https://clickmastersblockchaintechnologies.com/service/asset-tokenization-platform#service"
+        "@id": "https://clickmastersblockchaintechnologies.com/services/asset-tokenization-platform#service"
       },
       "breadcrumb": {
-        "@id": "https://clickmastersblockchaintechnologies.com/service/asset-tokenization-platform#breadcrumb"
+        "@id": "https://clickmastersblockchaintechnologies.com/services/asset-tokenization-platform#breadcrumb"
       },
       "primaryImageOfPage": {
         "@type": "ImageObject",
@@ -53,7 +53,7 @@ Place it in `<head>` or at the end of `<body>`. If the site template already out
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://clickmastersblockchaintechnologies.com/service/asset-tokenization-platform#breadcrumb",
+      "@id": "https://clickmastersblockchaintechnologies.com/services/asset-tokenization-platform#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -71,17 +71,17 @@ Place it in `<head>` or at the end of `<body>`. If the site template already out
           "@type": "ListItem",
           "position": 3,
           "name": "Asset Tokenization Platform Development",
-          "item": "https://clickmastersblockchaintechnologies.com/service/asset-tokenization-platform"
+          "item": "https://clickmastersblockchaintechnologies.com/services/asset-tokenization-platform"
         }
       ]
     },
     {
       "@type": "Service",
-      "@id": "https://clickmastersblockchaintechnologies.com/service/asset-tokenization-platform#service",
+      "@id": "https://clickmastersblockchaintechnologies.com/services/asset-tokenization-platform#service",
       "name": "Asset Tokenization Platform Development",
       "serviceType": "Asset tokenization platform development",
       "description": "Design and development of software for tokenized real-world assets: permissioned token contracts, investor onboarding and KYC integrations, ownership registers and transfer-agent integration, distributions and redemptions, custody and wallet integrations, dashboards and APIs. ClickMasters provides software development services; it is not a broker-dealer, transfer agent, trading venue, custodian or law firm.",
-      "url": "https://clickmastersblockchaintechnologies.com/service/asset-tokenization-platform",
+      "url": "https://clickmastersblockchaintechnologies.com/services/asset-tokenization-platform",
       "provider": {
         "@id": "https://clickmastersblockchaintechnologies.com/#organization"
       },
@@ -187,7 +187,7 @@ The text below is generated directly from the FAQ section of 08, with editor com
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "@id": "https://clickmastersblockchaintechnologies.com/service/asset-tokenization-platform#faq",
+  "@id": "https://clickmastersblockchaintechnologies.com/services/asset-tokenization-platform#faq",
   "mainEntity": [
     {
       "@type": "Question",

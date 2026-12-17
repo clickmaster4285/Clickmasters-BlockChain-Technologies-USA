@@ -22,12 +22,12 @@ What is crypto AML compliance? · Does FinCEN regulate crypto exchanges / is reg
 
 | Keyword | Owner |
 |---|---|
-| crypto exchange KYC, KYC/AML integration, identity verification, KYC pipeline | `/service/crypto-exchange-kyc-aml` |
-| crypto exchange license, money transmitter license, BitLicense, MSB registration roadmap, MiCA CASP | `/service/crypto-exchange-regulatory-strategy` |
-| crypto exchange development (company), custom/white-label exchange | `/service/crypto-exchange-development` |
+| crypto exchange KYC, KYC/AML integration, identity verification, KYC pipeline | `/services/crypto-exchange-kyc-aml` |
+| crypto exchange license, money transmitter license, BitLicense, MSB registration roadmap, MiCA CASP | `/services/crypto-exchange-regulatory-strategy` |
+| crypto exchange development (company), custom/white-label exchange | `/services/crypto-exchange-development` |
 | crypto exchange development cost, KYC/AML integration cost | `/cost/crypto-exchange-development-cost` |
 | how to start a crypto exchange | `/howto/how-to-start-crypto-exchange` |
 | GENIUS Act, stablecoin legislation | `/news/us-stablecoin-legislation` |
 | US blockchain regulations | `/listicles/us-blockchain-regulations-complete` |
-| exchange cold storage, MPC/HSM custody | `/service/crypto-exchange-cold-storage` |
+| exchange cold storage, MPC/HSM custody | `/services/crypto-exchange-cold-storage` |
 | hire crypto exchange developer | `/hire/hire-crypto-exchange-developer` |

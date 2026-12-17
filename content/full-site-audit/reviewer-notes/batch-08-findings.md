@@ -10,7 +10,7 @@
 - "Documented ROI" and "Documented benchmarks" are used for figures that the same pages call "illustrative" or "from our project experience". This is the main trust problem in the section.
 - Table extraction on several pages lost the row label for the first cell (Fabric, Solana, Polygon rows); worth checking the live HTML.
 - Recurring technical error across pages: "Chainlink TWAP" (DeFi study, exploits, hiring questions). Chainlink feeds are aggregated oracle prices, not TWAPs.
-- Cross-linking is heavy and often irrelevant: location pages and /service/blockchain-development-company-* city pages appear in the "related" blocks of ROI, enterprise, real-estate, government and regulation pages.
+- Cross-linking is heavy and often irrelevant: location pages and /services/blockchain-development-company-* city pages appear in the "related" blocks of ROI, enterprise, real-estate, government and regulation pages.
 
 ### Locations (14 pages, avg about 75)
 - The rebuild is genuinely good. Each city page leads with the state's actual rule (Georgia 7-1-680(30), Texas SM-1037 and chapter 152/160, Massachusetts c.169B, Colorado MTMA, Illinois DACPA, Indiana HEA 1116, Florida ch.560, Nevada SB 398, OCC IL 1183). Where I could check (Georgia, Massachusetts, Indiana) the claims were right, and the OCC letter chronology (1170, 1174, 1179, 1183) is correct. Each page ends with "not legal advice", and the pages avoid office or headquarters claims about ClickMasters. The hub's "Do you have an office in my city? No." and Austin's "ClickMasters does not list an Austin office" are the right disclosures.

@@ -1,7 +1,7 @@
 # 01 — Page Audit
 
 **Date:** 7 December 2026
-**Target:** new URL `/service/clickmasters-difference`, the pillar for the "Why ClickMasters › Our Difference" nav heading.
+**Target:** new URL `/services/clickmasters-difference`, the pillar for the "Why ClickMasters › Our Difference" nav heading.
 
 ## 1. Before
 
@@ -19,7 +19,7 @@
 | Point "Our Difference" at `/#why-choose-us` | Rejected: an anchor, not a page; competes with the homepage for "blockchain development company" |
 | Point it at `/about` | Rejected: `/about` is company history, not delivery standards; belongs to "Who We Are" |
 | Build the "Why Choose ClickMasters" page and use it as the hub | Rejected: that inner page owns the brand/decision intent; a hub role would leave Expertise and Technology without a parent |
-| **New pillar under `/service/`** | Chosen: matches the other pillars; content-only `/service/*` pages are supported |
+| **New pillar under `/services/`** | Chosen: matches the other pillars; content-only `/services/*` pages are supported |
 
 ## 3. Constraints applied
 

@@ -1,6 +1,6 @@
 # 02 — Keyword Research: NFT Development Company
 
-**Target page:** https://clickmastersblockchaintechnologies.com/service/nft-development-company
+**Target page:** https://clickmastersblockchaintechnologies.com/services/nft-development-company
 **Research date:** 30 Nov 2026
 
 ## How this research was done
@@ -45,7 +45,7 @@ The only public volume numbers I found are old and cover broad questions, not ta
 | NFT development services | Commercial | Very high | Not available | Not available | P1 | Title, services H2, intro |
 | custom NFT development | Commercial | High | Not available | Not available | P1 | H3 "Custom NFT Product Development" |
 | NFT smart contract development | Informational (ethereum.org and freeCodeCamp dominate) | High as a topic | Not available | Not available | P1 (topic) | H2 "NFT Smart Contract Development" |
-| NFT marketplace development | Mixed (guides + services). **A distinct cluster** | High | Not available | Not available | P2 here. **Owned by /service/nft-marketplace-smart-contract** | H2 marketplace section (overview) with a link down to the dedicated page |
+| NFT marketplace development | Mixed (guides + services). **A distinct cluster** | High | Not available | Not available | P2 here. **Owned by /services/nft-marketplace-smart-contract** | H2 marketplace section (overview) with a link down to the dedicated page |
 | custom NFT marketplace | Mixed (SDKs, freelance work, guides) | Medium | Not available | Not available | P3 | Marketplace H2 (one mention) |
 | NFT platform development | Search results treat "platform" as "marketplace" | Medium. **Overlap risk** | Not available | Not available | P3 | One natural mention at most |
 | NFT minting platform development | Mixed (freelance, tutorials) | High | Not available | Not available | P2 | H2 "NFT Minting and Collection Development" |
@@ -80,11 +80,11 @@ The only public volume numbers I found are old and cover broad questions, not ta
 
 | Cluster | Keywords | Evidence of capability (on the ClickMasters site) | Treatment |
 |---|---|---|---|
-| NFT marketplace | custom NFT marketplace development, NFT auction platform, NFT marketplace smart contracts, multi-chain NFT marketplace | Homepage: "custom NFT marketplaces with minting, listing, and royalty logic… ERC-721 and ERC-1155". Pages: /service/nft-marketplace-smart-contract, /service/nft-royalty-enforcement-architecture | H2 overview + link |
+| NFT marketplace | custom NFT marketplace development, NFT auction platform, NFT marketplace smart contracts, multi-chain NFT marketplace | Homepage: "custom NFT marketplaces with minting, listing, and royalty logic… ERC-721 and ERC-1155". Pages: /services/nft-marketplace-smart-contract, /services/nft-royalty-enforcement-architecture | H2 overview + link |
 | Minting and collections | minting platform, minting contracts, collection creation, launchpad, allowlist | /howto/how-to-launch-nft-collection, /tools/nft-launch-checklist, /calculators/nft-launch-cost-calculator (status in 08) | H2 |
-| Gaming | gaming NFT development, NFT game assets, in-game marketplace | Homepage names "gaming assets". Pages: /service/nft-game-asset-royalties, /service/gamefi-development-company | Industries + H3. **Avoid "play-to-earn" hype** |
+| Gaming | gaming NFT development, NFT game assets, in-game marketplace | Homepage names "gaming assets". Pages: /services/nft-game-asset-royalties, /services/gamefi-development-company | Industries + H3. **Avoid "play-to-earn" hype** |
 | Enterprise | NFT ticketing, NFT loyalty, digital ownership, NFT authentication | Homepage names "ticketing". Case studies: NFT ticketing (music festival), NFT loyalty (retail), luxury goods authentication | H3 + industries + proof |
-| Generative | generative art, trait metadata, reveal, rarity | /service/nft-art-platform-development, /calculators/nft-rarity-calculator | Minting H3 + link (that page owns the "art" terms) |
+| Generative | generative art, trait metadata, reveal, rarity | /services/nft-art-platform-development, /calculators/nft-rarity-calculator | Minting H3 + link (that page owns the "art" terms) |
 
 ---
 
@@ -131,13 +131,13 @@ Use the exact primary phrase about 5–7 times. Don't aim for a keyword density.
 
 | Keyword | Owner page | Treatment on this page |
 |---|---|---|
-| NFT marketplace development, custom NFT marketplace, white-label NFT marketplace | /service/nft-marketplace-smart-contract | Overview H2 + descriptive link. Don't use it in the title. **Recommendation for the client:** retitle that page so it clearly owns "NFT marketplace development" (see 08 §4) |
-| NFT art platform, generative art NFT | /service/nft-art-platform-development | One H3 + link |
-| NFT royalties (deep dive) | /service/nft-royalty-enforcement-architecture, /process/nft-royalty-mechanics | Accurate summary + link |
-| GameFi / Web3 gaming | /service/gamefi-development-company | Industries + link |
+| NFT marketplace development, custom NFT marketplace, white-label NFT marketplace | /services/nft-marketplace-smart-contract | Overview H2 + descriptive link. Don't use it in the title. **Recommendation for the client:** retitle that page so it clearly owns "NFT marketplace development" (see 08 §4) |
+| NFT art platform, generative art NFT | /services/nft-art-platform-development | One H3 + link |
+| NFT royalties (deep dive) | /services/nft-royalty-enforcement-architecture, /process/nft-royalty-mechanics | Accurate summary + link |
+| GameFi / Web3 gaming | /services/gamefi-development-company | Industries + link |
 | hire NFT developers | /hire/hire-nft-developer | Link only |
-| asset tokenization / RWA | /service/asset-tokenization-platform | Industries + link |
-| Web3 development company | /service/web3-development-company | Link only |
+| asset tokenization / RWA | /services/asset-tokenization-platform | Industries + link |
+| Web3 development company | /services/web3-development-company | Link only |
 
 ## Evidence URLs (sample)
 

@@ -1,6 +1,6 @@
-# /service/blockchain-development-legal: Consolidation Package
+# /services/blockchain-development-legal: Consolidation Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-legal (legacy `slug: "blockchain-development-legal"`, `data/services.ts` id 22, ~line 2379; one entry)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-legal (legacy `slug: "blockchain-development-legal"`, `data/services.ts` id 22, ~line 2379; one entry)
 **Prepared:** 8 December 2026
 **Status:** decision documented. Lightweight package (no content page, no draft). Owner approved 301-redirecting service/industry twins; the redirect, entry retirement and link repointing are applied separately. No file outside this folder was edited.
 
@@ -22,22 +22,22 @@
 
 | From | To | Type |
 |---|---|---|
-| `/service/blockchain-development-legal` | `/industries/blockchain-development-legal` | 301 |
+| `/services/blockchain-development-legal` | `/industries/blockchain-development-legal` | 301 |
 
 ```json
-"/service/blockchain-development-legal": "/industries/blockchain-development-legal"
+"/services/blockchain-development-legal": "/industries/blockchain-development-legal"
 ```
 
-Add to `config/content-redirects.json` → `redirects`. Sitemap drops it automatically. Retire the `data/services.ts` entry (id 22) so the `/service` listing and related cards stop linking to it.
+Add to `config/content-redirects.json` → `redirects`. Sitemap drops it automatically. Retire the `data/services.ts` entry (id 22) so the `/services` listing and related cards stop linking to it.
 
 ## Inbound links to repoint
 
 | # | File:line | Current | Action |
 |---|---|---|---|
-| 1 | `content/blockchain-development-legal-seo/11-page-content.md:35` | Intro sentence "Contract engineering is covered on our [smart contract development](/service/smart-contract-development) page and our [legal blockchain development services](/service/blockchain-development-legal) page." (industry page itself) | Self-link after redirect. Rewrite to: `Contract engineering is covered on our [smart contract development](/service/smart-contract-development) page.` Rebuild |
+| 1 | `content/blockchain-development-legal-seo/11-page-content.md:35` | Intro sentence "Contract engineering is covered on our [smart contract development](/services/smart-contract-development) page and our [legal blockchain development services](/services/blockchain-development-legal) page." (industry page itself) | Self-link after redirect. Rewrite to: `Contract engineering is covered on our [smart contract development](/services/smart-contract-development) page.` Rebuild |
 | 2 | `data/industries.js:9628` | Same sentence in the legacy entry's `text:` | Same rewrite |
 | 3 | `data/content-pages/blockchain-development-legal.json` | Generated | Rebuild |
-| 4 | `/service` listing, related cards (`lib/related-links.ts`) | Generated from `data/services.ts` | Disappear when entry retired |
+| 4 | `/services` listing, related cards (`lib/related-links.ts`) | Generated from `data/services.ts` | Disappear when entry retired |
 | 5 | Planning docs (file 05 §3) | Markdown | Note only |
 
 ## What to merge into the industry page

@@ -11,12 +11,12 @@ Checked 10 December 2026: `data/locations.js` (Tennessee has only `/locations/bl
 | `/locations/blockchain-development-nashville` | Tennessee; healthcare, music royalties, real estate | **Not a twin** (different city and uses). Not linked (unsourced figures; Knoxville 10 §6) |
 | `/industries/blockchain-development-logistics` | Freight documents, POD, carrier vetting, invoice audit, payments, broker transparency | Owner of "blockchain development for logistics". Does **not** cover loss and damage claims, 49 CFR 370 or salvage. Linked from the claim H2 and Related |
 | `/industries/blockchain-development-insurance` | Parametric, claims data exchange between insurers, subrogation | Owner of insurance claims terms. Freight claims against carriers are a different claim (49 CFR 370, Carmack). Linked from the sector table, the overlapping-claims H2 and Related |
-| `/service/blockchain-insurance-claims-processing` | Insurance claims | Already 301 → insurance industry page; not linked |
+| `/services/blockchain-insurance-claims-processing` | Insurance claims | Already 301 → insurance industry page; not linked |
 | `/industries/blockchain-development-energy` | Grid, energy trading | Owner of the legacy "Smart Grid" angle; linked from the EPB paragraph |
-| `/service/blockchain-development-company-laredo` | Freight; load record; freight settlement | **Not a twin**: Laredo's record is the cross-border load and its invoice; this page's record is the claim after loss or damage. Linked in Related |
-| `/service/blockchain-development-company-knoxville` | Tennessee rules rows | Not a twin (nuclear supplier records). Shares re-checked Tennessee rows. Linked in Related |
+| `/services/blockchain-development-company-laredo` | Freight; load record; freight settlement | **Not a twin**: Laredo's record is the cross-border load and its invoice; this page's record is the claim after loss or damage. Linked in Related |
+| `/services/blockchain-development-company-knoxville` | Tennessee rules rows | Not a twin (nuclear supplier records). Shares re-checked Tennessee rows. Linked in Related |
 | Other city pages (Fort Collins, Huntsville, Shreveport, Corpus Christi) | Same frame | Not twins; linked in Related |
-| `/services/enterprise-blockchain-solutions`, `/process/blockchain-architecture-design`, `/service/blockchain-consulting`, `/service/hyperledger-fabric-network-setup` | Platform, architecture, assessment | Linked; not targeted |
+| `/services/enterprise-blockchain-solutions`, `/process/blockchain-architecture-design`, `/services/blockchain-consulting`, `/services/hyperledger-fabric-network-setup` | Platform, architecture, assessment | Linked; not targeted |
 | `/cost/enterprise-blockchain-cost` | Assessment, focused pilot, consortium, integration add-ons | Source of labelled starting points |
 
 No `/industries`, `/hire` or `/locations` page targets Chattanooga, so the 301 pattern does not apply.

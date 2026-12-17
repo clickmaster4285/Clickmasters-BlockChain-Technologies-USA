@@ -1,6 +1,6 @@
 # Real Estate Tokenization Platform (service depth page under Asset Tokenization): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/real-estate-tokenization-platform (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/real-estate-tokenization-platform (URL unchanged)
 **Prepared:** 8 December 2026
 **Status:** registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (14 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). Render-checked on the local dev server with 5 original images. Not browser-checked, committed or deployed.
 

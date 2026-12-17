@@ -7,7 +7,7 @@ Meta description: Compare Hardhat 3 and Foundry for Solidity testing, fuzzing, d
 URL: /comparison/hardhat-vs-foundry (unchanged)
 Breadcrumb: Home › Comparisons › Hardhat vs Foundry
 Primary keyword: hardhat vs foundry (secondary: foundry vs hardhat, hardhat 3 vs foundry, solidity development frameworks, foundry testing framework, hardhat smart contract testing, solidity fuzz testing, hardhat vs foundry performance, foundry vs hardhat deployment, solidity development tools, smart contract testing frameworks)
-Not targeted (owned elsewhere): blockchain QA / testing strategy (/service/blockchain-qa-testing-strategy), smart contract development (/service/smart-contract-development), best blockchain development tools (/listicles/best-blockchain-development-tools), Solidity vs Rust, Solidity vs Vyper (their comparison pages)
+Not targeted (owned elsewhere): blockchain QA / testing strategy (/services/blockchain-qa-testing-strategy), smart contract development (/services/smart-contract-development), best blockchain development tools (/listicles/best-blockchain-development-tools), Solidity vs Rust, Solidity vs Vyper (their comparison pages)
 Author: Clickmasters Blockchain Team · Published 23 June 2025 · Updated 11 December 2026
 Company claims: approved "since 2022" and "1,000+ projects" only. No benchmark was run; no performance numbers are given. No client work or team practice is claimed. Every framework fact is sourced in file 06 and was checked on 11 December 2026 against Hardhat 3.25.0 and Foundry 1.10.1.
 -->
@@ -243,7 +243,7 @@ contract VaultInvariantTest is Test {
 | Balance accounting | A deposit followed by a full withdrawal returns the same amount, within stated rounding |
 | Reentrancy-sensitive behavior | A malicious receiver that calls back in cannot change balances beyond one withdrawal |
 
-Fuzzing and invariant tests find bugs; they do not prove a contract is secure. They only check the properties someone wrote down, within the runs and depth configured. Production code that holds value still needs careful review and an independent audit. Our [blockchain QA and testing strategy](/service/blockchain-qa-testing-strategy) page explains how fuzzing, invariants, fork tests and audits fit together.
+Fuzzing and invariant tests find bugs; they do not prove a contract is secure. They only check the properties someone wrote down, within the runs and depth configured. Production code that holds value still needs careful review and an independent audit. Our [blockchain QA and testing strategy](/services/blockchain-qa-testing-strategy) page explains how fuzzing, invariants, fork tests and audits fit together.
 
 For TypeScript-driven scenarios, such as a sequence that spans a bridge relayer, an off-chain signer and several contracts, write the orchestration in a Hardhat TypeScript test and keep the property checks in Solidity tests.
 
@@ -519,20 +519,20 @@ Usually not as a full migration. If you are on Hardhat 2, upgrade to Hardhat 3 f
 
 ## Related Guides and Services
 
-- [Smart contract development](/service/smart-contract-development): design, build, test and deploy contracts
-- [Blockchain QA and testing strategy](/service/blockchain-qa-testing-strategy): fuzzing, invariants, fork tests and audit preparation
+- [Smart contract development](/services/smart-contract-development): design, build, test and deploy contracts
+- [Blockchain QA and testing strategy](/services/blockchain-qa-testing-strategy): fuzzing, invariants, fork tests and audit preparation
 - [Hire a Solidity developer](/hire/hire-solidity-developer): roles, skills and screening questions
 - [Solidity vs Rust for smart contracts](/comparison/solidity-vs-rust-smart-contracts): choosing the contract language
 - [Solidity vs Vyper](/comparison/solidity-vs-vyper): the two main EVM languages compared
 - [Smart contract development cost](/cost/smart-contract-development-cost): planning ranges by contract type and audit scope
 - [Blockchain developer learning path](/resources/blockchain-developer-learning-path): what to learn, in what order
 - [Best blockchain development tools](/listicles/best-blockchain-development-tools): the wider toolchain beyond frameworks
-- [Blockchain development services](/service/blockchain-development-services): full builds from architecture to launch
+- [Blockchain development services](/services/blockchain-development-services): full builds from architecture to launch
 
 ## Need Help Choosing Your Smart Contract Development Stack?
 
 Get technical guidance on selecting, integrating and testing the right Solidity development toolchain for your project. Tell us what you are building, who is on the team and how you deploy, and we will suggest a framework setup, a test plan and what to fix before an audit.
 
-**[Book a Free Strategy Call](/contact)** · [See our smart contract development service](/service/smart-contract-development)
+**[Book a Free Strategy Call](/contact)** · [See our smart contract development service](/services/smart-contract-development)
 
 *This comparison is general information, current to 11 December 2026 (Hardhat 3.25.0, Foundry 1.10.1). Both frameworks release often; check the linked documentation before you decide. ClickMasters has no commercial relationship with Nomic Foundation or the Foundry maintainers; OpenZeppelin is one of the partners listed on our partners page. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*

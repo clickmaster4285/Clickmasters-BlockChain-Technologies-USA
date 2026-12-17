@@ -4,21 +4,21 @@
 
 ## Decision: **distinct, keep; full package** (no 301)
 
-No live page targets "blockchain data marketplace" with the same intent. The nearest page, `/service/healthcare-data-exchange-blockchain`, explicitly declines health data marketplaces and owns provider-to-provider health information exchange. Data-related comparison and process pages own storage, oracles and databases, not marketplaces.
+No live page targets "blockchain data marketplace" with the same intent. The nearest page, `/services/healthcare-data-exchange-blockchain`, explicitly declines health data marketplaces and owns provider-to-provider health information exchange. Data-related comparison and process pages own storage, oracles and databases, not marketplaces.
 
 ## Twin table
 
 | Page | What it owns | Overlap with this URL | Outcome |
 |---|---|---|---|
-| `/service/healthcare-data-exchange-blockchain` (registered) | Consent registries, record locators and audit trails beside FHIR/TEFCA; its 03 lists "health data marketplace / health data tokens" as **not served**, and its page says it will not build a patient data marketplace without a legal basis | **Low–medium.** Both keep personal data off-chain; different job (exchange between health organizations vs licensing datasets for payment) and audience | Keep. Linked as "healthcare data exchange blockchain" (key points, Related); health terms not targeted |
+| `/services/healthcare-data-exchange-blockchain` (registered) | Consent registries, record locators and audit trails beside FHIR/TEFCA; its 03 lists "health data marketplace / health data tokens" as **not served**, and its page says it will not build a patient data marketplace without a legal basis | **Low–medium.** Both keep personal data off-chain; different job (exchange between health organizations vs licensing datasets for payment) and audience | Keep. Linked as "healthcare data exchange blockchain" (key points, Related); health terms not targeted |
 | `/industries/blockchain-development-healthcare` | Healthcare industry hub; mentions "health data marketplace" only as a red flag | None | Not linked |
 | `/process/blockchain-oracle-integration` (registered); `/comparison/blockchain-oracle-comparison`, `/comparison/chainlink-vs-band-vs-pyth` | Bringing outside data into contracts | Low. "Data" in a different sense (price and event feeds) | One pointer link to the process page |
 | `/comparison/on-chain-vs-off-chain-storage`, `/comparison/ipfs-vs-arweave-vs-on-chain-nft` | Where to store data | Low. This page uses off-chain storage | One pointer link to on-chain vs off-chain |
 | `/comparison/blockchain-vs-traditional-database` | When a ledger beats a database | Low. Used in "When a Blockchain Is the Wrong Tool" | Linked once |
 | `/services/enterprise-blockchain-solutions` (registered) | Enterprise permissioned networks generally | Low. Consortium data sharing is one use | Linked (Related) as the parent |
-| `/service/hyperledger-fabric-network-setup`, `/process/enterprise-blockchain-governance` | Fabric setup; consortium governance | Low | Linked once each |
+| `/services/hyperledger-fabric-network-setup`, `/process/enterprise-blockchain-governance` | Fabric setup; consortium governance | Low | Linked once each |
 | `/comparison/blockchain-customer-identity-management` | Self-sovereign identity | Low (legacy page linked it with a dead flat path) | Not linked (identity is not part of this page's scope) |
-| `/service/nft-development-company` | NFT marketplaces | Low. "Marketplace" shared, different asset | Not targeted; not linked |
+| `/services/nft-development-company` | NFT marketplaces | Low. "Marketplace" shared, different asset | Not targeted; not linked |
 | `/cost/web3-development-cost`, `/cost/enterprise-blockchain-cost` | Cost intent | None | Starting points copied and linked |
 | `/news/ai-blockchain-convergence-2025` (redirect target in `content-redirects.json`) | News | None | — |
 | `config/content-redirects.json` | No entry for this slug or any "data marketplace" URL | — | — |

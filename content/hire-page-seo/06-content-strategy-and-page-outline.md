@@ -107,7 +107,7 @@ Intro (2 short paragraphs, no heading):
 | After models table | "Ask which model fits" → /contact | Mid-funnel |
 | After process | "Start with your requirements" → /contact | — |
 | Role guides | "Read the [role] hiring guide" | Research |
-| Final | "Tell us who you need" → /contact; secondary "Not sure what to build yet? Start with consulting" → /service/blockchain-consulting | Conversion + routing |
+| Final | "Tell us who you need" → /contact; secondary "Not sure what to build yet? Start with consulting" → /services/blockchain-consulting | Conversion + routing |
 
 **Remove** "Book a Free Consultation" unless confirmed.
 
@@ -130,10 +130,10 @@ Intro (2 short paragraphs, no heading):
 | Exclude | Owner |
 |---|---|
 | Rate tables and salary ranges | /hire/hire-blockchain-developer (once sourced) and role guides |
-| Project service descriptions and deliverables | /service/blockchain-development-services |
+| Project service descriptions and deliverables | /services/blockchain-development-services |
 | Platform comparisons | /technologies |
 | Use-case routing | /solution |
-| Feasibility advice | /service/blockchain-consulting |
+| Feasibility advice | /services/blockchain-consulting |
 | "Top 3%", "48 hours", "vetted", "experts available" style claims | Excluded unless verified |
 | Job-seeker content | Not in scope |
 

@@ -1,6 +1,6 @@
 # Our Blockchain Technology Stack (inner page of Why ClickMasters › Our Difference): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-technology-stack
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-technology-stack
 **Prepared:** 7 December 2026
 **Status:** registered (`pages.mjs`, `data/content-pages/index.ts`, title and description overrides), nav item and pillar table repointed here, built (9 sections, 8 FAQs), render-checked on the local dev server. PillarLinks card renders. 5 original images. Not browser-checked, committed or deployed.
 
@@ -24,10 +24,10 @@
 
 ## The map (Our Difference complete)
 
-- **Our Difference** (pillar) → `/service/clickmasters-difference`
-  - Why Choose ClickMasters → `/service/why-choose-clickmasters`
-  - Our Expertise → `/service/blockchain-expertise`
-  - **Technology Advantage → `/service/blockchain-technology-stack`** (this page)
+- **Our Difference** (pillar) → `/services/clickmasters-difference`
+  - Why Choose ClickMasters → `/services/why-choose-clickmasters`
+  - Our Expertise → `/services/blockchain-expertise`
+  - **Technology Advantage → `/services/blockchain-technology-stack`** (this page)
 
 ## Metadata
 

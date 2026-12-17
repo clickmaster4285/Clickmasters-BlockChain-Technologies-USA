@@ -1,6 +1,6 @@
 # 01 — Page Audit
 
-**Supported service page:** /service/cosmos-sdk-appchain-development (source `content/cosmos-sdk-appchain-seo/05-new-cosmos-appchain-content.md`, pages.mjs key `cosmos-sdk-appchain-development`). Not modified (per brief).
+**Supported service page:** /services/cosmos-sdk-appchain-development (source `content/cosmos-sdk-appchain-seo/05-new-cosmos-appchain-content.md`, pages.mjs key `cosmos-sdk-appchain-development`). Not modified (per brief).
 
 ## What the service page already covers
 - H2 "IBC Integration Services: Connecting Your Appchain" with H3s on how IBC works, ICA, ICQ, middleware, IBC v2, relayer operations, IBC vs traditional bridges.
@@ -21,9 +21,9 @@ Service page line ~241: "an expired client freezes the connection until governan
 | /process/cross-chain-bridge-architecture | Bridge designs | Low (architecture, not operations) |
 | /howto/how-to-set-up-blockchain-monitoring | EVM / Tenderly monitoring | Low (no IBC) |
 | /howto/how-to-implement-cross-chain-bridge | LayerZero, lock-and-mint | None |
-| /service/blockchain-qa-testing-strategy | QA service | Linked for testing |
-| /service/blockchain-disaster-recovery-planning | DR service | Linked for runbooks |
-| /service/defi-bridge-security-advanced | Bridge security | Not linked (EVM focus) |
+| /services/blockchain-qa-testing-strategy | QA service | Linked for testing |
+| /services/blockchain-disaster-recovery-planning | DR service | Linked for runbooks |
+| /services/defi-bridge-security-advanced | Bridge security | Not linked (EVM focus) |
 
 No page on the site covers IBC troubleshooting, Hermes commands, packet timeouts or client recovery.
 

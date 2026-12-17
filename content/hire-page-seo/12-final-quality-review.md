@@ -21,7 +21,7 @@
 | **Search intent** | Transactional "hire blockchain developers" | ✅ | Models, roles, process, enquiry guidance |
 | | Rates/cost informational intent left to guides | ✅ | FAQ explains cost drivers and links the rates guide |
 | **Cannibalization** | Hub vs /hire/hire-blockchain-developer | 🔧 | Retitle the guide toward rates/hiring options (file 03) |
-| | /service/hire-* duplicates; overlapping guides | 🔧 | Owner actions (file 09 §3) |
+| | /services/hire-* duplicates; overlapping guides | 🔧 | Owner actions (file 09 §3) |
 | **Originality and usefulness** | Original wording; adds comparison, inclusions, in-house vs partner, enquiry checklist | ✅ | Fills competitor gaps O1, O3, O6, O8 |
 | **Unsupported claims** | Removed: "vetted", "24–72 hours", "experts available", "free consultation" | ✅ | Reinstate only with evidence |
 | | Remaining claims are corroborated (NDA, spec before code, independent audit firm, change requests) | ✅ | |
@@ -56,7 +56,7 @@
 
    Visitors may read these as ClickMasters prices.
 3. **Duplicate and overlapping hire pages:**
-   - three under `/service/hire-*`;
+   - three under `/services/hire-*`;
    - three Hyperledger/enterprise guides;
    - two exchange guides;
    - two DeFi guides.

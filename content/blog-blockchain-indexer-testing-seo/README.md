@@ -1,7 +1,7 @@
 # Blog package: Blockchain Indexer Testing
 
 - **URL:** /blogs/blockchain-indexer-testing
-- **Supports:** /service/blockchain-qa-testing-strategy
+- **Supports:** /services/blockchain-qa-testing-strategy
 - **Primary keyword:** blockchain indexer testing
 - **Status:** implemented and validated locally on 16 December 2026. Not committed, pushed or deployed.
 

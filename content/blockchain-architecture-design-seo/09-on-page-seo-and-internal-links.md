@@ -73,27 +73,27 @@ The hero and nine section images use the alt text in `scripts/content-images/pag
 | Destination | Anchor | Section |
 |---|---|---|
 | /contact | Book a Free Strategy Call ×2; Request an architecture review | Hero; CTA |
-| /service/blockchain-consulting | blockchain consulting ×3 | Scope; not the right fit; related |
-| /service/blockchain-vs-traditional-database | when a blockchain beats a database | Scope |
-| /service/smart-contract-development | smart contract development | Contracts H3 |
-| /service/dapp-development | dApp development | Client H3 (200, but missing from the sitemap: known sitemap issue) |
-| /service/crypto-wallet-development | crypto wallet development | Client H3 |
+| /services/blockchain-consulting | blockchain consulting ×3 | Scope; not the right fit; related |
+| /services/blockchain-vs-traditional-database | when a blockchain beats a database | Scope |
+| /services/smart-contract-development | smart contract development | Contracts H3 |
+| /services/dapp-development | dApp development | Client H3 (200, but missing from the sitemap: known sitemap issue) |
+| /services/crypto-wallet-development | crypto wallet development | Client H3 |
 | /process/crypto-wallet-key-management | crypto wallet key management | Keys H3 |
 | /comparison/layer1-vs-layer2-blockchain | layer 1 vs layer 2 | Network |
 | /comparison/optimistic-rollup-vs-zk-rollup | optimistic vs ZK rollups | Network |
 | /comparison/ethereum-vs-solana | Ethereum vs Solana | Network |
 | /comparison/public-vs-private-vs-consortium-blockchain | public vs private vs consortium | Network |
-| /service/cosmos-sdk-appchain-development | Cosmos SDK appchain development | Network |
+| /services/cosmos-sdk-appchain-development | Cosmos SDK appchain development | Network |
 | /comparison/on-chain-vs-off-chain-storage | on-chain vs off-chain storage | Data placement |
-| /service/smart-contract-upgrade-patterns | smart contract upgrade patterns | Upgrades |
+| /services/smart-contract-upgrade-patterns | smart contract upgrade patterns | Upgrades |
 | /process/cross-chain-bridge-architecture | cross-chain bridge architecture | Infrastructure |
 | /process/blockchain-oracle-integration | blockchain oracle integration | Infrastructure |
-| /service/blockchain-development-services | blockchain development services | Cost |
-| /service/blockchain-development-startups | startups | Cost |
+| /services/blockchain-development-services | blockchain development services | Cost |
+| /services/blockchain-development-startups | startups | Cost |
 | /process/smart-contract-audit-process | audit process | Not the right fit |
 | /services/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related |
-| /service/defi-development-company | DeFi development | Related |
-| /service/asset-tokenization-platform | Asset tokenization platform | Related |
+| /services/defi-development-company | DeFi development | Related |
+| /services/asset-tokenization-platform | Asset tokenization platform | Related |
 | /process/enterprise-blockchain-governance | Enterprise blockchain governance | Related |
 | /industries/blockchain-development-finance | Architecture for financial services | Related |
 | /news/us-stablecoin-legislation | GENIUS Act explainer | FAQ 12 |
@@ -104,11 +104,11 @@ The hero and nine section images use the alt text in `scripts/content-images/pag
 
 | From | Anchor | Why |
 |---|---|---|
-| The 14 industry pages that do not yet link here, plus `/service/blockchain-development-startups` and `/service/defi-development-company` (their "Reference Architecture" sections) | blockchain architecture design | Hub for all reference architectures; four industry pages already link |
-| `/service/blockchain-consulting` | architecture design | Consulting → design handoff |
-| `/service/blockchain-development-services` ("an architecture review") | architecture review | Names the offer |
-| `/service/dapp-development` ("DApp Architecture and Technology Stack") | blockchain architecture design | Method page |
-| `/service/smart-contract-upgrade-patterns`, `/comparison/upgradeable-vs-immutable-smart-contracts` | upgrade policy in architecture design | Context |
+| The 14 industry pages that do not yet link here, plus `/services/blockchain-development-startups` and `/services/defi-development-company` (their "Reference Architecture" sections) | blockchain architecture design | Hub for all reference architectures; four industry pages already link |
+| `/services/blockchain-consulting` | architecture design | Consulting → design handoff |
+| `/services/blockchain-development-services` ("an architecture review") | architecture review | Names the offer |
+| `/services/dapp-development` ("DApp Architecture and Technology Stack") | blockchain architecture design | Method page |
+| `/services/smart-contract-upgrade-patterns`, `/comparison/upgradeable-vs-immutable-smart-contracts` | upgrade policy in architecture design | Context |
 | `/technologies` ("How to choose a blockchain platform") | architecture design | Decision procedure |
 
 ## 7. Schema
@@ -118,7 +118,7 @@ Rendered: Organization, WebSite, Service (new; the old page had none), Breadcrum
 ## 8. Pre-publish checks
 
 - [x] `[CONFIRM]` items stripped from the build (0 in render); resolve with the company (file 10 §5)
-- [x] Internal links 200; all in the sitemap except `/service/dapp-development` (sitemap issue)
+- [x] Internal links 200; all in the sitemap except `/services/dapp-development` (sitemap issue)
 - [x] External links checked; Reown 404 replaced
 - [x] Forbidden words and British spellings: 0
 - [x] `npx tsc --noEmit`: 0 errors

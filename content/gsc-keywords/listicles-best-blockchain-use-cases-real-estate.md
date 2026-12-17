@@ -108,7 +108,7 @@ To pick between blockchain real estate use cases, start with the cost you can me
 2. Does the fix need a public office, insurer or regulator to change its process? If yes, it is a later project.
 3. Can a pilot run on one property, one fund or one deal type within a quarter?
 
-Of the real estate blockchain use cases above, most sponsors start with tokenization or escrow; most brokerages start with escrow or document records. Our [real estate tokenization platform](/service/real-estate-tokenization-platform) team can help you score the options against your pipeline.
+Of the real estate blockchain use cases above, most sponsors start with tokenization or escrow; most brokerages start with escrow or document records. Our [real estate tokenization platform](/services/real-estate-tokenization-platform) team can help you score the options against your pipeline.
 
 ## FAQ
 

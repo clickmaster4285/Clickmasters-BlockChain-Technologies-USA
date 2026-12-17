@@ -9,11 +9,11 @@ Checked 9 December 2026: `data/industries.js`, `data/hire.js`, `data/comparisons
 | Candidate | Overlap | Verdict |
 |---|---|---|
 | Any `/industries`, `/hire`, `/howto`, `/process`, `/comparison` or `/cost` page about crypto tax or 1099-DA | None exists. 1099-DA appears only as one or two sentences inside sector pages (small business, media, HR, gaming, real estate agents, fintech) | No twin. Not a 301 candidate |
-| `/service/crypto-payment-gateway-development` | Has an H3 "Tax records and Form 1099-DA" for payment processors (PDAP $600 threshold, $10,000 stablecoin method, Notice 2025-33) and already links here with the anchor "Crypto tax reporting integration" | Different intent (accepting crypto payments). Its package lists "crypto tax reporting integration" as owned by this page. This page links back for PDAP detail and does not target payment terms |
-| `/service/crypto-exchange-kyc-aml` | Identity verification at onboarding | Linked for W-9/W-8 collection; does not target KYC terms |
-| `/service/crypto-exchange-aml-compliance`, `/service/crypto-exchange-regulatory-strategy` | Compliance and licensing | Related links only |
+| `/services/crypto-payment-gateway-development` | Has an H3 "Tax records and Form 1099-DA" for payment processors (PDAP $600 threshold, $10,000 stablecoin method, Notice 2025-33) and already links here with the anchor "Crypto tax reporting integration" | Different intent (accepting crypto payments). Its package lists "crypto tax reporting integration" as owned by this page. This page links back for PDAP detail and does not target payment terms |
+| `/services/crypto-exchange-kyc-aml` | Identity verification at onboarding | Linked for W-9/W-8 collection; does not target KYC terms |
+| `/services/crypto-exchange-aml-compliance`, `/services/crypto-exchange-regulatory-strategy` | Compliance and licensing | Related links only |
 | `/news/defi-regulation-us-2025` | States the DeFi broker rule was repealed on 10 April 2025 | News background; linked from Related |
-| `/service/crypto-exchange-development`, `/cost/crypto-exchange-development-cost` | Parent build and cost | Linked; this page is one component |
+| `/services/crypto-exchange-development`, `/cost/crypto-exchange-development-cost` | Parent build and cost | Linked; this page is one component |
 
 ## Keyword ownership
 
@@ -27,9 +27,9 @@ Checked 9 December 2026: `data/industries.js`, `data/hire.js`, `data/comparisons
 
 ## Inbound links
 
-Before: `/service/crypto-payment-gateway-development` links here (workstream table, anchor "Crypto tax reporting integration"). Nothing else besides the `/service` listing.
+Before: `/services/crypto-payment-gateway-development` links here (workstream table, anchor "Crypto tax reporting integration"). Nothing else besides the `/services` listing.
 
-Recommended (not applied, to avoid editing other packages without review): `/service/crypto-exchange-development` and `/service/crypto-exchange-kyc-aml` could link "Form 1099-DA reporting" here where they mention tax or W-9 collection. Owner to approve.
+Recommended (not applied, to avoid editing other packages without review): `/services/crypto-exchange-development` and `/services/crypto-exchange-kyc-aml` could link "Form 1099-DA reporting" here where they mention tax or W-9 collection. Owner to approve.
 
 ## Duplicate entries
 

@@ -29,15 +29,15 @@
 | blockchain development for gaming; blockchain gaming use cases; blockchain game regulations in depth | `/industries/blockchain-development-gaming` |
 | GameFi development cost; how much does a blockchain game cost (as head term) | `/cost/gamefi-development-cost` |
 | hire GameFi developer | `/hire/hire-gamefi-developer` |
-| GameFi smart contracts; tournament / crafting contract code | `/service/gamefi-smart-contract-suite` |
-| sustainable play-to-earn; P2E 2.0; death spiral prevention (as head term) | `/service/sustainable-play-to-earn-design` |
-| blockchain gaming economy design; player retention funnel | `/service/blockchain-gaming-economy-design` |
-| NFT royalties for game assets | `/service/nft-game-asset-royalties` |
+| GameFi smart contracts; tournament / crafting contract code | `/services/gamefi-smart-contract-suite` |
+| sustainable play-to-earn; P2E 2.0; death spiral prevention (as head term) | `/services/sustainable-play-to-earn-design` |
+| blockchain gaming economy design; player retention funnel | `/services/blockchain-gaming-economy-design` |
+| NFT royalties for game assets | `/services/nft-game-asset-royalties` |
 | GameFi vs traditional gaming | `/comparison/gamefi-vs-traditional-gaming` |
 | what is GameFi; what is a scholarship (definitions) | `/faqs/gamefi-development-faq` |
 | GameFi tokenomics case study | `/case-studies/case-study-gamefi-tokenomics-bear-market` |
-| NFT development company | `/service/nft-development-company` |
-| token burn mechanisms | `/service/token-burn-mechanisms` |
+| NFT development company | `/services/nft-development-company` |
+| token burn mechanisms | `/services/token-burn-mechanisms` |
 | Chainlink VRF integration | `/howto/how-to-integrate-chainlink-vrf` |
 | Immutable development | `/technologies/immutable-x-development` |
 

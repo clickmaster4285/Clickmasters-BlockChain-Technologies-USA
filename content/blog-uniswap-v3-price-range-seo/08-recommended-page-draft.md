@@ -7,7 +7,7 @@ Meta description: How to choose a Uniswap v3 price range: capital efficiency, ti
 URL: /blogs/uniswap-v3-price-range
 Breadcrumb: Home › Blog › Uniswap v3 Price Range
 Primary keyword: uniswap v3 price range; secondary: how to choose a uniswap v3 range, uniswap v3 range strategy, concentrated liquidity range width, uniswap v3 out of range, liquidity range optimization, uniswap v3 rebalancing cost
-Supports: /service/concentrated-liquidity-market-making (keeps "concentrated liquidity market making", "concentrated liquidity management", "LP vault development"). Not targeted: impermanent loss (/service/defi-impermanent-loss-deep-dive), MEV protection (/service/defi-mev-protection), DeFi yield (/calculators/defi-yield-calculator), token launch liquidity (/howto/how-to-launch-a-token), crypto market making services (not offered).
+Supports: /services/concentrated-liquidity-market-making (keeps "concentrated liquidity market making", "concentrated liquidity management", "LP vault development"). Not targeted: impermanent loss (/services/defi-impermanent-loss-deep-dive), MEV protection (/services/defi-mev-protection), DeFi yield (/calculators/defi-yield-calculator), token launch liquidity (/howto/how-to-launch-a-token), crypto market making services (not offered).
 Author: Clickmasters Blockchain Team · Published 11 December 2026
 Numbers: computed 11 December 2026 (scratch Python; time-in-range formula checked by Monte Carlo); all volatility, fee and cost inputs are illustrative, not market data or forecasts. Code runs on Node 24 (type stripping). Company claim: "since 2022". No APY, return or performance claims. Not investment advice.
 -->
@@ -36,7 +36,7 @@ The range therefore sets four things at once:
 3. **How much the position loses to arbitrageurs per day while active** (loss-versus-rebalancing).
 4. **How often someone has to pay to move it** (rebalancing cost).
 
-Our [concentrated liquidity market making](/service/concentrated-liquidity-market-making#how-concentrated-liquidity-works) page explains the mechanics: ticks, `sqrtPriceX96`, NFT positions and fee collection. This guide is about the decision.
+Our [concentrated liquidity market making](/services/concentrated-liquidity-market-making#how-concentrated-liquidity-works) page explains the mechanics: ticks, `sqrtPriceX96`, NFT positions and fee collection. This guide is about the decision.
 
 ## Step 1: Capital Efficiency by Range Width
 
@@ -103,7 +103,7 @@ Every time the price leaves the range, an active strategy re-centres it. That co
 - **Swap fees.** The out-of-range position is all one token; re-centring usually means swapping around half of it.
 - **Price impact** on that swap.
 - **Gas** for removing, swapping and adding liquidity, which matters most for small positions and on Ethereum mainnet.
-- **MEV exposure.** A visible rebalance can be sandwiched unless it is sent privately with a price limit; see our [MEV protection](/service/defi-mev-protection) page.
+- **MEV exposure.** A visible rebalance can be sandwiched unless it is sent privately with a price limit; see our [MEV protection](/services/defi-mev-protection) page.
 
 Rebalances per year are roughly 365 divided by the expected days in range from Step 2. For the 60% volatility pair, counting only the swap fee on half the position through a 0.05% pool (0.025% of the position per rebalance):
 
@@ -206,7 +206,7 @@ These are where the method usually lands, not recommendations for any pool:
 | Long-tail and new tokens | High, with jumps | Higher fee tiers, wider ranges; time in range is short and jumps break the model |
 | Token launches | Undefined | A single-sided range is a distribution decision as much as a liquidity one; see [how to launch a token](/howto/how-to-launch-a-token) |
 
-Our service page's [strategy patterns](/service/concentrated-liquidity-market-making#strategy-patterns-we-implement) table covers the systems behind each: wide passive ranges, base-plus-limit ranges, laddered liquidity, hedged LP and v4 hooks.
+Our service page's [strategy patterns](/services/concentrated-liquidity-market-making#strategy-patterns-we-implement) table covers the systems behind each: wide passive ranges, base-plus-limit ranges, laddered liquidity, hedged LP and v4 hooks.
 
 ## Pre-Deployment Checklist
 
@@ -243,7 +243,7 @@ Only when the expected gain from moving the range covers the full cost of moving
 
 ### Does a concentrated range reduce impermanent loss?
 
-No. For the same price move, a concentrated position has larger divergence loss per dollar than a full-range position, because it provides more liquidity per dollar. Our [impermanent loss](/service/defi-impermanent-loss-deep-dive) guide covers the formula.
+No. For the same price move, a concentrated position has larger divergence loss per dollar than a full-range position, because it provides more liquidity per dollar. Our [impermanent loss](/services/defi-impermanent-loss-deep-dive) guide covers the formula.
 
 ### Should I use full range or a concentrated range?
 
@@ -264,10 +264,10 @@ The maths of a range is the same, but v4 pools can use any tick spacing the crea
 
 ## Related Guides and Services
 
-- [Concentrated liquidity market making](/service/concentrated-liquidity-market-making): range strategies, LP vaults, rebalancing keepers and v4 hooks we build
-- [Impermanent loss deep dive](/service/defi-impermanent-loss-deep-dive): the divergence-loss formula and mitigation
-- [MEV protection](/service/defi-mev-protection): keeping rebalances from being sandwiched
-- [DeFi development company](/service/defi-development-company): AMMs, lending, yield and perpetuals
+- [Concentrated liquidity market making](/services/concentrated-liquidity-market-making): range strategies, LP vaults, rebalancing keepers and v4 hooks we build
+- [Impermanent loss deep dive](/services/defi-impermanent-loss-deep-dive): the divergence-loss formula and mitigation
+- [MEV protection](/services/defi-mev-protection): keeping rebalances from being sandwiched
+- [DeFi development company](/services/defi-development-company): AMMs, lending, yield and perpetuals
 - [DeFi yield calculator](/calculators/defi-yield-calculator): quick yield estimates
 - [How to launch a token](/howto/how-to-launch-a-token): launch liquidity and single-sided ranges
 
@@ -275,6 +275,6 @@ The maths of a range is the same, but v4 pools can use any tick spacing the crea
 
 Tell us your pairs, venues and how the liquidity is meant to behave. We will backtest candidate widths on your pools net of every cost, and design the automated liquidity management around the result: the vault or position manager, the keeper, its limits and its monitoring. We build and audit the system; we do not trade it or promise returns.
 
-**[Book a Free Strategy Call](/contact)** · [See our concentrated liquidity market making services](/service/concentrated-liquidity-market-making)
+**[Book a Free Strategy Call](/contact)** · [See our concentrated liquidity market making services](/services/concentrated-liquidity-market-making)
 
 *This guide is general technical information, current to 11 December 2026. It is not investment advice. The numbers are illustrative outputs of simple models. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*

@@ -2,7 +2,7 @@
   "key": "smart-contract-design-patterns",
   "source": "smart-contract-design-patterns-seo/11-page-content.md",
   "h1": "Smart Contract Design Patterns: Access Control, Reentrancy, Upgrades and Oracles",
-  "path": "/service/smart-contract-design-patterns",
+  "path": "/services/smart-contract-design-patterns",
   "navLabel": "Smart Contract Design Patterns",
   "kicker": "Smart Contract Development",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

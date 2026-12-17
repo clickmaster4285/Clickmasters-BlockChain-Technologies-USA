@@ -35,7 +35,7 @@ These come from the competitor research in 01. Positions are approximate, not li
 **Why "smart contract development services":**
 1. The search intent matches commercial "hire a provider" intent, which is what the page does.
 2. It contains "smart contract development", so the page stays eligible for the head term without targeting an informational SERP head-on.
-3. The URL slug `/service/smart-contract-development` already supports it. The URL must not change.
+3. The URL slug `/services/smart-contract-development` already supports it. The URL must not change.
 4. It avoids clashing with the existing `/hire/hire-smart-contract-developer` page, which should own "hire smart contract developers".
 
 ---
@@ -56,7 +56,7 @@ These come from the competitor research in 01. Positions are approximate, not li
 | custom smart contract development | Secondary | Commercial | Unavailable (Est. Low–Med) | Med | P2 | H3 |
 | smart contract developers | Secondary | Hiring | Unavailable (Est. Med) | High (marketplaces) | P3 here | B mention plus link to `/hire/hire-smart-contract-developer`, which owns this term |
 | solidity smart contract development | Secondary | Commercial | Unavailable (Est. Low–Med) | Med | P2 | H3 "Solidity and Vyper…" |
-| solidity development services | Secondary | Commercial | Unavailable (Est. Med) | High (crowded) | P3 | B only. The site also has `/service/hire-solidity-developer`, so avoid targeting it heavily here. |
+| solidity development services | Secondary | Commercial | Unavailable (Est. Med) | High (crowded) | P3 | B only. The site also has `/services/hire-solidity-developer`, so avoid targeting it heavily here. |
 | blockchain smart contract development | Secondary | Commercial | Unavailable (Est. Low–Med) | Med | P3 | B |
 | smart contract programming services | Secondary | Commercial | Unavailable (Est. Low) | Low | P4 | Not forced; covered semantically |
 | smart contract engineering | Semantic | Commercial | Unavailable (Est. Low) | Low | P3 | B ("Good smart contract engineering…") |
@@ -103,7 +103,7 @@ These come from the competitor research in 01. Positions are approximate, not li
 | liquidity pool contracts | Application | Mixed | Unavailable | Low | P4 | DeFi H3 |
 | lending and borrowing contracts | Application | Mixed | Unavailable | Low | P4 | DeFi H3 |
 | decentralized exchange contracts | Application | Commercial | Unavailable | Med | P4 | DeFi H3 ("AMMs"); the exchange page owns this term |
-| RWA tokenization contracts | Application | Commercial | Unavailable | Med | P4 | Link to `/service/asset-tokenization-platform` |
+| RWA tokenization contracts | Application | Commercial | Unavailable | Med | P4 | Link to `/services/asset-tokenization-platform` |
 | escrow smart contracts | Application | Mixed | Unavailable (Est. Low) | Low | P3 | Custom H3 |
 | payment smart contracts | Application | Mixed | Unavailable | Low | P4 | Enterprise H3 |
 
@@ -171,10 +171,10 @@ Sources: the brief, competitor FAQs and SERP themes. These are not a live Google
 | Existing URL | Term it should own | This page's behaviour |
 |---|---|---|
 | /hire/hire-smart-contract-developer | hire smart contract developers | Mention and link; don't target |
-| /service/hire-solidity-developer and /hire/hire-solidity-developer (duplicates) | hire solidity developer | Don't target. **Consolidate these two pages.** |
+| /services/hire-solidity-developer and /hire/hire-solidity-developer (duplicates) | hire solidity developer | Don't target. **Consolidate these two pages.** |
 | /cost/smart-contract-development-cost | smart contract development cost | Cost *drivers* only; no price tables; link |
 | /process/smart-contract-audit-process | smart contract audit process | Explain dev vs audit; link |
-| /service/defi-development-company | DeFi development company | DeFi H3 is contract-level only; link |
-| /service/nft-development-company | NFT development company | Same pattern |
-| /service/smart-contract-upgrade-patterns | upgrade patterns | Short decision table; link for depth |
-| /service/blockchain-development-services | blockchain development services | Link up as parent |
+| /services/defi-development-company | DeFi development company | DeFi H3 is contract-level only; link |
+| /services/nft-development-company | NFT development company | Same pattern |
+| /services/smart-contract-upgrade-patterns | upgrade patterns | Short decision table; link for depth |
+| /services/blockchain-development-services | blockchain development services | Link up as parent |

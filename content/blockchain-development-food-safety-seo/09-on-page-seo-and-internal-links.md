@@ -7,7 +7,7 @@
 | Title | Food Safety Blockchain for FSMA 204 Records \| Clickmasters | 58 chars, 550px (limit 60 chars / 561px, `scripts/check-titles.cjs` glyph table). New override in `config/title-overrides-2026.ts` (there was none). Rejected: "Food Safety Blockchain for FSMA 204 Traceability \| Clickmasters" (63 chars, 578px), "Food Traceability Blockchain for FSMA 204 \| Clickmasters" (515px; competes with the agriculture hub's "food traceability" term), "Food Safety Blockchain: FSMA 204 Lot Records \| Clickmasters" (560px, too close to the limit) |
 | Meta description | Food safety blockchain for FSMA 204: Key Data Elements, traceability lot codes and the 24-hour FDA spreadsheet, shared by processors and distributors. | 150 chars (validator limit 155; a 159-char version with "and grocers" failed `seo-validate` and was shortened); in `config/description-overrides.ts` and `pages.mjs` meta |
 | H1 | Food Safety Blockchain Development: FSMA 204 Traceability Records for Food Companies | 84 chars; primary keyword first |
-| URL | /service/blockchain-development-food-safety | Unchanged |
+| URL | /services/blockchain-development-food-safety | Unchanged |
 | OG | og-blockchain-development-food-safety.webp, 1200×630 | Replaces the site-wide fallback |
 
 ## 2. Heading tree
@@ -54,7 +54,7 @@ The H2 "Where the Food Traceability Rule Stands in December 2026" carries a date
 | /industries/blockchain-development-agriculture (×3 + Related) | Farm key data elements under FSMA 204 / agriculture | **Hub** (farm side) — anchor from the agriculture package's own plan (its 09 ~82) |
 | /industries/blockchain-development-retail (×3 + Related) | retail / blockchain development for retail | **Hub** (store side) |
 | /industries/blockchain-development-logistics (×1 + Related) | logistics | Lateral (transport temperature) |
-| /service/blockchain-development-pharmaceutical | Pharmaceutical blockchain | Lateral |
+| /services/blockchain-development-pharmaceutical | Pharmaceutical blockchain | Lateral |
 | /services/enterprise-blockchain-solutions | Enterprise blockchain solutions | Lateral (general) |
 | /technologies/hyperledger-development | Hyperledger development | Depth |
 | /comparison/hyperledger-fabric-vs-ethereum | Hyperledger Fabric vs Ethereum | Depth |
@@ -62,7 +62,7 @@ The H2 "Where the Food Traceability Rule Stands in December 2026" carries a date
 | /process/enterprise-blockchain-governance | enterprise blockchain governance | Process |
 | /process/crypto-wallet-key-management | crypto wallet key management | Process |
 | /process/smart-contract-audit-process | Smart contract audit process | Process |
-| /service/blockchain-post-launch-support | blockchain maintenance and support | Process |
+| /services/blockchain-post-launch-support | blockchain maintenance and support | Process |
 | /cost/enterprise-blockchain-cost | enterprise blockchain cost guide | Cost owner |
 | /partners/partners-blockchain-legal-counsel, /partners/partners-trail-of-bits, /partners/partners-certora | Cooley LLP, Trail of Bits, Certora | Trust |
 | /contact (×2) | Book a Free Strategy Call | Conversion |

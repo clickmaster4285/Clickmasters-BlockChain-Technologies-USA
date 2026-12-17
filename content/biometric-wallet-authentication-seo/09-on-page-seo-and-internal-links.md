@@ -7,7 +7,7 @@
 | Title | Biometric Wallet Authentication and Passkeys \| Clickmasters | 59 chars, 538px (limit 60 chars / 561px, measured with the `check-titles.cjs` glyph table via `tw.py`). New override in `config/title-overrides-2026.ts` (there was none). Rejected: "Biometric Wallet Authentication with Passkeys \| Clickmasters" (60 chars, 540px; at the character limit), "Biometric Wallet Authentication: Passkeys, P-256 \| Clickmasters" (63 chars, 569px), "Passkey and Biometric Wallet Authentication \| Clickmasters" (528px; primary keyword not first) |
 | Meta description | Biometric wallet authentication with passkeys: Face ID unlock, P-256 smart account signers, RIP-7212 and EIP-7951 by chain, and lost-phone recovery. | 148 chars (validator limit 155; a first 156-char draft ending "recovery after a lost phone" was shortened before registration); in `config/description-overrides.ts` and `pages.mjs` meta |
 | H1 | Biometric Wallet Authentication: Passkeys, Face ID and P-256 Smart Account Signers | 82 chars; primary keyword first |
-| URL | /service/biometric-wallet-authentication | Unchanged |
+| URL | /services/biometric-wallet-authentication | Unchanged |
 | OG | og-biometric-wallet-authentication.webp, 1200×630 | Replaces the site-wide fallback |
 
 ## 2. Heading tree
@@ -51,19 +51,19 @@ The H2 "P-256 Verification by Chain, December 2026" carries a date and is the he
 
 | Destination | Anchor | Role |
 |---|---|---|
-| /service/crypto-wallet-development (×3 incl. Related) | Crypto wallet development; smart account wallet development | **Hub** (anchor "smart account wallet development" from the hub's own plan, its 08 ~56) |
-| /service/web3-mobile-app-development (×3) | Web3 mobile app development | Lateral (mobile delivery, embedded wallets) |
+| /services/crypto-wallet-development (×3 incl. Related) | Crypto wallet development; smart account wallet development | **Hub** (anchor "smart account wallet development" from the hub's own plan, its 08 ~56) |
+| /services/web3-mobile-app-development (×3) | Web3 mobile app development | Lateral (mobile delivery, embedded wallets) |
 | /partners/blockchain-partner-magic-privy (×3) | embedded wallet integration with Magic and Privy | Partner (same anchor the mobile page uses) |
-| /service/hardware-wallet-integration (×2) | hardware wallet integration | Lateral |
-| /service/social-recovery-wallet (×2) | social recovery wallets | Lateral (legacy) |
-| /service/crypto-wallet-push-notifications | push notifications | Lateral (legacy) |
+| /services/hardware-wallet-integration (×2) | hardware wallet integration | Lateral |
+| /services/social-recovery-wallet (×2) | social recovery wallets | Lateral (legacy) |
+| /services/crypto-wallet-push-notifications | push notifications | Lateral (legacy) |
 | /process/crypto-wallet-key-management (×2) | crypto wallet key management | Process |
 | /comparison/multisig-vs-hardware-vs-mpc-wallet | Multisig vs MPC vs hardware wallet | Fit |
 | /comparison/custodial-vs-non-custodial-wallet | Custodial vs non-custodial wallets | Fit |
-| /service/crypto-exchange-kyc-aml | crypto exchange KYC and AML | Lateral (identity verification) |
+| /services/crypto-exchange-kyc-aml | crypto exchange KYC and AML | Lateral (identity verification) |
 | /process/smart-contract-audit-process | smart contract audit process | Process |
 | /partners/partners-trail-of-bits, /partners/partners-certora | Trail of Bits, Certora | Trust |
-| /service/blockchain-post-launch-support | post-launch support | Process |
+| /services/blockchain-post-launch-support | post-launch support | Process |
 | /cost/crypto-wallet-development-cost (×2), /cost/web3-development-cost | cost guide names | Cost owners |
 | /contact | Book a Free Strategy Call | Conversion |
 | `#p-256-verification-by-chain-december-2026` | See which chains verify passkey signatures | Hero jump link |
@@ -78,10 +78,10 @@ Every destination exists in `data/content-pages/paths.json` or the legacy data f
 
 | From | Anchor | Where |
 |---|---|---|
-| /service/crypto-wallet-development | which chains verify passkey signatures | Optional: add after "Many networks now support efficient on-chain verification of passkey signatures" in the Smart accounts list, linking `#p-256-verification-by-chain-december-2026` |
-| /service/web3-mobile-app-development | passkey-controlled smart accounts | Its "Passkey-controlled accounts" bullet (Smart Accounts H3) currently has no link here |
+| /services/crypto-wallet-development | which chains verify passkey signatures | Optional: add after "Many networks now support efficient on-chain verification of passkey signatures" in the Smart accounts list, linking `#p-256-verification-by-chain-december-2026` |
+| /services/web3-mobile-app-development | passkey-controlled smart accounts | Its "Passkey-controlled accounts" bullet (Smart Accounts H3) currently has no link here |
 | /partners/blockchain-partner-magic-privy | passkey sign-in for embedded wallets | Partner body, if it mentions authentication methods |
-| /service/social-recovery-wallet | passkey wallet recovery | When that page gets its package |
+| /services/social-recovery-wallet | passkey wallet recovery | When that page gets its package |
 
 Nav: none (depth page under the wallet hub). Do not add the hub's head terms to this page.
 

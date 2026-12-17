@@ -2,7 +2,7 @@
   "key": "concentrated-liquidity-market-making",
   "source": "concentrated-liquidity-market-making-seo/11-page-content.md",
   "h1": "Concentrated Liquidity Market Making: Range Strategies, LP Vaults and v4 Hooks",
-  "path": "/service/concentrated-liquidity-market-making",
+  "path": "/services/concentrated-liquidity-market-making",
   "navLabel": "Concentrated Liquidity Market Making",
   "kicker": "DeFi Development",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

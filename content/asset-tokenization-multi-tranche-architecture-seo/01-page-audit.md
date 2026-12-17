@@ -14,7 +14,7 @@
 | Meta description | No entry in `config/description-overrides.ts`; excerpt-derived from the first section ("Sophisticated tokenized real estate funds use multi-tranche structures (similar to traditional CMBS) …") |
 | Canonical / robots | Self-canonical; indexable; in the services sitemap (no key in `config/content-redirects.json`) |
 | H1 | "Asset Tokenization Smart Contract Architecture — Multi-Tranche Real Estate Fund" (does not match the override title, which drops "real estate") |
-| Schema | `Article`, `FAQPage`, `BreadcrumbList` on a `/service/` URL |
+| Schema | `Article`, `FAQPage`, `BreadcrumbList` on a `/services/` URL |
 | Body | Three sections: a one-sentence intro, "Tranche Types" (equity / mezzanine / senior with target returns), and a ~100-line Solidity block "Multi-Tranche Smart Contract". Plus the template's generic deliverables / timeline / estimate blocks. About 120 words of prose |
 | FAQs | One: "Are multi-tranche tokenized real estate funds more complex to regulate than single-tranche?" |
 | Sources | None |
@@ -44,7 +44,7 @@ Not labelled illustrative. Problems:
 4. **Principal is never reduced.** `distributeSaleProceeds` pays `totalValue` as principal and never records repayment, so a refinance followed by a sale pays principal twice; accrued unpaid coupon is not paid before principal.
 5. **No loss allocation.** "Equity bears first losses" is stated, but nothing writes down tranche balances when proceeds fall short; later coupons still accrue on the original `totalValue`.
 6. **Priority is implicit.** Payment order depends on array index; the `priority` field is unused.
-7. **Coupon maths:** `totalValue * bps / 10000 / 12` ignores day-count conventions and outstanding balance, which the pillar page (`/service/asset-tokenization-platform`, "Private Credit and Debt") says a coupon engine must define.
+7. **Coupon maths:** `totalValue * bps / 10000 / 12` ignores day-count conventions and outstanding balance, which the pillar page (`/services/asset-tokenization-platform`, "Private Credit and Debt") says a coupon engine must define.
 8. **Single key controls all cash.** One `propertyManager` address; no multisig, timelock, pause or role separation. `propertyValue` is declared and never used, so there is no NAV.
 9. Plain `transferFrom` without `SafeERC20`.
 
@@ -52,11 +52,11 @@ Not labelled illustrative. Problems:
 
 | Topic | Where | Depth |
 |---|---|---|
-| Tranches as partitions or separate tokens, off-chain waterfall, distribution contract | `/service/asset-tokenization-platform` "Private Credit and Debt" (one bullet, 08 md line 130) | One sentence; links here "For tranche contract design" (line 133) |
+| Tranches as partitions or separate tokens, off-chain waterfall, distribution contract | `/services/asset-tokenization-platform` "Private Credit and Debt" (one bullet, 08 md line 130) | One sentence; links here "For tranche contract design" (line 133) |
 | Coupon engine, default and acceleration states | Same section, lines 127–129 | Bullets |
 | ERC-1400 partitions for tranches; ERC-7540 async redemptions | Same page, token-standard table (~202) and FAQ (~646) | One mention each |
-| REIT / fund structures | `/service/real-estate-tokenization-platform` row "REIT or fund" (line 75); links here | One row |
-| Private credit token and fund NAV | Legacy `/service/private-credit-tokenization` (`data/services.ts` 8134–8177, unaudited; unsourced "$1.7T AUM") | Code, no tranching |
+| REIT / fund structures | `/services/real-estate-tokenization-platform` row "REIT or fund" (line 75); links here | One row |
+| Private credit token and fund NAV | Legacy `/services/private-credit-tokenization` (`data/services.ts` 8134–8177, unaudited; unsourced "$1.7T AUM") | Code, no tranching |
 
 No registered page explains a tranche waterfall (payment order, arrears, write-downs, triggers) or how it maps to contracts. The site has assigned the keyword "multi-tranche tokenization" to this URL in three earlier packages (see file 05 §1).
 

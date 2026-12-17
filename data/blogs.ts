@@ -38,22 +38,22 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Blockchain Application Development",
-        href: "/service/blockchain-development-services",
+        href: "/services/blockchain-development-services",
         desc: "Full blockchain apps, from contracts to front end.",
       },
       {
         label: "Custom Blockchain Development",
-        href: "/service/cosmos-sdk-appchain-development",
+        href: "/services/cosmos-sdk-appchain-development",
         desc: "Application-specific chains when a shared one won't do.",
       },
       {
         label: "Web3 Mobile App Development",
-        href: "/service/web3-mobile-app-development",
+        href: "/services/web3-mobile-app-development",
         desc: "iOS and Android apps with wallet sign-in.",
       },
       {
         label: "Smart Contract Development",
-        href: "/service/smart-contract-development",
+        href: "/services/smart-contract-development",
         desc: "Contracts designed, tested and audit-ready.",
       },
       {
@@ -79,22 +79,22 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Blockchain Development",
-        href: "/service/blockchain-development-services",
+        href: "/services/blockchain-development-services",
         desc: "Blockchain software built with on-chain discipline.",
       },
       {
         label: "Custom Blockchain Development",
-        href: "/service/cosmos-sdk-appchain-development",
+        href: "/services/cosmos-sdk-appchain-development",
         desc: "Application-specific chains with your own rules.",
       },
       {
         label: "Blockchain App Development",
-        href: "/service/web3-mobile-app-development",
+        href: "/services/web3-mobile-app-development",
         desc: "Web and mobile apps on top of the chain.",
       },
       {
         label: "Smart Contract Development",
-        href: "/service/smart-contract-development",
+        href: "/services/smart-contract-development",
         desc: "Contracts designed, tested and audit-ready.",
       },
       {
@@ -120,22 +120,22 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Blockchain Development",
-        href: "/service/blockchain-development-services",
+        href: "/services/blockchain-development-services",
         desc: "Scoped, audited builds from discovery to launch.",
       },
       {
         label: "Custom Blockchain Development",
-        href: "/service/cosmos-sdk-appchain-development",
+        href: "/services/cosmos-sdk-appchain-development",
         desc: "Your own chain when a public one is not enough.",
       },
       {
         label: "Blockchain App Development",
-        href: "/service/web3-mobile-app-development",
+        href: "/services/web3-mobile-app-development",
         desc: "Web and mobile apps for blockchain products.",
       },
       {
         label: "Smart Contract Development",
-        href: "/service/smart-contract-development",
+        href: "/services/smart-contract-development",
         desc: "Contracts built to pass an independent audit.",
       },
       {
@@ -161,22 +161,22 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Blockchain Development",
-        href: "/service/blockchain-development-services",
+        href: "/services/blockchain-development-services",
         desc: "Blockchain development solutions for any industry.",
       },
       {
         label: "Custom Blockchain Development",
-        href: "/service/cosmos-sdk-appchain-development",
+        href: "/services/cosmos-sdk-appchain-development",
         desc: "Custom chains for sector-specific rules.",
       },
       {
         label: "Blockchain App Development",
-        href: "/service/web3-mobile-app-development",
+        href: "/services/web3-mobile-app-development",
         desc: "Customer-facing apps with wallets.",
       },
       {
         label: "Smart Contract Development",
-        href: "/service/smart-contract-development",
+        href: "/services/smart-contract-development",
         desc: "Automate claims, payments and settlement.",
       },
       {
@@ -202,22 +202,22 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Blockchain Development",
-        href: "/service/blockchain-development-services",
+        href: "/services/blockchain-development-services",
         desc: "Blockchain development solutions from scoping to launch.",
       },
       {
         label: "Custom Blockchain Development",
-        href: "/service/cosmos-sdk-appchain-development",
+        href: "/services/cosmos-sdk-appchain-development",
         desc: "Custom blockchain networks with your own rules.",
       },
       {
         label: "Blockchain App Development",
-        href: "/service/web3-mobile-app-development",
+        href: "/services/web3-mobile-app-development",
         desc: "Wallet-based mobile and web apps.",
       },
       {
         label: "Smart Contract Development",
-        href: "/service/smart-contract-development",
+        href: "/services/smart-contract-development",
         desc: "Audit-ready contracts on the chain you pick.",
       },
       {
@@ -243,22 +243,22 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Blockchain Development",
-        href: "/service/blockchain-development-services",
+        href: "/services/blockchain-development-services",
         desc: "End-to-end builds: contracts, apps and launch.",
       },
       {
         label: "Custom Blockchain Development",
-        href: "/service/cosmos-sdk-appchain-development",
+        href: "/services/cosmos-sdk-appchain-development",
         desc: "Your own application-specific chain.",
       },
       {
         label: "Blockchain App Development",
-        href: "/service/web3-mobile-app-development",
+        href: "/services/web3-mobile-app-development",
         desc: "Mobile apps with wallets and on-chain assets.",
       },
       {
         label: "Smart Contract Development",
-        href: "/service/smart-contract-development",
+        href: "/services/smart-contract-development",
         desc: "Production Solidity, Rust and Go contracts.",
       },
       {
@@ -284,22 +284,22 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Crypto Exchange AML Compliance",
-        href: "/service/crypto-exchange-aml-compliance",
+        href: "/services/crypto-exchange-aml-compliance",
         desc: "Monitoring, screening, Travel Rule and SAR case systems.",
       },
       {
         label: "Crypto Exchange KYC/AML Integration",
-        href: "/service/crypto-exchange-kyc-aml",
+        href: "/services/crypto-exchange-kyc-aml",
         desc: "Onboarding and identity checks that feed monitoring.",
       },
       {
         label: "Crypto Exchange Regulatory Strategy",
-        href: "/service/crypto-exchange-regulatory-strategy",
+        href: "/services/crypto-exchange-regulatory-strategy",
         desc: "FinCEN registration and state licensing planning.",
       },
       {
         label: "Crypto Exchange Development",
-        href: "/service/crypto-exchange-development",
+        href: "/services/crypto-exchange-development",
         desc: "The exchange ledger and wallets compliance reads from.",
       },
     ],
@@ -315,22 +315,22 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Hardware Wallet Integration",
-        href: "/service/hardware-wallet-integration",
+        href: "/services/hardware-wallet-integration",
         desc: "Ledger, Trezor and QR signers, with clear signing.",
       },
       {
         label: "Crypto Wallet Development",
-        href: "/service/crypto-wallet-development",
+        href: "/services/crypto-wallet-development",
         desc: "Full wallet builds, including device support.",
       },
       {
         label: "DApp Development",
-        href: "/service/dapp-development",
+        href: "/services/dapp-development",
         desc: "Wallet connection stack for decentralized apps.",
       },
       {
         label: "Smart Contract Development",
-        href: "/service/smart-contract-development",
+        href: "/services/smart-contract-development",
         desc: "Contracts designed for readable signing.",
       },
     ],
@@ -346,22 +346,22 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Real Estate Tokenization Platform",
-        href: "/service/real-estate-tokenization-platform",
+        href: "/services/real-estate-tokenization-platform",
         desc: "Transfer rules, registers, rent payouts and exits.",
       },
       {
         label: "Asset Tokenization Platform",
-        href: "/service/asset-tokenization-platform",
+        href: "/services/asset-tokenization-platform",
         desc: "Issuance and compliance for funds and other assets.",
       },
       {
         label: "REIT Tokenization",
-        href: "/service/blockchain-reit-tokenization",
+        href: "/services/blockchain-reit-tokenization",
         desc: "NAV, distributions and redemption plans.",
       },
       {
         label: "Real Estate Crowdfunding",
-        href: "/service/blockchain-real-estate-crowdfunding",
+        href: "/services/blockchain-real-estate-crowdfunding",
         desc: "Reg CF and Reg A+ platforms with resale locks.",
       },
     ],
@@ -377,22 +377,22 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Concentrated Liquidity Market Making",
-        href: "/service/concentrated-liquidity-market-making",
+        href: "/services/concentrated-liquidity-market-making",
         desc: "Range strategies, LP vaults, keepers and v4 hooks.",
       },
       {
         label: "DeFi Development",
-        href: "/service/defi-development-company",
+        href: "/services/defi-development-company",
         desc: "AMMs, lending, yield and perpetuals.",
       },
       {
         label: "MEV Protection",
-        href: "/service/defi-mev-protection",
+        href: "/services/defi-mev-protection",
         desc: "Rebalances that cannot be sandwiched.",
       },
       {
         label: "Impermanent Loss Deep Dive",
-        href: "/service/defi-impermanent-loss-deep-dive",
+        href: "/services/defi-impermanent-loss-deep-dive",
         desc: "Divergence-loss maths and mitigation.",
       },
     ],
@@ -408,17 +408,17 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Healthcare Data Exchange Blockchain",
-        href: "/service/healthcare-data-exchange-blockchain",
+        href: "/services/healthcare-data-exchange-blockchain",
         desc: "Consent registries, record locators and audit anchoring.",
       },
       {
         label: "Hyperledger Fabric Network Setup",
-        href: "/service/hyperledger-fabric-network-setup",
+        href: "/services/hyperledger-fabric-network-setup",
         desc: "Channels, endorsement and private data collections.",
       },
       {
         label: "Smart Contract Development",
-        href: "/service/smart-contract-development",
+        href: "/services/smart-contract-development",
         desc: "Tested, reviewed contracts for regulated networks.",
       },
       {
@@ -439,17 +439,17 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Blockchain Development Services",
-        href: "/service/blockchain-development-services",
+        href: "/services/blockchain-development-services",
         desc: "Feasibility to launch and operations.",
       },
       {
         label: "Blockchain Consulting",
-        href: "/service/blockchain-consulting",
+        href: "/services/blockchain-consulting",
         desc: "Feasibility and architecture reviews.",
       },
       {
         label: "Smart Contract Development",
-        href: "/service/smart-contract-development",
+        href: "/services/smart-contract-development",
         desc: "Contracts, tests and audit preparation.",
       },
       {
@@ -470,12 +470,12 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Smart Contract Development",
-        href: "/service/smart-contract-development",
+        href: "/services/smart-contract-development",
         desc: "Contracts, admin-role design and audit preparation.",
       },
       {
         label: "Smart Contract Upgrade Patterns",
-        href: "/service/smart-contract-upgrade-patterns",
+        href: "/services/smart-contract-upgrade-patterns",
         desc: "Proxies, storage layout and safe upgrades.",
       },
       {
@@ -496,17 +496,17 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "DeFi Development Company",
-        href: "/service/defi-development-company",
+        href: "/services/defi-development-company",
         desc: "Protocol design, build, audit and guarded launch.",
       },
       {
         label: "DeFi Protocol Fork Analysis",
-        href: "/service/defi-protocol-fork-analysis",
+        href: "/services/defi-protocol-fork-analysis",
         desc: "Review a fork before you change it.",
       },
       {
         label: "Flash Loan Attack Simulation",
-        href: "/service/flash-loan-attack-simulation",
+        href: "/services/flash-loan-attack-simulation",
         desc: "Test economic attacks before launch.",
       },
     ],
@@ -522,17 +522,17 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "NFT Development Company",
-        href: "/service/nft-development-company",
+        href: "/services/nft-development-company",
         desc: "Contracts, minting platforms and marketplaces.",
       },
       {
         label: "NFT Marketplace Smart Contract",
-        href: "/service/nft-marketplace-smart-contract",
+        href: "/services/nft-marketplace-smart-contract",
         desc: "Listing, auction and settlement code.",
       },
       {
         label: "NFT Royalty Enforcement",
-        href: "/service/nft-royalty-enforcement-architecture",
+        href: "/services/nft-royalty-enforcement-architecture",
         desc: "Royalty designs and their trade-offs.",
       },
     ],
@@ -548,17 +548,17 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Crypto Wallet Development",
-        href: "/service/crypto-wallet-development",
+        href: "/services/crypto-wallet-development",
         desc: "Custody models, key management and multi-chain wallets.",
       },
       {
         label: "Hardware Wallet Integration",
-        href: "/service/hardware-wallet-integration",
+        href: "/services/hardware-wallet-integration",
         desc: "Ledger and Trezor with on-device verification.",
       },
       {
         label: "Social Recovery Wallet",
-        href: "/service/social-recovery-wallet",
+        href: "/services/social-recovery-wallet",
         desc: "Guardian-based recovery without a seed phrase.",
       },
     ],
@@ -579,12 +579,12 @@ export const blogs: BlogMeta[] = [
       },
       {
         label: "Enterprise Blockchain Governance",
-        href: "/service/enterprise-blockchain-governance",
+        href: "/services/enterprise-blockchain-governance",
         desc: "Consortium rules, membership and upgrades.",
       },
       {
         label: "Blockchain Consulting",
-        href: "/service/blockchain-consulting",
+        href: "/services/blockchain-consulting",
         desc: "Feasibility, platform and vendor decisions.",
       },
     ],
@@ -600,17 +600,17 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Asset Tokenization Platform",
-        href: "/service/asset-tokenization-platform",
+        href: "/services/asset-tokenization-platform",
         desc: "Custom, white-label or hybrid tokenization platforms.",
       },
       {
         label: "Real Estate Tokenization",
-        href: "/service/real-estate-tokenization-platform",
+        href: "/services/real-estate-tokenization-platform",
         desc: "Property SPVs, distributions and investor portals.",
       },
       {
         label: "Private Credit Tokenization",
-        href: "/service/private-credit-tokenization",
+        href: "/services/private-credit-tokenization",
         desc: "Debt tokens, coupons and payment waterfalls.",
       },
     ],
@@ -626,17 +626,17 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Web3 Development Company",
-        href: "/service/web3-development-company",
+        href: "/services/web3-development-company",
         desc: "Full-stack Web3 apps from contracts to launch.",
       },
       {
         label: "Smart Contract Development",
-        href: "/service/smart-contract-development",
+        href: "/services/smart-contract-development",
         desc: "Tested, audit-ready contracts.",
       },
       {
         label: "Web3 Mobile App Development",
-        href: "/service/web3-mobile-app-development",
+        href: "/services/web3-mobile-app-development",
         desc: "iOS and Android apps with wallet support.",
       },
     ],
@@ -652,17 +652,17 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "GameFi Development Company",
-        href: "/service/gamefi-development-company",
+        href: "/services/gamefi-development-company",
         desc: "Game economies, item contracts and player wallets.",
       },
       {
         label: "GameFi Smart Contract Suite",
-        href: "/service/gamefi-smart-contract-suite",
+        href: "/services/gamefi-smart-contract-suite",
         desc: "Token, item, staking and tournament contracts.",
       },
       {
         label: "Blockchain Advisory and Security",
-        href: "/service/blockchain-advisory-security",
+        href: "/services/blockchain-advisory-security",
         desc: "Threat models, key management and incident response.",
       },
     ],
@@ -678,12 +678,12 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Blockchain Consulting",
-        href: "/service/blockchain-consulting",
+        href: "/services/blockchain-consulting",
         desc: "Feasibility, platform selection and vendor review.",
       },
       {
         label: "Blockchain Project Planning",
-        href: "/service/blockchain-project-planning",
+        href: "/services/blockchain-project-planning",
         desc: "Scope, architecture and roadmap before you build.",
       },
       {
@@ -704,17 +704,17 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Crypto Payment Gateway Development",
-        href: "/service/crypto-payment-gateway-development",
+        href: "/services/crypto-payment-gateway-development",
         desc: "Stablecoin checkout, settlement and reconciliation.",
       },
       {
         label: "Crypto Tax Reporting Integration",
-        href: "/service/crypto-tax-reporting-integration",
+        href: "/services/crypto-tax-reporting-integration",
         desc: "Tax data pipelines and Form 1099-DA exports.",
       },
       {
         label: "Crypto Wallet Development",
-        href: "/service/crypto-wallet-development",
+        href: "/services/crypto-wallet-development",
         desc: "Custody, addresses, sweeps and refunds.",
       },
     ],
@@ -730,17 +730,17 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Blockchain Consulting for Banks",
-        href: "/service/blockchain-consulting-banks",
+        href: "/services/blockchain-consulting-banks",
         desc: "Network choice, vendor selection and third-party risk.",
       },
       {
         label: "Enterprise Blockchain Governance",
-        href: "/service/enterprise-blockchain-governance",
+        href: "/services/enterprise-blockchain-governance",
         desc: "Consortium governance documents and structures.",
       },
       {
         label: "Blockchain Consulting",
-        href: "/service/blockchain-consulting",
+        href: "/services/blockchain-consulting",
         desc: "Feasibility, platform selection and roadmaps.",
       },
     ],
@@ -756,7 +756,7 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Blockchain for Real Estate Agents",
-        href: "/service/blockchain-development-real-estate-agents",
+        href: "/services/blockchain-development-real-estate-agents",
         desc: "Deal records, signed wire instructions and document trails for brokerages.",
       },
       {
@@ -777,7 +777,7 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Pharmaceutical Blockchain Development",
-        href: "/service/blockchain-development-pharmaceutical",
+        href: "/services/blockchain-development-pharmaceutical",
         desc: "DSCSA records, EPCIS integration, verification and GMP data.",
       },
       {
@@ -798,12 +798,12 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Cosmos SDK Appchain Development",
-        href: "/service/cosmos-sdk-appchain-development",
+        href: "/services/cosmos-sdk-appchain-development",
         desc: "Appchains, IBC integration, relayer operations and upgrades.",
       },
       {
         label: "Blockchain QA & Testing Strategy",
-        href: "/service/blockchain-qa-testing-strategy",
+        href: "/services/blockchain-qa-testing-strategy",
         desc: "Test plans for protocol, integration and upgrade changes.",
       },
     ],
@@ -819,7 +819,7 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Food Safety Blockchain Development",
-        href: "/service/blockchain-development-food-safety",
+        href: "/services/blockchain-development-food-safety",
         desc: "FSMA 204 records, lot codes and shared traceability evidence.",
       },
       {
@@ -840,12 +840,12 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Biometric Wallet Authentication",
-        href: "/service/biometric-wallet-authentication",
+        href: "/services/biometric-wallet-authentication",
         desc: "Passkey signers, Face ID unlock and P-256 smart accounts.",
       },
       {
         label: "Blockchain QA & Testing Strategy",
-        href: "/service/blockchain-qa-testing-strategy",
+        href: "/services/blockchain-qa-testing-strategy",
         desc: "Test plans for protocol, integration and upgrade changes.",
       },
     ],
@@ -861,12 +861,12 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Crypto Exchange KYC and Identity Verification",
-        href: "/service/crypto-exchange-kyc-aml",
+        href: "/services/crypto-exchange-kyc-aml",
         desc: "Onboarding, verification tiers and the customer data the Travel Rule relies on.",
       },
       {
         label: "Crypto Exchange AML Compliance",
-        href: "/service/crypto-exchange-aml-compliance",
+        href: "/services/crypto-exchange-aml-compliance",
         desc: "Monitoring, screening, Travel Rule and SAR case systems.",
       },
     ],
@@ -882,12 +882,12 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Multi-Tranche Tokenization",
-        href: "/service/asset-tokenization-multi-tranche-architecture",
+        href: "/services/asset-tokenization-multi-tranche-architecture",
         desc: "Tranche tokens, waterfalls, triggers and on-chain distributions built on approved figures.",
       },
       {
         label: "Asset Tokenization Platform",
-        href: "/service/asset-tokenization-platform",
+        href: "/services/asset-tokenization-platform",
         desc: "Onboarding, registers, custody and investor dashboards around tokenized assets.",
       },
     ],
@@ -903,12 +903,12 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Blockchain for Sports",
-        href: "/service/blockchain-development-sports",
+        href: "/services/blockchain-development-sports",
         desc: "Fan tokens, digital tickets, transfer rules and collectibles for teams and leagues.",
       },
       {
         label: "Blockchain QA and Testing",
-        href: "/service/blockchain-qa-testing-strategy",
+        href: "/services/blockchain-qa-testing-strategy",
         desc: "Test plans for contracts, integrations and game-day load.",
       },
     ],
@@ -924,12 +924,12 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Blockchain QA and Testing",
-        href: "/service/blockchain-qa-testing-strategy",
+        href: "/services/blockchain-qa-testing-strategy",
         desc: "Reorg, replay and fault-injection tests wired into CI and release gates.",
       },
       {
         label: "DApp Development",
-        href: "/service/dapp-development",
+        href: "/services/dapp-development",
         desc: "Front ends, backends, subgraphs and custom indexers for Web3 apps.",
       },
     ],
@@ -945,12 +945,12 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Crypto Tax Reporting Integration",
-        href: "/service/crypto-tax-reporting-integration",
+        href: "/services/crypto-tax-reporting-integration",
         desc: "Tax data pipelines, lot engines, reconciliation and Form 1099-DA files.",
       },
       {
         label: "Blockchain QA and Testing",
-        href: "/service/blockchain-qa-testing-strategy",
+        href: "/services/blockchain-qa-testing-strategy",
         desc: "Test matrices and full-year replays wired into CI.",
       },
     ],
@@ -966,12 +966,12 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Blockchain Disaster Recovery Planning",
-        href: "/service/blockchain-disaster-recovery-planning",
+        href: "/services/blockchain-disaster-recovery-planning",
         desc: "Recovery plans, signer and key runbooks, failover and drills.",
       },
       {
         label: "Blockchain QA and Testing",
-        href: "/service/blockchain-qa-testing-strategy",
+        href: "/services/blockchain-qa-testing-strategy",
         desc: "Recovery test matrices with defined checks and retained evidence.",
       },
     ],
@@ -987,12 +987,12 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Web3 Mobile App Development",
-        href: "/service/web3-mobile-app-development",
+        href: "/services/web3-mobile-app-development",
         desc: "iOS and Android apps with wallet connection, signing and real-device testing.",
       },
       {
         label: "Blockchain QA and Testing",
-        href: "/service/blockchain-qa-testing-strategy",
+        href: "/services/blockchain-qa-testing-strategy",
         desc: "Test matrices for wallet flows, contracts and releases.",
       },
     ],
@@ -1008,12 +1008,12 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Blockchain for Medical Device Manufacturers",
-        href: "/service/blockchain-medical-device-manufacturer",
+        href: "/services/blockchain-medical-device-manufacturer",
         desc: "UDI, quality record and recall traceability on a shared ledger.",
       },
       {
         label: "Pharmaceutical Blockchain",
-        href: "/service/blockchain-development-pharmaceutical",
+        href: "/services/blockchain-development-pharmaceutical",
         desc: "DSCSA tracing, product verification and GMP records.",
       },
     ],
@@ -1029,12 +1029,12 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Blockchain Grant Management",
-        href: "/service/blockchain-nonprofit-grant-management",
+        href: "/services/blockchain-nonprofit-grant-management",
         desc: "Tranche releases, restricted funds, funder reports and audit trails.",
       },
       {
         label: "Enterprise Blockchain Governance",
-        href: "/service/enterprise-blockchain-governance",
+        href: "/services/enterprise-blockchain-governance",
         desc: "Shared ledgers with clear membership and approval rules.",
       },
     ],

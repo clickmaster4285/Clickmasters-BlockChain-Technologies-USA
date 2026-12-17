@@ -77,7 +77,7 @@
 
 1. Named author/technical reviewer and real publication/modified dates.
 2. Which services in §20 the company actually delivers (preparation, QA, remediation, deployment controls, monitoring setup).
-3. Whether ClickMasters performs, coordinates, or only prepares for independent audits; reconcile the "independently audited before deployment" claim on `/service/blockchain-development-services`.
+3. Whether ClickMasters performs, coordinates, or only prepares for independent audits; reconcile the "independently audited before deployment" claim on `/services/blockchain-development-services`.
 4. Evidence for Trail of Bits and Certora "partnership" pages before any reference (currently excluded).
 5. Decision on citing a vendor's (Sherlock's) market price reference.
 6. Consolidation/redirect decisions for overlapping pages (file 10 §5).

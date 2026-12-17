@@ -27,16 +27,16 @@ How is blockchain used for nonprofit donor engagement? · How do nonprofits acce
 
 | Keyword | Owner |
 |---|---|
-| **blockchain grant management, restricted funds tracking, milestone-based grant payments / grant tranches, grant audit trail, grant disbursement tracking, subrecipient monitoring** | `/service/blockchain-nonprofit-grant-management` (written earlier today; this page links to it with "blockchain grant management" and "restricted funds tracking") |
+| **blockchain grant management, restricted funds tracking, milestone-based grant payments / grant tranches, grant audit trail, grant disbursement tracking, subrecipient monitoring** | `/services/blockchain-nonprofit-grant-management` (written earlier today; this page links to it with "blockchain grant management" and "restricted funds tracking") |
 | blockchain for nonprofits (general head term), donation tracking, donation transparency overview | `/comparison/blockchain-nonprofit-solutions` |
-| crypto campaign contributions, political crypto donations | `/service/blockchain-political-campaign-finance` |
+| crypto campaign contributions, political crypto donations | `/services/blockchain-political-campaign-finance` |
 | accept crypto payments (businesses) | `/howto/how-to-accept-crypto-payments` |
-| crypto payment gateway development | `/service/crypto-payment-gateway-development` |
-| crypto tax reporting, Form 1099-DA | `/service/crypto-tax-reporting-integration` (not linked; broker reporting is a different job) |
-| NFT development company | `/service/nft-development-company` |
+| crypto payment gateway development | `/services/crypto-payment-gateway-development` |
+| crypto tax reporting, Form 1099-DA | `/services/crypto-tax-reporting-integration` (not linked; broker reporting is a different job) |
+| NFT development company | `/services/nft-development-company` |
 | blockchain loyalty program | `/howto/how-to-build-blockchain-loyalty-program` |
 | wallet key management, multisig | `/process/crypto-wallet-key-management` |
-| crypto AML compliance | `/service/crypto-exchange-aml-compliance` (not linked; exchange-specific) |
+| crypto AML compliance | `/services/crypto-exchange-aml-compliance` (not linked; exchange-specific) |
 | enterprise blockchain cost, blockchain development cost, NFT development cost | `/cost/...` pages (linked; figures copied as labelled starting points) |
 | blockchain grants / Web3 grant funding | `/resources/blockchain-grant-funding` |
 

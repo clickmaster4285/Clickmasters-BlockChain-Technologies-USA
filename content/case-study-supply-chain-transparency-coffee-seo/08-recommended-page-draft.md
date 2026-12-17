@@ -109,7 +109,7 @@ Origin data is also becoming a legal requirement in some markets. The EU Defores
 
 - [Blockchain for agriculture](/industries/blockchain-development-agriculture): origin, certification and farm data.
 - [Supply chain blockchain development](/industries/blockchain-development-supply-chain): traceability across industries.
-- [NFT development company](/service/nft-development-company): batch tokens and token contracts.
+- [NFT development company](/services/nft-development-company): batch tokens and token contracts.
 - [Auto parts supply chain case study](/case-studies/case-study-manufacturing-supply-chain-blockchain): 22 suppliers on a permissioned ledger.
 - [Pharma DSCSA traceability case study](/case-studies/case-study-supply-chain-blockchain-pharma): lot tracing for drug recalls.
 - [All case studies](/case-studies)

@@ -1,6 +1,6 @@
 # 01 — Page Audit (legacy)
 
-**Page:** /service/blockchain-development-company-brownsville
+**Page:** /services/blockchain-development-company-brownsville
 **Audited:** 10 December 2026
 
 ## Where the live page comes from
@@ -24,7 +24,7 @@
 | 8 | Section 2 bullets | "Spanish-language screens for packhouse and dock staff" | An unscoped deliverable promise; removed |
 | 9 | FAQ 3 | "Indicatively … $15,000 to $30,000 … between $120,000 and $200,000 over 12 to 18 weeks" | Unlinked, not labelled as starting points; supply chain pilot row does not fit a vessel record. Replaced with linked enterprise cost rows |
 | 10 | `internalLinks` | `/blockchain-development-supply-chain/` (non-canonical, trailing slash, no `/industries/`), `/industries/blockchain-development-agriculture/` (trailing slash) | Non-canonical; not rendered |
-| 11 | `url` | `/blockchain-development-company-brownsville/` | Not the live path (`/service/…`), trailing slash |
+| 11 | `url` | `/blockchain-development-company-brownsville/` | Not the live path (`/services/…`), trailing slash |
 | 12 | Title | "— Border Trade and Agriculture" | Both angles owned elsewhere (Laredo; agriculture industry page) |
 | 13 | md copies | "FSMA 204 compliance"; "major gateway for US-Mexico agricultural trade" | Forbidden "compliance" wording; unsourced claim; not rendered |
 | 14 | Whole page | No dated sources, no rules table, no "not legal advice" | E-E-A-T gap |

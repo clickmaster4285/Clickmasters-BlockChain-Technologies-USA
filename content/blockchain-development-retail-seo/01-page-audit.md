@@ -85,7 +85,7 @@
 
 ## 8. Cannibalization summary
 
-See file 05. Main overlap: `/service/blockchain-development-retail` ("Blockchain for Retail: Loyalty & Payments | Clickmasters") targets the same intent with the same two FAQs and the 340% figure stated as "documented". Secondary overlaps: `/service/crypto-payment-gateway-development`, `/howto/how-to-build-blockchain-loyalty-program`, `/case-studies/case-study-nft-loyalty-program-retail`, `/case-studies/case-study-luxury-goods-authentication-blockchain`, `/industries/blockchain-development-supply-chain`.
+See file 05. Main overlap: `/services/blockchain-development-retail` ("Blockchain for Retail: Loyalty & Payments | Clickmasters") targets the same intent with the same two FAQs and the 340% figure stated as "documented". Secondary overlaps: `/services/crypto-payment-gateway-development`, `/howto/how-to-build-blockchain-loyalty-program`, `/case-studies/case-study-nft-loyalty-program-retail`, `/case-studies/case-study-luxury-goods-authentication-blockchain`, `/industries/blockchain-development-supply-chain`.
 
 ## 9. Where every live topic sits in the new page
 

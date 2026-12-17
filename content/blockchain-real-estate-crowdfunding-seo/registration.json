@@ -2,7 +2,7 @@
   "key": "blockchain-real-estate-crowdfunding",
   "source": "blockchain-real-estate-crowdfunding-seo/11-page-content.md",
   "h1": "Blockchain Real Estate Crowdfunding: Reg CF and Reg A+ Platforms With On-Chain Investor Records",
-  "path": "/service/blockchain-real-estate-crowdfunding",
+  "path": "/services/blockchain-real-estate-crowdfunding",
   "navLabel": "Real Estate Crowdfunding on Blockchain",
   "kicker": "Asset Tokenization",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

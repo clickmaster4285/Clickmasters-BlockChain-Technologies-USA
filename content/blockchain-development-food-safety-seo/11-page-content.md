@@ -4,10 +4,10 @@ Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page (food-company depth page for FSMA 204 in the supply chain, agriculture and retail clusters). /industries/blockchain-development-supply-chain is the hub for product traceability across industries and summarises FSMA 204 in one use-case H3, one regulatory H3 and one FAQ; its keyword research (03 ~31) names this URL as the deeper owner of "FSMA 204 blockchain". /industries/blockchain-development-agriculture owns the farm side of FSMA 204 (harvesting, cooling, initial packing, farm map) and links here "for FSMA 204 records at food brands". /industries/blockchain-development-retail covers the retailer's end (supplier traceability and recalls H3, food traceability H3, one FAQ).
 SEO title: Food Safety Blockchain for FSMA 204 Records | Clickmasters
 Meta description: Food safety blockchain for FSMA 204: Key Data Elements, traceability lot codes and the 24-hour FDA spreadsheet, shared by processors and distributors.
-URL: /service/blockchain-development-food-safety
+URL: /services/blockchain-development-food-safety
 Breadcrumb: Home › Services › Food Safety Blockchain
 Primary keyword: food safety blockchain (secondary: blockchain for food companies, FSMA 204 blockchain, Food Traceability Rule blockchain, traceability lot code, Key Data Elements and Critical Tracking Events, FDA sortable spreadsheet, food recall blockchain, EPCIS FSMA 204)
-Not targeted (owned elsewhere): "blockchain development for supply chain" / "supply chain blockchain" / cross-industry traceability / DSCSA / UFLPA (/industries/blockchain-development-supply-chain), "blockchain development for agriculture" / farm traceability / farm-level KDEs / farm map (/industries/blockchain-development-agriculture), "blockchain development for retail" / product passports / retail QR authentication (/industries/blockchain-development-retail), freight and transport cold chain (/industries/blockchain-development-logistics), "pharmaceutical blockchain" (/service/blockchain-development-pharmaceutical), coffee origin case study (/case-studies/case-study-supply-chain-transparency-coffee), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost).
+Not targeted (owned elsewhere): "blockchain development for supply chain" / "supply chain blockchain" / cross-industry traceability / DSCSA / UFLPA (/industries/blockchain-development-supply-chain), "blockchain development for agriculture" / farm traceability / farm-level KDEs / farm map (/industries/blockchain-development-agriculture), "blockchain development for retail" / product passports / retail QR authentication (/industries/blockchain-development-retail), freight and transport cold chain (/industries/blockchain-development-logistics), "pharmaceutical blockchain" (/services/blockchain-development-pharmaceutical), coffee origin case study (/case-studies/case-study-supply-chain-transparency-coffee), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost).
 Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; partners Trail of Bits, Certora, Cooley LLP (real, /partners). Owner to confirm: FSMA 204 / food traceability work as an offered service, GS1 EPCIS and EDI 856 integration experience, food ERP / WMS integration experience (file 10 §5). Not used: client names, prices beyond the published cost guide, team size, NDA or fixed-price promises, IBM Food Trust (current status not confirmed on IBM's site, file 06). We are engineers, not a food safety consultancy, a traceability platform vendor, a laboratory or a law firm. Not legal or regulatory advice. External facts are dated and sourced (file 06).
 -->
 
@@ -177,7 +177,7 @@ We work in four ways: advice and specification only, a design phase followed by 
 3. **Design.** Event model per Critical Tracking Event, which fingerprints go on the ledger, who writes them, key management (see [crypto wallet key management](/process/crypto-wallet-key-management)), network governance, and the sortable spreadsheet export.
 4. **Build and test.** Chaincode or contracts and services, tested against your partners' real shipping and receiving data, with a mock 24-hour FDA request.
 5. **Independent audit and pilot.** An independent audit of a frozen commit before launch, for example by [Trail of Bits](/partners/partners-trail-of-bits) or [Certora](/partners/partners-certora), then a pilot with one listed food and two or three partners.
-6. **Handover and support.** You own the code, keys and accounts from the start; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **Handover and support.** You own the code, keys and accounts from the start; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 ## Cost and Timeline
 
@@ -207,7 +207,7 @@ What moves the cost: the number of suppliers and customers and how they send dat
 - [Blockchain development for agriculture](/industries/blockchain-development-agriculture) for harvesting, cooling and initial packing records and the farm map.
 - [Blockchain development for retail](/industries/blockchain-development-retail) for the store's side of recalls, product authentication and consumer-facing product information.
 - [Blockchain development for logistics](/industries/blockchain-development-logistics) for shipment tracking and transport temperature records.
-- [Pharmaceutical blockchain](/service/blockchain-development-pharmaceutical) for DSCSA tracing and verification records.
+- [Pharmaceutical blockchain](/services/blockchain-development-pharmaceutical) for DSCSA tracing and verification records.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks in other sectors.
 - [Smart contract audit process](/process/smart-contract-audit-process) for how contracts and chaincode are reviewed before launch.
 

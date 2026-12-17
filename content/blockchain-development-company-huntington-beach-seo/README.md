@@ -1,6 +1,6 @@
 # Blockchain Development Company, Huntington Beach (city service page): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-company-huntington-beach (URL unchanged; no `/faqs/…huntington-beach` redirect exists, none added)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-company-huntington-beach (URL unchanged; no `/faqs/…huntington-beach` redirect exists, none added)
 **Prepared:** 11 December 2026
 **Status:** cannibalization decision (no `/locations`, `/industries` or `/hire` twin; keep as the Huntington Beach, California city page, no redirect), then the full package. Seventeenth city page and the first in California; follows the City page pattern in `content/blockchain-development-company-fort-collins-seo/10-quality-review.md` §8 plus the Huntsville through Brownsville additions (six more in this package's `10-quality-review.md` §8, rules 55–60). Registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, description override; the existing title override already fits) and built (13 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (808/0/0) and `tsc` pass; `check-titles` passes for this page but exits 1 on five older city titles over 561px (file 10 §6). **Render-checked** on a dev server started on port 3110 and stopped afterwards. No commit, push or deploy; git index untouched.
 

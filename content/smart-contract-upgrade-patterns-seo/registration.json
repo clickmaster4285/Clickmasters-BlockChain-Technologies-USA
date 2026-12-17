@@ -2,7 +2,7 @@
   "key": "smart-contract-upgrade-patterns",
   "source": "smart-contract-upgrade-patterns-seo/11-page-content.md",
   "h1": "Smart Contract Upgrade Patterns: UUPS, Transparent, Beacon and Diamond Proxies",
-  "path": "/service/smart-contract-upgrade-patterns",
+  "path": "/services/smart-contract-upgrade-patterns",
   "navLabel": "Smart Contract Upgrade Patterns",
   "kicker": "Smart Contract Development",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

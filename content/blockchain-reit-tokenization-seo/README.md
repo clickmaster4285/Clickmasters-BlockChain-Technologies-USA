@@ -1,6 +1,6 @@
 # REIT Tokenization (service page): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-reit-tokenization (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-reit-tokenization (URL unchanged)
 **Prepared:** 9 December 2026
 **Status:** twin check first (not a twin: every sibling real estate package assigns "REIT tokenization" to this URL; no redirect), then the full package. Registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (13 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (784/0/0), `check-titles` and `tsc` pass. **Render-checked** on the repo's running dev server (port 3000, left running). Not committed or deployed.
 

@@ -9,7 +9,7 @@
 | SEO title | Smart Contract Upgrade Patterns and Proxies \| Clickmasters (58 chars, 539px, passes the 561px check) |
 | Meta description | Smart contract upgrade patterns compared: UUPS, transparent, beacon and diamond proxies, immutable contracts, ERC-7201 storage and timelocked upgrades. (151 chars) |
 | H1 | Smart Contract Upgrade Patterns: UUPS, Transparent, Beacon and Diamond Proxies (78 chars) |
-| URL | /service/smart-contract-upgrade-patterns (unchanged; single owner of the topic) |
+| URL | /services/smart-contract-upgrade-patterns (unchanged; single owner of the topic) |
 | Redirected here | /calculators/smart-contract-upgrade-patterns and /calculators/tools-smart-contract-upgrade-patterns (301, owner decision) |
 | Breadcrumb | Home › Services › Smart Contract Upgrade Patterns |
 | Kicker | Smart Contract Development |
@@ -37,7 +37,7 @@
 
 > - **Who this is for:** protocol engineers, CTOs and technical founders deciding whether and how contracts should be upgradeable, and teams that already run proxies and need to upgrade them safely.
 > - **The short version:** stay immutable unless you need to fix or extend the contract after launch; for most new upgradeable contracts use UUPS; lock every implementation with `_disableInitializers()`; keep state in ERC-7201 namespaces and let a validator check every new layout; put the upgrade right behind a multisig and a timelock long enough for users to leave.
-> - **What this page is not:** a general patterns guide or an audit checklist. Upgradeability is one of the risks in the OWASP Smart Contract Top 10 (SC10:2026); our [smart contract security checklist](/tools/smart-contract-security-checklist) covers the rest, and [smart contract design patterns](/service/smart-contract-design-patterns) covers access control, reentrancy and oracles.
+> - **What this page is not:** a general patterns guide or an audit checklist. Upgradeability is one of the risks in the OWASP Smart Contract Top 10 (SC10:2026); our [smart contract security checklist](/tools/smart-contract-security-checklist) covers the rest, and [smart contract design patterns](/services/smart-contract-design-patterns) covers access control, reentrancy and oracles.
 
 ---
 
@@ -67,7 +67,7 @@ Two consequences shape every rule on this page:
 Decide in this order:
 
 1. **Do you need to change the logic after launch at all?** If the contract is small, its rules are settled and users value that nobody can change it, stay immutable and plan how you would migrate. The trust trade-off is covered in our [upgradeable vs immutable comparison](/comparison/upgradeable-vs-immutable-smart-contracts).
-2. **One contract or many copies?** Many identical instances that should be upgraded together point to a beacon. Copies that should never change are cheaper as ERC-1167 clones (see [design patterns](/service/smart-contract-design-patterns)).
+2. **One contract or many copies?** Many identical instances that should be upgraded together point to a beacon. Copies that should never change are cheaper as ERC-1167 clones (see [design patterns](/services/smart-contract-design-patterns)).
 3. **UUPS or transparent?** UUPS is our default for a single upgradeable contract: cheaper to deploy, and who may upgrade is written in your own `_authorizeUpgrade`. Choose transparent when the team wants upgrade code to live outside every implementation, so a later version cannot break it.
 4. **Only past the size limit: a diamond.** If one contract cannot fit under the 24KB limit even after splitting logic into libraries and separate contracts, ERC-2535 is an option, at a real cost in review and audit effort.
 5. **Then the governance:** who can upgrade, how long the delay is, and how users are told.
@@ -383,9 +383,9 @@ How an engagement runs:
 1. **Discovery:** what the contracts hold, who can change them today, which chains, and what users have been promised.
 2. **Design:** immutable or which proxy; storage namespaces; who proposes, executes and cancels; the delay and exit window; written down before code.
 3. **Build:** contracts on current OpenZeppelin Contracts and Contracts Upgradeable, with the layout validator in CI.
-4. **Testing:** unit, fuzz and invariant tests, upgrade tests on a mainnet fork, and our [security checklist](/tools/smart-contract-security-checklist); see [blockchain QA and testing](/service/blockchain-qa-testing-strategy).
+4. **Testing:** unit, fuzz and invariant tests, upgrade tests on a mainnet fork, and our [security checklist](/tools/smart-contract-security-checklist); see [blockchain QA and testing](/services/blockchain-qa-testing-strategy).
 5. **Audit and launch:** contracts are independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process). Upgrade rights go to your multisig and timelock at deployment.
-6. **After launch:** each upgrade follows the release steps above; monitoring and runbooks are covered in [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** each upgrade follows the release steps above; monitoring and runbooks are covered in [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the contracts and admin keys, and the data throughout.
 
@@ -395,9 +395,9 @@ Our [smart contract development cost guide](/cost/smart-contract-development-cos
 
 ## Related
 
-- [Smart contract design patterns](/service/smart-contract-design-patterns) for access control, reentrancy, oracles and clones.
+- [Smart contract design patterns](/services/smart-contract-design-patterns) for access control, reentrancy, oracles and clones.
 - [Upgradeable vs immutable smart contracts](/comparison/upgradeable-vs-immutable-smart-contracts) for the trust trade-off.
-- [Smart contract development](/service/smart-contract-development) for the full build service.
+- [Smart contract development](/services/smart-contract-development) for the full build service.
 - [Smart contract security checklist](/tools/smart-contract-security-checklist) for pre-audit checks mapped to the OWASP Smart Contract Top 10.
 - [Smart contract audit process](/process/smart-contract-audit-process) for what happens in an audit.
 - [DAO governance design](/process/dao-governance-design) for proposal and voting design.

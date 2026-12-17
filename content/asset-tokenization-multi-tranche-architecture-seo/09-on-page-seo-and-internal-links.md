@@ -7,7 +7,7 @@
 | SEO title | Multi-Tranche Tokenization and Waterfalls \| Clickmasters | 56 chars, 505px (limit 561px / 60). Replaces the earlier override "Multi-Tranche Tokenization Contracts \| Clickmasters" (51, 463px) to add "waterfalls" |
 | Meta description | Multi-tranche tokenization built as contracts: senior and junior tranche tokens, waterfalls, arrears, bottom-up losses, OC/IC triggers and pull payouts. | 152 |
 | H1 | Multi-Tranche Tokenization: Waterfall Smart Contract Architecture | 65 |
-| URL | /service/asset-tokenization-multi-tranche-architecture (unchanged) | — |
+| URL | /services/asset-tokenization-multi-tranche-architecture (unchanged) | — |
 | Breadcrumb | Home › Services › Multi-Tranche Tokenization | — |
 | Kicker / navLabel | Asset Tokenization / Multi-Tranche Tokenization | — |
 | OG image | /images/asset-tokenization-multi-tranche-architecture/og-asset-tokenization-multi-tranche-architecture.webp | 1200×630 |
@@ -28,20 +28,20 @@ No title, H1 or H2 uses "asset tokenization platform" or "real estate tokenizati
 
 ## 4. Map position
 
-Depth page under What We Do › Build › Asset Tokenization (pillar `/service/asset-tokenization-platform`). No nav item and no pillar card, consistent with the real estate depth page.
+Depth page under What We Do › Build › Asset Tokenization (pillar `/services/asset-tokenization-platform`). No nav item and no pillar card, consistent with the real estate depth page.
 
 ## 5. Internal links (14 unique body paths)
 
-/contact; /service/asset-tokenization-platform (key-points box + Related; the pillar links here at its line 133); /service/real-estate-tokenization-platform (body + Related); /service/blockchain-reit-tokenization; /process/asset-tokenization-legal-structure; /comparison/regulation-d-vs-regulation-a-plus-vs-cf; /hire/hire-security-token-developer; /glossary/regulatory-glossary; /cost/asset-tokenization-cost (Cost + FAQ); /service/smart-contract-development; /process/smart-contract-audit-process; /tools/smart-contract-security-checklist; /tools/blockchain-technical-due-diligence; /service/blockchain-post-launch-support. `seo-validate --static` reported no broken or redirected internal links.
+/contact; /services/asset-tokenization-platform (key-points box + Related; the pillar links here at its line 133); /services/real-estate-tokenization-platform (body + Related); /services/blockchain-reit-tokenization; /process/asset-tokenization-legal-structure; /comparison/regulation-d-vs-regulation-a-plus-vs-cf; /hire/hire-security-token-developer; /glossary/regulatory-glossary; /cost/asset-tokenization-cost (Cost + FAQ); /services/smart-contract-development; /process/smart-contract-audit-process; /tools/smart-contract-security-checklist; /tools/blockchain-technical-due-diligence; /services/blockchain-post-launch-support. `seo-validate --static` reported no broken or redirected internal links.
 
-**Deliberately not linked:** `/service/private-credit-tokenization` (legacy, unaudited, unsourced "$1.7T AUM"; file 05 says link only after its own check).
+**Deliberately not linked:** `/services/private-credit-tokenization` (legacy, unaudited, unsourced "$1.7T AUM"; file 05 says link only after its own check).
 
 ## 6. Inbound links
 
 | Source | Anchor | Action |
 |---|---|---|
-| `/service/asset-tokenization-platform` (08 md line 133) | "multi-tranche tokenization architecture" | Keep |
-| `/service/real-estate-tokenization-platform` (11 md line 75) | "multi-tranche tokenization contracts" | Keep |
+| `/services/asset-tokenization-platform` (08 md line 133) | "multi-tranche tokenization architecture" | Keep |
+| `/services/real-estate-tokenization-platform` (11 md line 75) | "multi-tranche tokenization contracts" | Keep |
 
 **Recommended (not edited, other pages' owners):** the pillar's "Private Credit and Debt" tranche bullet could add "with arrears tracking and bottom-up loss allocation" (file 05 note); the pillar's Distributions section could link here for tranche-specific payouts.
 
@@ -49,4 +49,4 @@ Depth page under What We Do › Build › Asset Tokenization (pillar `/service/a
 
 ## 7. Schema (rendered by the content-page template)
 
-FAQPage (10 Q&As), Service, BreadcrumbList, plus site-wide Organization/WebSite. The legacy `Article` schema on a `/service/` URL goes away with the content page.
+FAQPage (10 Q&As), Service, BreadcrumbList, plus site-wide Organization/WebSite. The legacy `Article` schema on a `/services/` URL goes away with the content page.

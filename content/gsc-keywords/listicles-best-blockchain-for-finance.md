@@ -45,7 +45,7 @@ The recommended blockchain solutions for financial applications differ more by u
 | Trade finance documents | Corda or Fabric | Document hashing, e-signature, bank and corporate APIs |
 | Shared KYC or audit records | Fabric | Encrypted off-chain storage, access logs |
 
-Treat this as a starting point, not a verdict. Our recommended blockchain solutions for financial applications always come out of a scored evaluation against your own data, volumes and regulators. Our [enterprise blockchain for banking](/service/enterprise-blockchain-banking) team runs that evaluation, and our [asset tokenization platform](/service/asset-tokenization-platform) work covers the fund and securities side.
+Treat this as a starting point, not a verdict. Our recommended blockchain solutions for financial applications always come out of a scored evaluation against your own data, volumes and regulators. Our [enterprise blockchain for banking](/services/enterprise-blockchain-banking) team runs that evaluation, and our [asset tokenization platform](/services/asset-tokenization-platform) work covers the fund and securities side.
 
 ## Best blockchain infrastructure for finance in the United States
 

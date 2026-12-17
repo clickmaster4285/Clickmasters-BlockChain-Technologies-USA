@@ -6,7 +6,7 @@
 
 - **Search volume, keyword difficulty and CPC are unavailable.** No keyword-metrics tool was available in this session (the Ubersuggest connector is not authorised). Every metric cell below reads **"Unavailable"**, and nothing is estimated.
 - **Evidence used:** live web searches on 2 Dec 2026 (US results), recording the result types and intent; the ClickMasters sitemaps and page titles (to measure overlap); competitor hub labels (file 02).
-- **Action item:** pull Search Console queries for `/solution`, `/industries`, `/service` and the homepage. Check which page Google already ranks for "blockchain solutions" before finalising the title.
+- **Action item:** pull Search Console queries for `/solution`, `/industries`, `/services` and the homepage. Check which page Google already ranks for "blockchain solutions" before finalising the title.
 
 ## 1. SERP observations (2 Dec 2026)
 
@@ -80,9 +80,9 @@ These belong to the industry and service pages. The hub mentions each once, in c
 | Intent | Keywords | Owner |
 |---|---|---|
 | Navigational/commercial (hub) | blockchain solutions; blockchain solutions by use case; blockchain business solutions | **/solution** |
-| Commercial (service) | blockchain development services; smart contract development; DeFi development; NFT development; crypto wallet development; crypto exchange development; asset tokenization platform; Web3 development; GameFi development; crypto payment gateway | /service/* |
-| Commercial (consulting) | blockchain consulting services | /service/blockchain-consulting |
-| Commercial (banking) | blockchain consulting for banks | /service/blockchain-consulting-banks |
+| Commercial (service) | blockchain development services; smart contract development; DeFi development; NFT development; crypto wallet development; crypto exchange development; asset tokenization platform; Web3 development; GameFi development; crypto payment gateway | /services/* |
+| Commercial (consulting) | blockchain consulting services | /services/blockchain-consulting |
+| Commercial (banking) | blockchain consulting for banks | /services/blockchain-consulting-banks |
 | Commercial (enterprise) | enterprise blockchain solutions | /services/enterprise-blockchain-solutions |
 | Industry | blockchain for [industry]; blockchain development for [industry] | /industries/* (after consolidation) |
 | Technology | [platform] development | /technologies/* |
@@ -95,15 +95,15 @@ These belong to the industry and service pages. The hub mentions each once, in c
 |---|---|---|
 | **/solution** | blockchain solutions (by use case) | blockchain development services; blockchain consulting; enterprise blockchain solutions; industry-specific terms |
 | / (homepage) | blockchain development company | blockchain solutions (as title focus) |
-| /service | blockchain development services (directory) / blockchain & Web3 development services | blockchain solutions |
-| /service/blockchain-development-services | blockchain development services | — (**Note:** the directory /service and this page both target "blockchain development services"; owner should differentiate) |
-| /service/blockchain-consulting | blockchain consulting services | blockchain solutions |
-| /service/blockchain-consulting-banks | blockchain consulting for banks | — |
+| /services | blockchain development services (directory) / blockchain & Web3 development services | blockchain solutions |
+| /services/blockchain-development-services | blockchain development services | — (**Note:** the directory /services and this page both target "blockchain development services"; owner should differentiate) |
+| /services/blockchain-consulting | blockchain consulting services | blockchain solutions |
+| /services/blockchain-consulting-banks | blockchain consulting for banks | — |
 | /services/enterprise-blockchain-solutions | enterprise blockchain solutions | blockchain solutions (generic) |
 | /industries | blockchain for industries / industry guides (**recommend retitle**) | "Blockchain Solutions" as title lead |
 | /industries/* | blockchain for [industry] | — |
-| /service/blockchain-development-[industry] duplicates | — | **Consolidate** into /industries/* (or vice versa) |
-| Technical service pages (e.g., /service/defi-mev-protection) | their specific technical term | hub terms |
+| /services/blockchain-development-[industry] duplicates | — | **Consolidate** into /industries/* (or vice versa) |
+| Technical service pages (e.g., /services/defi-mev-protection) | their specific technical term | hub terms |
 
 **Hub anchor rules:**
 - Use each destination's own primary term as its anchor (e.g., "enterprise blockchain solutions" → its page).

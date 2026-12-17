@@ -13,8 +13,8 @@
 
 | # | Destination URL | Anchor text | Placement / context | Rationale |
 |---|---|---|---|---|
-| 1 | https://clickmastersblockchaintechnologies.com/service/blockchain-consulting-banks | blockchain consulting for banks | "Who this is for" routing note | Sends banking intent to the right page; prevents cannibalization |
-| 2 | https://clickmastersblockchaintechnologies.com/comparison/blockchain-vs-traditional-database | when a conventional database is the better choice | Feasibility H3 | Depth on the most common feasibility question. Chosen as the canonical over the `-comprehensive` and `/service/` duplicates |
+| 1 | https://clickmastersblockchaintechnologies.com/services/blockchain-consulting-banks | blockchain consulting for banks | "Who this is for" routing note | Sends banking intent to the right page; prevents cannibalization |
+| 2 | https://clickmastersblockchaintechnologies.com/comparison/blockchain-vs-traditional-database | when a conventional database is the better choice | Feasibility H3 | Depth on the most common feasibility question. Chosen as the canonical over the `-comprehensive` and `/services/` duplicates |
 | 3 | https://clickmastersblockchaintechnologies.com/comparison/public-vs-private-vs-consortium-blockchain | public, private and consortium networks compared | Platform H3 | Covers all three network types (title only) |
 | 4 | https://clickmastersblockchaintechnologies.com/comparison/hyperledger-fabric-vs-ethereum | Hyperledger Fabric vs Ethereum | Platform H3 | A common enterprise comparison. Note: the H1 says "2025" and some figures are dated, so refresh that page |
 | 5 | https://clickmastersblockchaintechnologies.com/process/blockchain-architecture-design | blockchain architecture design decisions | Architecture H3 | Depth on architecture |
@@ -22,7 +22,7 @@
 | 7 | https://clickmastersblockchaintechnologies.com/process/smart-contract-audit-process | smart contract audit process | Security & audit planning H3 | Connects consulting to audit readiness (the page is being rewritten in the companion project) |
 | 8 | https://clickmastersblockchaintechnologies.com/howto/how-to-write-blockchain-business-case | business case | PoC/planning H3 | Next step after feasibility |
 | 9 | https://clickmastersblockchaintechnologies.com/howto/how-to-write-blockchain-technical-specification | technical specification | PoC/planning H3 | Handoff to implementation |
-| 10 | https://clickmastersblockchaintechnologies.com/service/blockchain-development-services | blockchain development services | "Consulting is separate from development" | Routes implementation intent |
+| 10 | https://clickmastersblockchaintechnologies.com/services/blockchain-development-services | blockchain development services | "Consulting is separate from development" | Routes implementation intent |
 | 11 | https://clickmastersblockchaintechnologies.com/services/enterprise-blockchain-solutions | enterprise blockchain solutions | Same | Routes enterprise implementation intent |
 | 12 | https://clickmastersblockchaintechnologies.com/contact | Request a consulting discussion | CTAs (header) | Conversion |
 
@@ -46,10 +46,10 @@
 | /comparison/hyperledger-fabric-vs-ethereum | platform selection consulting | Conclusion | Same |
 | /resources/enterprise-blockchain-vendor-evaluation | have your vendor proposals reviewed | CTA box | Same |
 | /howto/how-to-write-blockchain-business-case | blockchain consulting services | Intro or CTA | Same |
-| /service/blockchain-development-services | assess feasibility before you build | Discovery section | Routes undecided visitors to consulting |
+| /services/blockchain-development-services | assess feasibility before you build | Discovery section | Routes undecided visitors to consulting |
 | /services/enterprise-blockchain-solutions | consortium and platform consulting | Platform section | Same |
-| /service/complete-blockchain-services-overview | blockchain consulting | Consulting tab | Hub link |
-| /service/blockchain-consulting-banks | general blockchain consulting | "Not a bank?" note | Two-way routing |
+| /services/complete-blockchain-services-overview | blockchain consulting | Consulting tab | Hub link |
+| /services/blockchain-consulting-banks | general blockchain consulting | "Not a bank?" note | Two-way routing |
 | /faqs/blockchain-development-consulting-enterprise | see the full consulting service | Short answer | Consolidation (see §5) |
 | /process/blockchain-architecture-design | architecture planning as part of consulting | Intro | Topical cluster |
 
@@ -58,11 +58,11 @@
 | Pages | Issue | Recommendation |
 |---|---|---|
 | /faqs/blockchain-development-consulting-enterprise | Repeats the target page's sample assessment and form; uses different deliverable names | Reduce it to a concise FAQ answer that links to the target, or 301 it to the target. At minimum, remove the duplicated sample and align the deliverable names |
-| /service/complete-blockchain-services-overview | Title "Blockchain Consulting and Development Services Overview" competes for consulting terms; thin; carries the unverified "1,000+ projects since 2022" | Retitle it as a services hub (e.g., "Blockchain Services Overview") and link to the target for consulting |
+| /services/complete-blockchain-services-overview | Title "Blockchain Consulting and Development Services Overview" competes for consulting terms; thin; carries the unverified "1,000+ projects since 2022" | Retitle it as a services hub (e.g., "Blockchain Services Overview") and link to the target for consulting |
 | Three blockchain-vs-database pages | Near-duplicates with conflicting throughput figures | Keep one canonical (recommended: /comparison/blockchain-vs-traditional-database); 301 or canonicalise the others; align figures |
 | Three public/private comparison pages, four Fabric/Ethereum pages, two Ethereum/Solana pages | Duplicates | Consolidate each set |
 | /tools/ vs /calculators/ scope template | Duplicate slug | Canonicalise |
-| /service/blockchain-consulting-banks vs /service/enterprise-blockchain-banking | Possible overlap (the latter returned no extractable body text) | Review |
+| /services/blockchain-consulting-banks vs /services/enterprise-blockchain-banking | Possible overlap (the latter returned no extractable body text) | Review |
 
 ## 6. Anchors to avoid
 

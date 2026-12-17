@@ -39,14 +39,14 @@ See `10-images.md`; eight images with descriptive alt text.
 | 2 | /industries/blockchain-development-energy | blockchain development for energy | Covers; related |
 | 3 | /industries/blockchain-development-hr | blockchain development for HR | Related |
 | 4 | /process/blockchain-oracle-integration | blockchain oracle integration | Standards |
-| 5 | /service/hyperledger-fabric-network-setup | Hyperledger Fabric network setup | Platform |
+| 5 | /services/hyperledger-fabric-network-setup | Hyperledger Fabric network setup | Platform |
 | 6 | /comparison/public-vs-private-blockchain-enterprise | public versus private blockchains for enterprise | Platform |
 | 7 | /news/us-stablecoin-legislation | summary of US stablecoin legislation | Regulation |
 | 8 | /cost/enterprise-blockchain-cost | enterprise blockchain cost guide | Cost |
 | 9 | /cost/smart-contract-development-cost | smart contract development cost guide | Cost |
-| 10 | /service/smart-contract-development | Smart contract development | Related |
+| 10 | /services/smart-contract-development | Smart contract development | Related |
 | 11 | /process/blockchain-architecture-design | Blockchain architecture design | Related |
-| 12 | /service/blockchain-development-real-estate | Real estate blockchain services | Related |
+| 12 | /services/blockchain-development-real-estate | Real estate blockchain services | Related |
 | 13 | /industries | All industries we serve | Related |
 | 14 | /contact | Book a Free Strategy Call; Request a proptech project assessment | Hero, CTA |
 
@@ -56,7 +56,7 @@ See `10-images.md`; eight images with descriptive alt text.
 |---|---|
 | /industries/blockchain-development-real-estate | leases, rent, tenant history and building data (link exists; check anchor) |
 | /industries/blockchain-development-energy | building energy benchmarking and performance standards |
-| /service/blockchain-development-real-estate | property operations and leasing |
+| /services/blockchain-development-real-estate | property operations and leasing |
 | /listicles/best-blockchain-use-cases-real-estate | blockchain development for proptech |
 
 ## 7. Schema

@@ -51,7 +51,7 @@
 | 3. Competitive audit / researcher-network platforms | Cantina (competitions), Cyfrin CodeHawks, Sherlock (Audit Engine, formerly contests), Immunefi (audit competitions), Code4rena (closed) |
 | 4. Formal verification providers | Certora, Runtime Verification (Kontrol/KEVM), Nethermind (FV offering) |
 | 5. Automated security analysis tools | Slither, Echidna, Medusa (Trail of Bits/Crytic); Mythril (Consensys); Certora Prover; Halmos (a16z); Dedaub Security Suite. **These are tools, not audits.** |
-| 6. Blockchain QA and security testing providers | Development agencies offering test strategy, fuzz/fork testing and audit preparation — **ClickMasters sits here** (`/service/blockchain-qa-testing-strategy`), not in category 1. |
+| 6. Blockchain QA and security testing providers | Development agencies offering test strategy, fuzz/fork testing and audit preparation — **ClickMasters sits here** (`/services/blockchain-qa-testing-strategy`), not in category 1. |
 
 ---
 

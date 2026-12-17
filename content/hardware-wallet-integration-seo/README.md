@@ -1,6 +1,6 @@
 # Hardware Wallet Integration (service depth page under Crypto Wallet Development): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/hardware-wallet-integration (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/hardware-wallet-integration (URL unchanged)
 **Prepared:** 8 December 2026
 **Status:** registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (13 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). Render-checked on the local dev server with 5 original images. Not browser-checked, committed or deployed.
 
@@ -32,7 +32,7 @@ Images: `scripts/content-images/pages/hardware-wallet-integration.mjs` → `publ
 
 ## Key decisions
 
-1. **Own the head term, consolidate the duplicate:** this page owns "hardware wallet integration" across wallets, exchanges, custody and dApps. The legacy `/service/hardware-wallet-dapp-integration` should be 301-redirected here (not actioned).
+1. **Own the head term, consolidate the duplicate:** this page owns "hardware wallet integration" across wallets, exchanges, custody and dApps. The legacy `/services/hardware-wallet-dapp-integration` should be 301-redirected here (not actioned).
 2. **Clear signing as the core message:** after the Bybit theft (21 Feb 2025), the page treats readable on-device signing (EIP-712, ERC-7730, PSBT) as the main engineering problem, not getting a signature.
 3. **Freshness as a differentiator:** dated change log through 22 September 2026, including LedgerJS deprecation, DMK 1.0.0 and Trezor Connect 10. No competitor page covers these.
 4. **Vendor-neutral, no prices:** devices "such as…"; the wallet cost guide is linked, not quoted.

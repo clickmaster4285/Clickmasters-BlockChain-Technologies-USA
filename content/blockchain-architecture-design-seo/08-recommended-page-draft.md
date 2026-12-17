@@ -46,7 +46,7 @@ This is the full page draft. Its body is identical to `11-page-content.md`, whic
 
 ## What Our Blockchain Architecture Design Covers
 
-This page is for teams that have decided a blockchain belongs in the product and now need to design it. If you are still deciding whether to use a blockchain at all, or which vendor to hire, start with our [blockchain consulting](/service/blockchain-consulting) service or our guide to [when a blockchain beats a database](/service/blockchain-vs-traditional-database).
+This page is for teams that have decided a blockchain belongs in the product and now need to design it. If you are still deciding whether to use a blockchain at all, or which vendor to hire, start with our [blockchain consulting](/services/blockchain-consulting) service or our guide to [when a blockchain beats a database](/services/blockchain-vs-traditional-database).
 
 An architecture engagement covers:
 
@@ -100,7 +100,7 @@ Upgradeable contracts let you fix bugs, but whoever controls the upgrade control
 
 ### Contracts
 
-We map every contract and every call between them before writing code, keep on-chain state to what must be shared and enforced (balances, ownership, positions, governance outcomes), and write down the invariants, such as "total shares never exceed total assets", that tests and audits will check. See [smart contract development](/service/smart-contract-development).
+We map every contract and every call between them before writing code, keep on-chain state to what must be shared and enforced (balances, ownership, positions, governance outcomes), and write down the invariants, such as "total shares never exceed total assets", that tests and audits will check. See [smart contract development](/services/smart-contract-development).
 
 ### Data and indexing
 
@@ -112,7 +112,7 @@ Login, notifications, KYC checks, analytics and admin tools run off-chain. The r
 
 ### Client and wallets
 
-React front ends typically use wagmi and viem, with wallet connection through injected wallets and the WalletConnect protocol. Every transaction is simulated and decoded before the user signs it, so the user can see what they are approving. See [dApp development](/service/dapp-development) and [crypto wallet development](/service/crypto-wallet-development).
+React front ends typically use wagmi and viem, with wallet connection through injected wallets and the WalletConnect protocol. Every transaction is simulated and decoded before the user signs it, so the user can see what they are approving. See [dApp development](/services/dapp-development) and [crypto wallet development](/services/crypto-wallet-development).
 
 ### Keys and operations
 
@@ -128,7 +128,7 @@ Admin and treasury keys sit in a multisig with hardware signers, and signers che
 | App-specific chain (OP Stack, Arbitrum Orbit, Cosmos SDK, Avalanche L1) | Products that need their own fee rules, throughput or governance | You run or rent sequencers or validators, bridges and liquidity |
 | Permissioned network (Hyperledger Fabric, Besu, Canton) | Regulated firms sharing records with known participants | Fewer outside users; governance among members is the hard part |
 
-Ethereum's last two upgrades changed the design space. Pectra (May 2025) added EIP-7702, which lets ordinary accounts act like smart accounts. Fusaka (3 December 2025) raised data capacity for rollups and added a native check for passkey signatures ([Ethereum Foundation](https://blog.ethereum.org/2025/11/06/fusaka-mainnet-announcement)). For deeper comparisons, see [layer 1 vs layer 2](/comparison/layer1-vs-layer2-blockchain), [optimistic vs ZK rollups](/comparison/optimistic-rollup-vs-zk-rollup), [Ethereum vs Solana](/comparison/ethereum-vs-solana), [public vs private vs consortium](/comparison/public-vs-private-vs-consortium-blockchain) and [Cosmos SDK appchain development](/service/cosmos-sdk-appchain-development).
+Ethereum's last two upgrades changed the design space. Pectra (May 2025) added EIP-7702, which lets ordinary accounts act like smart accounts. Fusaka (3 December 2025) raised data capacity for rollups and added a native check for passkey signatures ([Ethereum Foundation](https://blog.ethereum.org/2025/11/06/fusaka-mainnet-announcement)). For deeper comparisons, see [layer 1 vs layer 2](/comparison/layer1-vs-layer2-blockchain), [optimistic vs ZK rollups](/comparison/optimistic-rollup-vs-zk-rollup), [Ethereum vs Solana](/comparison/ethereum-vs-solana), [public vs private vs consortium](/comparison/public-vs-private-vs-consortium-blockchain) and [Cosmos SDK appchain development](/services/cosmos-sdk-appchain-development).
 
 ## Data Placement and Privacy
 
@@ -150,7 +150,7 @@ For admin keys, a multisig is necessary but not enough. Radiant's and Bybit's si
 
 ## Upgrades and Admin Control
 
-OpenZeppelin now recommends UUPS proxies by default; a transparent proxy fits where a separate admin contract is preferred ([OpenZeppelin](https://docs.openzeppelin.com/contracts/5.x/api/proxy)). Since Contracts 5.0, upgradeable contracts use ERC-7201 namespaced storage, so moving a 4.x deployment to 5.x in place is unsafe ([ERC-7201](https://ercs.ethereum.org/ERCS/erc-7201)). We run storage-layout checks in CI, put upgrade rights in a multisig behind a timelock (often 24–72 hours, sized to how fast users need to exit), and plan when each power is reduced or removed. Immutable contracts are simpler to audit and fit when the logic is small and stable. See [smart contract upgrade patterns](/service/smart-contract-upgrade-patterns).
+OpenZeppelin now recommends UUPS proxies by default; a transparent proxy fits where a separate admin contract is preferred ([OpenZeppelin](https://docs.openzeppelin.com/contracts/5.x/api/proxy)). Since Contracts 5.0, upgradeable contracts use ERC-7201 namespaced storage, so moving a 4.x deployment to 5.x in place is unsafe ([ERC-7201](https://ercs.ethereum.org/ERCS/erc-7201)). We run storage-layout checks in CI, put upgrade rights in a multisig behind a timelock (often 24–72 hours, sized to how fast users need to exit), and plan when each power is reduced or removed. Immutable contracts are simpler to audit and fit when the logic is small and stable. See [smart contract upgrade patterns](/services/smart-contract-upgrade-patterns).
 
 ## Indexing, RPC and Infrastructure
 
@@ -210,11 +210,11 @@ These are our typical ranges for architecture work only, not quotes. [CONFIRM: a
 | Architecture and scoping sprint | One product on one chain; ADRs, threat model, build plan | $8,000–$20,000 | 2–3 weeks |
 | Full architecture design | Several contracts and services, custody or compliance needs, or multiple chains | $25,000–$60,000 | 4–8 weeks |
 
-For comparison, blockchain discovery packages listed on Clutch in 2026 ranged from $6,000 for one week to $24,500 for six weeks, and the packages that include architecture documents cost $15,000–$20,000 ([Clutch](https://clutch.co/profile/ideasoft-1/blockchain-package)). The architecture fee is priced separately from the build. Costs grow with the number of chains, organizations and integrations, custody and compliance requirements, and how much prototyping the risky parts need. Build costs for the product itself are on our [blockchain development services](/service/blockchain-development-services) and [startups](/service/blockchain-development-startups) pages.
+For comparison, blockchain discovery packages listed on Clutch in 2026 ranged from $6,000 for one week to $24,500 for six weeks, and the packages that include architecture documents cost $15,000–$20,000 ([Clutch](https://clutch.co/profile/ideasoft-1/blockchain-package)). The architecture fee is priced separately from the build. Costs grow with the number of chains, organizations and integrations, custody and compliance requirements, and how much prototyping the risky parts need. Build costs for the product itself are on our [blockchain development services](/services/blockchain-development-services) and [startups](/services/blockchain-development-startups) pages.
 
 ## When We Are Not the Right Fit
 
-- You have not yet decided whether a blockchain is needed: start with [blockchain consulting](/service/blockchain-consulting).
+- You have not yet decided whether a blockchain is needed: start with [blockchain consulting](/services/blockchain-consulting).
 - You need a security audit of finished code: use an independent audit firm; our [audit process](/process/smart-contract-audit-process) page explains how to prepare.
 - You want a design that keeps personal data on a public chain or launches without admin-key controls.
 - You only need diagrams for a pitch deck, not a design to build from.
@@ -233,10 +233,10 @@ For comparison, blockchain discovery packages listed on Clutch in 2026 ranged fr
 
 ## Related Services and Guides
 
-- [Blockchain consulting](/service/blockchain-consulting) for feasibility, platform and vendor decisions.
+- [Blockchain consulting](/services/blockchain-consulting) for feasibility, platform and vendor decisions.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks and ERP integration.
-- [DeFi development](/service/defi-development-company) for protocol architecture with economic risk.
-- [Asset tokenization platform](/service/asset-tokenization-platform) for issuance and transfer-restriction design.
+- [DeFi development](/services/defi-development-company) for protocol architecture with economic risk.
+- [Asset tokenization platform](/services/asset-tokenization-platform) for issuance and transfer-restriction design.
 - [Enterprise blockchain governance](/process/enterprise-blockchain-governance) for multi-party networks.
 - [Architecture for financial services](/industries/blockchain-development-finance) as an industry example.
 

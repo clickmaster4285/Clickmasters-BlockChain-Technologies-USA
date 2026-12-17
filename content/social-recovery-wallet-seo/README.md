@@ -1,6 +1,6 @@
 # Social Recovery Wallet (service page): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/social-recovery-wallet (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/social-recovery-wallet (URL unchanged)
 **Prepared:** 10 December 2026
 **Status:** cannibalization decision (distinct; no live page targets "social recovery wallet"; no 301), then the full package. Registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (15 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (787/0/0), `check-titles` and `tsc` pass. **Render-checked** on this repo's running dev server (port 3001, left running). Not committed or deployed.
 

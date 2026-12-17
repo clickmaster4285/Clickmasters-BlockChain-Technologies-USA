@@ -9,7 +9,7 @@
 | Title | Blockchain Development in Fort Lauderdale, FL \| Clickmasters | 60 chars; passes `check-titles` (≤60, ≤561px). Existing 2026 override kept; the "Fort Lauderdale Blockchain Development Company" form is 61 chars (rule 10 fallback) |
 | Description | Remote blockchain development for Fort Lauderdale yacht brokers, yards and lenders: one shared vessel record from listing to closing, no local office. | 150 chars (validator limit 155; target ≤152) |
 | H1 | Blockchain Development Company for Fort Lauderdale: Vessel Records From Listing to Closing, With Liens, Surveys and Refits | Primary keyword at the start |
-| URL | /service/blockchain-development-company-fort-lauderdale | Unchanged |
+| URL | /services/blockchain-development-company-fort-lauderdale | Unchanged |
 | Breadcrumb | Home › Services › Blockchain Development in Fort Lauderdale | One BreadcrumbList |
 | OG | og-blockchain-development-company-fort-lauderdale.webp (1200×630) | Rendered in `og:image` |
 
@@ -37,17 +37,17 @@
 | /contact | Book a Free Strategy Call | Hero, closing |
 | #where-blockchain-fits-in-the-fort-lauderdale-economy | See where blockchain fits the Fort Lauderdale economy | Hero |
 | /industries/blockchain-development-logistics | blockchain development for logistics | Economy table, Related |
-| /service/asset-tokenization-platform | Asset tokenization platform / asset tokenization platform | Related, FAQ 7 |
+| /services/asset-tokenization-platform | Asset tokenization platform / asset tokenization platform | Related, FAQ 7 |
 | /industries/blockchain-development-finance | Blockchain development for finance | Related |
 | /services/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related |
-| /service/blockchain-consulting | Blockchain consulting | Related |
-| /service/hyperledger-fabric-network-setup | Hyperledger Fabric | How We Build It |
+| /services/blockchain-consulting | Blockchain consulting | Related |
+| /services/hyperledger-fabric-network-setup | Hyperledger Fabric | How We Build It |
 | /process/blockchain-architecture-design | blockchain architecture design | How We Build It |
 | /process/smart-contract-audit-process | smart contract audit process | How We Build It |
-| /service/blockchain-post-launch-support | blockchain maintenance and support | How We Build It |
+| /services/blockchain-post-launch-support | blockchain maintenance and support | How We Build It |
 | /tools/blockchain-technical-due-diligence | blockchain technical due diligence | How We Build It |
 | /cost/enterprise-blockchain-cost | enterprise blockchain cost guide | Cost, Related |
-| /service/blockchain-development-company-tallahassee, -chattanooga, -knoxville, -corpus-christi, -laredo, -shreveport, -huntsville, -fort-collins | in Tallahassee / Chattanooga / … | Related |
+| /services/blockchain-development-company-tallahassee, -chattanooga, -knoxville, -corpus-christi, -laredo, -shreveport, -huntsville, -fort-collins | in Tallahassee / Chattanooga / … | Related |
 
 Not linked: `/locations/blockchain-development-miami` (unsupported Florida law claim, 10 §6; owns Miami and South Florida crypto terms).
 

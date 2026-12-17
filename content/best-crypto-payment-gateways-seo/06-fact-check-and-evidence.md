@@ -53,7 +53,7 @@ All facts checked on 11 December 2026. "Official, read" means the official page 
 | A business accepting crypto for its own goods is a user; exchangers and those transmitting for others are money transmitters (MSB registration, AML program) | FinCEN FIN-2019-G001 |
 | OFAC obligations apply equally to virtual currency; risk-based program; screening and analytics | OFAC Sanctions Compliance Guidance for the Virtual Currency Industry (Oct 2021) |
 | Crypto received as payment is income at USD fair market value when received; digital assets are property | IRS FAQ on digital asset transactions; Notice 2014-21 |
-| GENIUS Act signed July 2025; rules still being finalized | Already sourced on /service/crypto-payment-gateway-development (OCC Bulletin 2026-50) |
+| GENIUS Act signed July 2025; rules still being finalized | Already sourced on /services/crypto-payment-gateway-development (OCC Bulletin 2026-50) |
 
 ## Removed or corrected from the old page
 

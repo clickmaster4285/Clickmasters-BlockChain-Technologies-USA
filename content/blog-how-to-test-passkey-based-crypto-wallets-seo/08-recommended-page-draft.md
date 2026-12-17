@@ -229,7 +229,7 @@ Test the lifecycle events:
 - **Fallback paths.** A failed passkey ceremony must not quietly fall back to a weaker method, such as an emailed link, that grants the same transaction authority. Attackers target whichever fallback remains.
 - **Algorithm recorded per credential.** Confirm the wallet stores each credential's algorithm so you can find and rotate P-256 credentials later.
 
-Recovery design is a subject of its own. If your wallet uses guardians, time locks or recovery keys, test them as a separate workstream. Our [social recovery wallet](/service/social-recovery-wallet) page covers that design, and wallets that add hardware keys as a second signer can draw on [hardware wallet integration](/service/hardware-wallet-integration) work.
+Recovery design is a subject of its own. If your wallet uses guardians, time locks or recovery keys, test them as a separate workstream. Our [social recovery wallet](/services/social-recovery-wallet) page covers that design, and wallets that add hardware keys as a second signer can draw on [hardware wallet integration](/services/hardware-wallet-integration) work.
 
 ## Passkey Wallet Security Test Matrix
 
@@ -286,7 +286,7 @@ Recovery design is a subject of its own. If your wallet uses guardians, time loc
 - Automated tests use virtual authenticators, with manual tests on real devices for sync and cross-device flows
 - Independent review of the contracts and the authentication backend scheduled before mainnet
 
-Teams that need help planning the test strategy can start from our [blockchain QA and testing strategy](/service/blockchain-qa-testing-strategy) service.
+Teams that need help planning the test strategy can start from our [blockchain QA and testing strategy](/services/blockchain-qa-testing-strategy) service.
 
 ## FAQ
 
@@ -320,9 +320,9 @@ As of December 2026, OWASP treats P-256 as broken as a matter of its own policy,
 
 ## Build a Passkey Wallet You Can Test
 
-Passkey wallets are easier to use than seed phrases, but only when each layer checks its part of the signature and the user approves the operation that actually runs. If you are planning a passkey wallet, or reviewing one before launch, we design and build [biometric wallet authentication](/service/biometric-wallet-authentication) with these tests in mind: WebAuthn ceremonies, P-256 smart account signers, chain-by-chain verifier choices and signer rotation. For a broader wallet build, see our [crypto wallet development](/service/crypto-wallet-development) services, and for key storage choices see [crypto wallet key management](/process/crypto-wallet-key-management).
+Passkey wallets are easier to use than seed phrases, but only when each layer checks its part of the signature and the user approves the operation that actually runs. If you are planning a passkey wallet, or reviewing one before launch, we design and build [biometric wallet authentication](/services/biometric-wallet-authentication) with these tests in mind: WebAuthn ceremonies, P-256 smart account signers, chain-by-chain verifier choices and signer rotation. For a broader wallet build, see our [crypto wallet development](/services/crypto-wallet-development) services, and for key storage choices see [crypto wallet key management](/process/crypto-wallet-key-management).
 
-Talk to us about [passkey-based crypto wallet integration](/service/biometric-wallet-authentication) and the test plan that goes with it.
+Talk to us about [passkey-based crypto wallet integration](/services/biometric-wallet-authentication) and the test plan that goes with it.
 
 ## Sources
 

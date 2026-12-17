@@ -122,7 +122,7 @@ Tokenization changed the ticket size, the speed and the cost of payouts. Three t
 
 ## Related Pages
 
-- [Asset tokenization platform](/service/asset-tokenization-platform): how we build security token platforms.
+- [Asset tokenization platform](/services/asset-tokenization-platform): how we build security token platforms.
 - [Asset tokenization legal structure](/process/asset-tokenization-legal-structure): SPVs, exemptions and transfer rules.
 - [How to tokenize real estate](/howto/how-to-tokenize-real-estate): the steps from property to token.
 - [Tokenized real estate fund case study](/case-studies/case-study-tokenized-real-estate-fund): a 12-unit multifamily property, 182 investors.
@@ -160,4 +160,4 @@ $148,000 in development. See [example engagements](/example-engagements) for typ
 
 Raising equity for a property? Tell us the asset, the raise size and the investors you want to reach, and we will outline the structure, exemption and build plan.
 
-**[Book a Free Strategy Call](/contact)** · [Explore asset tokenization](/service/asset-tokenization-platform)
+**[Book a Free Strategy Call](/contact)** · [Explore asset tokenization](/services/asset-tokenization-platform)

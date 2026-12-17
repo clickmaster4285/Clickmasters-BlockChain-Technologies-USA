@@ -24,12 +24,12 @@
 | blockchain development for supply chain | `/industries/blockchain-development-supply-chain` |
 | blockchain development for government, public records blockchain | `/industries/blockchain-development-government` |
 | enterprise blockchain solutions | `/services/enterprise-blockchain-solutions` |
-| Hyperledger Fabric network setup | `/service/hyperledger-fabric-network-setup` |
+| Hyperledger Fabric network setup | `/services/hyperledger-fabric-network-setup` |
 | blockchain architecture design | `/process/blockchain-architecture-design` |
-| blockchain security advisory | `/service/blockchain-advisory-security` |
+| blockchain security advisory | `/services/blockchain-advisory-security` |
 | enterprise blockchain cost | `/cost/enterprise-blockchain-cost` |
-| blockchain consulting | `/service/blockchain-consulting` |
-| blockchain development company Fort Collins, research data provenance Colorado | `/service/blockchain-development-company-fort-collins` |
+| blockchain consulting | `/services/blockchain-consulting` |
+| blockchain development company Fort Collins, research data provenance Colorado | `/services/blockchain-development-company-fort-collins` |
 | blockchain development Alabama (statewide) | No owner yet (no Alabama `/locations` page). This page uses "Alabama" only in rule names and "North Alabama"; a future statewide page should own it |
 
 ## Overlap with the Fort Collins page

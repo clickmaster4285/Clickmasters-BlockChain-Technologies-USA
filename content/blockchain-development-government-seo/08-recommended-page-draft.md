@@ -107,7 +107,7 @@ Agencies can anchor a fingerprint of a record, such as a permit, inspection, mee
 
 ### Procurement audit trails
 
-Bids received, opening times, evaluator scores and award decisions can be recorded as signed fingerprints when they happen, kept confidential before award and checkable by auditors and protest reviewers. After award, the agency can publish the records the law allows and let anyone confirm they match what was recorded at the time. Our [government procurement blockchain service](/service/blockchain-government-solutions) covers this in more detail, and our [illustrative procurement case study](/case-studies/case-study-blockchain-government-procurement) shows an example scenario, not a verified result.
+Bids received, opening times, evaluator scores and award decisions can be recorded as signed fingerprints when they happen, kept confidential before award and checkable by auditors and protest reviewers. After award, the agency can publish the records the law allows and let anyone confirm they match what was recorded at the time. Our [government procurement blockchain service](/services/blockchain-government-solutions) covers this in more detail, and our [illustrative procurement case study](/case-studies/case-study-blockchain-government-procurement) shows an example scenario, not a verified result.
 
 ### Benefits eligibility and payment integrity
 
@@ -171,7 +171,7 @@ A record no other office can read does not help an auditor. We use the standards
 | Option | Suits | Watch for |
 |---|---|---|
 | No blockchain: an append-only audit log or signed records database | One agency that controls the system and its auditors trust the controls | Usually the cheapest and quickest. We cost it beside every ledger option |
-| Permissioned ledger run by the agency or a group of agencies (for example Hyperledger Fabric) | Records shared by several agencies, levels of government or contractors | Needs a governance agreement, an authorized hosting environment and someone to run nodes; see our [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) |
+| Permissioned ledger run by the agency or a group of agencies (for example Hyperledger Fabric) | Records shared by several agencies, levels of government or contractors | Needs a governance agreement, an authorized hosting environment and someone to run nodes; see our [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) |
 | Public chain anchoring | Independent public proof that records existed unchanged, such as published datasets or recorded documents | Only fingerprints go public; choose a network and anchoring method that will last as long as the records |
 | Verifiable credentials with trust lists | Mobile IDs, permits and licences checked by many relying parties | Wallet support, revocation and privacy; a ledger is optional |
 
@@ -270,12 +270,12 @@ Running costs are separate: authorized hosting, node operation, key management, 
 - [Blockchain development for real estate](/industries/blockchain-development-real-estate) for deeds, title records and recording.
 - [Blockchain development for education](/industries/blockchain-development-education) for academic credentials.
 - [Blockchain customer identity management](/comparison/blockchain-customer-identity-management) for verifiable credential and identity patterns.
-- [Government procurement blockchain](/service/blockchain-government-solutions) for procurement audit trails.
+- [Government procurement blockchain](/services/blockchain-government-solutions) for procurement audit trails.
 - [Blockchain architecture design](/process/blockchain-architecture-design) for platform and governance choices.
 - [Crypto wallet key management](/process/crypto-wallet-key-management) for signing key custody.
 - [Blockchain in government: 2025 roundup](/listicles/blockchain-news-government-2025) for recent public-sector programs.
 - [Blockchain for government use cases](/comparison/blockchain-government-solutions) for a short list of use cases.
-- [Government blockchain services overview](/service/blockchain-development-government) for a short summary of the same services.
+- [Government blockchain services overview](/services/blockchain-development-government) for a short summary of the same services.
 - [All industries we serve](/industries).
 
 ## Frequently Asked Questions

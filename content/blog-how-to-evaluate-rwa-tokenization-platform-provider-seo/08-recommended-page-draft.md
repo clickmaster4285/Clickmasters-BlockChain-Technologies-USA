@@ -6,7 +6,7 @@ Meta description: How to evaluate an RWA tokenization platform provider: licence
 URL: /blogs/how-to-evaluate-rwa-tokenization-platform-provider
 Breadcrumb: Home › Blog › How to Evaluate an RWA Tokenization Provider
 Primary keyword: RWA tokenization platform provider; secondary: RWA tokenization platform comparison, asset tokenization platform due diligence, tokenization platform vendor selection, tokenization software provider, tokenization platform compliance infrastructure
-Supports: /service/asset-tokenization-platform. Not targeted: what asset tokenization is (/faqs/asset-tokenization-faq), legal structure (/process/asset-tokenization-legal-structure), cost (/cost/asset-tokenization-cost), real estate build (/service/real-estate-tokenization-platform), private credit (/service/private-credit-tokenization), generic developer selection (/blogs/how-to-choose-a-blockchain-development-company).
+Supports: /services/asset-tokenization-platform. Not targeted: what asset tokenization is (/faqs/asset-tokenization-faq), legal structure (/process/asset-tokenization-legal-structure), cost (/cost/asset-tokenization-cost), real estate build (/services/real-estate-tokenization-platform), private credit (/services/private-credit-tokenization), generic developer selection (/blogs/how-to-choose-a-blockchain-development-company).
 Author: Clickmasters Blockchain Team · Published 12 December 2026
 Company claims: none. No named provider is assessed; no licences, clients, partnerships or results are claimed for any provider, including ClickMasters.
 -->
@@ -88,7 +88,7 @@ A licence for one activity, in one jurisdiction, doesn't cover the others.
 
 Ask each provider which asset classes and legal structures it has supported **in production**, as opposed to in demos or on its roadmap. Where you can, check live examples yourself: a deployed token contract is public on most networks, so you can see its standard, its admin roles and how it's actually used.
 
-For asset-specific architecture, see our pages on [real estate tokenization platforms](/service/real-estate-tokenization-platform) and [private credit tokenization](/service/private-credit-tokenization).
+For asset-specific architecture, see our pages on [real estate tokenization platforms](/services/real-estate-tokenization-platform) and [private credit tokenization](/services/private-credit-tokenization).
 
 ---
 
@@ -176,7 +176,7 @@ Two different custody questions matter.
 - how each wallet address is linked to a verified identity;
 - how a lost wallet is recovered.
 
-Holding investor assets is a regulated activity in most jurisdictions. A software provider integrating a custodian isn't a custodian. For wallet architecture, see our [crypto wallet development](/service/crypto-wallet-development) page.
+Holding investor assets is a regulated activity in most jurisdictions. A software provider integrating a custodian isn't a custodian. For wallet architecture, see our [crypto wallet development](/services/crypto-wallet-development) page.
 
 ---
 
@@ -271,7 +271,7 @@ Providers price in very different ways, so ask for the full fee schedule and mod
 
 On implementation, ask for a dated plan that shows what depends on you and your partners: legal documents, provider contracts and data access usually set the timeline more than software does. For indicative development ranges, see our [asset tokenization cost guide](/cost/asset-tokenization-cost).
 
-**When a custom build makes sense:** if you plan to issue repeatedly, your workflows don't fit a template, you need deep integration with existing systems, or tokenization is your product. **When it doesn't:** a single, standard offering in a jurisdiction where a licensed full-stack provider already covers what you need. Our [asset tokenization platform development](/service/asset-tokenization-platform) page sets out custom, white-label and hybrid options side by side.
+**When a custom build makes sense:** if you plan to issue repeatedly, your workflows don't fit a template, you need deep integration with existing systems, or tokenization is your product. **When it doesn't:** a single, standard offering in a jurisdiction where a licensed full-stack provider already covers what you need. Our [asset tokenization platform development](/services/asset-tokenization-platform) page sets out custom, white-label and hybrid options side by side.
 
 ---
 
@@ -338,9 +338,9 @@ No. Tokenized securities stay subject to resale restrictions, and organised trad
 
 ## Related Guides and Services
 
-- [Asset tokenization platform development](/service/asset-tokenization-platform): the full platform stack, and custom, white-label or hybrid options
-- [Real estate tokenization platform](/service/real-estate-tokenization-platform): property-specific architecture
-- [Private credit tokenization](/service/private-credit-tokenization): debt tokens, coupons and waterfalls
+- [Asset tokenization platform development](/services/asset-tokenization-platform): the full platform stack, and custom, white-label or hybrid options
+- [Real estate tokenization platform](/services/real-estate-tokenization-platform): property-specific architecture
+- [Private credit tokenization](/services/private-credit-tokenization): debt tokens, coupons and waterfalls
 - [Asset tokenization legal structure](/process/asset-tokenization-legal-structure): SPVs and US exemptions
 - [Reg D vs Reg A+ vs Reg CF](/comparison/regulation-d-vs-regulation-a-plus-vs-cf): choosing a US exemption
 - [Asset tokenization cost guide](/cost/asset-tokenization-cost): indicative budget ranges
@@ -356,8 +356,8 @@ No. Tokenized securities stay subject to resale restrictions, and organised trad
 
 ## Talk to Us About Your Platform
 
-Tell us the asset, the structure your counsel is considering, your investors and the providers you already use. We'll tell you which parts suit an existing platform, which need custom work, and what we'd build. Our [asset tokenization platform development](/service/asset-tokenization-platform) team covers architecture, contracts, integrations and audits.
+Tell us the asset, the structure your counsel is considering, your investors and the providers you already use. We'll tell you which parts suit an existing platform, which need custom work, and what we'd build. Our [asset tokenization platform development](/services/asset-tokenization-platform) team covers architecture, contracts, integrations and audits.
 
-**[Book a Tokenization Architecture Call](/contact)** · [See our asset tokenization services](/service/asset-tokenization-platform)
+**[Book a Tokenization Architecture Call](/contact)** · [See our asset tokenization services](/services/asset-tokenization-platform)
 
 *This guide is general information, not legal, tax or investment advice. It is current to 12 December 2026.*

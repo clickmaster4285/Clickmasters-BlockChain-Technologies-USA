@@ -7,7 +7,7 @@
 | SEO title | Blockchain Development for Startups \| Clickmasters | 50 chars; added to `config/title-overrides-2026.ts` (same as the previously rendered title) |
 | Meta description | Blockchain development for startups: test if you need a chain, scope an MVP, budget for audits, add a token only after traction, and launch safely. | 147 chars; new override in `config/description-overrides.ts` and in the content-page meta; replaces a description that repeated the title |
 | H1 | Blockchain Development for Startups: From MVP to Mainnet | 56 chars |
-| URL | /service/blockchain-development-startups | Unchanged |
+| URL | /services/blockchain-development-startups | Unchanged |
 | OG image | /images/blockchain-development-startups/og-blockchain-development-startups.webp | 1200×630 WebP |
 | Breadcrumb | Home › Services › Startups | Content-page breadcrumb; the template's duplicate still says "Blockchain Development Startups" |
 | Navigation | Mega menu "Startups & Entrepreneurs" → this URL | Unchanged |
@@ -40,24 +40,24 @@ See `10-images.md`: ten on-page images plus the OG image, with descriptive alt t
 | # | Destination | Anchor | Section |
 |---|---|---|---|
 | 1 | /cost/blockchain-development-cost | blockchain development cost guide | Covers |
-| 2 | /service/blockchain-development-services | blockchain development services | Covers |
+| 2 | /services/blockchain-development-services | blockchain development services | Covers |
 | 3 | /hire/hire-blockchain-developer-startup | hiring a blockchain developer for a startup | Covers (once; see file 05) |
-| 4 | /service/blockchain-vs-traditional-database | when to use blockchain over a database | Decision |
-| 5 | /service/defi-development-company | DeFi development | What we build |
+| 4 | /services/blockchain-vs-traditional-database | when to use blockchain over a database | Decision |
+| 5 | /services/defi-development-company | DeFi development | What we build |
 | 6 | /cost/smart-contract-development-cost | smart contract development cost guide | What we build; costs |
 | 7 | /howto/how-to-launch-a-token | how to launch a token | What we build |
-| 8 | /service/crypto-wallet-development | crypto wallet development | What we build |
-| 9 | /service/asset-tokenization-platform | asset tokenization | What we build |
-| 10 | /service/dapp-development | dApp development | What we build (**not in the sitemap**; see §8) |
-| 11 | /service/cosmos-sdk-appchain-development | Cosmos SDK app-chains | Chain choice |
+| 8 | /services/crypto-wallet-development | crypto wallet development | What we build |
+| 9 | /services/asset-tokenization-platform | asset tokenization | What we build |
+| 10 | /services/dapp-development | dApp development | What we build (**not in the sitemap**; see §8) |
+| 11 | /services/cosmos-sdk-appchain-development | Cosmos SDK app-chains | Chain choice |
 | 12 | /process/smart-contract-audit-process | smart contract audit process | Security |
 | 13 | /listicles/top-smart-contract-auditors | smart contract auditors | Security |
 | 14 | /cost/web3-development-cost | Web3 development cost guide | Costs |
 | 15 | /cost/defi-development-cost | DeFi development cost guide | Costs |
 | 16 | /hire | hiring blockchain developers | Not the right fit |
-| 17 | /service/blockchain-consulting | Blockchain consulting | Related |
-| 18 | /service/smart-contract-development | Smart contract development | Related |
-| 19 | /service/web3-development-company | Web3 development company | Related |
+| 17 | /services/blockchain-consulting | Blockchain consulting | Related |
+| 18 | /services/smart-contract-development | Smart contract development | Related |
+| 19 | /services/web3-development-company | Web3 development company | Related |
 | 20 | /howto/how-to-choose-blockchain-development-company | Choosing a blockchain development company | Related |
 | 21 | /tools/token-launch-checklist | Token launch checklist | Related |
 | 22 | /case-studies/case-study-defi-protocol-launch-arbitrum | Illustrative DeFi launch on Arbitrum case study | Related (labelled) |
@@ -72,7 +72,7 @@ Not linked: `/resources/blockchain-grant-funding` (dated grant figures, file 05)
 |---|---|
 | /hire/hire-blockchain-developer-startup | blockchain development for startups (build partner by stage) |
 | /cost/blockchain-development-cost (startup FAQ) | startup MVP and launch budgets |
-| /service/blockchain-development-services ("Startup founders") | blockchain development for startups |
+| /services/blockchain-development-services ("Startup founders") | blockchain development for startups |
 | /howto/how-to-launch-a-token | build the product before the token |
 | /process/smart-contract-audit-process | audit budgets for startups |
 | /industries/blockchain-for-small-business | if you are a venture-backed startup |
@@ -87,7 +87,7 @@ Emitted (local check, port 3000, 4 Dec 2026): Service, BreadcrumbList ×2, FAQPa
 - [x] Definition first; "since 2022" and "1,000+ projects" once each ([CONFIRM])
 - [x] Decision table, stage plan, 8-step list, architecture, chain table, security table, rules, grants, method, costs, fit list, comparison, 12 FAQs, CTA with NDA line, "not legal, tax or investment advice" footer
 - [x] 23 internal destinations + /contact, all 200
-- [ ] `/service/dapp-development` is missing from `sitemap.xml` (a sitemap issue, not this page's)
+- [ ] `/services/dapp-development` is missing from `sitemap.xml` (a sitemap issue, not this page's)
 - [x] No forbidden words
 - [ ] Anonymized startup case study with KPIs — not added (no verified startup project); illustrative case study linked and labelled
 - [ ] Inbound links (§6) — pending

@@ -52,15 +52,15 @@ Guardrail: the consulting child's package lists **"blockchain advisory services"
 |---|---|---|
 | smart contract audit process / audit steps / audit methodology | Child's primary and secondaries | /process/smart-contract-audit-process |
 | smart contract audit services / smart contract audit company / blockchain audit company | Audit-firm intent; Clickmasters does not audit its own code for launch; legacy md-services entry also uses the phrase | None to target on this page |
-| blockchain consulting services / blockchain consulting company / blockchain advisory services | Consulting child's primary and secondaries | /service/blockchain-consulting |
+| blockchain consulting services / blockchain consulting company / blockchain advisory services | Consulting child's primary and secondaries | /services/blockchain-consulting |
 | blockchain solutions (by use case) | Solutions hub primary | /solution |
 | blockchain platforms / platform comparison | Technologies hub primary | /technologies |
 | hire blockchain developers / dedicated blockchain team | Hire page primary | /hire |
 | blockchain architecture design | Child primary | /process/blockchain-architecture-design |
-| blockchain testing services | Child primary | /service/blockchain-qa-testing-strategy |
+| blockchain testing services | Child primary | /services/blockchain-qa-testing-strategy |
 | how to set up blockchain monitoring | How-to primary | /howto/how-to-set-up-blockchain-monitoring |
 | crypto wallet key management (process) | Process page | /process/crypto-wallet-key-management |
-| blockchain engineering services; web3/digital asset development | Sibling pillars | /service/blockchain-engineering; /service/web3-digital-assets |
+| blockchain engineering services; web3/digital asset development | Sibling pillars | /services/blockchain-engineering; /services/web3-digital-assets |
 | crypto forensics, blockchain penetration testing (as primary) | Services not offered or not evidenced | — |
 
 ## 5. Placement summary

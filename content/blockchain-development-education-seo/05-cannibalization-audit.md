@@ -6,13 +6,13 @@
 
 | Page | Live title | Intent | Overlap with this page |
 |---|---|---|---|
-| `/service/blockchain-development-education` | Blockchain for Education \| Clickmasters | Service summary for education | **High: duplicate.** Same three uses (diplomas, continuing education credits, academic IP), same two FAQs word for word, including "the hash cannot be reverse-engineered", plus unsourced figures ("transcript verification 3 seconds vs 3–7 days", "MIT Blockcerts-style") |
+| `/services/blockchain-development-education` | Blockchain for Education \| Clickmasters | Service summary for education | **High: duplicate.** Same three uses (diplomas, continuing education credits, academic IP), same two FAQs word for word, including "the hash cannot be reverse-engineered", plus unsourced figures ("transcript verification 3 seconds vs 3–7 days", "MIT Blockcerts-style") |
 | `/industries/blockchain-development-hr` | Blockchain Development for HR and Workforce \| Clickmasters | Employer-side credential checks, contractor payments | **Medium:** employer verification of degrees. Not yet upgraded (in the remaining industry list) |
-| `/service/blockchain-development-hr` | Blockchain for HR: Credentials & Payroll \| Clickmasters | HR service summary | Medium: repeats "31% of applicants misrepresent credentials", the claim removed here (file 06) |
+| `/services/blockchain-development-hr` | Blockchain for HR: Credentials & Payroll \| Clickmasters | HR service summary | Medium: repeats "31% of applicants misrepresent credentials", the claim removed here (file 06) |
 | `/comparison/blockchain-customer-identity-management` | Blockchain Customer Identity Management \| Clickmasters | Self-sovereign identity, W3C VC architecture | Medium: VC and DID mechanics. Owner of generic SSI intent |
 | `/industries/blockchain-development-government` | Blockchain Development for Government \| Clickmasters | Public-sector records, credentials, benefits | Low–medium: government-issued credentials (licences, IDs), not academic ones |
 | `/industries/blockchain-development-healthcare` | (industry page, upgraded) | Patient consent, clinical trials, provider credentialing | Low: provider credentialing and CME touch here; CME is covered on this page only as a credit record |
-| `/service/nft-development-company` | (content page) | NFTs, including soulbound tokens | Low: soulbound tokens are discussed here as a design option to avoid for diplomas |
+| `/services/nft-development-company` | (content page) | NFTs, including soulbound tokens | Low: soulbound tokens are discussed here as a design option to avoid for diplomas |
 | `/process/crypto-wallet-key-management` | Crypto Wallet Key Management \| Clickmasters | Key custody | Low: issuer key management is linked, not repeated |
 
 No case study on the site covers education. None is created or implied.
@@ -30,7 +30,7 @@ No case study on the site covers education. None is created or implied.
 | CME for clinicians, provider credentialing | Healthcare page | CME appears only as one continuing-education credit type |
 | research data integrity / timestamping | **This page** (academic research) | Own, with the patent-priority correction |
 
-## 3. The duplicate `/service/blockchain-development-education`
+## 3. The duplicate `/services/blockchain-development-education`
 
 - Same intent and use cases; its two FAQs are copied from the old industry entry, including "the hash cannot be reverse-engineered to reveal personal data", which is not true for unsalted hashes of predictable data (file 06).
 - Its overview carries unsourced figures ("employer verification in seconds", "3 seconds vs 3–7 days") and "MIT Blockcerts-style" positioning.
@@ -46,6 +46,6 @@ The HR page will be upgraded later in this series. To keep the split clean:
 
 ## 5. Other actions suggested
 
-- Remove "31% of applicants misrepresent credentials" from `/service/blockchain-development-hr` (no source matches it; file 06).
+- Remove "31% of applicants misrepresent credentials" from `/services/blockchain-development-hr` (no source matches it; file 06).
 - Add inbound links from the HR, government, identity comparison and service pages (file 09 §6).
 - No new pages recommended.

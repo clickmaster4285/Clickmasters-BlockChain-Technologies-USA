@@ -9,7 +9,7 @@
 | Source | Legacy entry `id: 22, slug: "blockchain-development-legal"` in `data/services.ts` (~line 2379–2483). Only one entry for this slug. Not a registered content page |
 | Title | "Blockchain for Legal \| Clickmasters" pattern (no entry in `config/title-overrides-2026.ts`) |
 | Meta description | Excerpt-derived: "We build legal blockchain solutions: smart contract escrow, document notarization, evidence management, and IP rights registration." |
-| Canonical / robots | Self-canonical `/service/blockchain-development-legal`; indexable; listed in `sitemap-services.xml` |
+| Canonical / robots | Self-canonical `/services/blockchain-development-legal`; indexable; listed in `sitemap-services.xml` |
 | H1 | "Blockchain for Legal — Smart Contracts, Escrow, and Evidence Management" |
 | Body | Featured answer, four H3 groups (Smart Contract Escrow, Document Notarization, Evidence Chain of Custody, IP Rights Registration) with bullets, plus the template's generic deliverables / integrations / timeline / quick-estimate blocks. Roughly 300 words of page-specific text |
 | Credibility tags | "Smart contract escrow", "Document notarization", "Evidence management", "IP rights" |

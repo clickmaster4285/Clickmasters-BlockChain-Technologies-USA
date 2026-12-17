@@ -15,7 +15,7 @@
 | Sources | None linked |
 | Schema | Legacy `schema: ["Article", "FAQPage", "BreadcrumbList"]` declared; the template emits Service and BreadcrumbList |
 | `internalLinks` (unrendered) | `/crypto-wallet-development/` (old format), `/account-abstraction-erc4337-deep-dive/` and `/erc-4337-smart-account-development/` (**no such pages**; only planning mentions in `data/md-services.js`) |
-| Inbound links | Hand-written: `/service/crypto-wallet-development` ×2 ("biometric wallet authentication" in the Smart accounts list; "biometric and passkey authentication" in Why ClickMasters); `/service/web3-mobile-app-development` ×2 (H3 "Biometric Authentication That Actually Protects Assets" and Related list). Generated: `/service` listings and related cards (legacy title) |
+| Inbound links | Hand-written: `/services/crypto-wallet-development` ×2 ("biometric wallet authentication" in the Smart accounts list; "biometric and passkey authentication" in Why ClickMasters); `/services/web3-mobile-app-development` ×2 (H3 "Biometric Authentication That Actually Protects Assets" and Related list). Generated: `/services` listings and related cards (legacy title) |
 | Nav | No nav item |
 
 ## Errors in the legacy copy

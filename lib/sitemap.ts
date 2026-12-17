@@ -41,7 +41,7 @@ import * as newsPage from "@/app/news/[slug]/page";
 import * as partnerPage from "@/app/partners/[slug]/page";
 import * as processPage from "@/app/process/[slug]/page";
 import * as resourcePage from "@/app/resources/[slug]/page";
-import * as servicePage from "@/app/service/[...slug]/page";
+import * as servicePage from "@/app/services/[...slug]/page";
 import * as technologyPage from "@/app/technologies/[slug]/page";
 import * as templatePage from "@/app/templates/[slug]/page";
 import * as toolPage from "@/app/tools/[slug]/page";
@@ -79,7 +79,7 @@ type RouteDef = {
 const ROUTES: RouteDef[] = [
   {
     name: "services",
-    pattern: "/service/[...slug]",
+    pattern: "/services/[...slug]",
     page: servicePage,
     lookup: getServiceBySlug,
   },
@@ -228,7 +228,7 @@ const listable = (pathname: string) =>
 const toLoc = (pathname: string) =>
   pathname === "/" ? SITE_URL : `${SITE_URL}${pathname}`;
 
-/** "/service/[...slug]" + { slug: ["a","b"] } → "/service/a/b" */
+/** "/services/[...slug]" + { slug: ["a","b"] } → "/services/a/b" */
 function fillPattern(pattern: string, params: Params): string {
   return pattern.replace(/\[(?:\.\.\.)?([^\]]+)\]/g, (_, key: string) => {
     const v = params[key];
@@ -296,10 +296,8 @@ function scan(): FoundRoutes {
 /** Child sitemap names in index order: "main" first, then one per route. */
 export const SITEMAP_NAMES = ["main", ...ROUTES.map((r) => r.name)];
 
-/** Section a static page belongs to, e.g. "/service" → "services"; else "main". */
+/** Section a static page belongs to, e.g. "/services" → "services"; else "main". */
 function sectionOf(staticPath: string): string {
-  // Service pages moved to /services/<slug> (lib/moved-service-urls.ts).
-  if (staticPath.startsWith("/services/")) return "services";
   const base = ROUTES.find(
     (r) => r.pattern.slice(0, r.pattern.indexOf("/[")) === staticPath,
   );
@@ -328,7 +326,7 @@ export async function getSitemapUrls(
   }
   // Pages 2..N of paginated listings (/news/page/2, …) are indexable and
   // self-canonical, so they belong in their section after the index page.
-  // /service is not paginated (all services on one page).
+  // /services is not paginated (all services on one page).
   for (const { section, path: p } of getListingPagePaths()) {
     if (sectionOf(`/${section}`) !== name || !listable(p)) continue;
     urls.push({

@@ -7,14 +7,14 @@
 | Item | State |
 |---|---|
 | Source | Legacy entry `slug: "defi-stablecoin-mechanisms"` in `data/services.ts` (line 3528 on 9 Dec 2026), rendered by the generic service template. Not a registered content page |
-| Duplicate entries | One (`grep -c` → 1). The twin `defi-stablecoin-mechanics` is no longer in `data/services.ts`; `config/content-redirects.json` line 78 already 301s `/service/defi-stablecoin-mechanics` here |
+| Duplicate entries | One (`grep -c` → 1). The twin `defi-stablecoin-mechanics` is no longer in `data/services.ts`; `config/content-redirects.json` line 78 already 301s `/services/defi-stablecoin-mechanics` here |
 | Other copies of the text | `md/services/05_nonprofit_organic_p2p_reit_game_royalty_stablecoin.md` (from line 269), `md/services/03_stablecoin_mechanisms.md`, `data/md-services.js`. Not rendered at this URL |
 | Title | "DeFi Stablecoin Mechanisms — Algorithmic, Overcollateralized, and RWA-Backed" (76 chars, no override) |
 | Meta description | None; excerpt-derived |
 | Body | Three text sections (~600 words): Type 1 overcollateralized, Type 2 algorithmic, Type 3 RWA-backed. No sources, no images, no code |
 | FAQs | One |
 | `internalLinks` (not rendered, old format) | `/stablecoin-development/` (**dead: no such page**), `/defi-development-company/`, `/blockchain-tokenomics-design/` (old URL format) |
-| Inbound | `/service/defi-development-company` (twice), `/service/web3-digital-assets`, `/solution` |
+| Inbound | `/services/defi-development-company` (twice), `/services/web3-digital-assets`, `/solution` |
 
 ## Errors in the legacy copy
 

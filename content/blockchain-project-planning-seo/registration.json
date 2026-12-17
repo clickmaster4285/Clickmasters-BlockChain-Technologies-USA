@@ -2,7 +2,7 @@
   "key": "blockchain-project-planning",
   "source": "blockchain-project-planning-seo/11-page-content.md",
   "h1": "Blockchain Project Planning: From Idea to a Build-Ready Plan",
-  "path": "/service/blockchain-project-planning",
+  "path": "/services/blockchain-project-planning",
   "navLabel": "Blockchain Project Planning",
   "kicker": "How We Work",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

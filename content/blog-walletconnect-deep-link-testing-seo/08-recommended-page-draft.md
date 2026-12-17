@@ -4,7 +4,7 @@ A user taps "Swap" in your app. The wallet opens, they approve, and they land ba
 
 This guide shows how to test that handoff end to end. It covers how WalletConnect deep linking actually works on mobile, iOS Universal Links and scene lifecycles, Android App Links and intents, React Native's cold-start and warm-start handling, and how to keep transaction state correct after the user comes back. It includes a 17-case failure matrix, a QA test plan and a troubleshooting checklist.
 
-It is written for mobile engineers, Web3 developers, QA teams and technical product owners. Platform behaviour is taken from the official WalletConnect and Reown, React Native, Apple, Android and OWASP documentation, checked on 16 December 2026. On that date the latest published packages were `@reown/appkit-react-native` 2.0.6, `@walletconnect/sign-client` 2.26.2, `@reown/walletkit` 1.7.0 and React Native 0.89.1. SDK behaviour changes between releases, so check the documentation for the versions you ship. The broader architecture of iOS and Android Web3 apps (wallet models, signing screens, frameworks and store review) is covered on our [Web3 mobile app development](/service/web3-mobile-app-development) page. This article goes deeper into one part of it: making the wallet round trip reliable and testing it properly.
+It is written for mobile engineers, Web3 developers, QA teams and technical product owners. Platform behaviour is taken from the official WalletConnect and Reown, React Native, Apple, Android and OWASP documentation, checked on 16 December 2026. On that date the latest published packages were `@reown/appkit-react-native` 2.0.6, `@walletconnect/sign-client` 2.26.2, `@reown/walletkit` 1.7.0 and React Native 0.89.1. SDK behaviour changes between releases, so check the documentation for the versions you ship. The broader architecture of iOS and Android Web3 apps (wallet models, signing screens, frameworks and store review) is covered on our [Web3 mobile app development](/services/web3-mobile-app-development) page. This article goes deeper into one part of it: making the wallet round trip reliable and testing it properly.
 
 ## How the Mobile Wallet Handoff Works
 
@@ -391,7 +391,7 @@ Universal Links and App Links reduce one risk: another app cannot claim your ver
 - **Test wallets and testnets.** Use test accounts on public testnets so approvals and rejections cost nothing and expose no real funds. Use the same wallet apps your users use, plus any test wallet your SDK provider publishes.
 - **Record versions.** Every run should record OS, device, dApp build, SDK and wallet versions, so a regression can be traced.
 
-Our [blockchain QA and testing](/service/blockchain-qa-testing-strategy) work builds this kind of matrix into release pipelines, alongside on-chain and contract testing.
+Our [blockchain QA and testing](/services/blockchain-qa-testing-strategy) work builds this kind of matrix into release pipelines, alongside on-chain and contract testing.
 
 ## Troubleshooting Checklist: The Wallet Opens but the DApp Doesn't Resume
 
@@ -440,11 +440,11 @@ No. Returning only means the app is in the foreground. Success needs a valid res
 
 ## Where ClickMasters Fits
 
-Our [iOS and Android Web3 app development](/service/web3-mobile-app-development) team builds the wallet layer as part of the whole app. External wallet connection with Reown AppKit and Link Mode where supported, embedded wallets, signing screens users can read, and transaction status that only says "confirmed" when it is. Wallet flows are exercised on real devices with real wallet apps, and testing includes the operating system terminating the app mid-signature, dropped and replaced transactions, network switches and wallet app updates, alongside mobile security testing against OWASP MASVS.
+Our [iOS and Android Web3 app development](/services/web3-mobile-app-development) team builds the wallet layer as part of the whole app. External wallet connection with Reown AppKit and Link Mode where supported, embedded wallets, signing screens users can read, and transaction status that only says "confirmed" when it is. Wallet flows are exercised on real devices with real wallet apps, and testing includes the operating system terminating the app mid-signature, dropped and replaced transactions, network switches and wallet app updates, alongside mobile security testing against OWASP MASVS.
 
 ## Plan Your Wallet Integration with Engineers Who Test the Return Trip
 
-Bring an existing app with an unreliable wallet flow, or a new product that needs one. In a free 30-minute strategy call we'll look at your wallet model, platforms and failure cases, and you'll get a clear recommendation and, after discovery, a written scope and estimate. **[Talk to our Web3 mobile app development team](/service/web3-mobile-app-development)**
+Bring an existing app with an unreliable wallet flow, or a new product that needs one. In a free 30-minute strategy call we'll look at your wallet model, platforms and failure cases, and you'll get a clear recommendation and, after discovery, a written scope and estimate. **[Talk to our Web3 mobile app development team](/services/web3-mobile-app-development)**
 
 ## Sources
 

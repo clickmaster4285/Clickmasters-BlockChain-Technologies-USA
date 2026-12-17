@@ -48,30 +48,30 @@ Placeholders in `«»` must be filled or removed.
     },
     {
       "@type": "WebPage",
-      "@id": "https://clickmastersblockchaintechnologies.com/service/smart-contract-development#webpage",
-      "url": "https://clickmastersblockchaintechnologies.com/service/smart-contract-development",
+      "@id": "https://clickmastersblockchaintechnologies.com/services/smart-contract-development#webpage",
+      "url": "https://clickmastersblockchaintechnologies.com/services/smart-contract-development",
       "name": "Smart Contract Development Services | ClickMasters",
       "description": "Smart contract development services for Ethereum, EVM chains and Solana: Solidity and Rust engineering, fuzz and invariant testing, audit-ready delivery.",
       "isPartOf": { "@id": "https://clickmastersblockchaintechnologies.com/#website" },
-      "breadcrumb": { "@id": "https://clickmastersblockchaintechnologies.com/service/smart-contract-development#breadcrumb" },
-      "mainEntity": { "@id": "https://clickmastersblockchaintechnologies.com/service/smart-contract-development#service" }
+      "breadcrumb": { "@id": "https://clickmastersblockchaintechnologies.com/services/smart-contract-development#breadcrumb" },
+      "mainEntity": { "@id": "https://clickmastersblockchaintechnologies.com/services/smart-contract-development#service" }
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://clickmastersblockchaintechnologies.com/service/smart-contract-development#breadcrumb",
+      "@id": "https://clickmastersblockchaintechnologies.com/services/smart-contract-development#breadcrumb",
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://clickmastersblockchaintechnologies.com" },
         { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://clickmastersblockchaintechnologies.com/service" },
-        { "@type": "ListItem", "position": 3, "name": "Smart Contract Development", "item": "https://clickmastersblockchaintechnologies.com/service/smart-contract-development" }
+        { "@type": "ListItem", "position": 3, "name": "Smart Contract Development", "item": "https://clickmastersblockchaintechnologies.com/services/smart-contract-development" }
       ]
     },
     {
       "@type": "Service",
-      "@id": "https://clickmastersblockchaintechnologies.com/service/smart-contract-development#service",
+      "@id": "https://clickmastersblockchaintechnologies.com/services/smart-contract-development#service",
       "name": "Smart Contract Development Services",
       "serviceType": "Smart contract development",
       "provider": { "@id": "https://clickmastersblockchaintechnologies.com/#organization" },
-      "url": "https://clickmastersblockchaintechnologies.com/service/smart-contract-development",
+      "url": "https://clickmastersblockchaintechnologies.com/services/smart-contract-development",
       "description": "Design, development, testing, audit preparation, deployment and maintenance of smart contracts on Ethereum, EVM-compatible networks, Solana and Hyperledger Fabric.",
       "areaServed": "«Worldwide or verified countries»",
       "hasOfferCatalog": {

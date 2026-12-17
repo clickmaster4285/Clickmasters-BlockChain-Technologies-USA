@@ -66,7 +66,7 @@ When we build DeFi institutional products, the system usually has five layers:
 
 The difference between a DeFi institutional deployment and a retail protocol is mostly in layers 1, 4 and 5. The core financial logic can look almost identical.
 
-If you are scoping a product, our [DeFi development company](/service/defi-development-company) page explains how we structure audits and permissioning, and the [asset tokenization platform](/service/asset-tokenization-platform) service covers fund and bond tokens. For a broader, non-institutional view, read our [general comparison](/comparison/defi-vs-traditional-finance), or see [DeFi vs CeFi](/comparison/defi-vs-cefi) if the choice is between protocols and centralized platforms.
+If you are scoping a product, our [DeFi development company](/services/defi-development-company) page explains how we structure audits and permissioning, and the [asset tokenization platform](/services/asset-tokenization-platform) service covers fund and bond tokens. For a broader, non-institutional view, read our [general comparison](/comparison/defi-vs-traditional-finance), or see [DeFi vs CeFi](/comparison/defi-vs-cefi) if the choice is between protocols and centralized platforms.
 
 ## FAQ
 

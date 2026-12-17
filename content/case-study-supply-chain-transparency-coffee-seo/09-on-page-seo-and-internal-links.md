@@ -15,7 +15,7 @@
 
 ## Internal links (all 200 on localhost, 4 Dec 2026)
 
-/contact, /industries/blockchain-development-agriculture, /industries/blockchain-development-supply-chain, /service/nft-development-company, /case-studies/case-study-manufacturing-supply-chain-blockchain, /case-studies/case-study-supply-chain-blockchain-pharma, /case-studies.
+/contact, /industries/blockchain-development-agriculture, /industries/blockchain-development-supply-chain, /services/nft-development-company, /case-studies/case-study-manufacturing-supply-chain-blockchain, /case-studies/case-study-supply-chain-blockchain-pharma, /case-studies.
 
 External: Springer (Operations Research Forum), Chalmers PDF, European Commission EUDR page.
 

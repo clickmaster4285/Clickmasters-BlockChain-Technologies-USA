@@ -58,7 +58,7 @@ On every engagement we keep a one-page list of project terms next to the specifi
 3. Note the role or contract that each term maps to in code.
 4. Review the list when the architecture changes and before an audit, so auditors receive consistent blockchain terminology.
 
-If you would like help turning a draft specification into precise, auditable language, our [smart contract development](/service/smart-contract-development) team reviews specifications as part of every project.
+If you would like help turning a draft specification into precise, auditable language, our [smart contract development](/services/smart-contract-development) team reviews specifications as part of every project.
 
 ## FAQ
 

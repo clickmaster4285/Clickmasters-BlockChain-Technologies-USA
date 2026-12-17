@@ -1,6 +1,6 @@
 # Blog package: Crypto Wallet Security Testing Checklist
 
-Supports /service/crypto-wallet-development. Built 12 Dec 2026.
+Supports /services/crypto-wallet-development. Built 12 Dec 2026.
 
 Files: 01–07 research, 08 draft (copy of 11 at publication), 09 SEO and links, 10 images and quality review, 11 the page source used by the build, registration.json.
 

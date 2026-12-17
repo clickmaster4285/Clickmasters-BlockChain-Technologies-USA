@@ -9,12 +9,12 @@ The single page on the site for choosing and running a smart contract upgrade pa
 | Page | Angle |
 |---|---|
 | This page | Which upgrade pattern, how to implement it on OZ 5.x, how to upgrade safely, how to govern and freeze it |
-| `/service/smart-contract-design-patterns` | All design patterns; upgradeability in brief, links here |
+| `/services/smart-contract-design-patterns` | All design patterns; upgradeability in brief, links here |
 | `/comparison/upgradeable-vs-immutable-smart-contracts` | Whether to be upgradeable at all (trust trade-off) |
 | `/tools/smart-contract-security-checklist` | Pre-audit checks, OWASP mapping |
 | `/process/smart-contract-audit-process` | How an audit runs |
 | `/process/dao-governance-design` | Voting and proposal design |
-| `/service/smart-contract-development` | Hiring us to build |
+| `/services/smart-contract-development` | Hiring us to build |
 
 ## Outline (as built in file 11)
 

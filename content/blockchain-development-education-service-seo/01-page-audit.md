@@ -9,7 +9,7 @@
 | Source | Legacy entry `id: 21, slug: "blockchain-development-education"` in `data/services.ts` (~line 2276–2379). Only one entry for this slug. Not a registered content page |
 | Title | "Blockchain for Education \| Clickmasters" pattern (no entry in `config/title-overrides-2026.ts`) |
 | Meta description | Excerpt-derived: "We build education blockchain solutions: digital diplomas, transcript verification, continuing education credits, and academic IP management." |
-| Canonical / robots | Self-canonical `/service/blockchain-development-education`; indexable; listed in `sitemap-services.xml` |
+| Canonical / robots | Self-canonical `/services/blockchain-development-education`; indexable; listed in `sitemap-services.xml` |
 | H1 | "Blockchain for Education — Credential Verification and Academic Records" |
 | Body | Featured answer, four H3 groups (Digital Diploma Issuance, Transcript Verification, Continuing Education Credits, Academic IP and Research Records) with bullets, plus the template's generic deliverables / integrations / timeline / quick-estimate blocks. Roughly 300 words of page-specific text |
 | Credibility tags | "Digital diplomas", "Transcript verification", "Continuing education", "Academic IP" |

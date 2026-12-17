@@ -9,7 +9,7 @@
 | SEO title (58 chars, passes check-titles px limit) | Columbia, SC Blockchain Development Company \| Clickmasters (rule 10 primary form) |
 | Meta description (149 chars) | Remote blockchain development for Columbia, SC insurers and third-party administrators: one shared record, premium in to claim paid. No local office. |
 | H1 | Blockchain Development Company for Columbia, SC: Third-Party Administrator Records, From Premium Received to Claim Paid |
-| URL | /service/blockchain-development-company-columbia-sc (unchanged) |
+| URL | /services/blockchain-development-company-columbia-sc (unchanged) |
 | Breadcrumb | Home › Services › Blockchain Development in Columbia, SC |
 | Canonical | Self |
 
@@ -35,22 +35,22 @@
 | Target | Anchor context |
 |---|---|
 | /contact | Hero and closing CTA |
-| /service/blockchain-development-company-tallahassee | Economy table (state agencies row) and Related |
+| /services/blockchain-development-company-tallahassee | Economy table (state agencies row) and Related |
 | /tools/blockchain-technical-due-diligence | Takeover or rescue |
-| /service/hyperledger-fabric-network-setup | Specification step |
+| /services/hyperledger-fabric-network-setup | Specification step |
 | /process/blockchain-architecture-design | Specification step |
 | /process/enterprise-blockchain-governance | Specification step |
 | /process/smart-contract-audit-process | Launch step |
-| /service/blockchain-post-launch-support | After launch |
+| /services/blockchain-post-launch-support | After launch |
 | /cost/enterprise-blockchain-cost | Cost (twice) and Related |
 | /industries/blockchain-development-insurance | Related (owner of insurance head terms) |
 | /industries/blockchain-development-healthcare | Related |
-| /service/healthcare-data-exchange-blockchain | Related |
+| /services/healthcare-data-exchange-blockchain | Related |
 | /services/enterprise-blockchain-solutions | Related |
-| /service/blockchain-consulting | Related |
+| /services/blockchain-consulting | Related |
 | 13 city pages (Winston-Salem … Fort Collins) | Related |
 
-27 internal pages including /contact, plus the hero anchor. No link to `/locations/*` (no SC page; known errors on others). Not linked: `/industries/blockchain-development-government` (rule 28: no government case studies or procurement framing), `/service/blockchain-consulting-banks`.
+27 internal pages including /contact, plus the hero anchor. No link to `/locations/*` (no SC page; known errors on others). Not linked: `/industries/blockchain-development-government` (rule 28: no government case studies or procurement framing), `/services/blockchain-consulting-banks`.
 
 ## External links (primary, dated)
 

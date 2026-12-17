@@ -30,6 +30,6 @@
 13. Cost (one labelled starting point).
 14. Related, FAQ (10), CTA.
 
-**Linking:** up to `/service/crypto-exchange-development`; across to the AML page (×6 incl. three anchors), regulatory strategy, cost, biometric wallet authentication (×3), identity management comparison, how-to, glossary; down to audit process, post-launch support and technical due diligence; out to regulators and statutes only (plus one law-firm article in file 06, not on the page).
+**Linking:** up to `/services/crypto-exchange-development`; across to the AML page (×6 incl. three anchors), regulatory strategy, cost, biometric wallet authentication (×3), identity management comparison, how-to, glossary; down to audit process, post-launch support and technical due diligence; out to regulators and statutes only (plus one law-firm article in file 06, not on the page).
 
 **Tone:** plain English, US terms, no hype. Legal statements are attributed, phrased "generally", or end with "ask counsel" where they touch the reader's own position. The legacy errors are corrected openly in "Onboarding Mistakes We Correct".

@@ -18,27 +18,27 @@ Base: `https://clickmastersblockchaintechnologies.com`
 | 8 | /technologies/bnb-chain-development | BNB Chain development | Networks | Same |
 | 9 | /technologies/avalanche-blockchain-development | Avalanche development | Networks | Same |
 | 10 | /technologies/solana-development | Solana development | Networks | Same |
-| 11 | /service/cosmos-sdk-appchain-development | Cosmos SDK appchain development | Networks | Appchain and IBC context |
-| 12 | /service/defi-development-company | DeFi development | Lending use case | Main commercial neighbour |
-| 13 | /service/blockchain-insurance-solutions | blockchain insurance solutions | Insurance use case | Parametric insurance |
-| 14 | /service/asset-tokenization-platform | asset tokenization platform development | RWA use case | NAV and reserve feeds |
-| 15 | /service/blockchain-development-supply-chain | blockchain for supply chain | Supply chain use case | IoT oracles |
-| 16 | /service/gamefi-development-company | GameFi development | Gaming use case | VRF |
+| 11 | /services/cosmos-sdk-appchain-development | Cosmos SDK appchain development | Networks | Appchain and IBC context |
+| 12 | /services/defi-development-company | DeFi development | Lending use case | Main commercial neighbour |
+| 13 | /services/blockchain-insurance-solutions | blockchain insurance solutions | Insurance use case | Parametric insurance |
+| 14 | /services/asset-tokenization-platform | asset tokenization platform development | RWA use case | NAV and reserve feeds |
+| 15 | /services/blockchain-development-supply-chain | blockchain for supply chain | Supply chain use case | IoT oracles |
+| 16 | /services/gamefi-development-company | GameFi development | Gaming use case | VRF |
 | 17 | /process/cross-chain-bridge-architecture | cross-chain bridge architecture guide | Cross-chain use case | Sibling process guide |
 | 18 | /services/enterprise-blockchain-solutions | enterprise blockchain solutions | Enterprise use case | Permissioned chains |
 | 19 | /process/smart-contract-audit-process | smart contract audit process | Security section | Audit readiness |
 | 20 | /cost/smart-contract-development-cost | smart contract development cost guide | Cost section | Budget context (note: page is "2025", so update it) |
-| 21 | /service/smart-contract-development | smart contracts | Why ClickMasters | Core service |
-| 22 | /service/blockchain-qa-testing-strategy | blockchain QA testing strategy | Why ClickMasters | Testing proof |
+| 21 | /services/smart-contract-development | smart contracts | Why ClickMasters | Core service |
+| 22 | /services/blockchain-qa-testing-strategy | blockchain QA testing strategy | Why ClickMasters | Testing proof |
 
 ### Optional additions (verified, not yet placed)
 | Destination | Anchor | Where |
 |---|---|---|
 | /process/defi-protocol-security | DeFi protocol security | Security section, after the risk table |
 | /howto/how-to-integrate-chainlink-vrf | how to integrate Chainlink VRF | VRF service block |
-| /service/defi-liquidation-bot-architecture | liquidation bot architecture | Lending use case. **Caution:** that page claims keeper earnings of $10K–$500K/month with no source; fix it before linking |
+| /services/defi-liquidation-bot-architecture | liquidation bot architecture | Lending use case. **Caution:** that page claims keeper earnings of $10K–$500K/month with no source; fix it before linking |
 | /process/blockchain-architecture-design | blockchain architecture design | Architecture step |
-| /service/blockchain-consulting | blockchain consulting | "When you might not need us" |
+| /services/blockchain-consulting | blockchain consulting | "When you might not need us" |
 
 Don't link to `/howto/how-to-implement-chainlink-automation` until it's updated for Chainlink CRE (see §3).
 
@@ -50,11 +50,11 @@ Don't link to `/howto/how-to-implement-chainlink-automation` until it's updated 
 | /comparison/blockchain-oracle-comparison | oracle integration services | Under "Need help choosing an oracle?" CTA |
 | /comparison/chainlink-vs-band-vs-pyth | blockchain oracle integration | CTA block |
 | /howto/how-to-integrate-chainlink-vrf | oracle integration | "Expert assistance" block |
-| /service/defi-development-company | price feed and oracle integration | Lending/perps section |
-| /service/smart-contract-development | smart contract oracle integration | Services list |
+| /services/defi-development-company | price feed and oracle integration | Lending/perps section |
+| /services/smart-contract-development | smart contract oracle integration | Services list |
 | /process/defi-protocol-security | oracle integration | Oracle manipulation section |
-| /service/asset-tokenization-platform | NAV and reserve oracle integration | Distributions/valuation section |
-| /service/blockchain-insurance-solutions | oracle integration for parametric insurance | Parametric example |
+| /services/asset-tokenization-platform | NAV and reserve oracle integration | Distributions/valuation section |
+| /services/blockchain-insurance-solutions | oracle integration for parametric insurance | Parametric example |
 | /process (hub) | Blockchain Oracle Integration | Existing listing; check the title is refreshed |
 
 Use varied anchors. Avoid exact-match "blockchain oracle integration" on every inbound link.

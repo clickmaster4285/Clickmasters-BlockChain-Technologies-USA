@@ -2,7 +2,7 @@
   "key": "blockchain-disaster-recovery-planning",
   "source": "blockchain-disaster-recovery-planning-seo/11-page-content.md",
   "h1": "Blockchain Disaster Recovery Planning: Keys, Nodes, Contracts and Drills",
-  "path": "/service/blockchain-disaster-recovery-planning",
+  "path": "/services/blockchain-disaster-recovery-planning",
   "navLabel": "Blockchain Disaster Recovery Planning",
   "kicker": "Advisory & Security",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

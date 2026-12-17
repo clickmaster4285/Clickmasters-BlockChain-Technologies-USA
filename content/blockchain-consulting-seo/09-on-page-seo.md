@@ -49,7 +49,7 @@ Rules: one H1. Keep the current anchor IDs (`#sample-assessment`, `#contact`, `#
 
 ## 3. URL
 
-**Retain** `https://clickmastersblockchaintechnologies.com/service/blockchain-consulting`. It is short, matches the primary keyword, is already canonical and indexed, and is linked site-wide. There is no documented reason to change it.
+**Retain** `https://clickmastersblockchaintechnologies.com/services/blockchain-consulting`. It is short, matches the primary keyword, is already canonical and indexed, and is linked site-wide. There is no documented reason to change it.
 
 ## 4. Images and alt text
 

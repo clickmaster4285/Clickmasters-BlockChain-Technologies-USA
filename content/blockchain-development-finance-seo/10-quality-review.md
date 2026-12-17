@@ -86,7 +86,7 @@ The live entry contains items 1–7 without the `[CONFIRM]` markers. If any is n
 ## 6. Unresolved issues
 
 - Meta description override (`config/description-overrides.ts`) still serves the old text that mentions "fintechs".
-- `/service/blockchain-development-finance` duplicates this page and repeats the unverified "10 business days → 4 minutes" claim (file 05 §3.1).
+- `/services/blockchain-development-finance` duplicates this page and repeats the unverified "10 business days → 4 minutes" claim (file 05 §3.1).
 - `/case-studies/case-study-blockchain-settlement-financial-services` remains illustrative; consider removing its link if a real case becomes available.
 - OG image is SVG; breadcrumb label is slug-derived; no Service/WebPage schema.
 - Not verified: Core Web Vitals, PageSpeed, mobile rendering (not measured; no scores invented). Template-level H2 usage on the value strip and cards.

@@ -1,6 +1,6 @@
 # Blockchain Consulting — SEO Research and Content Package
 
-**Target URL (retain):** https://clickmastersblockchaintechnologies.com/service/blockchain-consulting
+**Target URL (retain):** https://clickmastersblockchaintechnologies.com/services/blockchain-consulting
 **Prepared:** 2 December 2026. Files only. Nothing was edited, published or deployed.
 
 ## Files created

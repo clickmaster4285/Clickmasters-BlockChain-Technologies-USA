@@ -15,13 +15,13 @@
 
 ## Internal links (all 200 on localhost, 4 Dec 2026)
 
-/contact (×3), /service/smart-contract-development (×2), /service/crypto-wallet-development, /industries/blockchain-development-fintech, /case-studies/case-study-cross-border-payment-blockchain, /case-studies/case-study-blockchain-settlement-financial-services, /case-studies.
+/contact (×3), /services/smart-contract-development (×2), /services/crypto-wallet-development, /industries/blockchain-development-fintech, /case-studies/case-study-cross-border-payment-blockchain, /case-studies/case-study-blockchain-settlement-financial-services, /case-studies.
 
 External: Circle (Rise), Stripe (Remote), Polygon docs, eCFR 29 CFR 531.27, IRS digital asset FAQ, IRS Form W-8BEN, Cornell LII 12 U.S.C. 5901.
 
 ## Inbound (recommended)
 
-/case-studies hub; /portfolio; /industries/blockchain-development-fintech; /service/crypto-wallet-development; the settlement and Philippines case studies (both link here).
+/case-studies hub; /portfolio; /industries/blockchain-development-fintech; /services/crypto-wallet-development; the settlement and Philippines case studies (both link here).
 
 ## Schema
 

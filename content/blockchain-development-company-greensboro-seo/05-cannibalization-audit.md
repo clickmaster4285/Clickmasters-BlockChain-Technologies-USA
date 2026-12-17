@@ -10,8 +10,8 @@
 | `data/industries.js` | Supply chain, retail, logistics, energy pages; none covers textile fiber or recycled content claims | No twin; linked, not targeted |
 | `data/hire.js`, `comparisons.js`, `process.js`, `howtos.js`, `costs.ts` | No Greensboro or textile entries | No twin |
 | `scripts/content-pages/pages.mjs` | Eleven city pages; none in North Carolina; Green Guides appear only on the energy and regenerative agriculture pages (energy and carbon claims) | No twin |
-| `config/content-redirects.json` | No `/service/…greensboro` or `/faqs/…greensboro` key | Nothing to keep or add |
-| `/service/blockchain-development-supply-chain` | Lightweight package recommends a 301 to the supply chain industry page | Not relevant to this slug |
+| `config/content-redirects.json` | No `/services/…greensboro` or `/faqs/…greensboro` key | Nothing to keep or add |
+| `/services/blockchain-development-supply-chain` | Lightweight package recommends a 301 to the supply chain industry page | Not relevant to this slug |
 
 **Decision: distinct, keep. Full package; no redirect.**
 

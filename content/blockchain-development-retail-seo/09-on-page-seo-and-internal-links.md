@@ -56,17 +56,17 @@ All checked on 3 December 2026 with `curl -s -o /dev/null -w "%{http_code}"`: HT
 | 1 | /case-studies/case-study-luxury-goods-authentication-blockchain | illustrative luxury goods authentication case study | Use case: authentication | Supporting example, labelled illustrative |
 | 2 | /howto/how-to-build-blockchain-loyalty-program | how to build a blockchain loyalty program | Use case: loyalty | How-to owns this intent |
 | 3 | /case-studies/case-study-nft-loyalty-program-retail | illustrative NFT loyalty case study | Use case: loyalty | Replaces the unverified case study, labelled |
-| 4 | /service/crypto-payment-gateway-development | crypto payment gateway | Use case: checkout | Service owner |
+| 4 | /services/crypto-payment-gateway-development | crypto payment gateway | Use case: checkout | Service owner |
 | 5 | /howto/how-to-accept-crypto-payments | guide to accepting crypto payments | Use case: checkout | How-to owner |
 | 6 | /industries/blockchain-development-supply-chain | blockchain development for supply chain | Use case: supplier traceability; Related | Boundary with supply chain hub |
 | 7 | /industries/blockchain-development-logistics | blockchain development for logistics | Use case: freight invoices | Boundary |
 | 8 | /cost/nft-development-cost | NFT development cost guide | Cost | Cost source |
 | 9 | /cost/enterprise-blockchain-cost | enterprise blockchain cost guide | Cost | Cost source |
-| 10 | /service/nft-development-company | NFT development | Related | Service |
-| 11 | /service/crypto-wallet-development | Crypto wallet development | Related | Service |
-| 12 | /service/smart-contract-development | Smart contract development | Related | Service |
+| 10 | /services/nft-development-company | NFT development | Related | Service |
+| 11 | /services/crypto-wallet-development | Crypto wallet development | Related | Service |
+| 12 | /services/smart-contract-development | Smart contract development | Related | Service |
 | 13 | /industries/blockchain-for-small-business | Blockchain for small business | Related | Smaller retailers |
-| 14 | /service/blockchain-development-retail | Retail blockchain services overview | Related | Explicit relation to the duplicate service page |
+| 14 | /services/blockchain-development-retail | Retail blockchain services overview | Related | Explicit relation to the duplicate service page |
 | 15 | /industries | All industries we serve | Related | Hub |
 | — | /contact | Book a Free Strategy Call; Request a retail project assessment | Hero, closing | Conversion |
 
@@ -74,8 +74,8 @@ All checked on 3 December 2026 with `curl -s -o /dev/null -w "%{http_code}"`: HT
 
 | Source page | Anchor | Placement |
 |---|---|---|
-| /service/blockchain-development-retail | blockchain development for retail guide | Overview paragraph |
-| /service/crypto-payment-gateway-development | crypto checkout for retailers | Use cases |
+| /services/blockchain-development-retail | blockchain development for retail guide | Overview paragraph |
+| /services/crypto-payment-gateway-development | crypto checkout for retailers | Use cases |
 | /howto/how-to-build-blockchain-loyalty-program | retail loyalty token programs | Intro or closing |
 | /case-studies/case-study-nft-loyalty-program-retail | retail blockchain use cases | Related section |
 | /case-studies/case-study-luxury-goods-authentication-blockchain | product authentication for retail brands | Related section |

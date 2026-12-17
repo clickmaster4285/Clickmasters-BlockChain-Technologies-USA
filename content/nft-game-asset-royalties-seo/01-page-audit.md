@@ -1,6 +1,6 @@
 # 01 — Page Audit (legacy state)
 
-**URL:** https://clickmastersblockchaintechnologies.com/service/nft-game-asset-royalties
+**URL:** https://clickmastersblockchaintechnologies.com/services/nft-game-asset-royalties
 **Audited:** 9 December 2026, from `data/services.ts` and the page rendered by the local dev server (port 3000) before registration.
 
 ## Where the legacy page came from
@@ -24,7 +24,7 @@ No duplicate `data/services.ts` entry. No redirect key in `config/content-redire
 | H2s | "Unity Integration With Marketplace Royalties", then template blocks: "Technical deliverables", "Integrations", "Timeline" (Discovery / Build "3-8 weeks" / Launch), FAQ, "Quick estimate", sidebar |
 | Body | ~250 words: one intro sentence, a 20-line C# sample, one FAQ |
 | Images | None |
-| Template related links | Included `/service/nft-royalty-enforcement-architecture` (legacy page describing OpenSea's Operator Filter) and `/technologies/immutable-x-development` |
+| Template related links | Included `/services/nft-royalty-enforcement-architecture` (legacy page describing OpenSea's Operator Filter) and `/technologies/immutable-x-development` |
 
 ## Errors found
 
@@ -39,7 +39,7 @@ No duplicate `data/services.ts` entry. No redirect key in `config/content-redire
 | 7 | Title "…in Unity and Unreal" | No Unreal content at all | Medium |
 | 8 | `internalLinks`: `/gamefi-development-company/`, `/nft-royalty-enforcement/`, `/web3-gaming-blockchain-integration/` | Root-relative legacy paths; the last two match no page (`nft-royalty-enforcement` and `web3-gaming-blockchain-integration` have no entry anywhere) | Medium |
 | 9 | Template timeline "Build 3-8 weeks" | Generic, unsupported | Low |
-| 10 | Template related link to `/service/nft-royalty-enforcement-architecture` | Points readers to a page built around OpenSea's Operator Filter, disabled 31 August 2023 | Medium |
+| 10 | Template related link to `/services/nft-royalty-enforcement-architecture` | Points readers to a page built around OpenSea's Operator Filter, disabled 31 August 2023 | Medium |
 | 11 | Meta description | Repeats the title; no value proposition | Medium |
 
 ## What the page missed (vs intent)

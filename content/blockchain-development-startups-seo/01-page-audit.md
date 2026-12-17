@@ -1,6 +1,6 @@
 # 01 — Current Page Audit
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-startups
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-startups
 **Audited:** 4 December 2026, local render of this repository (port 3000) and the entry in `data/services.ts` (slug `blockchain-development-startups`).
 
 ## 1. Live metadata and technical state
@@ -10,7 +10,7 @@
 | `<title>` | Blockchain Development for Startups \| Clickmasters | 50 chars; keyword first; acceptable. No override exists in `config/title-overrides-2026.ts`; the template shortens the entry title |
 | Meta description | "Blockchain Development for Startups — From MVP to Series A-Ready Protocol" | **Fails:** it repeats the title; no `description` field on the entry, so the template falls back to the title |
 | H1 | Blockchain Development for Startups | Fine, but the hero subtitle repeats the title and subtitle twice ("From MVP to Series A-Ready Protocol — Blockchain Development for Startups — …") |
-| URL | /service/blockchain-development-startups | Keep |
+| URL | /services/blockchain-development-startups | Keep |
 | Breadcrumb | Home › Services › Blockchain Development Startups | Name reads as a slug, not a label |
 | Schema | Organization, WebSite, BreadcrumbList, Service, FAQPage (1 question); Service and Organization also repeated inside the RSC payload | Service `name` and `description` both equal the long title |
 | Template | Legacy service template (`app/service/[...slug]/page.tsx`, no content page registered) | Adds generic "Technical deliverables", "Integrations", "Timeline", "Quick estimate", "Focus areas" blocks not written for this page |

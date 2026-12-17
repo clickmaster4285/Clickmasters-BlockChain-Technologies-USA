@@ -12,7 +12,7 @@ const CONTENT_REDIRECTS: Record<string, string> = contentRedirects.redirects;
 /** Retired URLs with no replacement page (see config/gone-urls.json). */
 const GONE_URLS = new Set<string>(goneUrls.urls);
 
-const GONE_HTML = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page removed | Clickmasters</title><meta name="robots" content="noindex"></head><body style="font-family:system-ui,sans-serif;max-width:40rem;margin:4rem auto;padding:0 1rem;line-height:1.6"><h1>This page has been removed</h1><p>The page you requested no longer exists and has no replacement.</p><p><a href="/">Home</a> · <a href="/service">Blockchain development services</a> · <a href="/contact">Contact us</a></p></body></html>`;
+const GONE_HTML = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page removed | Clickmasters</title><meta name="robots" content="noindex"></head><body style="font-family:system-ui,sans-serif;max-width:40rem;margin:4rem auto;padding:0 1rem;line-height:1.6"><h1>This page has been removed</h1><p>The page you requested no longer exists and has no replacement.</p><p><a href="/">Home</a> · <a href="/services">Blockchain development services</a> · <a href="/contact">Contact us</a></p></body></html>`;
 
 const FILTER_KEYS = new Set(["category", "letter", "search", "page"]);
 const QUERY_KEYS = ["page", "category", "letter", "search"] as const;
@@ -55,12 +55,20 @@ export function middleware(request: NextRequest) {
     });
   }
 
-  const movedTo = CONTENT_REDIRECTS[normalizedPath];
+  // Service pages moved from /service/<slug> to /services/<slug> (17 Dec
+  // 2026). Consolidated pages in content-redirects.json still win, so every
+  // old URL resolves in one hop.
+  const servicesMove =
+    normalizedPath === "/service" || normalizedPath.startsWith("/service/")
+      ? `/services${normalizedPath.slice("/service".length)}`
+      : undefined;
+  const contentMove = CONTENT_REDIRECTS[normalizedPath];
+  const movedTo = contentMove ?? servicesMove;
 
   if (movedTo || pathname !== lowerPath) {
     const url = request.nextUrl.clone();
     url.pathname = movedTo || lowerPath;
-    if (movedTo) url.search = "";
+    if (contentMove) url.search = "";
     return NextResponse.redirect(url, 301);
   }
 

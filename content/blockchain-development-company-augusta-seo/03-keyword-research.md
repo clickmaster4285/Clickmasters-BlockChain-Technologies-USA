@@ -18,12 +18,12 @@
 
 | Term | Owner |
 |---|---|
-| blockchain development for healthcare; health data exchange; provider credentialing; patient consent | `/industries/blockchain-development-healthcare`, `/service/healthcare-data-exchange-blockchain` |
-| blockchain security; incident response for blockchain systems; smart contract exploits | `/service/blockchain-advisory-security` |
+| blockchain development for healthcare; health data exchange; provider credentialing; patient consent | `/industries/blockchain-development-healthcare`, `/services/healthcare-data-exchange-blockchain` |
+| blockchain security; incident response for blockchain systems; smart contract exploits | `/services/blockchain-advisory-security` |
 | insurance claims; subrogation | `/industries/blockchain-development-insurance` |
 | verifiable credentials for workers, licence checks | `/industries/blockchain-development-hr` |
 | enterprise blockchain solutions; permissioned networks | `/services/enterprise-blockchain-solutions` |
-| blockchain consulting; use case assessment | `/service/blockchain-consulting` |
+| blockchain consulting; use case assessment | `/services/blockchain-consulting` |
 | blockchain architecture design | `/process/blockchain-architecture-design` |
 | enterprise blockchain cost | `/cost/enterprise-blockchain-cost` |
 | blockchain development Georgia (statewide), blockchain development Atlanta | `/locations/blockchain-development-atlanta` (not linked; see 10 §6) |

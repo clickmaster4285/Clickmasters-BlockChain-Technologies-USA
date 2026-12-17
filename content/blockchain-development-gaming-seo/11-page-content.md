@@ -68,7 +68,7 @@ Three patterns stand out. Games that survived make ownership optional and keep t
 
 ### 1. Rewards that pay out more than the game earns
 
-A token economy has faucets, where tokens enter (rewards, airdrops, unlocks), and sinks, where they leave (crafting, repairs, entry fees, upgrades). When faucets outrun sinks and new buyers, the price falls, the real value of rewards drops, players who came to earn leave, and demand falls further. This is the "death spiral" Axie went through. Prevention: model emission, sinks and player numbers before writing contracts, stress-test the model against a large price fall and a drop in new players, tie emission to activity rather than a fixed schedule, and fund rewards from game revenue where possible. Our sustainable play-to-earn approach is set out on the [sustainable play-to-earn design](/service/sustainable-play-to-earn-design) page.
+A token economy has faucets, where tokens enter (rewards, airdrops, unlocks), and sinks, where they leave (crafting, repairs, entry fees, upgrades). When faucets outrun sinks and new buyers, the price falls, the real value of rewards drops, players who came to earn leave, and demand falls further. This is the "death spiral" Axie went through. Prevention: model emission, sinks and player numbers before writing contracts, stress-test the model against a large price fall and a drop in new players, tie emission to activity rather than a fixed schedule, and fund rewards from game revenue where possible. Our sustainable play-to-earn approach is set out on the [sustainable play-to-earn design](/services/sustainable-play-to-earn-design) page.
 
 ### 2. Bridges, keys and custody as the weak point
 
@@ -82,11 +82,11 @@ Studios have announced NFT features and withdrawn them within days after players
 
 ### NFT in-game assets
 
-Characters, weapons, land, vehicles, skins and cards can be issued as [ERC-721](https://eips.ethereum.org/EIPS/eip-721) tokens, one contract entry per unique item, or as [ERC-1155](https://eips.ethereum.org/EIPS/eip-1155) tokens, which hold many item types and quantities in one contract and suit games with large inventories. Items can carry dynamic attributes that change through play: the game server records progress and periodically commits it on-chain, rather than paying for a transaction every time a sword levels up. Players own the token and can sell, lend or hold it. Using it in another game needs that game to read the contract and support the item, so cross-game use is a partnership decision, not a property of the token. Our [NFT development](/service/nft-development-company) and [GameFi smart contract suite](/service/gamefi-smart-contract-suite) pages cover the contract work.
+Characters, weapons, land, vehicles, skins and cards can be issued as [ERC-721](https://eips.ethereum.org/EIPS/eip-721) tokens, one contract entry per unique item, or as [ERC-1155](https://eips.ethereum.org/EIPS/eip-1155) tokens, which hold many item types and quantities in one contract and suit games with large inventories. Items can carry dynamic attributes that change through play: the game server records progress and periodically commits it on-chain, rather than paying for a transaction every time a sword levels up. Players own the token and can sell, lend or hold it. Using it in another game needs that game to read the contract and support the item, so cross-game use is a partnership decision, not a property of the token. Our [NFT development](/services/nft-development-company) and [GameFi smart contract suite](/services/gamefi-smart-contract-suite) pages cover the contract work.
 
 ### Player-owned economies and marketplaces
 
-A marketplace lets players trade items with each other for in-game currency, tokens or, through a payment partner, money. The studio sets listing rules, fees and which items can trade. Creator royalties can be declared with [ERC-2981](https://eips.ethereum.org/EIPS/eip-2981), but the standard says payment is voluntary, and major marketplaces made creator fees optional from 2023 ([The Block, August 2023](https://www.theblock.co/post/246095/opensea-disables-royalty-enforcement-tool-makes-creator-fees-optional)). Royalty income is therefore reliable on your own marketplace and uncertain elsewhere; see [NFT royalties for game assets](/service/nft-game-asset-royalties).
+A marketplace lets players trade items with each other for in-game currency, tokens or, through a payment partner, money. The studio sets listing rules, fees and which items can trade. Creator royalties can be declared with [ERC-2981](https://eips.ethereum.org/EIPS/eip-2981), but the standard says payment is voluntary, and major marketplaces made creator fees optional from 2023 ([The Block, August 2023](https://www.theblock.co/post/246095/opensea-disables-royalty-enforcement-tool-makes-creator-fees-optional)). Royalty income is therefore reliable on your own marketplace and uncertain elsewhere; see [NFT royalties for game assets](/services/nft-game-asset-royalties).
 
 ### Reward and play-to-earn mechanics, rebuilt
 
@@ -106,7 +106,7 @@ Entry fees, prize pools and burns of entry fees can run on contracts that pay wi
 
 ### Player wallets without the friction
 
-Most players do not want a seed phrase. Embedded wallets created at sign-in with an email or social login, account abstraction under [ERC-4337](https://eips.ethereum.org/EIPS/eip-4337), and gas sponsorship let a studio pay transaction fees so the player never buys a token to play. Self-custody is offered to players who ask for it. Our [crypto wallet development](/service/crypto-wallet-development) page and the [custodial vs non-custodial wallet comparison](/comparison/custodial-vs-non-custodial-wallet) cover the trade-offs.
+Most players do not want a seed phrase. Embedded wallets created at sign-in with an email or social login, account abstraction under [ERC-4337](https://eips.ethereum.org/EIPS/eip-4337), and gas sponsorship let a studio pay transaction fees so the player never buys a token to play. Self-custody is offered to players who ask for it. Our [crypto wallet development](/services/crypto-wallet-development) page and the [custodial vs non-custodial wallet comparison](/comparison/custodial-vs-non-custodial-wallet) cover the trade-offs.
 
 ### Adding blockchain to an existing Unity or Unreal game
 
@@ -156,7 +156,7 @@ The tokenomics model is the part of a blockchain game that most often decides wh
 - Stress tests: a large token price fall, a halving of new players, a whale exit and bot farming, with the model's response to each.
 - Controls: who can change emission parameters, how players are told, and which limits are fixed in the contract.
 
-Our [illustrative tokenomics case study](/case-studies/case-study-gamefi-tokenomics-bear-market) walks through this for a mobile strategy game; it is an illustration, not a verified client result. The method is what matters: model first, stress-test, and change the design before the build. For a detailed design engagement, see [sustainable play-to-earn design](/service/sustainable-play-to-earn-design) and [token burn mechanisms](/service/token-burn-mechanisms).
+Our [illustrative tokenomics case study](/case-studies/case-study-gamefi-tokenomics-bear-market) walks through this for a mobile strategy game; it is an illustration, not a verified client result. The method is what matters: model first, stress-test, and change the design before the build. For a detailed design engagement, see [sustainable play-to-earn design](/services/sustainable-play-to-earn-design) and [token burn mechanisms](/services/token-burn-mechanisms).
 
 ## Choosing a Chain for a Game in 2026
 
@@ -287,9 +287,9 @@ Good blockchain game development includes saying no. We recommend against on-cha
 
 ## Related Services for Game Studios
 
-- [GameFi development](/service/gamefi-development-company): full GameFi builds, from contracts to marketplace.
-- [Sustainable play-to-earn design](/service/sustainable-play-to-earn-design): reward models that do not depend on new buyers, plus acquisition, retention and player segments.
-- [GameFi smart contract suite](/service/gamefi-smart-contract-suite): token, NFT, staking and tournament contracts.
+- [GameFi development](/services/gamefi-development-company): full GameFi builds, from contracts to marketplace.
+- [Sustainable play-to-earn design](/services/sustainable-play-to-earn-design): reward models that do not depend on new buyers, plus acquisition, retention and player segments.
+- [GameFi smart contract suite](/services/gamefi-smart-contract-suite): token, NFT, staking and tournament contracts.
 - [GameFi vs traditional gaming](/comparison/gamefi-vs-traditional-gaming): how the economic models differ.
 - [GameFi development FAQ](/faqs/gamefi-development-faq): short answers on death spirals, scholarships and chains.
 - [Hire GameFi developers](/hire/hire-gamefi-developer): team extension for studios with their own engineers.

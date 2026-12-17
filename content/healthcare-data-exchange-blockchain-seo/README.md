@@ -1,6 +1,6 @@
 # Healthcare Data Exchange Blockchain: SEO Content Package (v2)
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/healthcare-data-exchange-blockchain (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/healthcare-data-exchange-blockchain (URL unchanged)
 **v1:** 8 December 2026 (legacy entry replaced by a content page, score 19 → 87)
 **v2:** 12 December 2026, full rebuild against the detailed brief: named-competitor review, keyword map, restructured page, new architecture diagram, compiled contract, inbound links, blog cluster plan. Score 87 → 93.
 **Status:** built and validated on a local production build (`npm run build` passed; rendered checks in file 10). Not committed or deployed.

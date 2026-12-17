@@ -28,12 +28,12 @@ stablecoin liquidation mechanism · peg stability module explained · DAI vs USD
 
 | Keyword | Owner |
 |---|---|
-| defi development company; stablecoin protocol development; overcollateralized stablecoin development | `/service/defi-development-company` |
+| defi development company; stablecoin protocol development; overcollateralized stablecoin development | `/services/defi-development-company` |
 | defi development cost | `/cost/defi-development-cost` |
-| stablecoin payments for business | `/service/web3-digital-assets` |
-| stablecoin payment gateway development; USDC payment gateway | `/service/crypto-payment-gateway-development` |
+| stablecoin payments for business | `/services/web3-digital-assets` |
+| stablecoin payment gateway development; USDC payment gateway | `/services/crypto-payment-gateway-development` |
 | stablecoin payouts for fintechs | `/industries/blockchain-development-fintech` |
-| GENIUS Act readiness for banks; stablecoin subsidiary; tokenized deposit vs stablecoin | `/service/blockchain-consulting-banks`, `/industries/blockchain-development-finance` |
+| GENIUS Act readiness for banks; stablecoin subsidiary; tokenized deposit vs stablecoin | `/services/blockchain-consulting-banks`, `/industries/blockchain-development-finance` |
 | GENIUS Act; US stablecoin legislation | `/news/us-stablecoin-legislation` |
 | cbdc vs stablecoin | `/comparison/cbdc-vs-stablecoin` |
 | blockchain oracle integration | `/process/blockchain-oracle-integration` |

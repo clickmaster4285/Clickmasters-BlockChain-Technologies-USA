@@ -1,8 +1,8 @@
 # Blockchain for Real Estate Agents and Brokerages (service page, real estate cluster): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-real-estate-agents (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-real-estate-agents (URL unchanged)
 **Prepared:** 8 December 2026
-**Status:** registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (15 sections, 11 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched; it holds two identical copies of this slug). `seo-validate` and `tsc` pass. **Not render-checked** this session: a stale dev server owned by another session occupies port 3011 and returns 500 on all `/service/*` pages, Next 16 refuses a second dev server in the same folder, and stopping that server was not permitted (file 10 §2 has the steps). Not committed or deployed.
+**Status:** registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (15 sections, 11 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched; it holds two identical copies of this slug). `seo-validate` and `tsc` pass. **Not render-checked** this session: a stale dev server owned by another session occupies port 3011 and returns 500 on all `/services/*` pages, Next 16 refuses a second dev server in the same folder, and stopping that server was not permitted (file 10 §2 has the steps). Not committed or deployed.
 
 ## Files
 

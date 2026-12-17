@@ -21,7 +21,7 @@ Inspected: `content/healthcare-data-exchange-blockchain-seo/11-page-content.md` 
 | Internal links (body) | 19 unique paths, all live | No link to smart contract development or Hyperledger development; inbound only from healthcare, pharma, device, data-marketplace, enterprise solutions and 4 city pages | +3 outbound; +4 contextual inbound (file 09) |
 | External citations | ~25 official/primary sources | Current; re-checked TEFCA count and Security Rule status on 12 Dec | Unchanged plus HHS cloud guidance cited in failure modes |
 | CTA / form | "Book a Free Strategy Call" → /contact; template enquiry form | OK | Same CTA; closing section now says what you receive |
-| Listing card | `/service` card and related cards read `data/services.ts`: "…Blockchain-based patient consent and record sharing aligns with TEFCA's trust model" | Wrong (implies TEFCA alignment and record sharing on-chain) | Card title and excerpt updated in `data/services.ts` |
+| Listing card | `/services` card and related cards read `data/services.ts`: "…Blockchain-based patient consent and record sharing aligns with TEFCA's trust model" | Wrong (implies TEFCA alignment and record sharing on-chain) | Card title and excerpt updated in `data/services.ts` |
 
 ### Section audit (brief items A–L)
 
@@ -67,7 +67,7 @@ Inspected: `content/healthcare-data-exchange-blockchain-seo/11-page-content.md` 
 | Sources | None |
 | Schema | Service and BreadcrumbList only; no FAQPage |
 | Related cards | Enterprise Blockchain Solutions, Blockchain for Healthcare (legacy duplicate), the healthcare industry page, Pharmaceutical Manufacturers, Boston location; "Related guides" include unrelated items (How to Start a Crypto Exchange, Supply Chain ROI Calculator, Government Procurement case study, Manufacturing comparison) |
-| Inbound links | `/industries/blockchain-development-healthcare` (consent use case, exact anchor "healthcare data exchange blockchain"), `/services/enterprise-blockchain-solutions` ("healthcare data exchange on blockchain"), related cards on `/service/blockchain-development-healthcare`, `/service/blockchain-development-pharmaceutical`, `/case-studies/case-study-clinical-trial-blockchain`, `/service` listing |
+| Inbound links | `/industries/blockchain-development-healthcare` (consent use case, exact anchor "healthcare data exchange blockchain"), `/services/enterprise-blockchain-solutions` ("healthcare data exchange on blockchain"), related cards on `/services/blockchain-development-healthcare`, `/services/blockchain-development-pharmaceutical`, `/case-studies/case-study-clinical-trial-blockchain`, `/services` listing |
 
 ## Errors in the legacy copy
 

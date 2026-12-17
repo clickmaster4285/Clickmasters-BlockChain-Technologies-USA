@@ -2,7 +2,7 @@
   "key": "blockchain-advisory-security",
   "source": "blockchain-advisory-security-seo/11-page-content.md",
   "h1": "Blockchain Advisory and Security Services: Strategy, Audits, Keys and Response",
-  "path": "/service/blockchain-advisory-security",
+  "path": "/services/blockchain-advisory-security",
   "navLabel": "Advisory & Security",
   "kicker": "Advisory & Security",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

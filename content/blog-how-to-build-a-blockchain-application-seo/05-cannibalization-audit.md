@@ -8,7 +8,7 @@
 |---|---|---|
 | `/process` | "blockchain development process", phase list, phase costs | Linked from intro and Step 10 wrap-up; the post does not reproduce its phase table or costs per phase |
 | `/howto/how-to-build-web3-application`, `/howto/how-to-build-web3-app` | "how to build a web3 app/application" | One linked in Related ("how to build a web3 app"); the post avoids "web3 app" in title, H2s and meta |
-| `/service/dapp-development` | dApp service | Linked from the partner section |
+| `/services/dapp-development` | dApp service | Linked from the partner section |
 | `/blogs/blockchain-vs-traditional-software-development` | Lifecycle differences | Linked from Step 7 (testing) and Related |
 | `/blogs/how-to-choose-the-right-blockchain` | Chain selection | Linked from Step 2 |
 | `/cost/web3-development-cost`, `/blogs/blockchain-development-cost-factors` | Cost | Linked from the cost section |
@@ -21,7 +21,7 @@
 | **how to build a blockchain application; build a blockchain app from scratch; how to create a blockchain application step by step; blockchain app development steps; blockchain application tech stack** | **This post** |
 | blockchain development process | `/process` |
 | how to build a web3 app / application | the two how-to pages |
-| dapp development (services) | `/service/dapp-development` |
+| dapp development (services) | `/services/dapp-development` |
 | the six service anchors | service pages |
 
 ## 3. Site figures used

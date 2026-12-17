@@ -7,7 +7,7 @@
 | SEO title | Augusta Blockchain Development Company \| Clickmasters | 53 chars; check-titles: under 561px (rule 10 first form) |
 | Meta description | Remote blockchain development for Augusta hospitals, clinics and firms: shared security incident and breach notice records, no local office. | 140 chars (limit 155; target ≤152); ends "no local office" |
 | H1 | Blockchain Development Company for Augusta: Security Incident Records From First Alert to Breach Notice | Primary keyword + lead record |
-| URL | /service/blockchain-development-company-augusta | Unchanged; `/faqs/…augusta` 301 kept |
+| URL | /services/blockchain-development-company-augusta | Unchanged; `/faqs/…augusta` 301 kept |
 | Breadcrumb | Home › Services › Blockchain Development in Augusta | Single BreadcrumbList |
 | OG image | /images/blockchain-development-company-augusta/og-blockchain-development-company-augusta.webp | New |
 
@@ -21,20 +21,20 @@ H1 → H2 Where Blockchain Fits in the Augusta Economy → H2 How We Work Remote
 |---|---|---|
 | `#where-blockchain-fits-in-the-augusta-economy` | See where blockchain fits the Augusta economy | Hero CTA line |
 | /contact | Book a Free Strategy Call | Hero, closing |
-| /service/blockchain-development-company-knoxville | Knoxville page / in Knoxville | Economy H2 boundary; Related |
+| /services/blockchain-development-company-knoxville | Knoxville page / in Knoxville | Economy H2 boundary; Related |
 | /industries/blockchain-development-healthcare | blockchain development for healthcare | Incident H2; Related |
-| /service/blockchain-advisory-security | blockchain advisory and security | Hand-offs H2; Related |
-| /service/healthcare-data-exchange-blockchain | Healthcare data exchange on blockchain | Related |
+| /services/blockchain-advisory-security | blockchain advisory and security | Hand-offs H2; Related |
+| /services/healthcare-data-exchange-blockchain | Healthcare data exchange on blockchain | Related |
 | /industries/blockchain-development-insurance | Blockchain development for insurance | Related |
 | /services/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related |
-| /service/blockchain-consulting | Blockchain consulting | Related |
+| /services/blockchain-consulting | Blockchain consulting | Related |
 | /tools/blockchain-technical-due-diligence | blockchain technical due diligence | How We Build It |
-| /service/hyperledger-fabric-network-setup | Hyperledger Fabric | How We Build It |
+| /services/hyperledger-fabric-network-setup | Hyperledger Fabric | How We Build It |
 | /process/blockchain-architecture-design | blockchain architecture design | How We Build It |
 | /process/smart-contract-audit-process | smart contract audit process | How We Build It |
-| /service/blockchain-post-launch-support | blockchain maintenance and support | How We Build It |
+| /services/blockchain-post-launch-support | blockchain maintenance and support | How We Build It |
 | /cost/enterprise-blockchain-cost | enterprise blockchain cost guide | Cost; Related |
-| /service/blockchain-development-company-huntsville, -chattanooga, -tallahassee, -fort-collins | in Huntsville, … | Related |
+| /services/blockchain-development-company-huntsville, -chattanooga, -tallahassee, -fort-collins | in Huntsville, … | Related |
 
 18 distinct internal pages plus the hero anchor. Not linked: `/locations/blockchain-development-atlanta` (unsourced superlatives; 10 §6), government case studies (rule 28).
 

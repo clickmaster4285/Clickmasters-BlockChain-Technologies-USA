@@ -107,7 +107,7 @@ The draft removes the unverified claims.
    - Service and ItemList schema.
 4. Fix the guides: source or remove the rates, refresh the dates, and retitle the general guide.
 5. Consolidate duplicates:
-   - the `/service/hire-*` pages;
+   - the `/services/hire-*` pages;
    - the Hyperledger, exchange and DeFi guide overlaps;
    - the orphan `hire-blockchain-consultant` data entry.
 6. Add inbound links from the guides, the development-services and overview pages, and the startup page.

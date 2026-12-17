@@ -1,7 +1,7 @@
 # Blog package: Nonprofit Grant Cost Allocation
 
 - **URL:** /blogs/nonprofit-grant-cost-allocation
-- **Supports:** /service/blockchain-nonprofit-grant-management
+- **Supports:** /services/blockchain-nonprofit-grant-management
 - **Primary keyword:** nonprofit grant cost allocation
 - **Status:** implemented and validated locally on 16 December 2026. Not committed, pushed or deployed.
 

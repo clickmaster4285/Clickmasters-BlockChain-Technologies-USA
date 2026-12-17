@@ -9,7 +9,7 @@
 | SEO title | Laredo Blockchain Development Company \| Clickmasters (52 chars, passes the 561px check) |
 | Meta description | Remote blockchain development for Laredo importers, carriers and forwarders: shared cross-border shipment records, USMCA origin files, no local office. (151 chars) |
 | H1 | Blockchain Development Company for Laredo: Cross-Border Shipment Records, USMCA Origin Files and Freight Settlement |
-| URL | /service/blockchain-development-company-laredo (unchanged; no /faqs redirect exists for this slug) |
+| URL | /services/blockchain-development-company-laredo (unchanged; no /faqs redirect exists for this slug) |
 | Breadcrumb | Home › Services › Blockchain Development in Laredo |
 | Kicker | Laredo, Texas |
 | OG image | /images/blockchain-development-company-laredo/og-blockchain-development-company-laredo.webp |
@@ -114,7 +114,7 @@ Cross-border freight invoices are where the document problem turns into a money 
 - **Invoice against events.** Each invoice line is linked to the recorded events that justify it, such as arrival and release times or a signed exception, so an auditor can approve or hold it with a reason.
 - **One status for everyone.** Carrier, forwarder and shipper see the same invoice status (received, approved, held, paid), which cuts the calls asking where a payment is.
 - **Payment stays with your bank.** In most projects the ledger records the approval and a payment reference; dollars and pesos still move through your banks.
-- **Stablecoin settlement only after counsel.** Paying carriers or suppliers in a stablecoin is possible, but it raises Texas money transmission questions (see the rules section) and Mexican tax questions. We can design the product so it never holds customer funds or keys. For payment products in depth, see [crypto payment gateway development](/service/crypto-payment-gateway-development).
+- **Stablecoin settlement only after counsel.** Paying carriers or suppliers in a stablecoin is possible, but it raises Texas money transmission questions (see the rules section) and Mexican tax questions. We can design the product so it never holds customer funds or keys. For payment products in depth, see [crypto payment gateway development](/services/crypto-payment-gateway-development).
 
 ## Texas and Cross-Border Rules That Shape the Design
 
@@ -178,10 +178,10 @@ How an engagement runs:
 
 1. **Discovery:** one trade lane, its companies and documents, who verifies what, and what your broker and counsel have decided.
 2. **Use case assessment:** whether a shared ledger is worth it compared with a broker portal or an integration; written either way.
-3. **Specification:** data map and on-chain field list, platform choice (usually a permissioned network such as [Hyperledger Fabric](/service/hyperledger-fabric-network-setup) or a private EVM network), hosting, retention plan, governance rules and integrations; see [blockchain architecture design](/process/blockchain-architecture-design).
+3. **Specification:** data map and on-chain field list, platform choice (usually a permissioned network such as [Hyperledger Fabric](/services/hyperledger-fabric-network-setup) or a private EVM network), hosting, retention plan, governance rules and integrations; see [blockchain architecture design](/process/blockchain-architecture-design).
 4. **Pilot build:** one lane with a few partners, or one product family's origin file, synthetic data first, then real data loaded by your team.
 5. **Launch:** smart contract code is independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** new partners, lanes and rule changes go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** new partners, lanes and rule changes go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, keys, data and cloud accounts throughout.
 
@@ -193,10 +193,10 @@ Our [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) lists a
 
 - [Blockchain development for logistics](/industries/blockchain-development-logistics) for freight documents, truckload flows and payments across the US.
 - [Blockchain development for supply chain](/industries/blockchain-development-supply-chain) for product traceability across supplier tiers.
-- [Crypto payment gateway development](/service/crypto-payment-gateway-development) for payment products.
+- [Crypto payment gateway development](/services/crypto-payment-gateway-development) for payment products.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks.
-- [Blockchain consulting](/service/blockchain-consulting) for a use case assessment on its own.
-- [Blockchain development in Shreveport](/service/blockchain-development-company-shreveport), [in Huntsville](/service/blockchain-development-company-huntsville) and [in Fort Collins](/service/blockchain-development-company-fort-collins) for other city pages.
+- [Blockchain consulting](/services/blockchain-consulting) for a use case assessment on its own.
+- [Blockchain development in Shreveport](/services/blockchain-development-company-shreveport), [in Huntsville](/services/blockchain-development-company-huntsville) and [in Fort Collins](/services/blockchain-development-company-fort-collins) for other city pages.
 - [Enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) for pilot and network ranges.
 
 ## FAQ

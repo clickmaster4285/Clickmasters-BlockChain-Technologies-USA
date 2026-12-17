@@ -1,6 +1,6 @@
-# /service/blockchain-development-insurance: Consolidation Package
+# /services/blockchain-development-insurance: Consolidation Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-insurance (legacy `slug: "blockchain-development-insurance"`, `data/services.ts` id 23, ~line 2483; one entry, no duplicate)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-insurance (legacy `slug: "blockchain-development-insurance"`, `data/services.ts` id 23, ~line 2483; one entry, no duplicate)
 **Prepared:** 8 December 2026
 **Status:** decision documented. **Lightweight package** (no content page, no draft). Nothing registered, no redirect added; no file outside this folder edited. The owner applies the redirect.
 
@@ -23,23 +23,23 @@
 
 | From | To | Type |
 |---|---|---|
-| `/service/blockchain-development-insurance` | `/industries/blockchain-development-insurance` | 301 |
+| `/services/blockchain-development-insurance` | `/industries/blockchain-development-insurance` | 301 |
 
 ```json
-"/service/blockchain-development-insurance": "/industries/blockchain-development-insurance"
+"/services/blockchain-development-insurance": "/industries/blockchain-development-insurance"
 ```
 
-Add to `config/content-redirects.json` → `redirects` (one hop via `middleware.ts`; sitemap drops it via `lib/sitemap.ts`). Retire the `data/services.ts` entry (id 23) so the `/service` listing and related cards stop linking to it.
+Add to `config/content-redirects.json` → `redirects` (one hop via `middleware.ts`; sitemap drops it via `lib/sitemap.ts`). Retire the `data/services.ts` entry (id 23) so the `/services` listing and related cards stop linking to it.
 
 ## Internal links to repoint
 
 | # | Source | Line | Current | Action |
 |---|---|---|---|---|
-| 1 | `content/blockchain-development-insurance-seo/11-page-content.md` | ~245 | "[Blockchain for insurance services](/service/blockchain-development-insurance): an overview of our insurance engagements and deliverables." | Self-link after redirect: **remove the item**; rebuild |
+| 1 | `content/blockchain-development-insurance-seo/11-page-content.md` | ~245 | "[Blockchain for insurance services](/services/blockchain-development-insurance): an overview of our insurance engagements and deliverables." | Self-link after redirect: **remove the item**; rebuild |
 | 2 | `data/industries.js` | ~2522 | same bullet | **Remove the item** |
 | 3 | `data/content-pages/blockchain-development-insurance.json` | generated | same bullet | Rebuild |
 | 4 | `data/services.ts` (`enterprise-blockchain-insurance` `internalLinks`) | ~9781 | `/blockchain-development-insurance/` (old format, not rendered) | Optional: `/industries/blockchain-development-insurance` |
-| 5 | `/service` listing, related cards | generated | — | Disappear when the entry is retired |
+| 5 | `/services` listing, related cards | generated | — | Disappear when the entry is retired |
 
 No `config/title-overrides-2026.ts` key for this URL. Planning-doc mentions listed in file 05 §3 (note only).
 

@@ -10,8 +10,8 @@ import { Process } from "@/components/landing/Process";
 import BackToTop from "@/components/ui/BackToTop";
 import { getServiceHubGroups } from "@/lib/related-links";
 
-// /service is a single page listing every service. It used to be paginated;
-// old /service/page/N URLs (rewritten by middleware to ?page=N) 301 here.
+// /services is a single page listing every service. It used to be paginated;
+// old /services/page/N URLs (rewritten by middleware to ?page=N) 301 here.
 type ServicesIndexProps = {
   searchParams?: Promise<{ page?: string }>;
 };
@@ -21,7 +21,7 @@ export async function generateMetadata() {
     title: "Blockchain & Web3 Development Services",
     description:
       "End-to-end blockchain engineering and product teams that ship secure, performant systems: smart contracts, indexers, wallets, and Web3 UX.",
-    path: "/service",
+    path: "/services",
   });
 }
 
@@ -29,7 +29,7 @@ export default async function ServicesIndex({
   searchParams,
 }: ServicesIndexProps) {
   const resolvedSearchParams = await searchParams;
-  if (resolvedSearchParams?.page !== undefined) permanentRedirect("/service");
+  if (resolvedSearchParams?.page !== undefined) permanentRedirect("/services");
   return (
     <div className="min-h-screen bg-background text-foreground">
       <Navbar />

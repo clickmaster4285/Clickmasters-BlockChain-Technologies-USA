@@ -2,7 +2,7 @@
   "key": "blockchain-private-equity-venture-capital",
   "source": "blockchain-private-equity-venture-capital-seo/11-page-content.md",
   "h1": "Private Equity and Venture Capital Fund Tokenization: LP Interests, Feeder Vehicles and Transfer Rules",
-  "path": "/service/blockchain-private-equity-venture-capital",
+  "path": "/services/blockchain-private-equity-venture-capital",
   "navLabel": "PE and VC Fund Tokenization",
   "kicker": "Asset Tokenization",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

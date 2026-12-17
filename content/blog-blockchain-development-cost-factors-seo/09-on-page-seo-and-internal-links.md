@@ -29,10 +29,10 @@
 
 | Anchor (exact) | Target | Link 1 (exact) | Link 2 | Total on page* |
 |---|---|---|---|---|
-| blockchain development services | /service/blockchain-development-services | Intro paragraph 2 | Partner H2: "blockchain development" | 5 |
-| custom blockchain development services | /service/cosmos-sdk-appchain-development | Factors H2, "Chain choice" paragraph | Partner H2: "application-specific chains" | 4 |
-| blockchain app development | /service/web3-mobile-app-development | Budget H2, layer 3 | Partner H2: "web and mobile apps for blockchain products" | 4 |
-| smart contract development services | /service/smart-contract-development | Budget H2, layer 2 | Partner H2: "smart contract development" | 5 |
+| blockchain development services | /services/blockchain-development-services | Intro paragraph 2 | Partner H2: "blockchain development" | 5 |
+| custom blockchain development services | /services/cosmos-sdk-appchain-development | Factors H2, "Chain choice" paragraph | Partner H2: "application-specific chains" | 4 |
+| blockchain app development | /services/web3-mobile-app-development | Budget H2, layer 3 | Partner H2: "web and mobile apps for blockchain products" | 4 |
+| smart contract development services | /services/smart-contract-development | Budget H2, layer 2 | Partner H2: "smart contract development" | 5 |
 | enterprise blockchain development solutions | /services/enterprise-blockchain-solutions | Budget H2, closing paragraph | Partner H2: "permissioned networks for companies" | 5 |
 | blockchain integration solutions | /process/blockchain-oracle-integration | Budget H2, layer 4 | Partner H2: "ERP, oracle and data integrations" | 4 |
 
@@ -40,7 +40,7 @@
 
 ## 4. Other internal links (24 unique destinations in the body)
 
-/cost/blockchain-development-cost (×3) · /cost · /cost/smart-contract-development-cost · /cost/web3-development-cost · /cost/enterprise-blockchain-cost · /cost/crypto-wallet-development-cost · /calculators/blockchain-development-cost-estimator · /calculators/blockchain-gas-calculator · /listicles/how-to-calculate-blockchain-gas-costs · /howto/how-to-choose-blockchain-development-company · /process · /process/blockchain-architecture-design · /process/smart-contract-audit-process · /service/blockchain-qa-testing-strategy · /service/blockchain-engineering · the three other blogs · /contact. All returned 200 on 5 Dec 2026.
+/cost/blockchain-development-cost (×3) · /cost · /cost/smart-contract-development-cost · /cost/web3-development-cost · /cost/enterprise-blockchain-cost · /cost/crypto-wallet-development-cost · /calculators/blockchain-development-cost-estimator · /calculators/blockchain-gas-calculator · /listicles/how-to-calculate-blockchain-gas-costs · /howto/how-to-choose-blockchain-development-company · /process · /process/blockchain-architecture-design · /process/smart-contract-audit-process · /services/blockchain-qa-testing-strategy · /services/blockchain-engineering · the three other blogs · /contact. All returned 200 on 5 Dec 2026.
 
 ## 5. Inbound links to add (not done; owner decision)
 

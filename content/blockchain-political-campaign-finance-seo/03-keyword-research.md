@@ -29,11 +29,11 @@ Can a federal campaign accept cryptocurrency? How is a crypto contribution value
 |---|---|
 | blockchain for government, election records, blockchain voting / e-voting | `/industries/blockchain-development-government` (and it states we do not build voting systems) |
 | accept crypto payments (businesses) | `/howto/how-to-accept-crypto-payments` |
-| crypto payment gateway development | `/service/crypto-payment-gateway-development` |
-| crypto KYC / KYC AML | `/service/crypto-exchange-kyc-aml` |
-| crypto AML compliance, wallet screening | `/service/crypto-exchange-aml-compliance` |
-| crypto donations (charities), nonprofit donor engagement | `/service/blockchain-nonprofit-donor-engagement` |
-| crypto tax reporting, 1099-DA | `/service/crypto-tax-reporting-integration` |
+| crypto payment gateway development | `/services/crypto-payment-gateway-development` |
+| crypto KYC / KYC AML | `/services/crypto-exchange-kyc-aml` |
+| crypto AML compliance, wallet screening | `/services/crypto-exchange-aml-compliance` |
+| crypto donations (charities), nonprofit donor engagement | `/services/blockchain-nonprofit-donor-engagement` |
+| crypto tax reporting, 1099-DA | `/services/crypto-tax-reporting-integration` |
 | wallet key management, multisig | `/process/crypto-wallet-key-management` |
 | enterprise blockchain cost | `/cost/enterprise-blockchain-cost` |
 

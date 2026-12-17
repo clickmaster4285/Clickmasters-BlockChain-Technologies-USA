@@ -9,7 +9,7 @@
 | SEO title | Multi-Tranche Tokenization and Waterfalls \| Clickmasters (56 chars, 505px) |
 | Meta description | Multi-tranche tokenization built as contracts: senior and junior tranche tokens, waterfalls, arrears, bottom-up losses, OC/IC triggers and pull payouts. (152 chars) |
 | H1 | Multi-Tranche Tokenization: Waterfall Smart Contract Architecture (65 chars) |
-| URL | /service/asset-tokenization-multi-tranche-architecture (unchanged) |
+| URL | /services/asset-tokenization-multi-tranche-architecture (unchanged) |
 | Breadcrumb | Home › Services › Multi-Tranche Tokenization |
 | Kicker | Asset Tokenization |
 | OG image | /images/asset-tokenization-multi-tranche-architecture/og-asset-tokenization-multi-tranche-architecture.webp |
@@ -36,7 +36,7 @@
 
 > - **Who this is for:** issuers, credit fund managers, structurers and fund administrators putting senior and junior (or A/B note) interests on-chain, and teams that inherited a tranche contract they no longer trust.
 > - **The short version:** a tranche is a place in a payment queue, not a promised return. The hard part is not minting the tokens; it is making sure a shortfall is carried forward, principal is never paid twice, losses hit the right class, and a trigger can switch the waterfall when the deal documents say so.
-> - **Platform-wide questions** such as investor onboarding, custody, registers and dashboards are covered on our [asset tokenization platform](/service/asset-tokenization-platform) page. This page is the tranche and waterfall layer.
+> - **Platform-wide questions** such as investor onboarding, custody, registers and dashboards are covered on our [asset tokenization platform](/services/asset-tokenization-platform) page. This page is the tranche and waterfall layer.
 
 ---
 
@@ -56,7 +56,7 @@ Three points shape everything that follows:
 2. **Subordination is the protection.** The junior balance is the buffer that absorbs losses before the senior class is touched. Many deals test that buffer as a ratio (overcollateralization, or a minimum junior share), and a breach changes how cash is paid.
 3. **Every tranche interest is a security.** Different tranches can have different investors, exemptions and transfer rules. The software enforces the rules your counsel sets; it does not decide them.
 
-Tranching is mostly a structured-credit pattern (loan pools, receivables, trade finance, private credit funds). Property funds use it too; single-property offerings usually do not. For those, see our [real estate tokenization platform](/service/real-estate-tokenization-platform) page.
+Tranching is mostly a structured-credit pattern (loan pools, receivables, trade finance, private credit funds). Property funds use it too; single-property offerings usually do not. For those, see our [real estate tokenization platform](/services/real-estate-tokenization-platform) page.
 
 ## How a Payment Waterfall Works
 
@@ -305,10 +305,10 @@ How an engagement runs:
 
 1. **Discovery with your counsel, administrator and trustee:** the term sheet or indenture, the waterfall as written, triggers, exemptions per class, and who holds which key.
 2. **Waterfall specification:** each payment step and trigger traced to the clause that defines it, with the documents' worked examples turned into test cases.
-3. **Build:** per-class tokens and transfer rules, vaults if needed, the calculation service, the proposal and approval flow and the distribution contract. Built with [smart contract development](/service/smart-contract-development) practices we use across projects.
+3. **Build:** per-class tokens and transfer rules, vaults if needed, the calculation service, the proposal and approval flow and the distribution contract. Built with [smart contract development](/services/smart-contract-development) practices we use across projects.
 4. **Validation:** parallel runs of the model against the administrator's existing spreadsheet, plus shortfall, default, recovery, trigger breach and cure, and rounding scenarios.
 5. **Audit and launch:** an independent audit of a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** period postings, trigger changes and upgrades go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** period postings, trigger changes and upgrades go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the keys and the accounts throughout.
 
@@ -318,9 +318,9 @@ Our [asset tokenization cost guide](/cost/asset-tokenization-cost) explains what
 
 ## Related
 
-- [Asset tokenization platform](/service/asset-tokenization-platform) for onboarding, custody, registers and dashboards around the tranches.
-- [Real estate tokenization platform](/service/real-estate-tokenization-platform) for property SPVs and rent distributions.
-- [REIT tokenization](/service/blockchain-reit-tokenization) for fund-level property structures.
+- [Asset tokenization platform](/services/asset-tokenization-platform) for onboarding, custody, registers and dashboards around the tranches.
+- [Real estate tokenization platform](/services/real-estate-tokenization-platform) for property SPVs and rent distributions.
+- [REIT tokenization](/services/blockchain-reit-tokenization) for fund-level property structures.
 - [Asset tokenization legal structure](/process/asset-tokenization-legal-structure) for how the legal wrapper and the token fit together.
 - [Hire a security token developer](/hire/hire-security-token-developer) if you are building the team yourself.
 - [Blockchain regulatory glossary](/glossary/regulatory-glossary) for terms such as accredited investor and Regulation S.

@@ -69,11 +69,11 @@ Each use case lists the mechanism and what changes for operations. Results depen
 
 ### Food traceability records for FSMA 204
 
-Mechanism: each partner records the Key Data Elements for its Critical Tracking Events (harvesting, cooling, initial packing, first land-based receiving, shipping, receiving and transformation) against a traceability lot code. The ledger holds event fingerprints and lot links, and full records stay in each partner's system. Outcome: the electronic sortable spreadsheet the FDA can request within 24 hours is built from one shared event history instead of emails to suppliers. See [blockchain for food and beverage companies](/service/blockchain-development-food-safety).
+Mechanism: each partner records the Key Data Elements for its Critical Tracking Events (harvesting, cooling, initial packing, first land-based receiving, shipping, receiving and transformation) against a traceability lot code. The ledger holds event fingerprints and lot links, and full records stay in each partner's system. Outcome: the electronic sortable spreadsheet the FDA can request within 24 hours is built from one shared event history instead of emails to suppliers. See [blockchain for food and beverage companies](/services/blockchain-development-food-safety).
 
 ### Drug serialization and verification under DSCSA
 
-Mechanism: verification requests for a product identifier (GTIN, serial number, lot and expiry) are routed to the manufacturer, and the ledger records the response and each change of ownership. Transaction information moves between partners as GS1 EPCIS events. Outcome: faster saleable-return checks and suspect-product investigations with one audit trail across partners. Many trading partners meet DSCSA through EPCIS exchange without a ledger, so we test that option first. See [blockchain for pharmaceutical manufacturers](/service/blockchain-development-pharmaceutical).
+Mechanism: verification requests for a product identifier (GTIN, serial number, lot and expiry) are routed to the manufacturer, and the ledger records the response and each change of ownership. Transaction information moves between partners as GS1 EPCIS events. Outcome: faster saleable-return checks and suspect-product investigations with one audit trail across partners. Many trading partners meet DSCSA through EPCIS exchange without a ledger, so we test that option first. See [blockchain for pharmaceutical manufacturers](/services/blockchain-development-pharmaceutical).
 
 ### Forced-labor and origin evidence for UFLPA
 
@@ -146,7 +146,7 @@ There is no default chain for supply chain work. The choice follows from who the
 | Ethereum layer 2 anchoring | Public rollup that settles to Ethereum | Periodic anchoring of fingerprints from a private system; consumer-facing verification | Never post raw data. Check each network's sequencer and upgrade controls |
 | Shared database with signed audit log | Central operator, no blockchain | One trusted party runs the system, or an existing industry network already meets the rule | Partners must trust the operator. Usually cheaper and faster to build |
 
-Many networks combine options: confidential events on a permissioned ledger, with fingerprints anchored to a public chain so third parties can check them. Our [public vs private blockchain comparison for enterprises](/comparison/public-vs-private-blockchain-enterprise) sets out the trade-offs, and [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) covers the permissioned build.
+Many networks combine options: confidential events on a permissioned ledger, with fingerprints anchored to a public chain so third parties can check them. Our [public vs private blockchain comparison for enterprises](/comparison/public-vs-private-blockchain-enterprise) sets out the trade-offs, and [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) covers the permissioned build.
 
 ## US Regulatory and Compliance Requirements
 
@@ -241,7 +241,7 @@ We recommend against a ledger in these situations, and we say so in the Fit Asse
 
 ## Related Services for Supply Chain Teams
 
-- [Blockchain consulting](/service/blockchain-consulting): use-case selection, business cases and partner workshops before any build.
+- [Blockchain consulting](/services/blockchain-consulting): use-case selection, business cases and partner workshops before any build.
 - [Enterprise blockchain vendor evaluation](/resources/enterprise-blockchain-vendor-evaluation): questions to ask any traceability vendor, including us.
 
 ## Frequently Asked Questions

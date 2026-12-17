@@ -14,7 +14,7 @@
 | Dated | "2025-06-23", byline "ClickMasters Team", category "Technical", "6 min read" |
 | Images | One generic `/assets/hardware-wallet-integration.webp` |
 | Sources | None linked |
-| Inbound links | `/service/crypto-wallet-development` (×4: "Hardware Wallet Integration" H3 link, "hardware wallet integration", "Hardware wallet connectivity"), `/solution` hub, `/comparison/multisig-vs-hardware-vs-mpc-wallet` (closing paragraph), related cards on `/process/crypto-wallet-key-management`, `/howto/how-to-build-crypto-wallet`, `/service/biometric-wallet-authentication`, `/service` listing |
+| Inbound links | `/services/crypto-wallet-development` (×4: "Hardware Wallet Integration" H3 link, "hardware wallet integration", "Hardware wallet connectivity"), `/solution` hub, `/comparison/multisig-vs-hardware-vs-mpc-wallet` (closing paragraph), related cards on `/process/crypto-wallet-key-management`, `/howto/how-to-build-crypto-wallet`, `/services/biometric-wallet-authentication`, `/services` listing |
 
 ## Errors in the legacy copy
 

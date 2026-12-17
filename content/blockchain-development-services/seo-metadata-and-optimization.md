@@ -1,6 +1,6 @@
 # SEO Metadata and On-Page Optimization
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-services
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-services
 **Primary keyword:** blockchain development services
 
 ---
@@ -26,7 +26,7 @@ Note: existing site titles use the brand suffix `| Clickmasters` (lower-case "m"
 
 ## 3. URL
 
-Keep `/service/blockchain-development-services` unchanged, as instructed. It already contains the exact primary keyword.
+Keep `/services/blockchain-development-services` unchanged, as instructed. It already contains the exact primary keyword.
 
 ## 4. Heading structure
 
@@ -110,7 +110,7 @@ Use JSON-LD in the `<head>`. **Don't add `aggregateRating` or `review` markup** 
 {
   "@context": "https://schema.org",
   "@type": "Service",
-  "@id": "https://clickmastersblockchaintechnologies.com/service/blockchain-development-services#service",
+  "@id": "https://clickmastersblockchaintechnologies.com/services/blockchain-development-services#service",
   "name": "Blockchain Development Services",
   "serviceType": "Blockchain software development",
   "description": "End-to-end blockchain development services: feasibility and architecture, custom and permissioned blockchain networks, smart contracts, dApps, blockchain integration, security testing and post-launch operations.",
@@ -122,18 +122,18 @@ Use JSON-LD in the `<head>`. **Don't add `aggregateRating` or `review` markup** 
     "email": "sales@clickmastersblockchaintechnologies.com"
   },
   "areaServed": { "@type": "Country", "name": "United States" },
-  "url": "https://clickmastersblockchaintechnologies.com/service/blockchain-development-services",
+  "url": "https://clickmastersblockchaintechnologies.com/services/blockchain-development-services",
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "Blockchain development services",
     "itemListElement": [
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom Blockchain Development" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Blockchain Software and Application Development" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Smart Contract Development", "url": "https://clickmastersblockchaintechnologies.com/service/smart-contract-development" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Smart Contract Development", "url": "https://clickmastersblockchaintechnologies.com/services/smart-contract-development" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "dApp Development" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Web3 Development", "url": "https://clickmastersblockchaintechnologies.com/service/web3-development-company" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Web3 Development", "url": "https://clickmastersblockchaintechnologies.com/services/web3-development-company" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Enterprise Blockchain Development", "url": "https://clickmastersblockchaintechnologies.com/services/enterprise-blockchain-solutions" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Blockchain Consulting", "url": "https://clickmastersblockchaintechnologies.com/service/blockchain-consulting" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Blockchain Consulting", "url": "https://clickmastersblockchaintechnologies.com/services/blockchain-consulting" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Blockchain Integration" } }
     ]
   }
@@ -170,7 +170,7 @@ Mark up the 13 on-page FAQs, with question and answer text matching the visible 
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://clickmastersblockchaintechnologies.com/" },
     { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://clickmastersblockchaintechnologies.com/solution" },
-    { "@type": "ListItem", "position": 3, "name": "Blockchain Development Services", "item": "https://clickmastersblockchaintechnologies.com/service/blockchain-development-services" }
+    { "@type": "ListItem", "position": 3, "name": "Blockchain Development Services", "item": "https://clickmastersblockchaintechnologies.com/services/blockchain-development-services" }
   ]
 }
 ```

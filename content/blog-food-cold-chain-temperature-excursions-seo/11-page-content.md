@@ -7,7 +7,7 @@ Meta description: What to do when a refrigerated food shipment or cold room goes
 URL: /blogs/food-cold-chain-temperature-excursions
 Breadcrumb: Home › Blog › Food Cold Chain Temperature Excursions
 Primary keyword: cold chain temperature excursion (food); secondary: food temperature excursion management, temperature deviation in food transportation, cold chain corrective actions, refrigerated transport temperature monitoring, product temperature vs air temperature, EPCIS sensor data, food cold chain monitoring
-Supports: /service/blockchain-development-food-safety (keeps "food safety blockchain", "FSMA 204 blockchain"). Not targeted: logistics blockchain and freight cold chain records (/industries/blockchain-development-logistics), cross-industry traceability (/industries/blockchain-development-supply-chain), FDA Food Code retail holding temperatures.
+Supports: /services/blockchain-development-food-safety (keeps "food safety blockchain", "FSMA 204 blockchain"). Not targeted: logistics blockchain and freight cold chain records (/industries/blockchain-development-logistics), cross-industry traceability (/industries/blockchain-development-supply-chain), FDA Food Code retail holding temperatures.
 Regulatory statements are labelled as rule (21 CFR text), guidance (FDA 2010 guidance, non-binding) or industry practice (GCCA). No universal temperature limits. Not legal, regulatory or food safety advice.
 Author: Clickmasters Blockchain Team · Published 16 December 2026
 -->
@@ -148,7 +148,7 @@ An excursion record is only useful if it can be tied to the product. Most of tha
 
 GS1's [EPCIS 2.0 standard](https://ref.gs1.org/standards/epcis/) (ratified June 2022) added a `sensorElement` for this. An event such as shipping, storing or receiving can carry `sensorReport` entries with a measurement type such as `gs1:Temperature` from the [Core Business Vocabulary](https://ref.gs1.org/standards/cbv/), a unit, minimum, maximum or mean values over a start and end time, the device ID, and a `rawData` link to the full readings. An alert can be expressed with an exception value such as `gs1:ALARM_CONDITION`. The standard advises against putting raw sensor data in EPCIS events: share an aggregated, business-oriented summary and point to the raw data. The standard also notes that an event's time records when the business step happened, not when a sensor reading was taken, so sensor times go in their own fields. GS1's [implementation guideline](https://ref.gs1.org/guidelines/epcis-cbv/) includes a worked example that reports minimum and maximum temperatures for each storage move of a pallet.
 
-When records like these are shared among the partners who handled a lot, [blockchain-based food traceability systems](/service/blockchain-development-food-safety) and conventional platforms can both answer the question that matters in an excursion: which lots were in the affected trailer or room, and who has them now.
+When records like these are shared among the partners who handled a lot, [blockchain-based food traceability systems](/services/blockchain-development-food-safety) and conventional platforms can both answer the question that matters in an excursion: which lots were in the affected trailer or room, and who has them now.
 
 ## Where IoT, EPCIS and a Shared Ledger Fit
 
@@ -227,7 +227,7 @@ Record the device ID against the shipment, pallet and lot codes when the load is
 
 ## Conclusion
 
-Handling a temperature excursion is a procedure, not a reading: contain the problem, hold the product, tie the readings to lots, check that the readings can be trusted, measure the product, and let a qualified person decide and document the outcome. Good monitoring, clear specifications and lot-level records make that faster and easier to defend. Where several companies handle the same lots and need to trust one shared history of readings, handoffs and decisions, [food safety blockchain development](/service/blockchain-development-food-safety) can add a shared evidence layer on top of the monitoring and traceability systems you already run, not in place of them.
+Handling a temperature excursion is a procedure, not a reading: contain the problem, hold the product, tie the readings to lots, check that the readings can be trusted, measure the product, and let a qualified person decide and document the outcome. Good monitoring, clear specifications and lot-level records make that faster and easier to defend. Where several companies handle the same lots and need to trust one shared history of readings, handoffs and decisions, [food safety blockchain development](/services/blockchain-development-food-safety) can add a shared evidence layer on top of the monitoring and traceability systems you already run, not in place of them.
 
 ## Sources
 

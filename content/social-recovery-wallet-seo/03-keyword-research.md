@@ -32,15 +32,15 @@ No GSC keyword file exists for this URL in `content/gsc-keywords/`.
 
 | Keyword | Owner |
 |---|---|
-| crypto wallet development; smart account wallet development; MPC wallet | `/service/crypto-wallet-development` (hub; linked 2×, anchors only) |
-| passkey wallet; passkey wallet recovery; biometric wallet authentication; WebAuthn signer | `/service/biometric-wallet-authentication` |
-| hardware wallet integration | `/service/hardware-wallet-integration` |
+| crypto wallet development; smart account wallet development; MPC wallet | `/services/crypto-wallet-development` (hub; linked 2×, anchors only) |
+| passkey wallet; passkey wallet recovery; biometric wallet authentication; WebAuthn signer | `/services/biometric-wallet-authentication` |
+| hardware wallet integration | `/services/hardware-wallet-integration` |
 | crypto wallet key management (HSM, MPC, custodial) | `/process/crypto-wallet-key-management` |
 | multisig vs MPC vs hardware wallet | `/comparison/multisig-vs-hardware-vs-mpc-wallet` |
 | custodial vs non-custodial wallet | `/comparison/custodial-vs-non-custodial-wallet` |
-| Web3 mobile app development; embedded wallets | `/service/web3-mobile-app-development` |
-| crypto wallet push notifications | `/service/crypto-wallet-push-notifications` |
-| blockchain disaster recovery planning | `/service/blockchain-disaster-recovery-planning` |
+| Web3 mobile app development; embedded wallets | `/services/web3-mobile-app-development` |
+| crypto wallet push notifications | `/services/crypto-wallet-push-notifications` |
+| blockchain disaster recovery planning | `/services/blockchain-disaster-recovery-planning` |
 | crypto wallet development cost; web3 development cost | `/cost/crypto-wallet-development-cost`, `/cost/web3-development-cost` |
 
 ## Question set (PAA-style, inferred)

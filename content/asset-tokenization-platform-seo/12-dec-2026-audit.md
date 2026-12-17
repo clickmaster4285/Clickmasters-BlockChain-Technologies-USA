@@ -1,6 +1,6 @@
 # Asset Tokenization Platform: audit and changes, 12 December 2026
 
-- **Page:** /service/asset-tokenization-platform
+- **Page:** /services/asset-tokenization-platform
 - **Source:** 08-new-asset-tokenization-platform-content.md
 - **Primary keyword:** asset tokenization platform development
 - **Status:** changes are built locally only. They aren't live until the branch is committed and deployed.
@@ -46,7 +46,7 @@ Related legacy pages had factual or claim problems:
   - "largest use case… SEC's relatively clear guidance".
 - **FAQ** (/faqs/asset-tokenization-faq): Reg A shown as a single "$75M cap"; ERC-1400 presented as the default standard.
 - **Legal structure** (/process/asset-tokenization-legal-structure): "criminal prosecution" framing; Reg A shown as a single cap; the ERC-1400 description; "registered crowdfunding portal" only.
-- **Legacy service card** (data/services.ts id 8, which renders on the /service directory):
+- **Legacy service card** (data/services.ts id 8, which renders on the /services directory):
   - named KYC/ATS vendors;
   - prices and timelines;
   - "ERC-1400 security tokens";
@@ -110,6 +110,6 @@ The service page already covered the gaps they leave:
 ## Not changed / needs owner input
 
 - `[CONFIRM]` and `[LEGAL REVIEW]` markers in 08 still apply. Securities counsel should review the regulation section and the FAQ.
-- The /service hub intro still says "1,000+ projects since 2022". It's site-wide and was left unchanged.
+- The /services hub intro still says "1,000+ projects since 2022". It's site-wide and was left unchanged.
 - The duplicate legacy record (data/services.ts, second "asset-tokenization-platform" entry) is removed by `dedupeBySlug` and never renders. It still contains "since 2022" and a BCG forecast. Deleting it is a separate clean-up decision.
 - No keyword volumes or rankings: Ubersuggest wasn't authorised and GSC wasn't connected.

@@ -1,13 +1,13 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
-Page type: service page (no nav item). Employee equity and token compensation page; sits under the asset tokenization pillar (/service/asset-tokenization-platform), which already links here as "ESOP tokenization".
+Page type: service page (no nav item). Employee equity and token compensation page; sits under the asset tokenization pillar (/services/asset-tokenization-platform), which already links here as "ESOP tokenization".
 SEO title: ESOP Tokenization: On-Chain Options, Vesting | Clickmasters
 Meta description: ESOP tokenization for US companies: on-chain stock ledgers, option and RSU records, vesting and token grants, built around Rule 701, 409A and 83(b).
-URL: /service/employee-stock-option-tokenization-esop
+URL: /services/employee-stock-option-tokenization-esop
 Breadcrumb: Home › Services › ESOP Tokenization
 Primary keyword: ESOP tokenization (secondary: tokenized employee equity, tokenized stock options, on-chain cap table, blockchain stock ledger, employee token grants, token vesting for employees, restricted token grants, equity vesting smart contract)
-Not targeted (owned elsewhere): "asset tokenization platform" / "asset tokenization company" (/service/asset-tokenization-platform, pillar), "asset tokenization cost" (/cost/asset-tokenization-cost), "asset tokenization legal structure" / SPVs (/process/asset-tokenization-legal-structure), "multi-tranche tokenization" (/service/asset-tokenization-multi-tranche-architecture), token launch vesting and tokenomics (/howto/how-to-launch-a-token), "token vesting attack vectors" (/service/defi-vesting-attack-vectors), stablecoin payroll and contractor payouts (/industries/blockchain-development-hr), fund and portfolio cap tables for investors (/service/blockchain-private-equity-venture-capital), "blockchain development for startups" (/service/blockchain-development-startups).
+Not targeted (owned elsewhere): "asset tokenization platform" / "asset tokenization company" (/services/asset-tokenization-platform, pillar), "asset tokenization cost" (/cost/asset-tokenization-cost), "asset tokenization legal structure" / SPVs (/process/asset-tokenization-legal-structure), "multi-tranche tokenization" (/services/asset-tokenization-multi-tranche-architecture), token launch vesting and tokenomics (/howto/how-to-launch-a-token), "token vesting attack vectors" (/services/defi-vesting-attack-vectors), stablecoin payroll and contractor payouts (/industries/blockchain-development-hr), fund and portfolio cap tables for investors (/services/blockchain-private-equity-venture-capital), "blockchain development for startups" (/services/blockchain-development-startups).
 Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No clients, cap table providers or transfer agents claimed. Price: labelled starting points copied from /cost/asset-tokenization-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, "compliant". Not legal, tax or securities advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
@@ -192,7 +192,7 @@ contract TokenGrantVesting is AccessControl {
 }
 ```
 
-A production version also needs a way to change the beneficiary wallet when an employee loses keys, tax withholding at release, a pause, and events your payroll system reads to report each release as wages. The admin role should sit with a multisig, not one person. The sketch compiles with Solidity 0.8.28 and OpenZeppelin Contracts 5.4.0; it is illustrative, not tested or audited. For the attacks production vesting contracts face, see [token vesting attack vectors](/service/defi-vesting-attack-vectors).
+A production version also needs a way to change the beneficiary wallet when an employee loses keys, tax withholding at release, a pause, and events your payroll system reads to report each release as wages. The admin role should sit with a multisig, not one person. The sketch compiles with Solidity 0.8.28 and OpenZeppelin Contracts 5.4.0; it is illustrative, not tested or audited. For the attacks production vesting contracts face, see [token vesting attack vectors](/services/defi-vesting-attack-vectors).
 
 ## Transfer Restrictions and Secondary Sales
 
@@ -201,7 +201,7 @@ Employees often ask whether a token means they can sell. Usually not yet. Shares
 - **Default deny:** transfers are blocked unless a rule allows them: a company-approved tender offer, a sale under a named exemption, a transfer to a trust or family member the plan permits.
 - **Holding periods:** computed from the acquisition date recorded at exercise, so a Rule 144 resale cannot be approved early.
 - **Right of first refusal:** a proposed sale opens a window for the company (and, if the bylaws say so, other holders) before the buyer is recorded.
-- **Approved buyers only:** where a sale is allowed, the buyer's identity and eligibility checks run before the transfer, as on our [crypto exchange KYC and AML](/service/crypto-exchange-kyc-aml) page.
+- **Approved buyers only:** where a sale is allowed, the buyer's identity and eligibility checks run before the transfer, as on our [crypto exchange KYC and AML](/services/crypto-exchange-kyc-aml) page.
 
 Where a company wants regular liquidity for employees, the usual route is a company-run tender offer or a sale through a regulated platform, and the ledger records the result. Building an open market for private company shares is a broker-dealer and trading-venue question for counsel, not a feature to switch on.
 
@@ -244,7 +244,7 @@ How an engagement runs:
 3. **Build and integration:** contracts, portal, payroll and cap table connections, and daily reconciliation.
 4. **Migration and testing:** the existing cap table loaded and reconciled share by share; tests for terminations, accelerations, lost wallets, blocked transfers and a full exercise.
 5. **Launch:** contracts are independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** new grants, plan amendments and financing rounds go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** new grants, plan amendments and financing rounds go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the contracts and admin keys, and the equity data throughout.
 
@@ -254,13 +254,13 @@ Our [asset tokenization cost guide](/cost/asset-tokenization-cost) lists develop
 
 ## Related
 
-- [Asset tokenization platform](/service/asset-tokenization-platform) for tokenized funds, real estate and other investor-facing securities.
+- [Asset tokenization platform](/services/asset-tokenization-platform) for tokenized funds, real estate and other investor-facing securities.
 - [Asset tokenization legal structure](/process/asset-tokenization-legal-structure) for how offerings and SPVs are set up.
 - [Asset tokenization cost](/cost/asset-tokenization-cost) for the full price ranges.
 - [How to launch a token](/howto/how-to-launch-a-token) for tokenomics and vesting for team and investor allocations at launch.
-- [Token vesting attack vectors](/service/defi-vesting-attack-vectors) for the security patterns vesting contracts need.
+- [Token vesting attack vectors](/services/defi-vesting-attack-vectors) for the security patterns vesting contracts need.
 - [Blockchain for HR](/industries/blockchain-development-hr) for stablecoin pay and verified work records.
-- [Blockchain development for startups](/service/blockchain-development-startups) for the wider build, from MVP to launch.
+- [Blockchain development for startups](/services/blockchain-development-startups) for the wider build, from MVP to launch.
 
 ## FAQ
 

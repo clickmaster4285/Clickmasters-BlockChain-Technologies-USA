@@ -7,7 +7,7 @@
 | Title | Smart Contract Design Patterns for Solidity \| Clickmasters (58 chars) | `config/title-overrides-2026.ts`, `pages.mjs` meta.title |
 | Description | Smart contract design patterns for Solidity: access control, checks-effects-interactions, pull payments, proxies, clones, oracle guards and anti-patterns. (154 chars) | `config/description-overrides.ts`, `pages.mjs` |
 | H1 | Smart Contract Design Patterns: Access Control, Reentrancy, Upgrades and Oracles | `pages.mjs` h1 and file 11 |
-| Canonical | /service/smart-contract-design-patterns | Route default |
+| Canonical | /services/smart-contract-design-patterns | Route default |
 | OG image | og-smart-contract-design-patterns.webp (1200×630) | `pages.mjs` og |
 
 ## Heading tree (rendered, checked on a local dev server, 9 Dec 2026)
@@ -42,13 +42,13 @@
 | smart contract upgrade patterns guide | /calculators/smart-contract-upgrade-patterns | Key points, Upgradeability, Related |
 | upgradeable vs immutable comparison | /comparison/upgradeable-vs-immutable-smart-contracts | Upgradeability, Related |
 | blockchain technical due diligence | /tools/blockchain-technical-due-diligence | How We Build It |
-| blockchain QA and testing | /service/blockchain-qa-testing-strategy | How We Build It step 4 |
+| blockchain QA and testing | /services/blockchain-qa-testing-strategy | How We Build It step 4 |
 | smart contract audit process | /process/smart-contract-audit-process | How We Build It step 5, Related |
-| blockchain maintenance and support | /service/blockchain-post-launch-support | How We Build It step 6 |
+| blockchain maintenance and support | /services/blockchain-post-launch-support | How We Build It step 6 |
 | smart contract development cost guide | /cost/smart-contract-development-cost | Cost |
-| Smart contract development | /service/smart-contract-development | Related |
+| Smart contract development | /services/smart-contract-development | Related |
 | DeFi protocol security | /process/defi-protocol-security | Related |
-| DeFi development company | /service/defi-development-company | Related |
+| DeFi development company | /services/defi-development-company | Related |
 | Book a Free Strategy Call | /contact | Hero, closing |
 
 All destinations exist (seo-validate static: 774 passed, 0 failed; the four legacy destinations also returned 200 on the dev server).
@@ -62,7 +62,7 @@ Ethereum Foundation blog (2016), ethereum.org history, GitHub issue #6995, Parit
 | From | Anchor | Status |
 |---|---|---|
 | `/solution` (content page + `app/solution/page.tsx`) | Smart contract design patterns | Existing |
-| `/service/smart-contract-development` | "design patterns" / "checks-effects-interactions pattern" | Recommended, not applied (other package) |
+| `/services/smart-contract-development` | "design patterns" / "checks-effects-interactions pattern" | Recommended, not applied (other package) |
 | `/tools/smart-contract-security-checklist` sections 1, 6, 8 | "design patterns" | Recommended, not applied |
 | `/calculators/smart-contract-upgrade-patterns` | "smart contract design patterns" | Recommended, not applied |
 

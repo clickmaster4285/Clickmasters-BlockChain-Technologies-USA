@@ -1,6 +1,6 @@
 # Blockchain Project Planning (How We Work › Plan pillar): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-project-planning
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-project-planning
 **Prepared:** 5 December 2026
 **Status:** registered (`pages.mjs`, `data/content-pages/index.ts`, title and description overrides), nav "Plan" heading linked, built (11 sections, 10 FAQs), render-checked on desktop and mobile. 8 original images. Not committed or deployed.
 
@@ -24,8 +24,8 @@
 
 ## The map
 
-- **Plan** (nav heading) → `/service/blockchain-project-planning`
-  - Discovery & Consultation → `/service/blockchain-consulting`
+- **Plan** (nav heading) → `/services/blockchain-project-planning`
+  - Discovery & Consultation → `/services/blockchain-consulting`
   - Architecture & Planning → `/process/blockchain-architecture-design`
 
 Both children show a "How We Work · Plan" card linking back (PillarLinks). Engineering, Web3, advisory and businesses pillars link here.

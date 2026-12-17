@@ -9,7 +9,7 @@
 | SEO title | Corpus Christi Blockchain Development Company \| Clickmasters (60 chars, passes the 561px check) |
 | Meta description | Remote blockchain development for Corpus Christi crude and LNG exporters and terminals: shared cargo records, inspection evidence, no local office. (147 chars) |
 | H1 | Blockchain Development Company for Corpus Christi: Export Cargo Records, Inspection Evidence and LNG Methane Data |
-| URL | /service/blockchain-development-company-corpus-christi (unchanged; no /faqs redirect exists for this slug) |
+| URL | /services/blockchain-development-company-corpus-christi (unchanged; no /faqs redirect exists for this slug) |
 | Breadcrumb | Home › Services › Blockchain Development in Corpus Christi |
 | Kicker | Corpus Christi, Texas |
 | OG image | /images/blockchain-development-company-corpus-christi/og-blockchain-development-company-corpus-christi.webp |
@@ -175,10 +175,10 @@ How an engagement runs:
 
 1. **Discovery:** one cargo type, its companies and documents, who verifies what, and what your counsel and buyers have asked for.
 2. **Use case assessment:** whether a shared ledger is worth it compared with an inspection portal or an integration; written either way.
-3. **Specification:** data map and on-chain field list, platform choice (usually a permissioned network such as [Hyperledger Fabric](/service/hyperledger-fabric-network-setup) or a private EVM network), hosting, retention plan, governance rules and integrations; see [blockchain architecture design](/process/blockchain-architecture-design).
+3. **Specification:** data map and on-chain field list, platform choice (usually a permissioned network such as [Hyperledger Fabric](/services/hyperledger-fabric-network-setup) or a private EVM network), hosting, retention plan, governance rules and integrations; see [blockchain architecture design](/process/blockchain-architecture-design).
 4. **Pilot build:** one grade or one LNG buyer with a few counterparties, synthetic data first, then real data loaded by your team.
 5. **Launch:** smart contract code is independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** new counterparties, cargo types and rule changes go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** new counterparties, cargo types and rule changes go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, keys, data and cloud accounts throughout.
 
@@ -189,11 +189,11 @@ Our [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) lists a
 ## Related
 
 - [Blockchain development for energy](/industries/blockchain-development-energy) for renewable energy certificates, carbon credits and energy trading.
-- [Commodity tokenization](/service/commodity-tokenization) if you want tokens that represent commodities, rather than records about cargoes.
+- [Commodity tokenization](/services/commodity-tokenization) if you want tokens that represent commodities, rather than records about cargoes.
 - [Blockchain development for logistics](/industries/blockchain-development-logistics) for freight documents and carrier payments.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks.
-- [Blockchain consulting](/service/blockchain-consulting) for a use case assessment on its own.
-- [Blockchain development in Laredo](/service/blockchain-development-company-laredo), [in Shreveport](/service/blockchain-development-company-shreveport), [in Huntsville](/service/blockchain-development-company-huntsville) and [in Fort Collins](/service/blockchain-development-company-fort-collins) for other city pages.
+- [Blockchain consulting](/services/blockchain-consulting) for a use case assessment on its own.
+- [Blockchain development in Laredo](/services/blockchain-development-company-laredo), [in Shreveport](/services/blockchain-development-company-shreveport), [in Huntsville](/services/blockchain-development-company-huntsville) and [in Fort Collins](/services/blockchain-development-company-fort-collins) for other city pages.
 - [Enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) for pilot and network ranges.
 
 ## FAQ
@@ -228,7 +228,7 @@ No. Export information is filed in the Automated Export System by the exporter o
 
 ### Can we tokenize cargoes or emissions certificates?
 
-Possibly, but that is a different product. A token that represents a commodity or a certificate raises securities, commodities and money transmission questions, including the Texas Department of Banking's Supervisory Memorandum 1037 if payments or stablecoins are involved. Your counsel decides first; see our [commodity tokenization](/service/commodity-tokenization) page.
+Possibly, but that is a different product. A token that represents a commodity or a certificate raises securities, commodities and money transmission questions, including the Texas Department of Banking's Supervisory Memorandum 1037 if payments or stablecoins are involved. Your counsel decides first; see our [commodity tokenization](/services/commodity-tokenization) page.
 
 ### How much does a cargo record pilot cost?
 

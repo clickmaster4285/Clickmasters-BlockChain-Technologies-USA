@@ -9,7 +9,7 @@
 | 1 | Building blockchain systems since 2022; 1,000+ projects | **Approved by the user** |
 | 2 | "We do not audit our own code for launch"; an independent firm audits | Site policy, published on the engineering pillar and /process; consistent with /process/smart-contract-audit-process ("An independent audit should be carried out by a party that did not write the code") |
 | 3 | Code, repositories and admin keys owned by the client; "You own every document, test and configuration we produce" | Site policy on the engineering, startups and architecture pages ("Handoff: documents any team or auditor can use") |
-| 4 | Four engagement steps (requirements discussion → scope and terms → assessment → findings review) | Published on /service/blockchain-consulting ("How an engagement works"); no durations added |
+| 4 | Four engagement steps (requirements discussion → scope and terms → assessment → findings review) | Published on /services/blockchain-consulting ("How an engagement works"); no durations added |
 | 5 | 30-minute call with a solution architect | Same CTA as both live sibling pillars and the architecture page |
 | 6 | "We design custody; we do not act as a custodian"; "We are not a CCSS auditor"; no legal advice; no SOC 2 reports | Negative scope statements (limit, not promise) |
 | 7 | Every price | Copied from site pages (file 05 §3) |

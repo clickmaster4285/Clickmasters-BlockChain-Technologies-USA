@@ -102,9 +102,9 @@ The $47,200 in resale royalties alone covered 147% of the build cost. Fans could
 
 ## Related Pages
 
-- [NFT development company](/service/nft-development-company): how we build NFT systems.
+- [NFT development company](/services/nft-development-company): how we build NFT systems.
 - [NFT royalty mechanics](/process/nft-royalty-mechanics): how royalties work and where they fail.
-- [NFT royalty enforcement architecture](/service/nft-royalty-enforcement-architecture): designs that get royalties paid.
+- [NFT royalty enforcement architecture](/services/nft-royalty-enforcement-architecture): designs that get royalties paid.
 - [Blockchain development for media](/industries/blockchain-development-media): rights, royalties, fan access and ticketing.
 - [NFT loyalty program case study](/case-studies/case-study-nft-loyalty-program-retail): ERC-1155 tiers for a restaurant group.
 - [Luxury goods authentication](/case-studies/case-study-luxury-goods-authentication-blockchain): NFC chips and NFT passports.
@@ -140,4 +140,4 @@ $32,000 over 10 weeks. In the first festival, $47,200 of resale royalties covere
 
 Losing ticket value to resale sites or fighting fake tickets at the gate? Tell us your capacity, ticket types and current resale problem, and we will tell you which resale rules we would build first.
 
-**[Book a Free Strategy Call](/contact)** · [Explore NFT development](/service/nft-development-company)
+**[Book a Free Strategy Call](/contact)** · [Explore NFT development](/services/nft-development-company)

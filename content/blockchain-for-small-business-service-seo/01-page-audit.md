@@ -10,7 +10,7 @@
 | Second source entry | `data/services.ts` defines the slug **twice**. The second entry (~line 4271–4332) is **byte-identical** to the first (diffed 8 Dec 2026). `dedupeBySlug` (~line 11444) keeps the first and drops the second, so it never renders. Both must be retired |
 | Title | Override in `config/title-overrides-2026.ts` ~473: "Small Business Blockchain Use Cases \| Clickmasters". Source title: "Blockchain for Small Business — Affordable Options and Use Cases Under $25,000" |
 | Meta description | The entry has no `description`/`excerpt`, so `normalizeService` falls back to the title: the meta description is the title string "Blockchain for Small Business — Affordable Options and Use Cases Under $25,000" |
-| Canonical / robots | Self-canonical `/service/blockchain-for-small-business`; indexable; in `sitemap-services.xml` |
+| Canonical / robots | Self-canonical `/services/blockchain-for-small-business`; indexable; in `sitemap-services.xml` |
 | H1 / hero | Hero title = source title (no `hero` block) |
 | Body (rendered) | Six `text` sections (all six render; `normalizeSections` keeps up to 6, truncated to 320 chars): "SMB-Appropriate Blockchain Applications"; "1. Loyalty program NFTs ($12,000–$18,000)"; "2. Digital invoice with payment milestone release ($8,000–$15,000)"; "3. Product authenticity NFT ($8,000–$20,000)"; "4. Agricultural produce traceability ($10,000–$25,000)"; "What SMBs Should NOT Build". Roughly 330 words of page-specific text |
 | FAQs | One: "Can a small business use a white-label blockchain solution rather than building custom?" |
@@ -51,4 +51,4 @@ Every legacy topic is covered on the industry page, in more depth and with sourc
 
 ## Decision
 
-Not distinct (file 05). 301 `/service/blockchain-for-small-business` → `/industries/blockchain-for-small-business`; retire both `data/services.ts` entries. Owner to apply.
+Not distinct (file 05). 301 `/services/blockchain-for-small-business` → `/industries/blockchain-for-small-business`; retire both `data/services.ts` entries. Owner to apply.

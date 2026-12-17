@@ -1,6 +1,6 @@
 # Cosmos SDK Appchain Development: SEO Content Package
 
-**Target URL:** https://clickmastersblockchaintechnologies.com/service/cosmos-sdk-appchain-development
+**Target URL:** https://clickmastersblockchaintechnologies.com/services/cosmos-sdk-appchain-development
 **Prepared:** 26 November 2026
 **Scope:** new, original service-page content, with all supporting research. Nothing on the live website was modified or published. The existing page's text was read only to avoid cannibalisation and was not reused.
 

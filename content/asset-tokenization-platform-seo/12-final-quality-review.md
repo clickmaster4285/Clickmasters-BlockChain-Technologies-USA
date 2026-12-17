@@ -77,12 +77,12 @@ Regulatory facts that may change soon and need a date check at publication:
 ### 3.4 Site-wide issues found (outside this page; no changes made)
 
 1. **Template content conflicts.** The "Build 3–8 weeks" timeline and "Quick estimate" blocks are shared by all tokenization service pages and contradict the cost guide.
-2. **"SEC compliance" / "SEC-compliant" tags** on /service/real-estate-tokenization-platform and in the current schema.
+2. **"SEC compliance" / "SEC-compliant" tags** on /services/real-estate-tokenization-platform and in the current schema.
 3. **Inaccurate ATS FAQ** on the current target page (replaced in 08). Check whether the same answer appears on sibling pages.
-4. **Return figures** ("12–18% IRR") on /service/asset-tokenization-multi-tranche-architecture, and a "$1.7T AUM" market statistic on /service/private-credit-tokenization. Source the statistic or remove it.
+4. **Return figures** ("12–18% IRR") on /services/asset-tokenization-multi-tranche-architecture, and a "$1.7T AUM" market statistic on /services/private-credit-tokenization. Source the statistic or remove it.
 5. **Case-study headlines** state specific metrics (e.g. "$5M Property, 340 Investors, 22-Day Close") while the body says "illustrative… not verified client results". Headlines should carry the "illustrative" label.
-6. **Missing child page** for private equity and fund tokenization (/service/private-equity-tokenization is 404).
-7. **Duplicate stablecoin pages** (/service/defi-stablecoin-mechanics and /service/defi-stablecoin-mechanisms).
+6. **Missing child page** for private equity and fund tokenization (/services/private-equity-tokenization is 404).
+7. **Duplicate stablecoin pages** (/services/defi-stablecoin-mechanics and /services/defi-stablecoin-mechanisms).
 8. **Slow server responses**: many pages timed out at 60–180 s during research. This affects crawling and Core Web Vitals.
 
 ## 4. Research limitations (summary)

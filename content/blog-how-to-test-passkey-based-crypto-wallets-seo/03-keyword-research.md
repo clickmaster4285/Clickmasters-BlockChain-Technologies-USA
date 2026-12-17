@@ -25,7 +25,7 @@ No search volumes are given: no keyword volume tool was available in this sessio
 
 - "biometric wallet authentication" — owned by the service page (brief rule). Used only as CTA anchor text pointing there.
 - "crypto wallet security testing" as primary — owned by /blogs/crypto-wallet-security-testing-checklist.
-- "social recovery wallet" — owned by /service/social-recovery-wallet.
+- "social recovery wallet" — owned by /services/social-recovery-wallet.
 
 ## Related terms used for topical coverage
 

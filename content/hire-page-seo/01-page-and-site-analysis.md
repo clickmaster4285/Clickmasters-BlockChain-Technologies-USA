@@ -153,12 +153,12 @@ All are dated **2025-06-23**, authored "ClickMasters Team", with read times of 4
 
 | Page | Relationship |
 |---|---|
-| /service/blockchain-development-services | Project-based development, which overlaps the "Project-Based" model |
-| /service/complete-blockchain-services-overview | States the engagement models (fixed-price, dedicated teams, advisory retainers) |
-| /service/blockchain-consulting | Advisory route. Hire visitors who are still deciding belong here |
-| /service/hire-solidity-developer | **Duplicates** /hire/hire-solidity-developer, a hire page inside /service |
-| /service/hire-gamefi-developer, /service/hire-web3-full-stack-developer, /service/hire-dao-governance-consultant | Hire-intent pages under /service (in the services sitemap); overlap with /hire guides |
-| /service/blockchain-development-startups | Overlaps hire-blockchain-developer-startup |
+| /services/blockchain-development-services | Project-based development, which overlaps the "Project-Based" model |
+| /services/complete-blockchain-services-overview | States the engagement models (fixed-price, dedicated teams, advisory retainers) |
+| /services/blockchain-consulting | Advisory route. Hire visitors who are still deciding belong here |
+| /services/hire-solidity-developer | **Duplicates** /hire/hire-solidity-developer, a hire page inside /services |
+| /services/hire-gamefi-developer, /services/hire-web3-full-stack-developer, /services/hire-dao-governance-consultant | Hire-intent pages under /services (in the services sitemap); overlap with /hire guides |
+| /services/blockchain-development-startups | Overlaps hire-blockchain-developer-startup |
 | /solution, /technologies | Problem-led and platform-led routing |
 | /cost/blockchain-development-cost | Cost intent |
 | /process/smart-contract-audit-process | The auditor guide should link here; an independent audit is a separate engagement |

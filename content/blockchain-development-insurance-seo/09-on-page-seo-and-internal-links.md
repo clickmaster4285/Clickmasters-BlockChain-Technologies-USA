@@ -78,20 +78,20 @@ Listed in `10-images.md` (8 images). Each alt describes the diagram's content; n
 | # | Destination | Anchor | Section | Rationale |
 |---|---|---|---|---|
 | 1 | /industries/blockchain-development-agriculture | blockchain development for agriculture | Parametric H3 | Owner of crop programs |
-| 2 | /service/blockchain-insurance-claims-processing | insurance claims processing service | Subrogation H3 | Code-level owner |
-| 3 | /service/enterprise-blockchain-insurance | enterprise blockchain for insurance | Reinsurance H3 | Architecture depth |
-| 4 | /service/asset-tokenization-platform | asset tokenization platform service | ILS H3 | Build components |
+| 2 | /services/blockchain-insurance-claims-processing | insurance claims processing service | Subrogation H3 | Code-level owner |
+| 3 | /services/enterprise-blockchain-insurance | enterprise blockchain for insurance | Reinsurance H3 | Architecture depth |
+| 4 | /services/asset-tokenization-platform | asset tokenization platform service | ILS H3 | Build components |
 | 5 | /process/blockchain-oracle-integration | blockchain oracle integration process | Oracle H3 | Oracle method |
 | 6 | /comparison/blockchain-oracle-comparison | oracle provider comparison | Oracle H3 | Provider choice |
 | 7 | /comparison/public-vs-private-blockchain-enterprise | public and private blockchains for enterprise | Platform H2 | Decision support |
-| 8 | /service/hyperledger-fabric-network-setup | Hyperledger Fabric network setup | Platform H2 | Permissioned option |
+| 8 | /services/hyperledger-fabric-network-setup | Hyperledger Fabric network setup | Platform H2 | Permissioned option |
 | 9 | /process/enterprise-blockchain-governance | enterprise blockchain governance process | Method H2 | Governance |
 | 10 | /process/smart-contract-audit-process | smart contract audit process | Method H2 | Review |
 | 11 | /cost/enterprise-blockchain-cost | enterprise blockchain cost guide | Cost H2 | Line items |
 | 12 | /cost/smart-contract-development-cost | smart contract development cost guide | Cost H2 | Parametric contract cost |
-| 13 | /service/blockchain-development-insurance | Blockchain for insurance services | Related | Duplicate-intent page; one link pending the 301 decision |
-| 14 | /service/smart-contract-development | Smart contract development | Related | Service |
-| 15 | /service/blockchain-consulting | Blockchain consulting | Related | Pre-build |
+| 13 | /services/blockchain-development-insurance | Blockchain for insurance services | Related | Duplicate-intent page; one link pending the 301 decision |
+| 14 | /services/smart-contract-development | Smart contract development | Related | Service |
+| 15 | /services/blockchain-consulting | Blockchain consulting | Related | Pre-build |
 | 16 | /comparison/on-chain-vs-off-chain-storage | On-chain vs off-chain storage | Related | Architecture |
 | 17 | /news/defi-insurance-2025 | DeFi insurance in 2025 | Related | Distinguishes markets |
 | 18 | /industries/blockchain-development-finance | Blockchain development for financial services | Related | Sibling industry |
@@ -104,9 +104,9 @@ Listed in `10-images.md` (8 images). Each alt describes the diagram's content; n
 
 | Source page | Anchor | Where |
 |---|---|---|
-| /service/blockchain-development-insurance | blockchain development for insurance | Intro (or 301 the page here) |
-| /service/blockchain-insurance-claims-processing | insurance blockchain use cases and regulation | Intro paragraph |
-| /service/enterprise-blockchain-insurance | parametric licensing and OFAC screening | Parametric section |
+| /services/blockchain-development-insurance | blockchain development for insurance | Intro (or 301 the page here) |
+| /services/blockchain-insurance-claims-processing | insurance blockchain use cases and regulation | Intro paragraph |
+| /services/enterprise-blockchain-insurance | parametric licensing and OFAC screening | Parametric section |
 | /industries/blockchain-development-agriculture | parametric insurance on blockchain | Crop insurance mention |
 | /news/defi-insurance-2025 | regulated insurance blockchain projects | Closing paragraph |
 | /industries/blockchain-development-healthcare | already links here (claims section) | — |

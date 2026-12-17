@@ -9,7 +9,7 @@
 | Title | Corpus Christi Blockchain Development Company \| Clickmasters | 60 chars; passes `check-titles` (≤60, ≤561px) |
 | Description | Remote blockchain development for Corpus Christi crude and LNG exporters and terminals: shared cargo records, inspection evidence, no local office. | 147 chars (validator limit 155; target ≤152) |
 | H1 | Blockchain Development Company for Corpus Christi: Export Cargo Records, Inspection Evidence and LNG Methane Data | Primary keyword at the start |
-| URL | /service/blockchain-development-company-corpus-christi | Unchanged |
+| URL | /services/blockchain-development-company-corpus-christi | Unchanged |
 | Breadcrumb | Home › Services › Blockchain Development in Corpus Christi | One BreadcrumbList |
 | OG | og-blockchain-development-company-corpus-christi.webp (1200×630) | Rendered in `og:image` |
 
@@ -38,16 +38,16 @@
 | #where-blockchain-fits-in-the-corpus-christi-energy-port-economy | See where blockchain fits … | Hero |
 | /industries/blockchain-development-logistics | blockchain development for logistics | Cargo H2, Related |
 | /industries/blockchain-development-energy | blockchain development for energy | LNG H2, Related |
-| /service/commodity-tokenization | commodity tokenization | FAQ 8, Related |
+| /services/commodity-tokenization | commodity tokenization | FAQ 8, Related |
 | /services/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related |
-| /service/blockchain-consulting | Blockchain consulting | Related |
-| /service/hyperledger-fabric-network-setup | Hyperledger Fabric | How We Build It |
+| /services/blockchain-consulting | Blockchain consulting | Related |
+| /services/hyperledger-fabric-network-setup | Hyperledger Fabric | How We Build It |
 | /process/blockchain-architecture-design | blockchain architecture design | How We Build It |
 | /process/smart-contract-audit-process | smart contract audit process | How We Build It |
-| /service/blockchain-post-launch-support | blockchain maintenance and support | How We Build It |
+| /services/blockchain-post-launch-support | blockchain maintenance and support | How We Build It |
 | /tools/blockchain-technical-due-diligence | blockchain technical due diligence | How We Build It |
 | /cost/enterprise-blockchain-cost | enterprise blockchain cost guide | Cost, Related |
-| /service/blockchain-development-company-laredo, -shreveport, -huntsville, -fort-collins | in Laredo / Shreveport / Huntsville / Fort Collins | Related |
+| /services/blockchain-development-company-laredo, -shreveport, -huntsville, -fort-collins | in Laredo / Shreveport / Huntsville / Fort Collins | Related |
 
 Not linked: `/locations/blockchain-development-houston`, `-austin`, `-dallas` (known errors, 10 §6); case studies (avoid implying local work).
 

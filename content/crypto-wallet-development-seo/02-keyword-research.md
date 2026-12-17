@@ -30,7 +30,7 @@ Priorities come from:
 ### ✅ Primary keyword: **crypto wallet development**
 
 **Rationale:**
-- It is the head term and matches the existing URL slug (`/service/crypto-wallet-development`) and the brief's positioning.
+- It is the head term and matches the existing URL slug (`/services/crypto-wallet-development`) and the brief's positioning.
 - Its SERP is the commercial agency set.
 - "Cryptocurrency wallet development" and the "company" and "services" variants are captured naturally in the H1, the copy and an H2.
 

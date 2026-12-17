@@ -7,7 +7,7 @@
 | Title | Blockchain Testing Services and QA \| Clickmasters | 49 chars; new override in `config/title-overrides-2026.ts` (none existed); primary keyword first |
 | Meta description | Blockchain testing services for smart contracts and dApps: invariant and fuzz testing, mutation scores, fork and testnet rehearsals, and wallet E2E tests. | 154 chars; new override in `config/description-overrides.ts` and in the `pages.mjs` entry. Old: the legacy title reused (86 chars) |
 | H1 | Blockchain QA and Testing Services for Smart Contracts and dApps | 64 chars; carries "QA", "testing services", "smart contracts", "dApps" |
-| URL | /service/blockchain-qa-testing-strategy | Unchanged (nav and five content pages link to it) |
+| URL | /services/blockchain-qa-testing-strategy | Unchanged (nav and five content pages link to it) |
 | Canonical | Self | Template |
 | Breadcrumb | Home › Services › QA and Testing | Was the full legacy title |
 | OG image | /images/blockchain-qa-testing-strategy/og-blockchain-qa-testing-strategy.webp | 1200×630; was the site default |
@@ -65,19 +65,19 @@ The hero and nine section images use the alt text in `scripts/content-images/pag
 |---|---|---|
 | /contact | Book a Free Strategy Call ×2; Request a test strategy review | Hero; CTA |
 | /process/smart-contract-audit-process | smart contract audit process; audit process | Scope; testing vs audit |
-| /service/smart-contract-upgrade-patterns | smart contract upgrade patterns | Forks |
+| /services/smart-contract-upgrade-patterns | smart contract upgrade patterns | Forks |
 | /news/ethereum-pectra-upgrade | Pectra upgrade explainer | Forks |
-| /service/crypto-wallet-development | crypto wallet development | Wallets |
-| /service/dapp-development | dApp development | Wallets (200; missing from the sitemap: known issue) |
+| /services/crypto-wallet-development | crypto wallet development | Wallets |
+| /services/dapp-development | dApp development | Wallets (200; missing from the sitemap: known issue) |
 | /comparison/solidity-vs-rust-smart-contracts | Solidity vs Rust | Solana |
 | /tools/smart-contract-security-checklist | pre-audit security checklist | Testing vs audit |
-| /service/blockchain-development-services | blockchain development services | Cost |
-| /service/blockchain-development-startups | startups | Cost |
+| /services/blockchain-development-services | blockchain development services | Cost |
+| /services/blockchain-development-startups | startups | Cost |
 | /hire/hire-smart-contract-auditor | hire a smart contract auditor | Not the right fit |
 | /process/crypto-wallet-key-management | crypto wallet key management | Not the right fit |
 | /process/blockchain-architecture-design | blockchain architecture design | Not the right fit |
-| /service/smart-contract-development | Smart contract development | Related |
-| /service/defi-development-company | DeFi development | Related |
+| /services/smart-contract-development | Smart contract development | Related |
+| /services/defi-development-company | DeFi development | Related |
 | /process/defi-protocol-security | DeFi protocol security | Related |
 | /process/blockchain-oracle-integration | Blockchain oracle integration | Related |
 | /process/cross-chain-bridge-architecture | cross-chain bridge architecture | Related |
@@ -91,14 +91,14 @@ The hero and nine section images use the alt text in `scripts/content-images/pag
 
 | From | Anchor | Why |
 |---|---|---|
-| `/service/smart-contract-development` ("Smart Contract Security and Testing" H2) | blockchain testing services | Development → testing hub |
+| `/services/smart-contract-development` ("Smart Contract Security and Testing" H2) | blockchain testing services | Development → testing hub |
 | `/process/blockchain-architecture-design` ("Test and audit plan" deliverable) | testing strategy | Architecture produces the test plan |
-| `/service/defi-development-company` ("build with invariant and fuzz tests" step) | invariant and fuzz testing | Context |
-| `/service/blockchain-development-startups` (audit section) | audit-readiness testing | Startups buying audits |
+| `/services/defi-development-company` ("build with invariant and fuzz tests" step) | invariant and fuzz testing | Context |
+| `/services/blockchain-development-startups` (audit section) | audit-readiness testing | Startups buying audits |
 | `/tools/smart-contract-security-checklist`, `/resources/smart-contract-audit-preparation`, `/howto/how-to-conduct-smart-contract-audit` (coverage items) | mutation testing and invariant evidence | Replace "95% coverage" advice and link here |
 | `/comparison/hardhat-vs-foundry` | blockchain QA and testing | Tooling → service |
 
-Existing inbound links: `/process/smart-contract-audit-process`, `/service/dapp-development`, `/service/blockchain-solutions` (×2), `/service/cosmos-sdk-appchain-development`, `/process/blockchain-oracle-integration`, and the mega menu.
+Existing inbound links: `/process/smart-contract-audit-process`, `/services/dapp-development`, `/services/blockchain-solutions` (×2), `/services/cosmos-sdk-appchain-development`, `/process/blockchain-oracle-integration`, and the mega menu.
 
 ## 7. Schema
 
@@ -107,7 +107,7 @@ Rendered: Organization, WebSite, Service, BreadcrumbList ×2 (content page plus 
 ## 8. Pre-publish checks
 
 - [x] `[CONFIRM]` items stripped from the build (0 in render); resolve with the company (file 10 §5)
-- [x] Internal links 200; all in the sitemap except `/service/dapp-development`
+- [x] Internal links 200; all in the sitemap except `/services/dapp-development`
 - [x] External links 200 (27 of 27)
 - [x] Forbidden words and British spellings: 0
 - [x] `npx tsc --noEmit`: 0 errors

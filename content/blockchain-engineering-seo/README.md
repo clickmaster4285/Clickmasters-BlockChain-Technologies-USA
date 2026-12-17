@@ -1,6 +1,6 @@
 # Blockchain Engineering (Pillar): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-engineering (new pillar for the "What We Do › Blockchain Engineering" nav heading)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-engineering (new pillar for the "What We Do › Blockchain Engineering" nav heading)
 **Prepared:** 5 December 2026
 **Status:** research and copy complete; 10 original images generated; page JSON dry-run built in a scratch directory (15 sections, 12 FAQs, 0 leftover `[CONFIRM]`). **Not registered** (`pages.mjs`, `data/content-pages/index.ts` and `config/*` untouched), not built, committed or deployed. `registration.json` holds the entry to register.
 
@@ -46,7 +46,7 @@
 
 ## To register
 
-Copy `registration.json` into `PAGES` in `scripts/content-pages/pages.mjs` (drop `seoTitleWithSuffix`, which is informational), add the import/registration in `data/content-pages/index.ts`, run `node scripts/content-pages/build.mjs`, and optionally add title/description overrides. The service route already serves content-only `/service/*` pages.
+Copy `registration.json` into `PAGES` in `scripts/content-pages/pages.mjs` (drop `seoTitleWithSuffix`, which is informational), add the import/registration in `data/content-pages/index.ts`, run `node scripts/content-pages/build.mjs`, and optionally add title/description overrides. The service route already serves content-only `/services/*` pages.
 
 ## Recommended next steps
 

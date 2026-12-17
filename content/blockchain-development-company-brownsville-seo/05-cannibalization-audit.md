@@ -11,7 +11,7 @@
 | `data/services.ts` | One legacy entry (~line 5410); no ship recycling, scrap or steel service. `commodity-tokenization` is about tokens, not records | No twin |
 | `data/hire.js`, `comparisons.js`, `process.js`, `howtos.js`, `costs.ts`, `blogs.ts` | No Brownsville, ship recycling or scrap entries | No twin |
 | `scripts/content-pages/pages.mjs` | Fifteen city pages; supply chain, manufacturing and carbon credit case studies; none on ship recycling | No twin |
-| `config/content-redirects.json` | No `/service/…brownsville` or `/faqs/…brownsville` key | Nothing to keep or add (brief: add none) |
+| `config/content-redirects.json` | No `/services/…brownsville` or `/faqs/…brownsville` key | Nothing to keep or add (brief: add none) |
 
 **Decision: distinct, keep. Full package; no redirect.**
 

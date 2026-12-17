@@ -86,7 +86,7 @@ A common design converts RECs into tokens, one per MWh, with retirement removing
 
 ### Carbon credit tokenization with registry consent
 
-Credits from Verra, Gold Standard, the American Carbon Registry or the Climate Action Reserve can be represented on a ledger once the program allows it and the credit is immobilized in its registry. The token carries the serial range, project, methodology, vintage and any labels, such as the ICVCM's Core Carbon Principles (CCP) label. Retirement burns the token and retires the credit in the registry in one controlled step, with the beneficiary recorded. Fractional units let smaller buyers take part, but each fraction must still trace to a whole credit. Quality stays with the crediting program and the [Integrity Council for the Voluntary Carbon Market](https://www.icvcm.org/); a ledger does not make a weak credit better. Our [commodity tokenization service](/service/commodity-tokenization) covers custody and reserves.
+Credits from Verra, Gold Standard, the American Carbon Registry or the Climate Action Reserve can be represented on a ledger once the program allows it and the credit is immobilized in its registry. The token carries the serial range, project, methodology, vintage and any labels, such as the ICVCM's Core Carbon Principles (CCP) label. Retirement burns the token and retires the credit in the registry in one controlled step, with the beneficiary recorded. Fractional units let smaller buyers take part, but each fraction must still trace to a whole credit. Quality stays with the crediting program and the [Integrity Council for the Voluntary Carbon Market](https://www.icvcm.org/); a ledger does not make a weak credit better. Our [commodity tokenization service](/services/commodity-tokenization) covers custody and reserves.
 
 ### Peer-to-peer and local energy trading, within the rules
 
@@ -162,7 +162,7 @@ Platform choice follows from who must read and write the record, what the regist
 | Option | Best fit | Cautions (December 2026) |
 |---|---|---|
 | Registry API plus a conventional database | One company tracking its own certificates and claims | Often enough. No shared record for other parties, but no token or consent questions |
-| Permissioned ledger (for example Hyperledger Fabric) | A consortium of utilities, aggregators or traders that know each other | Members run nodes and agree governance; see [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) |
+| Permissioned ledger (for example Hyperledger Fabric) | A consortium of utilities, aggregators or traders that know each other | Members run nodes and agree governance; see [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) |
 | Energy Web tools | Book-and-claim registries and energy data exchange | Focused on energy use cases; check which components are in production for your market |
 | Public EVM chain or layer 2 | Open marketplaces where outside buyers hold tokens | Registry consent and immobilization required; tokens sold as investments raise securities questions; see [public vs private vs consortium blockchain](/comparison/public-vs-private-vs-consortium-blockchain) |
 | Existing marketplace integration | Buyers or sellers that only need access to REC liquidity | Platforms such as Powerledger TraceX already connect to M-RETS and ERCOT; building your own may not pay |
@@ -267,8 +267,8 @@ For a worked example, see our [illustrative carbon credit tokenization case stud
 
 ## Related Services for Energy Companies
 
-- [Commodity tokenization](/service/commodity-tokenization): carbon credits, RECs and physical commodities with custody and reserves.
-- [Asset tokenization platform](/service/asset-tokenization-platform): issuance, investor onboarding and transfer controls.
+- [Commodity tokenization](/services/commodity-tokenization): carbon credits, RECs and physical commodities with custody and reserves.
+- [Asset tokenization platform](/services/asset-tokenization-platform): issuance, investor onboarding and transfer controls.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions): permissioned networks for utilities and consortia.
 - [Enterprise blockchain governance](/process/enterprise-blockchain-governance): node operators, voting and dispute rules for a consortium.
 - [Blockchain development for agriculture](/industries/blockchain-development-agriculture): soil carbon and supply data for farms and food companies.

@@ -2,7 +2,7 @@
   "key": "crypto-tax-reporting-integration",
   "source": "crypto-tax-reporting-integration-seo/11-page-content.md",
   "h1": "Crypto Tax Reporting Integration: Form 1099-DA, Cost Basis and Reconciliation",
-  "path": "/service/crypto-tax-reporting-integration",
+  "path": "/services/crypto-tax-reporting-integration",
   "navLabel": "Crypto Tax Reporting Integration",
   "kicker": "Crypto Exchange Development",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

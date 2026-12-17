@@ -2,7 +2,7 @@
   "key": "blockchain-nonprofit-donor-engagement",
   "source": "blockchain-nonprofit-donor-engagement-seo/11-page-content.md",
   "h1": "Blockchain for Nonprofit Donor Engagement: Crypto Donations, Receipts and Impact Updates",
-  "path": "/service/blockchain-nonprofit-donor-engagement",
+  "path": "/services/blockchain-nonprofit-donor-engagement",
   "navLabel": "Blockchain Donor Engagement",
   "kicker": "Industry Solutions",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

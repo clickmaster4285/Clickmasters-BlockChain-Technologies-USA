@@ -88,8 +88,8 @@ File 02 scored competitors on a different rubric (best vendor: PixelPlex 46/100;
 
 ## 7. Unresolved issues
 
-- `/service/blockchain-development-education` duplicates this page's intent and still carries the old FAQs, including the hash claim (file 05 §3).
-- `/service/blockchain-development-hr` repeats the "31% of applicants" claim.
+- `/services/blockchain-development-education` duplicates this page's intent and still carries the old FAQs, including the hash claim (file 05 §3).
+- `/services/blockchain-development-hr` repeats the "31% of applicants" claim.
 - HireRight 2025 wording and the Malta status read through search summaries (Business Wire and gov.mt block automated fetches).
 - DCC wallet code freeze seen in a mailing-list snippet only.
 - No state bar or accountancy board found that accepts verifiable credentials; stated as "we found no …".

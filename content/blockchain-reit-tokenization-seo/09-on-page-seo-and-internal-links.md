@@ -7,7 +7,7 @@
 | Title | REIT Tokenization: Tokenized REIT Shares \| Clickmasters (55 chars) | `config/title-overrides-2026.ts`, `pages.mjs` meta.title |
 | Description | REIT tokenization for private and non-traded REITs: share tokens with transfer agent records, 5/50 and 100-holder checks, NAV, distributions, redemptions. (154 chars) | `config/description-overrides.ts`, `pages.mjs` |
 | H1 | REIT Tokenization: Tokenized Shares for Private and Non-Traded REITs | `pages.mjs` h1 and file 11 |
-| Canonical | /service/blockchain-reit-tokenization | Route default |
+| Canonical | /services/blockchain-reit-tokenization | Route default |
 | OG image | og-blockchain-reit-tokenization.webp (1200×630) | `pages.mjs` og |
 | Breadcrumb | Home › Services › REIT Tokenization | `pages.mjs` |
 
@@ -33,14 +33,14 @@
 
 | Anchor | Destination | Section |
 |---|---|---|
-| real estate tokenization platform | /service/real-estate-tokenization-platform | Key points, Related |
-| multi-tranche tokenization contracts | /service/asset-tokenization-multi-tranche-architecture | Key points, Related |
+| real estate tokenization platform | /services/real-estate-tokenization-platform | Key points, Related |
+| multi-tranche tokenization contracts | /services/asset-tokenization-multi-tranche-architecture | Key points, Related |
 | Reg D vs Reg A+ vs Reg CF comparison | /comparison/regulation-d-vs-regulation-a-plus-vs-cf | Offering routes |
 | blockchain technical due diligence | /tools/blockchain-technical-due-diligence | How We Build It |
 | smart contract audit process | /process/smart-contract-audit-process | How We Build It |
-| blockchain maintenance and support | /service/blockchain-post-launch-support | How We Build It |
+| blockchain maintenance and support | /services/blockchain-post-launch-support | How We Build It |
 | asset tokenization cost guide | /cost/asset-tokenization-cost | Cost |
-| Asset tokenization platform | /service/asset-tokenization-platform | Related |
+| Asset tokenization platform | /services/asset-tokenization-platform | Related |
 | Blockchain for real estate | /industries/blockchain-development-real-estate | Related |
 | How to tokenize real estate | /howto/how-to-tokenize-real-estate | Related |
 | Asset tokenization legal structure | /process/asset-tokenization-legal-structure | Related |

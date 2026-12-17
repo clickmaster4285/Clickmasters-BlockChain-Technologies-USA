@@ -17,8 +17,8 @@
 
 | Keyword | Owner |
 |---|---|
-| blockchain engineering services | /service/blockchain-engineering (linked once with this exact anchor) |
-| blockchain technology stack; blockchain tech stack; tools and languages | Technology Advantage (planned /service/blockchain-technology-stack). The languages FAQ is one sentence; no heading or anchor uses "stack" |
+| blockchain engineering services | /services/blockchain-engineering (linked once with this exact anchor) |
+| blockchain technology stack; blockchain tech stack; tools and languages | Technology Advantage (planned /services/blockchain-technology-stack). The languages FAQ is one sentence; no heading or anchor uses "stack" |
 | blockchain development partner | Pillar |
-| smart contract development | /service/smart-contract-development (linked) |
+| smart contract development | /services/smart-contract-development (linked) |
 | blockchain solutions by industry | /industries (linked) |

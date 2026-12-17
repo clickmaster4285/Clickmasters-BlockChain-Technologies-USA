@@ -1,6 +1,6 @@
 # DeFi Development Company — SEO Audit and Changes (12 December 2026)
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/defi-development-company
+**Page:** https://clickmastersblockchaintechnologies.com/services/defi-development-company
 **Source:** `content/defi-development-company-seo/11-page-content.md` (registered in `scripts/content-pages/pages.mjs`, key `defi-development-company`)
 **Supporting blog:** /blogs/how-to-scope-a-defi-protocol-mvp (package `content/blog-how-to-scope-a-defi-protocol-mvp-seo/`)
 **Status:** changes made locally, build passes. Not committed or deployed.
@@ -29,7 +29,7 @@ No volume, difficulty or CPC data: the Ubersuggest connector needs re-authorizat
 |---|---|---|
 | Primary commercial | DeFi development company, DeFi development services, DeFi protocol development | This page |
 | Secondary commercial | DeFi platform development, custom DeFi development, DeFi smart contract development | This page |
-| Protocol-specific | DEX/AMM, lending platform, staking, yield aggregator/vault, perpetual exchange development | This page as sections; depth on /service/defi-perpetuals-architecture, /service/concentrated-liquidity-market-making, /service/defi-staking-distribution-architecture, /service/defi-yield-strategy-optimization |
+| Protocol-specific | DEX/AMM, lending platform, staking, yield aggregator/vault, perpetual exchange development | This page as sections; depth on /services/defi-perpetuals-architecture, /services/concentrated-liquidity-market-making, /services/defi-staking-distribution-architecture, /services/defi-yield-strategy-optimization |
 | Technical supporting | DeFi oracle integration, protocol security, tokenomics, audit preparation, monitoring | Sections here; depth on /process/defi-protocol-security, /process/blockchain-oracle-integration, /templates/defi-tokenomics-modeling-template |
 | Informational (blog) | DeFi protocol MVP, scope a DeFi protocol, AMM vs lending vs vault | /blogs/how-to-scope-a-defi-protocol-mvp |
 | Not targeted here | DeFi development cost (cost page), how to build a DeFi protocol (howto pages), hire DeFi developer (hire pages) | Existing owners |

@@ -1,6 +1,6 @@
 # Blog: Patient Consent Management on Blockchain — SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/blogs/patient-consent-management-blockchain (supports /service/healthcare-data-exchange-blockchain)
+**Page:** https://clickmastersblockchaintechnologies.com/blogs/patient-consent-management-blockchain (supports /services/healthcare-data-exchange-blockchain)
 **Prepared:** 12 December 2026
 **Status:** written, 5 images generated, registered (`pages.mjs`, `data/content-pages/index.ts`, `data/blogs.ts`, title override, `BlogUrls.md`), production build passes, checked locally on :3110. Not committed or deployed.
 

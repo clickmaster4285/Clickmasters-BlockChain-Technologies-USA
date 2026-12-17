@@ -1,6 +1,6 @@
 # Crypto Wallet Push Notifications (service page): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/crypto-wallet-push-notifications (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/crypto-wallet-push-notifications (URL unchanged)
 **Prepared:** 10 December 2026
 **Status:** cannibalization decision (distinct; no live page targets "crypto wallet push notifications"; no 301), then the full package. Registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (14 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (788/0/0), `check-titles` and `tsc` pass. **Render-checked** on this repo's running dev server (port 3001, left running). Not committed or deployed.
 
@@ -47,5 +47,5 @@ Notification work and "takeover or rescue" as services; no relationship with nam
 ## Problems found elsewhere
 
 - Legacy `data/services.ts` entry and `md/` / `md-services.js` copies still hold the broken code (shadowed).
-- `/service/web3-mobile-app-development` package plans a link here that the built page lacks.
+- `/services/web3-mobile-app-development` package plans a link here that the built page lacks.
 - `md-services.js` crypto exchange mobile app text has unsourced performance claims.

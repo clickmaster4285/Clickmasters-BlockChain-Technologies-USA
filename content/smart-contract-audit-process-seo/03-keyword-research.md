@@ -111,8 +111,8 @@ Use naturally where they explain something; do not list them for density.
 | `/tools/smart-contract-security-checklist` | smart contract security checklist / pre-launch checklist | — |
 | `/calculators/smart-contract-audit-preparation` + `/resources/smart-contract-audit-preparation` | smart contract audit preparation (one URL should own; other should canonicalise/redirect) | — |
 | `/cost/smart-contract-development-cost` (+ `/tools/...` duplicate) | smart contract development cost | — |
-| `/service/smart-contract-development` | smart contract development services | audit process |
-| `/service/blockchain-qa-testing-strategy` | blockchain QA testing | — |
+| `/services/smart-contract-development` | smart contract development services | audit process |
+| `/services/blockchain-qa-testing-strategy` | blockchain QA testing | — |
 | `/hire/hire-smart-contract-auditor` | hire smart contract auditor | — |
 | (Future) dedicated audit service page | blockchain security audit services | — |
 

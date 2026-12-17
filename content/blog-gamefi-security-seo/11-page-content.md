@@ -7,7 +7,7 @@ Meta description: GameFi security risks across contracts, game servers, keys, wa
 URL: /blogs/gamefi-security
 Breadcrumb: Home › Blog › GameFi Security
 Primary keyword: gamefi security; secondary: gamefi security risks, blockchain game security, gamefi smart contract vulnerabilities, gamefi security best practices, secure gamefi development, blockchain game security audit
-Supports: /service/gamefi-development-company (keeps "gamefi development company / services"). Not targeted: cost, gamefi vs traditional gaming, play-to-earn tokenomics, gaming industry overview, smart contract suite, generic smart contract checklist (/tools/smart-contract-security-checklist)
+Supports: /services/gamefi-development-company (keeps "gamefi development company / services"). Not targeted: cost, gamefi vs traditional gaming, play-to-earn tokenomics, gaming industry overview, smart contract suite, generic smart contract checklist (/tools/smart-contract-security-checklist)
 Incidents: only verified facts (see 06). Unconfirmed causes are labelled as reported or alleged.
 Author: Clickmasters Blockchain Team · Published 15 December 2026
 Company claims: none beyond those already on the service page (independent audit before launch, multisig/timelock admin). No client results, prices or statistics.
@@ -34,7 +34,7 @@ A blockchain game changes three things:
 - **Many actions cannot be rolled back.** Contracts can be paused and tokens can sometimes be blocklisted, but a transfer that has settled on-chain generally cannot be undone by the studio.
 - **Trust is split between code you cannot easily change and servers you can.** Contracts are public and often immutable or upgradeable only through an admin process. The game logic that decides who earned what usually still runs on a server.
 
-Security therefore has to be designed across the whole system, which is why it belongs in the architecture of any [GameFi development services](/service/gamefi-development-company) engagement rather than only in a final audit.
+Security therefore has to be designed across the whole system, which is why it belongs in the architecture of any [GameFi development services](/services/gamefi-development-company) engagement rather than only in a final audit.
 
 ## The GameFi Threat Surface: On-Chain and Off-Chain
 
@@ -115,13 +115,13 @@ Bot farming is the other lesson. Before its September 2024 airdrop, Hamster Komb
 ### Design contracts so a single failure is bounded
 
 - **Role-based access control.** Separate minter, pauser, upgrader and treasury roles with [OpenZeppelin AccessControl](https://docs.openzeppelin.com/contracts/5.x/access-control) or AccessManager. Give the game server only the role it needs.
-- **Mint budgets.** Cap rewards per epoch and per player on-chain, so a stolen server key can only mint one epoch's budget. Our [GameFi development company](/service/gamefi-development-company) page shows a sketch of a capped, single-use reward voucher.
+- **Mint budgets.** Cap rewards per epoch and per player on-chain, so a stolen server key can only mint one epoch's budget. Our [GameFi development company](/services/gamefi-development-company) page shows a sketch of a capped, single-use reward voucher.
 - **Signed vouchers done properly.** Use [EIP-712](https://eips.ethereum.org/EIPS/eip-712) typed signatures, and add your own nonce, expiry, chain ID and contract address: EIP-712 itself does not provide replay protection.
 - **Pause and recovery.** A [Pausable](https://docs.openzeppelin.com/contracts/5.x/api/utils#Pausable) guard on minting, claiming and bridging, with a documented process to unpause.
 
 ### Protect admin keys and upgrades
 
-Put admin and upgrade rights in a [Safe](https://docs.safe.global/advanced/smart-account-overview) multisig whose signers are independent people on separate devices, behind a [TimelockController](https://docs.openzeppelin.com/contracts/5.x/api/governance#TimelockController) delay so monitors and players can react. Keep server signing keys in an HSM or cloud KMS, never in game builds or repositories. Our guide to [smart contract admin keys and multisig governance](/blogs/smart-contract-admin-keys-multisig-governance) covers thresholds, timelocks and key rotation in detail, and [smart contract upgrade patterns](/service/smart-contract-upgrade-patterns) covers safe upgrades.
+Put admin and upgrade rights in a [Safe](https://docs.safe.global/advanced/smart-account-overview) multisig whose signers are independent people on separate devices, behind a [TimelockController](https://docs.openzeppelin.com/contracts/5.x/api/governance#TimelockController) delay so monitors and players can react. Keep server signing keys in an HSM or cloud KMS, never in game builds or repositories. Our guide to [smart contract admin keys and multisig governance](/blogs/smart-contract-admin-keys-multisig-governance) covers thresholds, timelocks and key rotation in detail, and [smart contract upgrade patterns](/services/smart-contract-upgrade-patterns) covers safe upgrades.
 
 ### Use verifiable randomness
 
@@ -141,7 +141,7 @@ Store item metadata on content-addressed storage or commit hashes on-chain, and 
 
 ### Stop bots before rewards are paid
 
-Tie rewards to verified play, rate-limit claims, cap sponsored gas per player, and review clusters of accounts that share wallets, devices or funding sources. Economy design matters here too: our page on [sustainable play-to-earn design](/service/sustainable-play-to-earn-design) covers reward budgets that bots cannot drain quickly.
+Tie rewards to verified play, rate-limit claims, cap sponsored gas per player, and review clusters of accounts that share wallets, devices or funding sources. Economy design matters here too: our page on [sustainable play-to-earn design](/services/sustainable-play-to-earn-design) covers reward budgets that bots cannot drain quickly.
 
 ## Testing, Audits and Monitoring
 
@@ -188,7 +188,7 @@ Ask any team you are considering:
 - What monitoring and pause procedures are in place on launch day, and who runs them?
 - Do we own the code, contracts and keys at handover?
 
-Good answers are specific and written down. For the wider build, see our [GameFi smart contract suite](/service/gamefi-smart-contract-suite) and the overview of [blockchain development for gaming](/industries/blockchain-development-gaming); for budget planning, see the [GameFi development cost guide](/cost/gamefi-development-cost).
+Good answers are specific and written down. For the wider build, see our [GameFi smart contract suite](/services/gamefi-smart-contract-suite) and the overview of [blockchain development for gaming](/industries/blockchain-development-gaming); for budget planning, see the [GameFi development cost guide](/cost/gamefi-development-cost).
 
 ## Frequently Asked Questions
 
@@ -230,15 +230,15 @@ Use a verifiable random function such as Chainlink VRF rather than block data or
 
 ## Related Guides and Services
 
-- [GameFi development company](/service/gamefi-development-company): game economies, item contracts and player wallets
-- [GameFi smart contract suite](/service/gamefi-smart-contract-suite): token, item, staking and tournament contracts
-- [Sustainable play-to-earn design](/service/sustainable-play-to-earn-design): reward budgets and sinks
-- [Blockchain advisory and security](/service/blockchain-advisory-security): threat models, key management and incident response
-- [Smart contract development](/service/smart-contract-development): contracts built for audit
-- [Post-launch support](/service/blockchain-post-launch-support): monitoring, upgrades and incident response
+- [GameFi development company](/services/gamefi-development-company): game economies, item contracts and player wallets
+- [GameFi smart contract suite](/services/gamefi-smart-contract-suite): token, item, staking and tournament contracts
+- [Sustainable play-to-earn design](/services/sustainable-play-to-earn-design): reward budgets and sinks
+- [Blockchain advisory and security](/services/blockchain-advisory-security): threat models, key management and incident response
+- [Smart contract development](/services/smart-contract-development): contracts built for audit
+- [Post-launch support](/services/blockchain-post-launch-support): monitoring, upgrades and incident response
 
 ## Secure Your GameFi Build From Day One
 
-Security is cheapest when it is part of the design: key roles, mint caps, upgrade rules and monitoring decided before the first contract is written. If you are planning a blockchain game or reviewing one before launch, our team can walk through your architecture and threat model with you, as part of our [custom GameFi development](/service/gamefi-development-company) work or as a standalone review.
+Security is cheapest when it is part of the design: key roles, mint caps, upgrade rules and monitoring decided before the first contract is written. If you are planning a blockchain game or reviewing one before launch, our team can walk through your architecture and threat model with you, as part of our [custom GameFi development](/services/gamefi-development-company) work or as a standalone review.
 
 **[Discuss Your GameFi Project](/contact)**

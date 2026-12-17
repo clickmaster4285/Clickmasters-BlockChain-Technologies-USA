@@ -53,7 +53,7 @@ The use cases are sibling H2s under an empty H2. "Player-owned economies", which
 
 **Totals:** about 250 body words + about 100 FAQ words (~350 with hero), 9 content blocks, 2 FAQs, **0 internal links in the body**, 0 external citations, 0 tables, 0 lists.
 
-**Template links on the live page:** `/industries`, `/contact`, three related industries, and "Related services / guides" cards: `/service/gamefi-development-company`, `/cost/gamefi-development-cost`, `/locations/blockchain-development-los-angeles`, `/service/nft-game-asset-royalties`, `/hire/hire-gamefi-developer`, `/howto/how-to-integrate-chainlink-vrf`, `/technologies/immutable-x-development`, `/technologies/...ethereum...`, `/process/nft-royalty-mechanics`, `/comparison/gamefi-vs-traditional-gaming`, `/case-studies/case-study-gamefi-tokenomics-bear-market`, `/service/sustainable-play-to-earn-design`, `/locations/blockchain-development-las-vegas`, `/service/blockchain-gaming-economy-design`, `/industries/blockchain-development-media`. These are emitted by the template and are not changed by this task.
+**Template links on the live page:** `/industries`, `/contact`, three related industries, and "Related services / guides" cards: `/services/gamefi-development-company`, `/cost/gamefi-development-cost`, `/locations/blockchain-development-los-angeles`, `/services/nft-game-asset-royalties`, `/hire/hire-gamefi-developer`, `/howto/how-to-integrate-chainlink-vrf`, `/technologies/immutable-x-development`, `/technologies/...ethereum...`, `/process/nft-royalty-mechanics`, `/comparison/gamefi-vs-traditional-gaming`, `/case-studies/case-study-gamefi-tokenomics-bear-market`, `/services/sustainable-play-to-earn-design`, `/locations/blockchain-development-las-vegas`, `/services/blockchain-gaming-economy-design`, `/industries/blockchain-development-media`. These are emitted by the template and are not changed by this task.
 
 ## 4. Claims inventory
 
@@ -105,7 +105,7 @@ The use cases are sibling H2s under an empty H2. "Player-owned economies", which
 
 ## 8. Cannibalization summary
 
-`/service/gamefi-development-company` overlaps on GameFi tokenomics, NFT items and chain choice, and repeats the "+34% vs -91%" case study as "Our documented case study". It targets "GameFi development" (service) while this page targets "blockchain development for gaming" (industry). See file 05 for ownership and recommended changes.
+`/services/gamefi-development-company` overlaps on GameFi tokenomics, NFT items and chain choice, and repeats the "+34% vs -91%" case study as "Our documented case study". It targets "GameFi development" (service) while this page targets "blockchain development for gaming" (industry). See file 05 for ownership and recommended changes.
 
 ## 9. Keep / fix / remove
 

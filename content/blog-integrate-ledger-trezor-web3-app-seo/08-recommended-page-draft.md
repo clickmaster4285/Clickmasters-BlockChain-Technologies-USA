@@ -7,7 +7,7 @@ Meta description: Integrate Ledger and Trezor into a Web3 app in 2026: Ledger DM
 URL: /blogs/integrate-ledger-trezor-web3-app
 Breadcrumb: Home › Blog › Integrate Ledger and Trezor
 Primary keyword: how to integrate Ledger and Trezor (into a Web3 app); secondary: Ledger Device Management Kit tutorial, Trezor Connect 10 integration, connect a hardware wallet to a dApp, hw-app-eth migration, Ledger Wallet Provider, hardware wallet transaction signing
-Supports: /service/hardware-wallet-integration (keeps "hardware wallet integration" and "hardware wallet integration for dApps").
+Supports: /services/hardware-wallet-integration (keeps "hardware wallet integration" and "hardware wallet integration for dApps").
 Author: Clickmasters Blockchain Team · Published 11 December 2026
 Code: type-checked on 11 December 2026 against @ledgerhq/device-management-kit 1.14.0, @ledgerhq/ledger-wallet-provider 2.0.4 (+ -evm 1.0.4), @ledgerhq/device-signer-kit-ethereum 1.20.0, @ledgerhq/device-transport-kit-web-hid 1.2.5, @trezor/connect-web 10.0.1 and viem 2.x. Not run against physical devices for this article; the testing section says so.
 Company claims limited to "since 2022" and "1,000+ projects". No invented features, statistics or case studies.
@@ -17,7 +17,7 @@ Company claims limited to "since 2022" and "1,000+ projects". No invented featur
 
 **To integrate Ledger and Trezor into a Web3 app in 2026, first decide whether you need device code at all. Most dApps should not: list wallets with EIP-6963, add WalletConnect, and let the user's wallet talk to the device. If you are building the wallet, an exchange approval flow or a custody console, use Ledger's Device Management Kit (DMK) and Trezor Connect 10, which replaced the libraries most older tutorials still show.**
 
-This guide covers all three routes with code: the dApp route through standard wallet discovery, Ledger Wallet Provider for web apps that want Ledger's own connect flow, and direct integration with the DMK and Trezor Connect 10. It also covers the parts that break in production: typed-data signing, Content Security Policy headers, device states, migration from LedgerJS and testing. It is written for front-end and wallet engineers. If you would rather have the work done, see our [hardware wallet integration services](/service/hardware-wallet-integration).
+This guide covers all three routes with code: the dApp route through standard wallet discovery, Ledger Wallet Provider for web apps that want Ledger's own connect flow, and direct integration with the DMK and Trezor Connect 10. It also covers the parts that break in production: typed-data signing, Content Security Policy headers, device states, migration from LedgerJS and testing. It is written for front-end and wallet engineers. If you would rather have the work done, see our [hardware wallet integration services](/services/hardware-wallet-integration).
 
 > - **Most dApps:** EIP-6963 plus WalletConnect. No device SDK in your bundle.
 > - **Wallets, exchanges, custody:** Ledger DMK over WebHID, and Trezor Connect 10, which hands each call to Trezor Suite.
@@ -36,13 +36,13 @@ There is no single "hardware wallet API". Pick the path from what your product d
 | **Ledger Wallet Provider** (`@ledgerhq/ledger-wallet-provider`) | A web component that runs Ledger's connect flow and announces an EIP-1193 provider through EIP-6963 | A desktop web app that wants Ledger pairing, clear signing and Ledger's Transaction Check without writing device code | Mobile browsers (not supported); it needs an API key from Ledger |
 | **Direct SDKs** (Ledger DMK, Trezor Connect 10) | Device discovery, sessions, signing and error states in your own code | You are the wallet, or the device approves something your platform owns: exchange withdrawals, treasury payments, contract admin actions | Vendor release schedules: both SDKs changed in 2026 |
 
-Our [hardware wallet integration](/service/hardware-wallet-integration#four-ways-to-connect-a-hardware-wallet) page compares a fourth route, air-gapped QR signers such as Keystone, which this tutorial does not code.
+Our [hardware wallet integration](/services/hardware-wallet-integration#four-ways-to-connect-a-hardware-wallet) page compares a fourth route, air-gapped QR signers such as Keystone, which this tutorial does not code.
 
 ## Before You Write Code
 
 Five constraints shape every hardware wallet integration on the web:
 
-1. **Browser support.** Ledger's direct path uses WebHID, which Chromium browsers support and Firefox and Safari do not. Plan a fallback (wallet app or WalletConnect) for everyone else. See our [platform limits table](/service/hardware-wallet-integration#browser-mobile-and-platform-limits).
+1. **Browser support.** Ledger's direct path uses WebHID, which Chromium browsers support and Firefox and Safari do not. Plan a fallback (wallet app or WalletConnect) for everyone else. See our [platform limits table](/services/hardware-wallet-integration#browser-mobile-and-platform-limits).
 2. **HTTPS and a user gesture.** WebHID only works on secure pages, and the device picker must open from a click or tap.
 3. **Derivation path format.** The DMK takes paths without a prefix (`44'/60'/0'/0/0`); Trezor Connect takes them with one (`m/44'/60'/0'/0/0`). Mixing them up returns the wrong account, not an error.
 4. **Trezor needs Trezor Suite.** Connect 10 runs every call in Trezor Suite desktop or Suite Web. Trezor's migration guide says the Suite-hosted flow needs Suite 26.7.2 or newer.
@@ -183,7 +183,7 @@ export async function ledgerSendExample(tx: TransactionSerializableEIP1559) {
 
 For permits, orders and Safe transactions, call `signer.signTypedData(path, typedData)` with the full EIP-712 object, never a pre-hashed message. Ledger's docs say the DMK "does not expose a hashed-message signing API", so passing hashes is not an option anyway.
 
-How much the device can show depends on clear signing metadata. A wallet can pass an `originToken` from Ledger to `SignerEthBuilder`; Ledger says the token "enables Transaction Checks and the full supported Clear Signing experience", and without it "some transactions may fall back to blind signing" ([Ledger](https://developers.ledger.com/docs/clear-signing/for-wallets)). If you run the contracts, publish ERC-7730 descriptors; the [clear signing section](/service/hardware-wallet-integration#clear-signing-vs-blind-signing) of our service page explains both sides.
+How much the device can show depends on clear signing metadata. A wallet can pass an `originToken` from Ledger to `SignerEthBuilder`; Ledger says the token "enables Transaction Checks and the full supported Clear Signing experience", and without it "some transactions may fall back to blind signing" ([Ledger](https://developers.ledger.com/docs/clear-signing/for-wallets)). If you run the contracts, publish ERC-7730 descriptors; the [clear signing section](/services/hardware-wallet-integration#clear-signing-vs-blind-signing) of our service page explains both sides.
 
 ## Ledger Wallet Provider for Web Apps
 
@@ -331,7 +331,7 @@ Add WalletConnect for mobile and desktop wallet apps; Trezor announced WalletCon
 - publish ERC-7730 descriptors for your contracts so supporting wallets can show function names and values;
 - test the main flows with a hardware wallet behind MetaMask, Ledger Wallet and Trezor Suite, and compare what each device shows with what your interface shows.
 
-Our [dApp development](/service/dapp-development) page covers the rest of the wallet connection stack.
+Our [dApp development](/services/dapp-development) page covers the rest of the wallet connection stack.
 
 ## Migrating From LedgerJS, Connect Kit and Trezor Connect 9
 
@@ -343,7 +343,7 @@ Our [dApp development](/service/dapp-development) page covers the rest of the wa
 | `trezor-connect` (v8) or `@trezor/connect-web` 9 | `@trezor/connect-web@10` | ESM only; `appName` required; CSP and COOP headers; popup and iframe modes removed; `on`, `off` and `uiResponse` removed; new error shape |
 | Trezor `coin: "Bitcoin"` style names | Shortcuts such as `"btc"` | Connect 10 accepts shortcuts only |
 
-If a migration has already broken signing in production, our team handles [Ledger and Trezor integration](/service/hardware-wallet-integration#how-we-build-it) rescues as well as new builds.
+If a migration has already broken signing in production, our team handles [Ledger and Trezor integration](/services/hardware-wallet-integration#how-we-build-it) rescues as well as new builds.
 
 ## Errors Your Users Will Hit
 
@@ -433,18 +433,18 @@ Collected and checked 11 December 2026.
 
 ## Related Guides and Services
 
-- [Hardware wallet integration](/service/hardware-wallet-integration): connection paths, vendor SDK status, clear signing and how we build and test integrations
-- [Crypto wallet development](/service/crypto-wallet-development): full wallet builds, including device support
-- [DApp development](/service/dapp-development): the complete wallet connection stack for dApps
+- [Hardware wallet integration](/services/hardware-wallet-integration): connection paths, vendor SDK status, clear signing and how we build and test integrations
+- [Crypto wallet development](/services/crypto-wallet-development): full wallet builds, including device support
+- [DApp development](/services/dapp-development): the complete wallet connection stack for dApps
 - [Multisig vs MPC vs hardware wallets](/comparison/multisig-vs-hardware-vs-mpc-wallet): choosing a custody model
 - [Crypto wallet key management](/process/crypto-wallet-key-management): HSMs, key ceremonies and recovery
 - [How to build a crypto wallet](/howto/how-to-build-crypto-wallet): the build sequence end to end
-- [Smart contract development](/service/smart-contract-development): contracts designed with readable signing in mind
+- [Smart contract development](/services/smart-contract-development): contracts designed with readable signing in mind
 
 ## Get Help With Your Integration
 
 Tell us which devices your users hold, which browsers and platforms you support and what they need to approve. A solution architect will recommend the connection path, show what your current code needs to migrate and scope a custom hardware wallet integration, or tell you plainly if EIP-6963 and WalletConnect are all you need.
 
-**[Book a Free Strategy Call](/contact)** · [See our hardware wallet integration services](/service/hardware-wallet-integration)
+**[Book a Free Strategy Call](/contact)** · [See our hardware wallet integration services](/services/hardware-wallet-integration)
 
 *This guide is general technical information, current to 11 December 2026. SDKs change often; check the vendors' documentation before shipping. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*

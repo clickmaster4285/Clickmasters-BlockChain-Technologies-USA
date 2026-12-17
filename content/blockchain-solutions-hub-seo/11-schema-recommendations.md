@@ -48,15 +48,15 @@ Uses only visible facts: the URLs and labels in the file 08 draft. Each ItemList
       "itemListOrder": "https://schema.org/ItemListOrderAscending",
       "numberOfItems": 9,
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Decide whether blockchain fits — Strategy and consulting", "url": "https://clickmastersblockchaintechnologies.com/service/blockchain-consulting" },
-        { "@type": "ListItem", "position": 2, "name": "Automate agreements between parties — Smart contracts", "url": "https://clickmastersblockchaintechnologies.com/service/smart-contract-development" },
+        { "@type": "ListItem", "position": 1, "name": "Decide whether blockchain fits — Strategy and consulting", "url": "https://clickmastersblockchaintechnologies.com/services/blockchain-consulting" },
+        { "@type": "ListItem", "position": 2, "name": "Automate agreements between parties — Smart contracts", "url": "https://clickmastersblockchaintechnologies.com/services/smart-contract-development" },
         { "@type": "ListItem", "position": 3, "name": "Share trusted records across organizations — Enterprise blockchain", "url": "https://clickmastersblockchaintechnologies.com/services/enterprise-blockchain-solutions" },
-        { "@type": "ListItem", "position": 4, "name": "Tokenize real-world assets — Asset tokenization", "url": "https://clickmastersblockchaintechnologies.com/service/asset-tokenization-platform" },
-        { "@type": "ListItem", "position": 5, "name": "Hold, send and accept digital assets — Wallets and crypto payments", "url": "https://clickmastersblockchaintechnologies.com/service/crypto-wallet-development" },
-        { "@type": "ListItem", "position": 6, "name": "Build decentralized financial products — DeFi protocols", "url": "https://clickmastersblockchaintechnologies.com/service/defi-development-company" },
-        { "@type": "ListItem", "position": 7, "name": "Operate a digital-asset trading venue — Crypto exchanges", "url": "https://clickmastersblockchaintechnologies.com/service/crypto-exchange-development" },
-        { "@type": "ListItem", "position": 8, "name": "Create digital ownership and Web3 experiences — Web3 apps, NFTs and games", "url": "https://clickmastersblockchaintechnologies.com/service/web3-development-company" },
-        { "@type": "ListItem", "position": 9, "name": "Test, secure and launch with confidence — Security, testing and launch readiness", "url": "https://clickmastersblockchaintechnologies.com/service/blockchain-qa-testing-strategy" }
+        { "@type": "ListItem", "position": 4, "name": "Tokenize real-world assets — Asset tokenization", "url": "https://clickmastersblockchaintechnologies.com/services/asset-tokenization-platform" },
+        { "@type": "ListItem", "position": 5, "name": "Hold, send and accept digital assets — Wallets and crypto payments", "url": "https://clickmastersblockchaintechnologies.com/services/crypto-wallet-development" },
+        { "@type": "ListItem", "position": 6, "name": "Build decentralized financial products — DeFi protocols", "url": "https://clickmastersblockchaintechnologies.com/services/defi-development-company" },
+        { "@type": "ListItem", "position": 7, "name": "Operate a digital-asset trading venue — Crypto exchanges", "url": "https://clickmastersblockchaintechnologies.com/services/crypto-exchange-development" },
+        { "@type": "ListItem", "position": 8, "name": "Create digital ownership and Web3 experiences — Web3 apps, NFTs and games", "url": "https://clickmastersblockchaintechnologies.com/services/web3-development-company" },
+        { "@type": "ListItem", "position": 9, "name": "Test, secure and launch with confidence — Security, testing and launch readiness", "url": "https://clickmastersblockchaintechnologies.com/services/blockchain-qa-testing-strategy" }
       ]
     },
     {

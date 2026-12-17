@@ -9,10 +9,10 @@ Checked 9 December 2026: `data/industries.js`, `data/hire.js`, `data/comparisons
 | Candidate | Overlap | Verdict |
 |---|---|---|
 | `/industries/blockchain-development-media` (registered content page) | Music, film and TV: royalty splits (ISRC/ISWC, The MLC, DDEX), rights records, provenance, fan passes. "Publisher" there means **music** publisher. One H3, "Film, TV and publishing participations", covers film/TV revenue waterfalls only. No ebooks, books, ISBNs, first sale, DRM or library lending | Not a twin. Different head keyword (media and entertainment vs book publishing) and different rules. Linked from this page's key points and Related; this page does not target media terms |
-| `/service/nft-art-platform-development` | Art drops, galleries, artist royalties | Not a twin (art). Linked |
-| `/service/nft-development-company` | Generic NFT contracts and marketplaces | Parent topic; this page links to it for generic NFT engineering |
+| `/services/nft-art-platform-development` | Art drops, galleries, artist royalties | Not a twin (art). Linked |
+| `/services/nft-development-company` | Generic NFT contracts and marketplaces | Parent topic; this page links to it for generic NFT engineering |
 | `/process/nft-royalty-mechanics` (`data/process.js`) | EIP-2981 mechanics and enforcement | Linked for royalty mechanics; this page does not target "NFT royalties" |
-| `/service/nft-royalty-enforcement-architecture` (legacy `data/services.ts`) | Royalty enforcement contracts | Not linked (legacy, unreviewed) |
+| `/services/nft-royalty-enforcement-architecture` (legacy `data/services.ts`) | Royalty enforcement contracts | Not linked (legacy, unreviewed) |
 | `/industries/blockchain-development-education` | Credentials, research timestamps; no ebooks or textbooks | Linked for credentials; no overlap of intent |
 | `/comparison/nft-vs-traditional-digital-asset` | One line: ebook licences "explicitly non-transferable" | Comparison intent; not linked (see file 10 §6) |
 | `/comparison/blockchain-media-entertainment` | Media comparison | Not linked |
@@ -34,7 +34,7 @@ Checked 9 December 2026: `data/industries.js`, `data/hire.js`, `data/comparisons
 
 ## Inbound links
 
-None exist today. Recommended (not applied): `/industries/blockchain-development-media` "When Blockchain Is Not the Right Fit" or use cases could link "book publishing" here; `/service/nft-development-company` sector list could link "ebooks and book publishing" here. Owner to approve.
+None exist today. Recommended (not applied): `/industries/blockchain-development-media` "When Blockchain Is Not the Right Fit" or use cases could link "book publishing" here; `/services/nft-development-company` sector list could link "ebooks and book publishing" here. Owner to approve.
 
 ## Duplicate entries
 

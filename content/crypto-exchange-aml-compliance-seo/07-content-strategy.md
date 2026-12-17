@@ -16,6 +16,6 @@
 11. How we build it: four ways to work, six steps, ownership.
 12. Related, FAQ (10), CTA.
 
-**Linking:** up to `/service/crypto-exchange-development`; across to KYC, regulatory strategy, cost, how-to; down to matching engine, cold storage, key management, audit process, post-launch support, technical due diligence; out to regulators only.
+**Linking:** up to `/services/crypto-exchange-development`; across to KYC, regulatory strategy, cost, how-to; down to matching engine, cold storage, key management, audit process, post-launch support, technical due diligence; out to regulators only.
 
 **Tone:** plain English, US terms (FinCEN, OFAC, MSB, state MTL), no hype, measured claims. Every legal statement is phrased as "generally" or attributed, with "ask counsel" where it touches the reader's own position.

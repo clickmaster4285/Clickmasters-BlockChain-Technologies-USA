@@ -9,7 +9,7 @@
 | Source | Legacy `slug: "blockchain-development-healthcare"` entry in `data/services.ts` (id 13, line ~1854), rendered by the generic service template (`app/service/[...slug]/page.tsx`). Not a registered content page |
 | Title | "Blockchain for Healthcare \| Clickmasters" (no override) |
 | Meta description | "We build HIPAA-aware blockchain solutions for healthcare: patient consent management, clinical trial data integrity, pharmaceutical supply chain (DSCSA)." (excerpt-derived) |
-| Canonical / robots | Self-canonical `/service/blockchain-development-healthcare`; `index, follow` |
+| Canonical / robots | Self-canonical `/services/blockchain-development-healthcare`; `index, follow` |
 | H1 | "Blockchain for Healthcare" with subtitle "Patient Data, Clinical Trials, and Pharma Supply Chain" |
 | Body (rendered) | One "Overview" featured answer cut off mid-sentence ("...healthcare provider credential..."), four credibility tags shown twice, template blocks "Technical deliverables", "Integrations: The Graph, Alchemy/Infura, OpenZeppelin Defender, and popular wallet providers", "Timeline: Discovery 1-2 weeks / Build 3-8 weeks / Launch 1-2 weeks", "Quick estimate: Small module 2–4 weeks · Medium 6–10 weeks · Large 10+ weeks", two FAQs, related cards. Under 300 words of page-specific text |
 | Body (source, not rendered) | Five H3 groups with bullet lists: Pharmaceutical Supply Chain (DSCSA), Clinical Trial Data Integrity, Patient Consent Management, Provider Credentialing, Medical Device Supply Chain |
@@ -29,7 +29,7 @@
 | "Lot-level traceability with 24-hour FDA query response (<200ms)" | Conflates the DSCSA 24-hour response duty with a system latency figure | Not used |
 | "FDA 21 CFR Part 11 compliant audit trail" | Part 11 compliance is a property of a validated system plus procedures, not of a ledger; the industry page explicitly corrects this | Industry page: "A ledger does not ... make a system compliant with FDA 21 CFR Part 11" plus Part 11 FAQ |
 | "Immutable trial data records (prevents post-hoc data manipulation)" | Overstated: a ledger detects changes to fingerprinted records, it does not prevent manipulation before anchoring | Industry page clinical trial H3 frames it as tamper-evidence |
-| "TEFCA-compliant consent architecture" | "Compliant" used as a software property; TEFCA participation is by QHINs and their participants | Industry page and `/service/healthcare-data-exchange-blockchain` cover TEFCA with dates |
+| "TEFCA-compliant consent architecture" | "Compliant" used as a software property; TEFCA participation is by QHINs and their participants | Industry page and `/services/healthcare-data-exchange-blockchain` cover TEFCA with dates |
 | "DSCSA compliance" (credibility tag) | Same "compliant" problem | Not used |
 | "Instant verification (3 seconds vs 30-day manual verification)" for credentialing | Unsourced figures | Industry page credentialing H3 is mechanism-only, with stalled-network warning (Synaptic, ProCredEx) |
 | "Soulbound tokens for medical licenses and certifications" | Non-transferable tokens on a public chain for licenses are not the approach credential issuers use; W3C Verifiable Credentials with a status registry are | Industry page uses signed verifiable credentials with on-ledger status |

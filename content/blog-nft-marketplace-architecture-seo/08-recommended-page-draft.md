@@ -7,7 +7,7 @@ Meta description: How NFT marketplace architecture works: smart contracts, off-c
 URL: /blogs/nft-marketplace-architecture
 Breadcrumb: Home › Blog › NFT Marketplace Architecture
 Primary keyword: NFT marketplace architecture; secondary: NFT marketplace indexer, off-chain orders NFT, NFT order settlement, Seaport signed orders, NFT marketplace components, how NFT marketplaces work
-Supports: /service/nft-development-company. Not targeted: NFT marketplace smart contract code (/service/nft-marketplace-smart-contract), royalty mechanics (/process/nft-royalty-mechanics), NFT development cost (/cost/nft-development-cost).
+Supports: /services/nft-development-company. Not targeted: NFT marketplace smart contract code (/services/nft-marketplace-smart-contract), royalty mechanics (/process/nft-royalty-mechanics), NFT development cost (/cost/nft-development-cost).
 Author: Clickmasters Blockchain Team · Published 12 December 2026
 Company claims: none. No benchmarks, volumes or client results.
 -->
@@ -16,7 +16,7 @@ Company claims: none. No benchmarks, volumes or client results.
 
 **An NFT marketplace is a trading system split between the blockchain and ordinary servers. On-chain, NFT contracts record ownership and a settlement contract moves tokens and payment when a trade executes. Off-chain, sellers sign orders without paying gas, an order book stores them, an indexer turns blockchain events into searchable data, and a metadata service caches names, images and traits. The hard parts are keeping off-chain data consistent with the chain, including during chain reorganisations, and making sure that what a user signs is exactly what settles.**
 
-This guide is for founders, CTOs and product teams planning a marketplace, or deciding whether to build one at all. It explains each component, what runs on-chain and off-chain, and the questions to settle before development starts. For the contract code itself, see our [NFT marketplace smart contract](/service/nft-marketplace-smart-contract) page.
+This guide is for founders, CTOs and product teams planning a marketplace, or deciding whether to build one at all. It explains each component, what runs on-chain and off-chain, and the questions to settle before development starts. For the contract code itself, see our [NFT marketplace smart contract](/services/nft-marketplace-smart-contract) page.
 
 > - **Two halves.** The chain is the source of truth for ownership and settlement; servers provide search, listings and speed.
 > - **Signed orders, on-chain settlement.** Listing is a free signature; gas is paid only when a trade executes.
@@ -139,7 +139,7 @@ ERC-2981 lets an NFT contract report a royalty rate and recipient, but the stand
 - **Transfer-restricting contracts** can limit which marketplaces may move a token, supporting enforcement there, at the cost of blocking some legitimate wallets and apps.
 - **Cap royalty payouts** in your settlement code, so a malicious NFT contract cannot report a royalty that takes the buyer's payment.
 
-Our [NFT royalty mechanics](/process/nft-royalty-mechanics) and [royalty enforcement architecture](/service/nft-royalty-enforcement-architecture) pages go deeper.
+Our [NFT royalty mechanics](/process/nft-royalty-mechanics) and [royalty enforcement architecture](/services/nft-royalty-enforcement-architecture) pages go deeper.
 
 ## Collection Verification and Moderation
 
@@ -223,17 +223,17 @@ Only if trading is central to your product and you need control over fees, curat
 
 ## Related Guides and Services
 
-- [NFT development company](/service/nft-development-company): contracts, minting platforms and custom marketplaces
-- [NFT marketplace smart contract](/service/nft-marketplace-smart-contract): annotated listing, auction and settlement code
-- [NFT royalty enforcement architecture](/service/nft-royalty-enforcement-architecture): designs that enforce creator fees, and their trade-offs
+- [NFT development company](/services/nft-development-company): contracts, minting platforms and custom marketplaces
+- [NFT marketplace smart contract](/services/nft-marketplace-smart-contract): annotated listing, auction and settlement code
+- [NFT royalty enforcement architecture](/services/nft-royalty-enforcement-architecture): designs that enforce creator fees, and their trade-offs
 - [IPFS vs Arweave vs on-chain NFT storage](/comparison/ipfs-vs-arweave-vs-on-chain-nft): keeping metadata available
 - [NFT development cost](/cost/nft-development-cost): indicative budgets for marketplaces and minting platforms
-- [Crypto wallet development](/service/crypto-wallet-development): wallet and onboarding options
+- [Crypto wallet development](/services/crypto-wallet-development): wallet and onboarding options
 
 ## Plan Your NFT Marketplace With Us
 
 Tell us what will trade on your marketplace, who will use it and which rules matter, such as fees, curation or royalties. We will recommend whether to integrate, build on a proven order protocol or write custom settlement, and outline the indexer, storage and moderation you will need.
 
-**[Book a Scoping Call](/contact)** · [See our NFT development services](/service/nft-development-company)
+**[Book a Scoping Call](/contact)** · [See our NFT development services](/services/nft-development-company)
 
 *This guide is general information, current to 12 December 2026.*

@@ -25,13 +25,13 @@ How is blockchain used in sports? · Are fan tokens securities? · What is a fan
 
 | Keyword | Owner |
 |---|---|
-| NFT development company, NFT minting contract | `/service/nft-development-company` |
+| NFT development company, NFT minting contract | `/services/nft-development-company` |
 | blockchain for media and entertainment, music royalties, concert/festival ticketing outside sports | `/industries/blockchain-development-media` |
-| blockchain gaming, GameFi, play-to-earn | `/industries/blockchain-development-gaming`, `/service/gamefi-development-company` |
+| blockchain gaming, GameFi, play-to-earn | `/industries/blockchain-development-gaming`, `/services/gamefi-development-company` |
 | blockchain loyalty program (how-to) | `/howto/how-to-build-blockchain-loyalty-program` |
 | NFT development cost | `/cost/nft-development-cost` (starting points repeated and linked) |
 | NFT royalties / ERC-2981 mechanics | `/process/nft-royalty-mechanics` |
-| sports team tokenization / equity tokens | `/service/asset-tokenization-platform` |
+| sports team tokenization / equity tokens | `/services/asset-tokenization-platform` |
 | sports betting, fantasy for cash, prediction markets | Not targeted anywhere; explicitly out of scope |
 
 The title and H1 avoid "NFT" as the head term so the page does not compete with the NFT service page; "NFT tickets" appears only in an FAQ.

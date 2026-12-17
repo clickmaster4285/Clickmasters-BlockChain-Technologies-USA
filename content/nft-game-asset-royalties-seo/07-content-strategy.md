@@ -9,10 +9,10 @@ The page for a game studio deciding whether item royalties are worth building, a
 | Page | Its job | This page's job |
 |---|---|---|
 | `/process/nft-royalty-mechanics` | How ERC-2981 works, generally | Game items only: venues, designs, creators, stores, rates |
-| `/service/nft-art-platform-development` | Artist royalties on an art platform | Studio and UGC royalties inside a game |
-| `/service/gamefi-development-company` | Choosing a company for the whole game | One component: royalties and the market |
+| `/services/nft-art-platform-development` | Artist royalties on an art platform | Studio and UGC royalties inside a game |
+| `/services/gamefi-development-company` | Choosing a company for the whole game | One component: royalties and the market |
 | `/industries/blockchain-development-gaming` | Sector overview, full store and US law tables | Only the store rules that change royalty design |
-| `/service/sustainable-play-to-earn-design` | Economy design | Rate setting refers there for modelling |
+| `/services/sustainable-play-to-earn-design` | Economy design | Rate setting refers there for modelling |
 
 ## Outline (as built)
 

@@ -9,8 +9,8 @@ An art-sector service page for people who would run an NFT art platform or a gal
 | Page | Angle |
 |---|---|
 | This page | Artists, galleries, auction houses, museums: curation, generative art, certificates for physical works, artist royalties, permanence, art-market checks |
-| `/service/nft-development-company` | NFT engineering for any sector; generic marketplaces |
-| `/service/nft-marketplace-smart-contract` | Marketplace contract code |
+| `/services/nft-development-company` | NFT engineering for any sector; generic marketplaces |
+| `/services/nft-marketplace-smart-contract` | Marketplace contract code |
 | `/process/nft-royalty-mechanics` | How ERC-2981 royalties work |
 | `/comparison/ipfs-vs-arweave-vs-on-chain-nft` | Storage comparison and cost |
 | `/industries/blockchain-development-media` | Music, film, rights |

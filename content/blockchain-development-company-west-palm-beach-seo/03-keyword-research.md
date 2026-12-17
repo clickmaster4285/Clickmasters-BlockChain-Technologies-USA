@@ -18,13 +18,13 @@
 
 | Term | Owner |
 |---|---|
-| asset tokenization; tokenized fund interests; Reg D token offerings; fractional ownership | `/service/asset-tokenization-platform` (linked as the place for tokenization) |
-| LP distribution automation; tokenized carry; DAO-structured funds; on-chain cap tables | `/service/blockchain-private-equity-venture-capital` (legacy `data/services.ts` entry; not linked, see 10 §6) |
+| asset tokenization; tokenized fund interests; Reg D token offerings; fractional ownership | `/services/asset-tokenization-platform` (linked as the place for tokenization) |
+| LP distribution automation; tokenized carry; DAO-structured funds; on-chain cap tables | `/services/blockchain-private-equity-venture-capital` (legacy `data/services.ts` entry; not linked, see 10 §6) |
 | blockchain development for finance; settlement; lending | `/industries/blockchain-development-finance` |
 | fintech payments, stablecoin payments | `/industries/blockchain-development-fintech` |
 | legal document attestation, evidence records | `/industries/blockchain-development-legal` (linked) |
 | enterprise blockchain solutions; permissioned networks | `/services/enterprise-blockchain-solutions` |
-| blockchain consulting; use case assessment | `/service/blockchain-consulting` |
+| blockchain consulting; use case assessment | `/services/blockchain-consulting` |
 | blockchain architecture design | `/process/blockchain-architecture-design` |
 | enterprise blockchain cost | `/cost/enterprise-blockchain-cost` |
 | blockchain development Miami; South Florida crypto; Florida crypto hub | `/locations/blockchain-development-miami` (not linked; Florida law error, see 10 §6) |

@@ -28,7 +28,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 ## The Six Phases at a Glance
 
-Published lifecycles range from four steps to more than ten, and most stop at deployment. We use six phases because each one answers a different question and produces something a client can approve. The same model appears on our [blockchain development services](/service/blockchain-development-services) page.
+Published lifecycles range from four steps to more than ten, and most stop at deployment. We use six phases because each one answers a different question and produces something a client can approve. The same model appears on our [blockchain development services](/services/blockchain-development-services) page.
 
 | Phase | Question it answers | Main outputs | Exit gate | Typical length |
 |---|---|---|---|---|
@@ -51,7 +51,7 @@ Discovery starts with the business goal, not the chain. We map the users, assets
 
 **Gate to phase 2:** the business case holds up, the success metric is agreed, and you accept the budget range.
 
-Related reading: [blockchain consulting](/service/blockchain-consulting), [how to write a blockchain business case](/howto/how-to-write-blockchain-business-case).
+Related reading: [blockchain consulting](/services/blockchain-consulting), [how to write a blockchain business case](/howto/how-to-write-blockchain-business-case).
 
 ## 2. Architecture and Threat Model
 
@@ -79,7 +79,7 @@ The build runs in short sprints, with a testnet release at the end of each one. 
 
 **Gate to phase 5:** code frozen at a tagged commit; invariant and fuzz campaigns pass; documentation and test evidence ready for the auditor.
 
-See [blockchain testing services](/service/blockchain-qa-testing-strategy) and [smart contract development](/service/smart-contract-development).
+See [blockchain testing services](/services/blockchain-qa-testing-strategy) and [smart contract development](/services/smart-contract-development).
 
 ## 5. Audit and Launch
 
@@ -101,7 +101,7 @@ Launch is the start of a system's riskiest period, not the end of the project. C
 
 Tooling changes too. OpenZeppelin shut down its Defender platform on 1 July 2026 and open-sourced its monitor and relayer ([OpenZeppelin](https://www.openzeppelin.com/news/doubling-down-on-open-source-and-phasing-out-defender)), so monitoring set up around it needed replacing. Ethereum's next upgrade, Glamsterdam, has run on the Sepolia testnet since October 2026 and changes contract size limits and gas costs for creating state ([ethereum.org](https://ethereum.org/roadmap/glamsterdam/)). Operations include tracking changes like these.
 
-See [smart contract upgrade patterns](/service/smart-contract-upgrade-patterns).
+See [smart contract upgrade patterns](/services/smart-contract-upgrade-patterns).
 
 ## Security Runs Through Every Phase
 
@@ -130,7 +130,7 @@ Read [DeFi protocol security](/process/defi-protocol-security) for the attack pa
 | Production platform with an independent audit | 1–6 | 4–9 months to launch |
 | Enterprise or consortium network | 1–6, with governance and onboarding work | 6–12 months or more |
 
-These match the ranges on our [blockchain development services](/service/blockchain-development-services) page and are not quotes. Lengths grow with the number of contracts, chains, user-facing apps and integrations, and with non-EVM languages. The most common delays come from late decisions on custody and compliance, audit booking, and scope added after the code freeze.
+These match the ranges on our [blockchain development services](/services/blockchain-development-services) page and are not quotes. Lengths grow with the number of contracts, chains, user-facing apps and integrations, and with non-EVM languages. The most common delays come from late decisions on custody and compliance, audit booking, and scope added after the code freeze.
 
 ## What Each Phase Costs
 
@@ -140,7 +140,7 @@ Most published estimates give a total, not a split. One 2026 agency guide puts d
 |---|---|---|
 | Architecture and scoping sprint (phases 1–2) | $8,000–$20,000 | One product on one chain; see the [architecture guide](/process/blockchain-architecture-design) |
 | Full architecture design | $25,000–$60,000 | Several contracts and services, custody or compliance needs, or multiple chains |
-| Audit-readiness testing sprint | $12,000–$35,000 | Invariants, fuzzing, mutation testing and audit evidence; see [testing services](/service/blockchain-qa-testing-strategy) |
+| Audit-readiness testing sprint | $12,000–$35,000 | Invariants, fuzzing, mutation testing and audit evidence; see [testing services](/services/blockchain-qa-testing-strategy) |
 | Independent audit (paid to the audit firm) | Most DeFi audits $25,000–$100,000; each re-audit pass $5,000–$20,000 | Rust and Solana audits cost about 25–40% more ([Sherlock](https://sherlock.xyz/post/smart-contract-audit-pricing-a-market-reference-for-2026)) |
 | Post-launch support | From $5,000 a month | Monitoring, upgrades, incident response |
 
@@ -192,10 +192,10 @@ We reply with the phases your project needs, a range for each, and an estimate f
 
 ## Related Services and Guides
 
-- [Blockchain development services](/service/blockchain-development-services): the full service and team.
-- [Blockchain development for startups](/service/blockchain-development-startups): the same process sized for pre-seed to Series A.
-- [Blockchain consulting](/service/blockchain-consulting): discovery and feasibility on their own.
-- [Blockchain testing services](/service/blockchain-qa-testing-strategy): phase 4 in depth.
+- [Blockchain development services](/services/blockchain-development-services): the full service and team.
+- [Blockchain development for startups](/services/blockchain-development-startups): the same process sized for pre-seed to Series A.
+- [Blockchain consulting](/services/blockchain-consulting): discovery and feasibility on their own.
+- [Blockchain testing services](/services/blockchain-qa-testing-strategy): phase 4 in depth.
 - [Hire a smart contract auditor](/hire/hire-smart-contract-auditor): what to look for in phase 5.
 - [How to write a blockchain technical specification](/howto/how-to-write-blockchain-technical-specification): inputs for phase 2.
 

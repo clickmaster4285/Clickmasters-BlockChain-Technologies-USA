@@ -4,7 +4,7 @@ Metadata and body are identical to `11-page-content.md` (the build source). Edit
 
 - **SEO title:** Token Burn Mechanisms: Design and Contracts | Clickmasters
 - **Meta description:** Token burn mechanisms designed and built: fee burns, buyback-and-burn, redemption burns and ERC-20 burn contracts, with supply models and audits.
-- **URL:** /service/token-burn-mechanisms
+- **URL:** /services/token-burn-mechanisms
 - **[CONFIRM] items:** none in the page. Owner confirmations are listed in file 10 §3.
 
 ---
@@ -15,10 +15,10 @@ Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service depth page for token contracts and tokenomics (no nav item; nav "Token Development" points to /howto/how-to-launch-a-token, which links here)
 SEO title: Token Burn Mechanisms: Design and Contracts | Clickmasters
 Meta description: Token burn mechanisms designed and built: fee burns, buyback-and-burn, redemption burns and ERC-20 burn contracts, with supply models and audits.
-URL: /service/token-burn-mechanisms
+URL: /services/token-burn-mechanisms
 Breadcrumb: Home › Services › Token Burn Mechanisms
 Primary keyword: token burn mechanisms (secondary: token burn mechanism design, buyback and burn smart contract, fee burn, burn function ERC-20 / ERC20Burnable, burn address vs burn, deflationary token design, burn-and-mint equilibrium, supply reporting for burns)
-Not targeted (owned elsewhere): "how to launch a token" (/howto/how-to-launch-a-token), "tokenomics designer" / "hire tokenomics designer" (/comparison/hire-tokenomics-designer), "token economics simulator" / "tokenomics calculator" (/calculators/token-economics-simulator), "tokenomics audit" (/templates/tokenomics-audit-template), "DeFi tokenomics model" (/templates/defi-tokenomics-modeling-template), "token economics whitepaper template" (/templates/token-economics-whitepaper-template), "ERC-20 token template" (/templates/erc20-token-template), "ERC-20 vs ERC-721 vs ERC-1155" (/comparison/erc20-vs-erc721-vs-erc1155), "smart contract development" (/service/smart-contract-development), "smart contract development cost" (/cost/smart-contract-development-cost), "veToken" / vote-escrow (/service/vetoken-governance-economics), "token vesting" (/service/defi-vesting-attack-vectors), "concentrated liquidity" (/service/concentrated-liquidity-market-making), "MEV protection" (/service/defi-mev-protection), "token launch checklist" (/tools/token-launch-checklist), ETH / BNB / UNI / HYPE price or "is X deflationary" investment queries (not served: no price views).
+Not targeted (owned elsewhere): "how to launch a token" (/howto/how-to-launch-a-token), "tokenomics designer" / "hire tokenomics designer" (/comparison/hire-tokenomics-designer), "token economics simulator" / "tokenomics calculator" (/calculators/token-economics-simulator), "tokenomics audit" (/templates/tokenomics-audit-template), "DeFi tokenomics model" (/templates/defi-tokenomics-modeling-template), "token economics whitepaper template" (/templates/token-economics-whitepaper-template), "ERC-20 token template" (/templates/erc20-token-template), "ERC-20 vs ERC-721 vs ERC-1155" (/comparison/erc20-vs-erc721-vs-erc1155), "smart contract development" (/services/smart-contract-development), "smart contract development cost" (/cost/smart-contract-development-cost), "veToken" / vote-escrow (/services/vetoken-governance-economics), "token vesting" (/services/defi-vesting-attack-vectors), "concentrated liquidity" (/services/concentrated-liquidity-market-making), "MEV protection" (/services/defi-mev-protection), "token launch checklist" (/tools/token-launch-checklist), ETH / BNB / UNI / HYPE price or "is X deflationary" investment queries (not served: no price views).
 No [CONFIRM] items are in this file. Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; OpenZeppelin, Trail of Bits, Certora, Chainlink, Fireblocks and Cooley LLP partnerships (real, /partners). Not used: client names, prices, timelines, SLAs, 24/7, uptime, awards, NDA, fixed price, price or return figures. Not legal, tax, accounting or investment advice. External facts are dated and sourced (file 06).
 -->
 
@@ -163,7 +163,7 @@ function buybackAndBurn(uint256 amountIn, uint256 minOut) external onlyRole(KEEP
 }
 ```
 
-- **Price inputs.** Where a burn or buyback depends on price, we read it from a source one transaction cannot move, such as a [Chainlink](/partners/blockchain-partner-chainlink) feed or a time-weighted average; see [blockchain oracle integration](/process/blockchain-oracle-integration). Our [MEV protection](/service/defi-mev-protection) page covers private routes.
+- **Price inputs.** Where a burn or buyback depends on price, we read it from a source one transaction cannot move, such as a [Chainlink](/partners/blockchain-partner-chainlink) feed or a time-weighted average; see [blockchain oracle integration](/process/blockchain-oracle-integration). Our [MEV protection](/services/defi-mev-protection) page covers private routes.
 - **Solana.** The SPL Token program's `Burn` instruction removes tokens from an account and reduces the mint's supply; setting the mint authority to none fixes supply for good. At the network level, half of each transaction's base fee is burned, while priority fees go to the validator ([Solana docs](https://solana.com/docs/core/fees/fee-structure)).
 - **Keys and roles.** Burner, keeper and admin roles are separate, with upgrades and parameter changes behind a multisig or an institutional custody platform such as [Fireblocks](/partners/blockchain-partner-fireblocks) and a timelock. See [crypto wallet key management](/process/crypto-wallet-key-management).
 
@@ -178,7 +178,7 @@ A burn function is one of the [token contract decisions](/howto/how-to-launch-a-
 | **BFB**, 8 July 2026 | A "price-defense" burn priced itself "straight from the pool's spot reserves" and could be triggered by a zero-value transfer about 151 times in one transaction ([Verichains](https://blog.verichains.io/p/bfb-token-exploit-analysis)) | Rate-limit any automatic burn, check the caller, and never use spot price as the trigger |
 | **This page's previous code**, undated | The buyback example set `amountOutMinimum: 0` and `sqrtPriceLimitX96: 0`, and the keeper had no size or frequency limits | Every swap needs a minimum output; every keeper needs limits the contract enforces |
 
-We turn these cases into test scenarios, including [flash loan attack simulation](/service/flash-loan-attack-simulation) for any burn that touches a liquidity pool.
+We turn these cases into test scenarios, including [flash loan attack simulation](/services/flash-loan-attack-simulation) for any burn that touches a liquidity pool.
 
 ## US Legal, Tax and Accounting Points
 
@@ -208,16 +208,16 @@ How an engagement runs:
 3. **Design:** mechanism, trigger, limits, roles and supply definition, reviewed with your counsel.
 4. **Build and test:** contracts on audited libraries; unit, fuzz and invariant tests (total supply equals the sum of balances, no path burns another holder's tokens without allowance, no burn touches pool reserves, keeper limits hold, cross-chain supply reconciles).
 5. **Audit and launch:** independent audit of a frozen commit, through firms such as [Trail of Bits](/partners/partners-trail-of-bits) or [Certora](/partners/partners-certora); see our [smart contract audit process](/process/smart-contract-audit-process). Then deployment with keys held by you.
-6. **After launch:** burn monitoring, supply reporting and parameter changes through governance; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** burn monitoring, supply reporting and parameter changes through governance; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the contracts, the keys and the vendor accounts throughout. For budget ranges, see the [smart contract development cost](/cost/smart-contract-development-cost) guide.
 
 ## Related
 
-- [Smart contract development](/service/smart-contract-development) for the full token and protocol contract set.
+- [Smart contract development](/services/smart-contract-development) for the full token and protocol contract set.
 - [How to launch a token](/howto/how-to-launch-a-token) for the steps from token design to launch.
-- [veToken governance economics](/service/vetoken-governance-economics) for vote-escrow models that lock tokens instead of burning them.
-- [Token vesting attack vectors](/service/defi-vesting-attack-vectors) for the unlocks that burns have to outpace.
+- [veToken governance economics](/services/vetoken-governance-economics) for vote-escrow models that lock tokens instead of burning them.
+- [Token vesting attack vectors](/services/defi-vesting-attack-vectors) for the unlocks that burns have to outpace.
 - [DAO governance design](/process/dao-governance-design) if burns or buybacks are set by token holder vote.
 - [Hire a smart contract developer](/hire/hire-smart-contract-developer) if you need engineers for an in-house team.
 - [Token launch readiness checklist](/tools/token-launch-checklist) to check supply controls before launch.

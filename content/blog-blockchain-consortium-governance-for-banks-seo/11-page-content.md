@@ -7,7 +7,7 @@ Meta description: How banks govern shared blockchain networks: operating models,
 URL: /blogs/blockchain-consortium-governance-for-banks
 Breadcrumb: Home › Blog › Blockchain Consortium Governance for Banks
 Primary keyword: blockchain governance framework for banks; secondary: blockchain consortium governance (for banks), consortium blockchain governance model, permissioned blockchain governance, DLT governance for banks, financial institution blockchain governance, shared ledger governance
-Supports: /service/blockchain-consulting-banks (keeps "blockchain consulting for banks"). Not targeted: generic enterprise blockchain governance (/service/enterprise-blockchain-governance, /process/enterprise-blockchain-governance), banking use cases (/service/enterprise-blockchain-banking), tokenized deposits, trade finance, cross-border payments
+Supports: /services/blockchain-consulting-banks (keeps "blockchain consulting for banks"). Not targeted: generic enterprise blockchain governance (/services/enterprise-blockchain-governance, /process/enterprise-blockchain-governance), banking use cases (/services/enterprise-blockchain-banking), tokenized deposits, trade finance, cross-border payments
 Regulatory statements labelled by status (binding rule, supervisory guidance, report). Architecture guidance, not legal or regulatory advice.
 Author: Clickmasters Blockchain Team · Published 15 December 2026
 -->
@@ -32,7 +32,7 @@ Governance has two layers:
 - **Organizational governance:** the legal entity, membership agreement, board or steering committee, voting rules, fees, liability, dispute resolution and exit.
 - **Technical governance:** the configuration that enforces those decisions, such as which identities can sign a configuration change, which nodes validate blocks and how contract versions are approved.
 
-On a single-bank ledger, both layers sit inside one institution's existing governance. In a consortium, each bank still has its own board, risk appetite, regulators and policies, so the consortium rules must work with all of them at once. This guide focuses on the bank-specific questions; our page on [enterprise blockchain governance](/service/enterprise-blockchain-governance) covers consortium governance documents for any industry.
+On a single-bank ledger, both layers sit inside one institution's existing governance. In a consortium, each bank still has its own board, risk appetite, regulators and policies, so the consortium rules must work with all of them at once. This guide focuses on the bank-specific questions; our page on [enterprise blockchain governance](/services/enterprise-blockchain-governance) covers consortium governance documents for any industry.
 
 ## Common Operating Models for Bank Blockchain Networks
 
@@ -124,7 +124,7 @@ Plan for:
 - data integrity errors and erroneous transactions;
 - disaster recovery and continuity of settlement.
 
-For each scenario, the rulebook should name who detects it, who can pause or isolate components, who decides on corrections, how members and supervisors are informed, and how losses are allocated. Run joint exercises: an incident plan that each bank has only read separately will not work under pressure. Our [blockchain disaster recovery planning](/service/blockchain-disaster-recovery-planning) service covers recovery design.
+For each scenario, the rulebook should name who detects it, who can pause or isolate components, who decides on corrections, how members and supervisors are informed, and how losses are allocated. Run joint exercises: an incident plan that each bank has only read separately will not work under pressure. Our [blockchain disaster recovery planning](/services/blockchain-disaster-recovery-planning) service covers recovery design.
 
 ## Regulatory Accountability Stays With Each Bank
 
@@ -184,7 +184,7 @@ Contour, a trade finance network, had nine bank shareholders and more than twent
 
 ## When Banks Need Blockchain Consulting
 
-Outside help is most useful when banks are designing a consortium's governance architecture, comparing operating models, running technical due diligence on a platform or operator, selecting a permissioned network, planning infrastructure, assessing operational risk, or building a roadmap that examiners will review. Our [blockchain consulting for banks](/service/blockchain-consulting-banks) covers digital asset strategy, network choice, vendor selection and third-party risk, and our wider [enterprise blockchain consulting](/service/blockchain-consulting) covers feasibility and platform selection. For use cases, see [enterprise blockchain for banking](/service/enterprise-blockchain-banking) and [blockchain development for finance](/industries/blockchain-development-finance).
+Outside help is most useful when banks are designing a consortium's governance architecture, comparing operating models, running technical due diligence on a platform or operator, selecting a permissioned network, planning infrastructure, assessing operational risk, or building a roadmap that examiners will review. Our [blockchain consulting for banks](/services/blockchain-consulting-banks) covers digital asset strategy, network choice, vendor selection and third-party risk, and our wider [enterprise blockchain consulting](/services/blockchain-consulting) covers feasibility and platform selection. For use cases, see [enterprise blockchain for banking](/services/enterprise-blockchain-banking) and [blockchain development for finance](/industries/blockchain-development-finance).
 
 ## Frequently Asked Questions
 
@@ -225,13 +225,13 @@ No. It limits who can participate, but outages, vulnerabilities, key compromise,
 
 ## Related Guides and Services
 
-- [Blockchain consulting for banks](/service/blockchain-consulting-banks): digital asset strategy, network choice and vendor selection
-- [Enterprise blockchain governance](/service/enterprise-blockchain-governance): consortium governance documents for any industry
+- [Blockchain consulting for banks](/services/blockchain-consulting-banks): digital asset strategy, network choice and vendor selection
+- [Enterprise blockchain governance](/services/enterprise-blockchain-governance): consortium governance documents for any industry
 - [Does your business need blockchain?](/blogs/does-my-business-need-blockchain): a feasibility checklist
 - [Public vs private vs consortium blockchain](/comparison/public-vs-private-vs-consortium-blockchain): network types compared
 
 ## Evaluate Your Network's Governance Model
 
-Before your bank commits to a shared ledger, test the governance model against the checklist above: decision rights, validator control, upgrades, confidentiality, incidents and exit. We can review a proposed consortium structure or operating model with your technology and risk teams as part of our [banking blockchain consulting](/service/blockchain-consulting-banks) work.
+Before your bank commits to a shared ledger, test the governance model against the checklist above: decision rights, validator control, upgrades, confidentiality, incidents and exit. We can review a proposed consortium structure or operating model with your technology and risk teams as part of our [banking blockchain consulting](/services/blockchain-consulting-banks) work.
 
 **[Discuss Your Governance Model](/contact)**

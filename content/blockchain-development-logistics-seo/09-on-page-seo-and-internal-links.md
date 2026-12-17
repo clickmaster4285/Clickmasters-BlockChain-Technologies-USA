@@ -56,14 +56,14 @@ All eight images have descriptive alt text in `scripts/content-images/pages/bloc
 | 1 | /industries/blockchain-development-supply-chain | blockchain development for supply chain | Covers; related |
 | 2 | /industries/blockchain-development-fintech | blockchain development for fintech | Covers; related |
 | 3 | /process/blockchain-oracle-integration | blockchain oracle integration | Standards |
-| 4 | /service/hyperledger-fabric-network-setup | Hyperledger Fabric network setup | Platform table |
+| 4 | /services/hyperledger-fabric-network-setup | Hyperledger Fabric network setup | Platform table |
 | 5 | /comparison/public-vs-private-blockchain-enterprise | public versus private blockchains for enterprise | Platform |
 | 6 | /news/us-stablecoin-legislation | summary of US stablecoin legislation | Regulation |
 | 7 | /cost/enterprise-blockchain-cost | enterprise blockchain cost guide | Cost |
 | 8 | /cost/smart-contract-development-cost | smart contract development cost guide | Cost |
 | 9 | /calculators/supply-chain-blockchain-roi-calculator | supply chain blockchain ROI calculator | Cost |
-| 10 | /service/blockchain-development-supply-chain | Supply chain blockchain services | Related |
-| 11 | /service/smart-contract-development | Smart contract development | Related |
+| 10 | /services/blockchain-development-supply-chain | Supply chain blockchain services | Related |
+| 11 | /services/smart-contract-development | Smart contract development | Related |
 | 12 | /process/blockchain-architecture-design | Blockchain architecture design | Related |
 | 13 | /services/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related |
 | 14 | /case-studies/case-study-cross-border-payment-blockchain | Illustrative cross-border payment case study | Related (labelled) |
@@ -77,7 +77,7 @@ All eight images have descriptive alt text in `scripts/content-images/pages/bloc
 | /industries/blockchain-development-supply-chain | freight documents, carrier vetting and freight payments | "What … Covers" and FAQ (links exist; make anchors descriptive) |
 | /industries/blockchain-development-fintech | freight invoice audit and payment | When upgraded |
 | /case-studies/case-study-cross-border-payment-blockchain | blockchain development for logistics | Related links |
-| /service/blockchain-development-supply-chain | logistics and freight documents | Related services |
+| /services/blockchain-development-supply-chain | logistics and freight documents | Related services |
 
 ## 7. Schema
 

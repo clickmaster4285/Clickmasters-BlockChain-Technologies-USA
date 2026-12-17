@@ -24,11 +24,11 @@
 | blockchain development for supply chain | /industries/blockchain-development-supply-chain |
 | enterprise blockchain solutions | /services/enterprise-blockchain-solutions |
 | blockchain architecture design | /process/blockchain-architecture-design |
-| blockchain consulting | /service/blockchain-consulting |
+| blockchain consulting | /services/blockchain-consulting |
 | enterprise blockchain cost | /cost/enterprise-blockchain-cost |
 | blockchain development Nashville; statewide "blockchain development Tennessee" | /locations/blockchain-development-nashville (not linked; unsourced figures, see 10 §6) |
-| research data provenance, university research records | /service/blockchain-development-company-fort-collins |
-| electronic part traceability, CUI, CMMC, ITAR | /service/blockchain-development-company-huntsville |
+| research data provenance, university research records | /services/blockchain-development-company-fort-collins |
+| electronic part traceability, CUI, CMMC, ITAR | /services/blockchain-development-company-huntsville |
 | blockchain development company Shreveport / Laredo / Corpus Christi | their city pages |
 
 ## Overlap with other city pages

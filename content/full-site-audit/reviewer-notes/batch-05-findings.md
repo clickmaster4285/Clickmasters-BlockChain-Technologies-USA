@@ -82,7 +82,7 @@ All of these need evidence (Search Console) before any redirect or merge.
 4. **Token launch.** /howto/how-to-launch-token-checklist (title "How to Launch a Token Step by Step") is a weaker, cost-based subset of /howto/how-to-launch-a-token. It also overlaps /tools/token-launch-checklist-40-steps and /comparison/how-to-launch-a-token.
 5. **Integrate blockchain.** /howto/how-to-add-blockchain-to-existing-app and /howto/how-to-integrate-blockchain-existing-business use the same "blockchain is additive" answer and the same phrase.
 6. **Hyperledger.** The legacy block in /hire/hire-hyperledger-fabric-developer targets "hire Hyperledger developers", which competes with /hire/hire-hyperledger-developer.
-7. **Vendor selection.** /howto/how-to-choose-blockchain-development-company vs /resources/how-to-choose-blockchain-development-company (title Jaccard 1.0) vs /service/why-choose-clickmasters.
+7. **Vendor selection.** /howto/how-to-choose-blockchain-development-company vs /resources/how-to-choose-blockchain-development-company (title Jaccard 1.0) vs /services/why-choose-clickmasters.
 
 ## Improve rather than remove
 - All 12 rebuilt hire guides. Add a vetting exercise, a sample brief and typical engagement shape.

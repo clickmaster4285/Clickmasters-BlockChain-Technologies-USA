@@ -2,7 +2,7 @@
   "key": "blockchain-development-food-safety",
   "source": "blockchain-development-food-safety-seo/11-page-content.md",
   "h1": "Food Safety Blockchain Development: FSMA 204 Traceability Records for Food Companies",
-  "path": "/service/blockchain-development-food-safety",
+  "path": "/services/blockchain-development-food-safety",
   "navLabel": "Food Safety Blockchain",
   "kicker": "Food Companies",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

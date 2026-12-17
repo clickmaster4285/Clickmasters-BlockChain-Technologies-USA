@@ -1,6 +1,6 @@
 # 01 — Page Audit
 
-**URL:** https://clickmastersblockchaintechnologies.com/service/blockchain-political-campaign-finance
+**URL:** https://clickmastersblockchaintechnologies.com/services/blockchain-political-campaign-finance
 **Audited:** 9 December 2026, from the source that renders the page (`data/services.ts` entry `blockchain-political-campaign-finance`, lines ~2691–2740; mirror text in `md/services/03_medical_insurance_nonprofit_campaign_p2e.md` line 230 onwards, `md/services/03_healthcare_token_burn.md` line 230 onwards, and two copies in `data/md-services.js`, lines ~5330 and ~6651). No content page was registered, so `app/service/[...slug]` rendered the legacy template.
 
 ## What the live page shows

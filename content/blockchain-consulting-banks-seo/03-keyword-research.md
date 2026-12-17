@@ -26,11 +26,11 @@
 |---|---|
 | blockchain development for financial services; blockchain for financial services; financial services blockchain development company; tokenized deposits / settlement builds; blockchain in capital markets | `/industries/blockchain-development-finance` (hub; linked as such) |
 | blockchain development for fintech; stablecoin payouts | `/industries/blockchain-development-fintech` |
-| blockchain consulting services; blockchain feasibility; blockchain strategy consulting (generic) | `/service/blockchain-consulting` |
-| enterprise blockchain for banking; permissioned interbank network; intraday liquidity / correspondent settlement | `/service/enterprise-blockchain-banking` |
-| crypto payment gateway development | `/service/crypto-payment-gateway-development` |
-| crypto exchange AML compliance; Travel Rule systems | `/service/crypto-exchange-aml-compliance` |
-| asset / fund tokenization platform | `/service/asset-tokenization-platform` |
+| blockchain consulting services; blockchain feasibility; blockchain strategy consulting (generic) | `/services/blockchain-consulting` |
+| enterprise blockchain for banking; permissioned interbank network; intraday liquidity / correspondent settlement | `/services/enterprise-blockchain-banking` |
+| crypto payment gateway development | `/services/crypto-payment-gateway-development` |
+| crypto exchange AML compliance; Travel Rule systems | `/services/crypto-exchange-aml-compliance` |
+| asset / fund tokenization platform | `/services/asset-tokenization-platform` |
 | enterprise blockchain cost | `/cost/enterprise-blockchain-cost` |
 | GENIUS Act explained / US stablecoin legislation | `/news/us-stablecoin-legislation` |
 | CBDC vs stablecoin | `/comparison/cbdc-vs-stablecoin` |

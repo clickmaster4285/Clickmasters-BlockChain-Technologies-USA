@@ -10,8 +10,8 @@
 | **Meta description** (≤155 chars) | `Build a sovereign Cosmos SDK appchain: custom Go modules, CometBFT, IBC to Cosmos and Ethereum, validators and mainnet launch. Book an architecture review.` (155 chars) | Replaces the current meta, which just repeats the H1 |
 | **H1** | `Cosmos SDK Appchain Development Services` | Exactly one H1. The current H1 ("…— Building Your Own Application-Specific Blockchain") is replaced. |
 | **Subheading (H2 under H1, or styled `<p class="lead">`)** | `Design, build and launch an application-specific blockchain that you control` | Carries the secondary phrase "application-specific blockchain". If the template only allows one heading before content, render it as a styled paragraph rather than an H2 to keep the outline clean. |
-| **URL** | Keep `/service/cosmos-sdk-appchain-development` | Do not change (per brief) |
-| **Canonical** | `<link rel="canonical" href="https://clickmastersblockchaintechnologies.com/service/cosmos-sdk-appchain-development">` | Self-referencing, absolute, no trailing slash (matches the site's current pattern) |
+| **URL** | Keep `/services/cosmos-sdk-appchain-development` | Do not change (per brief) |
+| **Canonical** | `<link rel="canonical" href="https://clickmastersblockchaintechnologies.com/services/cosmos-sdk-appchain-development">` | Self-referencing, absolute, no trailing slash (matches the site's current pattern) |
 | **Robots** | `index, follow` | Current setting is correct |
 | **Open Graph** | og:title = SEO title; og:description = meta description; **og:type = `website`** (currently `article`, which is wrong for a service page); og:image = the hero image below (1200×630) | |
 | **Twitter card** | `summary_large_image` with the same title, description and image | |
@@ -124,7 +124,7 @@ Use original diagrams. No stock "glowing blockchain" imagery. All images in WebP
 ## 6. Cannibalisation summary
 | Page | Title (recommended) | Role |
 |---|---|---|
-| /service/cosmos-sdk-appchain-development | Cosmos SDK Appchain Development Services \| Clickmasters | Commercial service: build and launch |
+| /services/cosmos-sdk-appchain-development | Cosmos SDK Appchain Development Services \| Clickmasters | Commercial service: build and launch |
 | /technologies/cosmos-blockchain-development | *Recommend:* Cosmos SDK Technology Overview: Modules, IBC & CosmWasm \| Clickmasters | Informational hub |
 | /technologies/polkadot-development | unchanged | Substrate owner |
 

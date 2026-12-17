@@ -6,7 +6,7 @@ Engineers at exchanges and crypto accounting platforms, DeFi protocol teams prov
 
 ## Intent
 
-Informational and technical: "how do we link bridge legs reliably and keep cost basis intact?" A secondary commercial intent (a team to build it) is served by "Where ClickMasters Fits" and the CTA to /service/crypto-tax-reporting-integration.
+Informational and technical: "how do we link bridge legs reliably and keep cost basis intact?" A secondary commercial intent (a team to build it) is served by "Where ClickMasters Fits" and the CTA to /services/crypto-tax-reporting-integration.
 
 ## Needs
 

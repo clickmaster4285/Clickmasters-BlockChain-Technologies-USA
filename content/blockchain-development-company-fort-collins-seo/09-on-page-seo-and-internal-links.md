@@ -7,7 +7,7 @@
 | Title | Fort Collins Blockchain Development Company \| Clickmasters | `config/title-overrides-2026.ts` (replaced the 2026 override), `pages.mjs` meta.title |
 | Description | Remote blockchain development for Fort Collins research, manufacturing, agtech and clean energy teams: shared records, Colorado rules, no local office. (151) | `config/description-overrides.ts`, `pages.mjs` |
 | H1 | Blockchain Development Company for Fort Collins: Research, Manufacturing and Agtech Records | `pages.mjs` h1 and file 11 |
-| Canonical | /service/blockchain-development-company-fort-collins | Route default |
+| Canonical | /services/blockchain-development-company-fort-collins | Route default |
 | OG image | og-blockchain-development-company-fort-collins.webp (1200×630) | `pages.mjs` og |
 
 ## Heading tree (rendered on the dev server, port 3001, 10 Dec 2026)
@@ -33,15 +33,15 @@
 | Anchor | Destination | Section |
 |---|---|---|
 | blockchain development for supply chain | /industries/blockchain-development-supply-chain | Manufacturers, Related |
-| food safety blockchain | /service/blockchain-development-food-safety | Food, Related |
+| food safety blockchain | /services/blockchain-development-food-safety | Food, Related |
 | blockchain development for agriculture | /industries/blockchain-development-agriculture | Food, Related |
-| blockchain for regenerative agriculture | /service/blockchain-regenerative-agriculture | Food |
+| blockchain for regenerative agriculture | /services/blockchain-regenerative-agriculture | Food |
 | blockchain development for energy | /industries/blockchain-development-energy | Related |
 | enterprise blockchain solutions | /services/enterprise-blockchain-solutions | Related |
-| blockchain consulting | /service/blockchain-consulting | Related |
+| blockchain consulting | /services/blockchain-consulting | Related |
 | blockchain technical due diligence | /tools/blockchain-technical-due-diligence | How We Build It |
 | smart contract audit process | /process/smart-contract-audit-process | How We Build It |
-| blockchain maintenance and support | /service/blockchain-post-launch-support | How We Build It |
+| blockchain maintenance and support | /services/blockchain-post-launch-support | How We Build It |
 | enterprise blockchain cost guide | /cost/enterprise-blockchain-cost | Cost, Related |
 | Book a Free Strategy Call | /contact | Hero, closing |
 

@@ -2,7 +2,7 @@
   "key": "why-choose-clickmasters",
   "source": "why-choose-clickmasters-seo/11-page-content.md",
   "h1": "Why Choose ClickMasters for Blockchain Development",
-  "path": "/service/why-choose-clickmasters",
+  "path": "/services/why-choose-clickmasters",
   "navLabel": "Why Choose ClickMasters",
   "kicker": "Why ClickMasters",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

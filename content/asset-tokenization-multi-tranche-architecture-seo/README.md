@@ -1,6 +1,6 @@
 # Multi-Tranche Tokenization (service depth page under Asset Tokenization): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/asset-tokenization-multi-tranche-architecture (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/asset-tokenization-multi-tranche-architecture (URL unchanged)
 **Prepared:** 8 December 2026
 **Status:** cannibalization decision (keep as the tranche / waterfall architecture page, no redirect) followed by the full package. Registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (17 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (764/0/0) and `tsc` pass. **Not render-checked**: no dev server was running and none was started. Not committed or deployed.
 
@@ -32,7 +32,7 @@ Images: `scripts/content-images/pages/asset-tokenization-multi-tranche-architect
 
 ## Key decisions
 
-1. **Distinct, not a redirect** (file 05). The pillar `/service/asset-tokenization-platform` keeps platform terms and links here for "tranche contract design"; this page links back from the key-points box and Related. "Asset tokenization platform" and "real estate tokenization" stay out of the title, H1 and H2s.
+1. **Distinct, not a redirect** (file 05). The pillar `/services/asset-tokenization-platform` keeps platform terms and links here for "tranche contract design"; this page links back from the key-points box and Related. "Asset tokenization platform" and "real estate tokenization" stay out of the title, H1 and H2s.
 2. **Off-chain calculation, on-chain check-and-pay**, consistent with the pillar, made concrete as a two-key pattern (calculation agent proposes a hash of the figures; trustee approves and funds the same figures; contract enforces invariants; holders pull with Merkle proofs).
 3. **Token per tranche by default** (ERC-3643, Final), ERC-1400-style partitions as an option (never finalized; issue #1411 closed June 2022), ERC-7540 (Final) vaults per tranche for ongoing dealing.
 4. **Per-tranche transfer rules from eCFR text:** 506(b) 35 non-accredited / 90 days, 506(c) verification, 502(d) resale limits, 144(d) six months / one year, Reg S Category 3 (debt 40 days, equity one year / six months).
@@ -52,4 +52,4 @@ Tranche/waterfall work and "takeover or rescue" as offered services; no price on
 ## Owner notes (carried over)
 
 - Legacy text (IRR ranges, "2-3x", the contract) still sits in the shadowed `data/services.ts` entry and in `data/md-services.js` ~580–600; listing cards may still show the old excerpt.
-- `/service/private-credit-tokenization` carries an unsourced "$1.7T AUM" claim; not linked from this page until it is checked.
+- `/services/private-credit-tokenization` carries an unsourced "$1.7T AUM" claim; not linked from this page until it is checked.

@@ -15,7 +15,7 @@
 
 ## Internal links (all 200 on localhost, 4 Dec 2026)
 
-/contact, /service/asset-tokenization-platform, /process/asset-tokenization-legal-structure, /howto/how-to-tokenize-real-estate, /case-studies/case-study-tokenized-real-estate-fund, /case-studies/case-study-smart-contract-escrow-real-estate, /industries/blockchain-development-real-estate, /example-engagements, /case-studies.
+/contact, /services/asset-tokenization-platform, /process/asset-tokenization-legal-structure, /howto/how-to-tokenize-real-estate, /case-studies/case-study-tokenized-real-estate-fund, /case-studies/case-study-smart-contract-escrow-real-estate, /industries/blockchain-development-real-estate, /example-engagements, /case-studies.
 
 External: SEC Rule 506(c), 17 CFR 230.501 (eCFR), SEC accredited investors, SEC Regulation A guidance.
 

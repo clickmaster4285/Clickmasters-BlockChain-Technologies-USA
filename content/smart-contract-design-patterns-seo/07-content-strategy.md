@@ -13,7 +13,7 @@ A technical service page for people designing or reviewing EVM contracts. It ope
 | `/comparison/upgradeable-vs-immutable-smart-contracts` | Trust trade-off of upgradeability |
 | `/tools/smart-contract-security-checklist` | 60 checks to run before an audit, OWASP mapping |
 | `/process/smart-contract-audit-process` | How an audit runs |
-| `/service/smart-contract-development` | Hiring us to build contracts |
+| `/services/smart-contract-development` | Hiring us to build contracts |
 
 ## Outline (as built in file 11)
 

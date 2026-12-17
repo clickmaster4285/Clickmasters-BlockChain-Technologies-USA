@@ -53,11 +53,11 @@ const solutions: Solution[] = [
     links: [
       {
         label: "Smart contract development",
-        href: "/service/smart-contract-development",
+        href: "/services/smart-contract-development",
       },
       {
         label: "Smart contract design patterns",
-        href: "/service/smart-contract-design-patterns",
+        href: "/services/smart-contract-design-patterns",
       },
     ],
   },
@@ -68,10 +68,10 @@ const solutions: Solution[] = [
       "Lending markets, AMMs, staking and yield products combine contract logic with oracle design, liquidation mechanics and economic modelling. Protection against MEV and flash-loan attacks is part of the design, not a launch-week patch.",
     fit: "A fit for teams building financial primitives where transparency and composability matter more than central control.",
     links: [
-      { label: "DeFi development", href: "/service/defi-development-company" },
+      { label: "DeFi development", href: "/services/defi-development-company" },
       {
         label: "MEV protection architecture",
-        href: "/service/defi-mev-protection",
+        href: "/services/defi-mev-protection",
       },
     ],
   },
@@ -84,11 +84,11 @@ const solutions: Solution[] = [
     links: [
       {
         label: "Asset tokenization platforms",
-        href: "/service/asset-tokenization-platform",
+        href: "/services/asset-tokenization-platform",
       },
       {
         label: "Private credit tokenization",
-        href: "/service/private-credit-tokenization",
+        href: "/services/private-credit-tokenization",
       },
     ],
   },
@@ -101,11 +101,11 @@ const solutions: Solution[] = [
     links: [
       {
         label: "Crypto wallet development",
-        href: "/service/crypto-wallet-development",
+        href: "/services/crypto-wallet-development",
       },
       {
         label: "Crypto payment gateways",
-        href: "/service/crypto-payment-gateway-development",
+        href: "/services/crypto-payment-gateway-development",
       },
     ],
   },
@@ -118,11 +118,11 @@ const solutions: Solution[] = [
     links: [
       {
         label: "Crypto exchange development",
-        href: "/service/crypto-exchange-development",
+        href: "/services/crypto-exchange-development",
       },
       {
         label: "Exchange KYC/AML pipelines",
-        href: "/service/crypto-exchange-kyc-aml",
+        href: "/services/crypto-exchange-kyc-aml",
       },
     ],
   },
@@ -139,7 +139,7 @@ const solutions: Solution[] = [
       },
       {
         label: "Hyperledger Fabric network setup",
-        href: "/service/hyperledger-fabric-network-setup",
+        href: "/services/hyperledger-fabric-network-setup",
       },
     ],
   },
@@ -150,10 +150,10 @@ const solutions: Solution[] = [
       "Decentralized applications pair on-chain components with ordinary web and mobile front ends. For games, token and NFT economies must be designed to stay sustainable once early rewards slow down.",
     fit: "A fit for consumer products where ownership of digital items or open participation is part of the value.",
     links: [
-      { label: "Web3 development", href: "/service/web3-development-company" },
+      { label: "Web3 development", href: "/services/web3-development-company" },
       {
         label: "GameFi development",
-        href: "/service/gamefi-development-company",
+        href: "/services/gamefi-development-company",
       },
     ],
   },
@@ -166,11 +166,11 @@ const solutions: Solution[] = [
     links: [
       {
         label: "Blockchain consulting",
-        href: "/service/blockchain-consulting",
+        href: "/services/blockchain-consulting",
       },
       {
         label: "Blockchain development services",
-        href: "/service/blockchain-development-services",
+        href: "/services/blockchain-development-services",
       },
     ],
   },
@@ -201,7 +201,7 @@ export default function SolutionPage() {
             network. Each solution area below explains what the work involves,
             when it is a good fit, and which of our{" "}
             <Link
-              href="/service"
+              href="/services"
               className="text-amber-base underline-offset-4 hover:underline"
             >
               blockchain development services

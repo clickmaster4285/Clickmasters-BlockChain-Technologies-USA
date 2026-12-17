@@ -1,6 +1,6 @@
 # Crypto Wallet Development — SEO and accuracy audit, 12 December 2026
 
-Target (unchanged): https://clickmastersblockchaintechnologies.com/service/crypto-wallet-development
+Target (unchanged): https://clickmastersblockchaintechnologies.com/services/crypto-wallet-development
 Source: 06-new-crypto-wallet-development-content.md → data/content-pages/crypto-wallet-development.json
 
 ## 1. What was found
@@ -32,8 +32,8 @@ No search-volume, difficulty or GSC data was available: Ubersuggest needs re-aut
 | crypto wallet development cost | /cost/crypto-wallet-development-cost |
 | how to build a crypto wallet | /howto/how-to-build-crypto-wallet |
 | private key management, institutional crypto custody | /process/crypto-wallet-key-management |
-| hardware wallet integration | /service/hardware-wallet-integration |
-| crypto wallet recovery (social) | /service/social-recovery-wallet |
+| hardware wallet integration | /services/hardware-wallet-integration |
+| crypto wallet recovery (social) | /services/social-recovery-wallet |
 | crypto wallet security (testing) | /blogs/crypto-wallet-security-testing-checklist (new) |
 
 ## 3. Competitors (reviewed 12 Dec 2026)

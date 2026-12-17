@@ -2,7 +2,7 @@
   "key": "blockchain-development-real-estate-agents",
   "source": "blockchain-development-real-estate-agents-seo/11-page-content.md",
   "h1": "Blockchain for Real Estate Agents and Brokerages: Earnest Money, Wire Safety and Deal Records",
-  "path": "/service/blockchain-development-real-estate-agents",
+  "path": "/services/blockchain-development-real-estate-agents",
   "navLabel": "Blockchain for Real Estate Agents",
   "kicker": "Real Estate Brokerages",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

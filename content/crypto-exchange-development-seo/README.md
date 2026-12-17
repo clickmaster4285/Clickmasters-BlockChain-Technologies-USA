@@ -1,7 +1,7 @@
 # Crypto Exchange Development: SEO Content Package
 
 **Objective:** Research and write a completely new, technically accurate, conversion-focused service page that presents ClickMasters as a credible crypto exchange development company.
-**Target URL:** https://clickmastersblockchaintechnologies.com/service/crypto-exchange-development. The URL stays the same.
+**Target URL:** https://clickmastersblockchaintechnologies.com/services/crypto-exchange-development. The URL stays the same.
 **Prepared:** 30 Nov 2026. **Updated 11 Dec 2026:** audit and fixes in `12-audit-and-update-2026-12-11.md` (score 83 → 91). Its metadata and FAQ count supersede files 08 and 10.
 **Status:** Ready for editorial, company and legal review. Nothing has been published, and the live site hasn't been changed.
 
@@ -100,7 +100,7 @@ crypto-exchange-development-seo/
 ## Recommended next steps
 
 1. **Company review:** resolve every `[CONFIRM]` marker. Delete any capability that can't be confirmed.
-2. **Legal review:** the compliance H3, the licensing FAQ, and the related site pages listed in 11 §9. The /service hub card's SAR threshold and Travel Rule citation look wrong.
+2. **Legal review:** the compliance H3, the licensing FAQ, and the related site pages listed in 11 §9. The /services hub card's SAR threshold and Travel Rule citation look wrong.
 3. **Site fixes:**
    - Remove OpenZeppelin Defender references across the site.
    - Merge the duplicate CEX vs DEX comparison pages.

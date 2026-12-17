@@ -109,8 +109,8 @@ The grouping follows the network model, because that is the first architectural 
 | Position | CTA | Purpose |
 |---|---|---|
 | Intro | Text link: "Not sure where to start? Discuss your requirements" | Early exit |
-| After "How to choose" | "Get help shortlisting platforms" → /service/blockchain-consulting | Undecided visitors |
-| End | "Discuss your technology requirements" → /contact; secondary "Explore development services" → /service/blockchain-development-services | Conversion |
+| After "How to choose" | "Get help shortlisting platforms" → /services/blockchain-consulting | Undecided visitors |
+| End | "Discuss your technology requirements" → /contact; secondary "Explore development services" → /services/blockchain-development-services | Conversion |
 
 **Avoid "Book a free strategy call"** unless the client confirms the offer, since the homepage claim is unverified.
 

@@ -7,8 +7,8 @@ Meta description: How long it takes to build a Web3 app: timelines by scope, pha
 URL: /blogs/web3-app-development-timeline
 Breadcrumb: Home › Blog › How Long Does It Take to Build a Web3 App?
 Primary keyword: how long does it take to build a web3 app / web3 app development timeline; secondary: web3 development timeline, dapp development timeline, how long does it take to build a dapp, web3 MVP timeline, how long does a smart contract audit take
-Supports: /service/web3-development-company (keeps "web3 development company / services"). Not targeted: cost (/cost/web3-development-cost, /blogs/blockchain-development-cost-factors), the general process (/process), dApp services (/service/dapp-development)
-Timeline ranges match /process ("not quotes") and /service/web3-mobile-app-development. The 16-week schedule is illustrative.
+Supports: /services/web3-development-company (keeps "web3 development company / services"). Not targeted: cost (/cost/web3-development-cost, /blogs/blockchain-development-cost-factors), the general process (/process), dApp services (/services/dapp-development)
+Timeline ranges match /process ("not quotes") and /services/web3-mobile-app-development. The 16-week schedule is illustrative.
 Author: Clickmasters Blockchain Team · Published 15 December 2026
 Company claims: none beyond "we give a written timeline after discovery" (as stated on the service page). No client results, prices or statistics.
 -->
@@ -58,7 +58,7 @@ A Web3 application has more moving parts than a typical web app: smart contracts
 
 ### 1. Discovery and scoping
 
-Discovery turns an idea into a written scope: what goes on-chain and what stays off it, which users sign transactions, which chain fits, what the first release includes and leaves out. For an MVP it typically takes one to two weeks; a broader feasibility study with architecture can take longer. It is the cheapest place to change course, which is why we only give a firm timeline after it. If you are not yet sure what to build, [blockchain project planning](/service/blockchain-project-planning) covers this stage on its own.
+Discovery turns an idea into a written scope: what goes on-chain and what stays off it, which users sign transactions, which chain fits, what the first release includes and leaves out. For an MVP it typically takes one to two weeks; a broader feasibility study with architecture can take longer. It is the cheapest place to change course, which is why we only give a firm timeline after it. If you are not yet sure what to build, [blockchain project planning](/services/blockchain-project-planning) covers this stage on its own.
 
 ### 2. Architecture and UX design
 
@@ -66,7 +66,7 @@ This phase fixes the contract design (roles, upgradeability, what can be paused)
 
 ### 3. Smart contract development
 
-Contracts are the part of a Web3 app you cannot quietly patch after launch, so they take more time per line than application code. A simple token or escrow contract can be written in days; the time goes into tests, edge cases and documentation. A protocol with several interacting contracts, price feeds or custom economics takes weeks to months. Reusing audited libraries such as OpenZeppelin Contracts shortens both development and the audit. Our [smart contract development](/service/smart-contract-development) service covers this layer.
+Contracts are the part of a Web3 app you cannot quietly patch after launch, so they take more time per line than application code. A simple token or escrow contract can be written in days; the time goes into tests, edge cases and documentation. A protocol with several interacting contracts, price feeds or custom economics takes weeks to months. Reusing audited libraries such as OpenZeppelin Contracts shortens both development and the audit. Our [smart contract development](/services/smart-contract-development) service covers this layer.
 
 ### 4. Frontend, backend and indexing
 
@@ -121,8 +121,8 @@ A small, well-tested codebase can move through all four in four to six weeks onc
 - **Novel contract logic.** New financial mechanisms, custom token economics and anything that holds user funds need more design, testing and audit time than standard tokens.
 - **More chains.** Each extra network adds deployment, configuration, testing, monitoring and often a second audit scope. Launch on one chain first unless users require more. Our guide on [how to choose the right blockchain](/blogs/how-to-choose-the-right-blockchain) covers the choice.
 - **Onboarding features.** Embedded wallets, social login, passkeys and gas sponsorship improve conversion but add providers to integrate and flows to test.
-- **Compliance.** Wiring a KYC provider into an app can take days, but deciding whether you need KYC, licences or transfer restrictions takes legal advice and can take months. Start that conversation in discovery. For exchange-style products, see [KYC and identity verification](/service/crypto-exchange-kyc-aml).
-- **Mobile apps.** Apple says it reviews 90% of submissions [in under 48 hours](https://developer.apple.com/distribute/app-review/). Google Play reviews can take [up to seven days or longer](https://support.google.com/googleplay/android-developer/answer/9859654), and new personal developer accounts must first run a [closed test with at least 12 testers for 14 days](https://support.google.com/googleplay/android-developer/answer/14151465) before they can publish. Our [Web3 mobile app development](/service/web3-mobile-app-development) page covers mobile timelines.
+- **Compliance.** Wiring a KYC provider into an app can take days, but deciding whether you need KYC, licences or transfer restrictions takes legal advice and can take months. Start that conversation in discovery. For exchange-style products, see [KYC and identity verification](/services/crypto-exchange-kyc-aml).
+- **Mobile apps.** Apple says it reviews 90% of submissions [in under 48 hours](https://developer.apple.com/distribute/app-review/). Google Play reviews can take [up to seven days or longer](https://support.google.com/googleplay/android-developer/answer/9859654), and new personal developer accounts must first run a [closed test with at least 12 testers for 14 days](https://support.google.com/googleplay/android-developer/answer/14151465) before they can publish. Our [Web3 mobile app development](/services/web3-mobile-app-development) page covers mobile timelines.
 - **Late decisions and late scope.** Choosing custody, a chain or a compliance approach after development has started, or adding features after the code freeze, are the most common reasons a schedule slips.
 
 ## What You Can Speed Up, and What You Should Not
@@ -163,7 +163,7 @@ Time and cost move together: more contracts, chains and integrations add both. F
 
 A development partner shortens a timeline mainly by removing waiting: contracts, frontend and infrastructure built by one team that already knows how they fit, auditors approached early, and launch work planned from the start rather than added at the end. When you compare partners, ask each one for a phase-by-phase timeline with the audit shown as booking, review, fixes and re-check, not as a single line.
 
-Our [Web3 development services](/service/web3-development-company) cover the full stack, from smart contracts and wallet integration to indexing, deployment and support after launch. We give you a written timeline after discovery, based on your actual requirements.
+Our [Web3 development services](/services/web3-development-company) cover the full stack, from smart contracts and wallet integration to indexing, deployment and support after launch. We give you a written timeline after discovery, based on your actual requirements.
 
 ## Frequently Asked Questions
 
@@ -212,17 +212,17 @@ Apple says it reviews 90% of submissions in under 48 hours. Google Play reviews 
 
 ## Related Guides and Services
 
-- [Web3 development company](/service/web3-development-company): full-stack Web3 applications from contracts to launch
-- [DApp development](/service/dapp-development): decentralized applications for web and mobile
-- [Crypto wallet development](/service/crypto-wallet-development): custom and embedded wallets
-- [DeFi development company](/service/defi-development-company), and our guide on [how to scope a DeFi protocol MVP](/blogs/how-to-scope-a-defi-protocol-mvp)
-- [Blockchain testing and QA](/service/blockchain-qa-testing-strategy): test plans before the audit
-- [Post-launch support](/service/blockchain-post-launch-support): monitoring, upgrades and incident response
+- [Web3 development company](/services/web3-development-company): full-stack Web3 applications from contracts to launch
+- [DApp development](/services/dapp-development): decentralized applications for web and mobile
+- [Crypto wallet development](/services/crypto-wallet-development): custom and embedded wallets
+- [DeFi development company](/services/defi-development-company), and our guide on [how to scope a DeFi protocol MVP](/blogs/how-to-scope-a-defi-protocol-mvp)
+- [Blockchain testing and QA](/services/blockchain-qa-testing-strategy): test plans before the audit
+- [Post-launch support](/services/blockchain-post-launch-support): monitoring, upgrades and incident response
 
 ## Plan Your Web3 Build With Us
 
 Tell us what you want to build, who will use it and when you need it live. We will reply with the questions that decide the timeline, a view on what the first release should include, and a phase-by-phase plan after discovery.
 
-**[Discuss Your Web3 Project](/contact)** · [See our Web3 development services](/service/web3-development-company)
+**[Discuss Your Web3 Project](/contact)** · [See our Web3 development services](/services/web3-development-company)
 
 *This guide is general information, current to 15 December 2026. Timelines are planning ranges, not quotes or guarantees.*

@@ -15,7 +15,7 @@ No [CONFIRM] items are in this file. Company claims are limited to the approved 
 
 **Blockchain development cost depends far more on scope than on the blockchain itself. The main factors are how much business logic runs on-chain, which chain you build on, the security audit, integrations with existing systems and compliance. Running costs after launch typically add 15–25% of the build cost every year.**
 
-This guide is for anyone who has to plan, approve or compare a blockchain budget. It explains where the money goes, which factors move the price, how the common pricing models share risk between you and your vendor, and what three typical projects cost to build and run for three years. For price ranges by project type, see our [blockchain development cost guide](/cost/blockchain-development-cost). If you want a partner to scope and build the project, our [blockchain development services](/service/blockchain-development-services) start with the same questions this guide asks.
+This guide is for anyone who has to plan, approve or compare a blockchain budget. It explains where the money goes, which factors move the price, how the common pricing models share risk between you and your vendor, and what three typical projects cost to build and run for three years. For price ranges by project type, see our [blockchain development cost guide](/cost/blockchain-development-cost). If you want a partner to scope and build the project, our [blockchain development services](/services/blockchain-development-services) start with the same questions this guide asks.
 
 > - **Biggest factors:** on-chain logic, chain choice, audit scope, integrations and compliance, in roughly that order for most projects.
 > - **Pricing models:** fixed price suits a well-specified scope; time and materials suits discovery and research; milestones combine the two.
@@ -30,8 +30,8 @@ This guide is for anyone who has to plan, approve or compare a blockchain budget
 Every blockchain project, from a single token to a bank network, is built from the same layers. A quote that skips one of them is not cheaper; it has simply left that cost for later.
 
 1. **Discovery and architecture.** Requirements, chain choice, data model, key management and a security model. An architecture and scoping sprint for one product on one chain costs $8,000–$20,000 ([our process](/process)).
-2. **Smart contracts.** The rules that run on-chain: tokens, escrow, lending logic, access control. This is the most security-sensitive code in the project, and the work of a [smart contract development company](/service/smart-contract-development).
-3. **Applications.** The web app, mobile app, admin panel and back-end services people actually use, plus an indexing layer so screens load quickly. Users judge the product by this layer, so [blockchain app development](/service/web3-mobile-app-development) is often the largest single line.
+2. **Smart contracts.** The rules that run on-chain: tokens, escrow, lending logic, access control. This is the most security-sensitive code in the project, and the work of a [smart contract development company](/services/smart-contract-development).
+3. **Applications.** The web app, mobile app, admin panel and back-end services people actually use, plus an indexing layer so screens load quickly. Users judge the product by this layer, so [blockchain app development](/services/web3-mobile-app-development) is often the largest single line.
 4. **Integration.** Connections to ERP, payment, identity and data systems, and oracles that bring outside data on-chain. Without [blockchain integration solutions](/process/blockchain-oracle-integration) the ledger becomes an island nobody updates.
 5. **Security.** Automated tests, fuzzing, an internal review and an independent audit by a firm that did not write the code, followed by fixes and a re-audit pass.
 6. **Compliance.** Identity checks (KYC), anti-money-laundering controls, data-protection design and legal review where tokens or payments are involved.
@@ -57,7 +57,7 @@ These are the blockchain development cost factors that change a quote most, with
 
 Two of these deserve a closer look because they are decided early and are expensive to reverse.
 
-**Chain choice.** Deploying to an existing public chain or layer-2 network (an L2, a chain that batches transactions and settles them on Ethereum) means you pay only for your contracts and apps. Building your own chain or application-specific network means also paying for validators, governance and upgrades. That is justified when you need your own fee rules, privacy or throughput, which is the case for [custom blockchain development services](/service/cosmos-sdk-appchain-development), but it is the most expensive answer to the question. Our guide on [how to choose the right blockchain](/blogs/how-to-choose-the-right-blockchain) gives a scoring method.
+**Chain choice.** Deploying to an existing public chain or layer-2 network (an L2, a chain that batches transactions and settles them on Ethereum) means you pay only for your contracts and apps. Building your own chain or application-specific network means also paying for validators, governance and upgrades. That is justified when you need your own fee rules, privacy or throughput, which is the case for [custom blockchain development services](/services/cosmos-sdk-appchain-development), but it is the most expensive answer to the question. Our guide on [how to choose the right blockchain](/blogs/how-to-choose-the-right-blockchain) gives a scoring method.
 
 **Upgradeability.** An upgradeable contract can be fixed after launch, but every upgrade needs its own audit pass, which our smart contract cost guide prices at $5,000–$20,000 per upgrade. An immutable contract costs almost nothing to run but cannot be changed. Decide this in architecture, not after launch.
 
@@ -177,7 +177,7 @@ Some savings are safe; others move the cost into a future incident. Attackers st
 3. **Use audited libraries** such as OpenZeppelin's contracts for standard tokens and access control, instead of writing them from scratch.
 4. **Launch on one chain.** Add chains when users ask for them.
 5. **Start with a web app.** Add native mobile apps once the product has proven demand.
-6. **Arrive at the audit prepared.** Full test coverage and fuzzing before the audit mean fewer findings and a shorter re-audit; see our [testing strategy](/service/blockchain-qa-testing-strategy) and [audit process](/process/smart-contract-audit-process) pages.
+6. **Arrive at the audit prepared.** Full test coverage and fuzzing before the audit mean fewer findings and a shorter re-audit; see our [testing strategy](/services/blockchain-qa-testing-strategy) and [audit process](/process/smart-contract-audit-process) pages.
 7. **Choose white-label where the product is not your differentiator.** Our cost guide prices white-label platforms at $40,000–$150,000 over 8–16 weeks, against $80,000–$600,000+ over 16–40 weeks for custom builds.
 
 **False economies**
@@ -207,14 +207,14 @@ Use these steps before you ask for quotes, and again when you compare them.
 
 A partner should help you spend less in total, not just quote less. In practice that means scoping before pricing, saying when blockchain is the wrong tool, and showing every line of the budget. Clickmasters, founded in 2022, has delivered more than 1,000 projects. Depending on the project, our teams cover:
 
-- end-to-end [blockchain development](/service/blockchain-development-services), from discovery to launch;
-- [smart contract development](/service/smart-contract-development) with audit preparation;
-- [web and mobile apps for blockchain products](/service/web3-mobile-app-development);
+- end-to-end [blockchain development](/services/blockchain-development-services), from discovery to launch;
+- [smart contract development](/services/smart-contract-development) with audit preparation;
+- [web and mobile apps for blockchain products](/services/web3-mobile-app-development);
 - [permissioned networks for companies](/services/enterprise-blockchain-solutions);
 - [ERP, oracle and data integrations](/process/blockchain-oracle-integration);
-- [application-specific chains](/service/cosmos-sdk-appchain-development) when an existing network is not enough.
+- [application-specific chains](/services/cosmos-sdk-appchain-development) when an existing network is not enough.
 
-Our [blockchain engineering](/service/blockchain-engineering) overview shows how these pieces fit together.
+Our [blockchain engineering](/services/blockchain-engineering) overview shows how these pieces fit together.
 
 ## Frequently Asked Questions
 

@@ -74,14 +74,14 @@
 
 | Intent | Owner |
 |---|---|
-| blockchain consulting, feasibility, vendor selection, "do I need blockchain" | `/service/blockchain-consulting`, `/service/blockchain-vs-traditional-database` |
-| proxy pattern how-to (UUPS vs transparent vs diamond) | `/service/smart-contract-upgrade-patterns` |
-| DeFi upgradeability | `/service/defi-protocol-upgradeability` |
+| blockchain consulting, feasibility, vendor selection, "do I need blockchain" | `/services/blockchain-consulting`, `/services/blockchain-vs-traditional-database` |
+| proxy pattern how-to (UUPS vs transparent vs diamond) | `/services/smart-contract-upgrade-patterns` |
+| DeFi upgradeability | `/services/defi-protocol-upgradeability` |
 | upgradeable vs immutable | `/comparison/upgradeable-vs-immutable-smart-contracts` |
 | layer 1 vs layer 2; rollup types; Ethereum vs Solana; public vs private | Comparison pages |
 | on-chain vs off-chain storage (detailed) | `/comparison/on-chain-vs-off-chain-storage` |
 | bridges, oracles, key management (MPC/HSM detail), consensus | Process pages |
-| Cosmos appchain build | `/service/cosmos-sdk-appchain-development` |
+| Cosmos appchain build | `/services/cosmos-sdk-appchain-development` |
 | Hardhat vs Foundry | `/comparison/hardhat-vs-foundry` |
 | general blockchain development cost | Service and startups pages (this page covers architecture-phase cost only) |
 

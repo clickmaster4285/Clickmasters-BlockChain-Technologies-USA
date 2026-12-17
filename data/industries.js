@@ -135,7 +135,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Mechanism: fund shares are issued as tokens, the transfer agent's register stays in sync with the ledger, and transfers are limited to verified holders on an allow-list. Outcome: shares can move or serve as collateral outside dealing cut-off times, and distributions can be calculated and paid by contract. See [asset tokenization platform development](/service/asset-tokenization-platform) for the platform build.",
+        text: "Mechanism: fund shares are issued as tokens, the transfer agent's register stays in sync with the ledger, and transfers are limited to verified holders on an allow-list. Outcome: shares can move or serve as collateral outside dealing cut-off times, and distributions can be calculated and paid by contract. See [asset tokenization platform development](/services/asset-tokenization-platform) for the platform build.",
       },
       {
         type: "subheading",
@@ -143,7 +143,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Mechanism: a bank-issued deposit token or a regulated payment stablecoin settles the cash leg, and a contract releases payment only when agreed conditions are met, such as invoice approval or delivery of the asset. Outcome: settlement runs 24/7 between participants, with fewer correspondent hops and a shared status record that removes most payment queries. A tokenized deposit remains a liability of the issuing bank. A payment stablecoin falls under the GENIUS Act from January 2027. The choice changes the legal, capital and accounting treatment, so we settle it in discovery. For merchant and B2B acceptance flows, see [crypto payment gateway development](/service/crypto-payment-gateway-development).",
+        text: "Mechanism: a bank-issued deposit token or a regulated payment stablecoin settles the cash leg, and a contract releases payment only when agreed conditions are met, such as invoice approval or delivery of the asset. Outcome: settlement runs 24/7 between participants, with fewer correspondent hops and a shared status record that removes most payment queries. A tokenized deposit remains a liability of the issuing bank. A payment stablecoin falls under the GENIUS Act from January 2027. The choice changes the legal, capital and accounting treatment, so we settle it in discovery. For merchant and B2B acceptance flows, see [crypto payment gateway development](/services/crypto-payment-gateway-development).",
       },
       {
         type: "subheading",
@@ -167,7 +167,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Mechanism: loan participations, notes or fund interests are issued with transfer restrictions and payment waterfall logic in the contracts, and servicing data arrives through an oracle. Outcome: the cap table and the waterfall run from one record, and investors see their positions without a spreadsheet hand-off. See [private credit tokenization](/service/private-credit-tokenization).",
+        text: "Mechanism: loan participations, notes or fund interests are issued with transfer restrictions and payment waterfall logic in the contracts, and servicing data arrives through an oracle. Outcome: the cap table and the waterfall run from one record, and investors see their positions without a spreadsheet hand-off. See [private credit tokenization](/services/private-credit-tokenization).",
       },
       {
         type: "subheading",
@@ -175,7 +175,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Mechanism: counterparties that each keep their own records of the same trades write to one permissioned ledger, with channels or private data collections keeping commercial terms private. Outcome: breaks are caught when the trade is entered instead of in the end-of-day reconciliation. A permissioned network built with [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) often fits, provided the participants agree who runs and pays for the nodes.",
+        text: "Mechanism: counterparties that each keep their own records of the same trades write to one permissioned ledger, with channels or private data collections keeping commercial terms private. Outcome: breaks are caught when the trade is entered instead of in the end-of-day reconciliation. A permissioned network built with [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) often fits, provided the participants agree who runs and pays for the nodes.",
       },
       {
         type: "subheading",
@@ -191,7 +191,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Mechanism: lending or liquidity pools open only to verified institutions, with risk parameters set through governance and audited. Outcome: institutional desks can reach on-chain liquidity inside their investment mandate. This is a specialist protocol build. See [DeFi development](/service/defi-development-company).",
+        text: "Mechanism: lending or liquidity pools open only to verified institutions, with risk parameters set through governance and audited. Outcome: institutional desks can reach on-chain liquidity inside their investment mandate. This is a specialist protocol build. See [DeFi development](/services/defi-development-company).",
       },
       {
         type: "paragraph",
@@ -397,7 +397,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "We build these controls with your compliance team. The identity, screening and monitoring components share architecture with our [KYC and AML compliance builds](/service/crypto-exchange-kyc-aml).",
+        text: "We build these controls with your compliance team. The identity, screening and monitoring components share architecture with our [KYC and AML compliance builds](/services/crypto-exchange-kyc-aml).",
       },
       {
         type: "heading",
@@ -576,8 +576,8 @@ const industries = [
       {
         type: "list",
         items: [
-          "[Blockchain consulting for banks](/service/blockchain-consulting-banks): digital asset strategy, use-case selection and board-level business cases.",
-          "[Enterprise blockchain for banking](/service/enterprise-blockchain-banking): permissioned network builds for interbank and internal workflows.",
+          "[Blockchain consulting for banks](/services/blockchain-consulting-banks): digital asset strategy, use-case selection and board-level business cases.",
+          "[Enterprise blockchain for banking](/services/enterprise-blockchain-banking): permissioned network builds for interbank and internal workflows.",
           "[Asset tokenization cost guide](/cost/asset-tokenization-cost): budget ranges for fund and security token platforms, including legal and audit lines.",
         ],
       },
@@ -629,7 +629,7 @@ const industries = [
       },
       {
         question: "Do you also build for fintech startups and consumer apps?",
-        answer: "Yes, on a separate track. This page covers banks, asset managers, broker-dealers and market infrastructure firms. Consumer wallets, neobank features and payment apps are covered on our [fintech blockchain development](/industries/blockchain-development-fintech) page, and strategy work for banks is described under [blockchain consulting for banks](/service/blockchain-consulting-banks). If you are unsure which applies, [contact our team](/contact) and we will route the request.",
+        answer: "Yes, on a separate track. This page covers banks, asset managers, broker-dealers and market infrastructure firms. Consumer wallets, neobank features and payment apps are covered on our [fintech blockchain development](/industries/blockchain-development-fintech) page, and strategy work for banks is described under [blockchain consulting for banks](/services/blockchain-consulting-banks). If you are unsure which applies, [contact our team](/contact) and we will route the request.",
       },
     ],
     cta: {
@@ -765,7 +765,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Mechanism: each partner records the Key Data Elements for its Critical Tracking Events (harvesting, cooling, initial packing, first land-based receiving, shipping, receiving and transformation) against a traceability lot code. The ledger holds event fingerprints and lot links, and full records stay in each partner's system. Outcome: the electronic sortable spreadsheet the FDA can request within 24 hours is built from one shared event history instead of emails to suppliers. See [blockchain for food and beverage companies](/service/blockchain-development-food-safety).",
+        text: "Mechanism: each partner records the Key Data Elements for its Critical Tracking Events (harvesting, cooling, initial packing, first land-based receiving, shipping, receiving and transformation) against a traceability lot code. The ledger holds event fingerprints and lot links, and full records stay in each partner's system. Outcome: the electronic sortable spreadsheet the FDA can request within 24 hours is built from one shared event history instead of emails to suppliers. See [blockchain for food and beverage companies](/services/blockchain-development-food-safety).",
       },
       {
         type: "subheading",
@@ -773,7 +773,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Mechanism: verification requests for a product identifier (GTIN, serial number, lot and expiry) are routed to the manufacturer, and the ledger records the response and each change of ownership. Transaction information moves between partners as GS1 EPCIS events. Outcome: faster saleable-return checks and suspect-product investigations with one audit trail across partners. Many trading partners meet DSCSA through EPCIS exchange without a ledger, so we test that option first. See [blockchain for pharmaceutical manufacturers](/service/blockchain-development-pharmaceutical).",
+        text: "Mechanism: verification requests for a product identifier (GTIN, serial number, lot and expiry) are routed to the manufacturer, and the ledger records the response and each change of ownership. Transaction information moves between partners as GS1 EPCIS events. Outcome: faster saleable-return checks and suspect-product investigations with one audit trail across partners. Many trading partners meet DSCSA through EPCIS exchange without a ledger, so we test that option first. See [blockchain for pharmaceutical manufacturers](/services/blockchain-development-pharmaceutical).",
       },
       {
         type: "subheading",
@@ -961,7 +961,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Many networks combine options: confidential events on a permissioned ledger, with fingerprints anchored to a public chain so third parties can check them. Our [public vs private blockchain comparison for enterprises](/comparison/public-vs-private-blockchain-enterprise) sets out the trade-offs, and [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) covers the permissioned build.",
+        text: "Many networks combine options: confidential events on a permissioned ledger, with fingerprints anchored to a public chain so third parties can check them. Our [public vs private blockchain comparison for enterprises](/comparison/public-vs-private-blockchain-enterprise) sets out the trade-offs, and [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) covers the permissioned build.",
       },
       {
         type: "heading",
@@ -1206,7 +1206,7 @@ const industries = [
       {
         type: "list",
         items: [
-          "[Blockchain consulting](/service/blockchain-consulting): use-case selection, business cases and partner workshops before any build.",
+          "[Blockchain consulting](/services/blockchain-consulting): use-case selection, business cases and partner workshops before any build.",
           "[Enterprise blockchain vendor evaluation](/resources/enterprise-blockchain-vendor-evaluation): questions to ask any traceability vendor, including us.",
         ],
       },
@@ -1410,7 +1410,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Mechanism: each organization records a patient's consent decisions as entries on a permissioned ledger: who may access which categories of record, for which purpose, and until when. The entry holds a pseudonymous patient identifier, scope codes and a version, while the signed consent form stays with the organization that collected it. A record locator lists which member holds records for that identifier, and the records themselves are retrieved over FHIR APIs from the holder's own systems. Outcome: every member checks the same, current consent state before releasing data, and revocations take effect across the network at once. This suits consents that HIPAA alone does not settle, such as substance use disorder records under 42 CFR Part 2 and state-law consents for sensitive data. Our page on [healthcare data exchange blockchain](/service/healthcare-data-exchange-blockchain) covers how a consent layer sits beside TEFCA exchange.",
+        text: "Mechanism: each organization records a patient's consent decisions as entries on a permissioned ledger: who may access which categories of record, for which purpose, and until when. The entry holds a pseudonymous patient identifier, scope codes and a version, while the signed consent form stays with the organization that collected it. A record locator lists which member holds records for that identifier, and the records themselves are retrieved over FHIR APIs from the holder's own systems. Outcome: every member checks the same, current consent state before releasing data, and revocations take effect across the network at once. This suits consents that HIPAA alone does not settle, such as substance use disorder records under 42 CFR Part 2 and state-law consents for sensitive data. Our page on [healthcare data exchange blockchain](/services/healthcare-data-exchange-blockchain) covers how a consent layer sits beside TEFCA exchange.",
       },
       {
         type: "subheading",
@@ -1466,7 +1466,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Mechanism: device identifiers, lot records, batch release decisions and quality certificates are fingerprinted and shared with distributors, contract manufacturers or notified parties. Outcome: a partner can confirm that a batch record or certificate has not changed since release. See [blockchain for medical device manufacturers](/service/blockchain-medical-device-manufacturer) and [blockchain for pharmaceutical manufacturers](/service/blockchain-development-pharmaceutical) for the manufacturing detail.",
+        text: "Mechanism: device identifiers, lot records, batch release decisions and quality certificates are fingerprinted and shared with distributors, contract manufacturers or notified parties. Outcome: a partner can confirm that a batch record or certificate has not changed since release. See [blockchain for medical device manufacturers](/services/blockchain-medical-device-manufacturer) and [blockchain for pharmaceutical manufacturers](/services/blockchain-development-pharmaceutical) for the manufacturing detail.",
       },
       {
         type: "heading",
@@ -1568,7 +1568,7 @@ const industries = [
             "Hyperledger Fabric",
             "Permissioned; known members; channels and private data collections",
             "Consent registries, access audit and trial networks among named organizations. Private data can be purged from peers, although its hash stays on the channel ledger",
-            "Members must agree who runs and pays for nodes. Fewer developers than EVM chains. See our [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup)",
+            "Members must agree who runs and pays for nodes. Fewer developers than EVM chains. See our [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup)",
           ],
           [
             "Hyperledger Besu (permissioned)",
@@ -1850,7 +1850,7 @@ const industries = [
       {
         type: "list",
         items: [
-          "[Blockchain consulting](/service/blockchain-consulting): use-case selection, business cases and member workshops before any build.",
+          "[Blockchain consulting](/services/blockchain-consulting): use-case selection, business cases and member workshops before any build.",
           "[On-chain vs off-chain storage](/comparison/on-chain-vs-off-chain-storage): how to decide what belongs on a ledger.",
           "[Enterprise blockchain vendor evaluation](/resources/enterprise-blockchain-vendor-evaluation): questions to ask any healthcare blockchain vendor, including us.",
         ],
@@ -2112,7 +2112,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Mechanism: a special purpose insurer or reinsurance sidecar issues notes or shares representing a slice of catastrophe risk, and the ownership record, collateral holdings and payout calculation are kept on a ledger. Outcome: smaller ticket sizes, faster settlement of transfers between eligible investors, and a shared view of collateral. The market is still small. The catastrophe bond market reached a record $61.3 billion outstanding at the end of 2025 ([Artemis, January 2026](https://www.artemis.bm/marketreports/q4-2025-record-q4-and-full-year-issuance-lifts-outstanding-market-24-to-more-than-60bn/)), while the tokenized deals in the table above are measured in millions, and respondents to the Bermuda Monetary Authority's 2025 tokenization discussion paper said demand for tokenized ILS has not yet materialised. Tokenized notes are securities, so investor eligibility, custody and transfer rules are part of the design (see the regulatory section below). Our [asset tokenization platform service](/service/asset-tokenization-platform) covers the issuance and transfer components."
+        text: "Mechanism: a special purpose insurer or reinsurance sidecar issues notes or shares representing a slice of catastrophe risk, and the ownership record, collateral holdings and payout calculation are kept on a ledger. Outcome: smaller ticket sizes, faster settlement of transfers between eligible investors, and a shared view of collateral. The market is still small. The catastrophe bond market reached a record $61.3 billion outstanding at the end of 2025 ([Artemis, January 2026](https://www.artemis.bm/marketreports/q4-2025-record-q4-and-full-year-issuance-lifts-outstanding-market-24-to-more-than-60bn/)), while the tokenized deals in the table above are measured in millions, and respondents to the Bermuda Monetary Authority's 2025 tokenization discussion paper said demand for tokenized ILS has not yet materialised. Tokenized notes are securities, so investor eligibility, custody and transfer rules are part of the design (see the regulatory section below). Our [asset tokenization platform service](/services/asset-tokenization-platform) covers the issuance and transfer components."
       },
       {
         type: "heading",
@@ -2240,7 +2240,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "For workflows among carriers that already know each other, a permissioned ledger is usually the right choice. A public chain makes sense when outside capital or third-party verification is the point, and then only for non-identifying records. Our comparison of [public and private blockchains for enterprise](/comparison/public-vs-private-blockchain-enterprise) sets out the trade-offs, and [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) covers the permissioned option."
+        text: "For workflows among carriers that already know each other, a permissioned ledger is usually the right choice. A public chain makes sense when outside capital or third-party verification is the point, and then only for non-identifying records. Our comparison of [public and private blockchains for enterprise](/comparison/public-vs-private-blockchain-enterprise) sets out the trade-offs, and [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) covers the permissioned option."
       },
       {
         type: "heading",
@@ -2519,8 +2519,8 @@ const industries = [
       {
         type: "list",
         items: [
-          "[Smart contract development](/service/smart-contract-development): contract design, testing and deployment for parametric and settlement logic.",
-          "[Blockchain consulting](/service/blockchain-consulting): use-case selection, business cases and member workshops before any build.",
+          "[Smart contract development](/services/smart-contract-development): contract design, testing and deployment for parametric and settlement logic.",
+          "[Blockchain consulting](/services/blockchain-consulting): use-case selection, business cases and member workshops before any build.",
           "[On-chain vs off-chain storage](/comparison/on-chain-vs-off-chain-storage): how to decide what belongs on a ledger.",
           "[DeFi insurance in 2025](/news/defi-insurance-2025): how on-chain cover for smart contract risk works, which is a different market from regulated insurance.",
           "[Blockchain development for financial services](/industries/blockchain-development-finance): payment, settlement and tokenization work for banks and capital markets firms.",
@@ -2728,7 +2728,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "A token economy has faucets, where tokens enter (rewards, airdrops, unlocks), and sinks, where they leave (crafting, repairs, entry fees, upgrades). When faucets outrun sinks and new buyers, the price falls, the real value of rewards drops, players who came to earn leave, and demand falls further. This is the \"death spiral\" Axie went through. Prevention: model emission, sinks and player numbers before writing contracts, stress-test the model against a large price fall and a drop in new players, tie emission to activity rather than a fixed schedule, and fund rewards from game revenue where possible. Our sustainable play-to-earn approach is set out on the [sustainable play-to-earn design](/service/sustainable-play-to-earn-design) page."
+        text: "A token economy has faucets, where tokens enter (rewards, airdrops, unlocks), and sinks, where they leave (crafting, repairs, entry fees, upgrades). When faucets outrun sinks and new buyers, the price falls, the real value of rewards drops, players who came to earn leave, and demand falls further. This is the \"death spiral\" Axie went through. Prevention: model emission, sinks and player numbers before writing contracts, stress-test the model against a large price fall and a drop in new players, tie emission to activity rather than a fixed schedule, and fund rewards from game revenue where possible. Our sustainable play-to-earn approach is set out on the [sustainable play-to-earn design](/services/sustainable-play-to-earn-design) page."
       },
       {
         type: "subheading",
@@ -2756,7 +2756,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Characters, weapons, land, vehicles, skins and cards can be issued as [ERC-721](https://eips.ethereum.org/EIPS/eip-721) tokens, one contract entry per unique item, or as [ERC-1155](https://eips.ethereum.org/EIPS/eip-1155) tokens, which hold many item types and quantities in one contract and suit games with large inventories. Items can carry dynamic attributes that change through play: the game server records progress and periodically commits it on-chain, rather than paying for a transaction every time a sword levels up. Players own the token and can sell, lend or hold it. Using it in another game needs that game to read the contract and support the item, so cross-game use is a partnership decision, not a property of the token. Our [NFT development](/service/nft-development-company) and [GameFi smart contract suite](/service/gamefi-smart-contract-suite) pages cover the contract work."
+        text: "Characters, weapons, land, vehicles, skins and cards can be issued as [ERC-721](https://eips.ethereum.org/EIPS/eip-721) tokens, one contract entry per unique item, or as [ERC-1155](https://eips.ethereum.org/EIPS/eip-1155) tokens, which hold many item types and quantities in one contract and suit games with large inventories. Items can carry dynamic attributes that change through play: the game server records progress and periodically commits it on-chain, rather than paying for a transaction every time a sword levels up. Players own the token and can sell, lend or hold it. Using it in another game needs that game to read the contract and support the item, so cross-game use is a partnership decision, not a property of the token. Our [NFT development](/services/nft-development-company) and [GameFi smart contract suite](/services/gamefi-smart-contract-suite) pages cover the contract work."
       },
       {
         type: "subheading",
@@ -2764,7 +2764,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "A marketplace lets players trade items with each other for in-game currency, tokens or, through a payment partner, money. The studio sets listing rules, fees and which items can trade. Creator royalties can be declared with [ERC-2981](https://eips.ethereum.org/EIPS/eip-2981), but the standard says payment is voluntary, and major marketplaces made creator fees optional from 2023 ([The Block, August 2023](https://www.theblock.co/post/246095/opensea-disables-royalty-enforcement-tool-makes-creator-fees-optional)). Royalty income is therefore reliable on your own marketplace and uncertain elsewhere; see [NFT royalties for game assets](/service/nft-game-asset-royalties)."
+        text: "A marketplace lets players trade items with each other for in-game currency, tokens or, through a payment partner, money. The studio sets listing rules, fees and which items can trade. Creator royalties can be declared with [ERC-2981](https://eips.ethereum.org/EIPS/eip-2981), but the standard says payment is voluntary, and major marketplaces made creator fees optional from 2023 ([The Block, August 2023](https://www.theblock.co/post/246095/opensea-disables-royalty-enforcement-tool-makes-creator-fees-optional)). Royalty income is therefore reliable on your own marketplace and uncertain elsewhere; see [NFT royalties for game assets](/services/nft-game-asset-royalties)."
       },
       {
         type: "subheading",
@@ -2804,7 +2804,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Most players do not want a seed phrase. Embedded wallets created at sign-in with an email or social login, account abstraction under [ERC-4337](https://eips.ethereum.org/EIPS/eip-4337), and gas sponsorship let a studio pay transaction fees so the player never buys a token to play. Self-custody is offered to players who ask for it. Our [crypto wallet development](/service/crypto-wallet-development) page and the [custodial vs non-custodial wallet comparison](/comparison/custodial-vs-non-custodial-wallet) cover the trade-offs."
+        text: "Most players do not want a seed phrase. Embedded wallets created at sign-in with an email or social login, account abstraction under [ERC-4337](https://eips.ethereum.org/EIPS/eip-4337), and gas sponsorship let a studio pay transaction fees so the player never buys a token to play. Self-custody is offered to players who ask for it. Our [crypto wallet development](/services/crypto-wallet-development) page and the [custodial vs non-custodial wallet comparison](/comparison/custodial-vs-non-custodial-wallet) cover the trade-offs."
       },
       {
         type: "subheading",
@@ -2919,7 +2919,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "The live version of this page described a mobile strategy game case study with a token up 34% after six months. That example appears on our site only as an [illustrative tokenomics case study](/case-studies/case-study-gamefi-tokenomics-bear-market), not a verified client result, so we do not rely on it here. The method is what matters: model first, stress-test, and change the design before the build. For a detailed design engagement, see [sustainable play-to-earn design](/service/sustainable-play-to-earn-design) and [token burn mechanisms](/service/token-burn-mechanisms)."
+        text: "The live version of this page described a mobile strategy game case study with a token up 34% after six months. That example appears on our site only as an [illustrative tokenomics case study](/case-studies/case-study-gamefi-tokenomics-bear-market), not a verified client result, so we do not rely on it here. The method is what matters: model first, stress-test, and change the design before the build. For a detailed design engagement, see [sustainable play-to-earn design](/services/sustainable-play-to-earn-design) and [token burn mechanisms](/services/token-burn-mechanisms)."
       },
       {
         type: "heading",
@@ -3298,9 +3298,9 @@ const industries = [
       {
         type: "list",
         items: [
-          "[GameFi development](/service/gamefi-development-company): full GameFi builds, from contracts to marketplace.",
-          "[Sustainable play-to-earn design](/service/sustainable-play-to-earn-design): reward models that do not depend on new buyers, plus acquisition, retention and player segments.",
-          "[GameFi smart contract suite](/service/gamefi-smart-contract-suite): token, NFT, staking and tournament contracts.",
+          "[GameFi development](/services/gamefi-development-company): full GameFi builds, from contracts to marketplace.",
+          "[Sustainable play-to-earn design](/services/sustainable-play-to-earn-design): reward models that do not depend on new buyers, plus acquisition, retention and player segments.",
+          "[GameFi smart contract suite](/services/gamefi-smart-contract-suite): token, NFT, staking and tournament contracts.",
           "[GameFi vs traditional gaming](/comparison/gamefi-vs-traditional-gaming): how the economic models differ.",
           "[GameFi development FAQ](/faqs/gamefi-development-faq): short answers on death spirals, scholarships and chains.",
           "[Hire GameFi developers](/hire/hire-gamefi-developer): team extension for studios with their own engineers.",
@@ -3557,7 +3557,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Credits from Verra, Gold Standard, the American Carbon Registry or the Climate Action Reserve can be represented on a ledger once the program allows it and the credit is immobilized in its registry. The token carries the serial range, project, methodology, vintage and any labels, such as the ICVCM's Core Carbon Principles (CCP) label. Retirement burns the token and retires the credit in the registry in one controlled step, with the beneficiary recorded. Fractional units let smaller buyers take part, but each fraction must still trace to a whole credit. Quality stays with the crediting program and the [Integrity Council for the Voluntary Carbon Market](https://www.icvcm.org/); a ledger does not make a weak credit better. Our [commodity tokenization service](/service/commodity-tokenization) covers custody and reserves."
+        text: "Credits from Verra, Gold Standard, the American Carbon Registry or the Climate Action Reserve can be represented on a ledger once the program allows it and the credit is immobilized in its registry. The token carries the serial range, project, methodology, vintage and any labels, such as the ICVCM's Core Carbon Principles (CCP) label. Retirement burns the token and retires the credit in the registry in one controlled step, with the beneficiary recorded. Fractional units let smaller buyers take part, but each fraction must still trace to a whole credit. Quality stays with the crediting program and the [Integrity Council for the Voluntary Carbon Market](https://www.icvcm.org/); a ledger does not make a weak credit better. Our [commodity tokenization service](/services/commodity-tokenization) covers custody and reserves."
       },
       {
         type: "subheading",
@@ -3735,7 +3735,7 @@ const industries = [
           [
             "Permissioned ledger (for example Hyperledger Fabric)",
             "A consortium of utilities, aggregators or traders that know each other",
-            "Members run nodes and agree governance; see [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup)"
+            "Members run nodes and agree governance; see [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup)"
           ],
           [
             "Energy Web tools",
@@ -4026,8 +4026,8 @@ const industries = [
       {
         type: "list",
         items: [
-          "[Commodity tokenization](/service/commodity-tokenization): carbon credits, RECs and physical commodities with custody and reserves.",
-          "[Asset tokenization platform](/service/asset-tokenization-platform): issuance, investor onboarding and transfer controls.",
+          "[Commodity tokenization](/services/commodity-tokenization): carbon credits, RECs and physical commodities with custody and reserves.",
+          "[Asset tokenization platform](/services/asset-tokenization-platform): issuance, investor onboarding and transfer controls.",
           "[Enterprise blockchain solutions](/services/enterprise-blockchain-solutions): permissioned networks for utilities and consortia.",
           "[Enterprise blockchain governance](/process/enterprise-blockchain-governance): node operators, voting and dispute rules for a consortium.",
           "[Blockchain development for agriculture](/industries/blockchain-development-agriculture): soil carbon and supply data for farms and food companies.",
@@ -4304,7 +4304,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "The live page's model also stays: a property is held by a special purpose LLC, and investors buy tokens that represent membership interests, with income distributed pro rata by smart contract. Worked example: a $5 million property split into 5,000 tokens at $1,000 each. What changes is the legal frame. Interests in the LLC are securities, so the offering uses an SEC exemption, investors pass identity and eligibility checks, and the token contract enforces transfer restrictions, typically with the ERC-3643 permissioned token standard. Under Rule 506(c), a $1,000 minimum means each investor's accredited status must be verified with documents, because the SEC staff's March 2025 relief for minimum-investment verification applies only at $200,000 or more for individuals ([SEC](https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/latham-watkins-503c-031225)). See our [real estate tokenization platform service](/service/real-estate-tokenization-platform) for the platform build."
+        text: "The live page's model also stays: a property is held by a special purpose LLC, and investors buy tokens that represent membership interests, with income distributed pro rata by smart contract. Worked example: a $5 million property split into 5,000 tokens at $1,000 each. What changes is the legal frame. Interests in the LLC are securities, so the offering uses an SEC exemption, investors pass identity and eligibility checks, and the token contract enforces transfer restrictions, typically with the ERC-3643 permissioned token standard. Under Rule 506(c), a $1,000 minimum means each investor's accredited status must be verified with documents, because the SEC staff's March 2025 relief for minimum-investment verification applies only at $200,000 or more for individuals ([SEC](https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/latham-watkins-503c-031225)). See our [real estate tokenization platform service](/services/real-estate-tokenization-platform) for the platform build."
       },
       {
         type: "subheading",
@@ -4432,7 +4432,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Limits are from the SEC's [small business compliance guide](https://www.sec.gov/resources-small-businesses/small-business-compliance-guides/facilitating-capital-formation-expanding-investment-opportunities-improving-access-capital-private). State notice filings, Form D and investor disclosure duties apply as well. For crowdfunding structures see [blockchain for real estate crowdfunding](/service/blockchain-real-estate-crowdfunding), and for the entity and filing steps see the [asset tokenization legal structure guide](/process/asset-tokenization-legal-structure)."
+        text: "Limits are from the SEC's [small business compliance guide](https://www.sec.gov/resources-small-businesses/small-business-compliance-guides/facilitating-capital-formation-expanding-investment-opportunities-improving-access-capital-private). State notice filings, Form D and investor disclosure duties apply as well. For crowdfunding structures see [blockchain for real estate crowdfunding](/services/blockchain-real-estate-crowdfunding), and for the entity and filing steps see the [asset tokenization legal structure guide](/process/asset-tokenization-legal-structure)."
       },
       {
         type: "heading",
@@ -4773,9 +4773,9 @@ const industries = [
       {
         type: "list",
         items: [
-          "[Real estate tokenization platform](/service/real-estate-tokenization-platform): investor onboarding, token issuance and distributions for property offerings.",
-          "[Asset tokenization platform development](/service/asset-tokenization-platform): multi-asset platforms covering property, funds and private credit.",
-          "[REIT tokenization](/service/blockchain-reit-tokenization): tokenized interests in private REITs and their distribution contracts.",
+          "[Real estate tokenization platform](/services/real-estate-tokenization-platform): investor onboarding, token issuance and distributions for property offerings.",
+          "[Asset tokenization platform development](/services/asset-tokenization-platform): multi-asset platforms covering property, funds and private credit.",
+          "[REIT tokenization](/services/blockchain-reit-tokenization): tokenized interests in private REITs and their distribution contracts.",
           "[How to tokenize real estate](/howto/how-to-tokenize-real-estate): a step-by-step guide to structuring and launching a property offering.",
           "[Smart contract audit process](/process/smart-contract-audit-process): how token and escrow contracts are reviewed before launch.",
           "[Blockchain development for proptech](/industries/blockchain-development-proptech): smart building data, tenant credentials and property data networks. That page covers buildings and tenants; this one covers transactions, title and tokenization.",
@@ -5048,7 +5048,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Online, a processor or a [crypto payment gateway](/service/crypto-payment-gateway-development) creates a payment request per order, watches the chain for the payment and confirms the order. In store, the POS shows a QR code that the customer's wallet pays. Most retailers take dollars at settlement, so they carry no price risk. A custom gateway makes sense for high volumes, unusual settlement needs or a marketplace that pays many sellers. Our [guide to accepting crypto payments](/howto/how-to-accept-crypto-payments) compares the plugin route with a custom build.",
+        text: "Online, a processor or a [crypto payment gateway](/services/crypto-payment-gateway-development) creates a payment request per order, watches the chain for the payment and confirms the order. In store, the POS shows a QR code that the customer's wallet pays. Most retailers take dollars at settlement, so they carry no price risk. A custom gateway makes sense for high volumes, unusual settlement needs or a marketplace that pays many sellers. Our [guide to accepting crypto payments](/howto/how-to-accept-crypto-payments) compares the plugin route with a custom build.",
       },
       {
         type: "subheading",
@@ -5420,10 +5420,10 @@ const industries = [
       {
         type: "list",
         items: [
-          "[Crypto payment gateway development](/service/crypto-payment-gateway-development) for custom checkout and settlement.",
-          "[NFT development](/service/nft-development-company) for passport and loyalty token contracts.",
-          "[Crypto wallet development](/service/crypto-wallet-development) for customer wallets behind a normal login.",
-          "[Smart contract development](/service/smart-contract-development) for loyalty, transfer and redemption rules.",
+          "[Crypto payment gateway development](/services/crypto-payment-gateway-development) for custom checkout and settlement.",
+          "[NFT development](/services/nft-development-company) for passport and loyalty token contracts.",
+          "[Crypto wallet development](/services/crypto-wallet-development) for customer wallets behind a normal login.",
+          "[Smart contract development](/services/smart-contract-development) for loyalty, transfer and redemption rules.",
           "[Blockchain development for supply chain](/industries/blockchain-development-supply-chain) for multi-tier traceability.",
           "[Blockchain for small business](/industries/blockchain-for-small-business) for smaller retailers starting with payments.",
           "[All industries we serve](/industries).",
@@ -5660,7 +5660,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "For foods on the FDA Food Traceability List, farms record key data elements at harvesting, cooling and initial packing, and growers keep a farm map. Each harvest lot gets a traceability lot code that the packer or first receiver links to its own lots. The ledger holds the event, the lot code and a hash of the full record; the farm keeps the detail. When a recall starts, any party can walk the lot links back to fields. Multi-tier links beyond the first receiver are covered on our [supply chain page](/industries/blockchain-development-supply-chain), and food brands can see our [food and beverage blockchain services](/service/blockchain-development-food-safety)."
+        text: "For foods on the FDA Food Traceability List, farms record key data elements at harvesting, cooling and initial packing, and growers keep a farm map. Each harvest lot gets a traceability lot code that the packer or first receiver links to its own lots. The ledger holds the event, the lot code and a hash of the full record; the farm keeps the detail. When a recall starts, any party can walk the lot links back to fields. Multi-tier links beyond the first receiver are covered on our [supply chain page](/industries/blockchain-development-supply-chain), and food brands can see our [food and beverage blockchain services](/services/blockchain-development-food-safety)."
       },
       {
         type: "subheading",
@@ -5668,7 +5668,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "An accredited certifier issues a credential to the operation that holds its scope, status and expiry, and suspends or revokes it on the same record. Each lot sold as certified points to a credential that was valid on the sale date, and volume checks flag sales above what the certified acreage could produce. Under the USDA Strengthening Organic Enforcement rule, organic imports need electronic NOP Import Certificates and more businesses in the chain must be certified, so the same links help importers and traders. Regenerative and soil-carbon evidence trails are covered on our [regenerative agriculture blockchain service](/service/blockchain-regenerative-agriculture)."
+        text: "An accredited certifier issues a credential to the operation that holds its scope, status and expiry, and suspends or revokes it on the same record. Each lot sold as certified points to a credential that was valid on the sale date, and volume checks flag sales above what the certified acreage could produce. Under the USDA Strengthening Organic Enforcement rule, organic imports need electronic NOP Import Certificates and more businesses in the chain must be certified, so the same links help importers and traders. Regenerative and soil-carbon evidence trails are covered on our [regenerative agriculture blockchain service](/services/blockchain-regenerative-agriculture)."
       },
       {
         type: "subheading",
@@ -5692,7 +5692,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Contracts, nominations, quality certificates, weight tickets and shipping documents are recorded as signed events against one trade reference, so buyer, seller, inspector and bank can check the same version. Payment instructions can be released when the agreed documents are present. This is where the large merchants' Covantis platform started. For physical goods held in custody, our [commodity tokenization service](/service/commodity-tokenization) covers custody-backed tokens."
+        text: "Contracts, nominations, quality certificates, weight tickets and shipping documents are recorded as signed events against one trade reference, so buyer, seller, inspector and bank can check the same version. Payment instructions can be released when the agreed documents are present. This is where the large merchants' Covantis platform started. For physical goods held in custody, our [commodity tokenization service](/services/commodity-tokenization) covers custody-backed tokens."
       },
       {
         type: "subheading",
@@ -5724,7 +5724,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Practice records, soil tests and verifier sign-offs can be hashed to the ledger so a buyer's scope 3 or premium-program claim can be traced to evidence. Credits themselves are issued by registries, not token contracts. See the [regenerative agriculture service](/service/blockchain-regenerative-agriculture) for registry rules and our [illustrative carbon credit tokenization case study](/case-studies/case-study-carbon-credit-tokenization); its figures are examples, not client results."
+        text: "Practice records, soil tests and verifier sign-offs can be hashed to the ledger so a buyer's scope 3 or premium-program claim can be traced to evidence. Credits themselves are issued by registries, not token contracts. See the [regenerative agriculture service](/services/blockchain-regenerative-agriculture) for registry rules and our [illustrative carbon credit tokenization case study](/case-studies/case-study-carbon-credit-tokenization); its figures are examples, not client results."
       },
       {
         type: "heading",
@@ -5838,7 +5838,7 @@ const industries = [
           [
             "Permissioned ledger (for example Hyperledger Fabric)",
             "Traceability, certification and trade records shared by known companies that compete with each other",
-            "Needs a governance agreement between members and someone to run nodes; see our [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup)"
+            "Needs a governance agreement between members and someone to run nodes; see our [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup)"
           ],
           [
             "Public chain anchoring (hashes on Ethereum or a layer 2 network)",
@@ -6109,11 +6109,11 @@ const industries = [
         type: "list",
         items: [
           "[Blockchain development for supply chain](/industries/blockchain-development-supply-chain) for multi-tier traceability, DSCSA and UFLPA.",
-          "[Regenerative agriculture blockchain](/service/blockchain-regenerative-agriculture) for certification credentials and soil-carbon evidence trails.",
-          "[Food and beverage blockchain services](/service/blockchain-development-food-safety) for FSMA 204 records at food brands.",
+          "[Regenerative agriculture blockchain](/services/blockchain-regenerative-agriculture) for certification credentials and soil-carbon evidence trails.",
+          "[Food and beverage blockchain services](/services/blockchain-development-food-safety) for FSMA 204 records at food brands.",
           "[Blockchain development for insurance](/industries/blockchain-development-insurance) for parametric policies and claims records.",
-          "[Commodity tokenization](/service/commodity-tokenization) for custody-backed commodity tokens.",
-          "[Smart contract development](/service/smart-contract-development) for payment release and payout logic.",
+          "[Commodity tokenization](/services/commodity-tokenization) for custody-backed commodity tokens.",
+          "[Smart contract development](/services/smart-contract-development) for payment release and payout logic.",
           "[Illustrative coffee traceability case study](/case-studies/case-study-supply-chain-transparency-coffee): an example scenario, not a verified client result.",
           "[All industries we serve](/industries)."
         ]
@@ -6422,7 +6422,7 @@ const industries = [
         rows: [
           ["No blockchain: signed verifiable credentials with web-hosted keys and status lists","A single institution issuing diplomas, transcripts or badges that employers check","Usually the cheapest and quickest. Verification depends on the institution keeping its keys and status list online"],
           ["Public chain anchoring (Blockcerts on Bitcoin or Ethereum; a document store contract as in OpenCerts)","Institutions that want an independent, public record that a batch was issued and not changed","Only fingerprints go public; plan network fees and what happens if the chain or method changes"],
-          ["Permissioned ledger shared by several institutions (for example Hyperledger Fabric)","A state system, consortium or professional body that needs a shared issuer registry and status service","Needs a governance agreement and someone to run nodes; see our [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup)"],
+          ["Permissioned ledger shared by several institutions (for example Hyperledger Fabric)","A state system, consortium or professional body that needs a shared issuer registry and status service","Needs a governance agreement and someone to run nodes; see our [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup)"],
           ["Join an existing network","Schools in a national or regional program, such as an EU network or a state learning and employment record pilot","Integrate rather than build; check the network's governance, costs and data terms"],
           ["Buy a credential platform (for example Hyland Credentials, Credly or Parchment)","Institutions that want issuance without building software","Check exportability, standard support and what happens to credentials if you leave"]
         ]
@@ -6586,8 +6586,8 @@ const industries = [
           "[Blockchain development for HR](/industries/blockchain-development-hr) for employer-side credential checks and hiring workflows.",
           "[Blockchain development for government](/industries/blockchain-development-government) for licences, IDs and public-sector records.",
           "[Blockchain customer identity management](/comparison/blockchain-customer-identity-management) for self-sovereign identity and verifiable credential patterns.",
-          "[Smart contract development](/service/smart-contract-development) for issuer registries and anchoring contracts.",
-          "[Crypto wallet development](/service/crypto-wallet-development) for learner wallet apps.",
+          "[Smart contract development](/services/smart-contract-development) for issuer registries and anchoring contracts.",
+          "[Crypto wallet development](/services/crypto-wallet-development) for learner wallet apps.",
           "[Blockchain architecture design](/process/blockchain-architecture-design) for platform and governance choices.",
           "[Blockchain development for healthcare](/industries/blockchain-development-healthcare) for provider credentialing and clinical records.",
           "[All industries we serve](/industries)."
@@ -6691,7 +6691,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Generic NFT development is covered on our [NFT development company](/service/nft-development-company) page, and resale royalties on NFT marketplaces in our guide to [NFT royalty mechanics](/process/nft-royalty-mechanics). Game assets are covered on [blockchain development for gaming](/industries/blockchain-development-gaming). This page covers the media business: rights, royalties, provenance, fans and events."
+        text: "Generic NFT development is covered on our [NFT development company](/services/nft-development-company) page, and resale royalties on NFT marketplaces in our guide to [NFT royalty mechanics](/process/nft-royalty-mechanics). Game assets are covered on [blockchain development for gaming](/industries/blockchain-development-gaming). This page covers the media business: rights, royalties, provenance, fans and events."
       },
       {
         type: "paragraph",
@@ -6814,7 +6814,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Artists, studios and sports and media brands issue passes that unlock presales, members-only content or experiences, and collectibles tied to a release or event. Fans should not need to understand crypto: wallets can be created behind a normal login. Passes should promise access, not returns. For build detail, see our [NFT development company](/service/nft-development-company) page."
+        text: "Artists, studios and sports and media brands issue passes that unlock presales, members-only content or experiences, and collectibles tied to a release or event. Fans should not need to understand crypto: wallets can be created behind a normal login. Passes should promise access, not returns. For build detail, see our [NFT development company](/services/nft-development-company) page."
       },
       {
         type: "subheading",
@@ -7068,11 +7068,11 @@ const industries = [
       {
         type: "list",
         items: [
-          "[NFT development company](/service/nft-development-company) for fan passes, collectibles and ticket contracts.",
-          "[NFT royalty enforcement architecture](/service/nft-royalty-enforcement-architecture) for resale royalty options on marketplaces.",
-          "[Asset tokenization platform](/service/asset-tokenization-platform) for royalty interests offered under a securities exemption.",
-          "[Smart contract development](/service/smart-contract-development) for split and payout logic.",
-          "[Crypto wallet development](/service/crypto-wallet-development) for fan and payee wallets.",
+          "[NFT development company](/services/nft-development-company) for fan passes, collectibles and ticket contracts.",
+          "[NFT royalty enforcement architecture](/services/nft-royalty-enforcement-architecture) for resale royalty options on marketplaces.",
+          "[Asset tokenization platform](/services/asset-tokenization-platform) for royalty interests offered under a securities exemption.",
+          "[Smart contract development](/services/smart-contract-development) for split and payout logic.",
+          "[Crypto wallet development](/services/crypto-wallet-development) for fan and payee wallets.",
           "[Blockchain development for gaming](/industries/blockchain-development-gaming) for in-game assets.",
           "[Blockchain for media rights and royalties](/comparison/blockchain-media-entertainment) for a short comparison of music and film use cases.",
           "[All industries we serve](/industries)."
@@ -7391,7 +7391,7 @@ const industries = [
         rows: [
           ["No blockchain: a shared portal or EDI hub with signed documents","One shipper or broker working with its own carriers","Usually the cheapest and quickest. We cost it beside every ledger option"],
           ["Join an approved eBL platform through the DCSA standard","Ocean shippers, forwarders, carriers and banks issuing or receiving negotiable bills","Integrate rather than build; P&I approval and rulebooks decide legal effect"],
-          ["Permissioned ledger shared by trading partners (for example Hyperledger Fabric)","A large shipper or broker network that requires its carriers to share invoices and events","Needs a governance agreement and someone to run nodes; see our [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup)"],
+          ["Permissioned ledger shared by trading partners (for example Hyperledger Fabric)","A large shipper or broker network that requires its carriers to share invoices and events","Needs a governance agreement and someone to run nodes; see our [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup)"],
           ["Public chain anchoring or stablecoin payments","Proof that documents existed unchanged; cross-border carrier payments","Only fingerprints go public; stablecoin choice, payee onboarding and tax reporting"]
         ]
       },
@@ -7553,7 +7553,7 @@ const industries = [
         items: [
           "[Blockchain development for supply chain](/industries/blockchain-development-supply-chain) for product traceability, DSCSA, FSMA 204 and the TradeLens story.",
           "[Blockchain development for fintech](/industries/blockchain-development-fintech) for payments and lending products.",
-          "[Smart contract development](/service/smart-contract-development) for payment release and document logic.",
+          "[Smart contract development](/services/smart-contract-development) for payment release and document logic.",
           "[Blockchain architecture design](/process/blockchain-architecture-design) for platform and governance choices.",
           "[Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks across companies.",
           "[Illustrative cross-border payment case study](/case-studies/case-study-cross-border-payment-blockchain): an example scenario, not a verified client result.",
@@ -7872,7 +7872,7 @@ const industries = [
         headers: ["Option","Suits","Watch for"],
         rows: [
           ["No blockchain: an append-only audit log or signed records database","One agency that controls the system and its auditors trust the controls","Usually the cheapest and quickest. We cost it beside every ledger option"],
-          ["Permissioned ledger run by the agency or a group of agencies (for example Hyperledger Fabric)","Records shared by several agencies, levels of government or contractors","Needs a governance agreement, an authorized hosting environment and someone to run nodes; see our [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup)"],
+          ["Permissioned ledger run by the agency or a group of agencies (for example Hyperledger Fabric)","Records shared by several agencies, levels of government or contractors","Needs a governance agreement, an authorized hosting environment and someone to run nodes; see our [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup)"],
           ["Public chain anchoring","Independent public proof that records existed unchanged, such as published datasets or recorded documents","Only fingerprints go public; choose a network and anchoring method that will last as long as the records"],
           ["Verifiable credentials with trust lists","Mobile IDs, permits and licences checked by many relying parties","Wallet support, revocation and privacy; a ledger is optional"]
         ]
@@ -8528,8 +8528,8 @@ const industries = [
           "[Blockchain development for education](/industries/blockchain-development-education) for diplomas, transcripts and badges issued by schools.",
           "[Blockchain development for fintech](/industries/blockchain-development-fintech) for cross-border payments and stablecoin products.",
           "[Blockchain customer identity management](/comparison/blockchain-customer-identity-management) for identity and verifiable credential patterns.",
-          "[Smart contract development](/service/smart-contract-development) for payout and registry contracts.",
-          "[Crypto wallet development](/service/crypto-wallet-development) for worker and contractor wallets.",
+          "[Smart contract development](/services/smart-contract-development) for payout and registry contracts.",
+          "[Crypto wallet development](/services/crypto-wallet-development) for worker and contractor wallets.",
           "[Illustrative cross-border payment case study](/case-studies/case-study-cross-border-payment-blockchain): an example scenario, not a verified client result.",
           "[All industries we serve](/industries)."
         ]
@@ -8853,7 +8853,7 @@ const industries = [
         headers: ["Option","Suits","Watch for"],
         rows: [
           ["No blockchain: property management software with an audit log and signed documents","A single operator managing its own portfolio","Usually the cheapest and quickest. We cost it beside every ledger option"],
-          ["Permissioned ledger shared by owners, lenders and service providers (for example Hyperledger Fabric)","Property and building data shared across a portfolio's lenders, insurers and managers","Needs a governance agreement and someone to run nodes; see our [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup)"],
+          ["Permissioned ledger shared by owners, lenders and service providers (for example Hyperledger Fabric)","Property and building data shared across a portfolio's lenders, insurers and managers","Needs a governance agreement and someone to run nodes; see our [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup)"],
           ["Public chain anchoring","Independent proof that a lease, inspection or performance report existed unchanged","Only fingerprints go public"],
           ["Verifiable credentials for tenant history","Tenants carrying rental history between landlords","FCRA and fair housing duties; consent and correction"],
           ["Stablecoin rent and deposit options","Landlords and tenants who both want them","Keep standard payment methods; deposit law still applies"]
@@ -9026,7 +9026,7 @@ const industries = [
           "[Blockchain development for real estate](/industries/blockchain-development-real-estate) for tokenization, deeds, title and closing.",
           "[Blockchain development for energy](/industries/blockchain-development-energy) for grid data, RECs and energy trading.",
           "[Blockchain development for HR](/industries/blockchain-development-hr) for FCRA-aware verification patterns.",
-          "[Smart contract development](/service/smart-contract-development) for deposit and payment logic.",
+          "[Smart contract development](/services/smart-contract-development) for deposit and payment logic.",
           "[Blockchain architecture design](/process/blockchain-architecture-design) for platform and governance choices.",
           "[All industries we serve](/industries)."
         ]
@@ -9129,7 +9129,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Banks, asset managers, tokenized funds and wholesale settlement are covered on our page on [blockchain development for finance](/industries/blockchain-development-finance). Build detail for specific products is on our pages for [crypto wallet development](/service/crypto-wallet-development), [crypto payment gateway development](/service/crypto-payment-gateway-development) and [crypto exchange development](/service/crypto-exchange-development). This page covers the fintech product: what to build, with which partners, under which rules."
+        text: "Banks, asset managers, tokenized funds and wholesale settlement are covered on our page on [blockchain development for finance](/industries/blockchain-development-finance). Build detail for specific products is on our pages for [crypto wallet development](/services/crypto-wallet-development), [crypto payment gateway development](/services/crypto-payment-gateway-development) and [crypto exchange development](/services/crypto-exchange-development). This page covers the fintech product: what to build, with which partners, under which rules."
       },
       {
         type: "paragraph",
@@ -9244,7 +9244,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Apps can offer customers crypto buying, selling and holding through licensed partners that hold the money transmitter, BitLicense or trust licences and the custody, while the fintech owns the experience. We build the integration, the customer ledger, statements and disclosures. Building your own exchange is a different project, covered on our [crypto exchange development](/service/crypto-exchange-development) page."
+        text: "Apps can offer customers crypto buying, selling and holding through licensed partners that hold the money transmitter, BitLicense or trust licences and the custody, while the fintech owns the experience. We build the integration, the customer ledger, statements and disclosures. Building your own exchange is a different project, covered on our [crypto exchange development](/services/crypto-exchange-development) page."
       },
       {
         type: "subheading",
@@ -9260,7 +9260,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Lenders can offer dollar or stablecoin loans secured by customers' crypto, with collateral held by a custodian or a lending protocol, automated margin calls and liquidation rules disclosed up front. State lending licences, truth-in-lending disclosures and the 2022 failures of crypto lenders shape the design. Our [P2P lending platform](/service/blockchain-p2p-lending-platform) page covers platform builds."
+        text: "Lenders can offer dollar or stablecoin loans secured by customers' crypto, with collateral held by a custodian or a lending protocol, automated margin calls and liquidation rules disclosed up front. State lending licences, truth-in-lending disclosures and the 2022 failures of crypto lenders shape the design. Our [P2P lending platform](/services/blockchain-p2p-lending-platform) page covers platform builds."
       },
       {
         type: "subheading",
@@ -9268,7 +9268,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Wallet screening, transaction monitoring rules, Travel Rule message exchange, sanctions checks and case management connect to your existing compliance stack. Our [crypto exchange AML compliance](/service/crypto-exchange-aml-compliance) page covers the controls in detail."
+        text: "Wallet screening, transaction monitoring rules, Travel Rule message exchange, sanctions checks and case management connect to your existing compliance stack. Our [crypto exchange AML compliance](/services/crypto-exchange-aml-compliance) page covers the controls in detail."
       },
       {
         type: "heading",
@@ -9507,10 +9507,10 @@ const industries = [
         type: "list",
         items: [
           "[Blockchain development for finance](/industries/blockchain-development-finance) for banks, asset managers and tokenized funds.",
-          "[Crypto wallet development](/service/crypto-wallet-development) for embedded and non-custodial wallets.",
-          "[Crypto payment gateway development](/service/crypto-payment-gateway-development) for merchant acceptance.",
-          "[Crypto exchange development](/service/crypto-exchange-development) for trading platforms.",
-          "[Crypto exchange AML compliance](/service/crypto-exchange-aml-compliance) for monitoring and Travel Rule controls.",
+          "[Crypto wallet development](/services/crypto-wallet-development) for embedded and non-custodial wallets.",
+          "[Crypto payment gateway development](/services/crypto-payment-gateway-development) for merchant acceptance.",
+          "[Crypto exchange development](/services/crypto-exchange-development) for trading platforms.",
+          "[Crypto exchange AML compliance](/services/crypto-exchange-aml-compliance) for monitoring and Travel Rule controls.",
           "[Blockchain development for HR](/industries/blockchain-development-hr) for contractor payouts.",
           "[CBDC vs stablecoin](/comparison/cbdc-vs-stablecoin) for the difference between public and private digital dollars.",
           "[All industries we serve](/industries)."
@@ -9614,7 +9614,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Courts, clerks and public records are covered on our page on [blockchain development for government](/industries/blockchain-development-government), and deed recording and real estate closings on our page on [blockchain development for real estate](/industries/blockchain-development-real-estate). Contract engineering is covered on our [smart contract development](/service/smart-contract-development) page page. This page covers the legal use: what to build, for whom, under which rules."
+        text: "Courts, clerks and public records are covered on our page on [blockchain development for government](/industries/blockchain-development-government), and deed recording and real estate closings on our page on [blockchain development for real estate](/industries/blockchain-development-real-estate). Contract engineering is covered on our [smart contract development](/services/smart-contract-development) page page. This page covers the legal use: what to build, for whom, under which rules."
       },
       {
         type: "paragraph",
@@ -9991,7 +9991,7 @@ const industries = [
       {
         type: "list",
         items: [
-          "[Smart contract development](/service/smart-contract-development) for escrow, attestation and governance contracts.",
+          "[Smart contract development](/services/smart-contract-development) for escrow, attestation and governance contracts.",
           "[Smart contract audit process](/process/smart-contract-audit-process) for independent review before launch.",
           "[DAO governance design](/process/dao-governance-design) for governance models.",
           "[Asset tokenization legal structure](/process/asset-tokenization-legal-structure) for tokenized securities.",
@@ -10205,7 +10205,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Switch on stablecoin or crypto checkout in your processor, convert to dollars automatically, and treat it as one more payment method, not a replacement for cards. It suits online stores with international customers, high-ticket sales to customers who ask to pay this way, and businesses whose customers already hold stablecoins. Our guides on [how to accept crypto payments](/howto/how-to-accept-crypto-payments) and the [best crypto payment gateways](/listicles/best-crypto-payment-gateways) compare options. A [custom crypto payment gateway](/service/crypto-payment-gateway-development) makes sense only at volume."
+        text: "Switch on stablecoin or crypto checkout in your processor, convert to dollars automatically, and treat it as one more payment method, not a replacement for cards. It suits online stores with international customers, high-ticket sales to customers who ask to pay this way, and businesses whose customers already hold stablecoins. Our guides on [how to accept crypto payments](/howto/how-to-accept-crypto-payments) and the [best crypto payment gateways](/listicles/best-crypto-payment-gateways) compare options. A [custom crypto payment gateway](/services/crypto-payment-gateway-development) makes sense only at volume."
       },
       {
         type: "subheading",
@@ -10476,8 +10476,8 @@ const industries = [
         type: "list",
         items: [
           "[How to accept crypto payments](/howto/how-to-accept-crypto-payments) for step-by-step setup.",
-          "[Crypto payment gateway development](/service/crypto-payment-gateway-development) for businesses that outgrow processors.",
-          "[Smart contract development](/service/smart-contract-development) for milestone escrow and reward contracts.",
+          "[Crypto payment gateway development](/services/crypto-payment-gateway-development) for businesses that outgrow processors.",
+          "[Smart contract development](/services/smart-contract-development) for milestone escrow and reward contracts.",
           "[Smart contract audit process](/process/smart-contract-audit-process) for review before launch.",
           "[Blockchain development for retail](/industries/blockchain-development-retail) for brand-scale loyalty and authentication.",
           "[Blockchain development for agriculture](/industries/blockchain-development-agriculture) for farm and food traceability.",

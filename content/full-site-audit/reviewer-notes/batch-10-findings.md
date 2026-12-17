@@ -39,7 +39,7 @@ Audited 34/34. Mean score 58.4. One web search used (Certora pricing, inconclusi
 - **Audit prep/process:** /resources/smart-contract-audit-preparation vs /calculators/smart-contract-audit-preparation (0.71) vs /tools/smart-contract-security-checklist vs /howto/how-to-conduct-smart-contract-audit(-process) vs /process/smart-contract-audit-process. The process guide is the strongest; align thresholds (95% coverage conflict).
 - **Developer learning:** /resources/blockchain-developer-communities (52% overlap with learning-path) vs /resources/blockchain-developer-learning-path vs /listicles/best-blockchain-developer-resources.
 - **Partner/oracle:** /process/blockchain-oracle-integration vs /partners/blockchain-partner-chainlink vs /comparison/blockchain-oracle-comparison (medium).
-- **Governance:** /process/enterprise-blockchain-governance vs /service/enterprise-blockchain-governance; /process/dao-governance-design vs /howto/how-to-create-dao.
+- **Governance:** /process/enterprise-blockchain-governance vs /services/enterprise-blockchain-governance; /process/dao-governance-design vs /howto/how-to-create-dao.
 
 ## Improve rather than remove
 

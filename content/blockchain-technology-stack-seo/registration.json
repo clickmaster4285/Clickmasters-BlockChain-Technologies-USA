@@ -2,7 +2,7 @@
   "key": "blockchain-technology-stack",
   "source": "blockchain-technology-stack-seo/11-page-content.md",
   "h1": "Our Blockchain Technology Stack: What We Build With and Why",
-  "path": "/service/blockchain-technology-stack",
+  "path": "/services/blockchain-technology-stack",
   "navLabel": "Blockchain Technology Stack",
   "kicker": "Why ClickMasters",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

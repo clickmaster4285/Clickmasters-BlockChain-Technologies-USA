@@ -9,7 +9,7 @@
 | SEO title | Knoxville Blockchain Development Company \| Clickmasters (55 chars, passes the 561px check) |
 | Meta description | Remote blockchain development for Knoxville nuclear suppliers and manufacturers: shared quality records, dedication evidence, no local office. (142 chars) |
 | H1 | Blockchain Development Company for Knoxville: Nuclear Supplier Quality Records, Dedication Evidence and Defect Notice Trails |
-| URL | /service/blockchain-development-company-knoxville (unchanged; no /faqs redirect exists for this slug) |
+| URL | /services/blockchain-development-company-knoxville (unchanged; no /faqs redirect exists for this slug) |
 | Breadcrumb | Home › Services › Blockchain Development in Knoxville |
 | Kicker | Knoxville, Tennessee |
 | OG image | /images/blockchain-development-company-knoxville/og-blockchain-development-company-knoxville.webp |
@@ -172,10 +172,10 @@ How an engagement runs:
 
 1. **Discovery:** one item flow, its companies and records, who reviews what, and what your quality program and customers require.
 2. **Use case assessment:** whether a shared ledger is worth it compared with a supplier portal or a document control integration; written either way.
-3. **Specification:** data map and on-chain field list, platform choice (usually a permissioned network such as [Hyperledger Fabric](/service/hyperledger-fabric-network-setup) or a private EVM network), hosting, retention plan, governance rules and integrations; see [blockchain architecture design](/process/blockchain-architecture-design).
+3. **Specification:** data map and on-chain field list, platform choice (usually a permissioned network such as [Hyperledger Fabric](/services/hyperledger-fabric-network-setup) or a private EVM network), hosting, retention plan, governance rules and integrations; see [blockchain architecture design](/process/blockchain-architecture-design).
 4. **Pilot build:** one item category with a few suppliers, synthetic data first, then real records loaded by your team.
 5. **Launch:** smart contract code is independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** new suppliers, item categories and rule changes go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** new suppliers, item categories and rule changes go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, keys, data and cloud accounts throughout.
 
@@ -188,8 +188,8 @@ Our [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) lists a
 - [Blockchain development for supply chain](/industries/blockchain-development-supply-chain) for traceability in other industries.
 - [Blockchain development for energy](/industries/blockchain-development-energy) for energy certificates, grid data and energy trading.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks.
-- [Blockchain consulting](/service/blockchain-consulting) for a use case assessment on its own.
-- [Blockchain development in Huntsville](/service/blockchain-development-company-huntsville), [in Fort Collins](/service/blockchain-development-company-fort-collins), [in Shreveport](/service/blockchain-development-company-shreveport), [in Laredo](/service/blockchain-development-company-laredo) and [in Corpus Christi](/service/blockchain-development-company-corpus-christi) for other city pages.
+- [Blockchain consulting](/services/blockchain-consulting) for a use case assessment on its own.
+- [Blockchain development in Huntsville](/services/blockchain-development-company-huntsville), [in Fort Collins](/services/blockchain-development-company-fort-collins), [in Shreveport](/services/blockchain-development-company-shreveport), [in Laredo](/services/blockchain-development-company-laredo) and [in Corpus Christi](/services/blockchain-development-company-corpus-christi) for other city pages.
 - [Enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) for pilot and network ranges.
 
 ## FAQ

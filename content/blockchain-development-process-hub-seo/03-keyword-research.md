@@ -49,10 +49,10 @@
 
 | Keyword | Owner |
 |---|---|
-| blockchain development services / company | /service/blockchain-development-services |
+| blockchain development services / company | /services/blockchain-development-services |
 | blockchain development cost (total budgets) | /cost/blockchain-development-cost |
 | smart contract audit process | /process/smart-contract-audit-process |
 | blockchain architecture design | /process/blockchain-architecture-design |
-| blockchain testing services | /service/blockchain-qa-testing-strategy |
+| blockchain testing services | /services/blockchain-qa-testing-strategy |
 | how to build a web3 app | /howto/how-to-build-web3-app |
-| blockchain development for startups | /service/blockchain-development-startups |
+| blockchain development for startups | /services/blockchain-development-startups |

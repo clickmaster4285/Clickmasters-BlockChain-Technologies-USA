@@ -9,7 +9,7 @@
 | SEO title | Social Recovery Wallet Development \| Clickmasters (49 chars, passes the 561px check) |
 | Meta description | Social recovery wallet development: guardians who can replace a lost key but not spend, recovery delays, Safe and ERC-7579 modules, and EIP-7702 limits. (152 chars) |
 | H1 | Social Recovery Wallet Development: Guardians, Recovery Delays and Smart Accounts |
-| URL | /service/social-recovery-wallet (unchanged) |
+| URL | /services/social-recovery-wallet (unchanged) |
 | Breadcrumb | Home › Services › Social Recovery Wallet |
 | Kicker | Wallet Security |
 | OG image | /images/social-recovery-wallet/og-social-recovery-wallet.webp |
@@ -36,7 +36,7 @@
 
 > - **Who this is for:** product and engineering leads at wallet apps, fintech and consumer apps that hold user funds in self-custody, and teams replacing seed phrase backups.
 > - **The short version:** social recovery fixes a lost key, not a stolen one. It needs a smart account (or an EIP-7702 delegated address, with limits), a guardian set people will actually keep, a delay long enough for the owner to notice, and alerts that reach them.
-> - **What this page is not:** a guide to passkeys (see [biometric wallet authentication](/service/biometric-wallet-authentication)) or to wallet development in general (see our [crypto wallet development services](/service/crypto-wallet-development)). Nothing here is legal advice.
+> - **What this page is not:** a guide to passkeys (see [biometric wallet authentication](/services/biometric-wallet-authentication)) or to wallet development in general (see our [crypto wallet development services](/services/crypto-wallet-development)). Nothing here is legal advice.
 
 ---
 
@@ -101,7 +101,7 @@ The delay is the owner's only defence against guardians acting without them. Too
 | Candide Social Recovery Module for Safe | 3, 7 or 14 days, chosen by module address. Its consumer guidance suggests 7 days for synced passkeys and 3 days for device-bound passkeys | The owner can cancel during the grace period; in v0.2.0, changing guardians or the threshold also cancels a recovery in progress | [Candide docs](https://docs.candide.dev/wallet/plugins/recovery-with-guardians/) |
 | OpenZeppelin `ERC7579DelayedExecutor` (community contracts) | Set by the integrator | Gives a window to "detect and cancel suspicious recovery attempts" | [OpenZeppelin docs](https://docs.openzeppelin.com/community-contracts/account-modules) |
 
-Safe's help page also states the reason for the delay plainly: a Safe recoverer "can bypass any threshold and propose ownership changes." Whatever the length, a delay only works if the owner hears about the recovery. We build alerts to every device and email the owner has registered, from contract events, as covered on our [crypto wallet push notifications](/service/crypto-wallet-push-notifications) page.
+Safe's help page also states the reason for the delay plainly: a Safe recoverer "can bypass any threshold and propose ownership changes." Whatever the length, a delay only works if the owner hears about the recovery. We build alerts to every device and email the owner has registered, from contract events, as covered on our [crypto wallet push notifications](/services/crypto-wallet-push-notifications) page.
 
 ## Recovery Architectures: Custom Account, Safe, ERC-7579 or EIP-7702
 
@@ -267,7 +267,7 @@ The signing key that guardians replace is increasingly a passkey. Since Ethereum
 - **Synced passkeys come back on their own.** The FIDO Alliance notes that with a synced passkey provider, a user's passkeys "are synced and available for sign-in on the new device" ([FIDO Alliance](https://fidoalliance.org/passkeys/)). That covers a lost phone but not a lost Apple, Google or password manager account, or one taken over by an attacker.
 - **Device-bound passkeys do not.** They "never leave a single device," so a lost device needs guardians or a second signer.
 
-Coinbase's smart wallet, for example, lets users add a recovery phrase as a backup signer, which must be created while the original passkey still works (Coinbase Help Center, checked 10 December 2026; no relationship). That is a second signer, not social recovery, and many designs use both. Passkey signers, curves and lost-device flows are covered in depth on our [biometric wallet authentication](/service/biometric-wallet-authentication) page; external signing devices on [hardware wallet integration](/service/hardware-wallet-integration).
+Coinbase's smart wallet, for example, lets users add a recovery phrase as a backup signer, which must be created while the original passkey still works (Coinbase Help Center, checked 10 December 2026; no relationship). That is a second signer, not social recovery, and many designs use both. Passkey signers, curves and lost-device flows are covered in depth on our [biometric wallet authentication](/services/biometric-wallet-authentication) page; external signing devices on [hardware wallet integration](/services/hardware-wallet-integration).
 
 ## ERC-4337 Details That Affect Recovery
 
@@ -317,7 +317,7 @@ How an engagement runs:
 3. **Build and integration:** contracts or modules, factory, paymaster, guardian flows, alerts and app screens.
 4. **Testing:** lost-device recovery on every chain, colluding guardians, a thief with the key, cancelled and expired recoveries, and guardians who never respond.
 5. **Launch:** contracts are independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** module upgrades, new chains and EntryPoint changes go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** module upgrades, new chains and EntryPoint changes go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the account contracts and admin keys, and the guardian services throughout.
 
@@ -334,13 +334,13 @@ Social recovery on an existing smart account sits near the first figure; a new w
 
 ## Related
 
-- [Crypto wallet development](/service/crypto-wallet-development) for the full wallet build.
-- [Biometric wallet authentication](/service/biometric-wallet-authentication) for passkey signers and lost-device recovery for passkeys.
-- [Hardware wallet integration](/service/hardware-wallet-integration) for hardware wallets as signers or guardians.
+- [Crypto wallet development](/services/crypto-wallet-development) for the full wallet build.
+- [Biometric wallet authentication](/services/biometric-wallet-authentication) for passkey signers and lost-device recovery for passkeys.
+- [Hardware wallet integration](/services/hardware-wallet-integration) for hardware wallets as signers or guardians.
 - [Crypto wallet key management](/process/crypto-wallet-key-management) for custodial and production key systems.
 - [Multisig vs hardware vs MPC wallet](/comparison/multisig-vs-hardware-vs-mpc-wallet) for other ways to avoid a single point of failure.
 - [Custodial vs non-custodial wallet](/comparison/custodial-vs-non-custodial-wallet) for the custody decision behind recovery.
-- [Web3 mobile app development](/service/web3-mobile-app-development) for the app around the wallet.
+- [Web3 mobile app development](/services/web3-mobile-app-development) for the app around the wallet.
 
 ## FAQ
 

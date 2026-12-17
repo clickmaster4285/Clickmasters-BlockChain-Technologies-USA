@@ -4,7 +4,7 @@ Metadata and body are identical to `11-page-content.md` (the build source). Edit
 
 - **SEO title:** Blockchain Development Quality and Outcomes | Clickmasters
 - **Meta description:** Blockchain development quality you can measure: quality gates from design to launch, the outcome metrics to track, and what support looks like after go-live.
-- **URL:** /service/blockchain-quality-outcomes
+- **URL:** /services/blockchain-quality-outcomes
 - **[CONFIRM] items:** none
 
 ---
@@ -15,7 +15,7 @@ Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: pillar hub for the "Why ClickMasters › Quality & Outcomes" nav heading
 SEO title: Blockchain Development Quality and Outcomes | Clickmasters
 Meta description: Blockchain development quality you can measure: quality gates from design to launch, the outcome metrics to track, and what support looks like after go-live.
-URL: /service/blockchain-quality-outcomes
+URL: /services/blockchain-quality-outcomes
 Breadcrumb: Home › Services › Blockchain Quality and Outcomes
 Primary keyword: blockchain development quality
 Reserved for the inner pages (not targeted here): "smart contract security checklist" / "pre-audit checklist" (Security & Quality Standards, /tools/smart-contract-security-checklist), "benefits of blockchain development" (Client Benefits), "blockchain maintenance and support" / "post-launch blockchain support" (Post-Launch Support). See file 05.
@@ -45,8 +45,8 @@ Quality and outcomes cover three stages. Each has its own page with the detail.
 | Stage | What it covers | What you can check | Detail |
 |---|---|---|---|
 | Standards before launch | The security and quality checks code must pass before an audit and release | A completed checklist and test results | [Smart contract security checklist](/tools/smart-contract-security-checklist) |
-| Results for your business | What specialist delivery changes: time to production, risk, long-term cost | Milestones met; audit findings; running costs against plan | [Blockchain development benefits](/service/blockchain-development-benefits) |
-| Support after go-live | Monitoring, incident response, upgrades and new features | Who responds, and how changes are released | [Blockchain maintenance and support](/service/blockchain-post-launch-support) |
+| Results for your business | What specialist delivery changes: time to production, risk, long-term cost | Milestones met; audit findings; running costs against plan | [Blockchain development benefits](/services/blockchain-development-benefits) |
+| Support after go-live | Monitoring, incident response, upgrades and new features | Who responds, and how changes are released | [Blockchain maintenance and support](/services/blockchain-post-launch-support) |
 
 ### Standards before launch
 
@@ -72,7 +72,7 @@ Ordinary software can be patched on a Tuesday. A deployed smart contract usually
 | Operability | It can be monitored, paused, upgraded and recovered safely | Runbook, monitoring alerts, tested upgrade path |
 | Maintainability | Another team can read, test and change it | Documentation, test suite, decision records |
 
-A project that scores well on correctness but has no tested upgrade path, or one admin key controlling everything, is not finished. For the testing methods themselves, see our [blockchain testing services](/service/blockchain-qa-testing-strategy).
+A project that scores well on correctness but has no tested upgrade path, or one admin key controlling everything, is not finished. For the testing methods themselves, see our [blockchain testing services](/services/blockchain-qa-testing-strategy).
 
 ## Quality Gates From Design to Launch
 
@@ -88,7 +88,7 @@ A quality gate is a point the project cannot pass until named criteria are met. 
 
 We do not audit our own code for launch: an independent firm does. Our [smart contract audit process](/process/smart-contract-audit-process) explains how we prepare for it and handle findings. For budgeting, Sherlock's 2026 market reference puts most DeFi audits at $25,000–$100,000, with each re-audit pass at $5,000–$20,000 ([Sherlock](https://www.sherlock.xyz/post/smart-contract-audit-pricing-a-market-reference-for-2026), updated November 2026). Code that arrives at gate 4 already tested and documented helps keep that audit, and the re-audit, shorter.
 
-The gates sit inside our staged [blockchain development process](/process); gate 1 is part of [blockchain project planning](/service/blockchain-project-planning).
+The gates sit inside our staged [blockchain development process](/process); gate 1 is part of [blockchain project planning](/services/blockchain-project-planning).
 
 ## Outcomes Worth Measuring
 
@@ -115,7 +115,7 @@ Launch is when real money and real attackers arrive. Four things keep changing a
 - **The network changes.** Ethereum's Fusaka upgrade activated on mainnet on 3 December 2025 ([Ethereum Foundation](https://blog.ethereum.org/2025/11/06/fusaka-mainnet-announcement)). Each network upgrade is a reason to re-check fees, client software and assumptions.
 - **Tools change.** OpenZeppelin closed new sign-ups to its Defender platform on 30 June 2025 and planned to shut it down on 1 July 2026 ([OpenZeppelin](https://www.openzeppelin.com/news/doubling-down-on-open-source-and-phasing-out-defender)). Monitoring and operations tools need an owner who notices and migrates them.
 
-For incidents that need outside help, the Security Alliance runs SEAL 911 for incident response and a Safe Harbor framework for whitehat rescues ([Security Alliance](https://securityalliance.org/)). Our [blockchain advisory and security](/service/blockchain-advisory-security) page covers key management and incident response in depth.
+For incidents that need outside help, the Security Alliance runs SEAL 911 for incident response and a Safe Harbor framework for whitehat rescues ([Security Alliance](https://securityalliance.org/)). Our [blockchain advisory and security](/services/blockchain-advisory-security) page covers key management and incident response in depth.
 
 ## Where Quality Usually Slips
 
@@ -138,15 +138,15 @@ Quality you cannot see is hard to trust. On our projects you own every document,
 - **The launch plan and incident runbook**, with monitoring configuration.
 - **Handoff documentation** another team or auditor can pick up.
 
-Our [blockchain case studies](/case-studies) and [example engagements](/example-engagements) show the scopes and outcomes we work to. To see how we differ from other partners before quality is even discussed, read [the ClickMasters difference](/service/clickmasters-difference).
+Our [blockchain case studies](/case-studies) and [example engagements](/example-engagements) show the scopes and outcomes we work to. To see how we differ from other partners before quality is even discussed, read [the ClickMasters difference](/services/clickmasters-difference).
 
 ## Related
 
-- [The ClickMasters difference](/service/clickmasters-difference) for what to expect from a blockchain development partner.
-- [Blockchain testing services](/service/blockchain-qa-testing-strategy) for test strategy and methods.
+- [The ClickMasters difference](/services/clickmasters-difference) for what to expect from a blockchain development partner.
+- [Blockchain testing services](/services/blockchain-qa-testing-strategy) for test strategy and methods.
 - [Smart contract audit process](/process/smart-contract-audit-process) for audit preparation and fixes.
-- [Blockchain advisory and security](/service/blockchain-advisory-security) for key management, reviews and incident response.
-- [Blockchain engineering](/service/blockchain-engineering) for everything we build.
+- [Blockchain advisory and security](/services/blockchain-advisory-security) for key management, reviews and incident response.
+- [Blockchain engineering](/services/blockchain-engineering) for everything we build.
 - [Blockchain development process](/process) for all six phases from discovery to support.
 
 ## FAQ

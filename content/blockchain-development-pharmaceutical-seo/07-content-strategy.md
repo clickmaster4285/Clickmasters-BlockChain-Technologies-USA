@@ -10,9 +10,9 @@ The engineers who tell a pharmaceutical trading partner whether a shared ledger 
 |---|---|---|
 | `/industries/blockchain-development-supply-chain` (hub) | Cross-industry traceability; DSCSA summary next to FSMA 204 and UFLPA | DSCSA depth by trading-partner role; links to the hub for other industries |
 | `/industries/blockchain-development-healthcare` (hub) | Consent, access audit, trial data integrity, chargebacks | GMP release evidence and trial **supply**; links to the hub for chargebacks and trial data |
-| `/service/healthcare-data-exchange-blockchain` | Clinical data exchange | Related only |
+| `/services/healthcare-data-exchange-blockchain` | Clinical data exchange | Related only |
 | `/case-studies/case-study-supply-chain-blockchain-pharma` | A distributor story | Not linked until its framing is settled |
-| `/service/blockchain-medical-device-manufacturer`, `/service/blockchain-development-food-safety` | UDI; FSMA 204 | Related only |
+| `/services/blockchain-medical-device-manufacturer`, `/services/blockchain-development-food-safety` | UDI; FSMA 204 | Related only |
 
 ## Outline
 

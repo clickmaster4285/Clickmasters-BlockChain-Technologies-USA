@@ -238,7 +238,7 @@ const pages: ContentPageData[] = [
 
 const byPath = new Map(pages.map((p) => [p.path, p]));
 
-/** Returns the content-driven page for a site path, e.g. "/service/smart-contract-development". */
+/** Returns the content-driven page for a site path, e.g. "/services/smart-contract-development". */
 export function getContentPage(path: string): ContentPageData | undefined {
   return byPath.get(path);
 }

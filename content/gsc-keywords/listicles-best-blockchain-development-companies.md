@@ -19,7 +19,7 @@ This framework is deliberately vendor-neutral. Use it on every firm you shortlis
 
 **3. Economic modeling.** Code can be correct and the protocol still fail through incentives: liquidation cascades, bad debt, reward emissions that outrun revenue, governance capture. Ask how the firm models parameters (simulations, stress scenarios with historical price paths) and who on the team owns that work.
 
-**4. MEV awareness.** Ask how the design handles sandwiching, oracle update front-running, liquidation races and just-in-time liquidity. Good answers mention specific mitigations such as slippage bounds, TWAP or multi-source oracles, commit-reveal or batch auctions, and private order flow where appropriate. See our page on [DeFi MEV protection](/service/defi-mev-protection) for the patterns we expect.
+**4. MEV awareness.** Ask how the design handles sandwiching, oracle update front-running, liquidation races and just-in-time liquidity. Good answers mention specific mitigations such as slippage bounds, TWAP or multi-source oracles, commit-reveal or batch auctions, and private order flow where appropriate. See our page on [DeFi MEV protection](/services/defi-mev-protection) for the patterns we expect.
 
 **5. Post-launch monitoring and response.** Ask what is monitored on day one (invariants on-chain, oracle deviation, large flows, admin calls), who is on call, and how fast the team can pause. A firm that hands over code at deployment and leaves is a risk for a protocol holding user funds.
 
@@ -46,7 +46,7 @@ A firm can score well overall and still fail a hard requirement. Treat a 1 in ei
 4. **Ask a design question specific to your protocol**, such as how they would handle oracle failure or liquidation in a volatile market, and compare the depth of the answers.
 5. **Score independently, then compare.** Have at least two people score each firm before discussing results.
 
-Repeating this process is the most reliable way to compare top blockchain engineering firms for custom DeFi protocol development: the scorecard turns impressions into evidence you can defend to your board or investors. For the auditor side of the same decision, see our list of [top smart contract auditors](/listicles/top-smart-contract-auditors), and for our own approach, our [DeFi development](/service/defi-development-company) service page.
+Repeating this process is the most reliable way to compare top blockchain engineering firms for custom DeFi protocol development: the scorecard turns impressions into evidence you can defend to your board or investors. For the auditor side of the same decision, see our list of [top smart contract auditors](/listicles/top-smart-contract-auditors), and for our own approach, our [DeFi development](/services/defi-development-company) service page.
 
 ## FAQ
 

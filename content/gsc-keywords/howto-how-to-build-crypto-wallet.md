@@ -75,7 +75,7 @@ A plain key pair (an externally owned account) is the simplest design, but it ti
 
 With ERC-4337 the wallet signs a `UserOperation` instead of a transaction, sends it to a bundler, and the shared EntryPoint contract executes it. viem includes an account-abstraction module with a bundler client, and audited account implementations such as Safe's are available, so you rarely write the account contract yourself. EIP-7702, live on Ethereum mainnet since the 2025 Pectra upgrade, offers a middle path: an existing EOA can delegate to smart account code and keep its address.
 
-Our rule of thumb in this crypto wallet tutorial: consumer wallets that target non-crypto users benefit most from smart accounts, while power-user and hardware-backed wallets often stay with EOAs. See [social recovery wallet architecture](/service/social-recovery-wallet) for how guardian recovery works in practice.
+Our rule of thumb in this crypto wallet tutorial: consumer wallets that target non-crypto users benefit most from smart accounts, while power-user and hardware-backed wallets often stay with EOAs. See [social recovery wallet architecture](/services/social-recovery-wallet) for how guardian recovery works in practice.
 
 ## Step 4: connect to dApps
 
@@ -101,7 +101,7 @@ Every crypto wallet tutorial should end with testing, because wallet bugs lose r
 4. **Restore test:** wipe the app, restore from the phrase, and confirm every account and balance returns.
 5. **Security review:** have someone outside the team review key handling before the first mainnet release.
 
-When the core is solid, the remaining work is product: balances, token lists, history, push notifications and support flows. If you want a team that has shipped this before, our [crypto wallet development](/service/crypto-wallet-development) service covers mobile, extension and smart-account wallets, and our [custodial vs non-custodial wallet comparison](/comparison/custodial-vs-non-custodial-wallet) helps if the custody model is still open.
+When the core is solid, the remaining work is product: balances, token lists, history, push notifications and support flows. If you want a team that has shipped this before, our [crypto wallet development](/services/crypto-wallet-development) service covers mobile, extension and smart-account wallets, and our [custodial vs non-custodial wallet comparison](/comparison/custodial-vs-non-custodial-wallet) helps if the custody model is still open.
 
 ## FAQ
 

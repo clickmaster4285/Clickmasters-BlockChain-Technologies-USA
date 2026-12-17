@@ -77,7 +77,7 @@ Use this as the final gate. If any line is "no", move the date; a delayed mint c
 - Moderators briefed on phishing: no DMs, no "surprise" mint links
 - Post-mint plan written: holder roles, first utility delivery date, communication schedule
 
-This is the part of how to launch NFT collection campaigns that teams skip most often, and it is where most mint-day incidents start. Our [NFT development](/service/nft-development-company) team runs this checklist with clients on every launch.
+This is the part of how to launch NFT collection campaigns that teams skip most often, and it is where most mint-day incidents start. Our [NFT development](/services/nft-development-company) team runs this checklist with clients on every launch.
 
 ## FAQ
 

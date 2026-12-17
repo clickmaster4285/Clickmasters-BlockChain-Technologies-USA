@@ -4,7 +4,7 @@ Metadata and body are identical to `11-page-content.md` (the build source). Edit
 
 - **SEO title:** Concentrated Liquidity Market Making Systems | Clickmasters
 - **Meta description:** Concentrated liquidity market making systems: Uniswap v3 and v4 range strategies, LP vaults, rebalancing keepers, liquidity hooks and LVR monitoring.
-- **URL:** /service/concentrated-liquidity-market-making
+- **URL:** /services/concentrated-liquidity-market-making
 - **[CONFIRM] items:** none in the page. Owner confirmations are listed in file 10 §3.
 
 ---
@@ -12,13 +12,13 @@ Metadata and body are identical to `11-page-content.md` (the build source). Edit
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
-Page type: service depth page under /service/defi-development-company (no nav item; not a pillar child)
+Page type: service depth page under /services/defi-development-company (no nav item; not a pillar child)
 SEO title: Concentrated Liquidity Market Making Systems | Clickmasters
 Meta description: Concentrated liquidity market making systems: Uniswap v3 and v4 range strategies, LP vaults, rebalancing keepers, liquidity hooks and LVR monitoring.
-URL: /service/concentrated-liquidity-market-making
+URL: /services/concentrated-liquidity-market-making
 Breadcrumb: Home › Services › Concentrated Liquidity Market Making
 Primary keyword: concentrated liquidity market making (secondary: concentrated liquidity management, automated liquidity manager / LP vault development, Uniswap v3 LP strategy, Uniswap v4 liquidity hooks, range rebalancing strategy, CLMM liquidity strategy, loss-versus-rebalancing (LVR) monitoring)
-Not targeted (owned elsewhere): "DeFi development company/services" (/service/defi-development-company, pillar), "DEX development" / "AMM development" (pillar and /service/crypto-exchange-development), "impermanent loss" as a what-is / formula query (/service/defi-impermanent-loss-deep-dive), "MEV protection" (/service/defi-mev-protection), "DeFi yield optimization" / "yield aggregator" (/service/defi-yield-strategy-optimization, /service/cross-chain-yield-aggregation), "DeFi yield calculator" (/calculators/defi-yield-calculator), "how to launch a token" / launch liquidity steps (/howto/how-to-launch-a-token), "DeFi development cost" (/cost/defi-development-cost), "hire DeFi developer" (/hire/hire-defi-developer), "flash loan attack simulation" (/service/flash-loan-attack-simulation), "crypto market making services" for centralized order books (not served: we do not trade).
+Not targeted (owned elsewhere): "DeFi development company/services" (/services/defi-development-company, pillar), "DEX development" / "AMM development" (pillar and /services/crypto-exchange-development), "impermanent loss" as a what-is / formula query (/services/defi-impermanent-loss-deep-dive), "MEV protection" (/services/defi-mev-protection), "DeFi yield optimization" / "yield aggregator" (/services/defi-yield-strategy-optimization, /services/cross-chain-yield-aggregation), "DeFi yield calculator" (/calculators/defi-yield-calculator), "how to launch a token" / launch liquidity steps (/howto/how-to-launch-a-token), "DeFi development cost" (/cost/defi-development-cost), "hire DeFi developer" (/hire/hire-defi-developer), "flash loan attack simulation" (/services/flash-loan-attack-simulation), "crypto market making services" for centralized order books (not served: we do not trade).
 No [CONFIRM] items are in this file. Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; Trail of Bits, Certora, OpenZeppelin, Chainlink, Fireblocks, Alchemy and Cooley LLP partnerships (real, /partners). Not used: client names, prices, timelines, SLAs, 24/7, uptime, awards, NDA, fixed price, APY or return figures. Not legal, tax or investment advice; we are engineers, not a registered market maker, dealer, broker-dealer or investment adviser. External facts are dated and sourced (file 06).
 -->
 
@@ -110,14 +110,14 @@ Concentrated liquidity now exists in several designs. The strategy, the contract
 | LFJ Liquidity Book and [Meteora DLMM](https://docs.meteora.ag/overview/products/dlmm/what-is-dlmm) | Discrete price bins; trades inside a bin execute at a single price; Meteora adds a variable fee that rises with volatility | Liquidity "shapes" across bins instead of single ranges |
 | [Algebra Integral](https://docs.algebra.finance/) | Modular AMM core with plugins, including dynamic fees, used by many forks | Check which plugins each deployment enables |
 
-Most of the time we recommend building on a live venue with deep order flow over launching a new pool design. Forks need their own audit and license check; our [DeFi protocol fork analysis](/service/defi-protocol-fork-analysis) covers that decision.
+Most of the time we recommend building on a live venue with deep order flow over launching a new pool design. Forks need their own audit and license check; our [DeFi protocol fork analysis](/services/defi-protocol-fork-analysis) covers that decision.
 
 ## Where LP Returns Go: Fees, LVR and Rebalancing Costs
 
 Fee income is only half of the result. The other half is what arbitrageurs take when the pool's price lags the market:
 
 - **Loss-versus-rebalancing (LVR).** A 2022 paper by Milionis, Moallemi, Roughgarden and Zhang measures an LP against a portfolio that holds the same assets but rebalances at market prices. The gap, LVR, grows with price variance and with how much liquidity sits at the current price; for a constant-product pool it is one-eighth of the variance per unit of value ([arXiv 2208.06046](https://arxiv.org/abs/2208.06046)). Concentrating liquidity raises fees and LVR together.
-- **Impermanent (divergence) loss.** The difference between holding the LP position and holding the original tokens. In a range it is larger than in a full-range pool for the same price move, and it becomes real when a strategy rebalances or withdraws. Our [impermanent loss](/service/defi-impermanent-loss-deep-dive) page covers the formula.
+- **Impermanent (divergence) loss.** The difference between holding the LP position and holding the original tokens. In a range it is larger than in a full-range pool for the same price move, and it becomes real when a strategy rebalances or withdraws. Our [impermanent loss](/services/defi-impermanent-loss-deep-dive) page covers the formula.
 - **Rebalancing costs.** Every move pays gas, swap fees and price impact, and an exposed transaction can be sandwiched.
 - **Just-in-time (JIT) liquidity.** Some actors add liquidity just before a large swap and remove it right after, taking fees from resting LPs. Uniswap Labs measured JIT at about $2 billion of the more than $600 billion traded on v3 from May 2021 to July 2022, about 0.3%, with over 95% from one account ([Uniswap, 9 September 2022](https://blog.uniswap.org/jit-liquidity)).
 
@@ -148,7 +148,7 @@ The keeper is where most strategies win or lose money. We build it as a loop wit
 2. **Decide:** compare the expected gain from moving the range with its full cost: gas, swap fees, price impact and the loss locked in by selling the falling asset. Do nothing if the gain does not cover it.
 3. **Simulate:** run the exact transaction against a fork of the current chain state before sending it.
 4. **Guard:** refuse to act if the pool price has moved away from the reference price by more than a set limit, which blocks rebalancing into a manipulated price.
-5. **Execute:** submit through a private transaction route or bundle with a price limit (`sqrtPriceLimitX96`) and a minimum output, so the transaction cannot be sandwiched profitably. Our [MEV protection](/service/defi-mev-protection) page covers the options.
+5. **Execute:** submit through a private transaction route or bundle with a price limit (`sqrtPriceLimitX96`) and a minimum output, so the transaction cannot be sandwiched profitably. Our [MEV protection](/services/defi-mev-protection) page covers the options.
 6. **Reconcile and report:** confirm the new position on-chain, record costs and update the strategy's results against its benchmarks.
 
 ## Vault and Position-Manager Contract Design
@@ -175,7 +175,7 @@ We build on audited libraries from [OpenZeppelin](/partners/blockchain-partner-o
 | **Cork**, 28 May 2025 | A Uniswap v4 hook's swap callback lacked a pool-manager check; about $12 million lost ([Trail of Bits](https://blog.trailofbits.com/2026/07/30/building-secure-uniswap-v4-hooks/)) | Every hook callback checks its caller |
 | **Bunni v2**, 2 September 2025 | $8.4 million through a rounding-direction error in a withdrawal path, attacked with a flash loan and many small withdrawals; the protocol shut down in October 2025 ([The Block](https://www.theblock.co/post/375813/bunni-dex-shuts-down)) | Invariant tests for rounding under repeated small operations; plan the security budget for the life of the product |
 
-We use these cases to set the test plan, the [flash loan attack simulation](/service/flash-loan-attack-simulation) scenarios and the audit scope for every vault and hook we build.
+We use these cases to set the test plan, the [flash loan attack simulation](/services/flash-loan-attack-simulation) scenarios and the audit scope for every vault and hook we build.
 
 ## US Regulation and Our Role
 
@@ -215,16 +215,16 @@ How an engagement runs:
 3. **Build:** contracts, keeper, hooks, monitoring and reporting.
 4. **Testing:** invariant, fuzz and fork tests, plus a dry run on a testnet or a capped mainnet deployment.
 5. **Audit and launch:** independent audit of a frozen commit, then deployment with keys held by you and deposit caps that rise over time.
-6. **After launch:** strategy updates, new venues and incident response; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** strategy updates, new venues and incident response; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the contracts, the keys and the vendor accounts throughout. For budget ranges by project type, see the [DeFi development cost](/cost/defi-development-cost) guide.
 
 ## Related
 
-- [DeFi development company](/service/defi-development-company) for full DEX, lending, vault and perpetuals builds.
-- [Impermanent loss: math and mitigation](/service/defi-impermanent-loss-deep-dive) for the formula and worked examples.
-- [MEV protection architecture](/service/defi-mev-protection) for private order flow and slippage design.
-- [DeFi yield strategy optimization](/service/defi-yield-strategy-optimization) for routing capital across protocols.
+- [DeFi development company](/services/defi-development-company) for full DEX, lending, vault and perpetuals builds.
+- [Impermanent loss: math and mitigation](/services/defi-impermanent-loss-deep-dive) for the formula and worked examples.
+- [MEV protection architecture](/services/defi-mev-protection) for private order flow and slippage design.
+- [DeFi yield strategy optimization](/services/defi-yield-strategy-optimization) for routing capital across protocols.
 - [Hire a DeFi developer](/hire/hire-defi-developer) if you need engineers for an in-house team.
 - [Illustrative DeFi yield aggregator case](/case-studies/case-study-defi-yield-aggregator) for a worked scenario.
 

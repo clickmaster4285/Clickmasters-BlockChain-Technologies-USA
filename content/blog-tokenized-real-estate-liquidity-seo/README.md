@@ -1,6 +1,6 @@
 # Blog: Tokenized Real Estate Liquidity — SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/blogs/tokenized-real-estate-liquidity (supports /service/real-estate-tokenization-platform)
+**Page:** https://clickmastersblockchaintechnologies.com/blogs/tokenized-real-estate-liquidity (supports /services/real-estate-tokenization-platform)
 **Prepared:** 11 December 2026
 **Status:** written, 5 images generated, registered (`pages.mjs`, `data/content-pages/index.ts`, `data/blogs.ts`, title override, `BlogUrls.md`), built and checked locally on :3110. Not committed or deployed.
 

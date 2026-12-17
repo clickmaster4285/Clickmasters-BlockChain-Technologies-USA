@@ -25,7 +25,7 @@
 
 | Keyword | Owner |
 |---|---|
-| blockchain consulting services | /service/blockchain-consulting |
+| blockchain consulting services | /services/blockchain-consulting |
 | blockchain architecture design | /process/blockchain-architecture-design |
 | blockchain development process | /process |
 | blockchain project scope template | /templates/blockchain-scope-document-template |

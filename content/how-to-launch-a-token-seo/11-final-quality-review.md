@@ -63,7 +63,7 @@
 | Check | Result |
 |---|---|
 | Services introduced naturally (contextual links in §§1, 2, 7, 11 plus the final section) | ✅ Passed |
-| Company claims verifiable | ✅ Passed. Only capabilities listed on /service/smart-contract-development and related pages. No launch counts, clients, exchange relationships or audit credentials |
+| Company claims verifiable | ✅ Passed. Only capabilities listed on /services/smart-contract-development and related pages. No launch counts, clients, exchange relationships or audit credentials |
 | CTA appropriate | ✅ Passed. A single strategy-call CTA |
 | No exaggerated marketing | ✅ Passed |
 | Proof of experience | ⚠️ **Requires company confirmation.** No verifiable token-launch case studies |

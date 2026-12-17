@@ -38,7 +38,7 @@
 | blockchain advisory services | Commercial | Unavailable | Unavailable | SERP observation | Synonym; enterprise/advisory tone. |
 | enterprise blockchain consulting | Commercial | Unavailable | Unavailable | Current H1/title wording | Narrower; overlaps the FAQ page "Enterprise Blockchain Consulting: Scope & Deliverables". |
 
-**Recommendation: `blockchain consulting services`.** It is the clearest commercial-intent phrasing for a service page. It matches the existing title and URL (`/service/blockchain-consulting`), and no other ClickMasters page targets it. "Blockchain consulting" (the URL slug) is covered naturally by the same phrase. Use "enterprise blockchain consulting" as a secondary term so the page doesn't exclude founders and product teams. Confirm the choice with Search Console data once available.
+**Recommendation: `blockchain consulting services`.** It is the clearest commercial-intent phrasing for a service page. It matches the existing title and URL (`/services/blockchain-consulting`), and no other ClickMasters page targets it. "Blockchain consulting" (the URL slug) is covered naturally by the same phrase. Use "enterprise blockchain consulting" as a secondary term so the page doesn't exclude founders and product teams. Confirm the choice with Search Console data once available.
 
 ## 3. Secondary and supporting keywords
 
@@ -105,9 +105,9 @@
 | URL | Primary keyword (owns) | Must not target |
 |---|---|---|
 | **/service/blockchain-consulting** (target) | blockchain consulting services | blockchain consulting for banks; blockchain development services; blockchain vs database (as primary) |
-| /service/blockchain-consulting-banks | blockchain consulting for banks (+ bank digital asset strategy) | generic "blockchain consulting services" |
-| /service/blockchain-development-services | blockchain development services | blockchain consulting services |
-| /service/complete-blockchain-services-overview | blockchain consulting and development (combined overview) | "blockchain consulting services" as title lead. **Recommend** retitling to "Blockchain Services Overview" or consolidating. |
+| /services/blockchain-consulting-banks | blockchain consulting for banks (+ bank digital asset strategy) | generic "blockchain consulting services" |
+| /services/blockchain-development-services | blockchain development services | blockchain consulting services |
+| /services/complete-blockchain-services-overview | blockchain consulting and development (combined overview) | "blockchain consulting services" as title lead. **Recommend** retitling to "Blockchain Services Overview" or consolidating. |
 | /comparison/blockchain-vs-traditional-database | blockchain vs database | consulting terms. **Recommend** making this the single canonical among the three near-duplicates. |
 | /faqs/blockchain-development-consulting-enterprise | what does enterprise blockchain consulting include (FAQ) | Currently duplicates target page content (same sample assessment). **Recommend** reducing to a short FAQ answer that links to the target, or 301 to target. |
 | /services/enterprise-blockchain-solutions | enterprise blockchain solutions / development | consulting |

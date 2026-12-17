@@ -7,7 +7,7 @@
 | SEO title | Web3 & Digital Asset Development Services \| Clickmasters | 56 (meta.title without suffix: 41) |
 | Meta description | Web3 and digital asset development: tokens, stablecoin payments, NFTs, wallets, exchanges and tokenized assets, with costs, custody and US rules. | 145 |
 | H1 | Web3 and Digital Asset Development: Tokens, Wallets, NFTs and Tokenization | 74 |
-| URL | /service/web3-digital-assets | — |
+| URL | /services/web3-digital-assets | — |
 | Breadcrumb | Home › Services › Web3 & Digital Assets | — |
 | Kicker / nav label | Web3 & Digital Assets | — |
 | OG image | /images/web3-digital-assets/og-web3-digital-assets.webp (1200×630) | — |
@@ -34,25 +34,25 @@ H1 → 16 H2s (see file 07 §3), H3s under "Find the Right…" (8 products) and 
 | Destination | Count | Anchors |
 |---|---|---|
 | /howto/how-to-launch-a-token | 3 | How to launch a token |
-| /service/nft-development-company | 3 | NFT marketplace development |
-| /service/crypto-wallet-development | 3 | Crypto wallet development |
-| /service/dapp-development | 3 | DApp development; dApp development |
-| /service/web3-development-company | 3 | Web3 development |
-| /service/crypto-exchange-development | 3 | Crypto exchange development; custom exchanges |
-| /service/asset-tokenization-platform | 3 | Asset tokenization platform (development) |
-| /service/defi-development-company | 4 | DeFi development |
-| /service/blockchain-engineering (sibling pillar) | 2 | blockchain engineering; Blockchain engineering |
-| /service/web3-mobile-app-development, /service/smart-contract-development | 2 each | exact names |
+| /services/nft-development-company | 3 | NFT marketplace development |
+| /services/crypto-wallet-development | 3 | Crypto wallet development |
+| /services/dapp-development | 3 | DApp development; dApp development |
+| /services/web3-development-company | 3 | Web3 development |
+| /services/crypto-exchange-development | 3 | Crypto exchange development; custom exchanges |
+| /services/asset-tokenization-platform | 3 | Asset tokenization platform (development) |
+| /services/defi-development-company | 4 | DeFi development |
+| /services/blockchain-engineering (sibling pillar) | 2 | blockchain engineering; Blockchain engineering |
+| /services/web3-mobile-app-development, /services/smart-contract-development | 2 each | exact names |
 | /cost and 7 /cost/* guides | 1–3 each | "cost guides", "NFT cost", "Wallet cost"… |
 | /process; /process/smart-contract-audit-process; /process/crypto-wallet-key-management | 1–2 | exact names |
-| /service/crypto-payment-gateway-development (2), /howto/how-to-accept-crypto-payments, /service/defi-stablecoin-mechanisms, /news/us-stablecoin-legislation | 1–2 | — |
-| /service/real-estate-tokenization-platform, /service/private-credit-tokenization, /service/commodity-tokenization | 1 each | — |
+| /services/crypto-payment-gateway-development (2), /howto/how-to-accept-crypto-payments, /services/defi-stablecoin-mechanisms, /news/us-stablecoin-legislation | 1–2 | — |
+| /services/real-estate-tokenization-platform, /services/private-credit-tokenization, /services/commodity-tokenization | 1 each | — |
 | 5 × /comparison/* | 1 each | — |
-| /technologies, /service/blockchain-consulting, /service/blockchain-vs-traditional-database, /service/blockchain-development-startups, /listicles/top-smart-contract-auditors | 1 each | — |
+| /technologies, /services/blockchain-consulting, /services/blockchain-vs-traditional-database, /services/blockchain-development-startups, /listicles/top-smart-contract-auditors | 1 each | — |
 | /case-studies | 1 | Illustrative blockchain case studies |
 | /contact | CTAs | Book a Free Strategy Call; Request a digital asset architecture review |
 
-Not linked: /service/blockchain-advisory-security (not live); individual case studies.
+Not linked: /services/blockchain-advisory-security (not live); individual case studies.
 
 ## 5. External citations (20 links)
 
@@ -61,8 +61,8 @@ DefiLlama, RWA.xyz, Cointelegraph (×3), CertiK, The Block, FinCEN, Ethereum Fou
 ## 6. Inbound links to add after registration (shared files; not actioned)
 
 - Each child (web3, dApp, NFT, wallet, token how-to, exchange, tokenization, DeFi): one "Part of our Web3 & digital asset services" link in Related.
-- /service/blockchain-engineering: "Web3 & digital assets" pillar link (its file 05 already routes these topics here).
-- /service (index) and /service/complete-blockchain-services-overview: link the pillars.
+- /services/blockchain-engineering: "Web3 & digital assets" pillar link (its file 05 already routes these topics here).
+- /services (index) and /services/complete-blockchain-services-overview: link the pillars.
 - /cost hub: link the pillar as "compare digital asset product costs".
 
 ## 7. Schema (from the content-page template)

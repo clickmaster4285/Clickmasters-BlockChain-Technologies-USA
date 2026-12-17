@@ -22,4 +22,4 @@
 | [chain] development | /technologies/* (linked by chain name) |
 | best blockchain development tools | /listicles/best-blockchain-development-tools (linked) |
 | Hardhat vs Foundry; Ethereum vs Solana | /comparison/* (linked) |
-| blockchain development expertise | /service/blockchain-expertise (linked) |
+| blockchain development expertise | /services/blockchain-expertise (linked) |

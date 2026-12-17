@@ -45,7 +45,7 @@
 | Criterion | Assessment |
 |---|---|
 | Intent | Commercial / transactional: the buyer wants a team to build a platform |
-| Relevance | Exact match to the service and the URL slug (/service/asset-tokenization-platform) |
+| Relevance | Exact match to the service and the URL slug (/services/asset-tokenization-platform) |
 | Demand signal | Top autocomplete suggestion for its own seed, and it appears under "tokenization platform development" |
 | Competition (qualitative) | Agency service pages (Innowise, PixelPlex, Suffescom, Idea Usher, SoluLab) plus parasite/UGC pages and directories. Several of the ranking agency pages are thin or make risky claims (02), so a substantially more useful page is competitive |
 | Cannibalization | No other ClickMasters URL targets it. /cost/asset-tokenization-cost targets cost intent; real-estate, credit and commodity pages target their own verticals |
@@ -86,11 +86,11 @@ ERC-3643 · T-REX · ONCHAINID · identity registry · ERC-1400 · ERC-7943 · E
 
 ### 3.4 Asset-class terms (each H3 links to the page that owns the vertical)
 
-- real estate tokenization platform → /service/real-estate-tokenization-platform
+- real estate tokenization platform → /services/real-estate-tokenization-platform
 - private equity tokenization · tokenized fund platform · fund tokenization
-- private credit tokenization platform (autocomplete) → /service/private-credit-tokenization
+- private credit tokenization platform (autocomplete) → /services/private-credit-tokenization
 - debt / bond tokenization
-- commodity tokenization · gold tokenization platform (autocomplete) → /service/commodity-tokenization
+- commodity tokenization · gold tokenization platform (autocomplete) → /services/commodity-tokenization
 - infrastructure tokenization · renewable energy tokenization
 
 ### 3.5 Informational and question keywords (FAQs and the definition block)
@@ -170,13 +170,13 @@ Seen in autocomplete, competitor FAQs and SERP themes:
 |---|---|---|
 | asset tokenization platform development (+ company, RWA, services) | **/service/asset-tokenization-platform** | Owns |
 | asset tokenization cost / RWA tokenization platform development cost | /cost/asset-tokenization-cost | One FAQ + link; no price table |
-| real estate tokenization platform | /service/real-estate-tokenization-platform | H3 summary + link; avoid the exact phrase in this page's headings |
-| private credit tokenization (platform) | /service/private-credit-tokenization | H3 summary + link |
-| commodity / gold tokenization | /service/commodity-tokenization | H3 summary + link |
-| multi-tranche / tokenization smart contract architecture | /service/asset-tokenization-multi-tranche-architecture | Link from the tranche mention |
+| real estate tokenization platform | /services/real-estate-tokenization-platform | H3 summary + link; avoid the exact phrase in this page's headings |
+| private credit tokenization (platform) | /services/private-credit-tokenization | H3 summary + link |
+| commodity / gold tokenization | /services/commodity-tokenization | H3 summary + link |
+| multi-tranche / tokenization smart contract architecture | /services/asset-tokenization-multi-tranche-architecture | Link from the tranche mention |
 | how to tokenize real estate | /howto/how-to-tokenize-real-estate | Link from the lifecycle section if it loads |
 | tokenization legal structure | /process/asset-tokenization-legal-structure | Link from the legal-structure step if it loads |
 | hire security token developer | /hire/hire-security-token-developer | One link from Why ClickMasters if it loads |
-| smart contract development | /service/smart-contract-development | Link from the issuance section |
+| smart contract development | /services/smart-contract-development | Link from the issuance section |
 
-**Recommendation for the company (no change made):** /service/real-estate-tokenization-platform and /service/blockchain-development-real-estate both carry "real estate" plus "tokenization" in their titles. Review them for overlap separately.
+**Recommendation for the company (no change made):** /services/real-estate-tokenization-platform and /services/blockchain-development-real-estate both carry "real estate" plus "tokenization" in their titles. Review them for overlap separately.

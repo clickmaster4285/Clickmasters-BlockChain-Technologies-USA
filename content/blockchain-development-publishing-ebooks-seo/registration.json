@@ -2,7 +2,7 @@
   "key": "blockchain-development-publishing-ebooks",
   "source": "blockchain-development-publishing-ebooks-seo/11-page-content.md",
   "h1": "Blockchain Development for Book Publishing: eBook Licences, Author Royalties and Rights Records",
-  "path": "/service/blockchain-development-publishing-ebooks",
+  "path": "/services/blockchain-development-publishing-ebooks",
   "navLabel": "Blockchain for Book Publishing",
   "kicker": "Industry Solutions",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

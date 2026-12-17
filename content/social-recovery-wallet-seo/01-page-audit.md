@@ -1,6 +1,6 @@
 # 01 — Page Audit (legacy state)
 
-**URL:** https://clickmastersblockchaintechnologies.com/service/social-recovery-wallet
+**URL:** https://clickmastersblockchaintechnologies.com/services/social-recovery-wallet
 **Audited:** 10 December 2026, from `data/services.ts` and the legacy markdown sources. (The repo's own dev server was not running before registration; the rendered check in file 10 is of the new page.)
 
 ## Where the legacy page came from

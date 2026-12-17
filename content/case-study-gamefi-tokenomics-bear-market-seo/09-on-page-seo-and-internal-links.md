@@ -15,7 +15,7 @@
 
 ## Internal links (all 200 on localhost, 4 Dec 2026)
 
-/contact, /industries/blockchain-development-gaming, /case-studies/case-study-token-launch-dao-governance, /calculators/tools-token-economics-simulator, /howto/how-to-launch-a-token, /service/smart-contract-development, /example-engagements, /case-studies. In-page anchor: #results-at-6-months.
+/contact, /industries/blockchain-development-gaming, /case-studies/case-study-token-launch-dao-governance, /calculators/tools-token-economics-simulator, /howto/how-to-launch-a-token, /services/smart-contract-development, /example-engagements, /case-studies. In-page anchor: #results-at-6-months.
 
 External: Reason (Axie SLP), crypto.news (ChainPlay survey).
 

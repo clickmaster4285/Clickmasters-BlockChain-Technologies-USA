@@ -81,11 +81,11 @@ A common pitch is that crop insurance contracts can pay "with no claims adjudica
 
 ### Lot-level traceability from field to first receiver
 
-For foods on the FDA Food Traceability List, farms record key data elements at harvesting, cooling and initial packing, and growers keep a farm map. Each harvest lot gets a traceability lot code that the packer or first receiver links to its own lots. The ledger holds the event, the lot code and a hash of the full record; the farm keeps the detail. When a recall starts, any party can walk the lot links back to fields. Multi-tier links beyond the first receiver are covered on our [supply chain page](/industries/blockchain-development-supply-chain), and food brands can see our [food and beverage blockchain services](/service/blockchain-development-food-safety).
+For foods on the FDA Food Traceability List, farms record key data elements at harvesting, cooling and initial packing, and growers keep a farm map. Each harvest lot gets a traceability lot code that the packer or first receiver links to its own lots. The ledger holds the event, the lot code and a hash of the full record; the farm keeps the detail. When a recall starts, any party can walk the lot links back to fields. Multi-tier links beyond the first receiver are covered on our [supply chain page](/industries/blockchain-development-supply-chain), and food brands can see our [food and beverage blockchain services](/services/blockchain-development-food-safety).
 
 ### Organic, regenerative and other certification records
 
-An accredited certifier issues a credential to the operation that holds its scope, status and expiry, and suspends or revokes it on the same record. Each lot sold as certified points to a credential that was valid on the sale date, and volume checks flag sales above what the certified acreage could produce. Under the USDA Strengthening Organic Enforcement rule, organic imports need electronic NOP Import Certificates and more businesses in the chain must be certified, so the same links help importers and traders. Regenerative and soil-carbon evidence trails are covered on our [regenerative agriculture blockchain service](/service/blockchain-regenerative-agriculture).
+An accredited certifier issues a credential to the operation that holds its scope, status and expiry, and suspends or revokes it on the same record. Each lot sold as certified points to a credential that was valid on the sale date, and volume checks flag sales above what the certified acreage could produce. Under the USDA Strengthening Organic Enforcement rule, organic imports need electronic NOP Import Certificates and more businesses in the chain must be certified, so the same links help importers and traders. Regenerative and soil-carbon evidence trails are covered on our [regenerative agriculture blockchain service](/services/blockchain-regenerative-agriculture).
 
 ### EUDR origin and geolocation for export commodities
 
@@ -97,7 +97,7 @@ Since November 2024, official eartags for covered cattle and bison moving betwee
 
 ### Grain and commodity trade documents
 
-Contracts, nominations, quality certificates, weight tickets and shipping documents are recorded as signed events against one trade reference, so buyer, seller, inspector and bank can check the same version. Payment instructions can be released when the agreed documents are present. This is where the large merchants' Covantis platform started. For physical goods held in custody, our [commodity tokenization service](/service/commodity-tokenization) covers custody-backed tokens.
+Contracts, nominations, quality certificates, weight tickets and shipping documents are recorded as signed events against one trade reference, so buyer, seller, inspector and bank can check the same version. Payment instructions can be released when the agreed documents are present. This is where the large merchants' Covantis platform started. For physical goods held in custody, our [commodity tokenization service](/services/commodity-tokenization) covers custody-backed tokens.
 
 ### Warehouse receipts and inventory finance
 
@@ -113,7 +113,7 @@ Delivery and grading events can trigger a payment instruction to a grower as soo
 
 ### Sustainability and carbon claims
 
-Practice records, soil tests and verifier sign-offs can be hashed to the ledger so a buyer's scope 3 or premium-program claim can be traced to evidence. Credits themselves are issued by registries, not token contracts. See the [regenerative agriculture service](/service/blockchain-regenerative-agriculture) for registry rules and our [illustrative carbon credit tokenization case study](/case-studies/case-study-carbon-credit-tokenization); its figures are examples, not client results.
+Practice records, soil tests and verifier sign-offs can be hashed to the ledger so a buyer's scope 3 or premium-program claim can be traced to evidence. Credits themselves are issued by registries, not token contracts. See the [regenerative agriculture service](/services/blockchain-regenerative-agriculture) for registry rules and our [illustrative carbon credit tokenization case study](/case-studies/case-study-carbon-credit-tokenization); its figures are examples, not client results.
 
 ## How a Farm Lot Record Moves from Field to Buyer
 
@@ -157,7 +157,7 @@ A farm record that nobody else can read does not help a buyer or a regulator. We
 | Option | Suits | Watch for |
 |---|---|---|
 | No blockchain: a shared database or data exchange using GS1 standards | One buyer collecting records from its own growers; any program where all parties already trust one operator | Usually the cheapest and quickest. We cost it beside every ledger option |
-| Permissioned ledger (for example Hyperledger Fabric) | Traceability, certification and trade records shared by known companies that compete with each other | Needs a governance agreement between members and someone to run nodes; see our [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) |
+| Permissioned ledger (for example Hyperledger Fabric) | Traceability, certification and trade records shared by known companies that compete with each other | Needs a governance agreement between members and someone to run nodes; see our [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) |
 | Public chain anchoring (hashes on Ethereum or a layer 2 network) | Proof that records existed and were not changed, for consumer-facing provenance or premium claims | Only hashes go public; fees and network choice need a plan for the record's lifetime |
 | Public network with stablecoins and oracles | Index insurance calculations shared with outside capital; grower payments in stablecoins | Data feed reliability, key management, insurance and payment licensing |
 | Join an existing industry platform | Grain and oilseed trade documents (Covantis), electronic warehouse receipts (USDA-approved providers) | Integrate rather than build; check membership terms and data rights |
@@ -252,11 +252,11 @@ Running costs are separate: node hosting and monitoring, oracle and data fees, n
 ## Related Services for Agriculture Teams
 
 - [Blockchain development for supply chain](/industries/blockchain-development-supply-chain) for multi-tier traceability, DSCSA and UFLPA.
-- [Regenerative agriculture blockchain](/service/blockchain-regenerative-agriculture) for certification credentials and soil-carbon evidence trails.
-- [Food and beverage blockchain services](/service/blockchain-development-food-safety) for FSMA 204 records at food brands.
+- [Regenerative agriculture blockchain](/services/blockchain-regenerative-agriculture) for certification credentials and soil-carbon evidence trails.
+- [Food and beverage blockchain services](/services/blockchain-development-food-safety) for FSMA 204 records at food brands.
 - [Blockchain development for insurance](/industries/blockchain-development-insurance) for parametric policies and claims records.
-- [Commodity tokenization](/service/commodity-tokenization) for custody-backed commodity tokens.
-- [Smart contract development](/service/smart-contract-development) for payment release and payout logic.
+- [Commodity tokenization](/services/commodity-tokenization) for custody-backed commodity tokens.
+- [Smart contract development](/services/smart-contract-development) for payment release and payout logic.
 - [Illustrative coffee traceability case study](/case-studies/case-study-supply-chain-transparency-coffee): an example scenario, not a verified client result.
 - [All industries we serve](/industries).
 

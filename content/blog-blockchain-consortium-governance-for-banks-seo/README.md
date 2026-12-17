@@ -1,7 +1,7 @@
 # Blog SEO package — Blockchain Consortium Governance for Banks
 
 **URL:** /blogs/blockchain-consortium-governance-for-banks
-**Supports:** /service/blockchain-consulting-banks
+**Supports:** /services/blockchain-consulting-banks
 **Published:** 15 December 2026 · Category: Guides · Author: Clickmasters Blockchain Team
 
 | File | Contents |

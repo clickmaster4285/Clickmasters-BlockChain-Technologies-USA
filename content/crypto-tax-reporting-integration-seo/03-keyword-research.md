@@ -25,13 +25,13 @@ What is Form 1099-DA? · When does cost basis reporting start? · Do DeFi protoc
 
 | Keyword | Owner |
 |---|---|
-| crypto payment gateway development; payment processor (PDAP) 1099-DA details | `/service/crypto-payment-gateway-development` |
-| crypto exchange development | `/service/crypto-exchange-development` |
-| crypto exchange KYC / identity verification | `/service/crypto-exchange-kyc-aml` |
-| crypto exchange AML compliance / transaction monitoring | `/service/crypto-exchange-aml-compliance` |
-| crypto exchange regulatory strategy / licensing | `/service/crypto-exchange-regulatory-strategy` |
+| crypto payment gateway development; payment processor (PDAP) 1099-DA details | `/services/crypto-payment-gateway-development` |
+| crypto exchange development | `/services/crypto-exchange-development` |
+| crypto exchange KYC / identity verification | `/services/crypto-exchange-kyc-aml` |
+| crypto exchange AML compliance / transaction monitoring | `/services/crypto-exchange-aml-compliance` |
+| crypto exchange regulatory strategy / licensing | `/services/crypto-exchange-regulatory-strategy` |
 | DeFi regulation US (news) | `/news/defi-regulation-us-2025` |
-| DeFi development company | `/service/defi-development-company` |
+| DeFi development company | `/services/defi-development-company` |
 | crypto exchange development cost | `/cost/crypto-exchange-development-cost` (linked, no number repeated) |
 | best crypto tax software (consumer reviews) | Not targeted anywhere; tools named only as import-format examples |
 | how to file crypto taxes / personal crypto tax advice | Not offered; out of scope |

@@ -6,4 +6,4 @@
 | /case-studies/case-study-smart-contract-escrow-real-estate | Real estate, different product | Cross-linked |
 | /howto/how-to-tokenize-real-estate | Process | Linked; no step-by-step here |
 | /process/asset-tokenization-legal-structure | Legal structure | Linked from Related Pages |
-| /service/asset-tokenization-platform | Services | Linked in Related Pages and CTA |
+| /services/asset-tokenization-platform | Services | Linked in Related Pages and CTA |

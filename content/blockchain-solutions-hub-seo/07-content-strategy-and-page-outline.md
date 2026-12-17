@@ -57,9 +57,9 @@ Intro (2 short paragraphs, no heading):
 - Marked for client confirmation.
 
 **H2 Not sure which solution fits?**
-- CTA block: "Talk to our team" (/contact), secondary "Start with a consulting discussion" (/service/blockchain-consulting).
+- CTA block: "Talk to our team" (/contact), secondary "Start with a consulting discussion" (/services/blockchain-consulting).
 
-**Footer link:** browse every service (/service) and the technologies we work with (/technologies).
+**Footer link:** browse every service (/services) and the technologies we work with (/technologies).
 
 ## 5. Category order rationale
 
@@ -87,7 +87,7 @@ Intro (2 short paragraphs, no heading):
 
 - **Jump links** under the intro: "By business need · By industry · By project stage · Is blockchain right?"
 - **No JavaScript-only filters.** All cards and links must be server-rendered `<a href>` elements, avoiding the competitor "hub rot" problems (file 02). If filters are added later, they must progressively enhance a fully rendered list.
-- Keep the category sub-labels identical to the `/service` category names so the site's vocabulary stays consistent.
+- Keep the category sub-labels identical to the `/services` category names so the site's vocabulary stays consistent.
 
 ## 8. Internal links (detail in file 10)
 

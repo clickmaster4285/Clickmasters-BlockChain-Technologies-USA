@@ -1,6 +1,6 @@
 # Blockchain Development Company, Fort Collins (city service page): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-company-fort-collins (URL unchanged; `/faqs/blockchain-development-company-fort-collins` still 301s here)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-company-fort-collins (URL unchanged; `/faqs/blockchain-development-company-fort-collins` still 301s here)
 **Prepared:** 10 December 2026
 **Status:** cannibalization decision (no `/locations` or `/industries` twin; keep as the Fort Collins city page, no redirect), then the full package. First city page in the queue: the reusable rules are in `10-quality-review.md` §8 "City page pattern". Registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (14 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (789/0/0), `check-titles` and `tsc` pass. **Render-checked** on this repo's running dev server (port 3001, left running). Not committed or deployed.
 

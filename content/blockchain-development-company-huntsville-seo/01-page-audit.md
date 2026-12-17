@@ -1,13 +1,13 @@
 # 01 — Page Audit (legacy)
 
-**URL:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-company-huntsville
+**URL:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-company-huntsville
 **Audited:** 10 December 2026, before the content page was registered.
 
 ## Where the legacy page came from
 
 | Source | Location | Notes |
 |---|---|---|
-| `data/services.ts` | One entry, `slug: "blockchain-development-company-huntsville"` (~line 3942) | Rendered by the `/service/[slug]` template. No duplicate entry. Now shadowed by the content page; not edited |
+| `data/services.ts` | One entry, `slug: "blockchain-development-company-huntsville"` (~line 3942) | Rendered by the `/services/[slug]` template. No duplicate entry. Now shadowed by the content page; not edited |
 | `data/md-services.js` | Two copies (~lines 2942 and 3698) | Mirror of the markdown source; not routed |
 | `md/services/04_final_enterprise_deep_dives.md`, `md/services/06_final_58.md`, `md/faq_hubs/04_final_faq_news_resources.md` | Same H1 and intro, including "ITAR-compliant supply chain traceability" | Source text only |
 | `md/locations/05_us_cities_201_to_250.md` (~line 281) | A second, older draft "NASA and Defense Blockchain" naming ULA, Boeing, Aerojet Rocketdyne, Lockheed Martin and "DARPA's Huntsville connections" | Source text only; never routed |

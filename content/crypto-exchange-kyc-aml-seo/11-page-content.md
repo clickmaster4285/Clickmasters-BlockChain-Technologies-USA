@@ -1,13 +1,13 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
-Page type: service depth page under /service/crypto-exchange-development (no nav item; not a pillar child). Sibling of /service/crypto-exchange-aml-compliance: this page owns onboarding (identity verification, CIP-style checks, KYB and beneficial owners, risk tiers, deepfake and document-fraud controls, biometric data handling, evidence retention); the AML page owns everything after the customer is verified (transaction monitoring, address and counterparty screening, Travel Rule, SAR case management).
+Page type: service depth page under /services/crypto-exchange-development (no nav item; not a pillar child). Sibling of /services/crypto-exchange-aml-compliance: this page owns onboarding (identity verification, CIP-style checks, KYB and beneficial owners, risk tiers, deepfake and document-fraud controls, biometric data handling, evidence retention); the AML page owns everything after the customer is verified (transaction monitoring, address and counterparty screening, Travel Rule, SAR case management).
 SEO title: Crypto Exchange KYC and Identity Verification | Clickmasters
 Meta description: Crypto exchange KYC built into onboarding: ID and liveness checks, deepfake defenses, KYB beneficial owners and risk tiers your compliance team sets.
-URL: /service/crypto-exchange-kyc-aml
+URL: /services/crypto-exchange-kyc-aml
 Breadcrumb: Home › Services › Crypto Exchange KYC
 Primary keyword: crypto exchange KYC (secondary: crypto exchange KYC integration, identity verification for crypto exchanges, KYC tiers / verification levels, KYB for crypto exchanges, crypto KYC deepfake detection, KYC selfie BIPA)
-Not targeted (owned elsewhere): "crypto exchange AML compliance" / transaction monitoring / KYT / Travel Rule / sanctions and address screening / SAR (/service/crypto-exchange-aml-compliance), "crypto exchange license" / MSB registration / BitLicense roadmap (/service/crypto-exchange-regulatory-strategy), "crypto exchange development" (/service/crypto-exchange-development), "crypto exchange development cost" (/cost/crypto-exchange-development-cost), "biometric wallet authentication" / passkeys (/service/biometric-wallet-authentication), "how to start a crypto exchange" (/howto/how-to-start-crypto-exchange).
+Not targeted (owned elsewhere): "crypto exchange AML compliance" / transaction monitoring / KYT / Travel Rule / sanctions and address screening / SAR (/services/crypto-exchange-aml-compliance), "crypto exchange license" / MSB registration / BitLicense roadmap (/services/crypto-exchange-regulatory-strategy), "crypto exchange development" (/services/crypto-exchange-development), "crypto exchange development cost" (/cost/crypto-exchange-development-cost), "biometric wallet authentication" / passkeys (/services/biometric-wallet-authentication), "how to start a crypto exchange" (/howto/how-to-start-crypto-exchange).
 Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch (for any smart contract code), four ways to work. Identity providers named as examples only, not as past integrations. Price: one labelled starting point copied from /cost/crypto-exchange-development-cost. Not used: client names, partnerships with identity vendors, NDA, fixed price, SLAs, 24/7, uptime. ClickMasters is an engineering firm, not a law firm or compliance provider; stated in the answer, the "Who Does What" section and an FAQ. Not legal advice. External facts are dated and sourced (file 06).
 -->
 
@@ -23,7 +23,7 @@ Company claims: approved "since 2022", "1,000+ projects", US focus, one project 
 
 > - **Who this is for:** founders, CTOs and compliance officers at US-facing centralized exchanges, brokers and on/off-ramps that need identity verification built, replaced or connected to their exchange.
 > - **The short version:** the rules say an exchange must verify who its customers are and keep the records. The engineering decides whether a forged ID or a deepfake selfie gets through, whether a provider outage stops sign-ups or quietly approves them, and whether your team can show an examiner why each customer was accepted.
-> - **After onboarding:** transaction monitoring, address screening, the Travel Rule and SAR case management are covered on our [crypto exchange AML compliance](/service/crypto-exchange-aml-compliance) page. This page ends when the verified customer is handed to monitoring.
+> - **After onboarding:** transaction monitoring, address screening, the Travel Rule and SAR case management are covered on our [crypto exchange AML compliance](/services/crypto-exchange-aml-compliance) page. This page ends when the verified customer is handed to monitoring.
 
 ---
 
@@ -38,9 +38,9 @@ FinCEN treats a business that accepts and transmits convertible virtual currency
 | Keep records | [31 CFR 1010.430(d)](https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1010/subpart-D/section-1010.430): records required by the BSA rules are kept five years and must be accessible within a reasonable time | An evidence store with retention per record type, legal holds and fast retrieval |
 | Identify beneficial owners of business customers | [31 CFR 1010.230](https://www.ecfr.gov/current/title-31/section-1010.230) applies to "covered financial institutions", which [31 CFR 1010.605(e)(1)](https://www.ecfr.gov/current/title-31/section-1010.605) defines as banks, broker-dealers, futures commission merchants and introducing brokers, and mutual funds. MSBs are not on that list | Many exchanges collect beneficial ownership anyway as part of risk-based KYB, and an exchange with a bank or broker-dealer affiliate may be in scope. Confirm your position with counsel |
 | New York licensees (BitLicense) | [23 NYCRR 200.15(h)](https://www.law.cornell.edu/regulations/new-york/23-NYCRR-200.15): verify identity "to the extent reasonable and practicable", keep the records used, check customers against OFAC's SDN list, enhanced due diligence for higher-risk accounts, and verify the identity of any accountholder initiating a transaction over $3,000. [200.12](https://www.law.cornell.edu/regulations/new-york/23-NYCRR-200.12) keeps books and records, including identification and verification documents, for seven years | State-specific rules and retention switched on per customer jurisdiction |
-| Global context | FATF's [updated guidance for virtual assets and VASPs](https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Guidance-rba-virtual-assets-2021.html) (October 2021) applies customer due diligence to virtual asset service providers | Data model that can carry other jurisdictions' requirements. Travel Rule data exchange is covered on the [AML page](/service/crypto-exchange-aml-compliance) |
+| Global context | FATF's [updated guidance for virtual assets and VASPs](https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Guidance-rba-virtual-assets-2021.html) (October 2021) applies customer due diligence to virtual asset service providers | Data model that can carry other jurisdictions' requirements. Travel Rule data exchange is covered on the [AML page](/services/crypto-exchange-aml-compliance) |
 
-Which of these apply to you, and in which states, is a question for your counsel. Our [crypto exchange regulatory strategy](/service/crypto-exchange-regulatory-strategy) page covers registration and licensing sequence. Rules on this page are current to 8 December 2026.
+Which of these apply to you, and in which states, is a question for your counsel. Our [crypto exchange regulatory strategy](/services/crypto-exchange-regulatory-strategy) page covers registration and licensing sequence. Rules on this page are current to 8 December 2026.
 
 ## Onboarding Rule Changes in 2025 and 2026
 
@@ -65,7 +65,7 @@ A typical exchange onboarding flow has eight stages. Your compliance officer dec
 3. **Document check.** Capture of a government ID, with authenticity checks on the document's layout, security features and machine-readable zone, and a chip read where the document and device support it.
 4. **Selfie and liveness.** A face match between the selfie and the document photo, plus liveness checks designed to detect printed photos, masks, screen replays and injected video. ISO/IEC 30107-3 is the common test standard for presentation attack detection; ask providers for their independent test results.
 5. **Data checks.** Non-documentary verification against databases and registries, where your program uses them.
-6. **Name screening.** The customer's name is screened against OFAC's sanctions lists and, if your program includes it, politically exposed person (PEP) lists. A fuzzy match is a question for an analyst, not a verdict. Ongoing rescreening, address screening and list updates are covered on the [AML page](/service/crypto-exchange-aml-compliance#screening-deposits-and-withdrawals).
+6. **Name screening.** The customer's name is screened against OFAC's sanctions lists and, if your program includes it, politically exposed person (PEP) lists. A fuzzy match is a question for an analyst, not a verdict. Ongoing rescreening, address screening and list updates are covered on the [AML page](/services/crypto-exchange-aml-compliance#screening-deposits-and-withdrawals).
 7. **Risk rating and decision.** Automatic approval only inside rules your compliance officer has approved; everything else goes to a review queue. Declines carry reason codes, and retries are limited so a rejected applicant cannot keep trying new documents.
 8. **Hand-off to monitoring.** The approved profile, risk rating and expected activity pass to transaction monitoring, where they set the baseline that monitoring compares against.
 
@@ -105,16 +105,16 @@ FinCEN's [alert FIN-2024-Alert004](https://www.fincen.gov/news/news-releases/fin
 | Photo shows signs of alteration, or does not fit the customer's stated age | Document and face forensics, age estimation compared with date of birth, manual review on mismatch |
 | Multiple identity documents inconsistent with each other | Cross-document consistency checks before approval |
 | Third-party webcam plugin during a live check, or repeated "technical glitches" and requests to switch channels | Virtual camera and injected-video detection; the check stays in the same channel and fails closed |
-| Customer declines multifactor authentication | MFA required before withdrawals, with phishing-resistant options such as [passkeys](/service/biometric-wallet-authentication) |
+| Customer declines multifactor authentication | MFA required before withdrawals, with phishing-resistant options such as [passkeys](/services/biometric-wallet-authentication) |
 | Reverse image search matches a gallery of AI-generated faces | Image similarity and deepfake detection from your provider, logged with the case |
 | Geographic or device data inconsistent with the documents | Device, IP and location signals compared with the declared address |
-| New account with rapid transactions soon after opening | Handed to [transaction monitoring](/service/crypto-exchange-aml-compliance#transaction-monitoring-rules-for-crypto-exchanges) with the onboarding risk signals attached |
+| New account with rapid transactions soon after opening | Handed to [transaction monitoring](/services/crypto-exchange-aml-compliance#transaction-monitoring-rules-for-crypto-exchanges) with the onboarding risk signals attached |
 
 FinCEN notes that institutions often find deepfake documents by re-reviewing account opening documents later, so the system keeps the original images and check results in a form that can be re-examined. Synthetic identities (real and invented details combined) and account farms (many accounts on one device or address) are caught the same way: by linking signals across applications, not by judging each one alone. If your compliance officer decides to file a SAR, FinCEN asks for the key term "FIN-2024-DEEPFAKEFRAUD"; the case tool can tag the record, but the decision stays with your team.
 
 ## Selfies, Face Data and State Biometric Laws
 
-A KYC selfie is different from Face ID on a phone. Device biometrics stay on the device (see [biometric wallet authentication](/service/biometric-wallet-authentication)); a KYC selfie and the face template made from it are collected and stored by the exchange or its provider. Several state laws apply to that kind of data:
+A KYC selfie is different from Face ID on a phone. Device biometrics stay on the device (see [biometric wallet authentication](/services/biometric-wallet-authentication)); a KYC selfie and the face template made from it are collected and stored by the exchange or its provider. Several state laws apply to that kind of data:
 
 | Law | What it requires (summary) |
 |---|---|
@@ -164,7 +164,7 @@ Software supports your compliance program; it does not replace it. The exchange 
 These come up when we review existing exchange onboarding:
 
 - **Filing a SAR automatically on a sanctions match.** A confirmed match to a blocked person generally means blocking or rejecting and reporting to OFAC, with reports of blocked property due within 10 business days ([31 CFR 501.603](https://www.ecfr.gov/current/title-31/section-501.603)). Whether a SAR is also filed is your compliance officer's decision. Code raises the case; people decide.
-- **Using $10,000 as a SAR trigger.** $10,000 is the currency transaction report threshold for cash. The MSB SAR threshold is $2,000 ([31 CFR 1022.320](https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1022/subpart-C/section-1022.320)); SAR detection belongs to [transaction monitoring](/service/crypto-exchange-aml-compliance#sar-case-management-from-alert-to-filing).
+- **Using $10,000 as a SAR trigger.** $10,000 is the currency transaction report threshold for cash. The MSB SAR threshold is $2,000 ([31 CFR 1022.320](https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1022/subpart-C/section-1022.320)); SAR detection belongs to [transaction monitoring](/services/crypto-exchange-aml-compliance#sar-case-management-from-alert-to-filing).
 - **Tier limits copied from someone else.** Dollar limits presented as an industry standard do not exist; yours come from your risk assessment.
 - **Unsigned webhooks.** A callback that is not verified lets anyone who finds the endpoint mark an account as verified.
 - **Name screening sent to an address-screening service.** Screening a person's name and screening a blockchain address are different checks with different data and providers.
@@ -186,7 +186,7 @@ How an engagement runs:
 3. **Build and integration:** orchestrator, provider adapters, review console, evidence store and the hand-off to monitoring.
 4. **Validation:** test applicants covering approvals, declines, fuzzy name matches, forged documents, replayed selfies, provider outages and webhook replays.
 5. **Parallel run and launch:** new decisions compared with the old flow before cut-over. Any smart contract code in the exchange is independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** rule, provider and retention changes go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** rule, provider and retention changes go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the infrastructure and provider accounts, the customer data and the keys throughout.
 
@@ -196,11 +196,11 @@ Our [crypto exchange development cost guide](/cost/crypto-exchange-development-c
 
 ## Related
 
-- [Crypto exchange development](/service/crypto-exchange-development) for the full exchange architecture.
-- [Crypto exchange AML compliance](/service/crypto-exchange-aml-compliance) for monitoring, screening, the Travel Rule and SAR case management.
-- [Crypto exchange regulatory strategy](/service/crypto-exchange-regulatory-strategy) for registration and licensing planning.
+- [Crypto exchange development](/services/crypto-exchange-development) for the full exchange architecture.
+- [Crypto exchange AML compliance](/services/crypto-exchange-aml-compliance) for monitoring, screening, the Travel Rule and SAR case management.
+- [Crypto exchange regulatory strategy](/services/crypto-exchange-regulatory-strategy) for registration and licensing planning.
 - [Red flags in customer behavior](/blogs/crypto-aml-red-flags): how FATF and FinCEN indicators become monitoring rules after onboarding.
-- [Biometric wallet authentication](/service/biometric-wallet-authentication) for passkeys and device biometrics at login.
+- [Biometric wallet authentication](/services/biometric-wallet-authentication) for passkeys and device biometrics at login.
 - [Blockchain customer identity management](/comparison/blockchain-customer-identity-management) for reusable, user-held identity credentials.
 - [How to start a crypto exchange](/howto/how-to-start-crypto-exchange) for the launch sequence.
 - [Blockchain regulatory glossary](/glossary/regulatory-glossary) for terms such as MSB, CDD and VASP.

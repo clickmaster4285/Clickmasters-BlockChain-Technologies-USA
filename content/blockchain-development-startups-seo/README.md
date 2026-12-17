@@ -1,6 +1,6 @@
 # Blockchain Development for Startups: SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-startups (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-startups (URL unchanged)
 **Prepared:** 4 December 2026
 **Status:** research complete. Applied as a content page (`scripts/content-pages/pages.mjs` → `data/content-pages/blockchain-development-startups.json`), which replaces the legacy service template at this URL, plus title and description overrides and original diagrams. Verified on the local server. Not built for production, committed, staged or deployed.
 
@@ -54,5 +54,5 @@
 ## Recommended next steps
 
 1. Company confirms or removes the `[CONFIRM]` items (file 10 §5).
-2. Align startup prices on `/cost/blockchain-development-cost` and `/hire/hire-blockchain-developer-startup` (file 05 §3); add inbound links (file 09 §6); add `/service/dapp-development` to the sitemap.
+2. Align startup prices on `/cost/blockchain-development-cost` and `/hire/hire-blockchain-developer-startup` (file 05 §3); add inbound links (file 09 §6); add `/services/dapp-development` to the sitemap.
 3. Build and deploy through the normal process; re-verify on the schedule in file 10 §8.

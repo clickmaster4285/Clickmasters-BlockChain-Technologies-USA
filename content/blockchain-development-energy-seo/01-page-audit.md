@@ -63,7 +63,7 @@ Problems: the use cases are sibling H2s of their own parent; the parent H2 is em
 
 **Images:** hero `/assets/energy-industry.svg` with alt = the 99-char title; three related-industry card SVGs. No content diagrams.
 
-**Links in body:** none. Template links include `/service/blockchain-development-energy`, `/service/commodity-tokenization`, `/case-studies/case-study-carbon-credit-tokenization`, `/locations/blockchain-development-denver`, `/industries/blockchain-development-agriculture`, and unrelated crypto exchange guides.
+**Links in body:** none. Template links include `/services/blockchain-development-energy`, `/services/commodity-tokenization`, `/case-studies/case-study-carbon-credit-tokenization`, `/locations/blockchain-development-denver`, `/industries/blockchain-development-agriculture`, and unrelated crypto exchange guides.
 
 ## 4. Claim inventory
 
@@ -115,7 +115,7 @@ Problems: the use cases are sibling H2s of their own parent; the parent H2 is em
 
 ## 8. Cannibalization summary (detail in file 05)
 
-`/service/blockchain-development-energy` (title "Energy Blockchain: RECs & Carbon Credits") and `/service/blockchain-energy-solutions` (title "Blockchain Development for Energy Companies") both target the same topics with commercial intent. The latter's H1 is almost the industry page's keyword. `/service/commodity-tokenization` covers carbon and REC tokens. The illustrative case study is linked from the industry page template. Location pages for Houston and Denver mention energy.
+`/services/blockchain-development-energy` (title "Energy Blockchain: RECs & Carbon Credits") and `/services/blockchain-energy-solutions` (title "Blockchain Development for Energy Companies") both target the same topics with commercial intent. The latter's H1 is almost the industry page's keyword. `/services/commodity-tokenization` covers carbon and REC tokens. The illustrative case study is linked from the industry page template. Location pages for Houston and Denver mention energy.
 
 ## 9. Where every live topic sits in the new page
 

@@ -1,13 +1,13 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
-Page type: service page (no nav item). Art-sector page for artists, galleries, art platforms, auction houses and museums; sits below /service/nft-development-company (generic NFT builds and marketplaces) and links to it for contract and marketplace engineering.
+Page type: service page (no nav item). Art-sector page for artists, galleries, art platforms, auction houses and museums; sits below /services/nft-development-company (generic NFT builds and marketplaces) and links to it for contract and marketplace engineering.
 SEO title: NFT Art Platform Development for Galleries | Clickmasters
 Meta description: NFT art platform development for artists, galleries and museums: curated drops, generative art, certificates for physical works and artist royalties.
-URL: /service/nft-art-platform-development
+URL: /services/nft-art-platform-development
 Breadcrumb: Home › Services › NFT Art Platform Development
 Primary keyword: NFT art platform development (secondary: NFT art platform, NFT art marketplace for artists and galleries, curated NFT art platform, generative art platform, on-chain art, digital certificate of authenticity for artwork, NFT artist royalties, NFT art provenance)
-Not targeted (owned elsewhere): "NFT development company" / "NFT marketplace development" / white-label NFT marketplace (/service/nft-development-company), NFT marketplace smart contract code (/service/nft-marketplace-smart-contract), "NFT royalties" / EIP-2981 mechanics (/process/nft-royalty-mechanics), "NFT development cost" (/cost/nft-development-cost), "IPFS vs Arweave" (/comparison/ipfs-vs-arweave-vs-on-chain-nft), "best blockchain for NFTs" (/listicles/best-blockchain-for-nfts), "how to launch an NFT collection" (/howto/how-to-launch-nft-collection), "hire NFT developer" (/hire/hire-nft-developer), NFT development FAQ (/faqs/nft-development-faq), media and music rights (/industries/blockchain-development-media), NFT rarity tools (/calculators/nft-rarity-calculator).
+Not targeted (owned elsewhere): "NFT development company" / "NFT marketplace development" / white-label NFT marketplace (/services/nft-development-company), NFT marketplace smart contract code (/services/nft-marketplace-smart-contract), "NFT royalties" / EIP-2981 mechanics (/process/nft-royalty-mechanics), "NFT development cost" (/cost/nft-development-cost), "IPFS vs Arweave" (/comparison/ipfs-vs-arweave-vs-on-chain-nft), "best blockchain for NFTs" (/listicles/best-blockchain-for-nfts), "how to launch an NFT collection" (/howto/how-to-launch-nft-collection), "hire NFT developer" (/hire/hire-nft-developer), NFT development FAQ (/faqs/nft-development-faq), media and music rights (/industries/blockchain-development-media), NFT rarity tools (/calculators/nft-rarity-calculator).
 Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work. No art clients, galleries, artists or platforms claimed; every named platform, sale or institution is a public example with no relationship stated or implied. Price: labelled starting points copied from /cost/nft-development-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, "compliant". Not legal or tax advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
@@ -23,7 +23,7 @@ Company claims: approved "since 2022", "1,000+ projects", one project lead, clie
 
 > - **Who this is for:** founders of art platforms, gallery and auction house digital teams, museum collections and digital staff, and artists or studios running their own drops.
 > - **The short version:** in the US a token does not carry copyright, there is no general artist resale royalty, and marketplaces can ignore royalty signals. A platform has to be designed around those facts: enforce what you can at sale, put rights in written terms, and store the art where it outlives the platform.
-> - **What this page is not:** general NFT contract and marketplace work is on our [NFT development company](/service/nft-development-company) page; music and film rights are on our [media and entertainment](/industries/blockchain-development-media) page.
+> - **What this page is not:** general NFT contract and marketplace work is on our [NFT development company](/services/nft-development-company) page; music and film rights are on our [media and entertainment](/industries/blockchain-development-media) page.
 
 ---
 
@@ -160,7 +160,7 @@ contract ArtworkRegistry is ERC721URIStorage, ERC2981, AccessControl {
 }
 ```
 
-The royalty goes to the artist's address, not to whoever holds the token, and the 10% cap is a platform policy you can change before deployment. In production the curator role sits behind a multisig, and artists who want their own contract get one deployed for them instead of sharing the platform's. The sketch compiles with Solidity 0.8.28 and OpenZeppelin Contracts 5.4.0; it is illustrative, not tested or audited. For listings and auctions, see our [NFT marketplace smart contract](/service/nft-marketplace-smart-contract) page.
+The royalty goes to the artist's address, not to whoever holds the token, and the 10% cap is a platform policy you can change before deployment. In production the curator role sits behind a multisig, and artists who want their own contract get one deployed for them instead of sharing the platform's. The sketch compiles with Solidity 0.8.28 and OpenZeppelin Contracts 5.4.0; it is illustrative, not tested or audited. For listings and auctions, see our [NFT marketplace smart contract](/services/nft-marketplace-smart-contract) page.
 
 ## Keeping the Art When the Platform Closes
 
@@ -247,7 +247,7 @@ How an engagement runs:
 3. **Build and integration:** contracts, the minting and sale flow, storage, collector accounts, payments, identity checks and your CRM.
 4. **Testing:** a drop under load, failed payments, sanctioned wallets, metadata errors before a freeze, and the full export-and-exit path.
 5. **Launch:** contracts are independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** new drops, artists and rule changes go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** new drops, artists and rule changes go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the contracts and admin keys, and the collector data throughout.
 
@@ -257,8 +257,8 @@ Our [NFT development cost guide](/cost/nft-development-cost) lists a single audi
 
 ## Related
 
-- [NFT development company](/service/nft-development-company) for NFT contracts and marketplaces in any sector.
-- [NFT marketplace smart contract](/service/nft-marketplace-smart-contract) for listing, auction and settlement code.
+- [NFT development company](/services/nft-development-company) for NFT contracts and marketplaces in any sector.
+- [NFT marketplace smart contract](/services/nft-marketplace-smart-contract) for listing, auction and settlement code.
 - [NFT royalty mechanics](/process/nft-royalty-mechanics) for how ERC-2981 royalties are paid or ignored.
 - [IPFS vs Arweave vs on-chain storage](/comparison/ipfs-vs-arweave-vs-on-chain-nft) for storage choices.
 - [How to launch an NFT collection](/howto/how-to-launch-nft-collection) for the steps of a single drop.

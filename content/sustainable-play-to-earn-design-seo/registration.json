@@ -2,7 +2,7 @@
   "key": "sustainable-play-to-earn-design",
   "source": "sustainable-play-to-earn-design-seo/11-page-content.md",
   "h1": "Sustainable Play-to-Earn Game Design: Reward Budgets, Sinks and Tokenomics That Last",
-  "path": "/service/sustainable-play-to-earn-design",
+  "path": "/services/sustainable-play-to-earn-design",
   "navLabel": "Sustainable Play-to-Earn Design",
   "kicker": "GameFi",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {
@@ -44,6 +44,6 @@
   ],
   "seoTitleWithSuffix": "Sustainable Play-to-Earn Game Design | Clickmasters",
   "redirectsIn": {
-    "/service/blockchain-gaming-economy-design": "/service/sustainable-play-to-earn-design"
+    "/services/blockchain-gaming-economy-design": "/services/sustainable-play-to-earn-design"
   }
 }

@@ -1,6 +1,6 @@
 # Content Strategy: Blockchain Development Services Page
 
-**Target URL:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-services
+**Target URL:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-services
 **Primary keyword:** blockchain development services
 **Page type:** Commercial service landing page that also works as the hub for ClickMasters' blockchain services
 

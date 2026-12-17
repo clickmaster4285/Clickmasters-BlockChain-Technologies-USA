@@ -1,6 +1,6 @@
 # 05 — Cannibalization Audit
 
-**Checked:** 8 December 2026 by repo grep (`app`, `components`, `lib`, `data`, `config`, `content/gsc-keywords`, and every `source:` markdown file registered in `scripts/content-pages/pages.mjs`) for `/service/blockchain-development-government` followed by `"`, `'`, `)`, `#`, `?` or line end; plus the old URL format `/blockchain-development-government/`. No live crawl.
+**Checked:** 8 December 2026 by repo grep (`app`, `components`, `lib`, `data`, `config`, `content/gsc-keywords`, and every `source:` markdown file registered in `scripts/content-pages/pages.mjs`) for `/services/blockchain-development-government` followed by `"`, `'`, `)`, `#`, `?` or line end; plus the old URL format `/blockchain-development-government/`. No live crawl.
 
 ## 1. Decision: not distinct. 301 to the government industry page
 
@@ -9,16 +9,16 @@
 3. **The legacy page carries claims the industry page deliberately rejects**: "FedRAMP-ready", "78% ... documented", "60 days → 4 hours", implied DHS SVIP/county pilot involvement.
 4. **The industry page already treats it as a duplicate**: Related Services links it as "a short summary of the same services" (§4 row 1).
 
-**Decision:** 301 `/service/blockchain-development-government` → `/industries/blockchain-development-government`.
+**Decision:** 301 `/services/blockchain-development-government` → `/industries/blockchain-development-government`.
 
-**Note (out of scope):** `/service/blockchain-government-solutions` ("Government procurement blockchain", defined twice in `data/services.ts`, ~3133 and ~4448) is linked from the industry page (~252) for procurement audit trails. It is a narrower procurement page and not decided here.
+**Note (out of scope):** `/services/blockchain-government-solutions` ("Government procurement blockchain", defined twice in `data/services.ts`, ~3133 and ~4448) is linked from the industry page (~252) for procurement audit trails. It is a narrower procurement page and not decided here.
 
 ## 2. Keyword overlap
 
 | Keyword | Legacy page | Industry page | Owner after redirect |
 |---|---|---|---|
 | blockchain for government / government blockchain development | Title, H1 | H1, title | Industry page |
-| government procurement blockchain | H3 | H3 + process + FAQ | Industry page (narrow: `/service/blockchain-government-solutions`) |
+| government procurement blockchain | H3 | H3 + process + FAQ | Industry page (narrow: `/services/blockchain-government-solutions`) |
 | land registry blockchain | H3 | H3 + FAQ | Industry page (deeds and closings: `/industries/blockchain-development-real-estate`) |
 | benefits distribution blockchain | H3 | H3 + FAQ | Industry page |
 | government verifiable credentials / mobile ID | H3 | H3s + FAQ | Industry page |
@@ -34,14 +34,14 @@ Source: Nevada Legislature, SB 398 (79th Session, 2017), https://www.leg.state.n
 
 Nothing else to merge. The legacy figures, "FedRAMP-ready", pilot name-drops and the E-SIGN statement must not be merged.
 
-## 4. Inbound links to `/service/blockchain-development-government`
+## 4. Inbound links to `/services/blockchain-development-government`
 
 | # | Where | Line | Action |
 |---|---|---|---|
-| 1 | `content/blockchain-development-government-seo/11-page-content.md` (source of `/industries/blockchain-development-government`) | ~258: "- [Government blockchain services overview](/service/blockchain-development-government) for a short summary of the same services." | Self-link after the redirect: **remove the item**; rebuild |
+| 1 | `content/blockchain-development-government-seo/11-page-content.md` (source of `/industries/blockchain-development-government`) | ~258: "- [Government blockchain services overview](/services/blockchain-development-government) for a short summary of the same services." | Self-link after the redirect: **remove the item**; rebuild |
 | 2 | `data/industries.js` (legacy government entry) | ~8060: same bullet | **Remove the item** |
 | 3 | `data/content-pages/blockchain-development-government.json` | generated | Rebuild from row 1 |
-| 4 | `/service` listing pages and related-card blocks | generated from `data/services.ts` | Disappear when the entry is retired |
+| 4 | `/services` listing pages and related-card blocks | generated from `data/services.ts` | Disappear when the entry is retired |
 
 No title override in `config/title-overrides-2026.ts`; no old-format links in `data/services.ts` or `data/industries.js`; no nav, footer, `content/gsc-keywords` or other content-page links.
 

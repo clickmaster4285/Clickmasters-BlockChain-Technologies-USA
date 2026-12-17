@@ -10,7 +10,7 @@
 | Duplicate entries | None. The slug appears once in `data/services.ts` |
 | Title | `config/title-overrides-2026.ts` ~471: "Blockchain for Retail: Loyalty & Payments \| Clickmasters" |
 | Meta description | Excerpt-derived: "We build retail blockchain solutions: NFT loyalty programs, product authentication, crypto payments, and supply chain traceability." |
-| Canonical / robots | Self-canonical `/service/blockchain-development-retail`; indexable; in `sitemap-services.xml` |
+| Canonical / robots | Self-canonical `/services/blockchain-development-retail`; indexable; in `sitemap-services.xml` |
 | H1 | "Blockchain for Retail — Loyalty, Authentication, and Payments" |
 | Body | Featured answer, four H3 groups with bullets (NFT Loyalty Programs, Product Authentication, Crypto Payment Acceptance, Supply Chain Transparency), template deliverables / integrations / timeline / quick-estimate blocks. About 250 words of page-specific text |
 | FAQs | "How does product authentication blockchain prevent counterfeits?" (industry FAQ: "How does blockchain product authentication stop counterfeits?") and "Can we accept crypto in a physical retail store?" (identical question on the industry page) |

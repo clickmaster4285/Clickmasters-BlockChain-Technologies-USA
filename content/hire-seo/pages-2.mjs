@@ -97,10 +97,10 @@ export default [
       },
     ],
     services: [
-      { label: "Smart contract development", href: "/service/smart-contract-development", note: "Solidity builds with fuzz and invariant tests." },
-      { label: "Smart contract upgrade patterns", href: "/service/smart-contract-upgrade-patterns", note: "Proxy design and storage-layout checks." },
-      { label: "Smart contract design patterns", href: "/service/smart-contract-design-patterns", note: "Access control, pausing and accounting patterns." },
-      { label: "Blockchain QA and testing strategy", href: "/service/blockchain-qa-testing-strategy", note: "Test plans and CI analysis for existing Solidity code." },
+      { label: "Smart contract development", href: "/services/smart-contract-development", note: "Solidity builds with fuzz and invariant tests." },
+      { label: "Smart contract upgrade patterns", href: "/services/smart-contract-upgrade-patterns", note: "Proxy design and storage-layout checks." },
+      { label: "Smart contract design patterns", href: "/services/smart-contract-design-patterns", note: "Access control, pausing and accounting patterns." },
+      { label: "Blockchain QA and testing strategy", href: "/services/blockchain-qa-testing-strategy", note: "Test plans and CI analysis for existing Solidity code." },
     ],
     links: [
       { label: "Solidity language glossary", href: "/glossary/solidity-language-glossary", note: "Glossary" },
@@ -228,10 +228,10 @@ export default [
       },
     ],
     services: [
-      { label: "Smart contract development", href: "/service/smart-contract-development", note: "Contracts on EVM, Solana and other platforms." },
-      { label: "Smart contract upgrade patterns", href: "/service/smart-contract-upgrade-patterns", note: "Upgrade design, timelocks and storage safety." },
-      { label: "DeFi protocol upgradeability", href: "/service/defi-protocol-upgradeability", note: "Governed upgrades for protocols holding user funds." },
-      { label: "Blockchain QA and testing strategy", href: "/service/blockchain-qa-testing-strategy", note: "Test suites that prepare contracts for audit." },
+      { label: "Smart contract development", href: "/services/smart-contract-development", note: "Contracts on EVM, Solana and other platforms." },
+      { label: "Smart contract upgrade patterns", href: "/services/smart-contract-upgrade-patterns", note: "Upgrade design, timelocks and storage safety." },
+      { label: "DeFi protocol upgradeability", href: "/services/defi-protocol-upgradeability", note: "Governed upgrades for protocols holding user funds." },
+      { label: "Blockchain QA and testing strategy", href: "/services/blockchain-qa-testing-strategy", note: "Test suites that prepare contracts for audit." },
     ],
     links: [
       { label: "Solidity vs Rust for smart contracts", href: "/comparison/solidity-vs-rust-smart-contracts", note: "Comparison" },
@@ -357,10 +357,10 @@ export default [
       },
     ],
     services: [
-      { label: "Blockchain security advisory", href: "/service/blockchain-advisory-security", note: "Threat modelling and choosing the right audit format." },
-      { label: "Blockchain QA and testing strategy", href: "/service/blockchain-qa-testing-strategy", note: "Tests and coverage that make an audit efficient." },
-      { label: "Flash loan attack simulation", href: "/service/flash-loan-attack-simulation", note: "Attack scenarios run before the auditors start." },
-      { label: "DeFi MEV protection", href: "/service/defi-mev-protection", note: "Addressing ordering and front-running risks auditors flag." },
+      { label: "Blockchain security advisory", href: "/services/blockchain-advisory-security", note: "Threat modelling and choosing the right audit format." },
+      { label: "Blockchain QA and testing strategy", href: "/services/blockchain-qa-testing-strategy", note: "Tests and coverage that make an audit efficient." },
+      { label: "Flash loan attack simulation", href: "/services/flash-loan-attack-simulation", note: "Attack scenarios run before the auditors start." },
+      { label: "DeFi MEV protection", href: "/services/defi-mev-protection", note: "Addressing ordering and front-running risks auditors flag." },
     ],
     links: [
       { label: "Smart contract audit preparation", href: "/resources/smart-contract-audit-preparation", note: "Guide" },
@@ -464,10 +464,10 @@ export default [
       },
     ],
     services: [
-      { label: "DeFi development", href: "/service/defi-development-company", note: "Products built on lending, AMM and vault protocols." },
-      { label: "DeFi yield strategy optimisation", href: "/service/defi-yield-strategy-optimization", note: "Vault strategies that allocate across protocols." },
-      { label: "DeFi liquidation bot architecture", href: "/service/defi-liquidation-bot-architecture", note: "Keepers that act on positions safely." },
-      { label: "DeFi MEV protection", href: "/service/defi-mev-protection", note: "Protecting users' swaps from front-running." },
+      { label: "DeFi development", href: "/services/defi-development-company", note: "Products built on lending, AMM and vault protocols." },
+      { label: "DeFi yield strategy optimisation", href: "/services/defi-yield-strategy-optimization", note: "Vault strategies that allocate across protocols." },
+      { label: "DeFi liquidation bot architecture", href: "/services/defi-liquidation-bot-architecture", note: "Keepers that act on positions safely." },
+      { label: "DeFi MEV protection", href: "/services/defi-mev-protection", note: "Protecting users' swaps from front-running." },
     ],
     links: [
       { label: "DeFi development FAQ", href: "/faqs/defi-development-faq", note: "FAQ" },
@@ -586,10 +586,10 @@ export default [
       },
     ],
     services: [
-      { label: "DeFi stablecoin mechanisms", href: "/service/defi-stablecoin-mechanisms", note: "Collateral, peg and redemption design." },
-      { label: "DeFi perpetuals architecture", href: "/service/defi-perpetuals-architecture", note: "Funding, margin and liquidation engines." },
-      { label: "DeFi protocol revenue models", href: "/service/defi-protocol-revenue-models", note: "Fee flows that hold up under stress." },
-      { label: "Flash loan attack simulation", href: "/service/flash-loan-attack-simulation", note: "Testing the mechanism against capital-heavy attacks." },
+      { label: "DeFi stablecoin mechanisms", href: "/services/defi-stablecoin-mechanisms", note: "Collateral, peg and redemption design." },
+      { label: "DeFi perpetuals architecture", href: "/services/defi-perpetuals-architecture", note: "Funding, margin and liquidation engines." },
+      { label: "DeFi protocol revenue models", href: "/services/defi-protocol-revenue-models", note: "Fee flows that hold up under stress." },
+      { label: "Flash loan attack simulation", href: "/services/flash-loan-attack-simulation", note: "Testing the mechanism against capital-heavy attacks." },
     ],
     links: [
       { label: "How to build a DeFi protocol", href: "/howto/how-to-build-defi-protocol", note: "How-to" },
@@ -694,10 +694,10 @@ export default [
       },
     ],
     services: [
-      { label: "NFT development", href: "/service/nft-development-company", note: "Collections, editions and mint experiences." },
-      { label: "NFT marketplace smart contracts", href: "/service/nft-marketplace-smart-contract", note: "Listings, offers and settlement contracts." },
-      { label: "NFT royalty enforcement architecture", href: "/service/nft-royalty-enforcement-architecture", note: "Royalty options and their trade-offs." },
-      { label: "NFT art platform development", href: "/service/nft-art-platform-development", note: "Platforms for artists and curated drops." },
+      { label: "NFT development", href: "/services/nft-development-company", note: "Collections, editions and mint experiences." },
+      { label: "NFT marketplace smart contracts", href: "/services/nft-marketplace-smart-contract", note: "Listings, offers and settlement contracts." },
+      { label: "NFT royalty enforcement architecture", href: "/services/nft-royalty-enforcement-architecture", note: "Royalty options and their trade-offs." },
+      { label: "NFT art platform development", href: "/services/nft-art-platform-development", note: "Platforms for artists and curated drops." },
     ],
     links: [
       { label: "IPFS vs Arweave vs on-chain NFT storage", href: "/comparison/ipfs-vs-arweave-vs-on-chain-nft", note: "Comparison" },
@@ -801,10 +801,10 @@ export default [
       },
     ],
     services: [
-      { label: "dApp development", href: "/service/dapp-development", note: "Full-stack decentralized applications." },
-      { label: "Web3 development", href: "/service/web3-development-company", note: "Web3 products from interface to contracts." },
-      { label: "Web3 mobile app development", href: "/service/web3-mobile-app-development", note: "Mobile apps with wallet connection." },
-      { label: "Crypto wallet development", href: "/service/crypto-wallet-development", note: "Wallet and signing experiences." },
+      { label: "dApp development", href: "/services/dapp-development", note: "Full-stack decentralized applications." },
+      { label: "Web3 development", href: "/services/web3-development-company", note: "Web3 products from interface to contracts." },
+      { label: "Web3 mobile app development", href: "/services/web3-mobile-app-development", note: "Mobile apps with wallet connection." },
+      { label: "Crypto wallet development", href: "/services/crypto-wallet-development", note: "Wallet and signing experiences." },
     ],
     links: [
       { label: "How to build a Web3 app", href: "/howto/how-to-build-web3-app", note: "How-to" },
@@ -907,10 +907,10 @@ export default [
       },
     ],
     services: [
-      { label: "GameFi development", href: "/service/gamefi-development-company", note: "Blockchain games from economy to launch." },
-      { label: "GameFi smart contract suite", href: "/service/gamefi-smart-contract-suite", note: "Item, reward and marketplace contracts." },
-      { label: "Sustainable play-to-earn design", href: "/service/sustainable-play-to-earn-design", note: "Economies that survive slower growth." },
-      { label: "NFT game asset royalties", href: "/service/nft-game-asset-royalties", note: "Secondary-sale revenue for game items." },
+      { label: "GameFi development", href: "/services/gamefi-development-company", note: "Blockchain games from economy to launch." },
+      { label: "GameFi smart contract suite", href: "/services/gamefi-smart-contract-suite", note: "Item, reward and marketplace contracts." },
+      { label: "Sustainable play-to-earn design", href: "/services/sustainable-play-to-earn-design", note: "Economies that survive slower growth." },
+      { label: "NFT game asset royalties", href: "/services/nft-game-asset-royalties", note: "Secondary-sale revenue for game items." },
     ],
     links: [
       { label: "GameFi development cost", href: "/cost/gamefi-development-cost", note: "Cost guide" },

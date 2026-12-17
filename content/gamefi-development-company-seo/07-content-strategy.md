@@ -6,7 +6,7 @@ The GameFi build partner that starts by asking whether your players want owned i
 
 ## Differentiation from the industry page
 
-| Industry page (`/industries/blockchain-development-gaming`) | This page (`/service/gamefi-development-company`) |
+| Industry page (`/industries/blockchain-development-gaming`) | This page (`/services/gamefi-development-company`) |
 |---|---|
 | Who uses blockchain in games and why; use cases | What a vendor delivers: workstreams, stack, wallets, security, engagement |
 | Game status table and failure modes | Funding and 2026 closure data and four lessons for a build |

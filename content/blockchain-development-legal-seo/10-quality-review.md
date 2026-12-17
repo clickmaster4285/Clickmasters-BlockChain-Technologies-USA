@@ -90,7 +90,7 @@ File 02 used its own rubric. Best agency competitor: **Idea Usher, 60/100**. Bes
 
 - Post-2024 developments in Samuels v. Lido DAO and Sarcuni v. bZx not checked (dockets blocked).
 - UCC Article 12 enactment count after end-2025 not confirmed ("more than 30 states" used).
-- Status of the duplicate `/service/blockchain-development-legal` page (retitle or 301; file 05).
+- Status of the duplicate `/services/blockchain-development-legal` page (retitle or 301; file 05).
 - Duplicate BreadcrumbList; inbound links pending; Core Web Vitals not measured.
 
 ## 8. Maintenance and re-verify dates

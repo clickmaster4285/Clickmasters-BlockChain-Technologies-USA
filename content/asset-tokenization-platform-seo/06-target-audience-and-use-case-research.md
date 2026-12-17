@@ -33,7 +33,7 @@ A buyer reaches a custom-development page when at least one of these is true (in
 | Technical requirements | One SPV/series per property; per-property token or token class; KYC and accreditation; lock-ups; distribution engine (net of reserves and fees); document vault; investor portal |
 | Buying criteria | Experience with SPV-per-asset structures; distribution accuracy; investor UX; cost per additional property |
 | Concerns | "Does the token give investors legal title?" (No: it represents an interest in the SPV.) Liquidity promises; title and property-management risk. RealT's 2025–26 Detroit problems show that **off-chain asset operations decide outcomes**, not the token (02 §3, observed) |
-| Page needs | Real-estate H3 (with a link to /service/real-estate-tokenization-platform), legal-ownership FAQ, distribution mechanics |
+| Page needs | Real-estate H3 (with a link to /services/real-estate-tokenization-platform), legal-ownership FAQ, distribution mechanics |
 
 ### 2.2 Private equity firms and venture capital firms
 
@@ -55,7 +55,7 @@ A buyer reaches a custom-development page when at least one of these is true (in
 | Technical requirements | Coupon and amortisation schedule engine; day-count conventions; tranche partitions; maturity and redemption burn; default-state handling; loan-tape data via oracle or data room |
 | Buying criteria | Payment-calculation correctness; reconciliation with the servicer; reporting |
 | Concerns | Waterfall errors; data integrity of off-chain loan performance |
-| Page needs | Credit H3 (link to /service/private-credit-tokenization); distribution and redemption details; link to the multi-tranche page |
+| Page needs | Credit H3 (link to /services/private-credit-tokenization); distribution and redemption details; link to the multi-tranche page |
 
 ### 2.4 Asset managers and fund issuers (incl. money-market and treasury funds)
 
@@ -84,7 +84,7 @@ A buyer reaches a custom-development page when at least one of these is true (in
 | Goals | Fractional ownership of metals or warehouse stock; faster settlement; trade-finance use |
 | Technical requirements | Custodian/vault integration; serialised bar lists or warehouse receipts; **proof of reserve gating mint**; physical redemption workflow; fee handling |
 | Concerns | Whether tokens are commodities, securities or e-money depends on structure and jurisdiction; reserve audits |
-| Page needs | Commodity H3 (link to /service/commodity-tokenization) |
+| Page needs | Commodity H3 (link to /services/commodity-tokenization) |
 
 ### 2.7 Infrastructure and renewable energy businesses
 

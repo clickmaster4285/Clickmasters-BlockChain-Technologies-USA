@@ -1,13 +1,13 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
-Page type: service page (no nav item). Game-specific royalty page: royalties on in-game items, the game's own market, creator and UGC shares, store rules. Sits under /service/gamefi-development-company and beside /industries/blockchain-development-gaming and /service/sustainable-play-to-earn-design; links to /process/nft-royalty-mechanics for generic royalty mechanics.
+Page type: service page (no nav item). Game-specific royalty page: royalties on in-game items, the game's own market, creator and UGC shares, store rules. Sits under /services/gamefi-development-company and beside /industries/blockchain-development-gaming and /services/sustainable-play-to-earn-design; links to /process/nft-royalty-mechanics for generic royalty mechanics.
 SEO title: NFT Royalties for Game Assets and Creators | Clickmasters
 Meta description: NFT royalties for game assets: ERC-2981 item royalties, in-game markets that enforce them, UGC creator shares, and what outside marketplaces pay in 2026.
-URL: /service/nft-game-asset-royalties
+URL: /services/nft-game-asset-royalties
 Breadcrumb: Home › Services › NFT Royalties for Game Assets
 Primary keyword: NFT royalties for game assets (secondary: in-game item royalties, game NFT marketplace royalties, royalties on in-game NFTs, UGC creator royalties in games, ERC-2981 for game items, enforce royalties in a game marketplace, ERC-721C for games)
-Not targeted (owned elsewhere): generic "NFT royalties" / "EIP-2981 explained" / "NFT royalty enforcement" (/process/nft-royalty-mechanics), "NFT artist royalties" (/service/nft-art-platform-development), "GameFi development company" (/service/gamefi-development-company), "blockchain development for gaming" and store rules in depth (/industries/blockchain-development-gaming), "play-to-earn game design" (/service/sustainable-play-to-earn-design), "NFT marketplace smart contract" (/service/nft-marketplace-smart-contract), "GameFi development cost" (/cost/gamefi-development-cost), "NFT development company" (/service/nft-development-company).
+Not targeted (owned elsewhere): generic "NFT royalties" / "EIP-2981 explained" / "NFT royalty enforcement" (/process/nft-royalty-mechanics), "NFT artist royalties" (/services/nft-art-platform-development), "GameFi development company" (/services/gamefi-development-company), "blockchain development for gaming" and store rules in depth (/industries/blockchain-development-gaming), "play-to-earn game design" (/services/sustainable-play-to-earn-design), "NFT marketplace smart contract" (/services/nft-marketplace-smart-contract), "GameFi development cost" (/cost/gamefi-development-cost), "NFT development company" (/services/nft-development-company).
 Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No game clients or past projects claimed; every named marketplace, store and platform is a public example with no relationship. Price: labelled starting points copied from /cost/gamefi-development-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, "compliant". Not legal or tax advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
@@ -23,7 +23,7 @@ Company claims: approved "since 2022", "1,000+ projects", one project lead, clie
 
 > - **Who this is for:** product, economy and platform leads at game studios and publishers that sell or plan to sell tradable items, and UGC platforms that pay creators.
 > - **The short version:** ERC-2981 tells a marketplace what royalty an item asks for; the standard itself says payment is voluntary. Your own in-game market can always pay it. Outside marketplaces pay only under their own policy or when the contract restricts which markets can move the item, which costs players some freedom.
-> - **What this page is not:** a general guide to NFT royalties (see [NFT royalty mechanics](/process/nft-royalty-mechanics)), or to game economy design (see [sustainable play-to-earn design](/service/sustainable-play-to-earn-design)). Nothing here is legal or tax advice.
+> - **What this page is not:** a general guide to NFT royalties (see [NFT royalty mechanics](/process/nft-royalty-mechanics)), or to game economy design (see [sustainable play-to-earn design](/services/sustainable-play-to-earn-design)). Nothing here is legal or tax advice.
 
 ---
 
@@ -195,7 +195,7 @@ contract GameMarket is ReentrancyGuard {
 }
 ```
 
-Before production, three things change. The admin and market roles sit behind a multisig and a timelock, so no single key can redirect royalties or approve a new market. Players need an allowed way to move items to their own other wallet, or the restriction will feel like a trap. And the 10% cap and studio fee are settings for your economy team, not recommendations. The sketch compiles with Solidity 0.8.28 and OpenZeppelin Contracts 5.4.0; it is illustrative, not tested or audited. Listings and auctions for open NFT markets are covered on our [NFT marketplace smart contract](/service/nft-marketplace-smart-contract) page.
+Before production, three things change. The admin and market roles sit behind a multisig and a timelock, so no single key can redirect royalties or approve a new market. Players need an allowed way to move items to their own other wallet, or the restriction will feel like a trap. And the 10% cap and studio fee are settings for your economy team, not recommendations. The sketch compiles with Solidity 0.8.28 and OpenZeppelin Contracts 5.4.0; it is illustrative, not tested or audited. Listings and auctions for open NFT markets are covered on our [NFT marketplace smart contract](/services/nft-marketplace-smart-contract) page.
 
 ## Creator and UGC Revenue Shares
 
@@ -234,7 +234,7 @@ There is no standard rate for game items, and we do not quote a typical range: p
 - **The currency.** ERC-2981 says the royalty is paid in the same unit as the sale. If the market settles in a stablecoin, so does the royalty.
 - **Changes.** Lowering a rate is easy to explain; raising one on items players already hold is not. We record who can change what, behind a timelock.
 
-We model the effect of a rate on trading before launch, using the same approach as our [sustainable play-to-earn design](/service/sustainable-play-to-earn-design) work.
+We model the effect of a rate on trading before launch, using the same approach as our [sustainable play-to-earn design](/services/sustainable-play-to-earn-design) work.
 
 ## Showing Royalties to Players
 
@@ -285,7 +285,7 @@ How an engagement runs:
 3. **Build and integration:** contracts, the market, payouts, the indexer and the client screens.
 4. **Testing:** trades that try to skip the market, rate and fee edge cases, splitter payouts, failed payments and store builds.
 5. **Launch:** contracts are independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** new item types, rate changes and marketplace policy changes go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** new item types, rate changes and marketplace policy changes go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the contracts and admin keys, and the market throughout.
 
@@ -295,13 +295,13 @@ Our [GameFi development cost guide](/cost/gamefi-development-cost) lists an in-g
 
 ## Related
 
-- [GameFi development company](/service/gamefi-development-company) for the full game build.
+- [GameFi development company](/services/gamefi-development-company) for the full game build.
 - [Blockchain for gaming](/industries/blockchain-development-gaming) for use cases, store rules and US law in depth.
-- [Sustainable play-to-earn design](/service/sustainable-play-to-earn-design) for the economy the royalty sits in.
+- [Sustainable play-to-earn design](/services/sustainable-play-to-earn-design) for the economy the royalty sits in.
 - [NFT royalty mechanics](/process/nft-royalty-mechanics) for how ERC-2981 works outside games.
-- [NFT marketplace smart contract](/service/nft-marketplace-smart-contract) for listing and auction contracts.
-- [NFT art platform development](/service/nft-art-platform-development) for artist royalties.
-- [GameFi smart contract suite](/service/gamefi-smart-contract-suite) for other game contracts.
+- [NFT marketplace smart contract](/services/nft-marketplace-smart-contract) for listing and auction contracts.
+- [NFT art platform development](/services/nft-art-platform-development) for artist royalties.
+- [GameFi smart contract suite](/services/gamefi-smart-contract-suite) for other game contracts.
 
 ## FAQ
 

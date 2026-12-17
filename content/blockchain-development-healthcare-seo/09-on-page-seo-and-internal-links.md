@@ -80,19 +80,19 @@ Eight original diagrams (file `10-images.md`): hero, six section diagrams and an
 
 | # | Destination | Anchor text | Section | Rationale |
 |---|---|---|---|---|
-| 1 | /service/healthcare-data-exchange-blockchain | healthcare data exchange blockchain | Consent use case | Sub-service for TEFCA consent |
+| 1 | /services/healthcare-data-exchange-blockchain | healthcare data exchange blockchain | Consent use case | Sub-service for TEFCA consent |
 | 2 | /case-studies/case-study-clinical-trial-blockchain | illustrative clinical trial case study | Trials use case | Worked example, labelled illustrative |
 | 3 | /industries/blockchain-development-insurance | blockchain development for insurance | Claims use case | Insurer products owned there |
 | 4 | /industries/blockchain-development-supply-chain | blockchain development for supply chain | DSCSA use case, FDA H3, FAQ 11 | DSCSA owner |
-| 5 | /service/blockchain-medical-device-manufacturer | blockchain for medical device manufacturers | Device use case | Sub-service |
-| 6 | /service/blockchain-development-pharmaceutical | blockchain for pharmaceutical manufacturers | Device use case | Sub-service |
+| 5 | /services/blockchain-medical-device-manufacturer | blockchain for medical device manufacturers | Device use case | Sub-service |
+| 6 | /services/blockchain-development-pharmaceutical | blockchain for pharmaceutical manufacturers | Device use case | Sub-service |
 | 7 | /cost/enterprise-blockchain-cost | enterprise blockchain cost guide | Integration, cost, FAQ 1 | Source of ranges |
-| 8 | /service/hyperledger-fabric-network-setup | Hyperledger Fabric network setup | Platform table | Platform service |
+| 8 | /services/hyperledger-fabric-network-setup | Hyperledger Fabric network setup | Platform table | Platform service |
 | 9 | /comparison/public-vs-private-blockchain-enterprise | public vs private blockchain for enterprises | Platform H2 | Deeper comparison |
 | 10 | /process/enterprise-blockchain-governance | enterprise blockchain governance process | Method | Process detail |
 | 11 | /process/smart-contract-audit-process | smart contract audit process | Method | Process detail |
-| 12 | /service/blockchain-development-healthcare | Blockchain for healthcare services | Related services | Overlapping service page (file 05) |
-| 13 | /service/blockchain-consulting | Blockchain consulting | Related services | Pre-build consulting |
+| 12 | /services/blockchain-development-healthcare | Blockchain for healthcare services | Related services | Overlapping service page (file 05) |
+| 13 | /services/blockchain-consulting | Blockchain consulting | Related services | Pre-build consulting |
 | 14 | /comparison/on-chain-vs-off-chain-storage | On-chain vs off-chain storage | Related services | Supports architecture |
 | 15 | /resources/enterprise-blockchain-vendor-evaluation | Enterprise blockchain vendor evaluation | Related services | Buyer due diligence |
 | 16 | /contact | Book a Free Strategy Call / Request a healthcare blockchain assessment | Hero, CTA | Conversion |
@@ -104,12 +104,12 @@ Plus 19 external citations to primary or reputable sources (file 06 Part B). The
 
 | Source page | Anchor | Where |
 |---|---|---|
-| /service/blockchain-development-healthcare | blockchain development for healthcare | Overview (or 301, file 05) |
-| /service/healthcare-data-exchange-blockchain | healthcare blockchain architecture and regulation | Overview |
+| /services/blockchain-development-healthcare | blockchain development for healthcare | Overview (or 301, file 05) |
+| /services/healthcare-data-exchange-blockchain | healthcare blockchain architecture and regulation | Overview |
 | /case-studies/case-study-clinical-trial-blockchain | blockchain development for healthcare | Related services |
 | /industries/blockchain-development-supply-chain | healthcare data, consent and trial records | DSCSA H3 |
 | /industries/blockchain-development-insurance | payer and provider data sharing | Claims section |
-| /service/blockchain-development-pharmaceutical | healthcare blockchain page | Intro |
+| /services/blockchain-development-pharmaceutical | healthcare blockchain page | Intro |
 
 ## 8. Schema recommendation
 

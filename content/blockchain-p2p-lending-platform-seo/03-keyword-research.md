@@ -24,12 +24,12 @@ What is a P2P lending platform? · Are P2P lending notes securities? · P2P vs D
 
 | Keyword | Owner |
 |---|---|
-| DeFi lending protocol development, DeFi lending platform development company, lending markets / money markets, isolated lending markets, Compound/Aave fork | `/service/defi-development-company` |
+| DeFi lending protocol development, DeFi lending platform development company, lending markets / money markets, isolated lending markets, Compound/Aave fork | `/services/defi-development-company` |
 | DeFi lending case study, lending protocol stress test | `/case-studies/case-study-defi-lending-protocol` |
 | crypto-backed loans / crypto-collateralized lending for fintechs | `/industries/blockchain-development-fintech` |
 | blockchain for banks, tokenized deposits, repo | `/industries/blockchain-development-finance` |
-| private credit tokenization | `/service/private-credit-tokenization` |
-| tranche waterfalls, multi-tranche tokenization | `/service/asset-tokenization-multi-tranche-architecture` |
+| private credit tokenization | `/services/private-credit-tokenization` |
+| tranche waterfalls, multi-tranche tokenization | `/services/asset-tokenization-multi-tranche-architecture` |
 | DeFi development cost | `/cost/defi-development-cost` (not linked; it prices DeFi protocols, not lending marketplaces) |
 | flash loans, liquidation bots | DeFi service pages |
 

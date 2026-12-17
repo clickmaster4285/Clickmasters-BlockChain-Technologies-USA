@@ -15,13 +15,13 @@
 
 ## Internal links (all 200 on localhost, 4 Dec 2026)
 
-/contact, /service/asset-tokenization-platform, /industries/blockchain-development-energy, /industries/blockchain-development-agriculture, /case-studies/case-study-blockchain-government-procurement, /example-engagements, /case-studies.
+/contact, /services/asset-tokenization-platform, /industries/blockchain-development-energy, /industries/blockchain-development-agriculture, /case-studies/case-study-blockchain-government-procurement, /example-engagements, /case-studies.
 
 External: Verra (3 pages), Gold Standard, ICVCM, MSCI, EIP-1155.
 
 ## Inbound (suggested)
 
-/case-studies hub; /service/asset-tokenization-platform; /industries/blockchain-development-energy; /portfolio.
+/case-studies hub; /services/asset-tokenization-platform; /industries/blockchain-development-energy; /portfolio.
 
 ## Schema
 

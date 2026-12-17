@@ -1,13 +1,13 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
-Page type: service page (no nav item). Engineering page for teams running blockchain products (DeFi protocols, exchanges and custodians, wallets, token issuers, appchains, enterprise and consortium networks) that need a written, tested plan to recover keys, contracts, nodes, RPC access and off-chain data after a major failure. Sits under /service/blockchain-advisory-security (pillar, which links here for "a recovery plan") and beside /service/blockchain-post-launch-support (owns "blockchain maintenance and support", monitoring and incident response).
+Page type: service page (no nav item). Engineering page for teams running blockchain products (DeFi protocols, exchanges and custodians, wallets, token issuers, appchains, enterprise and consortium networks) that need a written, tested plan to recover keys, contracts, nodes, RPC access and off-chain data after a major failure. Sits under /services/blockchain-advisory-security (pillar, which links here for "a recovery plan") and beside /services/blockchain-post-launch-support (owns "blockchain maintenance and support", monitoring and incident response).
 SEO title: Blockchain Disaster Recovery Planning | Clickmasters
 Meta description: Blockchain disaster recovery planning: recovery targets for nodes and data, signer and key recovery, pause runbooks, RPC failover and tested drills.
-URL: /service/blockchain-disaster-recovery-planning
+URL: /services/blockchain-disaster-recovery-planning
 Breadcrumb: Home › Services › Blockchain Disaster Recovery Planning
 Primary keyword: blockchain disaster recovery planning (secondary: blockchain disaster recovery, blockchain business continuity plan, RTO and RPO for blockchain, multisig signer recovery, key recovery plan, RPC failover, chain halt response, blockchain tabletop exercise, disaster recovery for validators and nodes)
-Not targeted (owned elsewhere): "blockchain maintenance and support", "smart contract monitoring", "smart contract incident response" (/service/blockchain-post-launch-support), "blockchain advisory and security" (/service/blockchain-advisory-security), "crypto wallet key management" (/process/crypto-wallet-key-management), "multisig vs MPC" (/comparison/multisig-vs-hardware-vs-mpc-wallet), "blockchain monitoring setup" (/howto/how-to-set-up-blockchain-monitoring), "DeFi protocol security" (/process/defi-protocol-security), "cross-chain bridge architecture" (/process/cross-chain-bridge-architecture), "upgradeable vs immutable smart contracts" (/comparison/upgradeable-vs-immutable-smart-contracts), "Hyperledger Fabric setup" (/howto/how-to-set-up-hyperledger-fabric), "blockchain development cost" (/cost/blockchain-development-cost).
+Not targeted (owned elsewhere): "blockchain maintenance and support", "smart contract monitoring", "smart contract incident response" (/services/blockchain-post-launch-support), "blockchain advisory and security" (/services/blockchain-advisory-security), "crypto wallet key management" (/process/crypto-wallet-key-management), "multisig vs MPC" (/comparison/multisig-vs-hardware-vs-mpc-wallet), "blockchain monitoring setup" (/howto/how-to-set-up-blockchain-monitoring), "DeFi protocol security" (/process/defi-protocol-security), "cross-chain bridge architecture" (/process/cross-chain-bridge-architecture), "upgradeable vs immutable smart contracts" (/comparison/upgradeable-vs-immutable-smart-contracts), "Hyperledger Fabric setup" (/howto/how-to-set-up-hyperledger-fabric), "blockchain development cost" (/cost/blockchain-development-cost).
 Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code only), four ways to work, written scope and estimate after a first call. No clients or past incidents claimed; named products (Safe, OpenZeppelin, Infura, AWS) are examples or incident subjects only, with no relationship. No uptime, recovery-time or SLA figures. Prices only as labelled starting points copied from /cost pages. Not legal advice. External facts are dated and sourced (file 06).
 -->
 
@@ -23,7 +23,7 @@ Company claims: approved "since 2022", "1,000+ projects", one project lead, clie
 
 > - **Who this is for:** CTOs, heads of infrastructure and security, operations leads and multisig signers at teams whose product would stop, or lose funds, if a key, a node provider, a contract or a chain failed.
 > - **The short version:** set a recovery time and a recovery point for each component, not one number for "the blockchain". Make sure no single person, laptop, cloud account or provider can stop recovery. Decide in advance who can pause, who can unpause and who can move funds. Then rehearse it, because the first test should not be the real event.
-> - **What this page is not:** live incident handling, monitoring or day-to-day support. Those are on our [blockchain maintenance and support](/service/blockchain-post-launch-support) page. If an attack is happening now, stop reading and follow your incident runbook.
+> - **What this page is not:** live incident handling, monitoring or day-to-day support. Those are on our [blockchain maintenance and support](/services/blockchain-post-launch-support) page. If an attack is happening now, stop reading and follow your incident runbook.
 
 ---
 
@@ -286,7 +286,7 @@ How an engagement runs:
 3. **Plan and runbooks:** per component and scenario, with named roles, prepared transactions and contact lists.
 4. **Controls:** pause and role changes in contracts, signer and key backups, failover, backups for off-chain data. Contract code changes are independently audited on a frozen commit before they go live.
 5. **Drills:** tabletop and functional exercises, written up with owners and dates for every fix.
-6. **Maintenance:** the plan is reviewed after every incident, signer change, network upgrade and vendor change, and at least once a year. Ongoing operations are covered by our [blockchain maintenance and support](/service/blockchain-post-launch-support) service.
+6. **Maintenance:** the plan is reviewed after every incident, signer change, network upgrade and vendor change, and at least once a year. Ongoing operations are covered by our [blockchain maintenance and support](/services/blockchain-post-launch-support) service.
 
 You own the plan, the runbooks, the keys, the backups and every account throughout.
 
@@ -296,8 +296,8 @@ None of our cost guides publishes a figure for disaster recovery planning on its
 
 ## Related
 
-- [Blockchain advisory and security](/service/blockchain-advisory-security) for the full security service group.
-- [Blockchain maintenance and support](/service/blockchain-post-launch-support) for monitoring, incident response and upgrades.
+- [Blockchain advisory and security](/services/blockchain-advisory-security) for the full security service group.
+- [Blockchain maintenance and support](/services/blockchain-post-launch-support) for monitoring, incident response and upgrades.
 - [Crypto wallet key management](/process/crypto-wallet-key-management) for designing custody and signing.
 - [Multisig vs hardware vs MPC wallets](/comparison/multisig-vs-hardware-vs-mpc-wallet) for choosing a signing setup.
 - [Smart contract audit process](/process/smart-contract-audit-process) for how changed contract code is reviewed.

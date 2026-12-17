@@ -1,6 +1,6 @@
 # 05 — Cannibalization Audit
 
-**Checked:** 8 December 2026 by repo grep (`app`, `components`, `lib`, `data`, `config`, `content/gsc-keywords`, and every `source:` markdown file registered in `scripts/content-pages/pages.mjs`) for `/service/blockchain-for-small-business` followed by `"`, `'`, `)`, `#`, `?` or line end; plus `data/services.ts` (both entries), `config/title-overrides-2026.ts` and the industry package `content/blockchain-for-small-business-seo/`. No live crawl, no keyword tool.
+**Checked:** 8 December 2026 by repo grep (`app`, `components`, `lib`, `data`, `config`, `content/gsc-keywords`, and every `source:` markdown file registered in `scripts/content-pages/pages.mjs`) for `/services/blockchain-for-small-business` followed by `"`, `'`, `)`, `#`, `?` or line end; plus `data/services.ts` (both entries), `config/title-overrides-2026.ts` and the industry package `content/blockchain-for-small-business-seo/`. No live crawl, no keyword tool.
 
 ## 1. Decision: not distinct. 301 to the small business industry page
 
@@ -8,21 +8,21 @@
 2. **Content overlap is total** (file 01 coverage table). The industry page covers loyalty, milestone escrow, product records, farm traceability and "what not to build", each with sources, plus payments, payouts, tax and regulation the legacy page lacks.
 3. **The legacy page is worse on accuracy:** unlabelled prices that conflict with the industry page's labelled ranges, NFT loyalty presented as the default, "eliminates ... disputes", unsourced vendor SaaS pricing.
 4. **The industry page already treats it as a sub-page** ("Our small business blockchain services page lists engagement options", ~35). After the redirect that link becomes a self-link.
-5. **Inbound equity is small and internal:** one hand-written link (on the redirect target itself), the `/service` listing, related cards and a title override. No nav, footer or homepage link.
+5. **Inbound equity is small and internal:** one hand-written link (on the redirect target itself), the `/services` listing, related cards and a title override. No nav, footer or homepage link.
 
-**Decision:** 301 `/service/blockchain-for-small-business` → `/industries/blockchain-for-small-business`. Retire **both** `data/services.ts` entries (~2956 and ~4271, identical).
+**Decision:** 301 `/services/blockchain-for-small-business` → `/industries/blockchain-for-small-business`. Retire **both** `data/services.ts` entries (~2956 and ~4271, identical).
 
 ## 2. Keyword overlap
 
 | Keyword | Owner after redirect |
 |---|---|
 | blockchain for small business; small business blockchain; small business blockchain use cases; blockchain for SMBs; blockchain cost for small business | `/industries/blockchain-for-small-business` |
-| crypto payment gateway (custom build) | `/service/crypto-payment-gateway-development` |
+| crypto payment gateway (custom build) | `/services/crypto-payment-gateway-development` |
 | accept crypto payments (how-to) | `/howto/how-to-accept-crypto-payments` |
 | blockchain loyalty program (how-to) | `/howto/how-to-build-blockchain-loyalty-program` |
 | brand-scale loyalty / authentication | `/industries/blockchain-development-retail` |
 | farm traceability | `/industries/blockchain-development-agriculture` |
-| `/service/blockchain-for-small-business` | **None — redirect** |
+| `/services/blockchain-for-small-business` | **None — redirect** |
 
 ## 3. Content gaps
 
@@ -32,15 +32,15 @@
 - The white-label FAQ vendor names "Commise, Uptop, Hang" and "$200–$2,000/month" (unsourced, unverified, possibly defunct or misspelled). The industry page's "Hosted loyalty or token tool" row covers the idea without naming vendors.
 - "50–500 regular customers" sizing (unsourced).
 
-## 4. Inbound links to `/service/blockchain-for-small-business`
+## 4. Inbound links to `/services/blockchain-for-small-business`
 
 | # | Where | Line | Current | Action |
 |---|---|---|---|---|
-| 1 | `content/blockchain-for-small-business-seo/11-page-content.md` (renders on the redirect target itself) | 35 | Inline sentence "Our [small business blockchain services](/service/blockchain-for-small-business) page lists engagement options." | Self-link after redirect: **delete that sentence**; the paragraph then ends "...[blockchain development for fintech](/industries/blockchain-development-fintech). This page helps you decide." Rebuild (`node scripts/content-pages/build.mjs`) |
+| 1 | `content/blockchain-for-small-business-seo/11-page-content.md` (renders on the redirect target itself) | 35 | Inline sentence "Our [small business blockchain services](/services/blockchain-for-small-business) page lists engagement options." | Self-link after redirect: **delete that sentence**; the paragraph then ends "...[blockchain development for fintech](/industries/blockchain-development-fintech). This page helps you decide." Rebuild (`node scripts/content-pages/build.mjs`) |
 | 2 | `data/industries.js` (legacy industry entry, same paragraph in a `text:` string) | 10113 | Same sentence | Delete the same sentence |
 | 3 | `config/title-overrides-2026.ts` | 473–474 | Override "Small Business Blockchain Use Cases \| Clickmasters" | Remove the entry |
 | 4 | `data/content-pages/blockchain-for-small-business.json` | generated | Contains the link | Regenerated by the rebuild; do not hand-edit |
-| 5 | `/service` listing and related cards (`lib/related-links.ts`) | generated from `data/services.ts` | Card for this URL | Disappear when both entries are retired |
+| 5 | `/services` listing and related cards (`lib/related-links.ts`) | generated from `data/services.ts` | Card for this URL | Disappear when both entries are retired |
 | 6 | `data/services.ts` | 2960, 4275 | Each entry's own `url: "/blockchain-for-small-business/"` | Goes with the entries |
 
 No hits in `app`, `components`, `lib`, `content/gsc-keywords`, other `config` files, or any other registered `source:` markdown file. No other `services.ts` `internalLinks` use the old format.

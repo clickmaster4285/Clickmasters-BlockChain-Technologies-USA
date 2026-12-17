@@ -120,7 +120,7 @@ Figures as reported by the client at 12 months after launch.
 
 ## Related Pages
 
-- [DeFi development company](/service/defi-development-company): how we build DeFi protocols.
+- [DeFi development company](/services/defi-development-company): how we build DeFi protocols.
 - [DeFi protocol security](/process/defi-protocol-security): the threats we design against.
 - [DeFi yield aggregator case study](/case-studies/case-study-defi-yield-aggregator): a critical finding fixed before launch.
 - [Example engagements](/example-engagements): scope, team and budget for a lending protocol.
@@ -156,4 +156,4 @@ Not usually. Audits focus on whether code behaves as written. The flaw here was 
 
 Planning a lending market or reviewing one before launch? Tell us your collateral, chain and parameters, and we will tell you what we would stress-test first.
 
-**[Book a Free Strategy Call](/contact)** · [Explore DeFi development](/service/defi-development-company)
+**[Book a Free Strategy Call](/contact)** · [Explore DeFi development](/services/defi-development-company)

@@ -9,7 +9,7 @@
 | SEO title (57 chars, passes check-titles px limit) | Brownsville Blockchain Development Company \| Clickmasters (rule 10 primary form) |
 | Meta description (149 chars) | Remote blockchain development for Brownsville ship recyclers: one shared record per vessel, hazardous materials to scrap steel sale. No local office. |
 | H1 | Blockchain Development Company for Brownsville: Ship Recycling Records, From Hazardous Materials to Scrap Steel Sale |
-| URL | /service/blockchain-development-company-brownsville (unchanged) |
+| URL | /services/blockchain-development-company-brownsville (unchanged) |
 | Breadcrumb | Home › Services › Blockchain Development in Brownsville |
 | Canonical | Self |
 
@@ -35,18 +35,18 @@
 | Target | Anchor context |
 |---|---|
 | /contact | Hero and closing CTA |
-| /service/blockchain-development-company-winston-salem | Economy table (health care row) and Related |
+| /services/blockchain-development-company-winston-salem | Economy table (health care row) and Related |
 | /tools/blockchain-technical-due-diligence | Takeover or rescue |
-| /service/hyperledger-fabric-network-setup | Specification step |
+| /services/hyperledger-fabric-network-setup | Specification step |
 | /process/blockchain-architecture-design | Specification step |
 | /process/enterprise-blockchain-governance | Specification step |
 | /process/smart-contract-audit-process | Launch step |
-| /service/blockchain-post-launch-support | After launch |
+| /services/blockchain-post-launch-support | After launch |
 | /cost/enterprise-blockchain-cost | Cost (twice) and Related |
 | /industries/blockchain-development-supply-chain | Related (owner of traceability head terms) |
 | /industries/blockchain-development-logistics | Related |
 | /services/enterprise-blockchain-solutions | Related |
-| /service/blockchain-consulting | Related |
+| /services/blockchain-consulting | Related |
 | 15 city pages (Corpus Christi, Laredo, Savannah … Fort Collins) | Related; the two Texas pages first |
 
 27 internal pages including /contact, plus the hero anchor. No link to `/locations/*` (no Texas page rendered). `seo-validate --static` confirmed every internal link resolves.

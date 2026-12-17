@@ -1,6 +1,6 @@
 # 01 — Page Audit
 
-**URL:** https://clickmastersblockchaintechnologies.com/service/blockchain-medical-device-manufacturer
+**URL:** https://clickmastersblockchaintechnologies.com/services/blockchain-medical-device-manufacturer
 **Audited:** 9 December 2026, from the source that renders the page (`data/services.ts` entry `blockchain-medical-device-manufacturer`, lines ~2614–2660; mirror text in `md/services/03_healthcare_token_burn.md` and `md/services/03_medical_insurance_nonprofit_campaign_p2e.md`, and two entries in `data/md-services.js` (~5301, ~6622) that carry the same legacy URL). No content page was registered, so `app/service/[...slug]` rendered the legacy template.
 
 ## What the live page shows
@@ -13,7 +13,7 @@
 | `MedicalDeviceRegistry` contract | Solidity struct keyed by UDI string | **Does not compile:** no SPDX/pragma, `onlyAuthorizedManufacturer` and `onlyFDAAuthorized` never defined. **Overwrites records:** `registerDevice` replaces any existing entry with the same key. **Regulator role on-chain:** an "FDA authorized" account marks recalls, which is not how recalls work (firm action, on its own initiative, at FDA request or by order). **UDI as one string** mixes DI and PI. **Plain-text names on a shared chain.** `bytes32 qualityCertHash // IPFS` cannot hold an IPFS CID |
 | FAQ (1) | "Does FDA mandate blockchain for UDI records?" — "No — … GUDID … FDA-operated … business case is operational efficiency and liability management" | Core answer right. "adverse event investigation speed" and "liability management" are unsourced benefits |
 | CTA | "Book a Free Strategy Call →" | Fine |
-| Internal links (data) | `/blockchain-development-healthcare/`, `/enterprise-blockchain-pharmaceutical/`, `/enterprise-blockchain-solutions/` | All three are legacy paths (not live as written). Live equivalents: `/industries/blockchain-development-healthcare`, `/service/blockchain-development-pharmaceutical`, `/services/enterprise-blockchain-solutions` |
+| Internal links (data) | `/blockchain-development-healthcare/`, `/enterprise-blockchain-pharmaceutical/`, `/enterprise-blockchain-solutions/` | All three are legacy paths (not live as written). Live equivalents: `/industries/blockchain-development-healthcare`, `/services/blockchain-development-pharmaceutical`, `/services/enterprise-blockchain-solutions` |
 | Schema | Service, FAQPage, BreadcrumbList declared | FAQPage with one answer |
 
 ## Word count and depth

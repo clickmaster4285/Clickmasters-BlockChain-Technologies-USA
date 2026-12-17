@@ -1,13 +1,13 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
-Page type: service page (no nav item). Play-to-earn game design and sustainable P2E tokenomics for game studios and publishers: reward budgets funded by revenue, faucets and sinks, currency models (no token, account-bound, dual token, single token), emission schedules and caps, the player journey from first session to ownership, stress tests, and the store and US rules that shape a design. Absorbs /service/blockchain-gaming-economy-design (301 to this page, approved 8 December 2026). Sits beside /service/gamefi-development-company (the build), /industries/blockchain-development-gaming (industry overview and US law in depth) and /comparison/gamefi-vs-traditional-gaming.
+Page type: service page (no nav item). Play-to-earn game design and sustainable P2E tokenomics for game studios and publishers: reward budgets funded by revenue, faucets and sinks, currency models (no token, account-bound, dual token, single token), emission schedules and caps, the player journey from first session to ownership, stress tests, and the store and US rules that shape a design. Absorbs /services/blockchain-gaming-economy-design (301 to this page, approved 8 December 2026). Sits beside /services/gamefi-development-company (the build), /industries/blockchain-development-gaming (industry overview and US law in depth) and /comparison/gamefi-vs-traditional-gaming.
 SEO title: Sustainable Play-to-Earn Game Design | Clickmasters
 Meta description: Sustainable play-to-earn game design: rewards paid from revenue, faucets and sinks, dual-token or no-token models, emission caps and stress tests.
-URL: /service/sustainable-play-to-earn-design
+URL: /services/sustainable-play-to-earn-design
 Breadcrumb: Home › Services › Sustainable Play-to-Earn Design
 Primary keyword: sustainable play-to-earn game design (secondary: play-to-earn game design, P2E tokenomics, sustainable P2E tokenomics, play-to-earn economy design, blockchain gaming economy design, game token sinks and faucets, dual-token model games, token emission schedule game, P2E death spiral, play-and-earn, play-and-own)
-Not targeted (owned elsewhere): "GameFi development company" / GameFi development services (/service/gamefi-development-company), "blockchain development for gaming" / blockchain gaming use cases / US gaming law in depth (/industries/blockchain-development-gaming), "GameFi vs traditional gaming" (/comparison/gamefi-vs-traditional-gaming), "GameFi development cost" (/cost/gamefi-development-cost), "GameFi smart contracts" (/service/gamefi-smart-contract-suite), "token burn mechanisms" (/service/token-burn-mechanisms), "token economics simulator" (/calculators/token-economics-simulator), "hire GameFi developer" (/hire/hire-gamefi-developer), "what is GameFi" (/faqs/gamefi-development-faq), "NFT game royalties" (/service/nft-game-asset-royalties).
+Not targeted (owned elsewhere): "GameFi development company" / GameFi development services (/services/gamefi-development-company), "blockchain development for gaming" / blockchain gaming use cases / US gaming law in depth (/industries/blockchain-development-gaming), "GameFi vs traditional gaming" (/comparison/gamefi-vs-traditional-gaming), "GameFi development cost" (/cost/gamefi-development-cost), "GameFi smart contracts" (/services/gamefi-smart-contract-suite), "token burn mechanisms" (/services/token-burn-mechanisms), "token economics simulator" (/calculators/token-economics-simulator), "hire GameFi developer" (/hire/hire-gamefi-developer), "what is GameFi" (/faqs/gamefi-development-faq), "NFT game royalties" (/services/nft-game-asset-royalties).
 Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No studios, games or vendors claimed as clients. Price: labelled starting points copied from /cost/gamefi-development-cost. Not legal, tax or financial advice. External facts are dated and sourced (file 06). No code sample (legacy Python model replaced by an illustrative worked example table).
 -->
 
@@ -23,7 +23,7 @@ Company claims: approved "since 2022", "1,000+ projects", one project lead, clie
 
 > - **Who this is for:** game designers, economy designers, producers and founders at studios and publishers adding earned rewards or player-owned items to a new or existing game, and teams whose live token economy is inflating.
 > - **The short version:** pay rewards from a budget tied to revenue, cap emission in the contract, give players reasons to spend that they enjoy, and keep the earned currency account-bound or non-tradeable unless you have a strong reason not to. Model all of it, and break the model on purpose, before anyone writes a contract.
-> - **What this page is not:** the full game build is on our [GameFi development company](/service/gamefi-development-company) page, the industry overview and US law in depth on [blockchain development for gaming](/industries/blockchain-development-gaming), and how the money models compare on [GameFi vs traditional gaming](/comparison/gamefi-vs-traditional-gaming). Nothing here is legal, tax or financial advice.
+> - **What this page is not:** the full game build is on our [GameFi development company](/services/gamefi-development-company) page, the industry overview and US law in depth on [blockchain development for gaming](/industries/blockchain-development-gaming), and how the money models compare on [GameFi vs traditional gaming](/comparison/gamefi-vs-traditional-gaming). Nothing here is legal, tax or financial advice.
 
 ---
 
@@ -113,7 +113,7 @@ An emission schedule says how many reward units enter the economy and when. Firs
 - **Who can change parameters:** a multisig with a time delay, changes announced to players before they take effect, and limits that no one can raise in a hurry.
 - **A shutdown plan:** what players keep if the game closes, and no rewards promised beyond what is funded.
 
-Burn and buyback mechanics can help a sink work, but they do not replace a budget; our [token burn mechanisms](/service/token-burn-mechanisms) page covers them. Contract patterns for capped reward vouchers are on our [GameFi smart contract suite](/service/gamefi-smart-contract-suite) page.
+Burn and buyback mechanics can help a sink work, but they do not replace a budget; our [token burn mechanisms](/services/token-burn-mechanisms) page covers them. Contract patterns for capped reward vouchers are on our [GameFi smart contract suite](/services/gamefi-smart-contract-suite) page.
 
 ## The Player Journey From First Session to Ownership
 
@@ -204,7 +204,7 @@ How an engagement runs:
 3. **Stress tests:** the scenarios above, with the design changed until it holds, and your counsel's questions listed.
 4. **Contracts and integration:** reward, item and claim contracts with caps, wallets in the background, and an independent audit of a frozen commit before launch.
 5. **Test cohort:** a limited launch, including a cohort without rewards, compared against the model.
-6. **Live operations:** a dashboard of currency created and spent, season-by-season adjustments through the same review, and [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **Live operations:** a dashboard of currency created and spent, season-by-season adjustments through the same review, and [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the model, the code, the keys, the data and every account throughout.
 
@@ -221,12 +221,12 @@ You get a written scope and estimate after a first call.
 
 ## Related
 
-- [GameFi development company](/service/gamefi-development-company) for the full blockchain game build.
+- [GameFi development company](/services/gamefi-development-company) for the full blockchain game build.
 - [Blockchain development for gaming](/industries/blockchain-development-gaming) for the industry overview, store rules and US law.
 - [GameFi vs traditional gaming](/comparison/gamefi-vs-traditional-gaming) for how the money models compare.
-- [GameFi smart contract suite](/service/gamefi-smart-contract-suite) for item, crafting and tournament contracts.
-- [Token burn mechanisms](/service/token-burn-mechanisms) for burn and buyback sinks.
-- [NFT game asset royalties](/service/nft-game-asset-royalties) for creator fees on item resales.
+- [GameFi smart contract suite](/services/gamefi-smart-contract-suite) for item, crafting and tournament contracts.
+- [Token burn mechanisms](/services/token-burn-mechanisms) for burn and buyback sinks.
+- [NFT game asset royalties](/services/nft-game-asset-royalties) for creator fees on item resales.
 - [How to integrate Chainlink VRF](/howto/how-to-integrate-chainlink-vrf) for provable randomness in drops and crafting.
 - [GameFi development FAQ](/faqs/gamefi-development-faq) for short definitions.
 - [Hire a GameFi developer](/hire/hire-gamefi-developer) if you need engineers on your team.

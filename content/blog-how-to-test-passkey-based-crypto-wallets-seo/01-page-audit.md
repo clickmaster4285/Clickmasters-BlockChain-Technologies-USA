@@ -1,6 +1,6 @@
 # 01 — Page audit, overlap audit and URL decision
 
-Date: 16 December 2026. Supporting article for `/service/biometric-wallet-authentication`.
+Date: 16 December 2026. Supporting article for `/services/biometric-wallet-authentication`.
 
 ## Target service page (read only, not changed)
 
@@ -15,11 +15,11 @@ Source: `content/biometric-wallet-authentication-seo/11-page-content.md` (about 
 
 | Existing page | Intent | Overlap with this article | Handling |
 |---|---|---|---|
-| /service/biometric-wallet-authentication | Commercial: build passkey wallet authentication | Same technology; explains design, not testing | Article links to it twice (CTA); does not target "biometric wallet authentication" |
+| /services/biometric-wallet-authentication | Commercial: build passkey wallet authentication | Same technology; explains design, not testing | Article links to it twice (CTA); does not target "biometric wallet authentication" |
 | /blogs/crypto-wallet-security-testing-checklist | Informational: wallet security testing in general (keys, derivation, signing, RPC, mobile, backend) | Shares "security testing" framing. Passkeys mentioned only twice; no WebAuthn ceremony, P-256 verifier or passkey transaction-binding tests | Article does not target "crypto wallet security testing"; links to it for wallet-wide tests |
-| /service/social-recovery-wallet | Commercial: guardian and recovery design | Passkeys as one signer type | Article keeps recovery to a short lifecycle subsection and links out |
-| /service/blockchain-qa-testing-strategy | Commercial: QA planning service | General test strategy, wallet E2E | Linked as a service, no topical overlap with WebAuthn specifics |
-| /service/hardware-wallet-integration | Commercial | Device-bound keys as a second signer | One contextual link in the lifecycle section |
+| /services/social-recovery-wallet | Commercial: guardian and recovery design | Passkeys as one signer type | Article keeps recovery to a short lifecycle subsection and links out |
+| /services/blockchain-qa-testing-strategy | Commercial: QA planning service | General test strategy, wallet E2E | Linked as a service, no topical overlap with WebAuthn specifics |
+| /services/hardware-wallet-integration | Commercial | Device-bound keys as a second signer | One contextual link in the lifecycle section |
 | /process/smart-contract-audit-process | Process | Contract review | Linked from the ERC-4337 section; article says tests do not replace an audit |
 | data/services.ts legacy biometric entry | Superseded by the content page | n/a | None |
 

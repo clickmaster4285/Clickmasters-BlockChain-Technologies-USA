@@ -39,7 +39,7 @@
 | You own code, keys, infrastructure and vendor accounts | Approved (client ownership) |
 | Independent audit of a frozen commit before launch (for any smart contract code) | Approved |
 | Four ways to work | Approved |
-| Engineering firm, not a law firm or compliance provider; no filing role | Required disclaimer; matches `/service/crypto-exchange-development` |
+| Engineering firm, not a law firm or compliance provider; no filing role | Required disclaimer; matches `/services/crypto-exchange-development` |
 | Providers named (Chainalysis, TRM Labs, Elliptic) | "Examples, not endorsements"; no integration or partnership claimed |
 
 ## Not used

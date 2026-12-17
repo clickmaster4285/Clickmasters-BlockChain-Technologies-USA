@@ -13,11 +13,11 @@
 
 | Audience | Evidence on the site | Typical questions on a solutions hub | What they need from the hub |
 |---|---|---|---|
-| **Business leaders evaluating blockchain** | /service/blockchain-consulting; comparison and business-case guides | "Can blockchain solve this? What are the options? What's the risk?" | Plain-language jobs, honest fit and alternatives, a consulting route |
+| **Business leaders evaluating blockchain** | /services/blockchain-consulting; comparison and business-case guides | "Can blockchain solve this? What are the options? What's the risk?" | Plain-language jobs, honest fit and alternatives, a consulting route |
 | **Product and technology teams** | Service pages, /technologies, architecture and specification guides | "Which kind of solution and stack? What's involved?" | Clear categories, links to technical detail, a stage-based route |
 | **Enterprise decision-makers** | /services/enterprise-blockchain-solutions; governance; vendor evaluation | "Is this viable across our partners? How do we govern it?" | Shared-records category, alternatives line, vendor evaluation, consulting |
-| **Founders and startups** | /service/blockchain-development-startups; DeFi, NFT, Web3, tokenization pages | "Which build path, how do we launch safely?" | Use-case categories, launch-readiness route |
-| **Banks and regulated financial institutions** | /service/blockchain-consulting-banks | "Digital assets strategy in a regulated bank" | Direct routing to the banks page |
+| **Founders and startups** | /services/blockchain-development-startups; DeFi, NFT, Web3, tokenization pages | "Which build path, how do we launch safely?" | Use-case categories, launch-readiness route |
+| **Banks and regulated financial institutions** | /services/blockchain-consulting-banks | "Digital assets strategy in a regulated bank" | Direct routing to the banks page |
 | **Industry-specific buyers** | 18 /industries guides | "What's relevant to healthcare / supply chain / real estate…?" | Industry entry points |
 | **Small businesses** | /industries/blockchain-for-small-business | "Is there anything practical for a small business?" | Single routing line |
 | **Teams with live systems** | QA, monitoring, upgrade and recovery pages | "How do we secure and run what we have?" | "Running in production" stage route |

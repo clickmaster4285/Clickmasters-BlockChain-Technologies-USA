@@ -57,7 +57,7 @@ Score each item for your product before choosing:
 4. **What does your team know?** A Solidity team ships faster on EVM; a Rust team ships faster on Solana.
 5. **Who are your users?** Institutions and DeFi power users tend to start from Ethereum; mobile and consumer users are often comfortable on Solana.
 
-If most answers point one way, follow them. If they split, launch on the chain that fits your first market and design your backend so a second chain can be added later. This Solana vs. Ethereum blockchain comparison is a starting point; our [blockchain consulting](/service/blockchain-consulting) team can run the same checklist against your requirements, and our [Solana development](/technologies/solana-development) page covers what we build on Solana.
+If most answers point one way, follow them. If they split, launch on the chain that fits your first market and design your backend so a second chain can be added later. This Solana vs. Ethereum blockchain comparison is a starting point; our [blockchain consulting](/services/blockchain-consulting) team can run the same checklist against your requirements, and our [Solana development](/technologies/solana-development) page covers what we build on Solana.
 
 ## FAQ
 

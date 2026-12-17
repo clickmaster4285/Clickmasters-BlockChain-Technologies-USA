@@ -1,13 +1,13 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
-Page type: service page (no nav item). Grant management page for grantmakers (private and community foundations, intermediaries, federal pass-through entities) and grantees (nonprofits receiving restricted and conditional grants): tranche and milestone releases against evidence, restricted funds tracking, reports to funders and an audit trail. Sits beside /comparison/blockchain-nonprofit-solutions (nonprofit overview, donation transparency) and /service/blockchain-nonprofit-donor-engagement (fundraising, donor-facing transparency, crypto donations), and links down to smart contract and audit pages.
+Page type: service page (no nav item). Grant management page for grantmakers (private and community foundations, intermediaries, federal pass-through entities) and grantees (nonprofits receiving restricted and conditional grants): tranche and milestone releases against evidence, restricted funds tracking, reports to funders and an audit trail. Sits beside /comparison/blockchain-nonprofit-solutions (nonprofit overview, donation transparency) and /services/blockchain-nonprofit-donor-engagement (fundraising, donor-facing transparency, crypto donations), and links down to smart contract and audit pages.
 SEO title: Blockchain Grant Management for Nonprofits | Clickmasters
 Meta description: Blockchain grant management for foundations and nonprofits: tranche releases against evidence, restricted fund tracking, funder reports and an audit trail.
-URL: /service/blockchain-nonprofit-grant-management
+URL: /services/blockchain-nonprofit-grant-management
 Breadcrumb: Home › Services › Blockchain Grant Management
 Primary keyword: blockchain grant management (secondary: blockchain for nonprofit grant management, grant disbursement tracking, milestone-based grant payments, smart contract grant tranches, restricted funds tracking, grant audit trail, grant reporting to funders, subrecipient monitoring)
-Not targeted (owned elsewhere): "blockchain for nonprofits" / donation tracking overview (/comparison/blockchain-nonprofit-solutions), donor engagement, fundraising, donor-facing impact transparency and crypto donations incl. Form 8283 and appraisals (/service/blockchain-nonprofit-donor-engagement), "blockchain grants" / Web3 ecosystem grant funding for builders (/resources/blockchain-grant-funding), "blockchain for government" (/industries/blockchain-development-government), "smart contract development" (/service/smart-contract-development), "smart contract development cost" (/cost/smart-contract-development-cost), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost), "smart contract audit process" (/process/smart-contract-audit-process), wallet key management (/process/crypto-wallet-key-management).
+Not targeted (owned elsewhere): "blockchain for nonprofits" / donation tracking overview (/comparison/blockchain-nonprofit-solutions), donor engagement, fundraising, donor-facing impact transparency and crypto donations incl. Form 8283 and appraisals (/services/blockchain-nonprofit-donor-engagement), "blockchain grants" / Web3 ecosystem grant funding for builders (/resources/blockchain-grant-funding), "blockchain for government" (/industries/blockchain-development-government), "smart contract development" (/services/smart-contract-development), "smart contract development cost" (/cost/smart-contract-development-cost), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost), "smart contract audit process" (/process/smart-contract-audit-process), wallet key management (/process/crypto-wallet-key-management).
 Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code only), four ways to work, written scope and estimate after a first call. No foundations, nonprofits or agencies claimed as clients; every named program is a public example with no relationship. Price: labelled starting points copied from /cost/smart-contract-development-cost and /cost/enterprise-blockchain-cost. Not legal, tax or accounting advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
@@ -23,7 +23,7 @@ Company claims: approved "since 2022", "1,000+ projects", one project lead, clie
 
 > - **Who this is for:** grants, finance and program leads at foundations and intermediaries that make grants in stages, nonprofits that pass federal or foundation money on to subrecipients, and grantees that report on restricted funds to several funders.
 > - **The short version:** grant rules already ask for what a shared ledger is good at: money released no faster than it is needed, restrictions tracked until they are met, reports that tie to the books, and records kept for years. Blockchain helps when several organizations need the same record and none wants to rely on the other's database. When one organization holds all the records, a well-run grants system is usually enough, and we will say so.
-> - **What this page is not:** fundraising, donor-facing impact transparency and crypto donations are on our [blockchain for nonprofit donor engagement](/service/blockchain-nonprofit-donor-engagement) page. Finding grants for a Web3 project is covered in our [blockchain grant funding guide](/resources/blockchain-grant-funding).
+> - **What this page is not:** fundraising, donor-facing impact transparency and crypto donations are on our [blockchain for nonprofit donor engagement](/services/blockchain-nonprofit-donor-engagement) page. Finding grants for a Web3 project is covered in our [blockchain grant funding guide](/resources/blockchain-grant-funding).
 
 ---
 
@@ -225,7 +225,7 @@ Your counsel decides what counts as a match and how to act on it; the system mak
 |---|---|
 | No blockchain: a grants system with an audit log | One organization holds all records and funders accept its reports. Often the right answer |
 | Hash anchoring to a public chain | You want outside proof that records have not changed, without anyone else running infrastructure |
-| Permissioned ledger shared by funders and grantees | Several organizations sign their own entries and none wants to depend on another's database. Our [enterprise blockchain governance](/service/enterprise-blockchain-governance) page covers how members are added and removed |
+| Permissioned ledger shared by funders and grantees | Several organizations sign their own entries and none wants to depend on another's database. Our [enterprise blockchain governance](/services/enterprise-blockchain-governance) page covers how members are added and removed |
 | Public chain with stablecoin payments | Grants paid in digital dollars to grantees who can hold and convert them, often across borders |
 
 ## Mistakes We Correct
@@ -263,10 +263,10 @@ How an engagement runs:
 
 1. **Discovery:** which grants and funders, who approves what today, which systems hold the records, and what your auditors and funders ask for.
 2. **Specification:** each grant term, condition, restriction and report written down with its owner, reviewed by your finance lead and auditors.
-3. **Build:** the ledger or anchoring service, the [smart contracts](/service/smart-contract-development) if money moves on-chain, and connectors to your grants and accounting systems, using the patterns in our guide to [integrating blockchain with an existing business](/howto/how-to-integrate-blockchain-existing-business).
+3. **Build:** the ledger or anchoring service, the [smart contracts](/services/smart-contract-development) if money moves on-chain, and connectors to your grants and accounting systems, using the patterns in our guide to [integrating blockchain with an existing business](/howto/how-to-integrate-blockchain-existing-business).
 4. **Testing:** a full grant cycle from award to closeout, a grant ended early, a sanctions match, a lost key and a corrected entry.
 5. **Launch:** smart contract code is independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** new grant programs, funders and rule changes go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** new grant programs, funders and rule changes go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the keys, the data and every account throughout.
 
@@ -285,11 +285,11 @@ You get a written scope and estimate after a first call.
 ## Related
 
 - [Blockchain for nonprofits](/comparison/blockchain-nonprofit-solutions) for an overview of donation transparency and impact verification.
-- [Blockchain for nonprofit donor engagement](/service/blockchain-nonprofit-donor-engagement) for fundraising, donor-facing transparency and crypto donations.
+- [Blockchain for nonprofit donor engagement](/services/blockchain-nonprofit-donor-engagement) for fundraising, donor-facing transparency and crypto donations.
 - [Blockchain for government](/industries/blockchain-development-government) for public agencies that make or receive federal grants.
-- [Smart contract development](/service/smart-contract-development) for the contracts behind on-chain tranche payments.
+- [Smart contract development](/services/smart-contract-development) for the contracts behind on-chain tranche payments.
 - [Wallet key management](/process/crypto-wallet-key-management) for multisig and recovery design.
-- [Enterprise blockchain governance](/service/enterprise-blockchain-governance) for ledgers shared by several funders.
+- [Enterprise blockchain governance](/services/enterprise-blockchain-governance) for ledgers shared by several funders.
 - [Nonprofit grant cost allocation](/blogs/nonprofit-grant-cost-allocation) for splitting shared costs across grants and reconciling them.
 - [Blockchain grant funding guide](/resources/blockchain-grant-funding) if you are seeking grants for a Web3 project.
 

@@ -1,6 +1,6 @@
 # 01 — Page Audit
 
-**URL:** https://clickmastersblockchaintechnologies.com/service/nft-art-platform-development
+**URL:** https://clickmastersblockchaintechnologies.com/services/nft-art-platform-development
 **Audited:** 9 December 2026, from the source that renders the page (`data/services.ts` entry `nft-art-platform-development`, lines ~3120–3200; mirror text in `md/services/05_design_patterns_database_nft_art_esop_publishing.md` lines ~214–334 and `data/md-services.js` slug `design_patterns_database_nft_art_esop_publishing`). No content page was registered, so `app/service/[...slug]` rendered the legacy template. One `data/services.ts` entry for this slug (no duplicates).
 
 ## What the live page shows
@@ -13,7 +13,7 @@
 | `ArtNFTMarketplace` contract | Listings and `buy()` | **Does not compile** (solc 0.8.28: 4 "Undeclared identifier" errors — no imports for `IERC721` / `IERC2981`, no pragma). Logic flaws: `buy()` calls `royaltyInfo` on every NFT, so **any token without ERC-2981 reverts**; overpayment is kept, not refunded; royalty plus 2.5% fee can exceed price and revert; pays with `.transfer()` (2,300 gas), which can fail for multisig/contract wallets; listings stay "active" after the seller moves the token; no reentrancy guard or pull payments |
 | FAQ (1) | "Foundation, SuperRare … built durable value"; "reliable royalty enforcement (artists care deeply about this)" | Out of date: Foundation closed in April 2026; royalty enforcement on open marketplaces ended when OpenSea made creator fees optional (Aug 2023). Unsourced "hundreds that have failed" |
 | CTA | "Book a Free Strategy Call →" | Fine |
-| Internal links (data) | `/nft-development-company/`, `/nft-marketplace-seaport-integration/`, `/nft-royalty-enforcement/` | All three dead: root-level legacy paths (live pages are under `/service/`), and the last two slugs do not exist |
+| Internal links (data) | `/nft-development-company/`, `/nft-marketplace-seaport-integration/`, `/nft-royalty-enforcement/` | All three dead: root-level legacy paths (live pages are under `/services/`), and the last two slugs do not exist |
 | Schema | Service, FAQPage, BreadcrumbList declared | FAQPage with one outdated answer |
 
 ## Word count and depth

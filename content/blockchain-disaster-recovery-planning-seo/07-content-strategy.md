@@ -9,8 +9,8 @@ An engineering service page for teams that run blockchain products and need to g
 | Page | Angle |
 |---|---|
 | This page | Preparing for and recovering from major failures: recovery targets, signer and key recovery, pause/upgrade runbooks, failover, chain halts, third parties, drills |
-| `/service/blockchain-post-launch-support` | Ongoing operations: monitoring, incident response runbook, upgrades, new features |
-| `/service/blockchain-advisory-security` | Pillar across strategy, audits, keys, response; delegates recovery here |
+| `/services/blockchain-post-launch-support` | Ongoing operations: monitoring, incident response runbook, upgrades, new features |
+| `/services/blockchain-advisory-security` | Pillar across strategy, audits, keys, response; delegates recovery here |
 | `/process/crypto-wallet-key-management` | How keys are designed, held and used |
 | `/process/defi-protocol-security` | Pause, limits and timelocks as protocol design |
 | `/howto/how-to-set-up-blockchain-monitoring` | Alert tooling |

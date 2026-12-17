@@ -48,4 +48,4 @@
 | how to build a blockchain (network) from scratch | Different intent (Go/Python tutorials). Stated in the intro and Step 2, not targeted |
 | how to build a web3 app / application | Owned by the two `/howto/` pages (file 05) |
 | blockchain development process | Owned by `/process` |
-| dapp development company / services | Owned by `/service/dapp-development` |
+| dapp development company / services | Owned by `/services/dapp-development` |

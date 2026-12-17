@@ -31,10 +31,10 @@ The slug drops "from-scratch" to stay short; the H1 keeps the user's full title.
 
 | Anchor (exact) | Target | Exact link in | Second link (partner section) | Rendered total* |
 |---|---|---|---|---|
-| blockchain application development services | /service/blockchain-development-services | Intro | "blockchain development" | 5 |
-| custom blockchain development | /service/cosmos-sdk-appchain-development | Step 2 | "application-specific chains" | 4 |
-| Web3 mobile app development | /service/web3-mobile-app-development | Step 6 | "mobile apps for blockchain products" | 4 |
-| smart contract development services | /service/smart-contract-development | Step 4 | "smart contracts and audit preparation" | 5 |
+| blockchain application development services | /services/blockchain-development-services | Intro | "blockchain development" | 5 |
+| custom blockchain development | /services/cosmos-sdk-appchain-development | Step 2 | "application-specific chains" | 4 |
+| Web3 mobile app development | /services/web3-mobile-app-development | Step 6 | "mobile apps for blockchain products" | 4 |
+| smart contract development services | /services/smart-contract-development | Step 4 | "smart contracts and audit preparation" | 5 |
 | enterprise blockchain solutions | /services/enterprise-blockchain-solutions | Step 2 | "permissioned networks for companies" | 5 |
 | blockchain oracle integration | /process/blockchain-oracle-integration | Step 3 | "oracles and integrations with existing systems" | 4 |
 
@@ -42,7 +42,7 @@ The slug drops "from-scratch" to stay short; the H1 keeps the user's full title.
 
 ## 4. Other internal links (24 unique in the body, all 200)
 
-`/blogs/what-is-blockchain-development`, `/blogs/blockchain-vs-traditional-software-development`, `/blogs/how-to-choose-the-right-blockchain`, `/blogs/blockchain-development-cost-factors`, `/process`, `/process/blockchain-architecture-design`, `/process/smart-contract-audit-process`, `/comparison/hardhat-vs-foundry`, `/listicles/best-blockchain-development-tools`, `/service/blockchain-qa-testing-strategy`, `/service/dapp-development`, `/cost/web3-development-cost`, `/cost/smart-contract-development-cost`, `/cost/blockchain-development-cost`, `/calculators/smart-contract-audit-preparation`, `/calculators/blockchain-development-cost-estimator`, `/howto/how-to-build-web3-app`, `/contact`, plus the six service targets.
+`/blogs/what-is-blockchain-development`, `/blogs/blockchain-vs-traditional-software-development`, `/blogs/how-to-choose-the-right-blockchain`, `/blogs/blockchain-development-cost-factors`, `/process`, `/process/blockchain-architecture-design`, `/process/smart-contract-audit-process`, `/comparison/hardhat-vs-foundry`, `/listicles/best-blockchain-development-tools`, `/services/blockchain-qa-testing-strategy`, `/services/dapp-development`, `/cost/web3-development-cost`, `/cost/smart-contract-development-cost`, `/cost/blockchain-development-cost`, `/calculators/smart-contract-audit-preparation`, `/calculators/blockchain-development-cost-estimator`, `/howto/how-to-build-web3-app`, `/contact`, plus the six service targets.
 
 ## 5. Inbound links added
 

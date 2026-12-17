@@ -19,7 +19,7 @@
 
 ## Not targeted (owned elsewhere)
 
-- crypto exchange AML compliance, crypto exchange transaction monitoring, Travel Rule compliance, crypto AML software → `/service/crypto-exchange-aml-compliance`
-- crypto exchange KYC, identity verification → `/service/crypto-exchange-kyc-aml`
-- crypto exchange license, FinCEN MSB registration → `/service/crypto-exchange-regulatory-strategy`
+- crypto exchange AML compliance, crypto exchange transaction monitoring, Travel Rule compliance, crypto AML software → `/services/crypto-exchange-aml-compliance`
+- crypto exchange KYC, identity verification → `/services/crypto-exchange-kyc-aml`
+- crypto exchange license, FinCEN MSB registration → `/services/crypto-exchange-regulatory-strategy`
 - GENIUS Act → `/news/us-stablecoin-legislation`

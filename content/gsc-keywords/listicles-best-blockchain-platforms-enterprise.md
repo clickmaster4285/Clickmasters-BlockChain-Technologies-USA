@@ -75,7 +75,7 @@ Before you shortlist enterprise blockchain companies, send every candidate the s
 - Which parts of your proposal are licensed products, and which are open-source enterprise blockchain software we can run without you?
 - What will the network cost to operate each year after launch, and who carries the on-call duty?
 
-A vendor that cannot answer the last two questions plainly is selling a pilot, not a system. Many platform stewards and vendors exhibit at the events in our [blockchain conferences 2026](/resources/top-blockchain-conferences) guide, which is a practical place to ask them. Our [enterprise blockchain governance](/service/enterprise-blockchain-governance) work covers the participant and upgrade rules that these answers depend on.
+A vendor that cannot answer the last two questions plainly is selling a pilot, not a system. Many platform stewards and vendors exhibit at the events in our [blockchain conferences 2026](/resources/top-blockchain-conferences) guide, which is a practical place to ask them. Our [enterprise blockchain governance](/services/enterprise-blockchain-governance) work covers the participant and upgrade rules that these answers depend on.
 
 ## How the top enterprise blockchain platforms compare on cost to run
 

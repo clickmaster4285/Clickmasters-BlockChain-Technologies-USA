@@ -6,7 +6,7 @@ Meta description: How to plan an enterprise blockchain proof of concept: scope, 
 URL: /blogs/enterprise-blockchain-proof-of-concept
 Breadcrumb: Home › Blog › Enterprise Blockchain Proof of Concept
 Primary keyword: enterprise blockchain proof of concept; secondary: blockchain PoC, blockchain pilot success criteria, blockchain PoC checklist, blockchain go/no-go decision
-Supports: /services/enterprise-blockchain-solutions. Not targeted: business case writing (/howto/how-to-write-blockchain-business-case), integration how-to (/howto/how-to-integrate-blockchain-existing-business), Fabric setup (/howto/how-to-set-up-hyperledger-fabric), vendor choice (/blogs/how-to-choose-a-blockchain-development-company), governance (/service/enterprise-blockchain-governance).
+Supports: /services/enterprise-blockchain-solutions. Not targeted: business case writing (/howto/how-to-write-blockchain-business-case), integration how-to (/howto/how-to-integrate-blockchain-existing-business), Fabric setup (/howto/how-to-set-up-hyperledger-fabric), vendor choice (/blogs/how-to-choose-a-blockchain-development-company), governance (/services/enterprise-blockchain-governance).
 Author: Clickmasters Blockchain Team · Published 12 December 2026
 Company claims: none. No benchmarks, savings, client names or outcomes.
 -->
@@ -165,7 +165,7 @@ A PoC doesn't need a full consortium agreement, but it should test whether one i
 - how costs will be shared in production
 - how disputes are resolved, and what happens when a member leaves
 
-If partners can't agree on these questions in principle during the PoC, they are unlikely to agree later, and that is itself a result. Our [enterprise blockchain governance](/service/enterprise-blockchain-governance) service covers the full design.
+If partners can't agree on these questions in principle during the PoC, they are unlikely to agree later, and that is itself a result. Our [enterprise blockchain governance](/services/enterprise-blockchain-governance) service covers the full design.
 
 ---
 
@@ -296,7 +296,7 @@ That's a valid and useful result. Record the evidence and consider a shared data
 
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions): permissioned networks, integration and operations
 - [How to write a blockchain business case](/howto/how-to-write-blockchain-business-case): turning PoC evidence into an investment case
-- [Enterprise blockchain governance](/service/enterprise-blockchain-governance): consortium rules and membership
+- [Enterprise blockchain governance](/services/enterprise-blockchain-governance): consortium rules and membership
 - [Enterprise blockchain cost guide](/cost/enterprise-blockchain-cost): what pilots and production networks cost
 - [How to choose a blockchain development company](/blogs/how-to-choose-a-blockchain-development-company): checking vendors before you commit
 

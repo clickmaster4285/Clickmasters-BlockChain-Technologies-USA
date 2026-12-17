@@ -9,7 +9,7 @@
 | Title | Chattanooga Blockchain Development Company \| Clickmasters | 57 chars; passes `check-titles` (≤60, ≤561px) |
 | Description | Remote blockchain development for Chattanooga carriers, shippers and cargo insurers: shared freight claim records, salvage trails, no local office. | 147 chars (validator limit 155; target ≤152) |
 | H1 | Blockchain Development Company for Chattanooga: Freight Claim Records, Delivery Exceptions and Salvage Trails | Primary keyword at the start |
-| URL | /service/blockchain-development-company-chattanooga | Unchanged |
+| URL | /services/blockchain-development-company-chattanooga | Unchanged |
 | Breadcrumb | Home › Services › Blockchain Development in Chattanooga | One BreadcrumbList |
 | OG | og-blockchain-development-company-chattanooga.webp (1200×630) | Rendered in `og:image` |
 
@@ -41,16 +41,16 @@
 | /industries/blockchain-development-logistics | blockchain development for logistics | Claim H2, Related |
 | /industries/blockchain-development-supply-chain | Blockchain development for supply chain | Related |
 | /services/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related |
-| /service/blockchain-consulting | Blockchain consulting | Related |
-| /service/hyperledger-fabric-network-setup | Hyperledger Fabric | How We Build It |
+| /services/blockchain-consulting | Blockchain consulting | Related |
+| /services/hyperledger-fabric-network-setup | Hyperledger Fabric | How We Build It |
 | /process/blockchain-architecture-design | blockchain architecture design | How We Build It |
 | /process/smart-contract-audit-process | smart contract audit process | How We Build It |
-| /service/blockchain-post-launch-support | blockchain maintenance and support | How We Build It |
+| /services/blockchain-post-launch-support | blockchain maintenance and support | How We Build It |
 | /tools/blockchain-technical-due-diligence | blockchain technical due diligence | How We Build It |
 | /cost/enterprise-blockchain-cost | enterprise blockchain cost guide | Cost, Related |
-| /service/blockchain-development-company-knoxville, -huntsville, -fort-collins, -shreveport, -laredo, -corpus-christi | in Knoxville / Huntsville / … | Related |
+| /services/blockchain-development-company-knoxville, -huntsville, -fort-collins, -shreveport, -laredo, -corpus-christi | in Knoxville / Huntsville / … | Related |
 
-Not linked: `/locations/blockchain-development-nashville` (unsourced figures); `/service/blockchain-insurance-claims-processing` (already 301 to the insurance page); case studies (avoid implying local work).
+Not linked: `/locations/blockchain-development-nashville` (unsourced figures); `/services/blockchain-insurance-claims-processing` (already 301 to the insurance page); case studies (avoid implying local work).
 
 ## External links (dated, primary where possible)
 

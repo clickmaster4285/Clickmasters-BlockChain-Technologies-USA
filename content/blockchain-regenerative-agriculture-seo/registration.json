@@ -2,7 +2,7 @@
   "key": "blockchain-regenerative-agriculture",
   "source": "blockchain-regenerative-agriculture-seo/11-page-content.md",
   "h1": "Blockchain for Regenerative Agriculture: Practice Verification, Soil Carbon MRV and Credits",
-  "path": "/service/blockchain-regenerative-agriculture",
+  "path": "/services/blockchain-regenerative-agriculture",
   "navLabel": "Blockchain for Regenerative Agriculture",
   "kicker": "Industry Solutions",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

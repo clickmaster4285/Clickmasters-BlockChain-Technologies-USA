@@ -6,7 +6,7 @@
 
 **web3 and digital asset development**, with **digital asset development services** as co-primary.
 
-Why: it matches the nav label ("Web3 & Digital Assets"), the exact phrase shows no agency service page in results (file 02), and it is broader than every child's primary keyword. "web3 development services" is **not** used as a phrase: it is the co-primary of `/service/web3-development-company`.
+Why: it matches the nav label ("Web3 & Digital Assets"), the exact phrase shows no agency service page in results (file 02), and it is broader than every child's primary keyword. "web3 development services" is **not** used as a phrase: it is the co-primary of `/services/web3-development-company`.
 
 ## 2. Secondary keywords (10)
 

@@ -15,7 +15,7 @@ No [CONFIRM] items are in this file. Company claims are limited to the approved 
 
 **To choose the right blockchain for your business, first confirm that several parties need a shared record that no single one of them controls. Then pick the network model (public chain, layer 2, appchain or permissioned ledger), score two or three platforms against your hard requirements, and test the riskiest assumption before you commit.**
 
-This guide turns that answer into a method you can use: a test for whether you need a blockchain at all, nine selection criteria, a scoring worksheet, dated profiles of the main platforms as of December 2026, a map from common business use cases to platform types, and the step-by-step selection process that comes before any of our [blockchain development solutions](/service/blockchain-development-services) are scoped. If you are new to the field, read [what blockchain development is](/blogs/what-is-blockchain-development) first.
+This guide turns that answer into a method you can use: a test for whether you need a blockchain at all, nine selection criteria, a scoring worksheet, dated profiles of the main platforms as of December 2026, a map from common business use cases to platform types, and the step-by-step selection process that comes before any of our [blockchain development solutions](/services/blockchain-development-services) are scoped. If you are new to the field, read [what blockchain development is](/blogs/what-is-blockchain-development) first.
 
 > - **Start with trust, not technology:** who must be able to check the record without having to trust you?
 > - **Pick the model before the platform:** public layer 1, Ethereum layer 2, appchain or permissioned ledger.
@@ -28,13 +28,13 @@ This guide turns that answer into a method you can use: a test for whether you n
 
 Most teams ask "which blockchain?" as if they were picking a cloud region. In practice the question bundles five decisions, and they are easier to make in order because each one narrows the next.
 
-1. **The network model.** Your records can sit on a public chain, on an Ethereum layer 2, on one of the [custom blockchain networks](/service/cosmos-sdk-appchain-development) built for a single application, or on a permissioned ledger shared by known companies.
+1. **The network model.** Your records can sit on a public chain, on an Ethereum layer 2, on one of the [custom blockchain networks](/services/cosmos-sdk-appchain-development) built for a single application, or on a permissioned ledger shared by known companies.
 2. **The platform.** Within that model you pick a specific network or framework: Ethereum, Base or Arbitrum, Solana, a Cosmos SDK chain, Hyperledger Fabric or Besu.
-3. **The contract layer.** The platform fixes the language your business rules are written in (Solidity, Rust or Go), and with it the pool of engineers and auditors. Anyone comparing [smart contract development service providers](/service/smart-contract-development) should check that the provider has shipped audited code in that language.
-4. **The app and wallet layer.** Wallet support, embedded sign-in options and app-store rules differ by chain, so [blockchain application development](/service/web3-mobile-app-development) has to be scoped together with the platform, not after it.
+3. **The contract layer.** The platform fixes the language your business rules are written in (Solidity, Rust or Go), and with it the pool of engineers and auditors. Anyone comparing [smart contract development service providers](/services/smart-contract-development) should check that the provider has shipped audited code in that language.
+4. **The app and wallet layer.** Wallet support, embedded sign-in options and app-store rules differ by chain, so [blockchain application development](/services/web3-mobile-app-development) has to be scoped together with the platform, not after it.
 5. **The integration layer.** Oracles, bridges, ERP connectors and payment rails vary by platform. For many companies, the available [blockchain integration solutions](/process/blockchain-oracle-integration) decide the matter, because a ledger that existing systems cannot write to will not be used.
 
-For businesses, the fifth decision often carries the most weight. In [enterprise blockchain development](/services/enterprise-blockchain-solutions), connecting the ledger to ERP, identity and finance systems usually costs more than running the chain itself (see criterion 8 below). Our [blockchain engineering](/service/blockchain-engineering) overview shows how these layers fit together as one system.
+For businesses, the fifth decision often carries the most weight. In [enterprise blockchain development](/services/enterprise-blockchain-solutions), connecting the ledger to ERP, identity and finance systems usually costs more than running the chain itself (see criterion 8 below). Our [blockchain engineering](/services/blockchain-engineering) overview shows how these layers fit together as one system.
 
 ## Step Zero: Do You Need a Blockchain at All?
 
@@ -58,7 +58,7 @@ The network model decides who runs the infrastructure, who can read the data and
 |---|---|---|---|---|---|
 | Public layer 1 (Ethereum, Solana, BNB Chain, Avalanche C-Chain) | Validators the protocol admits; sets range from open to small and elected | Anyone | Market-priced fees; protocol rules set by the network's community | Assets must be publicly verifiable or tradable, and users bring their own wallets | Data is public by default; fees and upgrades are outside your control |
 | Ethereum layer 2 (Base, Arbitrum and others) | A sequencer orders transactions; Ethereum settles them | Anyone | Low fees; you accept the rollup's sequencer and upgrade arrangements | Consumer apps, payments and DeFi that want Ethereum's assets at lower cost | Withdrawal delays, sequencer outages and liquidity split across many layer 2s |
-| Appchain (Cosmos SDK, Avalanche L1) | Validators you recruit, or a known set | Public or restricted | You set fees, transaction ordering and governance | The product needs its own ordering, fee model or protocol-level rules | You fund validator security, relayers and upgrades for the life of the chain; see [custom chain development](/service/cosmos-sdk-appchain-development) |
+| Appchain (Cosmos SDK, Avalanche L1) | Validators you recruit, or a known set | Public or restricted | You set fees, transaction ordering and governance | The product needs its own ordering, fee model or protocol-level rules | You fund validator security, relayers and upgrades for the life of the chain; see [custom chain development](/services/cosmos-sdk-appchain-development) |
 | Permissioned ledger (Hyperledger Fabric, Besu, Corda) | Known member organizations | Members only, with private channels or data | No public fees; members share running costs | Known companies share records that must stay private | Consortium governance and onboarding; little public liquidity; see our [enterprise blockchain](/services/enterprise-blockchain-solutions) work |
 
 Hybrid designs are common. A permissioned network can publish hashes of its records to a public chain as an independent timestamp, and a public-chain product can keep customer data in an ordinary database. Corda networks, for example, can now connect to Solana through an on-chain notary that R3 and SIX Group presented in August 2026; Corda Enterprise 4.14 includes the Solana notary ([Genfinity](https://genfinity.io/2026/08/18/corda-networks-connect-to-solana-public-liquidity/), 18 August 2026).
@@ -168,9 +168,9 @@ The same criteria produce patterns you can recognize. Use this table as a starti
 | Settlement between banks or institutions | Permissioned ledger, or a public chain with permissioned tokens | Corda, Besu, Ethereum | What regulators expect and which networks counterparties already use |
 | Stablecoin payments and payouts | Public layer 1 or layer 2 | Base, Arbitrum, Solana, Polygon PoS | Where your stablecoin and payment partners already settle; fees under load |
 | Tokenized funds and real-world assets | Public chain, with transfer rules in the token contract | Ethereum and its layer 2s, Solana | Investor eligibility rules, custodian support and access to secondary markets |
-| Loyalty, ticketing and digital collectibles | Layer 2 or low-fee layer 1 | Base, Polygon PoS, Solana | Wallet onboarding and app-store rules; scope [wallet-based mobile apps](/service/web3-mobile-app-development) with the chain |
+| Loyalty, ticketing and digital collectibles | Layer 2 or low-fee layer 1 | Base, Polygon PoS, Solana | Wallet onboarding and app-store rules; scope [wallet-based mobile apps](/services/web3-mobile-app-development) with the chain |
 | DeFi products | Wherever the liquidity is | Ethereum, Arbitrum, Base, Solana | Liquidity, oracle coverage and the audit market |
-| Order books and high-frequency matching | Appchain or high-throughput layer 1 | Cosmos SDK, Solana | Control over ordering and fees; see [appchain development](/service/cosmos-sdk-appchain-development) |
+| Order books and high-frequency matching | Appchain or high-throughput layer 1 | Cosmos SDK, Solana | Control over ordering and fees; see [appchain development](/services/cosmos-sdk-appchain-development) |
 | Credentials and records with personal data | Permissioned, with only hashes or references on-chain | Fabric, Besu | GDPR erasure rights and the impact assessment |
 | Games | Layer 2, appchain or Avalanche L1 | Base, Arbitrum, Avalanche, Cosmos SDK | Transaction volume and who pays the fees |
 
@@ -192,9 +192,9 @@ Platform selection fits inside the first three phases of our [blockchain develop
 4. **Choose the network model.** Public layer 1, layer 2, appchain or permissioned, using the table above.
 5. **Shortlist and score.** Two or three platforms, scored with the matrix, every score dated and sourced.
 6. **Decide data placement, keys and exit.** What goes on-chain, who holds admin keys and how you would migrate if the platform changes.
-7. **Prove the riskiest part.** Build a thin slice on a testnet: realistic load, the privacy design, one integration or wallet onboarding. Teams that bring in [smart contract development](/service/smart-contract-development) at this stage should keep the proof small and throwaway.
+7. **Prove the riskiest part.** Build a thin slice on a testnet: realistic load, the privacy design, one integration or wallet onboarding. Teams that bring in [smart contract development](/services/smart-contract-development) at this stage should keep the proof small and throwaway.
 
-As a budget guide, an architecture and scoping sprint for one product on one chain costs $8,000–$20,000 over 2–3 weeks, and a full architecture design covering several services, custody or compliance needs, or more than one chain costs $25,000–$60,000 over 4–8 weeks (see [blockchain architecture design](/process/blockchain-architecture-design)). Enterprise teams often begin with a standalone use-case assessment, which our enterprise cost guide prices at $15,000–$30,000 over 2–4 weeks. Once the platform is chosen, the same decision record becomes the brief for the build on our [blockchain development services](/service/blockchain-development-services) page.
+As a budget guide, an architecture and scoping sprint for one product on one chain costs $8,000–$20,000 over 2–3 weeks, and a full architecture design covering several services, custody or compliance needs, or more than one chain costs $25,000–$60,000 over 4–8 weeks (see [blockchain architecture design](/process/blockchain-architecture-design)). Enterprise teams often begin with a standalone use-case assessment, which our enterprise cost guide prices at $15,000–$30,000 over 2–4 weeks. Once the platform is chosen, the same decision record becomes the brief for the build on our [blockchain development services](/services/blockchain-development-services) page.
 
 ## Common Mistakes When Choosing a Blockchain
 
@@ -219,9 +219,9 @@ A good partner shortens the selection, but it should not have a favorite platfor
 - **Is integration scoped by name?** ERP, identity, wallet and payment providers should be listed, not left "to be confirmed".
 - **Who will own the keys and code?** Repositories, deployer wallets and admin multisigs should be in your name.
 
-For a fuller checklist, see [how to choose a blockchain development company](/howto/how-to-choose-blockchain-development-company). If you want an independent recommendation before committing to any build, our [blockchain consulting](/service/blockchain-consulting) service covers feasibility, platform and vendor decisions.
+For a fuller checklist, see [how to choose a blockchain development company](/howto/how-to-choose-blockchain-development-company). If you want an independent recommendation before committing to any build, our [blockchain consulting](/services/blockchain-consulting) service covers feasibility, platform and vendor decisions.
 
-Clickmasters, founded in 2022, has delivered 1,000+ projects. Once a platform is chosen, the work moves to building on it: [smart contract development](/service/smart-contract-development) for the on-chain rules, [mobile blockchain app development](/service/web3-mobile-app-development) for the customer-facing side, and [integration work](/process/blockchain-oracle-integration) that connects the chain to your data and systems.
+Clickmasters, founded in 2022, has delivered 1,000+ projects. Once a platform is chosen, the work moves to building on it: [smart contract development](/services/smart-contract-development) for the on-chain rules, [mobile blockchain app development](/services/web3-mobile-app-development) for the customer-facing side, and [integration work](/process/blockchain-oracle-integration) that connects the chain to your data and systems.
 
 ## Frequently Asked Questions
 
@@ -274,7 +274,7 @@ Yes, but it costs a migration and usually a new audit. Moving between EVM-compat
 - [How blockchain is transforming industries](/blogs/how-blockchain-is-transforming-industries) for what works in production, what is still a pilot and what failed, sector by sector.
 - [What is blockchain development?](/blogs/what-is-blockchain-development): how blockchain software is built, from contracts to costs
 - [Blockchain platforms compared](/technologies): every platform we cover, grouped by type
-- [Blockchain engineering](/service/blockchain-engineering): all the layers of a blockchain system in one overview
+- [Blockchain engineering](/services/blockchain-engineering): all the layers of a blockchain system in one overview
 - [Public vs private blockchain](/comparison/public-vs-private-blockchain): the business trade-offs in depth
 - [Blockchain architecture design](/process/blockchain-architecture-design): the decisions to make before code
 - [Blockchain consensus mechanisms](/process/blockchain-consensus-mechanisms): how networks agree, and why it matters

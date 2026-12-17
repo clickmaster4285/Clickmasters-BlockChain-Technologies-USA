@@ -1,6 +1,6 @@
 # 09 — On-Page SEO
 
-**Date:** 1 December 2026 · **URL (retained):** https://clickmastersblockchaintechnologies.com/service/asset-tokenization-platform
+**Date:** 1 December 2026 · **URL (retained):** https://clickmastersblockchaintechnologies.com/services/asset-tokenization-platform
 
 ## 1. Core elements
 
@@ -9,7 +9,7 @@
 | **SEO title** | `Asset Tokenization Platform Development Company \| ClickMasters` | 62 characters (may truncate slightly on narrow SERPs; the brand is the part cut). Primary keyword first; "company" catches the commercial variant; brand spelled consistently. **Shorter fallback (54 chars):** `Asset Tokenization Platform Development \| ClickMasters` |
 | **Meta description** | `Asset tokenization platform development for real estate, funds, private credit and commodities: ERC-3643 tokens, KYC, registers, distributions and APIs.` | 152 characters. Replaces the "SEC-compliant" claim. Lists asset classes and concrete components. If editors prefer a CTA, shorten to: `Asset tokenization platform development for real estate, funds, credit and commodities: ERC-3643 tokens, KYC, registers and distributions. Book a call.` (151) |
 | **H1** | `Asset Tokenization Platform Development Company` | One H1. Differs slightly from the title (title adds the brand) |
-| **Canonical** | `https://clickmastersblockchaintechnologies.com/service/asset-tokenization-platform` | Unchanged, self-referencing |
+| **Canonical** | `https://clickmastersblockchaintechnologies.com/services/asset-tokenization-platform` | Unchanged, self-referencing |
 | **Robots** | `index, follow` | Unchanged |
 | **OG title** | `Asset Tokenization Platform Development \| ClickMasters` | |
 | **OG description** | `We build the full software stack behind tokenized assets: permissioned tokens, investor onboarding, ownership registers, distributions, custody connections and APIs.` | 165 characters (OG allows more) |

@@ -22,16 +22,16 @@ const INITIAL = 6;
 
 // Where each service lives on the site (same targets as the "What We Do" menu).
 const HREF: Record<string, string> = {
-  "blockchain-consulting-services": "/service/blockchain-consulting",
-  "custom-blockchain-development": "/service/cosmos-sdk-appchain-development",
-  "blockchain-app-development": "/service/web3-mobile-app-development",
-  "smart-contract-development": "/service/smart-contract-development",
+  "blockchain-consulting-services": "/services/blockchain-consulting",
+  "custom-blockchain-development": "/services/cosmos-sdk-appchain-development",
+  "blockchain-app-development": "/services/web3-mobile-app-development",
+  "smart-contract-development": "/services/smart-contract-development",
   "enterprise-blockchain-development":
     "/services/enterprise-blockchain-solutions",
-  "blockchain-platform-development": "/service/blockchain-development-services",
-  "dapp-development": "/service/dapp-development",
-  "nft-marketplace-development": "/service/nft-development-company",
-  "crypto-wallet-development": "/service/crypto-wallet-development",
+  "blockchain-platform-development": "/services/blockchain-development-services",
+  "dapp-development": "/services/dapp-development",
+  "nft-marketplace-development": "/services/nft-development-company",
+  "crypto-wallet-development": "/services/crypto-wallet-development",
   "token-development": "/howto/how-to-launch-a-token",
   "blockchain-integration-services": "/process/blockchain-oracle-integration",
   "blockchain-security-audits": "/process/smart-contract-audit-process",
@@ -39,7 +39,7 @@ const HREF: Record<string, string> = {
 
 const services = blockchainServices.map((s) => ({
   ...s,
-  href: HREF[s.slug] ?? "/service",
+  href: HREF[s.slug] ?? "/services",
 }));
 
 const num = (i: number) => String(i + 1).padStart(2, "0");
@@ -313,7 +313,7 @@ export function Services() {
                 />
               </button>
               <Link
-                href="/service"
+                href="/services"
                 className="inline-flex items-center gap-1.5 text-sm font-semibold text-amber-400 outline-none hover:text-amber-300 focus-visible:ring-2 focus-visible:ring-amber-300"
               >
                 Browse every service page

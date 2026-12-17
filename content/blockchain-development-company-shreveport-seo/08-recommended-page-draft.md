@@ -9,7 +9,7 @@
 | SEO title | Shreveport Blockchain Development Company \| Clickmasters (56 chars, passes the 561px check) |
 | Meta description | Remote blockchain development for Shreveport-Bossier gas, healthcare and freight teams: royalty records, PHI kept off-chain, no local office. (141 chars) |
 | H1 | Blockchain Development Company for Shreveport-Bossier: Gas Royalty Records, Healthcare Credentials and Freight Custody |
-| URL | /service/blockchain-development-company-shreveport (unchanged; no /faqs redirect exists for this slug) |
+| URL | /services/blockchain-development-company-shreveport (unchanged; no /faqs redirect exists for this slug) |
 | Breadcrumb | Home › Services › Blockchain Development in Shreveport |
 | Kicker | Shreveport, Louisiana |
 | OG image | /images/blockchain-development-company-shreveport/og-blockchain-development-company-shreveport.webp |
@@ -100,7 +100,7 @@ Education and health services is the second-largest supersector in the metro. Tw
 | Patient consent | A consent event: a pseudonymous reference, the type of consent, the date and who recorded it | Any protected health information, including names, record numbers and diagnoses |
 | Access to shared records | Which organization's system accessed which record reference, and when | The record contents, which stay in the clinical system |
 
-Patient data never goes on a ledger, encrypted or not: a ledger is copied to every node and cannot be changed or deleted. The HIPAA Security Rule requires covered entities and business associates to "record and examine activity in information systems" that contain electronic protected health information and to protect it "from improper alteration or destruction" (45 CFR 164.312(b) and (c)(1), [eCFR](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-C/section-164.312), checked 10 December 2026). A ledger of access and consent events can support those duties; it does not satisfy them on its own, and your privacy officer decides how it fits your program. This is not legal or medical advice. For patient data exchange in depth, see [healthcare data exchange blockchain](/service/healthcare-data-exchange-blockchain).
+Patient data never goes on a ledger, encrypted or not: a ledger is copied to every node and cannot be changed or deleted. The HIPAA Security Rule requires covered entities and business associates to "record and examine activity in information systems" that contain electronic protected health information and to protect it "from improper alteration or destruction" (45 CFR 164.312(b) and (c)(1), [eCFR](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-C/section-164.312), checked 10 December 2026). A ledger of access and consent events can support those duties; it does not satisfy them on its own, and your privacy officer decides how it fits your program. This is not legal or medical advice. For patient data exchange in depth, see [healthcare data exchange blockchain](/services/healthcare-data-exchange-blockchain).
 
 ## Equipment and Freight Custody Records for Large Builds and Distribution
 
@@ -174,10 +174,10 @@ How an engagement runs:
 
 1. **Discovery:** the companies involved, the records they exchange, who verifies what, and what your counsel and privacy staff have decided.
 2. **Use case assessment:** whether a shared ledger is worth it compared with a portal or database; written either way.
-3. **Specification:** data map and on-chain field list, platform choice (usually a permissioned network such as [Hyperledger Fabric](/service/hyperledger-fabric-network-setup) or a private EVM network), hosting, governance rules and integrations; see [blockchain architecture design](/process/blockchain-architecture-design).
+3. **Specification:** data map and on-chain field list, platform choice (usually a permissioned network such as [Hyperledger Fabric](/services/hyperledger-fabric-network-setup) or a private EVM network), hosting, governance rules and integrations; see [blockchain architecture design](/process/blockchain-architecture-design).
 4. **Pilot build:** one production unit and its royalty statements, one credential type, or one equipment category, synthetic data first, then real data loaded by your team.
 5. **Launch:** smart contract code is independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** new partners, new record types and rule changes go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** new partners, new record types and rule changes go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, keys, data and cloud accounts throughout.
 
@@ -189,11 +189,11 @@ Our [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) lists a
 
 - [Blockchain development for energy](/industries/blockchain-development-energy) for energy certificates and trading.
 - [Blockchain development for healthcare](/industries/blockchain-development-healthcare) for healthcare use cases in depth.
-- [Healthcare data exchange blockchain](/service/healthcare-data-exchange-blockchain) for consent, record locators and audit trails.
+- [Healthcare data exchange blockchain](/services/healthcare-data-exchange-blockchain) for consent, record locators and audit trails.
 - [Blockchain development for logistics](/industries/blockchain-development-logistics) for freight and shipment networks.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks.
-- [Blockchain consulting](/service/blockchain-consulting) for a use case assessment on its own.
-- [Blockchain development in Huntsville](/service/blockchain-development-company-huntsville) and [in Fort Collins](/service/blockchain-development-company-fort-collins) for other city pages.
+- [Blockchain consulting](/services/blockchain-consulting) for a use case assessment on its own.
+- [Blockchain development in Huntsville](/services/blockchain-development-company-huntsville) and [in Fort Collins](/services/blockchain-development-company-fort-collins) for other city pages.
 - [Enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) for pilot and network ranges.
 
 ## FAQ

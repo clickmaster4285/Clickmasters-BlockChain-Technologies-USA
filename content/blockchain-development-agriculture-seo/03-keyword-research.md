@@ -54,7 +54,7 @@
 
 ## 6. Keywords deliberately not targeted here
 
-- "supply chain blockchain", "FSMA 204 blockchain" as head terms → owned by `/industries/blockchain-development-supply-chain` and `/service/blockchain-development-food-safety`.
-- "carbon credit tokenization", "regenerative agriculture blockchain" → `/service/blockchain-regenerative-agriculture`, `/service/commodity-tokenization`.
+- "supply chain blockchain", "FSMA 204 blockchain" as head terms → owned by `/industries/blockchain-development-supply-chain` and `/services/blockchain-development-food-safety`.
+- "carbon credit tokenization", "regenerative agriculture blockchain" → `/services/blockchain-regenerative-agriculture`, `/services/commodity-tokenization`.
 - "parametric insurance blockchain" as a head term → `/industries/blockchain-development-insurance`.
-- "blockchain for agriculture" (service-style phrasing) → currently the title of `/service/blockchain-development-agriculture`; see file 05 for the recommendation.
+- "blockchain for agriculture" (service-style phrasing) → currently the title of `/services/blockchain-development-agriculture`; see file 05 for the recommendation.

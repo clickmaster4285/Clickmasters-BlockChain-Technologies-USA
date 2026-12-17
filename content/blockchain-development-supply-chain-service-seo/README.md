@@ -1,6 +1,6 @@
-# /service/blockchain-development-supply-chain: Consolidation Package
+# /services/blockchain-development-supply-chain: Consolidation Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-supply-chain (legacy `slug: "blockchain-development-supply-chain"`, `data/services.ts` id 15, ~line 2077; duplicate entry ~line 11935)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-supply-chain (legacy `slug: "blockchain-development-supply-chain"`, `data/services.ts` id 15, ~line 2077; duplicate entry ~line 11935)
 **Prepared:** 8 December 2026
 **Status:** decision documented. **Lightweight package** (no content page, no draft): the URL does not own a distinct search intent. Nothing registered, no redirect added; `config/content-redirects.json`, `data/services.ts`, `next.config.mjs` and `middleware.ts` untouched. The owner decides on the redirect.
 
@@ -17,7 +17,7 @@
 
 - Same slug, topic and commercial intent as `/industries/blockchain-development-supply-chain`, whose package already owns both "blockchain development for supply chain" and "supply chain blockchain development company/services". Vendors rank one page per vendor for the service query (Cleveroad, Webisoft, Unicsoft, LeewayHertz, SoluLab, PixelPlex; search-tool results 8 Dec 2026), often on an `/industries/` URL; the bare term returns informational results (Deloitte, Oracle, arXiv) the industry page already serves.
 - Every legacy topic is a sourced section on the industry page. The legacy page's only unique content is unsourced figures ("200ms", "3 days → 45 minutes", "2–4 hours", ROI "80–90%", "75–90%", "11–14 months"; unrendered duplicate: "78%", "$800 and 4 hours") and "compliant" claims.
-- Narrower intents are owned: freight by the logistics industry page, FSMA depth by `/service/blockchain-development-food-safety`, DSCSA depth by `/service/blockchain-development-pharmaceutical`, platform by `/service/hyperledger-fabric-network-setup`. Repositioning ("traceability pilot", "EPCIS integration", consulting, anti-counterfeiting) was checked and rejected (file 05 §1.5).
+- Narrower intents are owned: freight by the logistics industry page, FSMA depth by `/services/blockchain-development-food-safety`, DSCSA depth by `/services/blockchain-development-pharmaceutical`, platform by `/services/hyperledger-fabric-network-setup`. Repositioning ("traceability pilot", "EPCIS integration", consulting, anti-counterfeiting) was checked and rejected (file 05 §1.5).
 - Target is the supply chain page, not logistics: the legacy page is about product traceability and FSMA/DSCSA, not freight movement.
 - Closes the "301 or reposition" question left open by the industry package (README Key findings 3, file 05 §3.1); same outcome as the healthcare twin.
 
@@ -25,15 +25,15 @@
 
 | From | To | Type |
 |---|---|---|
-| `/service/blockchain-development-supply-chain` | `/industries/blockchain-development-supply-chain` | 301 |
+| `/services/blockchain-development-supply-chain` | `/industries/blockchain-development-supply-chain` | 301 |
 
 ```json
-"/service/blockchain-development-supply-chain": "/industries/blockchain-development-supply-chain"
+"/services/blockchain-development-supply-chain": "/industries/blockchain-development-supply-chain"
 ```
 
 - **Where:** add that key to `config/content-redirects.json` → `redirects` (applied by `middleware.ts` in one hop; validated by `scripts/seo-validate.cjs`). Lowercase, no trailing slash. The destination is a live registered content page and is not itself a key, so there is no chain.
 - **Sitemap:** removed automatically (`lib/sitemap.ts` drops redirected keys).
-- **Listing and related cards:** `config/content-redirects.json` is read only by `middleware.ts` and `lib/sitemap.ts`. The `/service` listing and `lib/related-links.ts` keep producing links to the redirected URL while the slug is in `data/services.ts`. Retire **both** entries (id 15 ~2077–2186 and the duplicate ~11935–11972) when the redirect goes live, or make those generators skip redirected paths.
+- **Listing and related cards:** `config/content-redirects.json` is read only by `middleware.ts` and `lib/sitemap.ts`. The `/services` listing and `lib/related-links.ts` keep producing links to the redirected URL while the slug is in `data/services.ts`. Retire **both** entries (id 15 ~2077–2186 and the duplicate ~11935–11972) when the redirect goes live, or make those generators skip redirected paths.
 
 ## Internal links to repoint
 
@@ -41,11 +41,11 @@ Found by fetching all 553 sitemap/listing paths on the local server and grepping
 
 | # | Page | Source to edit | Current link | Action |
 |---|---|---|---|---|
-| 1 | `/industries/blockchain-development-logistics` | `content/blockchain-development-logistics-seo/11-page-content.md` ~247 (then `node scripts/content-pages/build.mjs`); same bullet in `data/industries.js` ~7564; draft `08-recommended-page-draft.md` ~271 | "Supply chain blockchain services" → this URL | Do **not** repoint to the supply chain industry page (already linked one line above, ~246). Replace the bullet with `[Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) for permissioned networks shared by shippers, brokers and carriers.` (the logistics page names Fabric in its platform table, ~155, without a link) |
-| 2 | `/service/enterprise-blockchain-solutions` | `content/enterprise-blockchain-solutions-seo/05-new-enterprise-blockchain-content.md` ~257 (then rebuild) | "See our work on [blockchain for supply chain]" | Repoint to `/industries/blockchain-development-supply-chain`, anchor "blockchain development for supply chain" (the page has no link to the industry page today) |
+| 1 | `/industries/blockchain-development-logistics` | `content/blockchain-development-logistics-seo/11-page-content.md` ~247 (then `node scripts/content-pages/build.mjs`); same bullet in `data/industries.js` ~7564; draft `08-recommended-page-draft.md` ~271 | "Supply chain blockchain services" → this URL | Do **not** repoint to the supply chain industry page (already linked one line above, ~246). Replace the bullet with `[Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) for permissioned networks shared by shippers, brokers and carriers.` (the logistics page names Fabric in its platform table, ~155, without a link) |
+| 2 | `/services/enterprise-blockchain-solutions` | `content/enterprise-blockchain-solutions-seo/05-new-enterprise-blockchain-content.md` ~257 (then rebuild) | "See our work on [blockchain for supply chain]" | Repoint to `/industries/blockchain-development-supply-chain`, anchor "blockchain development for supply chain" (the page has no link to the industry page today) |
 | 3 | `/process/blockchain-oracle-integration` | `content/blockchain-oracle-integration-seo/05-new-blockchain-oracle-integration-content.md` ~288 (then rebuild) | "See [blockchain for supply chain]" | Repoint to `/industries/blockchain-development-supply-chain`, anchor "supply chain traceability". Reciprocal: the industry page's data-accuracy FAQ already links this process page |
-| 4 | `/service`, `/service/page/2`–`/service/page/7` | Generated from `data/services.ts` | "Blockchain for Supply Chain" | Disappears when the `data/services.ts` entries are retired |
-| 5 | Related cards on `/case-studies/case-study-supply-chain-blockchain-pharma`, `/case-studies/case-study-supply-chain-transparency-coffee`, `/glossary/regulatory-glossary`, `/listicles/blockchain-partner-law-firms`, `/process/asset-tokenization-legal-structure`, `/service/blockchain-development-finance` | `lib/related-links.ts` over `data/services.ts` | Card "Blockchain for Supply Chain" | Disappears with the entries; the industry page is already in the same pools (it shows on this URL's own cards) |
+| 4 | `/services`, `/services/page/2`–`/services/page/7` | Generated from `data/services.ts` | "Blockchain for Supply Chain" | Disappears when the `data/services.ts` entries are retired |
+| 5 | Related cards on `/case-studies/case-study-supply-chain-blockchain-pharma`, `/case-studies/case-study-supply-chain-transparency-coffee`, `/glossary/regulatory-glossary`, `/listicles/blockchain-partner-law-firms`, `/process/asset-tokenization-legal-structure`, `/services/blockchain-development-finance` | `lib/related-links.ts` over `data/services.ts` | Card "Blockchain for Supply Chain" | Disappears with the entries; the industry page is already in the same pools (it shows on this URL's own cards) |
 | 6 | Unrendered `internalLinks` in `data/services.ts`: food-safety ~3829 and ~5237, Laredo ~6862, Corpus Christi ~6955, Greensboro ~7702, Savannah ~7967, Brownsville ~8054, Ontario CA ~8229, Fremont ~8316 | `data/services.ts` | `/blockchain-development-supply-chain/` (old URL format, not rendered) | Optional tidy: change to `/industries/blockchain-development-supply-chain` |
 | 7 | Planning docs (not rendered): `content/blockchain-development-logistics-seo/09` ~65, ~80; `content/blockchain-oracle-integration-seo/07` ~25; `content/enterprise-blockchain-solutions-seo/02` ~84–85, `07` ~31, ~77; `content/blockchain-solutions-hub-seo/01` ~86, `04` ~49, `10` ~60; `content/dapp-development-seo/02` ~125; `content/case-study-luxury-goods-authentication-blockchain-seo/05` ~6; `CLICKMASTERS_CONTENT_STYLE_GUIDE.md` ~424 | Markdown | This URL as a secondary/link target | Update the tables to the industry page so future work does not reintroduce the link |
 

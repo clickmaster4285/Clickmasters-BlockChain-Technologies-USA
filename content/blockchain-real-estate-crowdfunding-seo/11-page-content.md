@@ -1,13 +1,13 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
-Page type: service depth page under /service/asset-tokenization-platform (no nav item). Owns real estate crowdfunding on blockchain: Regulation Crowdfunding and Regulation A+ property offerings to the public, the funding portal or broker-dealer that runs them, investment limits, the Rule 501 one-year resale restriction in the token, the qualified third party that holds funds, and investor records after the raise (Form C annual reports, registered transfer agent, Rule 12g-6). Property tokenization in general stays on /service/real-estate-tokenization-platform; REIT shares (including Regulation A REITs) stay on /service/blockchain-reit-tokenization.
+Page type: service depth page under /services/asset-tokenization-platform (no nav item). Owns real estate crowdfunding on blockchain: Regulation Crowdfunding and Regulation A+ property offerings to the public, the funding portal or broker-dealer that runs them, investment limits, the Rule 501 one-year resale restriction in the token, the qualified third party that holds funds, and investor records after the raise (Form C annual reports, registered transfer agent, Rule 12g-6). Property tokenization in general stays on /services/real-estate-tokenization-platform; REIT shares (including Regulation A REITs) stay on /services/blockchain-reit-tokenization.
 SEO title: Blockchain Real Estate Crowdfunding Platform | Clickmasters
 Meta description: Blockchain real estate crowdfunding for Reg CF and Reg A+ raises: investment limits, a one-year resale lock in the token and on-chain investor records.
-URL: /service/blockchain-real-estate-crowdfunding
+URL: /services/blockchain-real-estate-crowdfunding
 Breadcrumb: Home › Services › Real Estate Crowdfunding on Blockchain
 Primary keyword: blockchain real estate crowdfunding (secondary: real estate crowdfunding blockchain, real estate crowdfunding platform development, tokenized real estate crowdfunding, Reg CF real estate offering, Regulation Crowdfunding real estate, Reg A+ real estate crowdfunding, funding portal software, Reg CF investment limits, Reg CF resale restriction token)
-Not targeted (owned elsewhere): "real estate tokenization platform" / "property tokenization platform" / "fractional real estate tokens" (/service/real-estate-tokenization-platform), "asset tokenization platform" (/service/asset-tokenization-platform, pillar), "blockchain for real estate" / "real estate tokenization" what-is and is-it-legal (/industries/blockchain-development-real-estate), "how to tokenize real estate" (/howto/how-to-tokenize-real-estate), "REIT tokenization" and Regulation A REITs (/service/blockchain-reit-tokenization), "multi-tranche tokenization" / waterfalls (/service/asset-tokenization-multi-tranche-architecture), "private equity fund tokenization" (/service/blockchain-private-equity-venture-capital), "blockchain for real estate agents" (/service/blockchain-development-real-estate-agents), "asset tokenization cost" / "real estate tokenization cost" (/cost/asset-tokenization-cost), "Reg D vs Reg A+ vs Reg CF" (/comparison/regulation-d-vs-regulation-a-plus-vs-cf), "asset tokenization legal structure" (/process/asset-tokenization-legal-structure), "hire security token developer" (/hire/hire-security-token-developer).
+Not targeted (owned elsewhere): "real estate tokenization platform" / "property tokenization platform" / "fractional real estate tokens" (/services/real-estate-tokenization-platform), "asset tokenization platform" (/services/asset-tokenization-platform, pillar), "blockchain for real estate" / "real estate tokenization" what-is and is-it-legal (/industries/blockchain-development-real-estate), "how to tokenize real estate" (/howto/how-to-tokenize-real-estate), "REIT tokenization" and Regulation A REITs (/services/blockchain-reit-tokenization), "multi-tranche tokenization" / waterfalls (/services/asset-tokenization-multi-tranche-architecture), "private equity fund tokenization" (/services/blockchain-private-equity-venture-capital), "blockchain for real estate agents" (/services/blockchain-development-real-estate-agents), "asset tokenization cost" / "real estate tokenization cost" (/cost/asset-tokenization-cost), "Reg D vs Reg A+ vs Reg CF" (/comparison/regulation-d-vs-regulation-a-plus-vs-cf), "asset tokenization legal structure" (/process/asset-tokenization-legal-structure), "hire security token developer" (/hire/hire-security-token-developer).
 Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No sponsor, portal, broker-dealer or transfer agent clients claimed; no platform is named. Price: labelled starting points copied from /cost/asset-tokenization-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, partnerships, "compliant". Not legal, tax or investment advice; we are not a funding portal, broker-dealer, transfer agent, investment adviser, custodian or law firm. External facts are dated and sourced (file 06).
 -->
 
@@ -23,7 +23,7 @@ Company claims: approved "since 2022", "1,000+ projects", US focus, one project 
 
 > - **Who this is for:** real estate sponsors raising from non-accredited investors under Regulation Crowdfunding or Regulation A+, funding portals and broker-dealers that list property offerings, and teams building a crowdfunding platform of their own.
 > - **The short version:** a crowdfunding raise is a securities offering with fixed rules: a $5,000,000 cap in 12 months under Regulation CF, investment limits per investor, one intermediary, money held by a bank or broker-dealer until the close, and a one-year resale restriction. A ledger can enforce the parts that happen after the close and keep a clean record of the rest. It does not replace the intermediary, and it does not make property interests liquid.
-> - **What this page is not:** the general property tokenization stack (SPVs, rent payouts, transfer rules for any exemption) is on our [real estate tokenization platform](/service/real-estate-tokenization-platform) page; tokenized REIT shares, including Regulation A REITs, are on [REIT tokenization](/service/blockchain-reit-tokenization); the step-by-step legal route is in [how to tokenize real estate](/howto/how-to-tokenize-real-estate).
+> - **What this page is not:** the general property tokenization stack (SPVs, rent payouts, transfer rules for any exemption) is on our [real estate tokenization platform](/services/real-estate-tokenization-platform) page; tokenized REIT shares, including Regulation A REITs, are on [REIT tokenization](/services/blockchain-reit-tokenization); the step-by-step legal route is in [how to tokenize real estate](/howto/how-to-tokenize-real-estate).
 
 ---
 
@@ -254,7 +254,7 @@ A sponsor who outgrows $5,000,000, or wants to raise a fund-sized amount from th
 - **Reporting.** Tier 2 issuers file annual, semiannual and current reports; Tier 1 issuers file an exit report on Form 1-Z within 30 days after the offering ends. The register and distribution records supply the data.
 - **Eligibility.** Real estate vehicles relying on Section 3(c)(5)(C) can use Regulation A, which only excludes registered investment companies and business development companies.
 
-If the vehicle is a REIT, the share-level rules (5/50, 100 holders, NAV, redemptions) are on our [REIT tokenization](/service/blockchain-reit-tokenization) page. For how sponsors choose among exemptions in general, see our [Reg D vs Reg A+ vs Reg CF comparison](/comparison/regulation-d-vs-regulation-a-plus-vs-cf).
+If the vehicle is a REIT, the share-level rules (5/50, 100 holders, NAV, redemptions) are on our [REIT tokenization](/services/blockchain-reit-tokenization) page. For how sponsors choose among exemptions in general, see our [Reg D vs Reg A+ vs Reg CF comparison](/comparison/regulation-d-vs-regulation-a-plus-vs-cf).
 
 ## What Changed in 2025 and 2026, and What Did Not
 
@@ -309,7 +309,7 @@ How an engagement runs:
 3. **Build and integration:** platform, contracts, register and reconciliation, and the links to the intermediary, qualified third party, transfer agent, KYC provider and bank.
 4. **Testing:** a full offering in a test environment: a commitment over the limit, a cancellation 49 hours before the deadline, a material change with reconfirmations, a missed target and refunds, a close, a transfer to an accredited buyer inside the year, a lost wallet and a distribution on a record date.
 5. **Launch:** contracts are independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** new offerings, vehicles and rule changes go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** new offerings, vehicles and rule changes go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the contracts and admin keys, and the investor data throughout.
 
@@ -319,8 +319,8 @@ Our [asset tokenization cost guide](/cost/asset-tokenization-cost) lists a singl
 
 ## Related
 
-- [Real estate tokenization platform](/service/real-estate-tokenization-platform) for property SPVs, rent payouts and transfer rules under any exemption.
-- [REIT tokenization](/service/blockchain-reit-tokenization) for tokenized shares of private, Regulation A and non-traded REITs.
+- [Real estate tokenization platform](/services/real-estate-tokenization-platform) for property SPVs, rent payouts and transfer rules under any exemption.
+- [REIT tokenization](/services/blockchain-reit-tokenization) for tokenized shares of private, Regulation A and non-traded REITs.
 - [How to tokenize real estate](/howto/how-to-tokenize-real-estate) for the legal and technical steps in order.
 - [Blockchain development for real estate](/industries/blockchain-development-real-estate) for title, closings and the wider industry.
 - [Reg D vs Reg A+ vs Reg CF](/comparison/regulation-d-vs-regulation-a-plus-vs-cf) for the offering exemptions side by side.

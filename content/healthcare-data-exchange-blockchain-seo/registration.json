@@ -2,7 +2,7 @@
   "key": "healthcare-data-exchange-blockchain",
   "source": "healthcare-data-exchange-blockchain-seo/11-page-content.md",
   "h1": "Healthcare Data Exchange Blockchain Development",
-  "path": "/service/healthcare-data-exchange-blockchain",
+  "path": "/services/healthcare-data-exchange-blockchain",
   "navLabel": "Healthcare Data Exchange Blockchain",
   "kicker": "Healthcare",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

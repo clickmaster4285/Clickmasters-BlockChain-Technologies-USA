@@ -1,6 +1,6 @@
 # 01 — Page Audit
 
-**URL:** https://clickmastersblockchaintechnologies.com/service/blockchain-data-marketplace-platform
+**URL:** https://clickmastersblockchaintechnologies.com/services/blockchain-data-marketplace-platform
 **Audited:** 10 December 2026, from the source that rendered the page before this package: `data/services.ts` entry `blockchain-data-marketplace-platform` (one entry only, ~line 4897). Older mirror text, including a Solidity `DataMarketplace` contract, is in `md/services/04_final_enterprise_deep_dives.md` (~line 151), `md/services/06_final_58.md` (~line 151), `md/faq_hubs/04_final_faq_news_resources.md` (~line 151) and `data/md-services.js` (lines ~3009 and ~3765, the same text twice). No content page was registered, so `app/service/[...slug]` rendered the legacy template. A title override already existed in `config/title-overrides-2026.ts` ("Blockchain Data Marketplace Development | Clickmasters"); no description override.
 
 ## What the live page showed

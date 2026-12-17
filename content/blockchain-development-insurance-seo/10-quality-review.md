@@ -106,9 +106,9 @@ Rapid Innovation matches US commercial intent closely and publishes a fixed star
 
 ## 7. Unresolved issues
 
-1. `/service/blockchain-development-insurance` duplicates this page's intent and the parametric FAQ word for word, and carries unsourced figures ("4 hours vs 60–90 days", "10–15% of premiums" ROI, "zero claims processing cost"). Needs a 301 or repositioning (file 05).
-2. `/service/blockchain-insurance-solutions`: "$80B+" fraud figure (outdated), "hash is not PII" FAQ (wrong for small-value inputs), duplicate slug definition in `data/services.ts`, and an internal link to `/blockchain-parametric-insurance/`, which is not in the sitemap.
-3. `/service/enterprise-blockchain-insurance` presents AXA's parametric product as live (fizzy closed in 2019).
+1. `/services/blockchain-development-insurance` duplicates this page's intent and the parametric FAQ word for word, and carries unsourced figures ("4 hours vs 60–90 days", "10–15% of premiums" ROI, "zero claims processing cost"). Needs a 301 or repositioning (file 05).
+2. `/services/blockchain-insurance-solutions`: "$80B+" fraud figure (outdated), "hash is not PII" FAQ (wrong for small-value inputs), duplicate slug definition in `data/services.ts`, and an internal link to `/blockchain-parametric-insurance/`, which is not in the sitemap.
+3. `/services/enterprise-blockchain-insurance` presents AXA's parametric product as live (fizzy closed in 2019).
 4. Duplicate BreadcrumbList on the rendered page (template, shared with other content pages).
 5. Several deployment statuses rest on trade press (Artemis, Reinsurance News) because primary releases were blocked (BusinessWire 403) or paywalled (The Insurer). The State Farm/USAA network and the Lemonade coalition have no public update since 2021 and May 2025 respectively, and are worded that way.
 6. The NAIC #668 adoption map PDF (Nov 2026) is image-only; the 28-jurisdiction count comes from NAIC's October 2026 brief.

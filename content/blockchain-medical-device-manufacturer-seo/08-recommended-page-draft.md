@@ -9,7 +9,7 @@
 | SEO title | Blockchain for Medical Device Manufacturers \| Clickmasters (58 chars, ~531px, passes the 561px check) |
 | Meta description | Blockchain for medical device manufacturers: UDI and lot records shared with partners, recall and complaint tracing, supplier provenance and SBOM records. (154 chars) |
 | H1 | Blockchain for Medical Device Manufacturers: UDI, Quality Records and Recall Traceability (89 chars) |
-| URL | /service/blockchain-medical-device-manufacturer (unchanged) |
+| URL | /services/blockchain-medical-device-manufacturer (unchanged) |
 | Breadcrumb | Home › Services › Blockchain for Medical Device Manufacturers |
 | Kicker | Medical Device Manufacturers |
 | OG image | /images/blockchain-medical-device-manufacturer/og-blockchain-medical-device-manufacturer.webp |
@@ -36,7 +36,7 @@
 
 > - **Who this is for:** quality, regulatory, supply chain, IT and product security leads at device manufacturers, contract manufacturers, component suppliers and distributors.
 > - **The short version:** the FDA requires a unique device identifier (UDI) on device labels and a GUDID entry for each model, but not blockchain. Since 2 February 2026 the Quality Management System Regulation (QMSR) requires the UDI in complaint, servicing and device records. A ledger helps when those records cross company lines and someone later needs to prove what was released, shipped or patched.
-> - **What this page is not:** drug tracing under DSCSA (see our [pharmaceutical blockchain](/service/blockchain-development-pharmaceutical) page; DSCSA covers prescription drugs, not devices), patient data exchange, or regulatory submissions.
+> - **What this page is not:** drug tracing under DSCSA (see our [pharmaceutical blockchain](/services/blockchain-development-pharmaceutical) page; DSCSA covers prescription drugs, not devices), patient data exchange, or regulatory submissions.
 
 ---
 
@@ -277,10 +277,10 @@ How an engagement runs:
 
 1. **Discovery:** which records cross company lines, which partners would sign their own, which systems hold them today, and what a recall or audit currently costs you in time.
 2. **Specification:** each shared record type, its owner, its key format and retention, written down with your quality and regulatory leads.
-3. **Network and contracts:** a permissioned network such as [Hyperledger Fabric](/service/hyperledger-fabric-network-setup) or a private EVM chain, or anchoring to a public chain when partners will not run nodes.
+3. **Network and contracts:** a permissioned network such as [Hyperledger Fabric](/services/hyperledger-fabric-network-setup) or a private EVM chain, or anchoring to a public chain when partners will not run nodes.
 4. **Integration:** connectors to your QMS, ERP, MES and build systems, and partner onboarding with their own signing keys.
 5. **Validation and testing:** a mock recall from a supplier notice to a list of affected units, record corrections, key loss and partner exit. Smart contract code is independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** new partners, record types and software releases go through the same change control; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** new partners, record types and software releases go through the same change control; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the keys, the data and every account throughout.
 
@@ -300,11 +300,11 @@ What moves the cost: how many partners sign records, how many systems connect (Q
 ## Related
 
 - [Blockchain development for healthcare](/industries/blockchain-development-healthcare), the hub for consent, access audit trails and clinical trial records.
-- [Pharmaceutical blockchain](/service/blockchain-development-pharmaceutical) for DSCSA tracing, product verification and GMP records.
+- [Pharmaceutical blockchain](/services/blockchain-development-pharmaceutical) for DSCSA tracing, product verification and GMP records.
 - [Blockchain development for supply chain](/industries/blockchain-development-supply-chain) for product traceability across industries.
-- [Healthcare data exchange blockchain](/service/healthcare-data-exchange-blockchain) for consent and audit records alongside FHIR exchange.
+- [Healthcare data exchange blockchain](/services/healthcare-data-exchange-blockchain) for consent and audit records alongside FHIR exchange.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks outside life sciences.
-- [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) for the network layer.
+- [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) for the network layer.
 
 ## FAQ
 

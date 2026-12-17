@@ -6,7 +6,7 @@
 
 | Field | Value |
 |---|---|
-| URL | /service/blockchain-regenerative-agriculture (unchanged) |
+| URL | /services/blockchain-regenerative-agriculture (unchanged) |
 | SEO title | Blockchain for Regenerative Agriculture \| Clickmasters (54 chars; unchanged override) |
 | Meta description | Blockchain for regenerative agriculture: practice verification, soil carbon MRV evidence and credit records, built on Verra, ICVCM, FTC and USDA rules. (151) |
 | H1 | Blockchain for Regenerative Agriculture: Practice Verification, Soil Carbon MRV and Credits |
@@ -185,7 +185,7 @@ If credits are put on a ledger at all:
 | Retire and burn together | Retirement on the registry and the burn on-chain happen in one workflow, with the beneficiary and purpose recorded |
 | Disclose | The project page carries the AB 1305 details where offsets are marketed or sold in California, and future reductions are labelled as future under the Green Guides |
 
-Contract work for registry-linked tokens is covered on our [blockchain development for energy](/industries/blockchain-development-energy) page, and custody-backed tokens on our [commodity tokenization](/service/commodity-tokenization) page. This page covers the farm evidence those tokens depend on.
+Contract work for registry-linked tokens is covered on our [blockchain development for energy](/industries/blockchain-development-energy) page, and custody-backed tokens on our [commodity tokenization](/services/commodity-tokenization) page. This page covers the farm evidence those tokens depend on.
 
 ## Choosing a Ledger for Farm Evidence
 
@@ -241,7 +241,7 @@ How an engagement runs:
 3. **Build and integration:** the ledger, offline capture for farms, lab and farm software imports, verifier tools and registry links.
 4. **Testing:** corrections after verification, a credential that expires mid-season, a tonne claimed twice, lost devices and lab re-runs.
 5. **Launch:** any smart contract code is independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** new methodology versions, seasons and schemes go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** new methodology versions, seasons and schemes go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the admin keys and accounts, and the farm data throughout.
 
@@ -253,8 +253,8 @@ Our [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) lists a
 
 - [Blockchain development for agriculture](/industries/blockchain-development-agriculture) for farm traceability, organic and origin records, grain trade and crop insurance.
 - [Blockchain development for energy](/industries/blockchain-development-energy) for carbon credit and renewable certificate platforms.
-- [Commodity tokenization](/service/commodity-tokenization) for custody-backed tokens of commodities and environmental credits.
-- [Blockchain for food and beverage companies](/service/blockchain-development-food-safety) for FSMA traceability and product claims.
+- [Commodity tokenization](/services/commodity-tokenization) for custody-backed tokens of commodities and environmental credits.
+- [Blockchain for food and beverage companies](/services/blockchain-development-food-safety) for FSMA traceability and product claims.
 - [Blockchain development for supply chain](/industries/blockchain-development-supply-chain) for multi-tier supplier records.
 - [Blockchain oracle integration](/process/blockchain-oracle-integration) for lab, sensor and satellite data feeds.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned ledgers shared between companies.

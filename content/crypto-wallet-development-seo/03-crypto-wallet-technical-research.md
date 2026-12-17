@@ -368,17 +368,17 @@ The full UX design is in files 04 and 06. Key evidence-based points:
 
 | Page | Evidence |
 |---|---|
-| /service/crypto-wallet-development | Non-custodial; multi-chain (ETH, Polygon, Solana, Bitcoin, "40+ chains"); ERC-4337 with social recovery, gasless and session keys; MPC custody; hardware wallets. Pricing conflicts with the cost guide |
+| /services/crypto-wallet-development | Non-custodial; multi-chain (ETH, Polygon, Solana, Bitcoin, "40+ chains"); ERC-4337 with social recovery, gasless and session keys; MPC custody; hardware wallets. Pricing conflicts with the cost guide |
 | /cost/crypto-wallet-development-cost | Tiers by custody model (software keys, HSM, MPC) and chain count. Names AWS CloudHSM, Fireblocks, Anchorage, Chainalysis, OWASP MASVS, BIP-44 |
-| /service/web3-mobile-app-development (from DApp research) | React Native, Expo, Flutter, Swift, Kotlin; Reown AppKit, MetaMask Connect, Base Account, Solana Mobile Wallet Adapter; Privy, Dynamic, Turnkey, MetaMask Embedded Wallets, Coinbase CDP; ERC-4337 paymasters; SIWE; OWASP MASVS |
-| /service/hardware-wallet-integration; /service/hardware-wallet-dapp-integration | Ledger, Trezor, Keystone, GridPlus; WalletConnect v2 |
-| /service/biometric-wallet-authentication | Passkeys (WebAuthn) with ERC-4337; P-256 on-chain verification |
-| /service/social-recovery-wallet | Guardian-based recovery with a delay window |
-| /service/crypto-wallet-push-notifications | Alchemy webhooks / The Graph → Node.js → APNs/FCM |
-| /service/crypto-exchange-cold-storage | Air-gapped ceremonies, HSMs, 3-of-5 multisig, reconciliation cadence |
-| /service/crypto-exchange-kyc-aml | Tiered KYC (Persona, Jumio, Onfido), OFAC/PEP screening |
+| /services/web3-mobile-app-development (from DApp research) | React Native, Expo, Flutter, Swift, Kotlin; Reown AppKit, MetaMask Connect, Base Account, Solana Mobile Wallet Adapter; Privy, Dynamic, Turnkey, MetaMask Embedded Wallets, Coinbase CDP; ERC-4337 paymasters; SIWE; OWASP MASVS |
+| /services/hardware-wallet-integration; /services/hardware-wallet-dapp-integration | Ledger, Trezor, Keystone, GridPlus; WalletConnect v2 |
+| /services/biometric-wallet-authentication | Passkeys (WebAuthn) with ERC-4337; P-256 on-chain verification |
+| /services/social-recovery-wallet | Guardian-based recovery with a delay window |
+| /services/crypto-wallet-push-notifications | Alchemy webhooks / The Graph → Node.js → APNs/FCM |
+| /services/crypto-exchange-cold-storage | Air-gapped ceremonies, HSMs, 3-of-5 multisig, reconciliation cadence |
+| /services/crypto-exchange-kyc-aml | Tiered KYC (Persona, Jumio, Onfido), OFAC/PEP screening |
 | /partners/blockchain-partner-fireblocks | Fireblocks MPC-CMP integration, policy engine |
-| /service/crypto-payment-gateway-development | BTC, ETH, USDC, USDT payment acceptance |
+| /services/crypto-payment-gateway-development | BTC, ETH, USDC, USDT payment acceptance |
 
 **Excluded (no evidence):**
 - browser extension wallets

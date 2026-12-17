@@ -1,13 +1,13 @@
 # 01 — Page Audit (legacy)
 
-**URL:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-company-fort-lauderdale
+**URL:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-company-fort-lauderdale
 **Audited:** 10 December 2026, before the content page was registered.
 
 ## Where the legacy page came from
 
 | Source | Location | Notes |
 |---|---|---|
-| `data/services.ts` | One entry, `slug: "blockchain-development-company-fort-lauderdale"` (~lines 4676–4766) | Rendered by the `/service/[slug]` template. No duplicate entry. Now shadowed by the content page; not edited |
+| `data/services.ts` | One entry, `slug: "blockchain-development-company-fort-lauderdale"` (~lines 4676–4766) | Rendered by the `/services/[slug]` template. No duplicate entry. Now shadowed by the content page; not edited |
 | `data/md-services.js` | Two copies of the H1 and intro (~lines 2990 and 3746) | Mirror of the markdown source; not routed |
 | `md/services/04_final_enterprise_deep_dives.md`, `md/services/06_final_58.md`, `md/faq_hubs/04_final_faq_news_resources.md` (~line 109 each) | H1 "… — Marine Industry and Finance", `Schema: LocalBusiness`, internal links `/blockchain-development-finance/` and `/enterprise-blockchain-solutions/`, one-paragraph intro ("largest concentration of private yacht-related businesses in the world (the 'Yachting Capital of the World')") | Source text only, not routed |
 | `config/title-overrides-2026.ts` | "Blockchain Development in Fort Lauderdale, FL \| Clickmasters" (60 chars) | **Kept**: "Fort Lauderdale Blockchain Development Company \| Clickmasters" would be 61 chars, so rule 10's fallback applies and already matches |
@@ -32,7 +32,7 @@
 | 4 | Bullet "Payment and escrow workflows for high-value transactions" | Reads as offering escrow; Florida brokers must keep transaction funds in a trust account (s. 326.005) and money services questions follow |
 | 5 | Section heading "Port Logistics and Florida Compliance"; bullet "Personal data protection aligned with Florida breach-notice law" | "Compliance"/"aligned" framing and an uncited law; port logistics is owned by `/industries/blockchain-development-logistics` |
 | 6 | Cost FAQ: assessment $15,000–$30,000 and "supply chain traceability pilot ... $120,000 and $200,000 ... indicative" | Unlinked; supply chain row does not fit a vessel record; replaced with labelled starting points from `/cost/enterprise-blockchain-cost` |
-| 7 | Tokenization FAQ leads with yacht tokens | Owned by `/service/asset-tokenization-platform`; Miami `/locations` owns real estate tokenization; kept only as a short FAQ that points away |
+| 7 | Tokenization FAQ leads with yacht tokens | Owned by `/services/asset-tokenization-platform`; Miami `/locations` owns real estate tokenization; kept only as a short FAQ that points away |
 | 8 | Florida money services FAQ: "Florida's money services law covers certain activities involving virtual currency" | Vague but not wrong; now dated (HB 273, 2022; HB 175 and HB 505, 2026) |
 | 9 | No statement that ClickMasters is not a broker, surveyor or documentation agent, and no "no relationship" boundary with the port or the Coast Guard | Gap (rules 11 and 16) |
 | 10 | No BLS, port, eCFR or statute citations | Thin local relevance; no rules table (rule 6) |

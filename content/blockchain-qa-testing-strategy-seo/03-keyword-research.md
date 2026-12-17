@@ -74,6 +74,6 @@
 | audit preparation checklist | `/tools/smart-contract-security-checklist` |
 | hardhat vs foundry | `/comparison/hardhat-vs-foundry` |
 | blockchain monitoring setup | `/howto/how-to-set-up-blockchain-monitoring` |
-| smart contract development | `/service/smart-contract-development` |
+| smart contract development | `/services/smart-contract-development` |
 | hire smart contract auditor | `/hire/hire-smart-contract-auditor` |
 | penetration testing of exchange infrastructure, node load testing for enterprise networks | Out of scope (mentioned only) |

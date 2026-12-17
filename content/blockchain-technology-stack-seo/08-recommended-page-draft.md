@@ -4,7 +4,7 @@ Metadata and body are identical to `11-page-content.md` (the build source). Edit
 
 - **SEO title:** Our Blockchain Technology Stack | Clickmasters
 - **Meta description:** Our blockchain technology stack: the networks, contract languages, standards and infrastructure we build with, why we choose each, and how we keep it current.
-- **URL:** /service/blockchain-technology-stack
+- **URL:** /services/blockchain-technology-stack
 - **[CONFIRM] items:** none
 
 ---
@@ -12,13 +12,13 @@ Metadata and body are identical to `11-page-content.md` (the build source). Edit
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
-Page type: inner page of the "Why ClickMasters › Our Difference" pillar (/service/clickmasters-difference)
+Page type: inner page of the "Why ClickMasters › Our Difference" pillar (/services/clickmasters-difference)
 SEO title: Our Blockchain Technology Stack | Clickmasters
 Meta description: Our blockchain technology stack: the networks, contract languages, standards and infrastructure we build with, why we choose each, and how we keep it current.
-URL: /service/blockchain-technology-stack
+URL: /services/blockchain-technology-stack
 Breadcrumb: Home › Services › Blockchain Technology Stack
 Primary keyword: blockchain technology stack (commercial: "our stack")
-Not targeted (owned elsewhere): "blockchain development stack" informational (/blogs/what-is-blockchain-development), "blockchain platforms compared / how to choose" (/technologies), each chain's own page (/technologies/*), "best blockchain development tools" (/listicles/best-blockchain-development-tools), "blockchain development expertise" (/service/blockchain-expertise).
+Not targeted (owned elsewhere): "blockchain development stack" informational (/blogs/what-is-blockchain-development), "blockchain platforms compared / how to choose" (/technologies), each chain's own page (/technologies/*), "best blockchain development tools" (/listicles/best-blockchain-development-tools), "blockchain development expertise" (/services/blockchain-expertise).
 No [CONFIRM] items are in this file. Tools named are only those the live homepage lists (TechStack.tsx, Dominate.tsx, Comparison.tsx networks row). External facts are dated and sourced (file 06). No prices.
 -->
 
@@ -77,7 +77,7 @@ Standards matter because wallets, exchanges and other contracts already understa
 | ERC-3643 | Permissioned tokens, such as tokenized securities, with identity-checked transfers |
 | IBC | Interoperability between Cosmos chains |
 
-The full specifications are published on the Ethereum Improvement Proposals site, for example [ERC-4337](https://eips.ethereum.org/EIPS/eip-4337) and [ERC-3643](https://eips.ethereum.org/EIPS/eip-3643). The hard problems these standards solve are explained in our [blockchain development expertise](/service/blockchain-expertise).
+The full specifications are published on the Ethereum Improvement Proposals site, for example [ERC-4337](https://eips.ethereum.org/EIPS/eip-4337) and [ERC-3643](https://eips.ethereum.org/EIPS/eip-3643). The hard problems these standards solve are explained in our [blockchain development expertise](/services/blockchain-expertise).
 
 ## How We Choose Technology for a Project
 
@@ -111,7 +111,7 @@ A blockchain stack keeps changing after launch, and support has to keep up:
 - **Tools retiring:** OpenZeppelin closed sign-ups to its Defender operations platform on 30 June 2025 and planned to shut it down on 1 July 2026 ([OpenZeppelin](https://www.openzeppelin.com/news/doubling-down-on-open-source-and-phasing-out-defender)). Teams using it for monitoring had to move.
 - **Library updates:** contract libraries and Web3 packages release security fixes that need reviewing before they are adopted.
 
-Upgrades and migrations are part of our [blockchain maintenance and support](/service/blockchain-post-launch-support).
+Upgrades and migrations are part of our [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 ## Typical Stacks by Project Type
 
@@ -119,17 +119,17 @@ These are starting points, not fixed recipes:
 
 | Project | Typical network | Typical contract tools | Related service |
 |---|---|---|---|
-| DeFi protocol | Ethereum or a layer-2 | Solidity, Foundry fuzz and invariant tests, OpenZeppelin | [Web3 and digital assets](/service/web3-digital-assets) |
+| DeFi protocol | Ethereum or a layer-2 | Solidity, Foundry fuzz and invariant tests, OpenZeppelin | [Web3 and digital assets](/services/web3-digital-assets) |
 | Tokenized assets | EVM chain with permissioned tokens | ERC-3643, OpenZeppelin access control | [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) |
-| NFT or gaming product | Low-fee EVM chain or layer-2 | ERC-721 or ERC-1155, ERC-2981, smart accounts | [Smart contract development](/service/smart-contract-development) |
+| NFT or gaming product | Low-fee EVM chain or layer-2 | ERC-721 or ERC-1155, ERC-2981, smart accounts | [Smart contract development](/services/smart-contract-development) |
 | Enterprise or consortium network | Permissioned ledger framework | Platform-native chaincode or contracts | [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) |
-| Multi-chain or appchain | Cosmos with IBC, or several EVM chains | Rust or Go; Solidity | [Cosmos SDK appchain development](/service/cosmos-sdk-appchain-development) |
+| Multi-chain or appchain | Cosmos with IBC, or several EVM chains | Rust or Go; Solidity | [Cosmos SDK appchain development](/services/cosmos-sdk-appchain-development) |
 
 ## Related
 
-- [The ClickMasters difference](/service/clickmasters-difference) for what to expect from a blockchain development partner.
-- [Blockchain development expertise](/service/blockchain-expertise) for the hard problems this stack is used to solve.
-- [Why choose ClickMasters](/service/why-choose-clickmasters) for seven reasons you can check.
+- [The ClickMasters difference](/services/clickmasters-difference) for what to expect from a blockchain development partner.
+- [Blockchain development expertise](/services/blockchain-expertise) for the hard problems this stack is used to solve.
+- [Why choose ClickMasters](/services/why-choose-clickmasters) for seven reasons you can check.
 - [Blockchain platforms compared](/technologies) for a guide to choosing a network.
 - [Best blockchain development tools](/listicles/best-blockchain-development-tools) for a wider market view.
 

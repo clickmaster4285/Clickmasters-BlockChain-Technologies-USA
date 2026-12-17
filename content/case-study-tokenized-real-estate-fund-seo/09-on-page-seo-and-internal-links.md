@@ -15,13 +15,13 @@
 
 ## Internal links (all 200 on localhost, 4 Dec 2026)
 
-/contact, /service/asset-tokenization-platform, /process/asset-tokenization-legal-structure, /howto/how-to-tokenize-real-estate, /case-studies/case-study-real-estate-tokenization, /case-studies/case-study-smart-contract-escrow-real-estate, /industries/blockchain-development-real-estate, /example-engagements, /case-studies.
+/contact, /services/asset-tokenization-platform, /process/asset-tokenization-legal-structure, /howto/how-to-tokenize-real-estate, /case-studies/case-study-real-estate-tokenization, /case-studies/case-study-smart-contract-escrow-real-estate, /industries/blockchain-development-real-estate, /example-engagements, /case-studies.
 
 External: SEC Rule 506(c), SEC accredited investors, ERC-1400 spec (GitHub).
 
 ## Inbound (suggested)
 
-/case-studies hub; /portfolio; /service/asset-tokenization-platform; /industries/blockchain-development-real-estate; the two other real estate studies.
+/case-studies hub; /portfolio; /services/asset-tokenization-platform; /industries/blockchain-development-real-estate; the two other real estate studies.
 
 ## Schema
 

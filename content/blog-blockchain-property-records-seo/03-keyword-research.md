@@ -18,10 +18,10 @@
 
 | Keyword | Owner |
 |---|---|
-| blockchain for real estate agents | /service/blockchain-development-real-estate-agents |
+| blockchain for real estate agents | /services/blockchain-development-real-estate-agents |
 | blockchain development for real estate; deed and title on blockchain (recorder/title-company systems) | /industries/blockchain-development-real-estate |
 | how to tokenize real estate | /howto/how-to-tokenize-real-estate |
-| real estate tokenization platform | /service/real-estate-tokenization-platform |
+| real estate tokenization platform | /services/real-estate-tokenization-platform |
 | smart contract escrow real estate | /case-studies/case-study-smart-contract-escrow-real-estate |
 
 ## Question set (PAA-style, inferred from SERPs)

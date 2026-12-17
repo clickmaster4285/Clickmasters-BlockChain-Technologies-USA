@@ -1,13 +1,13 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
-Page type: service depth page under /service/asset-tokenization-platform (no nav item; not a pillar child). The pillar covers tranches in one bullet and links here "for tranche contract design"; this page owns the tranche and waterfall mechanics and how they map to contracts, across asset classes.
+Page type: service depth page under /services/asset-tokenization-platform (no nav item; not a pillar child). The pillar covers tranches in one bullet and links here "for tranche contract design"; this page owns the tranche and waterfall mechanics and how they map to contracts, across asset classes.
 SEO title: Multi-Tranche Tokenization and Waterfalls | Clickmasters
 Meta description: Multi-tranche tokenization built as contracts: senior and junior tranche tokens, waterfalls, arrears, bottom-up losses, OC/IC triggers and pull payouts.
-URL: /service/asset-tokenization-multi-tranche-architecture
+URL: /services/asset-tokenization-multi-tranche-architecture
 Breadcrumb: Home › Services › Multi-Tranche Tokenization
 Primary keyword: multi-tranche tokenization (secondary: tokenized tranches, tranche tokenization smart contract, waterfall distribution smart contract, senior / mezzanine / junior tranche tokens, tokenized structured credit, sequential vs pro-rata waterfall, ERC-7540 tranche vault)
-Not targeted (owned elsewhere): "asset tokenization platform" / "asset tokenization company" (/service/asset-tokenization-platform, pillar), "real estate tokenization platform" / "property tokenization platform" (/service/real-estate-tokenization-platform), "private credit tokenization" (/service/private-credit-tokenization, pending its own audit; not linked), "REIT tokenization" (/service/blockchain-reit-tokenization), "asset tokenization cost" (/cost/asset-tokenization-cost), "asset tokenization legal structure" (/process/asset-tokenization-legal-structure), "Reg D vs Reg A+ vs Reg CF" (/comparison/regulation-d-vs-regulation-a-plus-vs-cf).
+Not targeted (owned elsewhere): "asset tokenization platform" / "asset tokenization company" (/services/asset-tokenization-platform, pillar), "real estate tokenization platform" / "property tokenization platform" (/services/real-estate-tokenization-platform), "private credit tokenization" (/services/private-credit-tokenization, pending its own audit; not linked), "REIT tokenization" (/services/blockchain-reit-tokenization), "asset tokenization cost" (/cost/asset-tokenization-cost), "asset tokenization legal structure" (/process/asset-tokenization-legal-structure), "Reg D vs Reg A+ vs Reg CF" (/comparison/regulation-d-vs-regulation-a-plus-vs-cf).
 Company claims: approved "since 2022", "1,000+ projects", US primary market, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work. No prices on the page (cost page linked). Centrifuge is a dated public example read from its own repositories, not a client or partner. Not used: client names, return figures, NDA, fixed price, SLAs, 24/7, uptime, awards, "compliant" as a software property. Not legal, tax or investment advice; we are not a broker-dealer, transfer agent, trustee or law firm.
 -->
 
@@ -23,7 +23,7 @@ Company claims: approved "since 2022", "1,000+ projects", US primary market, one
 
 > - **Who this is for:** issuers, credit fund managers, structurers and fund administrators putting senior and junior (or A/B note) interests on-chain, and teams that inherited a tranche contract they no longer trust.
 > - **The short version:** a tranche is a place in a payment queue, not a promised return. The hard part is not minting the tokens; it is making sure a shortfall is carried forward, principal is never paid twice, losses hit the right class, and a trigger can switch the waterfall when the deal documents say so.
-> - **Platform-wide questions** such as investor onboarding, custody, registers and dashboards are covered on our [asset tokenization platform](/service/asset-tokenization-platform) page. This page is the tranche and waterfall layer.
+> - **Platform-wide questions** such as investor onboarding, custody, registers and dashboards are covered on our [asset tokenization platform](/services/asset-tokenization-platform) page. This page is the tranche and waterfall layer.
 
 ---
 
@@ -43,7 +43,7 @@ Three points shape everything that follows:
 2. **Subordination is the protection.** The junior balance is the buffer that absorbs losses before the senior class is touched. Many deals test that buffer as a ratio (overcollateralization, or a minimum junior share), and a breach changes how cash is paid.
 3. **Every tranche interest is a security.** Different tranches can have different investors, exemptions and transfer rules. The software enforces the rules your counsel sets; it does not decide them.
 
-Tranching is mostly a structured-credit pattern (loan pools, receivables, trade finance, private credit funds). Property funds use it too; single-property offerings usually do not. For those, see our [real estate tokenization platform](/service/real-estate-tokenization-platform) page.
+Tranching is mostly a structured-credit pattern (loan pools, receivables, trade finance, private credit funds). Property funds use it too; single-property offerings usually do not. For those, see our [real estate tokenization platform](/services/real-estate-tokenization-platform) page.
 
 ## How a Payment Waterfall Works
 
@@ -294,10 +294,10 @@ How an engagement runs:
 
 1. **Discovery with your counsel, administrator and trustee:** the term sheet or indenture, the waterfall as written, triggers, exemptions per class, and who holds which key.
 2. **Waterfall specification:** each payment step and trigger traced to the clause that defines it, with the documents' worked examples turned into test cases.
-3. **Build:** per-class tokens and transfer rules, vaults if needed, the calculation service, the proposal and approval flow and the distribution contract. Built with [smart contract development](/service/smart-contract-development) practices we use across projects.
+3. **Build:** per-class tokens and transfer rules, vaults if needed, the calculation service, the proposal and approval flow and the distribution contract. Built with [smart contract development](/services/smart-contract-development) practices we use across projects.
 4. **Validation:** parallel runs of the model against the administrator's existing spreadsheet, plus shortfall, default, recovery, trigger breach and cure, and rounding scenarios.
 5. **Audit and launch:** an independent audit of a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** period postings, trigger changes and upgrades go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** period postings, trigger changes and upgrades go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the keys and the accounts throughout.
 
@@ -307,9 +307,9 @@ Our [asset tokenization cost guide](/cost/asset-tokenization-cost) explains what
 
 ## Related
 
-- [Asset tokenization platform](/service/asset-tokenization-platform) for onboarding, custody, registers and dashboards around the tranches.
-- [Real estate tokenization platform](/service/real-estate-tokenization-platform) for property SPVs and rent distributions.
-- [REIT tokenization](/service/blockchain-reit-tokenization) for fund-level property structures.
+- [Asset tokenization platform](/services/asset-tokenization-platform) for onboarding, custody, registers and dashboards around the tranches.
+- [Real estate tokenization platform](/services/real-estate-tokenization-platform) for property SPVs and rent distributions.
+- [REIT tokenization](/services/blockchain-reit-tokenization) for fund-level property structures.
 - [Asset tokenization legal structure](/process/asset-tokenization-legal-structure) for how the legal wrapper and the token fit together.
 - [Hire a security token developer](/hire/hire-security-token-developer) if you are building the team yourself.
 - [Blockchain regulatory glossary](/glossary/regulatory-glossary) for terms such as accredited investor and Regulation S.

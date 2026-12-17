@@ -9,7 +9,7 @@
 | SEO title | Biometric Wallet Authentication and Passkeys \| Clickmasters (59 chars, 538px) |
 | Meta description | Biometric wallet authentication with passkeys: Face ID unlock, P-256 smart account signers, RIP-7212 and EIP-7951 by chain, and lost-phone recovery. (148 chars) |
 | H1 | Biometric Wallet Authentication: Passkeys, Face ID and P-256 Smart Account Signers (82 chars) |
-| URL | /service/biometric-wallet-authentication (unchanged) |
+| URL | /services/biometric-wallet-authentication (unchanged) |
 | Breadcrumb | Home › Services › Biometric Wallet Authentication |
 | Kicker | Wallet Security |
 | OG image | /images/biometric-wallet-authentication/og-biometric-wallet-authentication.webp |
@@ -44,8 +44,8 @@
 
 | Pattern | How it works | Best for | Main trade-off | Go deeper |
 |---|---|---|---|---|
-| Biometric-gated local key | The wallet seed is encrypted under a key in the Secure Enclave or Android Keystore that only works after Face ID, fingerprint or PIN | Self-custody mobile wallets on any chain | The user still has a seed phrase backup to manage | [Web3 mobile app development](/service/web3-mobile-app-development) |
-| Passkey as a smart account signer | A WebAuthn passkey (P-256) is registered as an owner of an ERC-4337 smart account, and the account verifies its signatures on-chain | New users on Ethereum and EVM rollups with P-256 support | Works only on chains and accounts that verify P-256; recovery must be designed | [Crypto wallet development](/service/crypto-wallet-development) |
+| Biometric-gated local key | The wallet seed is encrypted under a key in the Secure Enclave or Android Keystore that only works after Face ID, fingerprint or PIN | Self-custody mobile wallets on any chain | The user still has a seed phrase backup to manage | [Web3 mobile app development](/services/web3-mobile-app-development) |
+| Passkey as a smart account signer | A WebAuthn passkey (P-256) is registered as an owner of an ERC-4337 smart account, and the account verifies its signatures on-chain | New users on Ethereum and EVM rollups with P-256 support | Works only on chains and accounts that verify P-256; recovery must be designed | [Crypto wallet development](/services/crypto-wallet-development) |
 | Passkey sign-in to an embedded wallet | The passkey logs the user in to a wallet provider, which then signs with its own key infrastructure | Consumer apps that want one sign-in for many chains | The provider's key model and export options decide who can move funds | [Embedded wallet integration with Magic and Privy](/partners/blockchain-partner-magic-privy) |
 | Biometric step-up for high-risk actions | A fresh biometric check before large transfers, new recipients, seed reveal or security changes | Every wallet, whichever pattern above it uses | Too many prompts train users to approve without reading | [Crypto wallet key management](/process/crypto-wallet-key-management) |
 | Passkeys for custodial and admin access | Staff and customers sign in to a custody console or exchange with passkeys | Exchanges, custodians, treasury tools | Protects the login, not the withdrawal approval itself | [Multisig vs MPC vs hardware wallet](/comparison/multisig-vs-hardware-vs-mpc-wallet) |
@@ -76,7 +76,7 @@ A biometric prompt that only hides the app's home screen protects nothing once t
 
 ## Passkeys as Smart Account Signers
 
-A passkey is a WebAuthn credential: a P-256 key pair created by the device or a password manager for one website or app. WebAuthn Level 3 became a W3C Recommendation on 25 August 2026 ([W3C](https://www.w3.org/TR/webauthn-3/)). ERC-4337 leaves signature checking to each account ("the `signature` field usage is not defined by the protocol, but by the Smart Contract Account implementation", [ERC-4337](https://eips.ethereum.org/EIPS/eip-4337)), so a smart account can accept a passkey signature as its owner's approval. Fee sponsorship, batching and session keys for the same account are part of our [smart account wallet development](/service/crypto-wallet-development) work.
+A passkey is a WebAuthn credential: a P-256 key pair created by the device or a password manager for one website or app. WebAuthn Level 3 became a W3C Recommendation on 25 August 2026 ([W3C](https://www.w3.org/TR/webauthn-3/)). ERC-4337 leaves signature checking to each account ("the `signature` field usage is not defined by the protocol, but by the Smart Contract Account implementation", [ERC-4337](https://eips.ethereum.org/EIPS/eip-4337)), so a smart account can accept a passkey signature as its owner's approval. Fee sponsorship, batching and session keys for the same account are part of our [smart account wallet development](/services/crypto-wallet-development) work.
 
 What has to be right in the contract:
 
@@ -127,7 +127,7 @@ Removing the seed phrase moves the recovery problem; it does not remove it. Ever
 
 1. **Synced passkey** restored from the user's password manager on a new device.
 2. **A second signer** registered earlier: another device's passkey, a hardware wallet or a recovery key the user stores offline.
-3. **Guardians with a time delay**, who can approve replacing a lost signer but cannot move funds, and whose recovery the owner can cancel during the delay. See [social recovery wallets](/service/social-recovery-wallet).
+3. **Guardians with a time delay**, who can approve replacing a lost signer but cannot move funds, and whose recovery the owner can cancel during the delay. See [social recovery wallets](/services/social-recovery-wallet).
 4. **Provider recovery** for embedded wallets, which depends on the provider's own model; read its export and recovery terms before choosing it.
 
 Two failure cases get explicit tests before launch: the user who loses the phone and the password manager account at the same time, and the attacker who takes over the user's Apple or Google account. A recovery path that a hijacked email address can trigger on its own is not recovery; it is a back door.
@@ -142,13 +142,13 @@ That protects sign-in. It does not stop a user from approving a harmful transact
 - **Spending limits and allowlists** in the smart account, with a delay or a second signer above a threshold.
 - **Session keys** for games and frequent small actions, so users are not asked for Face ID dozens of times and stop reading.
 - **Step-up checks** for seed reveal, new recipients, signer changes and recovery.
-- **Alerts** on new signers, recovery attempts and large transfers, delivered as [push notifications](/service/crypto-wallet-push-notifications).
+- **Alerts** on new signers, recovery attempts and large transfers, delivered as [push notifications](/services/crypto-wallet-push-notifications).
 
 ## Embedded Wallets With Passkey Sign-In
 
 Embedded wallet providers let users sign in with a passkey and get a wallet without installing anything. Privy supports passkey login and passkeys as a second factor ([Privy docs](https://docs.privy.io/authentication/user-authentication/privy-auth)); Magic offers passkey login through its passkey extension ([Magic docs](https://docs.magic.link/embedded-wallets/authentication/login/passkey)). ClickMasters is a partner of both: see [embedded wallet integration with Magic and Privy](/partners/blockchain-partner-magic-privy).
 
-In this pattern the passkey authenticates the user; the provider's key infrastructure signs. Before choosing a provider we compare four things in writing: how keys are split or stored, whether users can export their key, what happens if the provider stops serving your app, and which chains are supported. Our [Web3 mobile app development](/service/web3-mobile-app-development) page covers embedded wallets in the wider app.
+In this pattern the passkey authenticates the user; the provider's key infrastructure signs. Before choosing a provider we compare four things in writing: how keys are split or stored, whether users can export their key, what happens if the provider stops serving your app, and which chains are supported. Our [Web3 mobile app development](/services/web3-mobile-app-development) page covers embedded wallets in the wider app.
 
 ## Biometric Privacy Law: When It Applies
 
@@ -157,7 +157,7 @@ Device biometrics used through WebAuthn, Face ID or `BiometricPrompt` never reac
 - **Illinois BIPA** (740 ILCS 14) covers retina or iris scans, fingerprints, voiceprints and scans of hand or face geometry ([Illinois General Assembly](https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=3004&ChapterID=57)), with a private right of action.
 - **Washington** (RCW 19.375) and **Texas** (Business and Commerce Code § 503.001) have their own biometric identifier rules ([RCW 19.375.010](https://app.leg.wa.gov/RCW/default.aspx?cite=19.375.010)).
 
-If your onboarding includes a face match, keep it with a specialist provider, keep the templates out of your wallet backend, and have counsel review notice, consent and retention. Our [crypto exchange KYC and AML](/service/crypto-exchange-kyc-aml) page covers that pipeline. This is not legal advice.
+If your onboarding includes a face match, keep it with a specialist provider, keep the templates out of your wallet backend, and have counsel review notice, consent and retention. Our [crypto exchange KYC and AML](/services/crypto-exchange-kyc-aml) page covers that pipeline. This is not legal advice.
 
 ## Reference Architecture
 
@@ -182,7 +182,7 @@ We work in four ways: advice and specification only, a design phase followed by 
 3. **Build.** Registration and signing flows, smart account and modules, relying party service, previews and alerts.
 4. **Device testing.** Real authenticators, biometric re-enrollment, lost-device and account-takeover drills.
 5. **Audit and launch.** Independent audit of a frozen commit; staged rollout with limits.
-6. **Handover and support.** Code, keys, domains and accounts are already yours; optional [post-launch support](/service/blockchain-post-launch-support).
+6. **Handover and support.** Code, keys, domains and accounts are already yours; optional [post-launch support](/services/blockchain-post-launch-support).
 
 ## Cost and Timeline
 
@@ -202,14 +202,14 @@ Passkey support for an existing smart account, recovery modules and the number o
 - **You cannot keep the passkey domain for the life of the wallet.** A passkey wallet tied to a domain you may lose is a liability.
 - **Large treasury or institutional custody.** Use multisig, MPC or HSM signing with separate approvers; passkeys belong on the staff login, not as the only signer.
 - **Nobody will own recovery support.** Users will lose devices. If no one will answer those cases, keep a familiar seed phrase backup.
-- **Users already hold hardware wallets** and want to keep them. Support those through [hardware wallet integration](/service/hardware-wallet-integration).
+- **Users already hold hardware wallets** and want to keep them. Support those through [hardware wallet integration](/services/hardware-wallet-integration).
 
 ## Related
 
-- [Crypto wallet development](/service/crypto-wallet-development), the hub for custodial, non-custodial, MPC and smart account wallets.
-- [Web3 mobile app development](/service/web3-mobile-app-development) for iOS and Android apps, embedded wallets and mobile key storage.
-- [Hardware wallet integration](/service/hardware-wallet-integration) for Ledger, Trezor and QR signers.
-- [Social recovery wallets](/service/social-recovery-wallet) for guardian-based recovery.
+- [Crypto wallet development](/services/crypto-wallet-development), the hub for custodial, non-custodial, MPC and smart account wallets.
+- [Web3 mobile app development](/services/web3-mobile-app-development) for iOS and Android apps, embedded wallets and mobile key storage.
+- [Hardware wallet integration](/services/hardware-wallet-integration) for Ledger, Trezor and QR signers.
+- [Social recovery wallets](/services/social-recovery-wallet) for guardian-based recovery.
 - [Embedded wallet integration with Magic and Privy](/partners/blockchain-partner-magic-privy).
 - [Crypto wallet key management](/process/crypto-wallet-key-management) for key ceremonies, backups and rotation.
 - [Custodial vs non-custodial wallets](/comparison/custodial-vs-non-custodial-wallet) for the custody decision.

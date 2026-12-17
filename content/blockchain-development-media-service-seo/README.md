@@ -1,6 +1,6 @@
-# /service/blockchain-development-media: Consolidation Package
+# /services/blockchain-development-media: Consolidation Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-media (legacy `slug: "blockchain-development-media"`, `data/services.ts` id 17, ~line 1852; one entry)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-media (legacy `slug: "blockchain-development-media"`, `data/services.ts` id 17, ~line 1852; one entry)
 **Prepared:** 8 December 2026
 **Status:** decision documented. Lightweight package (no content page, no draft). Nothing registered, no redirect added; `data/services.ts`, `config/content-redirects.json`, `middleware.ts` untouched.
 
@@ -19,13 +19,13 @@
 
 | From | To | Type |
 |---|---|---|
-| `/service/blockchain-development-media` | `/industries/blockchain-development-media` | 301 |
+| `/services/blockchain-development-media` | `/industries/blockchain-development-media` | 301 |
 
 ```json
-"/service/blockchain-development-media": "/industries/blockchain-development-media"
+"/services/blockchain-development-media": "/industries/blockchain-development-media"
 ```
 
-Add to `config/content-redirects.json` → `redirects` (one hop; destination is a live registered content page, not a key). Retire the `data/services.ts` entry (id 17) so the `/service` listing and related cards stop linking to it.
+Add to `config/content-redirects.json` → `redirects` (one hop; destination is a live registered content page, not a key). Retire the `data/services.ts` entry (id 17) so the `/services` listing and related cards stop linking to it.
 
 ## Internal links to repoint
 
@@ -35,7 +35,7 @@ Add to `config/content-redirects.json` → `redirects` (one hop; destination is 
 | 2 | `data/industries.js` | ~7085 | same bullet | **Remove the item** |
 | 3 | `config/title-overrides-2026.ts` | ~465 | title override for this URL | Remove the entry |
 | 4 | `data/content-pages/blockchain-development-media.json` | generated | — | Rebuild |
-| 5 | `/service` listing, related cards | generated from `data/services.ts` | — | Disappear when the entry is retired |
+| 5 | `/services` listing, related cards | generated from `data/services.ts` | — | Disappear when the entry is retired |
 
 Planning docs (not rendered) are listed in file 05 §4.
 

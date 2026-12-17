@@ -249,7 +249,7 @@ Rubric: Intent 20 / Keyword & on-page 15 / Depth 15 / E-E-A-T 15 / Structure & A
 5. **Indexing options in 2025–2026.** Competitors still say "use The Graph". None note that The Graph's hosted service was sunset in 2024 in favor of the decentralized network/Subgraph Studio (knowledge-based, verify date). None compare alternatives: self-hosted indexers (Ponder, Envio HyperIndex, Subsquid/SQD, Goldsky), provider streams (QuickNode Streams), or custom ETL with reorg handling (AWS indexer blog).
 6. **Account abstraction is absent.** No competitor covers ERC-4337 (bundlers, paymasters, smart accounts), **EIP-7702** (EOA delegation, shipped in Ethereum's Pectra upgrade in 2025; verify date), passkeys, or session keys, and how these change the wallet or client layer.
 7. **Key management and operational roles.** Competitors cover wallet connection but not admin and deployer key custody (multisig, MPC, HSM/KMS), role separation (owner, pauser, upgrader), timelocks, or how keys feed into the threat model.
-8. **Upgrade governance as an architecture decision.** Nadcab says contracts are immutable, and others just say "use proxies". Nobody frames it as a decision at design time: immutable vs transparent/UUPS/beacon/diamond, who can upgrade, timelock length, and user exit windows. (Link to /comparison/upgradeable-vs-immutable-smart-contracts and /service/smart-contract-upgrade-patterns rather than duplicating them.)
+8. **Upgrade governance as an architecture decision.** Nadcab says contracts are immutable, and others just say "use proxies". Nobody frames it as a decision at design time: immutable vs transparent/UUPS/beacon/diamond, who can upgrade, timelock length, and user exit windows. (Link to /comparison/upgradeable-vs-immutable-smart-contracts and /services/smart-contract-upgrade-patterns rather than duplicating them.)
 9. **RPC and node reliability.** There is no guidance on multi-provider failover, rate limits, archive vs full nodes, private mempools/MEV protection for writes, or SLOs. Only QuickNode touches this, and it is vendor-biased.
 10. **Observability and incident response.** No page specifies on-chain monitoring (event alerts, invariant monitors, pause triggers), off-chain APM, or runbooks.
 11. **Cost of the architecture phase.** No dedicated blockchain page publishes an architecture-phase price. Data exists only on Clutch packages ($6k–$24.5k), a freelancer listing ($3k/week), and PixelPlex general SA ("from $5,000"). ScienceSoft gives a duration (1–2 months) but no cost.
@@ -275,7 +275,7 @@ Estimates are based on the SERP composition above, how often each phrase appears
 | web3 architecture | High | Broad; vendor explainers rank |
 | blockchain application architecture | Medium-High | Academic SERP; easy to beat on freshness |
 | blockchain solution architecture | Medium | Enterprise leaning; retired-product pages rank |
-| blockchain architecture consulting | Medium | Commercial; overlaps /service/blockchain-consulting, so keep the focus on design |
+| blockchain architecture consulting | Medium | Commercial; overlaps /services/blockchain-consulting, so keep the focus on design |
 | smart contract architecture | Medium | Layer-specific; agencies mention it |
 | blockchain technical design | Medium | Freelancer and agency phrasing ("architecture & technical design") |
 | dapp backend architecture / off-chain architecture | Medium | "Why dApps still need a backend" is a common H2 |
@@ -331,9 +331,9 @@ Sources: QuickNode FAQ, Nadcab FAQ, PixelPlex FAQ, Antier FAQ, and Fraunhofer ad
 ### Exclusions (owned by other pages; link, don't target)
 | Intent / keyword | Owner page |
 |---|---|
-| blockchain consulting / strategy / feasibility ("do I need blockchain" as a sales offer) | /service/blockchain-consulting |
-| proxy patterns, UUPS vs transparent vs diamond how-to | /service/smart-contract-upgrade-patterns |
-| DeFi protocol upgradeability | /service/defi-protocol-upgradeability |
+| blockchain consulting / strategy / feasibility ("do I need blockchain" as a sales offer) | /services/blockchain-consulting |
+| proxy patterns, UUPS vs transparent vs diamond how-to | /services/smart-contract-upgrade-patterns |
+| DeFi protocol upgradeability | /services/defi-protocol-upgradeability |
 | upgradeable vs immutable contracts | /comparison/upgradeable-vs-immutable-smart-contracts |
 | layer 1 vs layer 2 | /comparison/layer1-vs-layer2-blockchain |
 | optimiztic vs zk rollup | /comparison/optimiztic-rollup-vs-zk-rollup |
@@ -344,7 +344,7 @@ Sources: QuickNode FAQ, Nadcab FAQ, PixelPlex FAQ, Antier FAQ, and Fraunhofer ad
 | oracle integration / Chainlink architecture | /process/blockchain-oracle-integration |
 | crypto wallet key management (MPC/HSM detail) | /process/crypto-wallet-key-management |
 | consensus mechanisms / "blockchain system design" protocol intent | /process/blockchain-consensus-mechanisms |
-| Cosmos SDK appchain build | /service/cosmos-sdk-appchain-development |
+| Cosmos SDK appchain build | /services/cosmos-sdk-appchain-development |
 | hardhat vs foundry | /comparison/hardhat-vs-foundry |
 | generic "blockchain development cost" | (cost or service page if one exists; on this page cover only the architecture-phase cost) |
 | blockchain layers L0/L1/L2/L3 explainer | (informational; not this page's intent) |

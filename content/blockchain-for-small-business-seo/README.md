@@ -54,5 +54,5 @@
 ## Recommended next steps
 
 1. Company confirms or removes the `[CONFIRM]` items (file 10 §5).
-2. Align `/service/blockchain-for-small-business` with this page (file 05); fix the template "$1.2M" card; add inbound links (file 09 §6).
+2. Align `/services/blockchain-for-small-business` with this page (file 05); fix the template "$1.2M" card; add inbound links (file 09 §6).
 3. Build and deploy through the normal process; re-verify on the schedule in file 10 §8, starting January 2027.

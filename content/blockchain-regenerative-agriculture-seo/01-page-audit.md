@@ -1,6 +1,6 @@
 # 01 — Page Audit (legacy page)
 
-**URL:** https://clickmastersblockchaintechnologies.com/service/blockchain-regenerative-agriculture
+**URL:** https://clickmastersblockchaintechnologies.com/services/blockchain-regenerative-agriculture
 **Audited:** 9 December 2026, rendered on the local `next dev` server (port 3000) before the content page was registered, plus the source data.
 
 ## Where the legacy page came from
@@ -35,7 +35,7 @@
 | 6 | Registry token rules stated loosely ("Registries such as Verra have restricted tokenization done without their authorisation"); no Gold Standard, no dates | Low |
 | 7 | No FTC Green Guides (16 CFR 260.5) or California AB 1305, which govern how offsets are sold | Medium |
 | 8 | No inset vs credit distinction, the main double-counting risk for food companies | Medium |
-| 9 | Internal links: `/carbon-credit-tokenization/` (no such page), `/enterprise-blockchain-solutions/` (root path, not the `/service/` URL). Only one live destination (`/industries/blockchain-development-agriculture`) | Medium |
+| 9 | Internal links: `/carbon-credit-tokenization/` (no such page), `/enterprise-blockchain-solutions/` (root path, not the `/services/` URL). Only one live destination (`/industries/blockchain-development-agriculture`) | Medium |
 | 10 | md source (not rendered): `OrganicFarmCertification is SoulboundToken` calls `issueCredential` and `onlyAccreditedCertifier`, neither defined; does not compile. Stores farm and certifier strings on-chain. Claims "the USDA Organic label has faced fraud accusations, and 'regenerative' remains undefined" without a source | Medium (not live) |
 | 11 | No owned images, no dated sources, no cost guidance, no "who does what" | Medium |
 

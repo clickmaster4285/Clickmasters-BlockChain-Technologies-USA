@@ -6,11 +6,11 @@
 
 | Page | Live title | Intent | Overlap with this page |
 |---|---|---|---|
-| `/service/blockchain-development-media` | Blockchain for Media: Royalties & IP \| Clickmasters | Service summary for media | **High: duplicate.** Same four uses (royalty automation, NFT drops, IP rights, direct fan monetization), the sampling FAQ word for word, and the unsourced "hours vs 6–18 months" figure |
+| `/services/blockchain-development-media` | Blockchain for Media: Royalties & IP \| Clickmasters | Service summary for media | **High: duplicate.** Same four uses (royalty automation, NFT drops, IP rights, direct fan monetization), the sampling FAQ word for word, and the unsourced "hours vs 6–18 months" figure |
 | `/comparison/blockchain-media-entertainment` | Blockchain for Media Rights & Royalties \| Clickmasters | Music royalty distribution, film IP tokenization | **Medium–high:** same topics; its meta description leads with unsourced market sizes ("$30B+", "$100B+") |
-| `/service/nft-development-company` | NFT Development Company \| Clickmasters | NFT contracts, minting, marketplaces, ticket and loyalty NFTs | Medium: owns generic NFT build intent; this page covers fan access and tickets only as media use cases |
+| `/services/nft-development-company` | NFT Development Company \| Clickmasters | NFT contracts, minting, marketplaces, ticket and loyalty NFTs | Medium: owns generic NFT build intent; this page covers fan access and tickets only as media use cases |
 | `/process/nft-royalty-mechanics` | NFT Royalty Mechanics \| Clickmasters | EIP-2981, enforcement models | Medium: NFT resale royalties (not music royalties). Linked, not repeated |
-| `/service/nft-royalty-enforcement-architecture` | NFT Royalty Enforcement Architecture \| Clickmasters | ERC-2981, operator filter, closed marketplaces | Low–medium: technical owner of resale-royalty enforcement |
+| `/services/nft-royalty-enforcement-architecture` | NFT Royalty Enforcement Architecture \| Clickmasters | ERC-2981, operator filter, closed marketplaces | Low–medium: technical owner of resale-royalty enforcement |
 | `/case-studies/case-study-nft-ticketing-music-festival` | NFT Ticketing for a Music Festival \| Clickmasters | Illustrative case study | Low; labelled "Illustrative case study" on the page. Linked with "illustrative" in the anchor |
 | `/industries/blockchain-development-gaming` | Blockchain Development for Gaming \| Clickmasters | In-game assets, GameFi | Low: digital collectibles in games |
 | `/news/nft-enterprise-applications-faq` | NFT Enterprise Applications FAQ \| Clickmasters | Enterprise NFT questions | Low |
@@ -29,7 +29,7 @@
 | NFT resale royalties (EIP-2981) | NFT royalty mechanics page | Link only |
 | generic NFT development | NFT development company page | Link only |
 
-## 3. The duplicate `/service/blockchain-development-media`
+## 3. The duplicate `/services/blockchain-development-media`
 
 - Same intent and use cases; its "Can blockchain solve music sampling disputes?" FAQ is copied from the old industry entry, including the claim that a smart contract removes the need for a sampling licence negotiation.
 - Its overview carries the unsourced "streaming royalties distributed in hours vs 6–18 months".

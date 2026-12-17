@@ -4,7 +4,7 @@
 
 **Split with the pillar (kept clean):**
 
-| Topic | This page | `/service/asset-tokenization-platform` |
+| Topic | This page | `/services/asset-tokenization-platform` |
 |---|---|---|
 | Tranches | Owns: classes, waterfall, arrears, losses, triggers | One bullet; links here |
 | Waterfall location | Off-chain calculation, on-chain check-and-pay, two-key proposal/approval | Same split stated in one line |

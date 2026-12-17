@@ -1,13 +1,13 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
-Page type: service page (no nav item). Build page for US peer-to-peer (marketplace) lending platforms: borrower-lender matching, loan notes, servicing and collections, with a shared loan and payment record. Sits beside /service/defi-development-company (pooled DeFi lending markets) and /industries/blockchain-development-fintech (crypto-backed loans and stablecoin features for fintechs), and does not target their keywords.
+Page type: service page (no nav item). Build page for US peer-to-peer (marketplace) lending platforms: borrower-lender matching, loan notes, servicing and collections, with a shared loan and payment record. Sits beside /services/defi-development-company (pooled DeFi lending markets) and /industries/blockchain-development-fintech (crypto-backed loans and stablecoin features for fintechs), and does not target their keywords.
 SEO title: Blockchain P2P Lending Platform Development | Clickmasters
 Meta description: P2P lending platform development for US marketplace lenders: borrower-lender matching, loan notes, servicing and collections on a shared loan record.
-URL: /service/blockchain-p2p-lending-platform
+URL: /services/blockchain-p2p-lending-platform
 Breadcrumb: Home › Services › P2P Lending Platform Development
 Primary keyword: P2P lending platform development (secondary: blockchain P2P lending platform, peer-to-peer lending platform development, marketplace lending platform, P2P lending software, loan notes for P2P lending, loan servicing and collections platform, P2P lending regulations US)
-Not targeted (owned elsewhere): "DeFi lending protocol development" / "DeFi lending platform development company" / lending markets and money markets (/service/defi-development-company), "DeFi lending case study" (/case-studies/case-study-defi-lending-protocol, not linked), crypto-backed loans and stablecoin features for fintechs (/industries/blockchain-development-fintech), bank tokenized deposits and repo (/industries/blockchain-development-finance), private credit fund tokenization (/service/private-credit-tokenization), tranche waterfalls (/service/asset-tokenization-multi-tranche-architecture), "DeFi development cost" (/cost/defi-development-cost).
+Not targeted (owned elsewhere): "DeFi lending protocol development" / "DeFi lending platform development company" / lending markets and money markets (/services/defi-development-company), "DeFi lending case study" (/case-studies/case-study-defi-lending-protocol, not linked), crypto-backed loans and stablecoin features for fintechs (/industries/blockchain-development-fintech), bank tokenized deposits and repo (/industries/blockchain-development-finance), private credit fund tokenization (/services/private-credit-tokenization), tranche waterfalls (/services/asset-tokenization-multi-tranche-architecture), "DeFi development cost" (/cost/defi-development-cost).
 Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No lending clients, banks or platforms claimed; Prosper, LendingClub and WebBank are public examples with no relationship stated. No price: no /cost page covers P2P lending platforms. Not used: client names, NDA, fixed price, 24/7, uptime, awards, "compliant". Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
@@ -23,7 +23,7 @@ Company claims: approved "since 2022", "1,000+ projects", one project lead, clie
 
 > - **Who this is for:** founders, product, credit, operations and technology leads at marketplace lenders, fintechs adding a lending marketplace, partner banks reviewing a program, and loan servicers.
 > - **The short version:** in the US, the notes a P2P platform sells to lenders are securities, the loans are consumer or business credit with their own disclosure, fair lending and credit reporting rules, and most platforms lend through a partner bank. The engineering has to carry all three. Blockchain can give the bank, the platform, investors and a backup servicer one record of every loan and payment; it does not replace any of those rules.
-> - **What this page is not:** pooled DeFi lending markets, where wallets supply crypto to a smart contract and borrowers post crypto collateral, are on our [DeFi development company](/service/defi-development-company) page. Crypto-backed loans offered by fintechs are on our [blockchain for fintech](/industries/blockchain-development-fintech) page.
+> - **What this page is not:** pooled DeFi lending markets, where wallets supply crypto to a smart contract and borrowers post crypto collateral, are on our [DeFi development company](/services/defi-development-company) page. Crypto-backed loans offered by fintechs are on our [blockchain for fintech](/industries/blockchain-development-fintech) page.
 
 ---
 
@@ -86,7 +86,7 @@ Matching is the part people call peer-to-peer. In the bank partnership model, a 
 5. **Origination:** once the loan is fully committed, the bank makes the loan and pays the borrower.
 6. **Sale and notes:** the bank sells the loan to the platform, which issues notes to the committed lenders; each note pays only from payments on that loan, less the servicing fee.
 
-Two design choices decide much of the build. **Retail notes or whole loans:** notes sold to individuals usually need an SEC registration or an exemption; whole loans sold to institutions avoid retail note offerings but need loan sale agreements, data tapes and reporting. **Fractions:** if lenders can spread small amounts across many loans, every payment has to be split exactly across many note holders, and every cent of rounding has to land somewhere on purpose. If loans are pooled and sold to investors in classes, the payment waterfall is a separate design, covered on our [multi-tranche architecture](/service/asset-tokenization-multi-tranche-architecture) page.
+Two design choices decide much of the build. **Retail notes or whole loans:** notes sold to individuals usually need an SEC registration or an exemption; whole loans sold to institutions avoid retail note offerings but need loan sale agreements, data tapes and reporting. **Fractions:** if lenders can spread small amounts across many loans, every payment has to be split exactly across many note holders, and every cent of rounding has to land somewhere on purpose. If loans are pooled and sold to investors in classes, the payment waterfall is a separate design, covered on our [multi-tranche architecture](/services/asset-tokenization-multi-tranche-architecture) page.
 
 ## Servicing, Payments and Collections
 
@@ -246,7 +246,7 @@ How an engagement runs:
 3. **Build and integration:** apps, decision engine, servicing, the shared record, and links to the bank, payments, credit bureaus and identity checks.
 4. **Testing:** payments split to the cent across many note holders, returned payments, late and hardship cases, state rules, adverse action notices and a backup servicer taking over.
 5. **Launch:** smart contracts are independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** new states, products and rule changes go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** new states, products and rule changes go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the contracts and admin keys, the loan data and the accounts throughout.
 
@@ -256,11 +256,11 @@ None of our published cost guides covers a P2P lending platform, so we do not qu
 
 ## Related
 
-- [DeFi development company](/service/defi-development-company) for pooled lending markets and other DeFi protocols.
+- [DeFi development company](/services/defi-development-company) for pooled lending markets and other DeFi protocols.
 - [Blockchain for fintech](/industries/blockchain-development-fintech) for crypto-backed loans, stablecoin payments and payouts.
 - [Blockchain for financial services](/industries/blockchain-development-finance) for banks and asset managers.
-- [Private credit tokenization](/service/private-credit-tokenization) for tokenized private credit funds and debt.
-- [Multi-tranche tokenization architecture](/service/asset-tokenization-multi-tranche-architecture) for loan pools sold in classes with a payment waterfall.
+- [Private credit tokenization](/services/private-credit-tokenization) for tokenized private credit funds and debt.
+- [Multi-tranche tokenization architecture](/services/asset-tokenization-multi-tranche-architecture) for loan pools sold in classes with a payment waterfall.
 - [Smart contract audit process](/process/smart-contract-audit-process) for how contracts are checked before launch.
 
 ## FAQ

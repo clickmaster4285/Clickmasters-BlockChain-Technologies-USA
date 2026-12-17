@@ -12,13 +12,13 @@
 | `/howto/how-to-launch-defi-protocol`, `/calculators/defi-launch-checklist` | Launch guide; checklist | Launch | Low–medium; link from the launch flow |
 | `/hire/hire-defi-developer`, `/hire/hire-defi-protocol-developer` | Hire pages | Hiring | Low; hire intent; link once. Uses "$3.8B/year" loss figure (unsourced) |
 | `/process/defi-protocol-security` | DeFi Protocol Security | Security explainer | Low–medium; link from security section ("$6B" headline unsourced) |
-| `/service/defi-perpetuals-architecture`, `/service/defi-options-protocol-architecture`, `/service/defi-stablecoin-mechanisms`, `/service/defi-stablecoin-mechanics`, `/service/defi-staking-distribution-architecture`, `/service/defi-yield-strategy-optimization`, `/service/concentrated-liquidity-market-making`, `/service/defi-liquidation-bot-architecture`, `/service/defi-mev-protection`, `/service/flash-loan-attack-simulation`, `/service/defi-protocol-upgradeability`, `/service/defi-protocol-fork-analysis` | Deep-dive service pages | Sub-topic depth | Low; this page is the hub and links to the most relevant ones per protocol type. Two stablecoin pages (mechanisms vs mechanics) duplicate each other |
-| `/service/blockchain-development-startups` (rewritten) | Blockchain Development for Startups | Startup build partner | Low–medium; links here for DeFi scope; this page links back for stage budgets |
-| `/service/smart-contract-development` (rewritten) | Smart Contract Development Services | Contracts generally | Low; link |
+| `/services/defi-perpetuals-architecture`, `/services/defi-options-protocol-architecture`, `/services/defi-stablecoin-mechanisms`, `/services/defi-stablecoin-mechanics`, `/services/defi-staking-distribution-architecture`, `/services/defi-yield-strategy-optimization`, `/services/concentrated-liquidity-market-making`, `/services/defi-liquidation-bot-architecture`, `/services/defi-mev-protection`, `/services/flash-loan-attack-simulation`, `/services/defi-protocol-upgradeability`, `/services/defi-protocol-fork-analysis` | Deep-dive service pages | Sub-topic depth | Low; this page is the hub and links to the most relevant ones per protocol type. Two stablecoin pages (mechanisms vs mechanics) duplicate each other |
+| `/services/blockchain-development-startups` (rewritten) | Blockchain Development for Startups | Startup build partner | Low–medium; links here for DeFi scope; this page links back for stage budgets |
+| `/services/smart-contract-development` (rewritten) | Smart Contract Development Services | Contracts generally | Low; link |
 | `/process/blockchain-oracle-integration` (rewritten) | Oracle Integration | Oracles | Low; link from oracle text |
 | `/news/defi-regulation-us-2025` | DeFi Regulation in the US | News, updated to Sept 2026 | Low; link from rules section |
 | `/case-studies/case-study-defi-lending-protocol`, `/case-studies/case-study-defi-protocol-launch-arbitrum` | Case studies labelled illustrative | Illustrative | Link with "illustrative" in the anchor |
-| `/service/crypto-exchange-development` (rewritten) | Crypto exchange | CEX/DEX exchange builds | Low; exclude "exchange development" intent, link once |
+| `/services/crypto-exchange-development` (rewritten) | Crypto exchange | CEX/DEX exchange builds | Low; exclude "exchange development" intent, link once |
 
 ## 2. Keyword-to-page ownership
 
@@ -43,5 +43,5 @@
 
 ## 4. Other actions suggested
 
-- Merge `/service/defi-stablecoin-mechanisms` and `/service/defi-stablecoin-mechanics`; merge the two "how to build a DeFi protocol" how-tos.
+- Merge `/services/defi-stablecoin-mechanisms` and `/services/defi-stablecoin-mechanics`; merge the two "how to build a DeFi protocol" how-tos.
 - The unrendered `data/md-services.js` draft's case study ($14M TVL, 6.8% yield, "full approval from compliance counsel") should not be published without evidence.

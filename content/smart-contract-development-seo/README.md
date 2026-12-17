@@ -1,6 +1,6 @@
 # Smart Contract Development — SEO Content Package
 
-**Target URL (unchanged):** https://clickmastersblockchaintechnologies.com/service/smart-contract-development
+**Target URL (unchanged):** https://clickmastersblockchaintechnologies.com/services/smart-contract-development
 **Prepared:** 26 Nov 2026
 **Main deliverable:** `05-new-smart-contract-development-content.md`. The page copy is complete and original; [VERIFY] flags mark the claims that need business confirmation.
 

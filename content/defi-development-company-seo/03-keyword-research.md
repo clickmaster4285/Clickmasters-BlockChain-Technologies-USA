@@ -74,7 +74,7 @@
 ### Exclusions (owned by other pages; link, do not target)
 
 - DeFi development cost / "how much does it cost to build a defi app" → `/cost/defi-development-cost`
-- dex development company (head term), crypto exchange development → `/service/crypto-exchange-development` and DEX pages
+- dex development company (head term), crypto exchange development → `/services/crypto-exchange-development` and DEX pages
 - token launch, ICO/IDO, tokenomics-only intents → token pages and `/templates/defi-tokenomics-modeling-template`
 - smart contract audit services and audit cost → `/process/smart-contract-audit-process` and audit pages
 - hire defi developer → `/hire/hire-defi-developer`

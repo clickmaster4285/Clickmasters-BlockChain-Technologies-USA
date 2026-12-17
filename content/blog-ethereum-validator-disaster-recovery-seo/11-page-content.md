@@ -18,7 +18,7 @@ So a validator recovery has three parts, and a backup that covers only the first
 2. **History:** the blocks and attestations each key has signed, in a form the new signer can import.
 3. **Exclusivity:** proof that the old signer has stopped and cannot start again.
 
-Recovery targets, signer recovery for other systems, RPC failover and recovery drills across a whole blockchain stack are covered by our [blockchain disaster recovery planning](/service/blockchain-disaster-recovery-planning) service. This article goes deeper into one part of that plan: restoring an Ethereum proof-of-stake validator safely.
+Recovery targets, signer recovery for other systems, RPC failover and recovery drills across a whole blockchain stack are covered by our [blockchain disaster recovery planning](/services/blockchain-disaster-recovery-planning) service. This article goes deeper into one part of that plan: restoring an Ethereum proof-of-stake validator safely.
 
 ## How Ethereum Validator Infrastructure Works
 
@@ -281,7 +281,7 @@ Never send keystores, passwords or a mnemonic to anyone who asks for them to "he
 
 ## Validator Failover Test Matrix: Hosts and Signers
 
-Test each scenario on a testnet or in a drill environment first. Passing there shows the procedure is coherent. It does not prove production safety, which also depends on your real infrastructure, people and access. Our [blockchain QA and testing](/service/blockchain-qa-testing-strategy) work treats recovery tests like any other test suite: defined preconditions, expected results and retained evidence. The scenarios below are a design, not a record of tests we have run.
+Test each scenario on a testnet or in a drill environment first. Passing there shows the procedure is coherent. It does not prove production safety, which also depends on your real infrastructure, people and access. Our [blockchain QA and testing](/services/blockchain-qa-testing-strategy) work treats recovery tests like any other test suite: defined preconditions, expected results and retained evidence. The scenarios below are a design, not a record of tests we have run.
 
 ### 1. Validator host becomes unavailable
 
@@ -486,7 +486,7 @@ Signals worth alerting on after a recovery:
 | Remote signer availability | The signer and its database respond; signing latency is normal |
 | Unexpected process activation | A validator client process, container or service appears on a host that should not have one, including the old host |
 
-Our guide to [setting up blockchain monitoring](/howto/how-to-set-up-blockchain-monitoring) covers alerting design. For ongoing operations after launch, including client upgrades and incident response, see our [blockchain maintenance and support](/service/blockchain-post-launch-support) service.
+Our guide to [setting up blockchain monitoring](/howto/how-to-set-up-blockchain-monitoring) covers alerting design. For ongoing operations after launch, including client upgrades and incident response, see our [blockchain maintenance and support](/services/blockchain-post-launch-support) service.
 
 ## Common Validator Recovery Mistakes
 
@@ -525,11 +525,11 @@ Try to recover the database from the old disk first. If that fails, make sure th
 
 ## Where ClickMasters Fits
 
-Validator recovery is one part of a wider recovery plan, alongside keys and signers, contracts, nodes, RPC providers and custodians. Our [blockchain disaster recovery planning](/service/blockchain-disaster-recovery-planning) work starts with what you run and who holds the keys. It produces per-component runbooks with named roles, sets up signer and key backups and failover, and ends with tabletop and functional drills, each written up with owners and dates for every fix. We can deliver the whole plan, extend your team for parts such as signer recovery procedures, design the architecture for your team to implement, or review an existing plan and close its gaps. You keep ownership of the plan, the runbooks, the keys, the backups and every account throughout.
+Validator recovery is one part of a wider recovery plan, alongside keys and signers, contracts, nodes, RPC providers and custodians. Our [blockchain disaster recovery planning](/services/blockchain-disaster-recovery-planning) work starts with what you run and who holds the keys. It produces per-component runbooks with named roles, sets up signer and key backups and failover, and ends with tabletop and functional drills, each written up with owners and dates for every fix. We can deliver the whole plan, extend your team for parts such as signer recovery procedures, design the architecture for your team to implement, or review an existing plan and close its gaps. You keep ownership of the plan, the runbooks, the keys, the backups and every account throughout.
 
 ## Plan Your Validator Recovery Before You Need It
 
-Tell us which networks you validate on, which clients and signers you run, and how your keys and backups are held. A solution architect will show you where a single failure would stop you today, and what your first recovery drill should test. **[Plan your recovery with our blockchain disaster recovery team](/service/blockchain-disaster-recovery-planning)**
+Tell us which networks you validate on, which clients and signers you run, and how your keys and backups are held. A solution architect will show you where a single failure would stop you today, and what your first recovery drill should test. **[Plan your recovery with our blockchain disaster recovery team](/services/blockchain-disaster-recovery-planning)**
 
 ## Sources
 

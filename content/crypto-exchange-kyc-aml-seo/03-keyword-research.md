@@ -23,8 +23,8 @@ What is KYC for a crypto exchange? Â· Do US exchanges have to verify identity? Â
 
 | Page | Title head terms |
 |---|---|
-| `/service/crypto-exchange-aml-compliance` | "Crypto Exchange **AML Compliance Systems**" |
-| `/service/crypto-exchange-kyc-aml` | "Crypto Exchange **KYC and Identity Verification**" |
+| `/services/crypto-exchange-aml-compliance` | "Crypto Exchange **AML Compliance Systems**" |
+| `/services/crypto-exchange-kyc-aml` | "Crypto Exchange **KYC and Identity Verification**" |
 
 The KYC title and H1 do not use "AML", "monitoring", "screening", "Travel Rule" or "SAR". "KYC/AML" stays in the slug only.
 
@@ -32,10 +32,10 @@ The KYC title and H1 do not use "AML", "monitoring", "screening", "Travel Rule" 
 
 | Keyword | Owner |
 |---|---|
-| crypto exchange AML compliance, transaction monitoring, KYT, Travel Rule, sanctions / address screening, SAR filing | `/service/crypto-exchange-aml-compliance` |
-| crypto exchange license, MSB registration, money transmitter license, BitLicense application | `/service/crypto-exchange-regulatory-strategy` |
-| crypto exchange development (company), white-label exchange | `/service/crypto-exchange-development` |
+| crypto exchange AML compliance, transaction monitoring, KYT, Travel Rule, sanctions / address screening, SAR filing | `/services/crypto-exchange-aml-compliance` |
+| crypto exchange license, MSB registration, money transmitter license, BitLicense application | `/services/crypto-exchange-regulatory-strategy` |
+| crypto exchange development (company), white-label exchange | `/services/crypto-exchange-development` |
 | crypto exchange development cost, KYC/AML integration cost figures | `/cost/crypto-exchange-development-cost` (one labelled starting point repeated, linked) |
-| biometric wallet authentication, passkeys | `/service/biometric-wallet-authentication` |
+| biometric wallet authentication, passkeys | `/services/biometric-wallet-authentication` |
 | self-sovereign identity, verifiable credentials | `/comparison/blockchain-customer-identity-management` |
 | how to start a crypto exchange | `/howto/how-to-start-crypto-exchange` |

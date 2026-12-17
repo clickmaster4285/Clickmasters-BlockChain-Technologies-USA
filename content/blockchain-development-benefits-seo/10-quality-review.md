@@ -35,6 +35,6 @@
 
 ## 3. Open issues
 
-1. Last Quality & Outcomes child: Post-Launch Support (`/service/blockchain-post-launch-support`); decide whether it also serves the planned How We Work › Maintenance & Support item.
+1. Last Quality & Outcomes child: Post-Launch Support (`/services/blockchain-post-launch-support`); decide whether it also serves the planned How We Work › Maintenance & Support item.
 2. Carried: homepage `Comparison.tsx` NDA and fixed-price rows; `Awards.tsx`; fixed-price scoping; "Independent-style"; 50 vs 60 checklist.
 3. If the dev server keeps throwing hot-reload errors, restart it.

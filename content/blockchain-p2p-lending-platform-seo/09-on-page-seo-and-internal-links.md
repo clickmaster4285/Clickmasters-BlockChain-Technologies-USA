@@ -7,7 +7,7 @@
 | Title | Blockchain P2P Lending Platform Development \| Clickmasters (58 chars, passes the 561px check) | `config/title-overrides-2026.ts`, `pages.mjs` meta.title |
 | Description | P2P lending platform development for US marketplace lenders: borrower-lender matching, loan notes, servicing and collections on a shared loan record. (149 chars) | `config/description-overrides.ts`, `pages.mjs` |
 | H1 | Blockchain P2P Lending Platform Development: Matching, Loan Notes, Servicing and Collections | `pages.mjs` h1 and file 11 |
-| Canonical | /service/blockchain-p2p-lending-platform | Route default |
+| Canonical | /services/blockchain-p2p-lending-platform | Route default |
 | OG image | og-blockchain-p2p-lending-platform.webp (1200×630) | `pages.mjs` og |
 
 ## Heading tree (rendered on the local dev server, 9 Dec 2026)
@@ -33,15 +33,15 @@
 
 | Anchor | Destination | Section |
 |---|---|---|
-| DeFi development company | /service/defi-development-company | Key points, Related |
+| DeFi development company | /services/defi-development-company | Key points, Related |
 | blockchain for fintech | /industries/blockchain-development-fintech | Key points, Related |
-| multi-tranche architecture | /service/asset-tokenization-multi-tranche-architecture | Matching H2, Related |
+| multi-tranche architecture | /services/asset-tokenization-multi-tranche-architecture | Matching H2, Related |
 | blockchain technical due diligence | /tools/blockchain-technical-due-diligence | How We Build It |
 | smart contract audit process | /process/smart-contract-audit-process | How We Build It, Related |
-| blockchain maintenance and support | /service/blockchain-post-launch-support | How We Build It |
+| blockchain maintenance and support | /services/blockchain-post-launch-support | How We Build It |
 | blockchain development cost guide | /cost/blockchain-development-cost | Cost (no figure quoted) |
 | Blockchain for financial services | /industries/blockchain-development-finance | Related |
-| Private credit tokenization | /service/private-credit-tokenization | Related |
+| Private credit tokenization | /services/private-credit-tokenization | Related |
 | Book a Free Strategy Call | /contact | Hero, closing |
 
 All destinations exist (seo-validate static link check: 783 passed, 0 failed). Not linked: `/case-studies/case-study-defi-lending-protocol` (see file 10 §6).
@@ -51,7 +51,7 @@ All destinations exist (seo-validate static link check: 783 passed, 0 failed). N
 | From | Anchor | Note |
 |---|---|---|
 | `/industries/blockchain-development-fintech` | already links ("P2P lending platform") | Keep; could use "P2P lending platform development" |
-| `/service/defi-development-company` (lending markets section) | "P2P lending platform development" for credit-based lending to identified borrowers | Owner approval; edits another package |
+| `/services/defi-development-company` (lending markets section) | "P2P lending platform development" for credit-based lending to identified borrowers | Owner approval; edits another package |
 | `/industries/blockchain-development-finance` (bank use cases) | "marketplace lending platforms" | Optional |
 
 ## Schema

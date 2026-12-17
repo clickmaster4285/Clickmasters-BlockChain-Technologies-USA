@@ -30,9 +30,9 @@
 | Internal links | 18 body destinations, all present in `paths.json` or the legacy data files |
 | External citations | 20 unique; 19 returned 200 to curl; food-safety.com 403 (content read through search results). ecfr.gov redirected to a bot check, so CFR text was read and linked on Cornell LII |
 | Forbidden claims and words | 0 in the generated JSON: NDA (whole word), fixed price/quote/scope, awards, ratings, client names, team size, address, 24/7, uptime, STRATA, "compliant", IBM, Walmart, named grocers. "Compliance" appears only as FDA's term "compliance date" (4× visible) and in one Federal Register URL |
-| **Render check** | **Not completed.** One request to the shared dev server on http://localhost:3011 for `/service/blockchain-development-food-safety` got no response within 60 seconds (HTTP 000; other sessions saw 500 "Jest worker…" on `/service/*`). Per instructions the server was not stopped or restarted |
+| **Render check** | **Not completed.** One request to the shared dev server on http://localhost:3011 for `/services/blockchain-development-food-safety` got no response within 60 seconds (HTTP 000; other sessions saw 500 "Jest worker…" on `/services/*`). Per instructions the server was not stopped or restarted |
 
-To finish the render check once the server is healthy: request `/service/blockchain-development-food-safety` and confirm 200, the H1, the TOC (18 H2 anchors plus template sections), FAQPage with 11 questions, a single BreadcrumbList, the new OG image and the absence of legacy blocks ("Premium Positioning Beyond Compliance", "15 minutes, not days", "10–20% price premium").
+To finish the render check once the server is healthy: request `/services/blockchain-development-food-safety` and confirm 200, the H1, the TOC (18 H2 anchors plus template sections), FAQPage with 11 questions, a single BreadcrumbList, the new OG image and the absence of legacy blocks ("Premium Positioning Beyond Compliance", "15 minutes, not days", "10–20% price premium").
 
 ## 3. SEO SCORE (editorial rubric, not a tool score)
 
@@ -78,7 +78,7 @@ The best competitor (FDA's own rule page) keeps an edge on publisher trust. Clos
 - Duplicate legacy record for this slug in `data/services.ts` (slug line ~2988); not rendered. Left in place.
 - Agriculture 03 keyword-map conflict on "food traceability blockchain" (05 §5.2); three hub FAQs on the same question (05 §5.3); retail hub has no link here and does not mention FDA's 8 Oct 2026 draft enforcement policy for its grocer and restaurant readers (05 §5.4–5.5); supply chain hub's "IBM still offers Food Trust" needs re-checking (05 §5.6); coffee case study framing (05 §5.7).
 - Inbound anchors and optional nav entry (09 §6).
-- Shared dev server on port 3011 not answering `/service/*`.
+- Shared dev server on port 3011 not answering `/services/*`.
 - Core Web Vitals and mobile rendering not measured.
 
 ## 8. Re-verify dates

@@ -7,7 +7,7 @@
 1. The process guide explains the lifecycle; **service pages** carry commercial offers; **tools/calculators** carry actionable checklists. Link out for depth rather than duplicating.
 2. Contextual links inside the relevant section, not only an end-of-page block.
 3. Varied, descriptive anchors; no exact-match "smart contract audit" anchors pointing to other pages (to avoid confusing the primary topic signal).
-4. No links to the generic `/service` directory from body copy.
+4. No links to the generic `/services` directory from body copy.
 5. Do not link to partner pages (`/partners/partners-trail-of-bits`, `/partners/partners-certora`) until the company confirms the partnerships (file 01 §6.2).
 
 ## 2. Outbound links from the new guide (already placed in file 08)
@@ -18,14 +18,14 @@
 | 2 | https://clickmastersblockchaintechnologies.com/howto/how-to-write-blockchain-technical-specification | writing a blockchain technical specification | §4 Why the specification matters | How-to | Specification is the most important prep input |
 | 3 | https://clickmastersblockchaintechnologies.com/listicles/top-smart-contract-auditors | top smart contract auditors and how to choose | §5 Choosing an auditor | Listicle | Keeps firm names off the process guide |
 | 4 | https://clickmastersblockchaintechnologies.com/process/defi-protocol-security | DeFi protocol security guide | §9 Economic analysis | Process guide | Depth on DeFi attack vectors (title verified) |
-| 5 | https://clickmastersblockchaintechnologies.com/service/flash-loan-attack-simulation | flash loan attack simulation | §9 Economic analysis | Service | Relevant commercial offering for pre-audit economic testing (title only — confirm content before publishing) |
+| 5 | https://clickmastersblockchaintechnologies.com/services/flash-loan-attack-simulation | flash loan attack simulation | §9 Economic analysis | Service | Relevant commercial offering for pre-audit economic testing (title only — confirm content before publishing) |
 | 6 | https://clickmastersblockchaintechnologies.com/tools/smart-contract-security-checklist | smart contract pre-launch security checklist | §15 Launch readiness | Tool | Actionable readiness list |
 | 7 | https://clickmastersblockchaintechnologies.com/calculators/defi-launch-checklist | DeFi protocol launch checklist | §15 Launch readiness | Tool | DeFi-specific launch list (title only) |
 | 8 | https://clickmastersblockchaintechnologies.com/howto/how-to-set-up-blockchain-monitoring | how to set up blockchain monitoring and alerting | §16 After deployment | How-to | Monitoring detail (title only) |
 | 9 | https://clickmastersblockchaintechnologies.com/calculators/smart-contract-upgrade-patterns | upgrade patterns decision guide | §16 After deployment | Tool | Upgrade review context (title only) |
-| 10 | https://clickmastersblockchaintechnologies.com/service/blockchain-qa-testing-strategy | blockchain QA testing | §20 How ClickMasters can help | Service | Verified QA offering incl. fuzz/fork testing |
+| 10 | https://clickmastersblockchaintechnologies.com/services/blockchain-qa-testing-strategy | blockchain QA testing | §20 How ClickMasters can help | Service | Verified QA offering incl. fuzz/fork testing |
 | 11 | https://clickmastersblockchaintechnologies.com/tools/blockchain-scope-document-template | project scope template | §20 | Tool | Scope preparation (title only) |
-| 12 | https://clickmastersblockchaintechnologies.com/service/smart-contract-development | smart contract development | §20 | Service | Remediation/implementation support |
+| 12 | https://clickmastersblockchaintechnologies.com/services/smart-contract-development | smart contract development | §20 | Service | Remediation/implementation support |
 | 13 | https://clickmastersblockchaintechnologies.com/contact | Book a strategy call | §20 | Conversion | Primary CTA |
 
 ## 3. Optional additional links (if editors want more)
@@ -36,15 +36,15 @@
 | https://clickmastersblockchaintechnologies.com/process/dao-governance-design | governance design | §9 governance row | Governance attack context |
 | https://clickmastersblockchaintechnologies.com/comparison/hardhat-vs-foundry | Hardhat vs Foundry | §8 tools | Test framework choice |
 | https://clickmastersblockchaintechnologies.com/hire/hire-smart-contract-auditor | hiring a smart contract auditor | §5 | Commercial-intent page; use sparingly |
-| https://clickmastersblockchaintechnologies.com/service/blockchain-consulting | blockchain consulting | §20 | Design review / architecture advice |
+| https://clickmastersblockchaintechnologies.com/services/blockchain-consulting | blockchain consulting | §20 | Design review / architecture advice |
 
 ## 4. Inbound links to the guide (add on other pages)
 
 | Source page | Suggested anchor | Placement |
 |---|---|---|
-| `/service/smart-contract-development` | how the smart contract audit process works | Security/testing section |
-| `/service/blockchain-qa-testing-strategy` | the full audit process | Near "Prepare audit handoff" |
-| `/service/defi-development-company` | DeFi audit lifecycle | Security section |
+| `/services/smart-contract-development` | how the smart contract audit process works | Security/testing section |
+| `/services/blockchain-qa-testing-strategy` | the full audit process | Near "Prepare audit handoff" |
+| `/services/defi-development-company` | DeFi audit lifecycle | Security section |
 | `/tools/smart-contract-security-checklist` | step-by-step audit process guide | Intro |
 | `/calculators/smart-contract-audit-preparation` | what happens after preparation | Intro/outro |
 | `/listicles/top-smart-contract-auditors` | what to expect from the audit process | Intro |

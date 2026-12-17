@@ -1,6 +1,6 @@
 # Stablecoin Mechanisms (service page): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/defi-stablecoin-mechanisms (URL unchanged; `/service/defi-stablecoin-mechanics` already 301s here)
+**Page:** https://clickmastersblockchaintechnologies.com/services/defi-stablecoin-mechanisms (URL unchanged; `/services/defi-stablecoin-mechanics` already 301s here)
 **Prepared:** 9 December 2026 (supersedes the lightweight decision package of 8 December 2026)
 **Status:** cannibalization decision (distinct; the surviving stablecoin page), then the full package. Registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (16 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (786/0/0), `check-titles` and `tsc` pass. **Render-checked** on a temporary local dev server (port 3110, stopped afterwards). Not committed or deployed.
 

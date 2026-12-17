@@ -1,5 +1,5 @@
 ---
-path: /service/defi-liquidation-bot-architecture
+path: /services/defi-liquidation-bot-architecture
 keywords: best infrastructure for defi liquidation bots
 title: Best Infrastructure for DeFi Liquidation Bots
 description: The best infrastructure for DeFi liquidation bots: dedicated nodes vs RPC, private bundles, flash loans, simulation, latency, monitoring and keys.
@@ -101,7 +101,7 @@ The executor key signs many transactions per day, so it must be online. Limit wh
 
 ## How we build liquidation infrastructure
 
-We design keepers in stages: start on managed RPC with private submission, prove profitability on one market, then add a dedicated node, in-process simulation and more chains as volume justifies it. That path keeps early infrastructure costs low while building toward the best infrastructure for DeFi liquidation bots for your target markets. Our [MEV protection architecture](/service/defi-mev-protection) and [flash loan attack simulation](/service/flash-loan-attack-simulation) work use the same simulation stack, and our [DeFi development](/service/defi-development-company) team builds the protocol side. To scope a keeper, [contact us](/contact).
+We design keepers in stages: start on managed RPC with private submission, prove profitability on one market, then add a dedicated node, in-process simulation and more chains as volume justifies it. That path keeps early infrastructure costs low while building toward the best infrastructure for DeFi liquidation bots for your target markets. Our [MEV protection architecture](/services/defi-mev-protection) and [flash loan attack simulation](/services/flash-loan-attack-simulation) work use the same simulation stack, and our [DeFi development](/services/defi-development-company) team builds the protocol side. To scope a keeper, [contact us](/contact).
 
 ## FAQ
 

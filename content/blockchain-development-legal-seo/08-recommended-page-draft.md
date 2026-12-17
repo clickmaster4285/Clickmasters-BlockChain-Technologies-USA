@@ -53,7 +53,7 @@ This page is for teams that build or buy technology for legal work: law firms an
 
 The live version of this page described three uses: smart contract escrow, digital signatures with on-chain attestation and DAO legal structures, plus one FAQ. All stay and are rewritten below, with corrections. The claim that smart contract escrow cut a 21-day closing to 48 hours had no source and has been removed. Escrow is no longer described as "proven, in production" for M&A and litigation settlements: we found no public example, and in practice a licensed escrow holder or a lawyer's trust account still holds the money. And the description of Wyoming DAO LLCs is corrected: the articles and smart contracts govern the DAO, and membership can be defined by tokens but does not have to be.
 
-Courts, clerks and public records are covered on our page on [blockchain development for government](/industries/blockchain-development-government), and deed recording and real estate closings on our page on [blockchain development for real estate](/industries/blockchain-development-real-estate). Contract engineering is covered on our [smart contract development](/service/smart-contract-development) page and our [legal blockchain development services](/service/blockchain-development-legal) page. This page covers the legal use: what to build, for whom, under which rules.
+Courts, clerks and public records are covered on our page on [blockchain development for government](/industries/blockchain-development-government), and deed recording and real estate closings on our page on [blockchain development for real estate](/industries/blockchain-development-real-estate). Contract engineering is covered on our [smart contract development](/services/smart-contract-development) page and our [legal blockchain development services](/services/blockchain-development-legal) page. This page covers the legal use: what to build, for whom, under which rules.
 
 Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a legal project the first deliverable is not a smart contract. It is a matter and rules map: which documents, parties and funds are involved, who holds keys and money, what must stay confidential, which evidence and ethics rules apply, and which outside counsel signs off. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named legal client appears on the site]
 
@@ -266,9 +266,9 @@ Running costs are separate: ledger fees, node hosting, key management, security 
 
 ## Related Services for Legal Teams
 
-- [Smart contract development](/service/smart-contract-development) for escrow, attestation and governance contracts.
+- [Smart contract development](/services/smart-contract-development) for escrow, attestation and governance contracts.
 - [Smart contract audit process](/process/smart-contract-audit-process) for independent review before launch.
-- [DAO governance design](/process/dao-governance-design) and [DAO governance consultants](/service/hire-dao-governance-consultant) for governance models.
+- [DAO governance design](/process/dao-governance-design) and [DAO governance consultants](/services/hire-dao-governance-consultant) for governance models.
 - [Asset tokenization legal structure](/process/asset-tokenization-legal-structure) for tokenized securities.
 - [Blockchain legal glossary](/templates/blockchain-legal-glossary) for terms used in agreements.
 - [Blockchain development for government](/industries/blockchain-development-government) for courts and public records.

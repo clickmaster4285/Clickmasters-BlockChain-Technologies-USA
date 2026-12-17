@@ -10,16 +10,16 @@ No live page owns "real estate crowdfunding" (blockchain or tokenized) with the 
 
 | Page | What it owns | Overlap with this URL | Outcome |
 |---|---|---|---|
-| `/service/real-estate-tokenization-platform` | Property tokenization platform: SPVs, rent payouts, ERC-3643, transfer rules per exemption. 03 assigns "real estate crowdfunding (blockchain)" to this URL; Related links here | **Medium.** One Reg CF row in its exemptions table ("Integration with the portal, investment limits, a one-year transfer restriction") | Keep. This page owns the crowdfunding offering itself (intermediary, limits, funds, cancellation, Rule 501 token, post-raise records); no SPV/rent/standards content repeated. Linked in hero blockquote and Related |
-| `/service/blockchain-reit-tokenization` | REIT shares, 5/50, NAV, redemptions, Reg A Tier 2 REITs. 03 assigns "real estate crowdfunding blockchain" here | Low–medium (Reg A) | REIT and Reg A REIT content left there; Reg A H2 here is property-vehicle generic and links to REIT page |
-| `/service/blockchain-development-real-estate-agents` | Brokerages. 03/05 assign "real estate crowdfunding blockchain; Reg CF / Reg A+ platforms" here | None | Not linked (different audience) |
+| `/services/real-estate-tokenization-platform` | Property tokenization platform: SPVs, rent payouts, ERC-3643, transfer rules per exemption. 03 assigns "real estate crowdfunding (blockchain)" to this URL; Related links here | **Medium.** One Reg CF row in its exemptions table ("Integration with the portal, investment limits, a one-year transfer restriction") | Keep. This page owns the crowdfunding offering itself (intermediary, limits, funds, cancellation, Rule 501 token, post-raise records); no SPV/rent/standards content repeated. Linked in hero blockquote and Related |
+| `/services/blockchain-reit-tokenization` | REIT shares, 5/50, NAV, redemptions, Reg A Tier 2 REITs. 03 assigns "real estate crowdfunding blockchain" here | Low–medium (Reg A) | REIT and Reg A REIT content left there; Reg A H2 here is property-vehicle generic and links to REIT page |
+| `/services/blockchain-development-real-estate-agents` | Brokerages. 03/05 assign "real estate crowdfunding blockchain; Reg CF / Reg A+ platforms" here | None | Not linked (different audience) |
 | `/industries/blockchain-development-real-estate` | Industry hub: title, closings, tokenization overview, exemptions table. 03 assigns "real estate crowdfunding blockchain" here; body links here for crowdfunding | Low | Linked in Related |
 | `/howto/how-to-tokenize-real-estate` (two entries in `data/howtos.js`, ~2191 and ~4653) | Step-by-step tokenization; one line "Regulation CF: Up to $5M … through a registered funding portal" | Low | Linked; "how to tokenize real estate" not targeted |
 | `/comparison/regulation-d-vs-regulation-a-plus-vs-cf` | Exemption comparison (all asset types) | Low–medium (Reg CF/Reg A facts) | Comparison intent left there; linked from the Reg A H2 and Related. Errors on it listed in file 10 §6 |
 | `/cost/asset-tokenization-cost` | Cost intent | None | Two starting points copied and linked |
-| `/service/asset-tokenization-platform` (pillar) | Platform for any asset; links to this URL | Low | Parent; "asset tokenization platform" not targeted |
-| `/service/asset-tokenization-multi-tranche-architecture` | Tranches and waterfalls | None | Not linked (no shared intent) |
-| `/service/blockchain-private-equity-venture-capital` | Fund-side tokenization (LP interests, feeders) | Low (shares register/transfer pattern) | Not linked; different asset and rules (Reg CF is closed to 3(c) funds anyway) |
+| `/services/asset-tokenization-platform` (pillar) | Platform for any asset; links to this URL | Low | Parent; "asset tokenization platform" not targeted |
+| `/services/asset-tokenization-multi-tranche-architecture` | Tranches and waterfalls | None | Not linked (no shared intent) |
+| `/services/blockchain-private-equity-venture-capital` | Fund-side tokenization (LP interests, feeders) | Low (shares register/transfer pattern) | Not linked; different asset and rules (Reg CF is closed to 3(c) funds anyway) |
 | `/process/asset-tokenization-legal-structure` | Entity + token structure | Low | Linked once |
 | `/hire/hire-security-token-developer` | Hiring | None | Linked once |
 | `data/process.js` ~723 ("Regulation CF (Crowdfunding)" in a process page) | One paragraph | None | — |

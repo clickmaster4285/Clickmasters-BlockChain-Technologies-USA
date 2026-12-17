@@ -10,7 +10,7 @@
 | Duplicate entries | **Two identical entries**: lines 1968–2012 (renders, first match) and 3104–3148 (dead copy). A `diff` of the two blocks shows no difference |
 | Title | No entry in `config/title-overrides-2026.ts`; derived from the entry title "Blockchain for Insurance Companies — Claims Automation and Fraud Prevention" |
 | Meta description | No entry in `config/description-overrides.ts`; excerpt-derived from the first section ("Insurance blockchain applications range from parametric claims automation … to multi-carrier fraud detection networks.") |
-| Canonical / robots | Self-canonical `/service/blockchain-insurance-solutions`; indexable; listed in the services sitemap (no redirect in `config/content-redirects.json`) |
+| Canonical / robots | Self-canonical `/services/blockchain-insurance-solutions`; indexable; listed in the services sitemap (no redirect in `config/content-redirects.json`) |
 | H1 | "Blockchain for Insurance Companies — Claims Automation and Fraud Prevention" |
 | Body | Three sections: a one-sentence intro ("Parametric Insurance Smart Contracts"), a Solidity code block "Parametric Crop Insurance Contract", and a paragraph "Multi-Carrier Fraud Detection Network". Plus the template's generic deliverables / integrations / timeline / estimate blocks. Roughly 200 words of prose plus about 60 lines of code |
 | FAQs | One: "Is blockchain insurance fraud detection compliant with CCPA and HIPAA?" |
@@ -39,8 +39,8 @@ No NDA, fixed-price, award or client-name claims on the legacy page.
 |---|---|
 | Head term "blockchain for insurance companies / insurance solutions" | `/industries/blockchain-development-insurance` H1 and title |
 | Parametric claims automation | Industry page ~73, ~101, ~130, ~152, FAQs ~266–276 |
-| Parametric crop contract | `/industries/blockchain-development-agriculture` ~106, ~293 (vertical owner); parametric architecture also on legacy `/service/enterprise-blockchain-insurance` ("Parametric Insurance Smart Contract Architecture") |
-| Multi-carrier fraud network | Industry page ~85 (with the limits: duplicates only, not staged accidents; Verisk ClaimSearch already exists) and FAQ ~278; architecture also on `/service/enterprise-blockchain-insurance` ("Claims Fraud Detection Architecture") and the fraud FAQ on `/service/blockchain-insurance-claims-processing` |
+| Parametric crop contract | `/industries/blockchain-development-agriculture` ~106, ~293 (vertical owner); parametric architecture also on legacy `/services/enterprise-blockchain-insurance` ("Parametric Insurance Smart Contract Architecture") |
+| Multi-carrier fraud network | Industry page ~85 (with the limits: duplicates only, not staged accidents; Verisk ClaimSearch already exists) and FAQ ~278; architecture also on `/services/enterprise-blockchain-insurance` ("Claims Fraud Detection Architecture") and the fraud FAQ on `/services/blockchain-insurance-claims-processing` |
 | Privacy of hashed identifiers | Industry page ~126, correct where the legacy FAQ is wrong |
 
 Every topic is covered elsewhere, more accurately and with sources. Legacy-only content is one non-compiling code sample, one outdated figure and one wrong legal FAQ.

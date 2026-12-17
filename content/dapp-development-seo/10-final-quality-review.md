@@ -63,7 +63,7 @@
 - **web3.js** is listed on the homepage and other pages. Its maintainer announced a sunset in 2025 (also unverified in this session). Consider de-emphasizing it.
 - The Web3 page's two timeline blocks conflict with each other.
 - Several pages claim "1,000+ projects" or "since 2022". These claims are inconsistent with the absence of a founding year on /about and with the homepage's "illustrative" disclaimer, so verify or remove them.
-- Overlap between `/service/web3-development-company` (H1 "Full-Stack dApps") and the new page: see the cannibalization plan in `05`.
+- Overlap between `/services/web3-development-company` (H1 "Full-Stack dApps") and the new page: see the cannibalization plan in `05`.
 
 ---
 

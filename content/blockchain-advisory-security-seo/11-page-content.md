@@ -3,7 +3,7 @@ PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and sources in 01–07; fact-check in 06)
 SEO title: Blockchain Advisory and Security Services | Clickmasters
 Meta description: Blockchain advisory and security services: feasibility, architecture review, audit readiness, key management and incident response, with costs.
-URL: /service/blockchain-advisory-security (new pillar; the "Advisory & Security" heading in the What We Do menu links here)
+URL: /services/blockchain-advisory-security (new pillar; the "Advisory & Security" heading in the What We Do menu links here)
 Breadcrumb: Home › Services › Advisory & Security
 Primary keyword: blockchain advisory and security services
 This file contains no [CONFIRM] notes. Every company claim on the page is approved or already published on the site (file 06 §1).
@@ -38,7 +38,7 @@ Most teams come to this page with one of three questions. Should we build this o
 
 Clickmasters is a [blockchain development company](https://clickmastersblockchaintechnologies.com/). We were founded in 2022 and have delivered 1,000+ projects. We do the advisory and security engineering work, and we prepare code for its audit. We do not audit our own code for launch: when your contracts need an audit, an independent firm does it, and we get the code ready, answer the auditors' questions, fix what they find and check the deployment.
 
-This page is about deciding, reviewing and protecting. For the build itself, see our [blockchain engineering services](/service/blockchain-engineering); for tokens, wallets, exchanges and tokenized assets, see [Web3 and digital asset development](/service/web3-digital-assets).
+This page is about deciding, reviewing and protecting. For the build itself, see our [blockchain engineering services](/services/blockchain-engineering); for tokens, wallets, exchanges and tokenized assets, see [Web3 and digital asset development](/services/web3-digital-assets).
 
 ## Find the Right Service in This Group
 
@@ -50,7 +50,7 @@ Our [smart contract audit process](/process/smart-contract-audit-process) guide 
 
 ### Blockchain consulting
 
-[Blockchain consulting](/service/blockchain-consulting) is for decisions made before anything is built: whether a shared ledger fits your process at all, which network type and platform to use, how to compare vendor proposals, and what a proof of concept should prove. You get a written feasibility brief and a risk register you can hand to any team.
+[Blockchain consulting](/services/blockchain-consulting) is for decisions made before anything is built: whether a shared ledger fits your process at all, which network type and platform to use, how to compare vendor proposals, and what a proof of concept should prove. You get a written feasibility brief and a risk register you can hand to any team.
 
 ### Blockchain solutions
 
@@ -69,9 +69,9 @@ Our [smart contract audit process](/process/smart-contract-audit-process) guide 
 | Your question | Read next |
 |---|---|
 | Is our design safe to build or launch? | [Blockchain architecture design](/process/blockchain-architecture-design), including reviews of designs another team wrote |
-| Will our tests catch the bugs that matter before the audit? | [Blockchain testing services](/service/blockchain-qa-testing-strategy) |
+| Will our tests catch the bugs that matter before the audit? | [Blockchain testing services](/services/blockchain-qa-testing-strategy) |
 | Who controls the admin keys and the treasury? | [Crypto wallet key management](/process/crypto-wallet-key-management) |
-| How will we notice an attack, and what then? | [Blockchain monitoring and alerting](/howto/how-to-set-up-blockchain-monitoring) and [blockchain disaster recovery planning](/service/blockchain-disaster-recovery-planning) |
+| How will we notice an attack, and what then? | [Blockchain monitoring and alerting](/howto/how-to-set-up-blockchain-monitoring) and [blockchain disaster recovery planning](/services/blockchain-disaster-recovery-planning) |
 | Are we investing in or buying a blockchain project? | [Blockchain technical due diligence checklist](/tools/blockchain-technical-due-diligence) |
 
 Most clients start at one stage and return for the next. If your system is already live, start with keys and monitoring even if an audit is on the roadmap, because those controls protect the money at risk today.
@@ -95,7 +95,7 @@ None of these were contract bugs. Audits are still needed: Immunefi found that 9
 
 The cheapest system to secure is a smaller one. Every contract, chain, bridge and admin role you decide not to build is one nobody can attack. That is why security starts in the first conversation, not at the audit.
 
-Our [blockchain consulting](/service/blockchain-consulting) work answers the questions that come before a build: whether several organizations really need to share one record, whether a public chain, a layer 2 or a permissioned network fits, how to read vendor proposals side by side, and what a proof of concept must prove before you commit a budget. Sometimes the honest answer is a conventional database, and we say so in writing.
+Our [blockchain consulting](/services/blockchain-consulting) work answers the questions that come before a build: whether several organizations really need to share one record, whether a public chain, a layer 2 or a permissioned network fits, how to read vendor proposals side by side, and what a proof of concept must prove before you commit a budget. Sometimes the honest answer is a conventional database, and we say so in writing.
 
 Two hubs help you explore before you call. [Blockchain solutions by use case](/solution) maps business problems to the pages that cover them. [Blockchain platforms compared](/technologies) shows how each platform's design affects security, for example how quickly a transaction becomes final and how many auditors know the language.
 
@@ -127,7 +127,7 @@ An independent audit is a review of one fixed version of your code by experts wh
 
 ### What the build team does before and after the audit
 
-- **Testing that finds real bugs:** invariant tests (rules that must always hold, such as "total deposits always cover total withdrawals"), fuzzing, fork tests against live chain state, and mutation testing to show the tests fail when a check is removed. See [blockchain testing services](/service/blockchain-qa-testing-strategy).
+- **Testing that finds real bugs:** invariant tests (rules that must always hold, such as "total deposits always cover total withdrawals"), fuzzing, fork tests against live chain state, and mutation testing to show the tests fail when a check is removed. See [blockchain testing services](/services/blockchain-qa-testing-strategy).
 - **An audit package:** a specification, diagrams, a roles matrix, the invariants, known issues and the deployment settings, built from the [smart contract security checklist](/tools/smart-contract-security-checklist) and the [audit preparation guide](/resources/smart-contract-audit-preparation).
 - **Choosing the auditor:** comparing scoped quotes on reviewer-weeks, methods and fix-review terms. Our guides to [choosing smart contract auditors](/listicles/top-smart-contract-auditors) and [checking an auditor's credentials](/hire/hire-smart-contract-auditor) list what to ask.
 - **Fixes and fix review:** findings fixed and regression-tested without new features slipping into the audited release, then confirmed by the auditor.
@@ -189,7 +189,7 @@ Speed decides how much an attacker takes. Monitoring only helps if alerts reach 
 - **Monitoring rules:** alerts for unusual outflows, role and ownership changes, upgrades, oracle price jumps, paused states and large approvals, sent to on-call responders. Our guide to [blockchain monitoring and alerting](/howto/how-to-set-up-blockchain-monitoring) covers tools and thresholds. If you used OpenZeppelin Defender, check your setup: OpenZeppelin closed new sign-ups on 30 June 2025 and shut the service down on 1 July 2026 ([OpenZeppelin](https://www.openzeppelin.com/news/doubling-down-on-open-source-and-phasing-out-defender)).
 - **An incident runbook:** detect, verify, contain, communicate, recover and review, with named decision-makers, pause procedures, contacts at exchanges and stablecoin issuers, and user notices written in advance.
 - **A tabletop exercise:** a rehearsal of a key theft or contract exploit with the people who would respond, so that the first real incident is not the first practice.
-- **A recovery plan:** how contracts, keys, infrastructure and data are restored. See [blockchain disaster recovery planning](/service/blockchain-disaster-recovery-planning).
+- **A recovery plan:** how contracts, keys, infrastructure and data are restored. See [blockchain disaster recovery planning](/services/blockchain-disaster-recovery-planning).
 
 During a live attack, the Security Alliance runs SEAL 911, "24/7 cryptocurrency incident response for the crypto ecosystem", and its Safe Harbor framework offers "legal protection for whitehat rescues during active exploits" ([Security Alliance](https://securityalliance.org/)). Decide whether to adopt Safe Harbor, and record how to reach SEAL 911, before you need either.
 
@@ -208,7 +208,7 @@ Security controls double as compliance evidence. Regulators, banks and enterpris
 | DORA | EU financial entities, including crypto-asset service providers | Rules for ICT risk, incident reporting and third-party risk, applying since 17 January 2025 ([European Commission](https://finance.ec.europa.eu/news/digital-finance-2024-12-19_en)) |
 | SOC 2 and CCSS | Firms whose customers or banks ask for an attestation | Evidence that access, change, key and incident controls exist and work |
 
-Rules are current to 5 December 2026. For exchanges, see [crypto exchange KYC](/service/crypto-exchange-kyc-aml) for identity checks and [crypto exchange AML compliance](/service/crypto-exchange-aml-compliance) for transaction monitoring.
+Rules are current to 5 December 2026. For exchanges, see [crypto exchange KYC](/services/crypto-exchange-kyc-aml) for identity checks and [crypto exchange AML compliance](/services/crypto-exchange-aml-compliance) for transaction monitoring.
 
 ## Security-Minded Engineers for Your Team
 
@@ -246,11 +246,11 @@ All figures are starting points in US dollars, copied from our service and cost 
 
 | Engagement | Typical range | Typical timeline | Source |
 |---|---|---|---|
-| Feasibility, platform or vendor assessment | Fees agreed after the requirements discussion | By scope | [Blockchain consulting](/service/blockchain-consulting) |
+| Feasibility, platform or vendor assessment | Fees agreed after the requirements discussion | By scope | [Blockchain consulting](/services/blockchain-consulting) |
 | Architecture review of an existing design or codebase | $5,000–$15,000 | 1–2 weeks | [Architecture design](/process/blockchain-architecture-design) |
 | Architecture and scoping sprint for one product | $8,000–$20,000 | 2–3 weeks | Same page |
 | Full architecture design (several contracts, custody or multiple chains) | $25,000–$60,000 | 4–8 weeks | Same page |
-| Test strategy review | $4,000–$10,000 | 1–2 weeks | [Testing services](/service/blockchain-qa-testing-strategy) |
+| Test strategy review | $4,000–$10,000 | 1–2 weeks | [Testing services](/services/blockchain-qa-testing-strategy) |
 | Audit-readiness testing sprint for one protocol | $12,000–$35,000 | 2–5 weeks | Same page |
 | Ongoing testing retainer, including monitoring rules kept current | From $6,000 a month | Monthly | Same page |
 | Independent audit, paid to the audit firm | $5,000–$12,000 for a simple contract up to $80,000–$150,000+ for a large protocol | Book weeks ahead | [Smart contract cost guide](/cost/smart-contract-development-cost) |
@@ -280,14 +280,14 @@ Costs rise with the value at risk, the number of chains and integrations, custod
 
 ## Related Services and Guides
 
-- [Blockchain engineering services](/service/blockchain-engineering) for the full build, from architecture to operations.
-- [Web3 and digital asset development](/service/web3-digital-assets) for tokens, wallets, exchanges and tokenized assets.
-- [Blockchain development for businesses](/service/blockchain-development-for-businesses) for the right starting point by business type, from startups and small businesses to banks and enterprises.
-- [Blockchain project planning](/service/blockchain-project-planning) for deciding whether you need a blockchain and turning the idea into a build-ready plan before development starts.
-- [The ClickMasters difference](/service/clickmasters-difference) for what to expect from a blockchain development partner and how to check any partner's claims.
-- [Blockchain quality and outcomes](/service/blockchain-quality-outcomes) for the quality gates, outcome measures and post-launch support we work to.
+- [Blockchain engineering services](/services/blockchain-engineering) for the full build, from architecture to operations.
+- [Web3 and digital asset development](/services/web3-digital-assets) for tokens, wallets, exchanges and tokenized assets.
+- [Blockchain development for businesses](/services/blockchain-development-for-businesses) for the right starting point by business type, from startups and small businesses to banks and enterprises.
+- [Blockchain project planning](/services/blockchain-project-planning) for deciding whether you need a blockchain and turning the idea into a build-ready plan before development starts.
+- [The ClickMasters difference](/services/clickmasters-difference) for what to expect from a blockchain development partner and how to check any partner's claims.
+- [Blockchain quality and outcomes](/services/blockchain-quality-outcomes) for the quality gates, outcome measures and post-launch support we work to.
 - [Smart contract audit process](/process/smart-contract-audit-process) for each stage of an audit.
-- [Blockchain consulting](/service/blockchain-consulting) for feasibility, platform and vendor decisions.
+- [Blockchain consulting](/services/blockchain-consulting) for feasibility, platform and vendor decisions.
 - [Blockchain solutions by use case](/solution) and [blockchain platforms compared](/technologies) to explore your options.
 - [Hire blockchain developers](/hire) for dedicated engineers and teams.
 - [DeFi protocol security](/process/defi-protocol-security) for attack patterns specific to DeFi.
@@ -317,7 +317,7 @@ Before the first contract is written. Who holds keys, who can upgrade, and which
 
 ### What is the difference between blockchain consulting and a security review?
 
-Consulting decides whether and how to build: feasibility, platform and vendor choices. A security review examines a design, codebase or operation that already exists for ways it can be attacked. Most teams need consulting first and a review later. See [blockchain consulting](/service/blockchain-consulting).
+Consulting decides whether and how to build: feasibility, platform and vendor choices. A security review examines a design, codebase or operation that already exists for ways it can be attacked. Most teams need consulting first and a review later. See [blockchain consulting](/services/blockchain-consulting).
 
 ### Who should hold the admin keys for our smart contracts?
 

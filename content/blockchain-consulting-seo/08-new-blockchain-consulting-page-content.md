@@ -9,7 +9,7 @@
 
 **Title tag:** Blockchain Consulting Services: Feasibility, Platform & Vendor
 **Meta description:** Blockchain consulting for feasibility, platform selection, architecture planning and vendor evaluation. See deliverables, a sample assessment and how fees are set.
-**URL:** /service/blockchain-consulting (unchanged)
+**URL:** /services/blockchain-consulting (unchanged)
 
 ---
 
@@ -61,7 +61,7 @@ Get an independent review of an existing blockchain architecture, codebase or de
 
 [CONFIRM-2: confirm that all five audiences, including early-stage founders, are served.]
 
-*Banks and regulated financial institutions working on digital assets, tokenized deposits or custody should see [blockchain consulting for banks](https://clickmastersblockchaintechnologies.com/service/blockchain-consulting-banks). That service covers bank-specific strategy and regulation.*
+*Banks and regulated financial institutions working on digital assets, tokenized deposits or custody should see [blockchain consulting for banks](https://clickmastersblockchaintechnologies.com/services/blockchain-consulting-banks). That service covers bank-specific strategy and regulation.*
 
 ---
 
@@ -208,7 +208,7 @@ The deliverables depend on the agreed scope. [CONFIRM-4: confirm the deliverable
 
 ### Consulting is separate from development
 
-A consulting engagement ends with assessment and recommendations. It doesn't include building anything. Your internal team or any vendor can use the deliverables. If you want ClickMasters to carry out development afterwards, that is scoped and agreed as a separate engagement. See [blockchain development services](https://clickmastersblockchaintechnologies.com/service/blockchain-development-services) and [enterprise blockchain solutions](https://clickmastersblockchaintechnologies.com/services/enterprise-blockchain-solutions).
+A consulting engagement ends with assessment and recommendations. It doesn't include building anything. Your internal team or any vendor can use the deliverables. If you want ClickMasters to carry out development afterwards, that is scoped and agreed as a separate engagement. See [blockchain development services](https://clickmastersblockchaintechnologies.com/services/blockchain-development-services) and [enterprise blockchain solutions](https://clickmastersblockchaintechnologies.com/services/enterprise-blockchain-solutions).
 
 ### How recommendations stay requirement-led [CONFIRM-7]
 

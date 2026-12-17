@@ -3,7 +3,7 @@
 **Basis:**
 - `app/hire/page.tsx`, `lib/hire.ts` and `data/hire.js` (read 2 Dec 2026).
 - The `/contact` form.
-- The engagement statement on `/service/complete-blockchain-services-overview` (`data/services.ts`).
+- The engagement statement on `/services/complete-blockchain-services-overview` (`data/services.ts`).
 - The fixed-scope statement on a service page (`data/md-services.js`).
 
 **Nothing is added without evidence.** Each item is labelled:

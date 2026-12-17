@@ -19,7 +19,7 @@
 | Canonical / robots | https://clickmastersblockchaintechnologies.com/blogs/does-my-business-need-blockchain · index, follow |
 | JSON-LD | Organization, WebSite, BreadcrumbList, BlogPosting, FAQPage (6) — all parse |
 | Images + all 53 internal hrefs | 200 |
-| Links to /service/blockchain-consulting on page | 7 |
+| Links to /services/blockchain-consulting on page | 7 |
 | /blogs listing, /sitemap-blogs.xml | present |
 | Related pages (consulting, banks, vendor tool, /comparison, /cost, /service, previous blogs) | 200 |
 

@@ -54,12 +54,12 @@
     "services": [
       {
         "label": "Blockchain Consulting for Banks",
-        "href": "/service/blockchain-consulting-banks",
+        "href": "/services/blockchain-consulting-banks",
         "reason": "Digital-asset pilots designed to fit existing bank controls and examiners' expectations."
       },
       {
         "label": "Blockchain P2P Lending Platform",
-        "href": "/service/blockchain-p2p-lending-platform",
+        "href": "/services/blockchain-p2p-lending-platform",
         "reason": "Collateral control designed around Texas's UCC rules for virtual currency."
       },
       {
@@ -69,7 +69,7 @@
       },
       {
         "label": "Smart Contract Development",
-        "href": "/service/smart-contract-development",
+        "href": "/services/smart-contract-development",
         "reason": "Parametric payout contracts with audited oracle integrations."
       }
     ],
@@ -139,12 +139,12 @@
     "services": [
       {
         "label": "Crypto Payment Gateway Development",
-        "href": "/service/crypto-payment-gateway-development",
+        "href": "/services/crypto-payment-gateway-development",
         "reason": "Checkout and merchant settlement flows that work alongside card processing."
       },
       {
         "label": "Crypto Exchange AML Compliance",
-        "href": "/service/crypto-exchange-aml-compliance",
+        "href": "/services/crypto-exchange-aml-compliance",
         "reason": "Controls a Georgia money transmitter application will be asked about."
       },
       {
@@ -154,7 +154,7 @@
       },
       {
         "label": "Crypto Tax Reporting Integration",
-        "href": "/service/crypto-tax-reporting-integration",
+        "href": "/services/crypto-tax-reporting-integration",
         "reason": "Reporting for merchants and platforms that handle digital assets."
       }
     ],
@@ -224,22 +224,22 @@
     "services": [
       {
         "label": "Commodity Tokenization",
-        "href": "/service/commodity-tokenization",
+        "href": "/services/commodity-tokenization",
         "reason": "Physical commodity interests with custody and delivery records."
       },
       {
         "label": "Enterprise Blockchain Governance",
-        "href": "/service/enterprise-blockchain-governance",
+        "href": "/services/enterprise-blockchain-governance",
         "reason": "Rules for who runs nodes and approves changes in a joint-venture network."
       },
       {
         "label": "Hyperledger Fabric Network Setup",
-        "href": "/service/hyperledger-fabric-network-setup",
+        "href": "/services/hyperledger-fabric-network-setup",
         "reason": "Private channels so partners share only the data they're supposed to."
       },
       {
         "label": "Blockchain Regenerative Agriculture",
-        "href": "/service/blockchain-regenerative-agriculture",
+        "href": "/services/blockchain-regenerative-agriculture",
         "reason": "Environmental attribute tracking with registry-linked retirement."
       }
     ],
@@ -309,22 +309,22 @@
     "services": [
       {
         "label": "Social Recovery Wallet",
-        "href": "/service/social-recovery-wallet",
+        "href": "/services/social-recovery-wallet",
         "reason": "Guest wallets that can be recovered without seed phrases."
       },
       {
         "label": "NFT Development",
-        "href": "/service/nft-development-company",
+        "href": "/services/nft-development-company",
         "reason": "Tickets and credentials with organiser-defined transfer rules."
       },
       {
         "label": "Crypto Wallet Push Notifications",
-        "href": "/service/crypto-wallet-push-notifications",
+        "href": "/services/crypto-wallet-push-notifications",
         "reason": "Event and reward alerts for guests' wallets."
       },
       {
         "label": "Blockchain Consulting",
-        "href": "/service/blockchain-consulting",
+        "href": "/services/blockchain-consulting",
         "reason": "Separating gaming-linked features from hospitality features before build."
       }
     ],
@@ -398,22 +398,22 @@
     "services": [
       {
         "label": "Enterprise Blockchain for Banking",
-        "href": "/service/enterprise-blockchain-banking",
+        "href": "/services/enterprise-blockchain-banking",
         "reason": "Permissioned settlement and tokenized deposit pilots inside bank controls."
       },
       {
         "label": "Blockchain Consulting for Banks",
-        "href": "/service/blockchain-consulting-banks",
+        "href": "/services/blockchain-consulting-banks",
         "reason": "Risk assessments and pilot scoping in line with IL 1183."
       },
       {
         "label": "Crypto Exchange Cold Storage",
-        "href": "/service/crypto-exchange-cold-storage",
+        "href": "/services/crypto-exchange-cold-storage",
         "reason": "Custody key management designed for examination."
       },
       {
         "label": "Enterprise Blockchain Governance",
-        "href": "/service/enterprise-blockchain-governance",
+        "href": "/services/enterprise-blockchain-governance",
         "reason": "Participant rules and change control for interbank networks."
       }
     ],
@@ -484,22 +484,22 @@
     "services": [
       {
         "label": "Healthcare Data Exchange Blockchain",
-        "href": "/service/healthcare-data-exchange-blockchain",
+        "href": "/services/healthcare-data-exchange-blockchain",
         "reason": "Consent and access logs with protected data kept in compliant systems."
       },
       {
         "label": "Blockchain for Medical Device Manufacturers",
-        "href": "/service/blockchain-medical-device-manufacturer",
+        "href": "/services/blockchain-medical-device-manufacturer",
         "reason": "Device and supply chain-of-custody records across facilities."
       },
       {
         "label": "NFT Royalty Enforcement Architecture",
-        "href": "/service/nft-royalty-enforcement-architecture",
+        "href": "/services/nft-royalty-enforcement-architecture",
         "reason": "Split logic for multi-party music income."
       },
       {
         "label": "Smart Contract Development",
-        "href": "/service/smart-contract-development",
+        "href": "/services/smart-contract-development",
         "reason": "Contract terms drafted with Tennessee's smart-contract statute in mind."
       }
     ],
@@ -570,17 +570,17 @@
       },
       {
         "label": "Blockchain for Food Safety",
-        "href": "/service/blockchain-development-food-safety",
+        "href": "/services/blockchain-development-food-safety",
         "reason": "Sourcing and handling records that retailers and auditors can check."
       },
       {
         "label": "NFT Development",
-        "href": "/service/nft-development-company",
+        "href": "/services/nft-development-company",
         "reason": "Digital product records linked to physical tags."
       },
       {
         "label": "Crypto Exchange Regulatory Strategy",
-        "href": "/service/crypto-exchange-regulatory-strategy",
+        "href": "/services/crypto-exchange-regulatory-strategy",
         "reason": "Checking whether a product needs an Oregon money transmitter licence."
       }
     ],
@@ -656,17 +656,17 @@
       },
       {
         "label": "Hyperledger Fabric Network Setup",
-        "href": "/service/hyperledger-fabric-network-setup",
+        "href": "/services/hyperledger-fabric-network-setup",
         "reason": "Private data between OEMs and suppliers with different visibility rights."
       },
       {
         "label": "Enterprise Blockchain Governance",
-        "href": "/service/enterprise-blockchain-governance",
+        "href": "/services/enterprise-blockchain-governance",
         "reason": "Rules for who writes, who verifies and how disputes are handled."
       },
       {
         "label": "Blockchain Consulting",
-        "href": "/service/blockchain-consulting",
+        "href": "/services/blockchain-consulting",
         "reason": "Deciding whether battery passport data needs a ledger or a shared database."
       }
     ],
@@ -732,7 +732,7 @@
     "services": [
       {
         "label": "Blockchain for Pharmaceutical Companies",
-        "href": "/service/blockchain-development-pharmaceutical",
+        "href": "/services/blockchain-development-pharmaceutical",
         "reason": "Product tracing and verification between DSCSA trading partners."
       },
       {
@@ -742,12 +742,12 @@
       },
       {
         "label": "Blockchain for Medical Device Manufacturers",
-        "href": "/service/blockchain-medical-device-manufacturer",
+        "href": "/services/blockchain-medical-device-manufacturer",
         "reason": "Device traceability for life-sciences manufacturers."
       },
       {
         "label": "Blockchain Data Marketplace Platform",
-        "href": "/service/blockchain-data-marketplace-platform",
+        "href": "/services/blockchain-data-marketplace-platform",
         "reason": "Controlled sharing of logistics and sensor data between partners."
       }
     ],
@@ -818,22 +818,22 @@
     "services": [
       {
         "label": "Healthcare Data Exchange Blockchain",
-        "href": "/service/healthcare-data-exchange-blockchain",
+        "href": "/services/healthcare-data-exchange-blockchain",
         "reason": "Integrity and access records for clinical and research data."
       },
       {
         "label": "Blockchain for Pharmaceutical Companies",
-        "href": "/service/blockchain-development-pharmaceutical",
+        "href": "/services/blockchain-development-pharmaceutical",
         "reason": "Clinical supply chain-of-custody between sponsors and sites."
       },
       {
         "label": "Blockchain for Medical Device Manufacturers",
-        "href": "/service/blockchain-medical-device-manufacturer",
+        "href": "/services/blockchain-medical-device-manufacturer",
         "reason": "Device and component histories for regulated manufacturers."
       },
       {
         "label": "Blockchain Advisory and Security",
-        "href": "/service/blockchain-advisory-security",
+        "href": "/services/blockchain-advisory-security",
         "reason": "Security review of ledgers handling sensitive research or defense data."
       }
     ],

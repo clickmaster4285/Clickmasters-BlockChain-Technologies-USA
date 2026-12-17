@@ -2,7 +2,7 @@
   "key": "blockchain-consulting-banks",
   "source": "blockchain-consulting-banks-seo/11-page-content.md",
   "h1": "Blockchain Consulting for Banks: Digital Asset Strategy, Permissions and Vendor Choice",
-  "path": "/service/blockchain-consulting-banks",
+  "path": "/services/blockchain-consulting-banks",
   "navLabel": "Blockchain Consulting for Banks",
   "kicker": "Banking",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

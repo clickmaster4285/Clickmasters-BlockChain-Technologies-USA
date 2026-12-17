@@ -2,7 +2,7 @@
 
 **Decision: distinct, keep the URL and write the full package. No redirect.** There is no `/faqs/blockchain-development-company-tallahassee` redirect in `config/content-redirects.json` (checked 10 December 2026: 0 matches), so there is nothing to keep and none was added.
 
-Checked 10 December 2026: `data/locations.js` (Florida has only `/locations/blockchain-development-miami`; no Tallahassee page), `data/industries.js` (18 slugs incl. government and education; no city page), `data/hire.js`, `data/comparisons.js` (`blockchain-government-solutions`; `/service/blockchain-government-solutions` is already a 301 to the government industry page), `data/process.js`, `data/howtos.js`, `data/costs.ts`, `data/services.ts` (all `blockchain-development-company-*` entries), registered pages in `scripts/content-pages/pages.mjs` (city pages registered before this one: Fort Collins, Huntsville, Shreveport, Laredo, Corpus Christi, Knoxville, Chattanooga), and `config/content-redirects.json`.
+Checked 10 December 2026: `data/locations.js` (Florida has only `/locations/blockchain-development-miami`; no Tallahassee page), `data/industries.js` (18 slugs incl. government and education; no city page), `data/hire.js`, `data/comparisons.js` (`blockchain-government-solutions`; `/services/blockchain-government-solutions` is already a 301 to the government industry page), `data/process.js`, `data/howtos.js`, `data/costs.ts`, `data/services.ts` (all `blockchain-development-company-*` entries), registered pages in `scripts/content-pages/pages.mjs` (city pages registered before this one: Fort Collins, Huntsville, Shreveport, Laredo, Corpus Christi, Knoxville, Chattanooga), and `config/content-redirects.json`.
 
 ## Is there a twin?
 
@@ -11,10 +11,10 @@ Checked 10 December 2026: `data/locations.js` (Florida has only `/locations/bloc
 | `/locations/blockchain-development-miami` | Florida; crypto exchanges, real estate tokenization, Latin America payments | **Not a twin** (different city and uses). Not linked: its FAQ says a "Florida Digital Assets Bill (2023)" put certain crypto activity outside money transmission rules, which the statutes checked here do not support (10 §6) |
 | `/industries/blockchain-development-government` | Public records integrity, procurement and benefits audit trails, credential trust lists, election custody; general FOIA/state open-records paragraph | Owner of "blockchain development for government". Does **not** cover s. 119.0701, contractor request routing, the 8-business-day notice or contract-end transfer. Linked from the request H2 and Related |
 | `/industries/blockchain-development-education` | Diplomas, transcripts, learner records, badges, CE credits, research records | Owner of the legacy page's credential angle. Linked from the sector table and Related |
-| `/service/blockchain-nonprofit-grant-management` | Subaward and subrecipient tracking (2 CFR 200) | Considered as a lead (university subawards) and rejected because that page owns it; not linked |
+| `/services/blockchain-nonprofit-grant-management` | Subaward and subrecipient tracking (2 CFR 200) | Considered as a lead (university subawards) and rejected because that page owns it; not linked |
 | `/case-studies/case-study-blockchain-government-procurement` | Sealed bids | Not linked (would imply government work) |
 | City pages (Fort Collins, Huntsville, Shreveport, Laredo, Corpus Christi, Knoxville, Chattanooga) | Same frame | Not twins; linked in Related |
-| `/services/enterprise-blockchain-solutions`, `/process/blockchain-architecture-design`, `/service/blockchain-consulting`, `/service/hyperledger-fabric-network-setup` | Platform, architecture, assessment | Linked; not targeted |
+| `/services/enterprise-blockchain-solutions`, `/process/blockchain-architecture-design`, `/services/blockchain-consulting`, `/services/hyperledger-fabric-network-setup` | Platform, architecture, assessment | Linked; not targeted |
 | `/cost/enterprise-blockchain-cost` | Assessment, focused pilot, integration add-ons | Source of labelled starting points |
 
 No `/industries`, `/hire` or `/locations` page targets Tallahassee, so the 301 pattern does not apply.

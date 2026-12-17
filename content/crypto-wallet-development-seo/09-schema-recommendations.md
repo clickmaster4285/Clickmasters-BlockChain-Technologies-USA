@@ -35,23 +35,23 @@ The JSON blocks below were syntax-validated.
     },
     {
       "@type": "WebPage",
-      "@id": "https://clickmastersblockchaintechnologies.com/service/crypto-wallet-development#webpage",
-      "url": "https://clickmastersblockchaintechnologies.com/service/crypto-wallet-development",
+      "@id": "https://clickmastersblockchaintechnologies.com/services/crypto-wallet-development#webpage",
+      "url": "https://clickmastersblockchaintechnologies.com/services/crypto-wallet-development",
       "name": "Crypto Wallet Development | Secure Multi-Chain | ClickMasters",
       "description": "Crypto wallet development for non-custodial, custodial, MPC and smart account wallets, with secure key management, multi-chain support and clear UX.",
       "isPartOf": { "@id": "https://clickmastersblockchaintechnologies.com/#website" },
-      "about": { "@id": "https://clickmastersblockchaintechnologies.com/service/crypto-wallet-development#service" },
-      "breadcrumb": { "@id": "https://clickmastersblockchaintechnologies.com/service/crypto-wallet-development#breadcrumb" },
+      "about": { "@id": "https://clickmastersblockchaintechnologies.com/services/crypto-wallet-development#service" },
+      "breadcrumb": { "@id": "https://clickmastersblockchaintechnologies.com/services/crypto-wallet-development#breadcrumb" },
       "inLanguage": "en-US"
     },
     {
       "@type": "Service",
-      "@id": "https://clickmastersblockchaintechnologies.com/service/crypto-wallet-development#service",
+      "@id": "https://clickmastersblockchaintechnologies.com/services/crypto-wallet-development#service",
       "name": "Crypto Wallet Development",
       "serviceType": "Cryptocurrency wallet development",
       "description": "Design and development of non-custodial, custodial, MPC, multi-signature and ERC-4337 smart account cryptocurrency wallets, including key management, multi-chain transaction infrastructure, mobile and embedded wallet apps, hardware wallet integration, security testing and maintenance.",
       "provider": { "@id": "https://clickmastersblockchaintechnologies.com/#organization" },
-      "url": "https://clickmastersblockchaintechnologies.com/service/crypto-wallet-development",
+      "url": "https://clickmastersblockchaintechnologies.com/services/crypto-wallet-development",
       "areaServed": "[CONFIRM: e.g. \"US\" or \"Worldwide\"]",
       "audience": {
         "@type": "BusinessAudience",
@@ -77,11 +77,11 @@ The JSON blocks below were syntax-validated.
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://clickmastersblockchaintechnologies.com/service/crypto-wallet-development#breadcrumb",
+      "@id": "https://clickmastersblockchaintechnologies.com/services/crypto-wallet-development#breadcrumb",
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://clickmastersblockchaintechnologies.com/" },
         { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://clickmastersblockchaintechnologies.com/service" },
-        { "@type": "ListItem", "position": 3, "name": "Crypto Wallet Development", "item": "https://clickmastersblockchaintechnologies.com/service/crypto-wallet-development" }
+        { "@type": "ListItem", "position": 3, "name": "Crypto Wallet Development", "item": "https://clickmastersblockchaintechnologies.com/services/crypto-wallet-development" }
       ]
     }
   ]
@@ -103,7 +103,7 @@ Example (first three questions; extend to all 21 if implemented):
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "@id": "https://clickmastersblockchaintechnologies.com/service/crypto-wallet-development#faq",
+  "@id": "https://clickmastersblockchaintechnologies.com/services/crypto-wallet-development#faq",
   "mainEntity": [
     {
       "@type": "Question",

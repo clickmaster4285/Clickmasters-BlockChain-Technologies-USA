@@ -36,13 +36,13 @@ Primary "best enterprise blockchain platforms" in title, H1, answer paragraph, O
 | supply chain blockchain | /industries/blockchain-development-supply-chain |
 | healthcare blockchain | /industries/blockchain-development-healthcare |
 | insurance blockchain | /industries/blockchain-development-insurance |
-| asset tokenization platform | /service/asset-tokenization-platform |
+| asset tokenization platform | /services/asset-tokenization-platform |
 | enterprise blockchain cost guide | /cost/enterprise-blockchain-cost |
 | enterprise blockchain vendor evaluation | /resources/enterprise-blockchain-vendor-evaluation |
 | enterprise blockchain solutions | /services/enterprise-blockchain-solutions |
 | enterprise blockchain governance | /process/enterprise-blockchain-governance |
 | public vs private blockchain comparison | /comparison/public-vs-private-blockchain-enterprise |
-| Hyperledger development; blockchain architecture design; blockchain consulting (Related) | /technologies/hyperledger-development; /process/blockchain-architecture-design; /service/blockchain-consulting |
+| Hyperledger development; blockchain architecture design; blockchain consulting (Related) | /technologies/hyperledger-development; /process/blockchain-architecture-design; /services/blockchain-consulting |
 
 Plus /contact and /process in the CTAs. External: 22 links to official docs, release notes, foundations and regulator-grade sources (file 06).
 

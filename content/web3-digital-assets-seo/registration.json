@@ -2,7 +2,7 @@
   "key": "web3-digital-assets",
   "source": "web3-digital-assets-seo/11-page-content.md",
   "h1": "Web3 and Digital Asset Development: Tokens, Wallets, NFTs and Tokenization",
-  "path": "/service/web3-digital-assets",
+  "path": "/services/web3-digital-assets",
   "navLabel": "Web3 & Digital Assets",
   "kicker": "Web3 & Digital Assets",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

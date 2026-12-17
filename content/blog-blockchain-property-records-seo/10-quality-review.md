@@ -25,5 +25,5 @@ See the final validation results recorded at the end of this file.
 | Images | 5 master WebP, 5 × 1920 WebP, 10 AVIF and OG all return 200 |
 | Sitemap | Listed in /sitemap-blogs.xml |
 | Blog listing | Linked from /blogs |
-| Back-link | /service/blockchain-development-real-estate-agents links to the post (Related) |
+| Back-link | /services/blockchain-development-real-estate-agents links to the post (Related) |
 | Regression spot-check | /, /service, an older blog, the real estate hub: 200 |

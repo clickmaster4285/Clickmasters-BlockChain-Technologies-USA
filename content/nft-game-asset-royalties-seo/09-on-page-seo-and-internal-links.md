@@ -7,7 +7,7 @@
 | Title | NFT Royalties for Game Assets and Creators \| Clickmasters (57 chars) | `config/title-overrides-2026.ts`, `pages.mjs` meta.title |
 | Description | NFT royalties for game assets: ERC-2981 item royalties, in-game markets that enforce them, UGC creator shares, and what outside marketplaces pay in 2026. (153 chars) | `config/description-overrides.ts`, `pages.mjs` |
 | H1 | NFT Royalties for Game Assets: In-Game Markets, Creator Shares and ERC-2981 | `pages.mjs` h1 and file 11 |
-| Canonical | /service/nft-game-asset-royalties | Route default |
+| Canonical | /services/nft-game-asset-royalties | Route default |
 | OG image | og-nft-game-asset-royalties.webp (1200×630) | `pages.mjs` og |
 
 Primary keyword in: title, H1, first sentence of the answer paragraph, meta description, OG image, breadcrumb label, FAQ 1.
@@ -37,24 +37,24 @@ Primary keyword in: title, H1, first sentence of the answer paragraph, meta desc
 | Anchor | Destination | Section |
 |---|---|---|
 | NFT royalty mechanics | /process/nft-royalty-mechanics | Key points, Related |
-| sustainable play-to-earn design | /service/sustainable-play-to-earn-design | Key points, rate section, Related |
-| NFT marketplace smart contract | /service/nft-marketplace-smart-contract | Code section, Related |
+| sustainable play-to-earn design | /services/sustainable-play-to-earn-design | Key points, rate section, Related |
+| NFT marketplace smart contract | /services/nft-marketplace-smart-contract | Code section, Related |
 | blockchain for gaming (store rules anchor) | /industries/blockchain-development-gaming#app-store-google-play-and-steam-rules-for-blockchain-games | Store rules |
 | blockchain technical due diligence | /tools/blockchain-technical-due-diligence | How We Build It |
 | smart contract audit process | /process/smart-contract-audit-process | How We Build It |
-| blockchain maintenance and support | /service/blockchain-post-launch-support | How We Build It |
+| blockchain maintenance and support | /services/blockchain-post-launch-support | How We Build It |
 | GameFi development cost guide | /cost/gamefi-development-cost | Cost |
-| GameFi development company | /service/gamefi-development-company | Related |
+| GameFi development company | /services/gamefi-development-company | Related |
 | Blockchain for gaming | /industries/blockchain-development-gaming | Related |
-| NFT art platform development | /service/nft-art-platform-development | Related |
-| GameFi smart contract suite | /service/gamefi-smart-contract-suite | Related |
+| NFT art platform development | /services/nft-art-platform-development | Related |
+| GameFi smart contract suite | /services/gamefi-smart-contract-suite | Related |
 | Book a Free Strategy Call | /contact | Hero, closing |
 
-13 destinations, all live (seo-validate static: 785 passed, 0 failed). The legacy `/service/nft-royalty-enforcement-architecture` is deliberately **not** linked (outdated Operator Filter content; see 10 §6).
+13 destinations, all live (seo-validate static: 785 passed, 0 failed). The legacy `/services/nft-royalty-enforcement-architecture` is deliberately **not** linked (outdated Operator Filter content; see 10 §6).
 
 ## Inbound links
 
-Existing: `/service/gamefi-development-company`, `/industries/blockchain-development-gaming`, `/service/sustainable-play-to-earn-design`, `/service` listing. Recommended (not applied): `/process/nft-royalty-mechanics` → "royalties on in-game items"; `/service/nft-development-company` royalties section → "game item royalties".
+Existing: `/services/gamefi-development-company`, `/industries/blockchain-development-gaming`, `/services/sustainable-play-to-earn-design`, `/services` listing. Recommended (not applied): `/process/nft-royalty-mechanics` → "royalties on in-game items"; `/services/nft-development-company` royalties section → "game item royalties".
 
 ## Schema
 

@@ -33,7 +33,7 @@ Not edited: `data/services.ts`, `config/content-redirects.json`, the pillar and 
 | External citations | eips.ethereum.org and eCFR fetched (text read); GitHub read via API; docs.centrifuge.io and Medium returned 403 (marked "verify" in file 06) |
 | **Render check** | **Not run.** No dev server was running and, per instructions, none was started |
 
-To finish the render check: request `/service/asset-tokenization-multi-tranche-architecture` and confirm 200, the new H1, 17 H2 anchors, the Solidity block, FAQPage with 10 questions, one BreadcrumbList, the new OG image, and that the legacy blocks ("Tranche Types", `MultiTrancheRealEstateFund`, the IRR ranges) are gone.
+To finish the render check: request `/services/asset-tokenization-multi-tranche-architecture` and confirm 200, the new H1, 17 H2 anchors, the Solidity block, FAQPage with 10 questions, one BreadcrumbList, the new OG image, and that the legacy blocks ("Tranche Types", `MultiTrancheRealEstateFund`, the IRR ranges) are gone.
 
 ## 3. SEO SCORE (editorial rubric, not a tool score)
 
@@ -70,10 +70,10 @@ To finish the render check: request `/service/asset-tokenization-multi-tranche-a
 
 ## 6. Problems found on other pages (not edited)
 
-- **`data/services.ts` 2268–2312 (legacy entry, now shadowed):** still holds the IRR ranges, the "2-3x" claim and the "Real Estate Fund" copy. The dead duplicate (2978–3022) noted in file 01 is **already gone** (one entry on 8 Dec 2026). If the `/service` listing or related cards draw an excerpt from this entry, they will show "Sophisticated tokenized real estate funds use multi-tranche structures …"; worth replacing the excerpt or removing the entry once the content page is live.
+- **`data/services.ts` 2268–2312 (legacy entry, now shadowed):** still holds the IRR ranges, the "2-3x" claim and the "Real Estate Fund" copy. The dead duplicate (2978–3022) noted in file 01 is **already gone** (one entry on 8 Dec 2026). If the `/services` listing or related cards draw an excerpt from this entry, they will show "Sophisticated tokenized real estate funds use multi-tranche structures …"; worth replacing the excerpt or removing the entry once the content page is live.
 - **`data/md-services.js` ~580–600:** a copy of the same legacy text, including the contract and "2-3x" (not imported by `app` or `lib`).
-- **`/service/private-credit-tokenization` (`data/services.ts` ~7824; `md-services.js` ~13396):** unsourced "$1.7T AUM" claim; needs its own check before this page links to it.
-- **Pillar `/service/asset-tokenization-platform` (08 md line 117):** says for ERC-7540 "the price is set when the request is fulfilled". The standard leaves the exchange rate to the implementation; suggest "usually set when the request is fulfilled".
+- **`/services/private-credit-tokenization` (`data/services.ts` ~7824; `md-services.js` ~13396):** unsourced "$1.7T AUM" claim; needs its own check before this page links to it.
+- **Pillar `/services/asset-tokenization-platform` (08 md line 117):** says for ERC-7540 "the price is set when the request is fulfilled". The standard leaves the exchange rate to the implementation; suggest "usually set when the request is fulfilled".
 
 ## 7. Re-verify dates
 

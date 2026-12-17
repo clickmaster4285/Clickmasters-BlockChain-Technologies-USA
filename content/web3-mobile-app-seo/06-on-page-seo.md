@@ -4,8 +4,8 @@
 
 | Element | Recommendation | Notes |
 |---|---|---|
-| **URL** | `https://clickmastersblockchaintechnologies.com/service/web3-mobile-app-development` | Unchanged. The slug already matches the primary keyword. |
-| **Canonical** | Self-referencing: `<link rel="canonical" href="https://clickmastersblockchaintechnologies.com/service/web3-mobile-app-development">` | Already in place. Keep it absolute and without a trailing slash, matching the sitemap entry. |
+| **URL** | `https://clickmastersblockchaintechnologies.com/services/web3-mobile-app-development` | Unchanged. The slug already matches the primary keyword. |
+| **Canonical** | Self-referencing: `<link rel="canonical" href="https://clickmastersblockchaintechnologies.com/services/web3-mobile-app-development">` | Already in place. Keep it absolute and without a trailing slash, matching the sitemap entry. |
 | **SEO title** | `Web3 Mobile App Development for iOS & Android \| ClickMasters` | 60 characters. Primary keyword first; platform modifiers capture "iOS" and "Android" variants. Current title: "Web3 Mobile App Development \| Clickmasters". Use the brand capitalization "ClickMasters" from the Organization schema consistently. |
 | **Alternative title (A/B)** | `Web3 Mobile App Development Company \| iOS & Android dApps` | 57 characters. Use it if Search Console shows "company" queries dominate impressions. |
 | **Meta description** | `Web3 mobile app development for iOS and Android: wallet connection, embedded wallets, smart contract integration and secure signing. Book a free call.` | 150 characters. The current meta just repeats the H1 and has no CTA. |

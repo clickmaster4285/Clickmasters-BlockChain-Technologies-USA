@@ -90,8 +90,8 @@ BloombergNEF "$2B US VCM 2023" (wrong); "$2.5B REC market" (unsourced); RMI "$50
 
 ## 7. Unresolved issues
 
-- `/service/blockchain-development-energy` states blockchain REC retirements count when generation is "verified by a NERC-certified issuer"; NERC does not certify REC issuers. Report to the content owner.
-- `/service/blockchain-energy-solutions` title nearly duplicates this page's keyword; its P2P sample contract settles kWh sales in USDC, which most states would treat as a retail electricity sale.
+- `/services/blockchain-development-energy` states blockchain REC retirements count when generation is "verified by a NERC-certified issuer"; NERC does not certify REC issuers. Report to the content owner.
+- `/services/blockchain-energy-solutions` title nearly duplicates this page's keyword; its P2P sample contract settles kWh sales in USDC, which most states would treat as a retail electricity sale.
 - Houston location page names oil majors in a way that could read as clients.
 - Duplicate BreadcrumbList (template).
 - Inbound links in file 09 §6 not yet added.

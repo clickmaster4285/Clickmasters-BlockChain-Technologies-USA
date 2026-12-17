@@ -18,11 +18,11 @@
 
 | Target | Anchor | Section |
 |---|---|---|
-| /service/blockchain-development-sports | "blockchain sports ticketing development" | How Blockchain Sports Tickets Are Validated |
-| /service/blockchain-development-sports | "sports digital ticketing architecture" | CTA |
-| /service/blockchain-qa-testing-strategy | "blockchain QA and testing strategy" | Testing |
-| /service/biometric-wallet-authentication | "passkey-based wallet authentication" | CTA |
-| /service/blockchain-post-launch-support | "blockchain maintenance and support" | CTA |
+| /services/blockchain-development-sports | "blockchain sports ticketing development" | How Blockchain Sports Tickets Are Validated |
+| /services/blockchain-development-sports | "sports digital ticketing architecture" | CTA |
+| /services/blockchain-qa-testing-strategy | "blockchain QA and testing strategy" | Testing |
+| /services/biometric-wallet-authentication | "passkey-based wallet authentication" | CTA |
+| /services/blockchain-post-launch-support | "blockchain maintenance and support" | CTA |
 
 **Not linked:** /case-studies/case-study-nft-ticketing-music-festival. Its advice to "check tickets on-chain at the gate" conflicts with this article's recommendation; see the README. The NFT marketplace and royalty pages are not relevant to gate admission.
 

@@ -7,7 +7,7 @@
 | Title | Blockchain for Medical Device Manufacturers \| Clickmasters (58 chars, ~531px) | `config/title-overrides-2026.ts`, `pages.mjs` meta.title |
 | Description | Blockchain for medical device manufacturers: UDI and lot records shared with partners, recall and complaint tracing, supplier provenance and SBOM records. (154 chars) | `config/description-overrides.ts`, `pages.mjs` |
 | H1 | Blockchain for Medical Device Manufacturers: UDI, Quality Records and Recall Traceability | `pages.mjs` h1 and file 11 |
-| Canonical | /service/blockchain-medical-device-manufacturer | Route default |
+| Canonical | /services/blockchain-medical-device-manufacturer | Route default |
 | OG image | og-blockchain-medical-device-manufacturer.webp (1200×630) | `pages.mjs` og |
 
 ## Heading tree (rendered, checked on a local dev server, 9 Dec 2026)
@@ -36,16 +36,16 @@
 
 | Anchor | Destination | Section |
 |---|---|---|
-| pharmaceutical blockchain | /service/blockchain-development-pharmaceutical | Key points, Related |
+| pharmaceutical blockchain | /services/blockchain-development-pharmaceutical | Key points, Related |
 | blockchain vs a traditional database | /comparison/blockchain-vs-traditional-database | When not to use |
 | blockchain technical due diligence | /tools/blockchain-technical-due-diligence | How We Build It |
-| Hyperledger Fabric | /service/hyperledger-fabric-network-setup | How We Build It step 3, Related |
+| Hyperledger Fabric | /services/hyperledger-fabric-network-setup | How We Build It step 3, Related |
 | smart contract audit process | /process/smart-contract-audit-process | How We Build It step 5 |
-| blockchain maintenance and support | /service/blockchain-post-launch-support | How We Build It step 6 |
+| blockchain maintenance and support | /services/blockchain-post-launch-support | How We Build It step 6 |
 | enterprise blockchain cost guide | /cost/enterprise-blockchain-cost | Cost |
 | Blockchain development for healthcare | /industries/blockchain-development-healthcare | Related |
 | Blockchain development for supply chain | /industries/blockchain-development-supply-chain | Related |
-| Healthcare data exchange blockchain | /service/healthcare-data-exchange-blockchain | Related |
+| Healthcare data exchange blockchain | /services/healthcare-data-exchange-blockchain | Related |
 | Enterprise blockchain solutions | /services/enterprise-blockchain-solutions | Related |
 | Book a Free Strategy Call | /contact | Hero, closing |
 

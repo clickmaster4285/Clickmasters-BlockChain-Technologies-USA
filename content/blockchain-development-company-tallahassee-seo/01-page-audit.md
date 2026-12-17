@@ -1,13 +1,13 @@
 # 01 — Page Audit (legacy)
 
-**URL:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-company-tallahassee
+**URL:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-company-tallahassee
 **Audited:** 10 December 2026, before the content page was registered.
 
 ## Where the legacy page came from
 
 | Source | Location | Notes |
 |---|---|---|
-| `data/services.ts` | One entry, `slug: "blockchain-development-company-tallahassee"` (~lines 4583–4680) | Rendered by the `/service/[slug]` template. No duplicate entry. Now shadowed by the content page; not edited |
+| `data/services.ts` | One entry, `slug: "blockchain-development-company-tallahassee"` (~lines 4583–4680) | Rendered by the `/services/[slug]` template. No duplicate entry. Now shadowed by the content page; not edited |
 | `data/md-services.js` | Two copies of the H1 (~lines 2984 and 3740) | Mirror of the markdown source; not routed |
 | `md/services/04_final_enterprise_deep_dives.md`, `md/services/06_final_58.md`, `md/faq_hubs/04_final_faq_news_resources.md` (~line 97 each) | H1 "… — Government and University", `Schema: LocalBusiness`, internal links `/blockchain-government-solutions/` and `/blockchain-development-education-institutions/`, one-paragraph intro ("public records, licensing, and procurement blockchain opportunities") | Source text only, not routed |
 | `config/title-overrides-2026.ts` | "Blockchain Development in Tallahassee, FL \| Clickmasters" | Replaced |

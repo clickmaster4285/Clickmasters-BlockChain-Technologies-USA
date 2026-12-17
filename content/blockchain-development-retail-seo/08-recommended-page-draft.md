@@ -121,7 +121,7 @@ Rewards are issued as tokens, often in tiers, and redeemed for discounts, early 
 
 ### Crypto and stablecoin checkout
 
-Online, a processor or a [crypto payment gateway](/service/crypto-payment-gateway-development) creates a payment request per order, watches the chain for the payment and confirms the order. In store, the POS shows a QR code that the customer's wallet pays. Most retailers take dollars at settlement, so they carry no price risk. A custom gateway makes sense for high volumes, unusual settlement needs or a marketplace that pays many sellers. Our [guide to accepting crypto payments](/howto/how-to-accept-crypto-payments) compares the plugin route with a custom build.
+Online, a processor or a [crypto payment gateway](/services/crypto-payment-gateway-development) creates a payment request per order, watches the chain for the payment and confirms the order. In store, the POS shows a QR code that the customer's wallet pays. Most retailers take dollars at settlement, so they carry no price risk. A custom gateway makes sense for high volumes, unusual settlement needs or a marketplace that pays many sellers. Our [guide to accepting crypto payments](/howto/how-to-accept-crypto-payments) compares the plugin route with a custom build.
 
 ### Supplier traceability and recalls
 
@@ -265,13 +265,13 @@ Running costs are separate: tags (per item), network fees, node or API services,
 
 ## Related Services for Retail Teams
 
-- [Crypto payment gateway development](/service/crypto-payment-gateway-development) for custom checkout and settlement.
-- [NFT development](/service/nft-development-company) for passport and loyalty token contracts.
-- [Crypto wallet development](/service/crypto-wallet-development) for customer wallets behind a normal login.
-- [Smart contract development](/service/smart-contract-development) for loyalty, transfer and redemption rules.
+- [Crypto payment gateway development](/services/crypto-payment-gateway-development) for custom checkout and settlement.
+- [NFT development](/services/nft-development-company) for passport and loyalty token contracts.
+- [Crypto wallet development](/services/crypto-wallet-development) for customer wallets behind a normal login.
+- [Smart contract development](/services/smart-contract-development) for loyalty, transfer and redemption rules.
 - [Blockchain development for supply chain](/industries/blockchain-development-supply-chain) for multi-tier traceability.
 - [Blockchain for small business](/industries/blockchain-for-small-business) for smaller retailers starting with payments.
-- [Retail blockchain services overview](/service/blockchain-development-retail) for a short summary of the same services.
+- [Retail blockchain services overview](/services/blockchain-development-retail) for a short summary of the same services.
 - [All industries we serve](/industries).
 
 ## Frequently Asked Questions

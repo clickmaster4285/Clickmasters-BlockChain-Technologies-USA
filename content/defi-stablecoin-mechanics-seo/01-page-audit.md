@@ -21,7 +21,7 @@
 
 | Legacy item | Problem |
 |---|---|
-| Cost table: RWA-backed "$80,000–$150,000" + audit "$30,000–$60,000", "6–10 months"; CDP "$200,000–$400,000" + "$80,000–$160,000", "12–18 months"; fractional "$300,000–$500,000" + "$100,000–$200,000", "18–24 months" | **Unmarked, unsourced prices**, and they **conflict** with `/service/defi-development-company` ("Stablecoin protocol (collateral-backed) $220,000–$420,000, 26–38 weeks", source line 234) |
+| Cost table: RWA-backed "$80,000–$150,000" + audit "$30,000–$60,000", "6–10 months"; CDP "$200,000–$400,000" + "$80,000–$160,000", "12–18 months"; fractional "$300,000–$500,000" + "$100,000–$200,000", "18–24 months" | **Unmarked, unsourced prices**, and they **conflict** with `/services/defi-development-company` ("Stablecoin protocol (collateral-backed) $220,000–$420,000, 26–38 weeks", source line 234) |
 | "Stability Fee … 5% annually" | Presented as current; it is a governance parameter that changes. Unsourced |
 | "FRAX maintained its peg through the UST collapse … algorithmic component was only 10–20%" | Unsourced; and stale: Frax governance later moved FRAX to 100% collateral backing (2023). Verify before any reuse |
 | "Ondo Finance USDY: 5%+ APY"; "Franklin Templeton BENJI: SEC-registered, 5%+ APY"; "Hold and earn ~4.5-5% APY" | Unsourced, dated yields presented as current. BENJI represents shares of a registered money-market fund, not a stablecoin |
@@ -38,10 +38,10 @@ No NDA, fixed-price, award, client-name or 24/7 claims.
 
 | Topic | Where covered |
 |---|---|
-| Same subject, same three designs | `/service/defi-stablecoin-mechanisms` (survivor; to be rebuilt with a full package that merges this page's accurate parts) |
-| Stablecoin protocol build and price | `/service/defi-development-company` H3 and cost row |
+| Same subject, same three designs | `/services/defi-stablecoin-mechanisms` (survivor; to be rebuilt with a full package that merges this page's accurate parts) |
+| Stablecoin protocol build and price | `/services/defi-development-company` H3 and cost row |
 | GENIUS Act | `/news/us-stablecoin-legislation` |
 
 ## Decision
 
-Not distinct (file 05). 301 to `/service/defi-stablecoin-mechanisms`. Remove the `data/services.ts` entry. Owner applies; nothing outside this folder edited.
+Not distinct (file 05). 301 to `/services/defi-stablecoin-mechanisms`. Remove the `data/services.ts` entry. Owner applies; nothing outside this folder edited.

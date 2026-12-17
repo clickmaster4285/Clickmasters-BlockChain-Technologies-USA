@@ -100,33 +100,33 @@ export const primaryNav: MenuSection[] = [
     label: "What We Do",
     summary:
       "Blockchain engineering from first smart contract to enterprise-grade networks, built security-first.",
-    overview: { label: "View all services", href: "/service" },
+    overview: { label: "View all services", href: "/services" },
     groups: [
       {
         heading: "Blockchain Engineering",
-        href: "/service/blockchain-engineering",
+        href: "/services/blockchain-engineering",
         links: [
           {
             label: "Blockchain Development",
-            href: "/service/blockchain-development-services",
+            href: "/services/blockchain-development-services",
             desc: "End-to-end builds across contracts, DeFi, NFT and enterprise.",
             icon: Hexagon,
           },
           {
             label: "Custom Blockchain Development",
-            href: "/service/cosmos-sdk-appchain-development",
+            href: "/services/cosmos-sdk-appchain-development",
             desc: "Application-specific chains and appchains on Cosmos SDK.",
             icon: Boxes,
           },
           {
             label: "Blockchain App Development",
-            href: "/service/web3-mobile-app-development",
+            href: "/services/web3-mobile-app-development",
             desc: "Mobile apps with wallet and DeFi integration.",
             icon: Smartphone,
           },
           {
             label: "Smart Contract Development",
-            href: "/service/smart-contract-development",
+            href: "/services/smart-contract-development",
             desc: "Solidity, Rust and Go contracts for production.",
             icon: Code2,
           },
@@ -146,29 +146,29 @@ export const primaryNav: MenuSection[] = [
       },
       {
         heading: "Web3 & Digital Assets",
-        href: "/service/web3-digital-assets",
+        href: "/services/web3-digital-assets",
         links: [
           {
             label: "Web3 Development",
-            href: "/service/web3-development-company",
+            href: "/services/web3-development-company",
             desc: "Full-stack Web3 apps, subgraphs and wallet flows.",
             icon: Globe2,
           },
           {
             label: "DApp Development",
-            href: "/service/dapp-development",
+            href: "/services/dapp-development",
             desc: "Decentralized apps with production-grade UX.",
             icon: Layers,
           },
           {
             label: "NFT Marketplace Development",
-            href: "/service/nft-development-company",
+            href: "/services/nft-development-company",
             desc: "Minting contracts, marketplaces and royalties.",
             icon: ShoppingBag,
           },
           {
             label: "Crypto Wallet Development",
-            href: "/service/crypto-wallet-development",
+            href: "/services/crypto-wallet-development",
             desc: "Non-custodial, multi-chain and smart-account wallets.",
             icon: WalletCards,
           },
@@ -180,13 +180,13 @@ export const primaryNav: MenuSection[] = [
           },
           {
             label: "Crypto Exchange Development",
-            href: "/service/crypto-exchange-development",
+            href: "/services/crypto-exchange-development",
             desc: "CEX and DEX matching engines and infrastructure.",
             icon: Banknote,
           },
           {
             label: "Asset Tokenization",
-            href: "/service/asset-tokenization-platform",
+            href: "/services/asset-tokenization-platform",
             desc: "Real estate, private equity and RWA tokenization.",
             icon: BadgeCheck,
           },
@@ -194,7 +194,7 @@ export const primaryNav: MenuSection[] = [
       },
       {
         heading: "Advisory & Security",
-        href: "/service/blockchain-advisory-security",
+        href: "/services/blockchain-advisory-security",
         links: [
           {
             label: "Blockchain Security Audits",
@@ -204,7 +204,7 @@ export const primaryNav: MenuSection[] = [
           },
           {
             label: "Blockchain Consulting",
-            href: "/service/blockchain-consulting",
+            href: "/services/blockchain-consulting",
             desc: "Technical strategy for launches and enterprise adoption.",
             icon: BriefcaseBusiness,
           },
@@ -265,11 +265,11 @@ export const primaryNav: MenuSection[] = [
     groups: [
       {
         heading: "By Business Type",
-        href: "/service/blockchain-development-for-businesses",
+        href: "/services/blockchain-development-for-businesses",
         links: [
           {
             label: "Startups & Entrepreneurs",
-            href: "/service/blockchain-development-startups",
+            href: "/services/blockchain-development-startups",
             desc: "From MVP to a Series A-ready protocol.",
             icon: Rocket,
           },
@@ -293,7 +293,7 @@ export const primaryNav: MenuSection[] = [
           },
           {
             label: "DeFi & Web3 Startups",
-            href: "/service/defi-development-company",
+            href: "/services/defi-development-company",
             desc: "AMMs, lending, yield and perpetuals protocols.",
             icon: Coins,
           },
@@ -385,11 +385,11 @@ export const primaryNav: MenuSection[] = [
     groups: [
       {
         heading: "Plan",
-        href: "/service/blockchain-project-planning",
+        href: "/services/blockchain-project-planning",
         links: [
           {
             label: "Discovery & Consultation",
-            href: "/service/blockchain-consulting",
+            href: "/services/blockchain-consulting",
             desc: "Goals, requirements, chain selection and scope.",
             icon: Compass,
           },
@@ -406,19 +406,19 @@ export const primaryNav: MenuSection[] = [
         links: [
           {
             label: "Development & Engineering",
-            href: "/service/blockchain-development-services",
+            href: "/services/blockchain-development-services",
             desc: "Contracts and application built in parallel.",
             icon: Code2,
           },
           {
             label: "Testing & Security Review",
-            href: "/service/blockchain-qa-testing-strategy",
+            href: "/services/blockchain-qa-testing-strategy",
             desc: "Test strategy and staged security review.",
             icon: ClipboardCheck,
           },
           {
             label: "Maintenance & Support",
-            href: "/service/blockchain-post-launch-support",
+            href: "/services/blockchain-post-launch-support",
             desc: "Monitoring, incident response and upgrades after launch.",
             icon: LifeBuoy,
           },
@@ -514,23 +514,23 @@ export const primaryNav: MenuSection[] = [
     groups: [
       {
         heading: "Our Difference",
-        href: "/service/clickmasters-difference",
+        href: "/services/clickmasters-difference",
         links: [
           {
             label: "Why Choose ClickMasters",
-            href: "/service/why-choose-clickmasters",
+            href: "/services/why-choose-clickmasters",
             desc: "Engineering culture, written scope and estimate, one team.",
             icon: Star,
           },
           {
             label: "Our Expertise",
-            href: "/service/blockchain-expertise",
+            href: "/services/blockchain-expertise",
             desc: "Capabilities across planning, contracts and Web3.",
             icon: BriefcaseBusiness,
           },
           {
             label: "Technology Advantage",
-            href: "/service/blockchain-technology-stack",
+            href: "/services/blockchain-technology-stack",
             desc: "The chains, languages and tools we build with.",
             icon: Cpu,
           },
@@ -538,7 +538,7 @@ export const primaryNav: MenuSection[] = [
       },
       {
         heading: "Quality & Outcomes",
-        href: "/service/blockchain-quality-outcomes",
+        href: "/services/blockchain-quality-outcomes",
         links: [
           {
             label: "Security & Quality Standards",
@@ -548,13 +548,13 @@ export const primaryNav: MenuSection[] = [
           },
           {
             label: "Client Benefits",
-            href: "/service/blockchain-development-benefits",
+            href: "/services/blockchain-development-benefits",
             desc: "Faster production, built-in security, lower long-term cost.",
             icon: Zap,
           },
           {
             label: "Post-Launch Support",
-            href: "/service/blockchain-post-launch-support",
+            href: "/services/blockchain-post-launch-support",
             desc: "Monitoring, updates and scaling after launch.",
             icon: LifeBuoy,
           },

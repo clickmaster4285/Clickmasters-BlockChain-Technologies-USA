@@ -50,8 +50,8 @@ The H1 promises three intents at once — *what an audit covers*, *how long it t
 
 ### 1.5 Calls to action and internal links
 
-- CTAs: "Book a Free Strategy Call" → `/contact` (header and footer block); "Explore Our Security Services" → `/service` (generic directory — there is no dedicated audit service page to send it to).
-- In-body related links (all verified HTTP 200): `/service/smart-contract-development`, `/cost/smart-contract-development-cost`, `/cost/defi-development-cost`, `/partners/partners-trail-of-bits`, `/service/nft-marketplace-smart-contract`, `/howto/how-to-conduct-smart-contract-audit-process`, `/listicles/blockchain-smart-contract-audit`, `/tools/smart-contract-security-checklist`, `/calculators/smart-contract-audit-preparation`, `/howto/how-to-conduct-smart-contract-audit`, `/resources/smart-contract-audit-preparation`; process cards to `/process/defi-protocol-security`, `/process/cross-chain-bridge-architecture`, `/process/blockchain-architecture-design`.
+- CTAs: "Book a Free Strategy Call" → `/contact` (header and footer block); "Explore Our Security Services" → `/services` (generic directory — there is no dedicated audit service page to send it to).
+- In-body related links (all verified HTTP 200): `/services/smart-contract-development`, `/cost/smart-contract-development-cost`, `/cost/defi-development-cost`, `/partners/partners-trail-of-bits`, `/services/nft-marketplace-smart-contract`, `/howto/how-to-conduct-smart-contract-audit-process`, `/listicles/blockchain-smart-contract-audit`, `/tools/smart-contract-security-checklist`, `/calculators/smart-contract-audit-preparation`, `/howto/how-to-conduct-smart-contract-audit`, `/resources/smart-contract-audit-preparation`; process cards to `/process/defi-protocol-security`, `/process/cross-chain-bridge-architecture`, `/process/blockchain-architecture-design`.
 - Links are clustered in a list block at the end, not placed contextually in the sections where they help the reader.
 
 ---
@@ -103,7 +103,7 @@ Each claim below was checked against independent sources (see files 02 and 04).
 
 - `/howto/how-to-conduct-smart-contract-audit-process` states that Slither, Mythril and Echidna "catch 40–60% of vulnerabilities" — no source; such a figure is not established and should not be reused.
 - `/calculators/smart-contract-audit-preparation`: "An unprepared audit wastes $30,000–$100,000 in auditor time" and "20–30% less time"; `/resources/smart-contract-audit-preparation`: "20–40%" — internally inconsistent, unsourced.
-- `/service/blockchain-development-services` card: "Every contract is tested with 95%+ coverage and independently audited before deployment" — stronger than anything else on the site and needs company confirmation.
+- `/services/blockchain-development-services` card: "Every contract is tested with 95%+ coverage and independently audited before deployment" — stronger than anything else on the site and needs company confirmation.
 - `/partners/partners-trail-of-bits` describes a "Trail of Bits Partnership" and "we coordinate the Trail of Bits engagement process". No evidence of a formal agreement was found on the page. **Do not reference a Trail of Bits or Certora partnership in the new guide unless the company provides evidence.**
 
 ## 5. Why lines of code are a poor complexity measure
@@ -135,9 +135,9 @@ Even the SEAL Frameworks page, which uses LoC bands for timeline estimates, call
 
 | Capability | Status | Evidence |
 |---|---|---|
-| Smart contract development | Offered (service page exists) | `/service/smart-contract-development` |
-| Blockchain QA testing (unit, integration, fuzz, fork) | Offered (service page exists) | `/service/blockchain-qa-testing-strategy`; includes "Prepare audit handoff" |
-| Flash-loan attack simulation | Service page exists | `/service/flash-loan-attack-simulation` (title verified, content not reviewed) |
+| Smart contract development | Offered (service page exists) | `/services/smart-contract-development` |
+| Blockchain QA testing (unit, integration, fuzz, fork) | Offered (service page exists) | `/services/blockchain-qa-testing-strategy`; includes "Prepare audit handoff" |
+| Flash-loan attack simulation | Service page exists | `/services/flash-loan-attack-simulation` (title verified, content not reviewed) |
 | Audit preparation / coordinating third-party audits | Described on several pages | Process/how-to/partner pages describe coordination; scope of service not formally defined |
 | **Independent security audits performed by ClickMasters** | **Not verified** | No dedicated audit service page; homepage "Blockchain Security Audits" card links to `/contact`; no published reports, named auditors, or methodology |
 | Formal verification capability | **Not verified** | Claimed in homepage table; Certora "partnership" page exists; no evidence of engagements |

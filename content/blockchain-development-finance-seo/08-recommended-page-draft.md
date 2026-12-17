@@ -75,11 +75,11 @@ Each use case lists the mechanism, what changes for operations, and where to rea
 
 ### Tokenized funds and money market fund shares
 
-Mechanism: fund shares are issued as tokens, the transfer agent's register stays in sync with the ledger, and transfers are limited to verified holders on an allow-list. Outcome: shares can move or serve as collateral outside dealing cut-off times, and distributions can be calculated and paid by contract. See [asset tokenization platform development](/service/asset-tokenization-platform) for the platform build.
+Mechanism: fund shares are issued as tokens, the transfer agent's register stays in sync with the ledger, and transfers are limited to verified holders on an allow-list. Outcome: shares can move or serve as collateral outside dealing cut-off times, and distributions can be calculated and paid by contract. See [asset tokenization platform development](/services/asset-tokenization-platform) for the platform build.
 
 ### Wholesale settlement with tokenized deposits or stablecoins
 
-Mechanism: a bank-issued deposit token or a regulated payment stablecoin settles the cash leg, and a contract releases payment only when agreed conditions are met, such as invoice approval or delivery of the asset. Outcome: settlement runs 24/7 between participants, with fewer correspondent hops and a shared status record that removes most payment queries. A tokenized deposit remains a liability of the issuing bank. A payment stablecoin falls under the GENIUS Act from January 2027. The choice changes the legal, capital and accounting treatment, so we settle it in discovery. For merchant and B2B acceptance flows, see [crypto payment gateway development](/service/crypto-payment-gateway-development).
+Mechanism: a bank-issued deposit token or a regulated payment stablecoin settles the cash leg, and a contract releases payment only when agreed conditions are met, such as invoice approval or delivery of the asset. Outcome: settlement runs 24/7 between participants, with fewer correspondent hops and a shared status record that removes most payment queries. A tokenized deposit remains a liability of the issuing bank. A payment stablecoin falls under the GENIUS Act from January 2027. The choice changes the legal, capital and accounting treatment, so we settle it in discovery. For merchant and B2B acceptance flows, see [crypto payment gateway development](/services/crypto-payment-gateway-development).
 
 ### Intraday repo and collateral mobility
 
@@ -91,11 +91,11 @@ Mechanism: the asset leg and the cash leg settle in one atomic transaction, or n
 
 ### Private credit and structured product tokenization
 
-Mechanism: loan participations, notes or fund interests are issued with transfer restrictions and payment waterfall logic in the contracts, and servicing data arrives through an oracle. Outcome: the cap table and the waterfall run from one record, and investors see their positions without a spreadsheet hand-off. See [private credit tokenization](/service/private-credit-tokenization).
+Mechanism: loan participations, notes or fund interests are issued with transfer restrictions and payment waterfall logic in the contracts, and servicing data arrives through an oracle. Outcome: the cap table and the waterfall run from one record, and investors see their positions without a spreadsheet hand-off. See [private credit tokenization](/services/private-credit-tokenization).
 
 ### Shared-ledger reconciliation between counterparties
 
-Mechanism: counterparties that each keep their own records of the same trades write to one permissioned ledger, with channels or private data collections keeping commercial terms private. Outcome: breaks are caught when the trade is entered instead of in the end-of-day reconciliation. A permissioned network built with [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) often fits, provided the participants agree who runs and pays for the nodes.
+Mechanism: counterparties that each keep their own records of the same trades write to one permissioned ledger, with channels or private data collections keeping commercial terms private. Outcome: breaks are caught when the trade is entered instead of in the end-of-day reconciliation. A permissioned network built with [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) often fits, provided the participants agree who runs and pays for the nodes.
 
 ### Trade finance documents
 
@@ -103,7 +103,7 @@ Mechanism: letters of credit, bills of lading and invoices become shared digital
 
 ### Permissioned access to on-chain lending and liquidity
 
-Mechanism: lending or liquidity pools open only to verified institutions, with risk parameters set through governance and audited. Outcome: institutional desks can reach on-chain liquidity inside their investment mandate. This is a specialist protocol build. See [DeFi development](/service/defi-development-company).
+Mechanism: lending or liquidity pools open only to verified institutions, with risk parameters set through governance and audited. Outcome: institutional desks can reach on-chain liquidity inside their investment mandate. This is a specialist protocol build. See [DeFi development](/services/defi-development-company).
 
 For a worked example of the settlement pattern, read our [illustrative cross-border settlement scenario](/case-studies/case-study-blockchain-settlement-financial-services). Its figures are examples, not verified client results.
 
@@ -166,7 +166,7 @@ A blockchain rail does not change Bank Secrecy Act duties: customer due diligenc
 | Books and records | Bank and broker-dealer recordkeeping rules | Event indexing mapped to the general ledger, with retention rules |
 | Custody controls | OCC Interpretive Letters 1183 and 1184, SOC 1 and SOC 2 expectations | HSM or MPC key custody, dual control and documented key ceremonies |
 
-We build these controls with your compliance team. The identity, screening and monitoring components share architecture with our [KYC and AML compliance builds](/service/crypto-exchange-kyc-aml).
+We build these controls with your compliance team. The identity, screening and monitoring components share architecture with our [KYC and AML compliance builds](/services/crypto-exchange-kyc-aml).
 
 ## The LEDGER Delivery Method
 
@@ -232,8 +232,8 @@ We recommend against a ledger in these situations, and we say so in the Fit Asse
 
 ## Related Services for Financial Institutions
 
-- [Blockchain consulting for banks](/service/blockchain-consulting-banks): digital asset strategy, use-case selection and board-level business cases.
-- [Enterprise blockchain for banking](/service/enterprise-blockchain-banking): permissioned network builds for interbank and internal workflows.
+- [Blockchain consulting for banks](/services/blockchain-consulting-banks): digital asset strategy, use-case selection and board-level business cases.
+- [Enterprise blockchain for banking](/services/enterprise-blockchain-banking): permissioned network builds for interbank and internal workflows.
 - [Asset tokenization cost guide](/cost/asset-tokenization-cost): budget ranges for fund and security token platforms, including legal and audit lines.
 
 ---
@@ -286,7 +286,7 @@ Every contract goes through internal review, automated analysis and an independe
 
 ### Q12. Do you also build for fintech startups and consumer apps?
 
-Yes, on a separate track. This page covers banks, asset managers, broker-dealers and market infrastructure firms. Consumer wallets, neobank features and payment apps are covered on our [fintech blockchain development](/industries/blockchain-development-fintech) page, and strategy work for banks is described under [blockchain consulting for banks](/service/blockchain-consulting-banks). If you are unsure which applies, [contact our team](/contact) and we will route the request.
+Yes, on a separate track. This page covers banks, asset managers, broker-dealers and market infrastructure firms. Consumer wallets, neobank features and payment apps are covered on our [fintech blockchain development](/industries/blockchain-development-fintech) page, and strategy work for banks is described under [blockchain consulting for banks](/services/blockchain-consulting-banks). If you are unsure which applies, [contact our team](/contact) and we will route the request.
 
 ---
 

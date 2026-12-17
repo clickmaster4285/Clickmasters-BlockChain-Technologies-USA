@@ -7,7 +7,7 @@
 | SEO title | Blockchain Development for Businesses \| Clickmasters | 52 (meta.title without suffix: 37) |
 | Meta description | Blockchain development for businesses of every type: startups, enterprises, banks, fintechs, DeFi teams and small firms, with first projects and costs. | 151 |
 | H1 | Blockchain Development for Businesses: From Startups to Enterprises | 67 |
-| URL | /service/blockchain-development-for-businesses | — |
+| URL | /services/blockchain-development-for-businesses | — |
 | Breadcrumb | Home › Services › Blockchain for Businesses | — |
 | Kicker | By Business Type | — |
 | OG image | /images/blockchain-development-for-businesses/og-blockchain-development-for-businesses.webp | 1200×630 |
@@ -31,20 +31,20 @@ H1 → Find Your Business Type · Blockchain by Business Type (H3 × 6) · What 
 
 | Child | Exact anchor (once) | Table link | Rendered total* |
 |---|---|---|---|
-| /service/blockchain-development-startups | blockchain development for startups | "Startups" | 2 |
+| /services/blockchain-development-startups | blockchain development for startups | "Startups" | 2 |
 | /services/enterprise-blockchain-solutions | enterprise blockchain solutions | "Enterprise" | 3 |
 | /industries/blockchain-development-finance | blockchain development for financial services | "Financial services" | 2 |
 | /industries/blockchain-development-fintech | blockchain development for fintech | "FinTech" | 2 |
-| /service/defi-development-company | DeFi development company | "DeFi" | 3 |
+| /services/defi-development-company | DeFi development company | "DeFi" | 3 |
 | /industries/blockchain-for-small-business | blockchain for small business | "Small business" | 2 |
 
 *Server-rendered HTML on the local build, 5 Dec 2026, excluding the client-rendered mega menu.
 
-**Navigation:** `components/landing/nav-config.ts` — the "By Business Type" group now has `href: "/service/blockchain-development-for-businesses"`, so the heading renders as a link ("BY BUSINESS TYPE →") in the Who We Serve menu (checked in the browser).
+**Navigation:** `components/landing/nav-config.ts` — the "By Business Type" group now has `href: "/services/blockchain-development-for-businesses"`, so the heading renders as a link ("BY BUSINESS TYPE →") in the Who We Serve menu (checked in the browser).
 
 ## 5. Other internal links (19 unique destinations in the body, all 200)
 
-`/industries`, `/solution`, `/service/blockchain-engineering`, `/service/web3-digital-assets`, `/service/blockchain-advisory-security`, `/cost/enterprise-blockchain-cost`, `/cost/blockchain-development-cost`, `/process`, `/blogs/blockchain-vs-traditional-software-development`, `/blogs/what-is-blockchain-development`, `/blogs/how-to-choose-the-right-blockchain`, `/calculators/blockchain-development-cost-estimator`, `/contact`, plus the six children.
+`/industries`, `/solution`, `/services/blockchain-engineering`, `/services/web3-digital-assets`, `/services/blockchain-advisory-security`, `/cost/enterprise-blockchain-cost`, `/cost/blockchain-development-cost`, `/process`, `/blogs/blockchain-vs-traditional-software-development`, `/blogs/what-is-blockchain-development`, `/blogs/how-to-choose-the-right-blockchain`, `/calculators/blockchain-development-cost-estimator`, `/contact`, plus the six children.
 
 ## 6. Inbound links
 

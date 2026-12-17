@@ -15,7 +15,7 @@
 | Sources | None linked |
 | Schema | Service, BreadcrumbList, Organization; **no FAQPage** although one FAQ renders |
 | Related cards | Blockchain Consulting, Enterprise Blockchain for Banking, Financial Services industry (relevant); Blockchain QA Testing, Concentrated Liquidity Market Making (off-topic); guides: Supply Chain ROI calculator, supply-chain listicle, case study template, multi-chain deploy how-to (off-topic) |
-| Inbound links | `/industries/blockchain-development-finance` (×2: Related Services list and the fintech FAQ), `/service/blockchain-consulting` (banking callout), `/solution` (×2), `data/industries.js` legacy finance copy, `/service` listing and auto-generated related cards (file 05 §3) |
+| Inbound links | `/industries/blockchain-development-finance` (×2: Related Services list and the fintech FAQ), `/services/blockchain-consulting` (banking callout), `/solution` (×2), `data/industries.js` legacy finance copy, `/services` listing and auto-generated related cards (file 05 §3) |
 | Nav | No nav item. Nav "Finance" points to the industry page, which links here |
 
 ## Errors in the legacy copy

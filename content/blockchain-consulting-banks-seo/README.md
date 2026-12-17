@@ -1,6 +1,6 @@
 # Blockchain Consulting for Banks (service page, banking cluster): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-consulting-banks (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-consulting-banks (URL unchanged)
 **Prepared:** 8 December 2026
 **Status:** registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides added) and built (15 sections, 12 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched; it holds two identical copies of this slug). Render-checked on a local dev server (`next dev -p 3011`, because port 3000 was serving an unrelated app) with 5 original images. Not committed or deployed.
 

@@ -4,10 +4,10 @@ Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page, city page (no nav item). Second city page in the queue; follows the "City page pattern" in content/blockchain-development-company-fort-collins-seo/10-quality-review.md §8. Remote, US-wide engineering firm serving the Huntsville economy: aerospace and defense suppliers, space hardware and test, university research, engineering and IT services, advanced manufacturing and bioscience. No office, local staff, local clients, local projects or address; no LocalBusiness schema. No security clearance, CMMC status, ITAR registration, defense contract or agency work is claimed or implied.
 SEO title: Huntsville Blockchain Development Company | Clickmasters
 Meta description: Remote blockchain development for Huntsville aerospace, defense supplier and research teams: part traceability, CUI kept off-chain, no local office.
-URL: /service/blockchain-development-company-huntsville (/faqs/blockchain-development-company-huntsville 301s here; kept)
+URL: /services/blockchain-development-company-huntsville (/faqs/blockchain-development-company-huntsville 301s here; kept)
 Breadcrumb: Home › Services › Blockchain Development in Huntsville
 Primary keyword: blockchain development company Huntsville (secondary: blockchain developers Huntsville AL, blockchain development Huntsville Alabama, counterfeit electronic part traceability blockchain, DFARS 252.246-7008 traceability records, blockchain CUI off-chain design, CMMC and blockchain, ITAR technical data blockchain, Alabama blockchain rules, Alabama Monetary Transmission Act virtual currency, Alabama Personal Data Protection Act blockchain)
-Not targeted (owned elsewhere): "blockchain development for supply chain" (/industries/blockchain-development-supply-chain), "blockchain development for government" (/industries/blockchain-development-government), "enterprise blockchain solutions" (/services/enterprise-blockchain-solutions), "Hyperledger Fabric network setup" (/service/hyperledger-fabric-network-setup), "blockchain architecture design" (/process/blockchain-architecture-design), "blockchain security advisory" (/service/blockchain-advisory-security), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost), "blockchain consulting" (/service/blockchain-consulting), "blockchain development company Fort Collins" (/service/blockchain-development-company-fort-collins).
+Not targeted (owned elsewhere): "blockchain development for supply chain" (/industries/blockchain-development-supply-chain), "blockchain development for government" (/industries/blockchain-development-government), "enterprise blockchain solutions" (/services/enterprise-blockchain-solutions), "Hyperledger Fabric network setup" (/services/hyperledger-fabric-network-setup), "blockchain architecture design" (/process/blockchain-architecture-design), "blockchain security advisory" (/services/blockchain-advisory-security), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost), "blockchain consulting" (/services/blockchain-consulting), "blockchain development company Fort Collins" (/services/blockchain-development-company-fort-collins).
 Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Huntsville or Alabama; no clearances, CMMC status or ITAR registration claimed; every named organization is a public example with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, any "-compliant" claim. Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
@@ -178,10 +178,10 @@ How an engagement runs:
 
 1. **Discovery:** the companies involved, the records they exchange, who verifies what, and what your security office and counsel have decided.
 2. **Use case assessment:** whether a shared ledger is worth it compared with a portal or database; written either way.
-3. **Specification:** data map and on-chain field list, platform choice (usually a permissioned network such as [Hyperledger Fabric](/service/hyperledger-fabric-network-setup) or a private EVM network), hosting in an environment your program approves, governance rules and integrations.
+3. **Specification:** data map and on-chain field list, platform choice (usually a permissioned network such as [Hyperledger Fabric](/services/hyperledger-fabric-network-setup) or a private EVM network), hosting in an environment your program approves, governance rules and integrations.
 4. **Pilot build:** one part family or one test process with a small set of suppliers, synthetic data first, then real data loaded by your team.
 5. **Launch:** smart contract code is independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** new suppliers, new record types and rule changes go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** new suppliers, new record types and rule changes go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, keys, data and cloud accounts throughout.
 
@@ -194,9 +194,9 @@ Our [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) lists a
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks in depth.
 - [Blockchain development for supply chain](/industries/blockchain-development-supply-chain) for supplier networks beyond aerospace and defense.
 - [Blockchain development for government](/industries/blockchain-development-government) for public-sector records.
-- [Blockchain advisory and security](/service/blockchain-advisory-security) for key handling and security reviews.
-- [Blockchain consulting](/service/blockchain-consulting) for a use case assessment on its own.
-- [Blockchain development in Fort Collins](/service/blockchain-development-company-fort-collins) for research provenance and manufacturer records in Colorado.
+- [Blockchain advisory and security](/services/blockchain-advisory-security) for key handling and security reviews.
+- [Blockchain consulting](/services/blockchain-consulting) for a use case assessment on its own.
+- [Blockchain development in Fort Collins](/services/blockchain-development-company-fort-collins) for research provenance and manufacturer records in Colorado.
 - [Enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) for pilot and network ranges.
 
 ## FAQ

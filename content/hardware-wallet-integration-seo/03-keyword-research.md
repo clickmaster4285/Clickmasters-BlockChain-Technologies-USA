@@ -22,14 +22,14 @@ What is hardware wallet integration? · Which hardware wallets can be integrated
 
 | Keyword | Owner |
 |---|---|
-| crypto wallet development (company, services) | `/service/crypto-wallet-development` |
+| crypto wallet development (company, services) | `/services/crypto-wallet-development` |
 | multisig vs MPC vs hardware wallet; multisig hardware wallet; MPC vs multisig | `/comparison/multisig-vs-hardware-vs-mpc-wallet` |
 | crypto wallet key management; HSM key ceremony | `/process/crypto-wallet-key-management` |
-| crypto exchange cold storage | `/service/crypto-exchange-cold-storage` |
+| crypto exchange cold storage | `/services/crypto-exchange-cold-storage` |
 | custodial vs non-custodial wallet | `/comparison/custodial-vs-non-custodial-wallet` |
 | crypto wallet development cost; hardware wallet integration cost figures | `/cost/crypto-wallet-development-cost` |
 | how to build a crypto wallet | `/howto/how-to-build-crypto-wallet` |
-| dApp development; wallet connection stack for dApps | `/service/dapp-development` |
-| hardware wallet integration for dApps (legacy) | `/service/hardware-wallet-dapp-integration` (consolidation recommended, file 05) |
+| dApp development; wallet connection stack for dApps | `/services/dapp-development` |
+| hardware wallet integration for dApps (legacy) | `/services/hardware-wallet-dapp-integration` (consolidation recommended, file 05) |
 | Fireblocks / MPC custody for exchanges | `/partners/blockchain-partner-fireblocks` |
 | best hardware wallet / hardware wallet reviews | Not served (consumer review intent) |

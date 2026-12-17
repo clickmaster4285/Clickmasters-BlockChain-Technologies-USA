@@ -20,16 +20,16 @@ From the existing templates, with no global change: BlogPosting, BreadcrumbList,
 
 | Target | Anchor | Section |
 |---|---|---|
-| /service/crypto-tax-reporting-integration | "crypto tax reporting integration" | Why it matters |
-| /service/crypto-tax-reporting-integration | "cost-basis tracking and reconciliation" | Preserving cost basis |
-| /service/crypto-tax-reporting-integration | "crypto tax reporting integrations" | Where ClickMasters Fits |
-| /service/crypto-tax-reporting-integration | "Plan your tax reporting build" | CTA (the service page's own CTA wording) |
+| /services/crypto-tax-reporting-integration | "crypto tax reporting integration" | Why it matters |
+| /services/crypto-tax-reporting-integration | "cost-basis tracking and reconciliation" | Preserving cost basis |
+| /services/crypto-tax-reporting-integration | "crypto tax reporting integrations" | Where ClickMasters Fits |
+| /services/crypto-tax-reporting-integration | "Plan your tax reporting build" | CTA (the service page's own CTA wording) |
 | /blogs/blockchain-indexer-testing | "testing blockchain indexers" | Collecting data |
-| /service/blockchain-qa-testing-strategy | "blockchain QA and testing strategy" | After the test matrix |
-| /service/crypto-exchange-development | "crypto exchange development" | Where ClickMasters Fits |
-| /service/defi-development-company | "DeFi development" | Where ClickMasters Fits |
+| /services/blockchain-qa-testing-strategy | "blockchain QA and testing strategy" | After the test matrix |
+| /services/crypto-exchange-development | "crypto exchange development" | Where ClickMasters Fits |
+| /services/defi-development-company | "DeFi development" | Where ClickMasters Fits |
 
-Not linked: /service/defi-development and /service/blockchain-oracle-integration (both 404 on the live site); /service/crypto-payment-gateway-development and /process/blockchain-oracle-integration (no natural fit).
+Not linked: /services/defi-development and /services/blockchain-oracle-integration (both 404 on the live site); /services/crypto-payment-gateway-development and /process/blockchain-oracle-integration (no natural fit).
 
 ## Inbound links (recommendations, not done)
 

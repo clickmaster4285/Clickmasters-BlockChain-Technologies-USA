@@ -1,6 +1,6 @@
 # 01 — Target Page and Company Analysis
 
-**Target URL:** https://clickmastersblockchaintechnologies.com/service/asset-tokenization-platform
+**Target URL:** https://clickmastersblockchaintechnologies.com/services/asset-tokenization-platform
 **Research date:** 1 December 2026
 **Method:** The live page HTML was downloaded with curl on 1 Dec 2026 (HTTP 200, 122 KB). Metadata, headings, JSON-LD, internal links and visible body text were parsed from it. The sitemap index and sub-sitemaps were also downloaded, and overlapping ClickMasters pages were fetched. The site responds slowly and inconsistently: many requests timed out after 60–150 s and succeeded on a later attempt. Company facts not visible in today's fetches come from the ClickMasters SEO projects completed on 30 Nov 2026 in this workspace, and are marked as such.
 
@@ -14,7 +14,7 @@
 |---|---|---|
 | `<title>` | Asset Tokenization Platform \| Clickmasters | 43 characters. No commercial modifier ("development", "company"). "Clickmasters" casing differs from the brand's "ClickMasters" in `og:site_name` |
 | Meta description | "We build SEC-compliant asset tokenization platforms for real estate, private equity, debt, and real-world assets. Reg D 506(c), Reg A+, and Reg CF…" | Truncated with an ellipsis. **"SEC-compliant" is a claim a software vendor cannot make** (see 05) |
-| Canonical | https://clickmastersblockchaintechnologies.com/service/asset-tokenization-platform | Correct, self-referencing |
+| Canonical | https://clickmastersblockchaintechnologies.com/services/asset-tokenization-platform | Correct, self-referencing |
 | Robots | index, follow | OK |
 | og:title / og:description | Same as title and meta | Repeats the "SEC-compliant" claim |
 | og:image | /media/hero.webp (1920×1120), the generic site hero | Not page-specific |
@@ -41,7 +41,7 @@ No H3s are used. Fifteen H2s, most of them template blocks rather than topics.
 
 ### 1.3 Body content
 
-- **About 600 words of unique copy**, much of it template text shared with every service page: "Technical deliverables", "Integrations" (The Graph, Alchemy/Infura, OpenZeppelin Defender), the "Discovery 1–2 weeks / Build 3–8 weeks / Launch 1–2 weeks" timeline, and the "Quick estimate" line. The same blocks appear word for word on /service/real-estate-tokenization-platform, /service/commodity-tokenization and /service/asset-tokenization-multi-tranche-architecture.
+- **About 600 words of unique copy**, much of it template text shared with every service page: "Technical deliverables", "Integrations" (The Graph, Alchemy/Infura, OpenZeppelin Defender), the "Discovery 1–2 weeks / Build 3–8 weeks / Launch 1–2 weeks" timeline, and the "Quick estimate" line. The same blocks appear word for word on /services/real-estate-tokenization-platform, /services/commodity-tokenization and /services/asset-tokenization-multi-tranche-architecture.
 - The Overview is cut off mid-sentence in the served HTML ("Key components: Security to...").
 - Four "Focus Areas": SEC-compliant architecture, ERC-1400 security tokens, KYC/AML integration, automated distributions.
 - **Two FAQs** (both also in FAQPage JSON-LD):
@@ -59,8 +59,8 @@ Organization, WebSite, BreadcrumbList (Home › Services › Asset Tokenization 
 
 Contextual: none in the body. Template blocks link to:
 - /cost/asset-tokenization-cost
-- /service/asset-tokenization-multi-tranche-architecture
-- /service/real-estate-tokenization-platform
+- /services/asset-tokenization-multi-tranche-architecture
+- /services/real-estate-tokenization-platform
 - /industries/blockchain-development-real-estate
 - /locations/blockchain-development-miami
 - /case-studies/case-study-real-estate-tokenization
@@ -69,7 +69,7 @@ Contextual: none in the body. Template blocks link to:
 - /process/asset-tokenization-legal-structure
 - /news/rwa-tokenization-market-2025
 - /templates/blockchain-news-rwa-tokenization-2025
-- "Specialised solutions": 17 links, including /service/private-credit-tokenization, /service/commodity-tokenization, /service/employee-stock-option-tokenization-esop, /service/blockchain-reit-tokenization, /service/blockchain-real-estate-crowdfunding, /hire/hire-security-token-developer, and two near-duplicate stablecoin pages (/service/defi-stablecoin-mechanics and /service/defi-stablecoin-mechanisms)
+- "Specialised solutions": 17 links, including /services/private-credit-tokenization, /services/commodity-tokenization, /services/employee-stock-option-tokenization-esop, /services/blockchain-reit-tokenization, /services/blockchain-real-estate-crowdfunding, /hire/hire-security-token-developer, and two near-duplicate stablecoin pages (/services/defi-stablecoin-mechanics and /services/defi-stablecoin-mechanisms)
 
 ### 1.6 CTAs
 
@@ -121,9 +121,9 @@ Engineering-first, direct, technical. Earlier pages rewritten in this workspace 
 |---|---|---|
 | "We have been building tokenization infrastructure since 2022 across 1,000+ projects" | /cost/asset-tokenization-cost | No founding year on /about. Earlier projects flagged "1,000+ projects since 2022" as unverified |
 | Case-study metrics | /case-studies/* | Pages carry the label **"Illustrative case study: this scenario and its reported metrics are examples only and are not verified client results."** (confirmed on case-study-carbon-credit-tokenization, 1 Dec 2026) |
-| "SEC compliance" focus tags | /service/real-estate-tokenization-platform | Same issue as the target page |
-| "Typical target return: 12–18% IRR" | /service/asset-tokenization-multi-tranche-architecture | Return figures on a development-services page invite misreading as investment marketing. Flag to the company |
-| "up to 2,000 members (§ 7704 avoidance)" | /service/real-estate-tokenization-platform | A tax and securities statement that needs legal review |
+| "SEC compliance" focus tags | /services/real-estate-tokenization-platform | Same issue as the target page |
+| "Typical target return: 12–18% IRR" | /services/asset-tokenization-multi-tranche-architecture | Return figures on a development-services page invite misreading as investment marketing. Flag to the company |
+| "up to 2,000 members (§ 7704 avoidance)" | /services/real-estate-tokenization-platform | A tax and securities statement that needs legal review |
 
 ### 3.4 Capabilities that can be stated as ClickMasters services
 
@@ -150,14 +150,14 @@ The site lists these as services, so the new page can present them as offered:
 
 | URL | Status (1 Dec 2026) | Title / H1 | Intent it should own | Relationship to target page |
 |---|---|---|---|---|
-| /service/real-estate-tokenization-platform | 200 | "Real Estate Tokenization Platform — Fractional Ownership and REIT Structure" | Real-estate-specific platform | **Child.** The target page gives a real-estate summary H3 and links out. It does not target "real estate tokenization platform" |
-| /service/private-credit-tokenization | Linked from target; timed out on 3 attempts | — | Private credit | Child. Link from the credit H3 once it loads |
-| /service/commodity-tokenization | 200 | "Commodity Tokenization — Gold, Carbon Credits, and Renewable Energy Certificates" | Commodities and environmental instruments | Child |
-| /service/asset-tokenization-multi-tranche-architecture | 200 | "Asset Tokenization Smart Contract Architecture" | Tranche contract design | Child (technical depth). **Title overlaps** with "asset tokenization smart contract" terms; the target page avoids that exact phrase in headings |
-| /service/blockchain-reit-tokenization | 200 | "Blockchain for Real Estate Investment Trusts" | REITs | Child |
-| /service/blockchain-real-estate-crowdfunding | 200 | "Blockchain for Real Estate Crowdfunding" | Reg CF real estate | Child |
-| /service/employee-stock-option-tokenization-esop | 200 | "Smart Contract for Employee Stock Option Plans — ESOP Tokenization" | ESOP | Peripheral |
-| /service/blockchain-development-real-estate | 200 | "Blockchain for Real Estate — Tokenization, Escrow, and Title" | Real estate blockchain (broad) | Sibling |
+| /services/real-estate-tokenization-platform | 200 | "Real Estate Tokenization Platform — Fractional Ownership and REIT Structure" | Real-estate-specific platform | **Child.** The target page gives a real-estate summary H3 and links out. It does not target "real estate tokenization platform" |
+| /services/private-credit-tokenization | Linked from target; timed out on 3 attempts | — | Private credit | Child. Link from the credit H3 once it loads |
+| /services/commodity-tokenization | 200 | "Commodity Tokenization — Gold, Carbon Credits, and Renewable Energy Certificates" | Commodities and environmental instruments | Child |
+| /services/asset-tokenization-multi-tranche-architecture | 200 | "Asset Tokenization Smart Contract Architecture" | Tranche contract design | Child (technical depth). **Title overlaps** with "asset tokenization smart contract" terms; the target page avoids that exact phrase in headings |
+| /services/blockchain-reit-tokenization | 200 | "Blockchain for Real Estate Investment Trusts" | REITs | Child |
+| /services/blockchain-real-estate-crowdfunding | 200 | "Blockchain for Real Estate Crowdfunding" | Reg CF real estate | Child |
+| /services/employee-stock-option-tokenization-esop | 200 | "Smart Contract for Employee Stock Option Plans — ESOP Tokenization" | ESOP | Peripheral |
+| /services/blockchain-development-real-estate | 200 | "Blockchain for Real Estate — Tokenization, Escrow, and Title" | Real estate blockchain (broad) | Sibling |
 | /cost/asset-tokenization-cost | 200 | "Asset Tokenization Cost in 2025 — What US Businesses Pay…" | Cost intent | Owns all cost queries. The target page links to it rather than repeating the price table |
 | /howto/how-to-tokenize-real-estate | Timed out | — | Informational how-to | Owns "how to tokenize real estate" |
 | /process/asset-tokenization-legal-structure | Timed out | — | Legal structure process | Owns legal-structure depth |

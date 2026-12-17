@@ -1,6 +1,6 @@
 # 07 — On-Page SEO Specification
 
-> Recommendations only. The live URL `https://clickmastersblockchaintechnologies.com/service/crypto-wallet-development` stays unchanged. Nothing on the live site was modified.
+> Recommendations only. The live URL `https://clickmastersblockchaintechnologies.com/services/crypto-wallet-development` stays unchanged. Nothing on the live site was modified.
 
 ## 1. Core elements
 
@@ -10,9 +10,9 @@
 | Alternative title | — | `Crypto Wallet Development Company \| MPC, Multisig & Smart Accounts`. Test this if Search Console shows the "company" and "MPC" variants driving impressions. Note the brand is dropped |
 | Meta description | Not visible on the live page | `Crypto wallet development for non-custodial, custodial, MPC and smart account wallets, with secure key management, multi-chain support and clear UX.` (148 characters) |
 | H1 | `Crypto Wallet Development — Non-Custodial, Multi-Chain, and Smart Account Wallets` | `Crypto Wallet Development: Secure, Scalable and User-Friendly Digital Asset Wallets` |
-| URL | `/service/crypto-wallet-development` | **Unchanged** |
+| URL | `/services/crypto-wallet-development` | **Unchanged** |
 | Canonical | — | Self-referencing to the URL above |
-| Breadcrumb | Footer shows Services | Home › Services › Crypto Wallet Development (`/` › `/service` › current URL) |
+| Breadcrumb | Footer shows Services | Home › Services › Crypto Wallet Development (`/` › `/services` › current URL) |
 | Robots | — | index, follow |
 | Open Graph | — | og:title = SEO title; og:description = meta description; og:image = custody-model diagram (1200×630) **[CONFIRM asset]** |
 | Brand casing | Site mixes "ClickMasters" and "Clickmasters" | **[CONFIRM]** pick one sitewide |

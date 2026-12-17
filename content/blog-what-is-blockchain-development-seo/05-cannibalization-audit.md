@@ -7,16 +7,16 @@
 | Page | Primary keyword (owner) | Overlap | Handling in the post |
 |---|---|---|---|
 | /technologies/what-is-blockchain | what is blockchain / blockchain technology | **Medium** (definition) | Blockchain defined in two sentences plus a NIST quote; link "what blockchain is" in H2 1 and in Related. No mechanics (blocks, hashing, consensus types) |
-| /service/blockchain-development-services | blockchain development services / company | **Medium** (broad) | Never in title, H1, H2 or meta; exact-anchor link in hero, cost section and partner section. Post describes the field, not our offer |
-| /service/smart-contract-development | smart contract development services | Low | Exact anchor in H2 1 and types H3; "smart contract work" in how-it-works. One paragraph only |
-| /service/web3-mobile-app-development | web3 mobile app development; nav "Blockchain App Development" | Low | Exact anchor "blockchain application development" in H2 1; variants in types H3 and cost table |
-| /service/cosmos-sdk-appchain-development | cosmos sdk appchain development; nav "Custom Blockchain Development" | Low | Exact anchor in H2 1; variants in types H3 and network table |
+| /services/blockchain-development-services | blockchain development services / company | **Medium** (broad) | Never in title, H1, H2 or meta; exact-anchor link in hero, cost section and partner section. Post describes the field, not our offer |
+| /services/smart-contract-development | smart contract development services | Low | Exact anchor in H2 1 and types H3; "smart contract work" in how-it-works. One paragraph only |
+| /services/web3-mobile-app-development | web3 mobile app development; nav "Blockchain App Development" | Low | Exact anchor "blockchain application development" in H2 1; variants in types H3 and cost table |
+| /services/cosmos-sdk-appchain-development | cosmos sdk appchain development; nav "Custom Blockchain Development" | Low | Exact anchor in H2 1; variants in types H3 and network table |
 | /services/enterprise-blockchain-solutions | enterprise blockchain solutions | Low | Exact anchor in H2 1 and cost table; variant in types H3 |
 | /process/blockchain-oracle-integration | blockchain oracle integration; nav "Blockchain Integration" | Low | Exact anchor "blockchain integration services" in H2 1; variants in how-it-works and types H3 |
 | /process | blockchain development process | **Medium** | Post has a process H2 at overview level: phase table (question + length) and one line per phase. Phase outputs, exit gates and phase prices stay on /process; exact-anchor link "blockchain development process" |
 | /cost/blockchain-development-cost | blockchain development cost | **Medium** | Overview table of seven scoped ranges and five planning lengths; links "blockchain development cost guide" for budgets by project type. No cost drivers deep-dive, no build-vs-buy, no proposal checklist |
-| /service/blockchain-engineering (pillar) | blockchain engineering | Low–medium | Post links the pillar as "the whole system" overview (×3); does not use "engineering" as a target |
-| /process/blockchain-architecture-design, /service/blockchain-qa-testing-strategy, /process/smart-contract-audit-process | their own titles | Low | One sentence + link each in the process list |
+| /services/blockchain-engineering (pillar) | blockchain engineering | Low–medium | Post links the pillar as "the whole system" overview (×3); does not use "engineering" as a target |
+| /process/blockchain-architecture-design, /services/blockchain-qa-testing-strategy, /process/smart-contract-audit-process | their own titles | Low | One sentence + link each in the process list |
 | /resources/blockchain-developer-learning-path | blockchain developer learning path | Low | Post omits salary and "how to become"; links it for learners |
 | /news/blockchain-development-pricing-faq | blockchain development pricing FAQ | Low | Not linked (pricing FAQ overlaps the cost guide; the guide is the better target) |
 | /hire | hire blockchain developers | Low | Linked once from roles |
@@ -40,13 +40,13 @@ Phases, order and lengths in the post's table are copied from the /process "Six 
 
 | Figure in the post | Source page (live, 5 Dec 2026) | Status |
 |---|---|---|
-| Architecture and scoping sprint $8,000–$20,000, 2–3 weeks | /process "What Each Phase Costs" (price); /service/blockchain-development-startups cost table (price and 2–3 weeks); /process/blockchain-architecture-design (per engineering pillar file 05) | Identical |
-| Single smart contract incl. review $10,000–$40,000, 3–8 weeks | /service/blockchain-development-startups cost table (from smart contract cost guide rows) | Identical |
-| Wallet connection for an existing mobile app $17,000–$40,000, 3–6 weeks | /service/web3-mobile-app-development cost table ("WalletConnect integration into an existing app") | Identical |
-| Testnet MVP $40,000–$90,000, 8–14 weeks | /service/blockchain-development-startups | Identical |
-| iOS + Android app for an existing Web3 product $60,000–$140,000, 10–16 weeks | /service/web3-mobile-app-development | Identical |
+| Architecture and scoping sprint $8,000–$20,000, 2–3 weeks | /process "What Each Phase Costs" (price); /services/blockchain-development-startups cost table (price and 2–3 weeks); /process/blockchain-architecture-design (per engineering pillar file 05) | Identical |
+| Single smart contract incl. review $10,000–$40,000, 3–8 weeks | /services/blockchain-development-startups cost table (from smart contract cost guide rows) | Identical |
+| Wallet connection for an existing mobile app $17,000–$40,000, 3–6 weeks | /services/web3-mobile-app-development cost table ("WalletConnect integration into an existing app") | Identical |
+| Testnet MVP $40,000–$90,000, 8–14 weeks | /services/blockchain-development-startups | Identical |
+| iOS + Android app for an existing Web3 product $60,000–$140,000, 10–16 weeks | /services/web3-mobile-app-development | Identical |
 | Enterprise focused pilot $100,000–$200,000, 12–18 weeks | /cost/enterprise-blockchain-cost "Cost by Scope" table (total range and timeline) | Identical |
-| Mainnet launch $120,000–$220,000, 5–7 months from start | /service/blockchain-development-startups | Identical |
+| Mainnet launch $120,000–$220,000, 5–7 months from start | /services/blockchain-development-startups | Identical |
 | Most DeFi audits $25,000–$100,000; re-audit $5,000–$20,000; Rust/Solana +25–40% | /process cost table and startups page, both citing Sherlock 2026 | Identical (third-party figure, cited to Sherlock) |
 | Planning lengths: feasibility + architecture 2–8 wk; PoC 4–10 wk; MVP 2–4 mo; production 4–9 mo; enterprise 6–12+ mo | /process "How Long Blockchain Development Takes" | Identical |
 | Single contract 3–8 weeks (FAQ 4) | as above | Identical |
@@ -55,7 +55,7 @@ Phases, order and lengths in the post's table are copied from the /process "Six 
 
 ## 5. Inconsistencies found on the live site (not actioned; shared files)
 
-1. **Stage lengths differ:** /service/blockchain-development-services lists "Feasibility and architecture 1–3 weeks" and "Proof of concept 3–6 weeks", while /process's "How Long" table lists 2–8 weeks and 4–10 weeks and says they "match" the services page. The post uses /process.
+1. **Stage lengths differ:** /services/blockchain-development-services lists "Feasibility and architecture 1–3 weeks" and "Proof of concept 3–6 weeks", while /process's "How Long" table lists 2–8 weeks and 4–10 weeks and says they "match" the services page. The post uses /process.
 2. **Single smart contract:** /cost/blockchain-development-cost entry level $8,000 (audited) vs $10,000–$40,000 including review on the startups page.
-3. **Rejected claims still live:** "Mutual NDA before the first call" appears in the /process and /service/blockchain-qa-testing-strategy hero lists; "NDA available" appears on the mobile, smart contract and oracle pages; "Post-launch support from $5,000 a month" appears on /process and the startups page. None is repeated in the post.
+3. **Rejected claims still live:** "Mutual NDA before the first call" appears in the /process and /services/blockchain-qa-testing-strategy hero lists; "NDA available" appears on the mobile, smart contract and oracle pages; "Post-launch support from $5,000 a month" appears on /process and the startups page. None is repeated in the post.
 4. **Cost guide claims:** /cost/blockchain-development-cost includes a "34% saving" case study and a "minimum 95% code coverage" rule with no source; not used.

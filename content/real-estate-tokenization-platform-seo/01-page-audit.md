@@ -15,7 +15,7 @@
 | Dated | "2025-06-23", byline "ClickMasters Team", "8 min read" |
 | Images | One generic `/assets/real-estate-tokenization.webp` |
 | Sources | None linked |
-| Inbound links | `/service/asset-tokenization-platform` (pillar, "real estate tokenization platform"), `/industries/blockchain-development-real-estate` ("real estate tokenization platform service", "Real estate tokenization platform"), `/listicles/best-blockchain-use-cases-real-estate`, `/solution`, `/service/web3-digital-assets` ("real estate tokenization"), `/service` listing card, related cards on REIT, cost and case study pages |
+| Inbound links | `/services/asset-tokenization-platform` (pillar, "real estate tokenization platform"), `/industries/blockchain-development-real-estate` ("real estate tokenization platform service", "Real estate tokenization platform"), `/listicles/best-blockchain-use-cases-real-estate`, `/solution`, `/services/web3-digital-assets` ("real estate tokenization"), `/services` listing card, related cards on REIT, cost and case study pages |
 
 ## Errors in the legacy copy
 
@@ -29,7 +29,7 @@
 | FAQ: "most platforms set $10,000–$25,000"; "Our recommended minimum for initial deployments: $5,000" | Unsourced statistic; a recommended investment minimum is close to investment advice | Removed. March 2025 506(c) minimum-investment letter ($200k/$1M) described as a verification route |
 | "ERC-1400 tokens" as the standard | ERC-1400 was never finalized; the proposal (issue #1411) was closed in June 2022. ERC-3643 is Final | Standards table: ERC-3643 default, ERC-7943 interface, ERC-1400 as a pattern |
 | Solidity: `contract RealEstateToken is ERC1400, Ownable` with `invest()` | (1) No standard `ERC1400` base exists in audited libraries, so the transfer rules are undefined; (2) `tokenAmount * tokenPrice / 100` ignores USDC's 6 decimals; (3) payment is held in the token contract with no withdrawal, refund or minimum-raise logic; (4) tokens mint on payment, before any closing; (5) accreditation and KYC are permanent booleans with no expiry, evidence or claim issuer; (6) a single `Ownable` owner holds all admin power; (7) appraisal and rent figures stored on-chain with no source | Code removed. Architecture section: factory per property, ERC-3643 identity/compliance, subscriptions with minimum raise and closing, multisig/MPC admin with timelock, document hashes |
-| Title "Fractional Ownership and REIT Structure" | No REIT content on the page | REIT linked to `/service/blockchain-reit-tokenization`; structure table covers REIT/fund in one row |
+| Title "Fractional Ownership and REIT Structure" | No REIT content on the page | REIT linked to `/services/blockchain-reit-tokenization`; structure table covers REIT/fund in one row |
 | "secondary market liquidity" | Tokenization does not create buyers; Reg D interests are restricted (Rule 144: one year for non-reporting issuers); organized trading needs a broker-dealer-operated ATS | "Secondary Transfers and Liquidity" section and FAQ |
 | No mention of the register, transfer agents, distributions net of reserves, exit, tax data, 2025–2026 SEC actions, RealT/Detroit | Missing the issues that decide whether a platform works | Dedicated sections |
 | Template "Build 3–8 weeks", "Quick estimate" | Generic, not about this service, conflicts with the no-unpublished-timeline approach | Removed |

@@ -9,7 +9,7 @@
 | SEO title | Smart Contract Design Patterns for Solidity \| Clickmasters (58 chars, passes the 561px check) |
 | Meta description | Smart contract design patterns for Solidity: access control, checks-effects-interactions, pull payments, proxies, clones, oracle guards and anti-patterns. (154 chars) |
 | H1 | Smart Contract Design Patterns: Access Control, Reentrancy, Upgrades and Oracles (80 chars) |
-| URL | /service/smart-contract-design-patterns (unchanged) |
+| URL | /services/smart-contract-design-patterns (unchanged) |
 | Breadcrumb | Home › Services › Smart Contract Design Patterns |
 | Kicker | Smart Contract Development |
 | OG image | /images/smart-contract-design-patterns/og-smart-contract-design-patterns.webp |
@@ -35,7 +35,7 @@
 
 > - **Who this is for:** protocol engineers, technical founders, CTOs and reviewers designing or checking EVM contracts before an audit.
 > - **The short version:** restrict every privileged function and put a delay on the most powerful ones; update state before any external call; let people pull payments; decide on upgradeability deliberately and store state where upgrades cannot overwrite it; never price anything from a pool balance someone can move in one transaction.
-> - **What this page is not:** a full vulnerability list or audit checklist. For that, use our [smart contract security checklist](/tools/smart-contract-security-checklist); for choosing between upgrade mechanisms in depth, see the [smart contract upgrade patterns guide](/service/smart-contract-upgrade-patterns).
+> - **What this page is not:** a full vulnerability list or audit checklist. For that, use our [smart contract security checklist](/tools/smart-contract-security-checklist); for choosing between upgrade mechanisms in depth, see the [smart contract upgrade patterns guide](/services/smart-contract-upgrade-patterns).
 
 ---
 
@@ -181,7 +181,7 @@ Three rules hold for every proxy:
 - **Namespace the storage.** ERC-7201 (Final) puts each module's state in a struct at a slot derived from a name, so new versions and new parent contracts cannot overwrite each other's variables. OpenZeppelin 5.x uses it for its own upgradeable modules.
 - **Put upgrades behind a timelock and a multisig.** Users then see an upgrade before it runs. On Ethereum, `SELFDESTRUCT` no longer deletes code except in the transaction that created the contract (EIP-6780, Dencun, March 2024), but logic that can be swapped can still be swapped for something harmful.
 
-For the full decision between these options, including gas and governance trade-offs, use our [smart contract upgrade patterns guide](/service/smart-contract-upgrade-patterns) and the [upgradeable vs immutable comparison](/comparison/upgradeable-vs-immutable-smart-contracts).
+For the full decision between these options, including gas and governance trade-offs, use our [smart contract upgrade patterns guide](/services/smart-contract-upgrade-patterns) and the [upgradeable vs immutable comparison](/comparison/upgradeable-vs-immutable-smart-contracts).
 
 ### A UUPS implementation with namespaced storage
 
@@ -436,9 +436,9 @@ How an engagement runs:
 1. **Discovery:** what the contracts hold, who controls what, which chains, which outside contracts and price sources they depend on.
 2. **Design:** each privileged function, its role and delay; upgradeable or not; payment flows; oracle sources and safe modes; written down before code.
 3. **Build:** contracts on current OpenZeppelin Contracts, with every pattern traceable to the design.
-4. **Testing:** unit, fuzz and invariant tests, attack tests for reentrancy and price manipulation, and our [security checklist](/tools/smart-contract-security-checklist) before the audit; see [blockchain QA and testing](/service/blockchain-qa-testing-strategy).
+4. **Testing:** unit, fuzz and invariant tests, attack tests for reentrancy and price manipulation, and our [security checklist](/tools/smart-contract-security-checklist) before the audit; see [blockchain QA and testing](/services/blockchain-qa-testing-strategy).
 5. **Audit and launch:** contracts are independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process). Roles are handed to your multisig and timelock at deployment.
-6. **After launch:** monitoring, upgrades through the timelock and incident runbooks; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** monitoring, upgrades through the timelock and incident runbooks; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the contracts and admin keys, and the data throughout.
 
@@ -448,13 +448,13 @@ Our [smart contract development cost guide](/cost/smart-contract-development-cos
 
 ## Related
 
-- [Smart contract development](/service/smart-contract-development) for the full build service.
-- [Smart contract upgrade patterns guide](/service/smart-contract-upgrade-patterns) for choosing an upgrade mechanism.
+- [Smart contract development](/services/smart-contract-development) for the full build service.
+- [Smart contract upgrade patterns guide](/services/smart-contract-upgrade-patterns) for choosing an upgrade mechanism.
 - [Upgradeable vs immutable smart contracts](/comparison/upgradeable-vs-immutable-smart-contracts) for the trust trade-off.
 - [Smart contract security checklist](/tools/smart-contract-security-checklist) for 60 checks mapped to the OWASP Smart Contract Top 10.
 - [Smart contract audit process](/process/smart-contract-audit-process) for what happens in an audit.
 - [DeFi protocol security](/process/defi-protocol-security) for protocol-level risks such as liquidations and flash loans.
-- [DeFi development company](/service/defi-development-company) for lending, AMM and vault products.
+- [DeFi development company](/services/defi-development-company) for lending, AMM and vault products.
 
 ## FAQ
 

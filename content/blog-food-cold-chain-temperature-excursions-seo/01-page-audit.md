@@ -1,6 +1,6 @@
 # 01 — Service Page and Site Audit
 
-**Target service page:** /service/blockchain-development-food-safety. Source: `content/blockchain-development-food-safety-seo/11-page-content.md`; pages.mjs key `blockchain-development-food-safety`. Not modified (per brief).
+**Target service page:** /services/blockchain-development-food-safety. Source: `content/blockchain-development-food-safety-seo/11-page-content.md`; pages.mjs key `blockchain-development-food-safety`. Not modified (per brief).
 
 ## Service page record
 | Item | Value |
@@ -25,7 +25,7 @@
 | **Sensor / IoT data** | **No** |
 
 ## Internal links on the service page (exact URLs)
-/industries/blockchain-development-agriculture, /industries/blockchain-development-supply-chain, /industries/blockchain-development-retail, /industries/blockchain-development-logistics, /service/blockchain-development-pharmaceutical, /services/enterprise-blockchain-solutions, /process/smart-contract-audit-process, /technologies/hyperledger-development, /comparison/hyperledger-fabric-vs-ethereum, /process/enterprise-blockchain-governance, /comparison/blockchain-vs-traditional-database, /cost/enterprise-blockchain-cost (in metadata), /contact.
+/industries/blockchain-development-agriculture, /industries/blockchain-development-supply-chain, /industries/blockchain-development-retail, /industries/blockchain-development-logistics, /services/blockchain-development-pharmaceutical, /services/enterprise-blockchain-solutions, /process/smart-contract-audit-process, /technologies/hyperledger-development, /comparison/hyperledger-fabric-vs-ethereum, /process/enterprise-blockchain-governance, /comparison/blockchain-vs-traditional-database, /cost/enterprise-blockchain-cost (in metadata), /contact.
 
 ## Claims the article must not contradict
 - A blockchain is not required by FSMA 204; the rule requires records.
@@ -42,7 +42,7 @@ Searched content/, data/ and app/ for: cold chain, cold-chain, temperature excur
 |---|---|---|
 | /industries/blockchain-development-logistics | Logistics blockchain (commercial) | H3 "Shipment condition and cold chain" (one paragraph), H3 "Food transport" (one paragraph on the Sanitary Transportation rule), one FAQ, one row in the architecture table. Covers what a ledger can hold, not how to handle an excursion |
 | /industries/blockchain-development-supply-chain | Cross-industry traceability hub (commercial) | H3 "Cold chain condition records" (mechanism and outcome), one architecture-table row on sensor data |
-| /service/blockchain-development-food-safety | Food safety blockchain (commercial) | None beyond the link to logistics |
+| /services/blockchain-development-food-safety | Food safety blockchain (commercial) | None beyond the link to logistics |
 | /industries/blockchain-development-agriculture, /industries/blockchain-development-retail | Commercial | No excursion content |
 | /blogs/pharmaceutical-traceability-drill | Pharma mock recall (informational) | Not temperature-related; useful as a related lot-tracing guide |
 | /howto/*, /resources/*, glossary | — | Matches for "cold" are crypto cold wallets only |

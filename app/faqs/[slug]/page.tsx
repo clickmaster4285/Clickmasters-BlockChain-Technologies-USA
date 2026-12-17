@@ -432,7 +432,7 @@ function FAQDetailCTA({ faq }: { faq: FAQItem }) {
               </Link>
 
               <Link
-                href="/service"
+                href="/services"
                 className="inline-flex h-12 items-center justify-center rounded-full border border-white/15 bg-white/5 px-6 text-sm font-bold text-white transition hover:border-amber-base/40 hover:text-amber-base"
               >
                 {faq.cta?.secondaryText || "Explore Our Services"}

@@ -18,14 +18,14 @@
 
 | Target | Anchor | Section |
 |---|---|---|
-| /service/asset-tokenization-multi-tranche-architecture | "multi-tranche tokenization architecture" | Connecting Validated Data to On-Chain Waterfall Execution |
-| /service/asset-tokenization-multi-tranche-architecture | "tokenized private-credit waterfall architecture" | CTA |
+| /services/asset-tokenization-multi-tranche-architecture | "multi-tranche tokenization architecture" | Connecting Validated Data to On-Chain Waterfall Execution |
+| /services/asset-tokenization-multi-tranche-architecture | "tokenized private-credit waterfall architecture" | CTA |
 | /process/blockchain-oracle-integration | "oracle integration" | Connecting Validated Data… |
-| /service/asset-tokenization-platform | "asset tokenization platform" | CTA |
+| /services/asset-tokenization-platform | "asset tokenization platform" | CTA |
 | /tools/blockchain-technical-due-diligence | "blockchain technical due diligence checklist" | CTA |
 | /tools/smart-contract-security-checklist | "smart contract security checklist" | CTA |
 
-**Not linked:** /service/private-credit-tokenization. It is a legacy page with unverified statistics, and the multi-tranche page also avoids linking it.
+**Not linked:** /services/private-credit-tokenization. It is a legacy page with unverified statistics, and the multi-tranche page also avoids linking it.
 
 **Inbound links:** none added. Service page edits were out of scope. Recommended placement is in 05.
 

@@ -7,7 +7,7 @@ Meta description: Crypto payment reconciliation explained: match on-chain paymen
 URL: /blogs/crypto-payment-reconciliation
 Breadcrumb: Home › Blog › Crypto Payment Reconciliation
 Primary keyword: crypto payment reconciliation; secondary: cryptocurrency payment reconciliation, automated crypto payment reconciliation, stablecoin payment reconciliation, crypto invoice reconciliation, crypto payment tracking, crypto payment accounting integration
-Supports: /service/crypto-payment-gateway-development (keeps "crypto payment gateway development"). Not targeted: accept crypto payments (howto), best gateways (listicle), cost, per-chain confirmation rules and refund policy (service page)
+Supports: /services/crypto-payment-gateway-development (keeps "crypto payment gateway development"). Not targeted: accept crypto payments (howto), best gateways (listicle), cost, per-chain confirmation rules and refund policy (service page)
 Example: illustrative only, not a client project. No accounting or tax conclusions; treatment depends on jurisdiction and policy.
 Author: Clickmasters Blockchain Team · Published 15 December 2026
 -->
@@ -91,7 +91,7 @@ Webhooks connect the gateway to your order system and ledger. They are also wher
 
 ## Handling Payment Exceptions
 
-Exceptions need a status, an owner and a record, not just a business rule. Business rules for tolerances, refunds and fulfilment belong in your payment policy; our [crypto payment gateway development](/service/crypto-payment-gateway-development) page sets out the rules we usually recommend. For reconciliation, track them like this:
+Exceptions need a status, an owner and a record, not just a business rule. Business rules for tolerances, refunds and fulfilment belong in your payment policy; our [crypto payment gateway development](/services/crypto-payment-gateway-development) page sets out the rules we usually recommend. For reconciliation, track them like this:
 
 | Exception | Reconciliation status | What to record | Next step |
 |---|---|---|---|
@@ -125,7 +125,7 @@ Crypto payment accounting integration works when every receipt reaches the ledge
 
 The US IRS says businesses must record the fair market value in US dollars of digital assets received as payment, [at the time of receipt](https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-on-virtual-currency-transactions). How a stablecoin or other crypto asset is classified and measured in your financial statements depends on the asset and your accounting framework: FASB's ASU 2023-08 covers certain crypto assets at fair value, and many fiat-backed stablecoins may fall outside it. The [AICPA & CIMA practice aid](https://www.aicpa-cima.com/digitalassets) on digital assets is a useful nonauthoritative reference. Agree treatment with your accountant before you automate it.
 
-If you use a processor that settles in fiat, much of this happens on its side: [Stripe](https://docs.stripe.com/payments/stablecoin-payments), for example, settles stablecoin payments to your balance in local currency. You then reconcile processor reports with orders and payouts. If you run your own gateway, you own the full chain of records. Exports for Form 1099-DA and tax tools are covered on our [crypto tax reporting integration](/service/crypto-tax-reporting-integration) page.
+If you use a processor that settles in fiat, much of this happens on its side: [Stripe](https://docs.stripe.com/payments/stablecoin-payments), for example, settles stablecoin payments to your balance in local currency. You then reconcile processor reports with orders and payouts. If you run your own gateway, you own the full chain of records. Exports for Form 1099-DA and tax tools are covered on our [crypto tax reporting integration](/services/crypto-tax-reporting-integration) page.
 
 ## Crypto Payment Reconciliation: An Illustrative Example
 
@@ -168,11 +168,11 @@ Automated crypto payment reconciliation is a pipeline of six parts:
 - **Merchant backend:** order status, fulfilment and customer messages.
 - **Accounting or ERP connector:** posts receipts, fees, conversions and payouts, and flags anything it cannot post.
 
-A reconciliation job sits across all six. It compares records on a schedule, assigns exceptions to people and produces the evidence an auditor will ask for. Designing this into the [blockchain payment infrastructure](/service/crypto-payment-gateway-development) from the start is cheaper than reconstructing a year of payments later. For the wallet side, see our [crypto wallet development](/service/crypto-wallet-development) service.
+A reconciliation job sits across all six. It compares records on a schedule, assigns exceptions to people and produces the evidence an auditor will ask for. Designing this into the [blockchain payment infrastructure](/services/crypto-payment-gateway-development) from the start is cheaper than reconstructing a year of payments later. For the wallet side, see our [crypto wallet development](/services/crypto-wallet-development) service.
 
 ## What to Look for in a Crypto Payment Gateway
 
-When you compare processors or plan a [custom crypto payment gateway](/service/crypto-payment-gateway-development), check reconciliation features specifically:
+When you compare processors or plan a [custom crypto payment gateway](/services/crypto-payment-gateway-development), check reconciliation features specifically:
 
 - Assets and networks supported, with token contracts listed.
 - Unique address or reference per invoice.
@@ -224,15 +224,15 @@ Automatically as each payment is processed, with a scheduled comparison of order
 
 ## Related Guides and Services
 
-- [Crypto payment gateway development](/service/crypto-payment-gateway-development): stablecoin checkout, confirmation rules, settlement and reconciliation
+- [Crypto payment gateway development](/services/crypto-payment-gateway-development): stablecoin checkout, confirmation rules, settlement and reconciliation
 - [How to accept crypto payments](/howto/how-to-accept-crypto-payments): options for getting started
 - [Best crypto payment gateways](/listicles/best-crypto-payment-gateways): hosted processors compared
-- [Crypto tax reporting integration](/service/crypto-tax-reporting-integration): tax data pipelines and Form 1099-DA
-- [Crypto wallet development](/service/crypto-wallet-development): custody, addresses and refunds
+- [Crypto tax reporting integration](/services/crypto-tax-reporting-integration): tax data pipelines and Form 1099-DA
+- [Crypto wallet development](/services/crypto-wallet-development): custody, addresses and refunds
 - [Blockchain development cost](/cost/blockchain-development-cost): budgeting a build
 
 ## Automate Your Crypto Payment Records
 
-If your team is matching crypto payments by hand, or you are planning a gateway and want reconciliation designed in from the start, we can review your payment flow, records and accounting integration with you as part of our [cryptocurrency payment processing](/service/crypto-payment-gateway-development) work.
+If your team is matching crypto payments by hand, or you are planning a gateway and want reconciliation designed in from the start, we can review your payment flow, records and accounting integration with you as part of our [cryptocurrency payment processing](/services/crypto-payment-gateway-development) work.
 
 **[Discuss Your Payment Flow](/contact)**

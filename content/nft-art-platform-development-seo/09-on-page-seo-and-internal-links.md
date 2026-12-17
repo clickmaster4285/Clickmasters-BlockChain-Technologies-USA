@@ -7,7 +7,7 @@
 | Title | NFT Art Platform Development for Galleries \| Clickmasters (57 chars, 518px) | `config/title-overrides-2026.ts`, `pages.mjs` meta.title |
 | Description | NFT art platform development for artists, galleries and museums: curated drops, generative art, certificates for physical works and artist royalties. (149 chars) | `config/description-overrides.ts`, `pages.mjs` |
 | H1 | NFT Art Platform Development for Artists, Galleries and Museums | `pages.mjs` h1 and file 11 |
-| Canonical | /service/nft-art-platform-development | Route default |
+| Canonical | /services/nft-art-platform-development | Route default |
 | OG image | og-nft-art-platform-development.webp (1200×630) | `pages.mjs` og |
 
 ## Heading tree (rendered, checked on a local dev server, 9 Dec 2026)
@@ -33,14 +33,14 @@
 
 | Anchor | Destination | Section |
 |---|---|---|
-| NFT development company | /service/nft-development-company | Key points, Related |
+| NFT development company | /services/nft-development-company | Key points, Related |
 | media and entertainment | /industries/blockchain-development-media | Key points, Related |
 | NFT royalty mechanics | /process/nft-royalty-mechanics | Royalties, Related |
-| NFT marketplace smart contract | /service/nft-marketplace-smart-contract | Record sketch, Related |
+| NFT marketplace smart contract | /services/nft-marketplace-smart-contract | Record sketch, Related |
 | IPFS vs Arweave vs on-chain storage | /comparison/ipfs-vs-arweave-vs-on-chain-nft | Storage, Related |
 | blockchain technical due diligence | /tools/blockchain-technical-due-diligence | How We Build It |
 | smart contract audit process | /process/smart-contract-audit-process | How We Build It |
-| blockchain maintenance and support | /service/blockchain-post-launch-support | How We Build It |
+| blockchain maintenance and support | /services/blockchain-post-launch-support | How We Build It |
 | NFT development cost guide | /cost/nft-development-cost | Cost |
 | How to launch an NFT collection | /howto/how-to-launch-nft-collection | Related |
 | Best blockchains for NFTs | /listicles/best-blockchain-for-nfts | Related |
@@ -53,7 +53,7 @@ All destinations exist (seo-validate static link check: 775 passed, 0 failed). T
 
 | From | Anchor | Status |
 |---|---|---|
-| `/service/nft-development-company` (minting / generative section) | NFT art platform development | Already live |
+| `/services/nft-development-company` (minting / generative section) | NFT art platform development | Already live |
 | `/process/nft-royalty-mechanics` | NFT art platform | Recommended, owner approval |
 | `/comparison/ipfs-vs-arweave-vs-on-chain-nft` | NFT art platform | Recommended, owner approval |
 | `/industries/blockchain-development-media` ("Artists … issue passes") | NFT art platforms | Optional |

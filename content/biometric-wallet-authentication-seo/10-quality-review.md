@@ -32,7 +32,7 @@
 | Forbidden claims and words | 0 in the generated JSON: NDA, fixed price/quote/scope, "fixed", awards, ratings, client names, team size, address, 24/7, uptime, STRATA, "compliant", Gnosis, Defender |
 | **Render check** | **Not run.** No dev server was running and, per instructions, none was started |
 
-To finish the render check: request `/service/biometric-wallet-authentication` and confirm 200, the H1, the TOC (17 H2 anchors plus template sections), FAQPage with 10 questions, a single BreadcrumbList, the new OG image and the absence of legacy blocks ("On-Chain P256 Signature Verification (ERC-7212/RIP-7212)", "Multi-Device Passkey Sync").
+To finish the render check: request `/services/biometric-wallet-authentication` and confirm 200, the H1, the TOC (17 H2 anchors plus template sections), FAQPage with 10 questions, a single BreadcrumbList, the new OG image and the absence of legacy blocks ("On-Chain P256 Signature Verification (ERC-7212/RIP-7212)", "Multi-Device Passkey Sync").
 
 ## 3. SEO SCORE (editorial rubric, not a tool score)
 

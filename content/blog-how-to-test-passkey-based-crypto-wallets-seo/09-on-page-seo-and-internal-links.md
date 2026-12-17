@@ -19,14 +19,14 @@ Note for the owner: Google stopped showing FAQ rich results on 7 May 2026. The s
 
 | Target | Anchor text | Section |
 |---|---|---|
-| /service/biometric-wallet-authentication | biometric wallet authentication | CTA |
-| /service/biometric-wallet-authentication | passkey-based crypto wallet integration | CTA |
+| /services/biometric-wallet-authentication | biometric wallet authentication | CTA |
+| /services/biometric-wallet-authentication | passkey-based crypto wallet integration | CTA |
 | /blogs/crypto-wallet-security-testing-checklist | crypto wallet security testing checklist | §4 |
 | /process/smart-contract-audit-process | smart contract audit process | §6 |
-| /service/social-recovery-wallet | social recovery wallet | §7 |
-| /service/hardware-wallet-integration | hardware wallet integration | §7 |
-| /service/blockchain-qa-testing-strategy | blockchain QA and testing strategy | Checklist |
-| /service/crypto-wallet-development | crypto wallet development | CTA |
+| /services/social-recovery-wallet | social recovery wallet | §7 |
+| /services/hardware-wallet-integration | hardware wallet integration | §7 |
+| /services/blockchain-qa-testing-strategy | blockchain QA and testing strategy | Checklist |
+| /services/crypto-wallet-development | crypto wallet development | CTA |
 | /process/crypto-wallet-key-management | crypto wallet key management | CTA |
 
 Listing sidebar ("Services in this guide", from data/blogs.ts): Biometric Wallet Authentication; Blockchain QA & Testing Strategy.
@@ -35,7 +35,7 @@ No internal URL was invented; every target was confirmed in `paths.json` / `data
 
 ## Inbound links (not added)
 
-The brief forbids changing the service page. Recommended owner follow-up: one contextual link from /service/biometric-wallet-authentication (e.g. near "Phishing Resistance and What the User Approves") and one from /blogs/crypto-wallet-security-testing-checklist (smart account section), anchor "how to test passkey-based crypto wallets".
+The brief forbids changing the service page. Recommended owner follow-up: one contextual link from /services/biometric-wallet-authentication (e.g. near "Phishing Resistance and What the User Approves") and one from /blogs/crypto-wallet-security-testing-checklist (smart account section), anchor "how to test passkey-based crypto wallets".
 
 ## Sitemap
 

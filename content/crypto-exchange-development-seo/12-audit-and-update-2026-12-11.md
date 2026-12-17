@@ -1,6 +1,6 @@
 # Audit and Update: 11 December 2026
 
-This builds on the 30 Nov 2026 package (files 01–11). Page source: `07-new-crypto-exchange-development-content.md`, registered in `scripts/content-pages/pages.mjs` and rendered by ContentPage at `/service/crypto-exchange-development`.
+This builds on the 30 Nov 2026 package (files 01–11). Page source: `07-new-crypto-exchange-development-content.md`, registered in `scripts/content-pages/pages.mjs` and rendered by ContentPage at `/services/crypto-exchange-development`.
 
 **SEO score: 83 → 91.** The page was already technically strong. The remaining issues were rendering leftovers, deliverable promises that had never been confirmed, a statement contradicting the partner list, and regulatory wording that needed current sources.
 
@@ -26,7 +26,7 @@ The live page and the local production build rendered identically before the cha
 | 9 | Process and deliverables buried after infrastructure and stack | Reordered (below) |
 | 10 | Matching-engine and wallet FAQs repeated their sections word for word; the matching-engine FAQ also competes with /process/crypto-exchange-matching-engine | Both removed: 14 → 12 FAQs |
 | 11 | No CTA between the compliance section and the end of the page | Mid-page CTA after compliance |
-| 12 | /service listing card excerpt said "designed to support FinCEN requirements" | Card title and excerpt updated in data/services.ts |
+| 12 | /services listing card excerpt said "designed to support FinCEN requirements" | Card title and excerpt updated in data/services.ts |
 | 13 | "Kubernetes/Kafka/Go" could read as mandatory | Infrastructure section now says no named technology is required for every exchange |
 
 Not a problem: the two "On this page" blocks are responsive variants. One is a `lg:hidden` `<details>` for mobile and the other is the desktop sidebar TableOfContents. Both anchor correctly (tested).

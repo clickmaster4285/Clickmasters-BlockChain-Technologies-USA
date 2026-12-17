@@ -53,7 +53,7 @@ export default function Hero({ service }: { service: Service }) {
               </a>
             ) : (
               <Link
-                href="/service"
+                href="/services"
                 className="inline-flex items-center gap-2 rounded-full border border-border px-5 py-2 text-sm"
               >
                 Browse services

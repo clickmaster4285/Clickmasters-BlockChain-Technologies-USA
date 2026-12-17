@@ -9,10 +9,10 @@ The bank adviser that separates permission from readiness: maps what each charte
 | Neighbour | It owns | This page |
 |---|---|---|
 | `/industries/blockchain-development-finance` (hub) | Building tokenization, settlement, repo and shared-ledger systems; platform trade-offs; production examples | Decisions before a build: permissions by charter, instrument, custody model, vendors, controls; links to the hub for builds and platform depth |
-| `/service/blockchain-consulting` | Feasibility, platform and vendor decisions for any sector | Bank- and credit-union-specific consulting; links back for non-bank questions |
-| `/service/enterprise-blockchain-banking` | Interbank use-case explainer | Linked in Related for use-case depth |
+| `/services/blockchain-consulting` | Feasibility, platform and vendor decisions for any sector | Bank- and credit-union-specific consulting; links back for non-bank questions |
+| `/services/enterprise-blockchain-banking` | Interbank use-case explainer | Linked in Related for use-case depth |
 | `/industries/blockchain-development-fintech` | Fintech payments and licensing | Linked for banks partnering with fintechs |
-| `/service/crypto-exchange-aml-compliance` | AML system builds | Mentioned as a workstream; linked |
+| `/services/crypto-exchange-aml-compliance` | AML system builds | Mentioned as a workstream; linked |
 
 ## Outline
 

@@ -31,25 +31,25 @@ const partnersData = [
     services: [
       {
         label: "Smart contract development",
-        href: "/service/smart-contract-development",
+        href: "/services/smart-contract-development",
         reason:
           "Code written with tests, invariants and documentation that an outside auditor can review quickly.",
       },
       {
         label: "Blockchain QA and testing strategy",
-        href: "/service/blockchain-qa-testing-strategy",
+        href: "/services/blockchain-qa-testing-strategy",
         reason:
           "Coverage, fuzzing and Slither triage before the audit window opens, so auditor time goes to logic rather than basics.",
       },
       {
         label: "Flash loan attack simulation",
-        href: "/service/flash-loan-attack-simulation",
+        href: "/services/flash-loan-attack-simulation",
         reason:
           "Forked-mainnet attack scenarios for DeFi code, run before the external review.",
       },
       {
         label: "Blockchain security advisory",
-        href: "/service/blockchain-advisory-security",
+        href: "/services/blockchain-advisory-security",
         reason:
           "Threat modelling and audit scoping when you are unsure what the review should cover.",
       },
@@ -205,25 +205,25 @@ const partnersData = [
     services: [
       {
         label: "DeFi development",
-        href: "/service/defi-development-company",
+        href: "/services/defi-development-company",
         reason:
           "Lending, vault and AMM logic where solvency properties are worth proving.",
       },
       {
         label: "Stablecoin mechanisms",
-        href: "/service/defi-stablecoin-mechanisms",
+        href: "/services/defi-stablecoin-mechanisms",
         reason:
           "Collateral, mint and redemption rules that can be stated as invariants.",
       },
       {
         label: "Smart contract development",
-        href: "/service/smart-contract-development",
+        href: "/services/smart-contract-development",
         reason:
           "Contracts designed with the invariants written down, which makes specs cheaper to write.",
       },
       {
         label: "Blockchain QA and testing strategy",
-        href: "/service/blockchain-qa-testing-strategy",
+        href: "/services/blockchain-qa-testing-strategy",
         reason:
           "Fuzzing and invariant tests that find the properties worth proving formally.",
       },
@@ -404,25 +404,25 @@ const partnersData = [
     services: [
       {
         label: "Crypto exchange regulatory strategy",
-        href: "/service/crypto-exchange-regulatory-strategy",
+        href: "/services/crypto-exchange-regulatory-strategy",
         reason:
           "Technical planning for licensing, reporting and controls once counsel sets the path.",
       },
       {
         label: "Asset tokenization platforms",
-        href: "/service/asset-tokenization-platform",
+        href: "/services/asset-tokenization-platform",
         reason:
           "Security-token contracts with transfer restrictions that follow the offering structure.",
       },
       {
         label: "Exchange KYC and AML",
-        href: "/service/crypto-exchange-kyc-aml",
+        href: "/services/crypto-exchange-kyc-aml",
         reason:
           "Identity checks and monitoring wired into onboarding and withdrawals.",
       },
       {
         label: "Smart contract development",
-        href: "/service/smart-contract-development",
+        href: "/services/smart-contract-development",
         reason:
           "Contracts whose admin roles and pause controls match what counsel requires.",
       },
@@ -609,7 +609,7 @@ const partnersData = [
     services: [
       {
         label: "Hyperledger Fabric network setup",
-        href: "/service/hyperledger-fabric-network-setup",
+        href: "/services/hyperledger-fabric-network-setup",
         reason: "Self-managed Fabric on EC2 or EKS, including AMB migrations.",
       },
       {
@@ -620,13 +620,13 @@ const partnersData = [
       },
       {
         label: "Blockchain disaster recovery planning",
-        href: "/service/blockchain-disaster-recovery-planning",
+        href: "/services/blockchain-disaster-recovery-planning",
         reason:
           "Backups, multi-AZ layouts and restore drills for nodes and key material.",
       },
       {
         label: "Exchange cold storage",
-        href: "/service/crypto-exchange-cold-storage",
+        href: "/services/crypto-exchange-cold-storage",
         reason: "HSM-backed key storage and signing for exchange treasuries.",
       },
     ],
@@ -807,25 +807,25 @@ const partnersData = [
     services: [
       {
         label: "dApp development",
-        href: "/service/dapp-development",
+        href: "/services/dapp-development",
         reason:
           "Front ends and back ends that read chain data through RPC and indexed APIs.",
       },
       {
         label: "Crypto wallet development",
-        href: "/service/crypto-wallet-development",
+        href: "/services/crypto-wallet-development",
         reason:
           "Balances, transfer history and transaction simulation shown before users sign.",
       },
       {
         label: "NFT development",
-        href: "/service/nft-development-company",
+        href: "/services/nft-development-company",
         reason:
           "Ownership and metadata lookups without running your own indexer.",
       },
       {
         label: "Web3 development",
-        href: "/service/web3-development-company",
+        href: "/services/web3-development-company",
         reason:
           "Production apps that need monitored, multi-provider chain access.",
       },
@@ -970,25 +970,25 @@ const partnersData = [
     services: [
       {
         label: "Crypto wallet development",
-        href: "/service/crypto-wallet-development",
+        href: "/services/crypto-wallet-development",
         reason:
           "Wallet flows built around an embedded provider or your own key management.",
       },
       {
         label: "Web3 mobile app development",
-        href: "/service/web3-mobile-app-development",
+        href: "/services/web3-mobile-app-development",
         reason:
           "Native apps where social login replaces the browser-extension step.",
       },
       {
         label: "Social recovery wallets",
-        href: "/service/social-recovery-wallet",
+        href: "/services/social-recovery-wallet",
         reason:
           "Recovery designs for users who will never write down a seed phrase.",
       },
       {
         label: "Biometric wallet authentication",
-        href: "/service/biometric-wallet-authentication",
+        href: "/services/biometric-wallet-authentication",
         reason:
           "Passkey and device biometrics on top of embedded wallet sign-in.",
       },
@@ -1163,25 +1163,25 @@ const partnersData = [
     services: [
       {
         label: "Crypto exchange development",
-        href: "/service/crypto-exchange-development",
+        href: "/services/crypto-exchange-development",
         reason:
           "Exchange back ends whose deposit and withdrawal flows run through MPC custody.",
       },
       {
         label: "Exchange cold storage",
-        href: "/service/crypto-exchange-cold-storage",
+        href: "/services/crypto-exchange-cold-storage",
         reason:
           "Hot, warm and cold wallet tiers with policy-based movement between them.",
       },
       {
         label: "Crypto payment gateway development",
-        href: "/service/crypto-payment-gateway-development",
+        href: "/services/crypto-payment-gateway-development",
         reason:
           "Merchant settlement and payout flows with automated approval rules.",
       },
       {
         label: "Exchange AML compliance",
-        href: "/service/crypto-exchange-aml-compliance",
+        href: "/services/crypto-exchange-aml-compliance",
         reason:
           "Screening and monitoring alongside custody policies for withdrawals.",
       },
@@ -1331,25 +1331,25 @@ const partnersData = [
     services: [
       {
         label: "DeFi development",
-        href: "/service/defi-development-company",
+        href: "/services/defi-development-company",
         reason:
           "Lending and AMM protocols whose solvency depends on validated prices.",
       },
       {
         label: "DeFi perpetuals architecture",
-        href: "/service/defi-perpetuals-architecture",
+        href: "/services/defi-perpetuals-architecture",
         reason:
           "Low-latency pricing where pull-based Data Streams fits better than push feeds.",
       },
       {
         label: "GameFi smart contract suite",
-        href: "/service/gamefi-smart-contract-suite",
+        href: "/services/gamefi-smart-contract-suite",
         reason:
           "VRF-based randomness for loot, matchmaking and trait assignment.",
       },
       {
         label: "Cross-chain bridge security",
-        href: "/service/defi-bridge-security-advanced",
+        href: "/services/defi-bridge-security-advanced",
         reason:
           "Rate limits and monitoring for CCIP and other cross-chain transfers.",
       },
@@ -1515,24 +1515,24 @@ const partnersData = [
     services: [
       {
         label: "Smart contract development",
-        href: "/service/smart-contract-development",
+        href: "/services/smart-contract-development",
         reason: "Custom logic built on pinned, audited OpenZeppelin releases.",
       },
       {
         label: "Smart contract upgrade patterns",
-        href: "/service/smart-contract-upgrade-patterns",
+        href: "/services/smart-contract-upgrade-patterns",
         reason:
           "UUPS, transparent and beacon proxies with storage-layout validation.",
       },
       {
         label: "Smart contract design patterns",
-        href: "/service/smart-contract-design-patterns",
+        href: "/services/smart-contract-design-patterns",
         reason:
           "Access control and pause designs that use AccessManager or AccessControl correctly.",
       },
       {
         label: "NFT development",
-        href: "/service/nft-development-company",
+        href: "/services/nft-development-company",
         reason: "ERC-721 and ERC-1155 collections with ERC-2981 royalty info.",
       },
     ],

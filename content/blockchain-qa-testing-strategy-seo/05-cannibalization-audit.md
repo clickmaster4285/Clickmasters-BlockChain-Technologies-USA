@@ -7,17 +7,17 @@
 | Page | Live title | Intent | Overlap with this page |
 |---|---|---|---|
 | `/process/smart-contract-audit-process` (rewritten) | Smart Contract Audit Process: Steps, Findings & Launch | What an independent audit covers, scope, findings, severity, launch readiness | **Medium.** The audit page owns "smart contract audit" and the auditor's work. This page owns the testing the build team does before, during and after the audit, and the evidence handed to the auditor. Link both ways; the audit page already links here |
-| `/service/smart-contract-development` (rewritten) | Smart Contract Development Services | Has "Smart Contract Security and Testing" and "Development Testing vs. an Independent Smart Contract Audit" | **Medium.** Development page summarizes testing as part of a build; this page is the full method and a standalone QA engagement. Link from its testing H2 |
-| `/service/dapp-development` (rewritten) | DApp Development Services | Build service; already links here for test coverage | Low; this page owns frontend and wallet end-to-end testing detail |
+| `/services/smart-contract-development` (rewritten) | Smart Contract Development Services | Has "Smart Contract Security and Testing" and "Development Testing vs. an Independent Smart Contract Audit" | **Medium.** Development page summarizes testing as part of a build; this page is the full method and a standalone QA engagement. Link from its testing H2 |
+| `/services/dapp-development` (rewritten) | DApp Development Services | Build service; already links here for test coverage | Low; this page owns frontend and wallet end-to-end testing detail |
 | `/comparison/hardhat-vs-foundry` | Hardhat vs Foundry for Solidity | Framework choice | Low; link from the tooling section. Its "10–100× faster" claim is unsourced and predates Hardhat 3 (file 06) |
 | `/howto/how-to-conduct-smart-contract-audit`, `/howto/how-to-conduct-smart-contract-audit-process` | Smart Contract Audit: A Buyer's Guide; How to Conduct a Smart Contract Audit | Audit how-tos (near-duplicates of each other) | Low; both state "95%+ line coverage" as the pre-audit bar |
 | `/resources/smart-contract-audit-preparation`, `/calculators/smart-contract-audit-preparation`, `/tools/smart-contract-security-checklist` | Audit preparation checklists (three, overlapping one another) | Pre-audit checklist | Low–medium for "audit readiness"; this page covers the test evidence in depth, links one checklist (`/tools/smart-contract-security-checklist`) |
 | `/howto/how-to-set-up-blockchain-monitoring` | Blockchain Monitoring and Alerting Setup | Monitoring how-to | Low; link from the post-launch section. It names "The Graph (hosted)", shut down in June 2024 |
 | `/process/defi-protocol-security` | DeFi Protocol Security | Exploit taxonomy and defenses | Low; link from the incidents section. Its "$6B" headline is unsourced |
-| `/service/defi-development-company` (rewritten) | DeFi Development Company | DeFi build; "build with invariant and fuzz tests" step | Low; link as a related service |
+| `/services/defi-development-company` (rewritten) | DeFi Development Company | DeFi build; "build with invariant and fuzz tests" step | Low; link as a related service |
 | `/process/blockchain-architecture-design` (rewritten) | Blockchain Architecture Design Services | Architecture; "test and audit plan" deliverable | Low; the architecture page produces the test plan, this page executes it. Link both ways |
 | `/hire/hire-smart-contract-auditor`, `/listicles/top-smart-contract-auditors` | Hiring and listicle pages | Navigational and commercial for auditors | Low |
-| `/process/smart-contract-upgrade-patterns`, `/service/smart-contract-upgrade-patterns` | Upgrade patterns | Proxy design | Low; link from upgrade testing |
+| `/process/smart-contract-upgrade-patterns`, `/services/smart-contract-upgrade-patterns` | Upgrade patterns | Proxy design | Low; link from upgrade testing |
 
 No other page targets "blockchain testing services", "blockchain QA", "smart contract testing services" or "fuzz/invariant testing". This page is the only one to own that intent.
 
@@ -31,7 +31,7 @@ No other page targets "blockchain testing services", "blockchain QA", "smart con
 | audit preparation checklist | `/tools/smart-contract-security-checklist` | Link |
 | hardhat vs foundry | `/comparison/hardhat-vs-foundry` | Link |
 | blockchain monitoring setup | `/howto/how-to-set-up-blockchain-monitoring` | Link |
-| smart contract development | `/service/smart-contract-development` | Link |
+| smart contract development | `/services/smart-contract-development` | Link |
 
 ## 3. Conflicts found (not actioned in this task)
 

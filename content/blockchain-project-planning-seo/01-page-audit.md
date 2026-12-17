@@ -1,12 +1,12 @@
 # 01 — Page Audit
 
 **Date:** 5 December 2026
-**Target:** new URL `/service/blockchain-project-planning`, the pillar for the "How We Work › Plan" nav heading.
+**Target:** new URL `/services/blockchain-project-planning`, the pillar for the "How We Work › Plan" nav heading.
 
 ## 1. Before
 
 - The "Plan" nav heading was plain text with two children:
-  - Discovery & Consultation → `/service/blockchain-consulting`
+  - Discovery & Consultation → `/services/blockchain-consulting`
   - Architecture & Planning → `/process/blockchain-architecture-design`
 - No page targeted "blockchain project planning". Planning content was split between the consulting page (services), the architecture page (technical design) and `/process` (the full six-phase lifecycle).
 - The nav overview link for How We Work points to `/#process` (homepage anchor), not a page.
@@ -15,9 +15,9 @@
 
 | Option | Verdict |
 |---|---|
-| Point "Plan" at `/service/blockchain-consulting` | Rejected: it owns "blockchain consulting services"; a pillar role would dilute it and leave architecture unlinked |
+| Point "Plan" at `/services/blockchain-consulting` | Rejected: it owns "blockchain consulting services"; a pillar role would dilute it and leave architecture unlinked |
 | Point "Plan" at `/process` | Rejected: `/process` owns "blockchain development process" (all six phases), not planning |
-| **New pillar under `/service/`** | Chosen: matches the other pillars; content-only `/service/*` pages are supported |
+| **New pillar under `/services/`** | Chosen: matches the other pillars; content-only `/services/*` pages are supported |
 
 ## 3. Constraints applied
 

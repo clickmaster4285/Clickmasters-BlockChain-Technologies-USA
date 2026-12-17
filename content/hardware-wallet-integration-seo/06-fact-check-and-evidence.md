@@ -51,6 +51,6 @@
 |---|---|
 | Since 2022; 1,000+ projects; one project lead; client owns code, keys, accounts; independent audit of a frozen commit before launch; four ways to work | Approved list |
 | Fireblocks partnership (linked to /partners page) | Real partnership, approved |
-| "We integrate devices such as Ledger, Trezor, Keystone and GridPlus Lattice1" | Phrased as capability, not past named integrations. Existing site already states Ledger and Trezor support (`/service/crypto-wallet-development`, `/service/dapp-development`); **Keystone and Lattice1 need owner confirmation** (file 10 §3) |
+| "We integrate devices such as Ledger, Trezor, Keystone and GridPlus Lattice1" | Phrased as capability, not past named integrations. Existing site already states Ledger and Trezor support (`/services/crypto-wallet-development`, `/services/dapp-development`); **Keystone and Lattice1 need owner confirmation** (file 10 §3) |
 | Cost guide "lists hardware wallet integration as a separate line item" | True on `/cost/crypto-wallet-development-cost`; no figure repeated |
 | Not used | Client names, prices, timelines, team size, NDA, fixed price, awards, ratings, 24/7, uptime, STRATA |

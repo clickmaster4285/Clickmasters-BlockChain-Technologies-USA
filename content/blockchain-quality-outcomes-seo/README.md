@@ -1,6 +1,6 @@
 # Blockchain Quality and Outcomes (Why ClickMasters › Quality & Outcomes pillar): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-quality-outcomes
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-quality-outcomes
 **Prepared:** 7 December 2026
 **Status:** registered (`pages.mjs`, `data/content-pages/index.ts`, title and description overrides), nav "Quality & Outcomes" heading linked, built (10 sections, 8 FAQs), render-checked on the local dev server (HTML, links, schema). 6 original images. All 6 sibling pillars link here. Not browser-checked, committed or deployed.
 
@@ -24,10 +24,10 @@
 
 ## The map
 
-- **Quality & Outcomes** (nav heading) → `/service/blockchain-quality-outcomes`
+- **Quality & Outcomes** (nav heading) → `/services/blockchain-quality-outcomes`
   - Security & Quality Standards → `/tools/smart-contract-security-checklist` (live)
-  - Client Benefits → `/#benefits` today → planned `/service/blockchain-development-benefits`
-  - Post-Launch Support → `/#process` today → planned `/service/blockchain-post-launch-support` (also serves How We Work › Maintenance & Support)
+  - Client Benefits → `/#benefits` today → planned `/services/blockchain-development-benefits`
+  - Post-Launch Support → `/#process` today → planned `/services/blockchain-post-launch-support` (also serves How We Work › Maintenance & Support)
 
 The pillar targets **"blockchain development quality"** only. Each inner page's keywords are reserved in file 03 §4.
 

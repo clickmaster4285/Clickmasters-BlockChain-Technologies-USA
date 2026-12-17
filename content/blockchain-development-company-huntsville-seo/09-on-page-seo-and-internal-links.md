@@ -7,7 +7,7 @@
 | Title | Huntsville Blockchain Development Company \| Clickmasters | `config/title-overrides-2026.ts` (replaced "Blockchain Development in Huntsville, AL \| Clickmasters"), `pages.mjs` meta.title |
 | Description | Remote blockchain development for Huntsville aerospace, defense supplier and research teams: part traceability, CUI kept off-chain, no local office. (148) | `config/description-overrides.ts`, `pages.mjs` |
 | H1 | Blockchain Development Company for Huntsville: Part Traceability, Test Records and Controlled-Data Design | `pages.mjs` h1 and file 11 |
-| Canonical | /service/blockchain-development-company-huntsville | Route default |
+| Canonical | /services/blockchain-development-company-huntsville | Route default |
 | OG image | og-blockchain-development-company-huntsville.webp (1200×630) | `pages.mjs` og |
 
 ## Heading tree (rendered on a dev server, port 3110, 10 Dec 2026)
@@ -34,16 +34,16 @@
 |---|---|---|
 | blockchain development for supply chain | /industries/blockchain-development-supply-chain | Part traceability, Related |
 | blockchain architecture design | /process/blockchain-architecture-design | Test and research records |
-| Hyperledger Fabric | /service/hyperledger-fabric-network-setup | How We Build It |
+| Hyperledger Fabric | /services/hyperledger-fabric-network-setup | How We Build It |
 | blockchain technical due diligence | /tools/blockchain-technical-due-diligence | How We Build It |
 | smart contract audit process | /process/smart-contract-audit-process | How We Build It |
-| blockchain maintenance and support | /service/blockchain-post-launch-support | How We Build It |
+| blockchain maintenance and support | /services/blockchain-post-launch-support | How We Build It |
 | enterprise blockchain cost guide | /cost/enterprise-blockchain-cost | Cost, Related |
 | Enterprise blockchain solutions | /services/enterprise-blockchain-solutions | Related |
 | Blockchain development for government | /industries/blockchain-development-government | Related |
-| Blockchain advisory and security | /service/blockchain-advisory-security | Related |
-| Blockchain consulting | /service/blockchain-consulting | Related |
-| Blockchain development in Fort Collins | /service/blockchain-development-company-fort-collins | Related |
+| Blockchain advisory and security | /services/blockchain-advisory-security | Related |
+| Blockchain consulting | /services/blockchain-consulting | Related |
+| Blockchain development in Fort Collins | /services/blockchain-development-company-fort-collins | Related |
 | Book a Free Strategy Call | /contact | Hero, closing |
 
 All destinations exist (seo-validate static: 790 passed, 0 failed). The legacy link `/blockchain-aerospace-defense-manufacturing/` points to no page and was dropped.
@@ -57,7 +57,7 @@ bls.gov, cityblog.huntsvilleal.gov, nasa.gov, hsvchamber.org, uah.edu, federalre
 | From | Anchor | Note |
 |---|---|---|
 | `/industries/blockchain-development-supply-chain` | electronic part traceability across supplier tiers | Owner approval |
-| `/service/blockchain-development-company-fort-collins` | blockchain development in Huntsville | Reciprocal Related link |
+| `/services/blockchain-development-company-fort-collins` | blockchain development in Huntsville | Reciprocal Related link |
 
 ## Schema
 

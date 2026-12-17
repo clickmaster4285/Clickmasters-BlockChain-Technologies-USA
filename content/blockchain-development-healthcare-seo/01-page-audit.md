@@ -104,7 +104,7 @@ The use-case sub-topics are all H2s, so "Healthcare Blockchain Use Cases" is an 
 
 ## 8. Cannibalization summary
 
-See file 05. Main overlaps: `/service/blockchain-development-healthcare` (same intent, carries unsourced "200ms / 90% audit cost reduction" figures and the same two FAQs word for word); `/service/healthcare-data-exchange-blockchain` (TEFCA consent; says TEFCA "launched in January 2022"); `/industries/blockchain-development-supply-chain` (DSCSA); `/case-studies/case-study-clinical-trial-blockchain` (labelled illustrative).
+See file 05. Main overlaps: `/services/blockchain-development-healthcare` (same intent, carries unsourced "200ms / 90% audit cost reduction" figures and the same two FAQs word for word); `/services/healthcare-data-exchange-blockchain` (TEFCA consent; says TEFCA "launched in January 2022"); `/industries/blockchain-development-supply-chain` (DSCSA); `/case-studies/case-study-clinical-trial-blockchain` (labelled illustrative).
 
 ## 9. Keep / fix / remove
 

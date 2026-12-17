@@ -23,12 +23,12 @@ If the CMS lets you set the Service fields, use the values below. If you must ov
 {
   "@context": "https://schema.org",
   "@type": "Service",
-  "@id": "https://clickmastersblockchaintechnologies.com/service/cosmos-sdk-appchain-development#service",
+  "@id": "https://clickmastersblockchaintechnologies.com/services/cosmos-sdk-appchain-development#service",
   "name": "Cosmos SDK Appchain Development",
   "alternateName": "Cosmos SDK appchain development services",
   "serviceType": "Blockchain development",
   "description": "Design, development and launch of sovereign application-specific blockchains built with the Cosmos SDK, including custom Go modules, CometBFT consensus configuration, IBC interoperability, CosmWasm or Cosmos EVM smart contracts, tokenomics, validator infrastructure, testnet and mainnet launch, and post-launch upgrades.",
-  "url": "https://clickmastersblockchaintechnologies.com/service/cosmos-sdk-appchain-development",
+  "url": "https://clickmastersblockchaintechnologies.com/services/cosmos-sdk-appchain-development",
   "provider": {
     "@id": "https://clickmastersblockchaintechnologies.com/#organization"
   },
@@ -74,7 +74,7 @@ Notes:
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://clickmastersblockchaintechnologies.com/" },
     { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://clickmastersblockchaintechnologies.com/service" },
-    { "@type": "ListItem", "position": 3, "name": "Cosmos SDK Appchain Development", "item": "https://clickmastersblockchaintechnologies.com/service/cosmos-sdk-appchain-development" }
+    { "@type": "ListItem", "position": 3, "name": "Cosmos SDK Appchain Development", "item": "https://clickmastersblockchaintechnologies.com/services/cosmos-sdk-appchain-development" }
   ]
 }
 ```

@@ -203,7 +203,7 @@ This table is used on the page.
 | Timelines: "White-label 10–16 weeks… Custom CEX 22–36 weeks…" | **Unverified.** They conflict with the page's own "Build 3–8 weeks" and with the hire page's "22–38 weeks" | Remove. Explain timeline drivers |
 | "OpenZeppelin Defender" under Integrations | **Outdated** (sunset) | Remove |
 
-**Related site issues outside this page:** the /service hub snippet for the CEX compliance engine says "SAR filing for suspicious transactions over $5,000" and "Travel Rule (FinCEN 1073)".
+**Related site issues outside this page:** the /services hub snippet for the CEX compliance engine says "SAR filing for suspicious transactions over $5,000" and "Travel Rule (FinCEN 1073)".
 - For MSBs, the SAR reporting threshold in 31 CFR 1022.320 is **$2,000**. $5,000 is the threshold for banks [U, not re-verified this session; check eCFR].
 - The Travel Rule is **31 CFR 1010.410(f)**.
 

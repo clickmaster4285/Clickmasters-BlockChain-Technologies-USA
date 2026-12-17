@@ -1,6 +1,6 @@
 # Smart Contract Upgrade Patterns (service page): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/smart-contract-upgrade-patterns (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/smart-contract-upgrade-patterns (URL unchanged)
 **Prepared:** 9 December 2026
 **Status:** this URL is the single owner of "smart contract upgrade patterns": the former duplicate `/calculators/smart-contract-upgrade-patterns` and its `/calculators/tools-…` alias 301 here (owner decision, applied before this package; documented in file 05). Full package written, registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (19 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (778/0/0), `check-titles` (+ manual 539px check) and `tsc` pass. **Render-checked** on the local dev server, including both 301s. Not committed or deployed.
 

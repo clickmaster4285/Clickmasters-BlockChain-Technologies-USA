@@ -32,16 +32,16 @@ No GSC keyword file exists for this URL in `content/gsc-keywords/`.
 
 | Keyword | Owner |
 |---|---|
-| crypto wallet development; crypto wallet development company; smart account wallet development; MPC wallet | `/service/crypto-wallet-development` (hub; linked 3×, anchor text only) |
-| Web3 mobile app development; embedded wallets (general) | `/service/web3-mobile-app-development` |
-| hardware wallet integration | `/service/hardware-wallet-integration` |
-| social recovery wallet; guardians | `/service/social-recovery-wallet` |
-| crypto wallet push notifications | `/service/crypto-wallet-push-notifications` |
+| crypto wallet development; crypto wallet development company; smart account wallet development; MPC wallet | `/services/crypto-wallet-development` (hub; linked 3×, anchor text only) |
+| Web3 mobile app development; embedded wallets (general) | `/services/web3-mobile-app-development` |
+| hardware wallet integration | `/services/hardware-wallet-integration` |
+| social recovery wallet; guardians | `/services/social-recovery-wallet` |
+| crypto wallet push notifications | `/services/crypto-wallet-push-notifications` |
 | Magic / Privy partnership | `/partners/blockchain-partner-magic-privy` |
 | crypto wallet key management | `/process/crypto-wallet-key-management` |
 | multisig vs MPC vs hardware wallet; custodial vs non-custodial | comparison pages |
 | crypto wallet development cost | `/cost/crypto-wallet-development-cost` |
-| crypto exchange KYC | `/service/crypto-exchange-kyc-aml` |
+| crypto exchange KYC | `/services/crypto-exchange-kyc-aml` |
 
 ## Question set (PAA-style, inferred)
 

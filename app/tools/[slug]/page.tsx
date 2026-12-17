@@ -92,7 +92,7 @@ export default async function SingleToolPage({
   }
 
   // A content page registered at this path takes precedence over the legacy
-  // tool template (same pattern as /service and /blogs).
+  // tool template (same pattern as /services and /blogs).
   const contentPage = getContentPage(`/tools/${slug}`);
   if (contentPage) {
     return (

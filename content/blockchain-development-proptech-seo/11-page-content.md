@@ -154,7 +154,7 @@ A property record no other system can read does not help a lender or a regulator
 | Option | Suits | Watch for |
 |---|---|---|
 | No blockchain: property management software with an audit log and signed documents | A single operator managing its own portfolio | Usually the cheapest and quickest. We cost it beside every ledger option |
-| Permissioned ledger shared by owners, lenders and service providers (for example Hyperledger Fabric) | Property and building data shared across a portfolio's lenders, insurers and managers | Needs a governance agreement and someone to run nodes; see our [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) |
+| Permissioned ledger shared by owners, lenders and service providers (for example Hyperledger Fabric) | Property and building data shared across a portfolio's lenders, insurers and managers | Needs a governance agreement and someone to run nodes; see our [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) |
 | Public chain anchoring | Independent proof that a lease, inspection or performance report existed unchanged | Only fingerprints go public |
 | Verifiable credentials for tenant history | Tenants carrying rental history between landlords | FCRA and fair housing duties; consent and correction |
 | Stablecoin rent and deposit options | Landlords and tenants who both want them | Keep standard payment methods; deposit law still applies |
@@ -254,7 +254,7 @@ Running costs are separate: hosting, node operation, payment and screening provi
 - [Blockchain development for real estate](/industries/blockchain-development-real-estate) for tokenization, deeds, title and closing.
 - [Blockchain development for energy](/industries/blockchain-development-energy) for grid data, RECs and energy trading.
 - [Blockchain development for HR](/industries/blockchain-development-hr) for FCRA-aware verification patterns.
-- [Smart contract development](/service/smart-contract-development) for deposit and payment logic.
+- [Smart contract development](/services/smart-contract-development) for deposit and payment logic.
 - [Blockchain architecture design](/process/blockchain-architecture-design) for platform and governance choices.
 - [All industries we serve](/industries).
 

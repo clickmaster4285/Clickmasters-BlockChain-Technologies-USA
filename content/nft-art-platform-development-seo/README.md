@@ -1,6 +1,6 @@
 # NFT Art Platform Development (service page): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/nft-art-platform-development (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/nft-art-platform-development (URL unchanged)
 **Prepared:** 9 December 2026
 **Status:** cannibalization decision first (crowded NFT cluster; the art-sector angle is distinct, so keep, no redirect), then the full package. Registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (14 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (775/0/0), `check-titles` and `tsc` pass. **Render-checked** on a temporary local dev server (port 3110, stopped afterwards). Not committed or deployed.
 
@@ -32,7 +32,7 @@ Images: `scripts/content-images/pages/nft-art-platform-development.mjs` → `pub
 
 ## Key decisions
 
-1. **Keep, not redirect** (file 05): `/service/nft-development-company` owns generic NFT and marketplace terms and its own package already assigns "NFT art platform" and generative art to this URL (and links here). No art, gallery or museum page exists elsewhere.
+1. **Keep, not redirect** (file 05): `/services/nft-development-company` owns generic NFT and marketplace terms and its own package already assigns "NFT art platform" and generative art to this URL (and links here). No art, gallery or museum page exists elsewhere.
 2. **Art-sector angle:** curated drops, generative/on-chain art, auctions, certificates for physical works, consignment splits, collector checks, for artists, galleries, auction houses and museums.
 3. **Honest royalties:** four levels (primary splits and own-marketplace resales enforced; elsewhere requested; restricted transfers enforced with costs), grounded in EIP-2981, OpenSea 2023, the USPTO/USCO report and Close v. Sotheby's.
 4. **Permanence first:** the 2025–2026 closures (Christie's digital department, Nifty Gateway, Foundation) drive the storage and contract-ownership design.
@@ -47,7 +47,7 @@ Art platforms and "takeover or rescue" as services; no relationship with named e
 ## Problems found elsewhere
 
 - `/cost/nft-development-cost`: unlabelled "Consumer Brand NFT Launch" story ($47,000 royalties, "zero downtime", "$18,000 quote").
-- `/service/nft-royalty-enforcement-architecture` (legacy): still presents the retired Operator Filter.
+- `/services/nft-royalty-enforcement-architecture` (legacy): still presents the retired Operator Filter.
 - `/listicles/best-blockchain-for-nfts`: lists Foundation among respected art platforms (closed April 2026).
 - `/comparison/ipfs-vs-arweave-vs-on-chain-nft`: "permanent guaranteed" for Arweave.
 - `md/services/05_…` and `data/md-services.js` still hold the legacy text.

@@ -7,6 +7,6 @@
 - Schema (template): BlogPosting, BreadcrumbList, FAQPage (7), Organization, WebSite
 - Breadcrumb: Home › Blog › Crypto Wallet Security Testing Checklist
 
-Outbound internal links: /service/crypto-wallet-development (3), /process/crypto-wallet-key-management, /service/social-recovery-wallet, /service/hardware-wallet-integration, /service/biometric-wallet-authentication, /howto/how-to-build-crypto-wallet, /blogs/smart-contract-admin-keys-multisig-governance, /tools/smart-contract-security-checklist, /contact.
+Outbound internal links: /services/crypto-wallet-development (3), /process/crypto-wallet-key-management, /services/social-recovery-wallet, /services/hardware-wallet-integration, /services/biometric-wallet-authentication, /howto/how-to-build-crypto-wallet, /blogs/smart-contract-admin-keys-multisig-governance, /tools/smart-contract-security-checklist, /contact.
 
-Inbound: /service/crypto-wallet-development (security section) links to this post. The blog rail (data/blogs.ts) links to the wallet, hardware wallet and social recovery services.
+Inbound: /services/crypto-wallet-development (security section) links to this post. The blog rail (data/blogs.ts) links to the wallet, hardware wallet and social recovery services.

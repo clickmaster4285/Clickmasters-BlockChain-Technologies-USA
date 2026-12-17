@@ -1,6 +1,6 @@
 # 01 — Page Audit
 
-**URL:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-sports
+**URL:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-sports
 **Audited:** 9 December 2026, from the source that renders the page (`data/services.ts` entry `blockchain-development-sports`, lines ~2314–2367; mirror text in `md/services/03_dao_sports_qa_tax_dr_mobile.md` lines 35–141). No content page was registered, so `app/service/[...slug]` rendered the legacy template.
 
 ## What the live page shows

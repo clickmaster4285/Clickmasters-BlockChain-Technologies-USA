@@ -4,10 +4,10 @@ Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page, city page (no nav item). Fourth city page in the queue; follows the "City page pattern" in content/blockchain-development-company-fort-collins-seo/10-quality-review.md §8 plus the Huntsville and Shreveport additions (§8 of those packages). Remote, US-wide engineering firm serving the Laredo economy: US-Mexico trade through the largest inland port, truck and rail crossings, freight forwarding, brokerage and warehousing. No office, local staff, local clients, local projects or address; no LocalBusiness schema. No customs broker license, no relationship with CBP, SAT, any customs broker, the City of Laredo or any bridge operator is claimed or implied. Not legal, tax or customs advice.
 SEO title: Laredo Blockchain Development Company | Clickmasters
 Meta description: Remote blockchain development for Laredo importers, carriers and forwarders: shared cross-border shipment records, USMCA origin files, no local office.
-URL: /service/blockchain-development-company-laredo (no /faqs redirect exists for this slug)
+URL: /services/blockchain-development-company-laredo (no /faqs redirect exists for this slug)
 Breadcrumb: Home › Services › Blockchain Development in Laredo
 Primary keyword: blockchain development company Laredo (secondary: blockchain developers Laredo TX, blockchain development Laredo Texas, cross-border shipment record blockchain, USMCA certification of origin blockchain, USMCA origin records ledger, Carta Porte blockchain, US-Mexico freight document ledger, Texas Money Services Modernization Act blockchain, Texas Data Privacy and Security Act blockchain)
-Not targeted (owned elsewhere): "blockchain development for logistics" (/industries/blockchain-development-logistics), "blockchain development for supply chain" (/industries/blockchain-development-supply-chain), "crypto payment gateway development" (/service/crypto-payment-gateway-development), "enterprise blockchain solutions" (/services/enterprise-blockchain-solutions), "blockchain architecture design" (/process/blockchain-architecture-design), "blockchain consulting" (/service/blockchain-consulting), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost), "blockchain development Texas", Austin, Dallas, Houston (/locations pages), "blockchain development company Fort Collins", "... Huntsville", "... Shreveport" (their city pages).
+Not targeted (owned elsewhere): "blockchain development for logistics" (/industries/blockchain-development-logistics), "blockchain development for supply chain" (/industries/blockchain-development-supply-chain), "crypto payment gateway development" (/services/crypto-payment-gateway-development), "enterprise blockchain solutions" (/services/enterprise-blockchain-solutions), "blockchain architecture design" (/process/blockchain-architecture-design), "blockchain consulting" (/services/blockchain-consulting), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost), "blockchain development Texas", Austin, Dallas, Houston (/locations pages), "blockchain development company Fort Collins", "... Huntsville", "... Shreveport" (their city pages).
 Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Laredo or Texas; no customs broker license; no relationship with CBP, SAT, any broker, carrier or bridge operator; every named organization is a public example with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, crossing-time promises, any "-compliant" claim. Not legal, tax or customs advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
@@ -97,7 +97,7 @@ Cross-border freight invoices are where the document problem turns into a money 
 - **Invoice against events.** Each invoice line is linked to the recorded events that justify it, such as arrival and release times or a signed exception, so an auditor can approve or hold it with a reason.
 - **One status for everyone.** Carrier, forwarder and shipper see the same invoice status (received, approved, held, paid), which cuts the calls asking where a payment is.
 - **Payment stays with your bank.** In most projects the ledger records the approval and a payment reference; dollars and pesos still move through your banks.
-- **Stablecoin settlement only after counsel.** Paying carriers or suppliers in a stablecoin is possible, but it raises Texas money transmission questions (see the rules section) and Mexican tax questions. We can design the product so it never holds customer funds or keys. For payment products in depth, see [crypto payment gateway development](/service/crypto-payment-gateway-development).
+- **Stablecoin settlement only after counsel.** Paying carriers or suppliers in a stablecoin is possible, but it raises Texas money transmission questions (see the rules section) and Mexican tax questions. We can design the product so it never holds customer funds or keys. For payment products in depth, see [crypto payment gateway development](/services/crypto-payment-gateway-development).
 
 ## Texas and Cross-Border Rules That Shape the Design
 
@@ -175,10 +175,10 @@ How an engagement runs:
 
 1. **Discovery:** one trade lane, its companies and documents, who verifies what, and what your broker and counsel have decided.
 2. **Use case assessment:** whether a shared ledger is worth it compared with a broker portal or an integration; written either way.
-3. **Specification:** data map and on-chain field list, platform choice (usually a permissioned network such as [Hyperledger Fabric](/service/hyperledger-fabric-network-setup) or a private EVM network), hosting, retention plan, governance rules and integrations; see [blockchain architecture design](/process/blockchain-architecture-design).
+3. **Specification:** data map and on-chain field list, platform choice (usually a permissioned network such as [Hyperledger Fabric](/services/hyperledger-fabric-network-setup) or a private EVM network), hosting, retention plan, governance rules and integrations; see [blockchain architecture design](/process/blockchain-architecture-design).
 4. **Pilot build:** one lane with a few partners, or one product family's origin file, synthetic data first, then real data loaded by your team.
 5. **Launch:** smart contract code is independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** new partners, lanes and rule changes go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** new partners, lanes and rule changes go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, keys, data and cloud accounts throughout.
 
@@ -190,10 +190,10 @@ Our [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) lists a
 
 - [Blockchain development for logistics](/industries/blockchain-development-logistics) for freight documents, truckload flows and payments across the US.
 - [Blockchain development for supply chain](/industries/blockchain-development-supply-chain) for product traceability across supplier tiers.
-- [Crypto payment gateway development](/service/crypto-payment-gateway-development) for payment products.
+- [Crypto payment gateway development](/services/crypto-payment-gateway-development) for payment products.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks.
-- [Blockchain consulting](/service/blockchain-consulting) for a use case assessment on its own.
-- [Blockchain development in Shreveport](/service/blockchain-development-company-shreveport), [in Huntsville](/service/blockchain-development-company-huntsville) and [in Fort Collins](/service/blockchain-development-company-fort-collins) for other city pages.
+- [Blockchain consulting](/services/blockchain-consulting) for a use case assessment on its own.
+- [Blockchain development in Shreveport](/services/blockchain-development-company-shreveport), [in Huntsville](/services/blockchain-development-company-huntsville) and [in Fort Collins](/services/blockchain-development-company-fort-collins) for other city pages.
 - [Enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) for pilot and network ranges.
 
 ## FAQ

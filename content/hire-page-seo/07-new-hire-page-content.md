@@ -160,7 +160,7 @@ It depends on the roles and seniority you need, the platforms involved, the enga
 Contracts are tested and reviewed internally, then audited by an independent firm before launch. An audit lowers risk but doesn't guarantee security, so plan monitoring and key management for launch as well.
 
 **We're not sure what we need yet. Where should we start?**
-If you're still deciding whether, or how, to use blockchain, start with a [consulting discussion](https://clickmastersblockchaintechnologies.com/service/blockchain-consulting). If you already have a defined product to build, see our [blockchain development services](https://clickmastersblockchaintechnologies.com/service/blockchain-development-services). If you would rather [hire a blockchain development company](https://clickmastersblockchaintechnologies.com/) to own the whole build than add developers to your own team, start with an overview of what we deliver.
+If you're still deciding whether, or how, to use blockchain, start with a [consulting discussion](https://clickmastersblockchaintechnologies.com/services/blockchain-consulting). If you already have a defined product to build, see our [blockchain development services](https://clickmastersblockchaintechnologies.com/services/blockchain-development-services). If you would rather [hire a blockchain development company](https://clickmastersblockchaintechnologies.com/) to own the whole build than add developers to your own team, start with an overview of what we deliver.
 
 ---
 
@@ -188,5 +188,5 @@ Share the roles, stack and timeline, and we'll recommend the engagement that fit
 | CONFIRM-10 | "Free" consultation | Use "Discuss your hiring needs" |
 | CONFIRM-11 | Team location and time zones | Don't mention location |
 | CONFIRM-12 | Whether any "auditors" offered are independent of the development team | Keep the auditor link framed as guidance only (as drafted) |
-| Corroborated (no action) | NDA before work; specification before code; internal review plus independent audit firm; documented change requests; dedicated-team and scoped-project models (fixed price/fixed quote wording rejected by the owner, 8 Dec 2026) | Sources: /service/complete-blockchain-services-overview and service page copy in `data/md-services.js` |
+| Corroborated (no action) | NDA before work; specification before code; internal review plus independent audit firm; documented change requests; dedicated-team and scoped-project models (fixed price/fixed quote wording rejected by the owner, 8 Dec 2026) | Sources: /services/complete-blockchain-services-overview and service page copy in `data/md-services.js` |
 | Guides | The 18 guides contain unsourced rate ranges (e.g., "$200–$350/hr", "$300–$500/hr") that conflict with public benchmarks, and are dated June 2025 | Source or remove figures; refresh dates (file 12) |

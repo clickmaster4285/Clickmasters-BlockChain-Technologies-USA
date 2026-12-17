@@ -49,7 +49,7 @@ Budgets are typical ranges in USD for the build, not quotes. Independent audits 
 
 **You receive:** audited contracts, a liquidation bot, monitoring and alert rules, deployment runbooks and a staged launch plan with deposit caps.
 
-**Related:** [DeFi development](/service/defi-development-company), [lending protocol case study](/case-studies/case-study-defi-lending-protocol), [DeFi protocol security](/process/defi-protocol-security).
+**Related:** [DeFi development](/services/defi-development-company), [lending protocol case study](/case-studies/case-study-defi-lending-protocol), [DeFi protocol security](/process/defi-protocol-security).
 
 ## 2. Real Estate Tokenization Platform
 
@@ -61,7 +61,7 @@ Budgets are typical ranges in USD for the build, not quotes. Independent audits 
 
 **You receive:** token contracts, an investor portal, an admin console for the issuer, distribution scripts and the audit package.
 
-**Related:** [asset tokenization platform](/service/asset-tokenization-platform), [tokenization legal structure](/process/asset-tokenization-legal-structure), [real estate tokenization case study](/case-studies/case-study-real-estate-tokenization).
+**Related:** [asset tokenization platform](/services/asset-tokenization-platform), [tokenization legal structure](/process/asset-tokenization-legal-structure), [real estate tokenization case study](/case-studies/case-study-real-estate-tokenization).
 
 ## 3. Supply Chain Traceability Network
 
@@ -85,7 +85,7 @@ Budgets are typical ranges in USD for the build, not quotes. Independent audits 
 
 **You receive:** contracts, marketplace web app, game SDK integration, relayer, indexer and a post-launch support plan.
 
-**Related:** [NFT development](/service/nft-development-company), [NFT royalty mechanics](/process/nft-royalty-mechanics), [GameFi tokenomics case study](/case-studies/case-study-gamefi-tokenomics-bear-market).
+**Related:** [NFT development](/services/nft-development-company), [NFT royalty mechanics](/process/nft-royalty-mechanics), [GameFi tokenomics case study](/case-studies/case-study-gamefi-tokenomics-bear-market).
 
 ## 5. On-Chain Logistics Ledger Integration
 
@@ -109,7 +109,7 @@ Budgets are typical ranges in USD for the build, not quotes. Independent audits 
 
 **You receive:** iOS and Android apps, signing and simulation services, a security review report and app store release support.
 
-**Related:** [crypto wallet development](/service/crypto-wallet-development), [crypto wallet key management](/process/crypto-wallet-key-management).
+**Related:** [crypto wallet development](/services/crypto-wallet-development), [crypto wallet key management](/process/crypto-wallet-key-management).
 
 ## How Engagements Are Structured
 
@@ -148,7 +148,7 @@ See the [blockchain development cost guide](/cost/blockchain-development-cost) f
 
 - [Blockchain case studies](/case-studies): client projects, public deployments and failures.
 - [Portfolio](/portfolio): the product types we build.
-- [Blockchain development services](/service/blockchain-development-services): the full service.
+- [Blockchain development services](/services/blockchain-development-services): the full service.
 
 ## Frequently Asked Questions
 

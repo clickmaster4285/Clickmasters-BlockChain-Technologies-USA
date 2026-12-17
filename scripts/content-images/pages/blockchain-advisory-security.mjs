@@ -46,7 +46,7 @@ export default {
         body += text(80, 252, "from first decision to live system", { size: 42, weight: 700, fill: C.amber });
         body += text(80, 296, "Six areas of work. Each one has a page that covers it in depth.", { size: 20, fill: C.muted });
         const tiles = [
-          ["DECIDE", "Strategy and feasibility", "Use a blockchain? Which platform and vendor?", "/service/blockchain-consulting"],
+          ["DECIDE", "Strategy and feasibility", "Use a blockchain? Which platform and vendor?", "/services/blockchain-consulting"],
           ["DESIGN", "Architecture review", "Trust boundaries, admin roles, threat model", "/process/blockchain-architecture-design"],
           ["PREPARE", "Testing and audit readiness", "Invariants, fuzzing, audit package, fixes", "/process/smart-contract-audit-process"],
           ["PROTECT", "Keys and operational security", "Multisig, timelock, signers, vendor access", "/process/crypto-wallet-key-management", true],

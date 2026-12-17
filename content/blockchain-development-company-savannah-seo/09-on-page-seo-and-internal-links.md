@@ -9,7 +9,7 @@
 | SEO title (54 chars, passes check-titles px limit) | Savannah Blockchain Development Company \| Clickmasters (rule 10 primary form) |
 | Meta description (150 chars) | Remote blockchain development for Savannah importers and port users: one shared record per container, free time to demurrage invoice. No local office. |
 | H1 | Blockchain Development Company for Savannah: Container Demurrage and Detention Records, From Free Time to Invoice Dispute |
-| URL | /service/blockchain-development-company-savannah (unchanged) |
+| URL | /services/blockchain-development-company-savannah (unchanged) |
 | Breadcrumb | Home › Services › Blockchain Development in Savannah |
 | Canonical | Self |
 
@@ -35,18 +35,18 @@
 | Target | Anchor context |
 |---|---|
 | /contact | Hero and closing CTA |
-| /service/blockchain-development-company-huntsville | Economy table (aircraft row) and Related |
+| /services/blockchain-development-company-huntsville | Economy table (aircraft row) and Related |
 | /tools/blockchain-technical-due-diligence | Takeover or rescue |
-| /service/hyperledger-fabric-network-setup | Specification step |
+| /services/hyperledger-fabric-network-setup | Specification step |
 | /process/blockchain-architecture-design | Specification step |
 | /process/enterprise-blockchain-governance | Specification step |
 | /process/smart-contract-audit-process | Launch step |
-| /service/blockchain-post-launch-support | After launch |
+| /services/blockchain-post-launch-support | After launch |
 | /cost/enterprise-blockchain-cost | Cost (twice) and Related |
 | /industries/blockchain-development-logistics | Related (owner of logistics, eBL, container tracking head terms) |
 | /industries/blockchain-development-supply-chain | Related |
 | /services/enterprise-blockchain-solutions | Related |
-| /service/blockchain-consulting | Related |
+| /services/blockchain-consulting | Related |
 | 14 city pages (Augusta … Fort Collins) | Related |
 
 26 internal pages including /contact, plus the hero anchor. No link to `/locations/*` (no Georgia page rendered; known errors on others, e.g. Atlanta's superlatives noted by Augusta).

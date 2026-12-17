@@ -19,7 +19,7 @@
 | retail blockchain solutions | Commercial | High | Use cases, comparison | Secondary |
 | blockchain product authentication | Commercial | High | Use case, scan flow, failure mode 1, FAQ 3 | Secondary |
 | digital product passport (blockchain) | Informational / commercial | High; EU deadlines | Use case, EU section, FAQ 10 | Secondary |
-| NFT / tokenized loyalty program | Commercial | High | Use case, failure mode 2, FAQs 7–9 | Secondary (service-level phrases stay with `/service/nft-development-company` and the how-to guide) |
+| NFT / tokenized loyalty program | Commercial | High | Use case, failure mode 2, FAQs 7–9 | Secondary (service-level phrases stay with `/services/nft-development-company` and the how-to guide) |
 | accept crypto payments in store / stablecoin checkout | Commercial / transactional | Medium–high | Use case, FAQ 5–6 | Supporting (gateway page owns "crypto payment gateway development") |
 | anti-counterfeit blockchain | Commercial | High | Problems table, authentication | Supporting |
 
@@ -62,9 +62,9 @@ Density is natural: the exact phrase appears in title, meta, H1, definition, one
 
 | Keyword | Owner |
 |---|---|
-| crypto payment gateway development | `/service/crypto-payment-gateway-development` |
-| NFT development company | `/service/nft-development-company` |
+| crypto payment gateway development | `/services/crypto-payment-gateway-development` |
+| NFT development company | `/services/nft-development-company` |
 | how to build a blockchain loyalty program | `/howto/how-to-build-blockchain-loyalty-program` |
 | how to accept crypto payments | `/howto/how-to-accept-crypto-payments` |
 | supply chain traceability blockchain | `/industries/blockchain-development-supply-chain` |
-| blockchain for retail (short service phrase) | Shared with `/service/blockchain-development-retail`; see file 05 |
+| blockchain for retail (short service phrase) | Shared with `/services/blockchain-development-retail`; see file 05 |

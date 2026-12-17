@@ -18,9 +18,9 @@
 
 | Term | Owner |
 |---|---|
-| blockchain development for insurance; insurance blockchain; parametric insurance; claims processing automation; claims data exchange; subrogation; duplicate-claim registry; reinsurance bordereaux; certificates of insurance; insurance-linked securities | /industries/blockchain-development-insurance (the 301 target of /service/blockchain-insurance-solutions, /service/blockchain-insurance-claims-processing, /service/blockchain-development-insurance and /service/enterprise-blockchain-insurance) |
-| provider credentialing; claims and prior authorization status; consent registries | /industries/blockchain-development-healthcare, /service/healthcare-data-exchange-blockchain |
-| bank settlement, tokenized deposits | /service/blockchain-consulting-banks |
+| blockchain development for insurance; insurance blockchain; parametric insurance; claims processing automation; claims data exchange; subrogation; duplicate-claim registry; reinsurance bordereaux; certificates of insurance; insurance-linked securities | /industries/blockchain-development-insurance (the 301 target of /services/blockchain-insurance-solutions, /services/blockchain-insurance-claims-processing, /services/blockchain-development-insurance and /services/enterprise-blockchain-insurance) |
+| provider credentialing; claims and prior authorization status; consent registries | /industries/blockchain-development-healthcare, /services/healthcare-data-exchange-blockchain |
+| bank settlement, tokenized deposits | /services/blockchain-consulting-banks |
 | public records requests; government records | Tallahassee; government industry page |
 | security incident and breach notice records | Augusta |
 | fund commitments and capital calls | West Palm Beach |

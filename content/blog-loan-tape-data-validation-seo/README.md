@@ -1,7 +1,7 @@
 # Blog package — Loan Tape Data Validation
 
 - **URL:** /blogs/loan-tape-data-validation
-- **Supports:** /service/asset-tokenization-multi-tranche-architecture
+- **Supports:** /services/asset-tokenization-multi-tranche-architecture
 - **Primary keyword:** loan tape data validation
 - **Status:** implemented and validated locally on 16 December 2026. Not committed, pushed or deployed.
 

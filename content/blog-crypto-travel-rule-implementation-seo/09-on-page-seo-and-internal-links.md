@@ -18,15 +18,15 @@
 
 | Target | Anchor |
 |---|---|
-| /service/crypto-exchange-kyc-aml | "crypto exchange KYC and onboarding pipeline" |
-| /service/crypto-exchange-kyc-aml | "KYC and identity verification layer for crypto exchanges" |
-| /service/crypto-exchange-aml-compliance | "crypto exchange AML compliance" |
-| /service/crypto-exchange-regulatory-strategy | "regulatory strategy" |
-| /service/crypto-exchange-development | CTA link |
+| /services/crypto-exchange-kyc-aml | "crypto exchange KYC and onboarding pipeline" |
+| /services/crypto-exchange-kyc-aml | "KYC and identity verification layer for crypto exchanges" |
+| /services/crypto-exchange-aml-compliance | "crypto exchange AML compliance" |
+| /services/crypto-exchange-regulatory-strategy | "regulatory strategy" |
+| /services/crypto-exchange-development | CTA link |
 | /blogs/crypto-aml-red-flags | CTA link |
 
 The blog template also adds the related service cards from data/blogs.ts (KYC and AML pages).
 
-**Inbound links:** none added. Editing service pages was out of scope. Recommended later: from the Travel Rule section on /service/crypto-exchange-aml-compliance and from the "How the KYC Integration Is Built" section on /service/crypto-exchange-kyc-aml.
+**Inbound links:** none added. Editing service pages was out of scope. Recommended later: from the Travel Rule section on /services/crypto-exchange-aml-compliance and from the "How the KYC Integration Is Built" section on /services/crypto-exchange-kyc-aml.
 
 **FAQPage note:** Google limits FAQ rich results to authoritative government and health sites, so the FAQPage markup is unlikely to produce a rich result here. The site template emits it on every blog post.

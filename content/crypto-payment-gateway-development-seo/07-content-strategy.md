@@ -12,7 +12,7 @@ The gateway build partner that decides who holds the money before writing code, 
 | `/industries/blockchain-for-small-business` | Processor-first acceptance for small firms | Sends readers who outgrow processors; links back |
 | `/howto/how-to-accept-crypto-payments` | Setup steps for merchants | Build scope and vendor selection |
 | `/listicles/best-crypto-payment-gateways` | Processor comparison and fees | Names processors only as the "buy" option |
-| `/service/crypto-exchange-aml-compliance` | Monitoring, screening, Travel Rule systems | Mentions them as gateway requirements; links |
+| `/services/crypto-exchange-aml-compliance` | Monitoring, screening, Travel Rule systems | Mentions them as gateway requirements; links |
 
 ## Outline
 

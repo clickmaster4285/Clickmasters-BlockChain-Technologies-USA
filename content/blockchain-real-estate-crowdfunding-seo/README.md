@@ -1,6 +1,6 @@
 # Real Estate Crowdfunding on Blockchain (service page): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-real-estate-crowdfunding (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-real-estate-crowdfunding (URL unchanged)
 **Prepared:** 10 December 2026
 **Status:** twin check first (not a twin: every real estate sibling package assigns "real estate crowdfunding (blockchain)" to this URL and covers Reg CF in one row or FAQ only; no redirect), then the full package. Registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title override added, description override added) and built (16 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (802/0/0), `check-titles` and `tsc` pass. **Render-checked** on a dev server started on port 3110 and stopped afterwards. Not committed, staged or deployed.
 

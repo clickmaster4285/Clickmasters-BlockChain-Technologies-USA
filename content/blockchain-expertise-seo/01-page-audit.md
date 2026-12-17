@@ -1,7 +1,7 @@
 # 01 — Page Audit
 
 **Date:** 7 December 2026
-**Target:** new URL `/service/blockchain-expertise`, inner page of the "Why ClickMasters › Our Difference" pillar.
+**Target:** new URL `/services/blockchain-expertise`, inner page of the "Why ClickMasters › Our Difference" pillar.
 
 ## 1. Before
 
@@ -11,7 +11,7 @@
 
 ## 2. Scope decision
 
-`/service/blockchain-engineering` already covers service tracks, system layers, lifecycle and the vendor comparison. To avoid duplicating it, this page covers **depth**: the hard problems we handle, sector-specific difficulties, how expertise shows in a project, and its limits.
+`/services/blockchain-engineering` already covers service tracks, system layers, lifecycle and the vendor comparison. To avoid duplicating it, this page covers **depth**: the hard problems we handle, sector-specific difficulties, how expertise shows in a project, and its limits.
 
 ## 3. Constraints applied
 

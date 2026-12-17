@@ -2,8 +2,8 @@
 
 | Query family | Owner | This article |
 |---|---|---|
-| multi-tranche tokenization; tranche tokens; waterfall smart contract; OC/IC triggers | /service/asset-tokenization-multi-tranche-architecture | Links twice ("multi-tranche tokenization architecture", "tokenized private-credit waterfall architecture"). Explains triggers and waterfalls only as consumers of input data |
-| asset tokenization platform | /service/asset-tokenization-platform | One link from the CTA; listing card |
+| multi-tranche tokenization; tranche tokens; waterfall smart contract; OC/IC triggers | /services/asset-tokenization-multi-tranche-architecture | Links twice ("multi-tranche tokenization architecture", "tokenized private-credit waterfall architecture"). Explains triggers and waterfalls only as consumers of input data |
+| asset tokenization platform | /services/asset-tokenization-platform | One link from the CTA; listing card |
 | oracle integration | /process/blockchain-oracle-integration | One link (signed feeds move trust, do not create it) |
 | smart contract security checklist; technical due diligence | /tools/… | One link each from the CTA |
 | loan tape data validation; loan data reconciliation; data lineage | **This article** (no other owner) | Primary |

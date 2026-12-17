@@ -1,6 +1,6 @@
 # NFT Development Company — SEO Audit and Changes (12 December 2026)
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/nft-development-company
+**Page:** https://clickmastersblockchaintechnologies.com/services/nft-development-company
 **Source:** `content/nft-development-company-seo/06-new-nft-development-company-content.md` (pages.mjs key `nft-development-company`)
 **Supporting blog:** /blogs/nft-marketplace-architecture
 **Status:** changes made locally, build passes. Not committed or deployed.
@@ -25,8 +25,8 @@ No volume, difficulty or CPC data: Ubersuggest needs re-authorization and no GSC
 | Group | Owner |
 |---|---|
 | NFT development company, NFT development services, NFT development, custom NFT development, NFT platform/solution development | This page |
-| NFT smart contract development | This page section; contract-only engagements link to /service/smart-contract-development#nft-smart-contract-development |
-| NFT marketplace development | This page section; contract detail on /service/nft-marketplace-smart-contract; architecture on the new blog |
+| NFT smart contract development | This page section; contract-only engagements link to /services/smart-contract-development#nft-smart-contract-development |
+| NFT marketplace development | This page section; contract detail on /services/nft-marketplace-smart-contract; architecture on the new blog |
 | NFT minting platform, collection, launchpad, utility, ticketing, membership, loyalty, gaming, enterprise | Sections and the engagement table on this page |
 | NFT art platform, game asset royalties, royalty enforcement | Existing specialist pages |
 | NFT development cost | /cost/nft-development-cost |
@@ -73,7 +73,7 @@ Unchanged: title, meta description, H1, URL, technical sections, FAQs, images.
 
 **/hire/hire-nft-developer (`data/hire.js`):** "royalty enforcement (EIP-2981)" → "royalty information (ERC-2981) and royalty payout logic".
 
-Checked and consistent, no change: /process/nft-royalty-mechanics, /service/nft-royalty-enforcement-architecture, /service/nft-marketplace-smart-contract, /service/nft-art-platform-development, /service/nft-game-asset-royalties, /howto/how-to-launch-nft-collection, /tools/nft-launch-checklist, /howto/how-to-implement-multichain-nft, /comparison/ipfs-vs-arweave-vs-on-chain-nft. All of them already link to this page.
+Checked and consistent, no change: /process/nft-royalty-mechanics, /services/nft-royalty-enforcement-architecture, /services/nft-marketplace-smart-contract, /services/nft-art-platform-development, /services/nft-game-asset-royalties, /howto/how-to-launch-nft-collection, /tools/nft-launch-checklist, /howto/how-to-implement-multichain-nft, /comparison/ipfs-vs-arweave-vs-on-chain-nft. All of them already link to this page.
 
 ## 6. Owner decisions
 

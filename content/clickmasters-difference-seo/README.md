@@ -1,6 +1,6 @@
 # The ClickMasters Difference (Why ClickMasters › Our Difference pillar): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/clickmasters-difference
+**Page:** https://clickmastersblockchaintechnologies.com/services/clickmasters-difference
 **Prepared:** 7 December 2026
 **Status:** registered (`pages.mjs`, `data/content-pages/index.ts`, title and description overrides), nav "Our Difference" heading linked, built (10 sections, 8 FAQs), render-checked on the local dev server (HTML, links, schema). 6 original images. 5 sibling pillars link here. Not browser-checked, committed or deployed.
 
@@ -24,10 +24,10 @@
 
 ## The map
 
-- **Our Difference** (nav heading) → `/service/clickmasters-difference`
-  - Why Choose ClickMasters → `/#why-choose-us` today → planned `/service/why-choose-clickmasters`
-  - Our Expertise → `/#dominate` today → planned `/service/blockchain-expertise`
-  - Technology Advantage → `/#tech-stack` today → planned `/service/blockchain-technology-stack`
+- **Our Difference** (nav heading) → `/services/clickmasters-difference`
+  - Why Choose ClickMasters → `/#why-choose-us` today → planned `/services/why-choose-clickmasters`
+  - Our Expertise → `/#dominate` today → planned `/services/blockchain-expertise`
+  - Technology Advantage → `/#tech-stack` today → planned `/services/blockchain-technology-stack`
 
 The pillar targets **"blockchain development partner"** only. Each inner page's keywords are reserved in file 03 §4 and kept out of the pillar's headings and anchors.
 

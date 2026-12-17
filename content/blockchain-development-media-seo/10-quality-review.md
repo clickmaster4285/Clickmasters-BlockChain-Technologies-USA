@@ -88,7 +88,7 @@ File 02 scored competitors on this same rubric. Best commercial competitor: **Ev
 
 ## 7. Unresolved issues
 
-- `/service/blockchain-development-media` duplicates this page and repeats the sampling FAQ (file 05 §3).
+- `/services/blockchain-development-media` duplicates this page and repeats the sampling FAQ (file 05 §3).
 - `/comparison/blockchain-media-entertainment` competes on title and carries unsourced market sizes (file 05 §4).
 - Royal's wind-down date and Sound.xyz's maintenance-mode date not confirmed from primary statements.
 - Phonorecords V streaming rates unresolved as of the latest coverage found (Oct 2026).

@@ -17,6 +17,6 @@
 12. How We Build It: four ways to work, six steps, ownership, cost link.
 13. Related, FAQ (10), CTA.
 
-**Linking:** up to `/service/asset-tokenization-platform`; across to the industry page, REIT, crowdfunding, multi-tranche, legal structure, Reg D/A+/CF comparison, how-to; down/out to cost, audit process, key management, due diligence, post-launch support, hire page, illustrative case; partner pages for Fireblocks, OpenZeppelin, Trail of Bits, Certora, Cooley. External links go to the SEC, eCFR/US Code (Cornell LII), IRS/Treasury, FinCEN, White House, city/county governments, WAM, EIPs and GitHub, plus one law-firm summary where the SEC release was not opened.
+**Linking:** up to `/services/asset-tokenization-platform`; across to the industry page, REIT, crowdfunding, multi-tranche, legal structure, Reg D/A+/CF comparison, how-to; down/out to cost, audit process, key management, due diligence, post-launch support, hire page, illustrative case; partner pages for Fireblocks, OpenZeppelin, Trail of Bits, Certora, Cooley. External links go to the SEC, eCFR/US Code (Cornell LII), IRS/Treasury, FinCEN, White House, city/county governments, WAM, EIPs and GitHub, plus one law-firm summary where the SEC release was not opened.
 
 **Tone:** plain US English, CFO/CTO reading level, no hype words, measured claims ("not a rule", "a proposal, not final"), no legal advice, no prices.

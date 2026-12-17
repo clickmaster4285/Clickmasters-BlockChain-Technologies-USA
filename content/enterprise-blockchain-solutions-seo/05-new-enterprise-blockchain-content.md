@@ -89,11 +89,11 @@ Treat these as heuristics, not hard rules. The number of organizations matters l
 
 ## Our Enterprise Blockchain Development Services
 
-Working with an enterprise blockchain development company usually means several of these services. Some clients come to us for one, such as an architecture review, or help integrating an existing network with SAP. Enterprise work is one part of what we do as a [private blockchain development company](/service/blockchain-development-services) that also builds on public chains.
+Working with an enterprise blockchain development company usually means several of these services. Some clients come to us for one, such as an architecture review, or help integrating an existing network with SAP. Enterprise work is one part of what we do as a [private blockchain development company](/services/blockchain-development-services) that also builds on public chains.
 
 ### Enterprise Blockchain Consulting and Use-Case Validation
 
-Before any code, we map the business process end to end. We identify which parties write which data, and we quantify where the friction actually sits. The outcome is a clear recommendation: proceed with blockchain, use a simpler architecture, or run a limited proof of concept to settle open questions. Our [blockchain consulting services](/service/blockchain-consulting) cover this stage in depth, including stakeholder workshops and business-case modelling.
+Before any code, we map the business process end to end. We identify which parties write which data, and we quantify where the friction actually sits. The outcome is a clear recommendation: proceed with blockchain, use a simpler architecture, or run a limited proof of concept to settle open questions. Our [blockchain consulting services](/services/blockchain-consulting) cover this stage in depth, including stakeholder workshops and business-case modelling.
 
 ### Blockchain Architecture and Platform Selection
 
@@ -101,15 +101,15 @@ We define the network topology, node ownership, consensus model, identity scheme
 
 ### Permissioned and Private Blockchain Development
 
-We build permissioned networks on Hyperledger Fabric and Hyperledger Besu. That covers certificate authorities and membership services, channel and collection design for data segregation, validator and peer configuration, and environment automation from development through production. For Fabric specifically, see our [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) service, which covers production deployment on Kubernetes.
+We build permissioned networks on Hyperledger Fabric and Hyperledger Besu. That covers certificate authorities and membership services, channel and collection design for data segregation, validator and peer configuration, and environment automation from development through production. For Fabric specifically, see our [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) service, which covers production deployment on Kubernetes.
 
 ### Consortium Network Design and Governance
 
-Technology is rarely what stalls a consortium. Disagreement is. Who approves a new member? Who can upgrade a contract? How are infrastructure costs shared? What happens when a member leaves? We help founding members answer those questions and encode the answers in the network's policies and operating procedures. Learn more about [enterprise blockchain governance](/service/enterprise-blockchain-governance) and how to design consortiums that last.
+Technology is rarely what stalls a consortium. Disagreement is. Who approves a new member? Who can upgrade a contract? How are infrastructure costs shared? What happens when a member leaves? We help founding members answer those questions and encode the answers in the network's policies and operating procedures. Learn more about [enterprise blockchain governance](/services/enterprise-blockchain-governance) and how to design consortiums that last.
 
 ### Smart Contract and Chaincode Development
 
-Business rules become code: approval chains, settlement conditions, eligibility checks, asset lifecycles. We write chaincode for Fabric (Go, Node.js or Java) and Solidity contracts for Besu and other EVM networks. Code is tested for correctness, determinism and access control, and written so your own engineers can maintain it. Our [smart contract development](/service/smart-contract-development) team handles both permissioned and public-chain contracts.
+Business rules become code: approval chains, settlement conditions, eligibility checks, asset lifecycles. We write chaincode for Fabric (Go, Node.js or Java) and Solidity contracts for Besu and other EVM networks. Code is tested for correctness, determinism and access control, and written so your own engineers can maintain it. Our [smart contract development](/services/smart-contract-development) team handles both permissioned and public-chain contracts.
 
 ### Enterprise Blockchain Integration
 
@@ -117,12 +117,12 @@ A ledger nobody's systems talk to is a science project. We build the integration
 
 ### Enterprise Asset Tokenization
 
-For organizations that want to represent real-world assets, receivables or internal value as digital tokens with controlled transfer rules, we design token models, permissioned transfer logic and the surrounding issuance and investor workflows. Our [asset tokenization platform](/service/asset-tokenization-platform) service covers real estate, private equity and other real-world assets.
+For organizations that want to represent real-world assets, receivables or internal value as digital tokens with controlled transfer rules, we design token models, permissioned transfer logic and the surrounding issuance and investor workflows. Our [asset tokenization platform](/services/asset-tokenization-platform) service covers real estate, private equity and other real-world assets.
 [CONFIRM: that enterprise-grade, permissioned tokenization (e.g. compliance-restricted tokens on Besu) is in scope, not only public-chain RWA platforms.]
 
 ### Applications, Dashboards and APIs
 
-Participants need usable interfaces: operator consoles, partner portals, audit dashboards and APIs for systems that can't run a node. We build web applications on top of the network and, where field staff or customers need it, [Web3 mobile apps](/service/web3-mobile-app-development).
+Participants need usable interfaces: operator consoles, partner portals, audit dashboards and APIs for systems that can't run a node. We build web applications on top of the network and, where field staff or customers need it, [Web3 mobile apps](/services/web3-mobile-app-development).
 
 ### Infrastructure, Deployment and Ongoing Operations
 
@@ -165,7 +165,7 @@ Corda was built for regulated finance. Rather than broadcasting transactions, it
 
 ### When to Look Beyond These Platforms
 
-- **Your own application-specific chain:** if you need sovereign control of the chain's rules and economics, a [Cosmos SDK appchain](/service/cosmos-sdk-appchain-development) may fit better than a permissioned framework.
+- **Your own application-specific chain:** if you need sovereign control of the chain's rules and economics, a [Cosmos SDK appchain](/services/cosmos-sdk-appchain-development) may fit better than a permissioned framework.
 - **Public-chain anchoring:** some private networks periodically publish a hash of their state to a public blockchain, so outsiders can verify records without seeing them.
 - **Interoperability:** networks that must exchange assets or data with other ledgers can use integration frameworks such as Hyperledger Cacti or purpose-built bridges, each with its own security trade-offs.
 
@@ -246,7 +246,7 @@ The strongest use cases share a pattern: several organizations, a shared process
 
 **The challenge:** bilateral and multi-bank processes, such as syndicated loans, interbank settlement and KYC information sharing, rely on messages, spreadsheets and repeated checks at each institution.
 **How blockchain helps:** a shared ledger gives all parties the same view of positions and obligations, smart contracts can automate settlement conditions, and tokenized deposits or securities can move with clear ownership records.
-**Limitations:** regulatory approval, integration with core banking systems and the willingness of counterparties to join a shared network usually determine success more than the technology. Explore [enterprise blockchain for banking](/service/enterprise-blockchain-banking) and broader [blockchain for financial services](/industries/blockchain-development-finance).
+**Limitations:** regulatory approval, integration with core banking systems and the willingness of counterparties to join a shared network usually determine success more than the technology. Explore [enterprise blockchain for banking](/services/enterprise-blockchain-banking) and broader [blockchain for financial services](/industries/blockchain-development-finance).
 
 ### Trade Finance
 
@@ -270,7 +270,7 @@ The strongest use cases share a pattern: several organizations, a shared process
 
 **The challenge:** patient consent, credentials and data-sharing agreements between hospitals, payers, labs and researchers are fragmented, and every exchange must be auditable.
 **How blockchain helps:** the ledger can record consent, access events and data-sharing permissions, giving all parties a common audit trail. Clinical data itself stays in existing systems.
-**Limitations:** protected health information should not be written to a ledger. Health-data regulations still apply in full, and integration with EHR systems requires standards such as HL7 FHIR. Learn about [healthcare data exchange on blockchain](/service/healthcare-data-exchange-blockchain) and [blockchain for healthcare](/industries/blockchain-development-healthcare).
+**Limitations:** protected health information should not be written to a ledger. Health-data regulations still apply in full, and integration with EHR systems requires standards such as HL7 FHIR. Learn about [healthcare data exchange on blockchain](/services/healthcare-data-exchange-blockchain) and [blockchain for healthcare](/industries/blockchain-development-healthcare).
 
 ### Insurance
 

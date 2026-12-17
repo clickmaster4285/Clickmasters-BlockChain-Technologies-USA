@@ -1,6 +1,6 @@
 # Blockchain for Regenerative Agriculture (service page): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-regenerative-agriculture (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-regenerative-agriculture (URL unchanged)
 **Prepared:** 9 December 2026
 **Status:** twin check first (the agriculture industry page delegates regenerative and soil carbon work to this page and links here three times; no carbon credit service page exists), so **keep, no redirect**, on a narrower angle: regenerative practice verification, soil carbon MRV evidence and farm credit and inset records. Full package written, registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, description override; title override already correct) and built (13 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (782/0/0), `check-titles` and `tsc` pass. **Render-checked** on the repo's running `next dev` (port 3000, left running). Not committed or deployed.
 

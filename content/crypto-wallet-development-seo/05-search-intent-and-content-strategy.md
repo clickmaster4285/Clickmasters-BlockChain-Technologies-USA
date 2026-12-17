@@ -12,7 +12,7 @@
 | Audience | Crypto startups, fintechs, exchanges, DeFi/Web3 teams, institutions and enterprises (see `04`) |
 | Conversion goal | Book a strategy call (/contact), framed as a **custody and architecture conversation** |
 | Secondary conversions | Read the cost guide; visit satellite pages (hardware, biometric, social recovery, Fireblocks, push notifications) |
-| URL | Keep `https://clickmastersblockchaintechnologies.com/service/crypto-wallet-development` unchanged |
+| URL | Keep `https://clickmastersblockchaintechnologies.com/services/crypto-wallet-development` unchanged |
 
 ## 2. Positioning
 

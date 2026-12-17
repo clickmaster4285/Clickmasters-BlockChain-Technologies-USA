@@ -6,8 +6,8 @@
 - Canonical: self. Breadcrumb Home > Blog > page. Schema from template: Organization, WebSite, BreadcrumbList, BlogPosting, FAQPage (9). No duplicates.
 
 Internal links out (body):
-- /service/blockchain-medical-device-manufacturer x3, anchors: "blockchain for medical device manufacturers" (intro), "medical device blockchain traceability" (blockchain section), "See how we build device traceability systems" (CTA)
-- /service/blockchain-development-pharmaceutical, /blogs/pharmaceutical-traceability-drill, /industries/blockchain-development-supply-chain, /industries/blockchain-development-healthcare, /service/blockchain-qa-testing-strategy
+- /services/blockchain-medical-device-manufacturer x3, anchors: "blockchain for medical device manufacturers" (intro), "medical device blockchain traceability" (blockchain section), "See how we build device traceability systems" (CTA)
+- /services/blockchain-development-pharmaceutical, /blogs/pharmaceutical-traceability-drill, /industries/blockchain-development-supply-chain, /industries/blockchain-development-healthcare, /services/blockchain-qa-testing-strategy
 - Listing card services: medical device service page, pharmaceutical blockchain.
 
 Inbound links: added later at the owner's request, from the service page's "When Blockchain Is Not the Right Fit" data-quality bullet and its Related list.

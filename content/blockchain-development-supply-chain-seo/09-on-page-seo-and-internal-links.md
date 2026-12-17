@@ -64,19 +64,19 @@ Eight original diagrams (hero, six in-section, OG). Files, sizes and alt text ar
 | 3 | /industries/blockchain-development-retail | blockchain development for retail | Covers H2 | Routes consumer retail intent |
 | 4 | /listicles/best-blockchain-use-cases-supply-chain | best blockchain use cases for supply chain | Deployments H2 | Informational companion |
 | 5 | /process/blockchain-oracle-integration | blockchain oracle integration process | Failure mode 2; FAQ 9 | Data capture depth |
-| 6 | /service/blockchain-development-food-safety | blockchain for food and beverage companies | FSMA use case | Sector depth |
-| 7 | /service/blockchain-development-pharmaceutical | blockchain for pharmaceutical manufacturers | DSCSA use case | Sector depth |
+| 6 | /services/blockchain-development-food-safety | blockchain for food and beverage companies | FSMA use case | Sector depth |
+| 7 | /services/blockchain-development-pharmaceutical | blockchain for pharmaceutical manufacturers | DSCSA use case | Sector depth |
 | 8 | /case-studies/case-study-supply-chain-blockchain-pharma | illustrative DSCSA traceability scenario | Use cases (end) | Worked example, labelled illustrative |
 | 9 | /cost/enterprise-blockchain-cost | enterprise blockchain cost guide | Standards H2; Cost H2; FAQ 1 | Pricing source |
 | 10 | /comparison/public-vs-private-blockchain-enterprise | public vs private blockchain comparison for enterprises | Platform H2 | Decision support |
-| 11 | /service/hyperledger-fabric-network-setup | Hyperledger Fabric network setup | Platform H2 | Build service |
+| 11 | /services/hyperledger-fabric-network-setup | Hyperledger Fabric network setup | Platform H2 | Build service |
 | 12 | /process/enterprise-blockchain-governance | enterprise blockchain governance process | Method H2 | Governance depth |
 | 13 | /process/smart-contract-audit-process | smart contract audit process | Method H2 | Review depth |
-| 14 | /service/blockchain-consulting | Blockchain consulting | Related H2 | Pre-build engagement |
+| 14 | /services/blockchain-consulting | Blockchain consulting | Related H2 | Pre-build engagement |
 | 15 | /resources/enterprise-blockchain-vendor-evaluation | Enterprise blockchain vendor evaluation | Related H2 | Buyer due diligence |
 | + | /contact | contact our team; Book a Free Strategy Call | FAQ 12; CTA | Conversion |
 
-Not linked on purpose: `/service/blockchain-development-supply-chain` (duplicate intent, file 05) and `/calculators/supply-chain-blockchain-roi-calculator` (unverified meta claim).
+Not linked on purpose: `/services/blockchain-development-supply-chain` (duplicate intent, file 05) and `/calculators/supply-chain-blockchain-roi-calculator` (unverified meta claim).
 
 ## 7. Inbound links to add (owner action)
 
@@ -85,8 +85,8 @@ Not linked on purpose: `/service/blockchain-development-supply-chain` (duplicate
 | /industries/blockchain-development-logistics | multi-party product traceability | Where it mentions FSMA or traceability |
 | /industries/blockchain-development-agriculture | supply chain traceability beyond the farm | Traceability section |
 | /industries/blockchain-development-retail | manufacturer-side serialization and provenance | Authenticity section |
-| /service/blockchain-development-food-safety | blockchain development for supply chain | Intro |
-| /service/blockchain-development-pharmaceutical | DSCSA traceability across trading partners | DSCSA mention |
+| /services/blockchain-development-food-safety | blockchain development for supply chain | Intro |
+| /services/blockchain-development-pharmaceutical | DSCSA traceability across trading partners | DSCSA mention |
 | /listicles/best-blockchain-use-cases-supply-chain | supply chain blockchain development | Conclusion |
 | /cost/enterprise-blockchain-cost | supply chain traceability projects | "Supply chain traceability" row |
 

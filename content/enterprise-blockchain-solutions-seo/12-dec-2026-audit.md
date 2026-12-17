@@ -6,7 +6,7 @@ Source: 05-new-enterprise-blockchain-content.md → data/content-pages/enterpris
 ## 1. Where the outdated content came from
 
 - **The live page.** It is rendered from the content page above. It already used QBFT and carried no "since 2022" or "FedRAMP-ready" claims.
-- **The service directory.** /service cards, related-link cards and the legacy fallback all read `data/services.ts` (id 7, slug enterprise-blockchain-solutions). That record still had:
+- **The service directory.** /services cards, related-link cards and the legacy fallback all read `data/services.ts` (id 7, slug enterprise-blockchain-solutions). That record still had:
   - credibility "Enterprise since 2022" and "FedRAMP-ready";
   - a featured answer with "private Ethereum networks (Besu) with IBFT consensus", plus unsourced pilot and full-network prices and timelines (12–18 and 28–44 weeks);
   - the list item "IBFT 2.0 consensus";
@@ -105,7 +105,7 @@ Source: 05-new-enterprise-blockchain-content.md → data/content-pages/enterpris
 | Blog | /services/enterprise-blockchain-solutions (×3) | enterprise blockchain solutions / development / services | Parent service |
 | Blog | governance, cost guide, DB comparison, Ethereum vs Fabric, Fabric setup how-to, integration how-to, business case how-to, choose-company blog | Descriptive anchors | Specialist ownership |
 
-The page's existing links (governance, Fabric setup, banking, insurance, DB comparison, public vs private, Ethereum vs Fabric, cost guide, process) were all kept. /service/blockchain-integration and /service/enterprise-blockchain-insurance aren't routes; the page uses /industries/blockchain-development-insurance and its own #integration section.
+The page's existing links (governance, Fabric setup, banking, insurance, DB comparison, public vs private, Ethereum vs Fabric, cost guide, process) were all kept. /services/blockchain-integration and /services/enterprise-blockchain-insurance aren't routes; the page uses /industries/blockchain-development-insurance and its own #integration section.
 
 ## 6. Owner decisions needed
 - **Contact form:** the brief suggests adding qualification fields. The form is site-wide (/contact), so I didn't change it; the page's final CTA now lists what to include. If you want real fields, approve a site-wide form change.

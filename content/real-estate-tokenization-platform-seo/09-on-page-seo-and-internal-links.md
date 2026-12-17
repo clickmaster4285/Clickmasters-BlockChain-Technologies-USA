@@ -7,7 +7,7 @@
 | SEO title | Real Estate Tokenization Platform Development \| Clickmasters | 60 |
 | Meta description | Real estate tokenization platform development: property SPV tokens, ERC-3643 transfer rules, investor onboarding, rent payouts, registers and exits. | 148 |
 | H1 | Real Estate Tokenization Platform Development: SPVs, Investors and Rent Payouts | 79 |
-| URL | /service/real-estate-tokenization-platform (unchanged) | — |
+| URL | /services/real-estate-tokenization-platform (unchanged) | — |
 | Breadcrumb | Home › Services › Real Estate Tokenization Platform | — |
 | Kicker / navLabel | Asset Tokenization / Real Estate Tokenization Platform | — |
 | OG image | /images/real-estate-tokenization-platform/og-real-estate-tokenization-platform.webp | 1200×630 |
@@ -28,15 +28,15 @@ H1 → What a Real Estate Tokenization Platform Does · What Changed in 2025 and
 
 ## 4. Map position
 
-Depth page under What We Do › Blockchain Engineering › Asset Tokenization (pillar `/service/asset-tokenization-platform`). No nav item and no pillar card (file 05 §4).
+Depth page under What We Do › Blockchain Engineering › Asset Tokenization (pillar `/services/asset-tokenization-platform`). No nav item and no pillar card (file 05 §4).
 
 ## 5. Internal links (21 unique paths in body, all 200 on 8 Dec 2026; 61 unique hrefs incl. site chrome, all 200)
 
-/contact; /service/asset-tokenization-platform; /service/blockchain-reit-tokenization; /service/asset-tokenization-multi-tranche-architecture; /process/asset-tokenization-legal-structure; /comparison/regulation-d-vs-regulation-a-plus-vs-cf; /partners/blockchain-partner-fireblocks; /partners/blockchain-partner-openzeppelin; /industries/blockchain-development-real-estate (×3); /partners/partners-trail-of-bits; /partners/partners-certora; /process/smart-contract-audit-process; /process/crypto-wallet-key-management; /tools/blockchain-technical-due-diligence; /partners/partners-blockchain-legal-counsel; /service/blockchain-post-launch-support; /cost/asset-tokenization-cost; /howto/how-to-tokenize-real-estate; /service/blockchain-real-estate-crowdfunding; /hire/hire-security-token-developer; /case-studies/case-study-real-estate-tokenization.
+/contact; /services/asset-tokenization-platform; /services/blockchain-reit-tokenization; /services/asset-tokenization-multi-tranche-architecture; /process/asset-tokenization-legal-structure; /comparison/regulation-d-vs-regulation-a-plus-vs-cf; /partners/blockchain-partner-fireblocks; /partners/blockchain-partner-openzeppelin; /industries/blockchain-development-real-estate (×3); /partners/partners-trail-of-bits; /partners/partners-certora; /process/smart-contract-audit-process; /process/crypto-wallet-key-management; /tools/blockchain-technical-due-diligence; /partners/partners-blockchain-legal-counsel; /services/blockchain-post-launch-support; /cost/asset-tokenization-cost; /howto/how-to-tokenize-real-estate; /services/blockchain-real-estate-crowdfunding; /hire/hire-security-token-developer; /case-studies/case-study-real-estate-tokenization.
 
-**Inbound (existing):** `/service/asset-tokenization-platform` ("real estate tokenization platform"), `/industries/blockchain-development-real-estate` ("real estate tokenization platform service", "Real estate tokenization platform"), `/listicles/best-blockchain-use-cases-real-estate` ("real estate tokenization platform"), `/solution` ("Real estate tokenization platform"), `/service/web3-digital-assets` ("real estate tokenization"), `/service` listing card, related cards on REIT, cost and case-study pages.
+**Inbound (existing):** `/services/asset-tokenization-platform` ("real estate tokenization platform"), `/industries/blockchain-development-real-estate` ("real estate tokenization platform service", "Real estate tokenization platform"), `/listicles/best-blockchain-use-cases-real-estate` ("real estate tokenization platform"), `/solution` ("Real estate tokenization platform"), `/services/web3-digital-assets` ("real estate tokenization"), `/services` listing card, related cards on REIT, cost and case-study pages.
 
-**Recommended inbound changes (not actioned):** update the `/service` listing card text (legacy title/excerpt from `data/services.ts`, file 05 §5.1). If `/service/blockchain-development-real-estate` is redirected to the industry page, no link change is needed here.
+**Recommended inbound changes (not actioned):** update the `/services` listing card text (legacy title/excerpt from `data/services.ts`, file 05 §5.1). If `/services/blockchain-development-real-estate` is redirected to the industry page, no link change is needed here.
 
 **External (23 unique, 26 links):** sec.gov ×7, law.cornell.edu ×5, eips.ethereum.org ×2, GitHub, home.treasury.gov, delcode.delaware.gov, fincen.gov, whitehouse.gov, detroitmi.gov, bergencountyclerk.gov, wam.ae, wilmerhale.com. Primary sources except one law-firm summary of an SEC proposal.
 

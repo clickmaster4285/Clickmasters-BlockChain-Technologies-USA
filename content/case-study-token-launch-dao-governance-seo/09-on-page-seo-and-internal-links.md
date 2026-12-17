@@ -15,7 +15,7 @@
 
 ## Internal links (all 200 on localhost, 4 Dec 2026)
 
-/contact, /process/smart-contract-audit-process, /howto/how-to-launch-a-token, /process/dao-governance-design, /calculators/tools-token-economics-simulator, /case-studies/case-study-gamefi-tokenomics-bear-market, /service/smart-contract-development, /example-engagements, /case-studies. In-page anchor: #results.
+/contact, /process/smart-contract-audit-process, /howto/how-to-launch-a-token, /process/dao-governance-design, /calculators/tools-token-economics-simulator, /case-studies/case-study-gamefi-tokenomics-bear-market, /services/smart-contract-development, /example-engagements, /case-studies. In-page anchor: #results.
 
 External: arXiv 2312.02752 (airdrop study), OpenZeppelin governance docs.
 

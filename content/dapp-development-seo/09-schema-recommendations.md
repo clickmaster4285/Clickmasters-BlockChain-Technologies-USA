@@ -36,13 +36,13 @@ Recommended implementation: one `<script type="application/ld+json">` block usin
     },
     {
       "@type": "WebPage",
-      "@id": "https://clickmastersblockchaintechnologies.com/service/dapp-development#webpage",
-      "url": "https://clickmastersblockchaintechnologies.com/service/dapp-development",
+      "@id": "https://clickmastersblockchaintechnologies.com/services/dapp-development#webpage",
+      "url": "https://clickmastersblockchaintechnologies.com/services/dapp-development",
       "name": "DApp Development Services | Production-Grade UX | ClickMasters",
       "description": "DApp development from smart contracts to wallet onboarding. ClickMasters builds decentralized apps with clear transactions, fast data and production-grade UX.",
       "isPartOf": { "@id": "https://clickmastersblockchaintechnologies.com/#website" },
-      "about": { "@id": "https://clickmastersblockchaintechnologies.com/service/dapp-development#service" },
-      "breadcrumb": { "@id": "https://clickmastersblockchaintechnologies.com/service/dapp-development#breadcrumb" },
+      "about": { "@id": "https://clickmastersblockchaintechnologies.com/services/dapp-development#service" },
+      "breadcrumb": { "@id": "https://clickmastersblockchaintechnologies.com/services/dapp-development#breadcrumb" },
       "inLanguage": "en-US"
     },
     {
@@ -54,12 +54,12 @@ Recommended implementation: one `<script type="application/ld+json">` block usin
     },
     {
       "@type": "Service",
-      "@id": "https://clickmastersblockchaintechnologies.com/service/dapp-development#service",
+      "@id": "https://clickmastersblockchaintechnologies.com/services/dapp-development#service",
       "name": "DApp Development",
       "serviceType": "Decentralized application development",
       "description": "Full-stack decentralized application development: smart contracts, Web3 frontend and backend, wallet integration, blockchain indexing, testing, deployment and maintenance, with a focus on production-grade user experience.",
       "provider": { "@id": "https://clickmastersblockchaintechnologies.com/#organization" },
-      "url": "https://clickmastersblockchaintechnologies.com/service/dapp-development",
+      "url": "https://clickmastersblockchaintechnologies.com/services/dapp-development",
       "areaServed": "[CONFIRM: e.g. \"US\" or \"Worldwide\"]",
       "audience": {
         "@type": "BusinessAudience",
@@ -86,11 +86,11 @@ Recommended implementation: one `<script type="application/ld+json">` block usin
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://clickmastersblockchaintechnologies.com/service/dapp-development#breadcrumb",
+      "@id": "https://clickmastersblockchaintechnologies.com/services/dapp-development#breadcrumb",
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://clickmastersblockchaintechnologies.com/" },
         { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://clickmastersblockchaintechnologies.com/service" },
-        { "@type": "ListItem", "position": 3, "name": "DApp Development", "item": "https://clickmastersblockchaintechnologies.com/service/dapp-development" }
+        { "@type": "ListItem", "position": 3, "name": "DApp Development", "item": "https://clickmastersblockchaintechnologies.com/services/dapp-development" }
       ]
     }
   ]
@@ -120,7 +120,7 @@ Example, first two questions only. Extend with all 15 visible Q&As if implemente
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "@id": "https://clickmastersblockchaintechnologies.com/service/dapp-development#faq",
+  "@id": "https://clickmastersblockchaintechnologies.com/services/dapp-development#faq",
   "mainEntity": [
     {
       "@type": "Question",

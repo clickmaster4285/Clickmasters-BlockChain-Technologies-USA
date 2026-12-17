@@ -7,7 +7,7 @@ Meta description: How to run a pharmaceutical mock recall that tests lot distrib
 URL: /blogs/pharmaceutical-traceability-drill
 Breadcrumb: Home › Blog › Pharmaceutical Traceability Drill
 Primary keyword: pharmaceutical mock recall; secondary: pharmaceutical traceability drill, recall readiness, drug recall exercise, mock recall procedure, DSCSA tracing request, lot-level traceability, distribution records for recall
-Supports: /service/blockchain-development-pharmaceutical (keeps "pharmaceutical blockchain", "DSCSA blockchain", "EPCIS blockchain"). Not targeted: DSCSA explainer, EPCIS guide, product verification/VRS, GMP data integrity (service page), "DSCSA blockchain case study" (case study), supply chain traceability head terms (/industries/blockchain-development-supply-chain)
+Supports: /services/blockchain-development-pharmaceutical (keeps "pharmaceutical blockchain", "DSCSA blockchain", "EPCIS blockchain"). Not targeted: DSCSA explainer, EPCIS guide, product verification/VRS, GMP data integrity (service page), "DSCSA blockchain case study" (case study), supply chain traceability head terms (/industries/blockchain-development-supply-chain)
 Regulatory statements are labelled as binding rule (statute, CFR), recommendation (21 CFR 7.59, EU GDP "should") or industry body work (PDG). Not legal or regulatory advice.
 Author: Clickmasters Blockchain Team · Published 16 December 2026
 -->
@@ -146,7 +146,7 @@ Its limits are as important:
 - It **does not replace your quality system**, recall procedures or regulatory responsibilities.
 - It **does not guarantee a recall succeeds**. Notification, retrieval and effectiveness checks are still people and process.
 
-FDA's DSCSA pilot program report (May 2023) describes one team that began with blockchain, found node operation would not be "as cheap as expected," and decided to "re-frame the solution with existing technologies while maintaining the key benefits" ([FDA](https://www.fda.gov/media/168307/download)). Another pilot in the same report studied a digital recalls network to speed recall notification and reconciliation. If your drills keep showing disputes between partners rather than missing data, that is when a shared ledger is worth evaluating. Our [pharmaceutical blockchain development](/service/blockchain-development-pharmaceutical) page covers how we test whether EPCIS exchange alone answers the question before proposing a ledger. For a worked example of a shared lot-tracing design, see our [DSCSA traceability case study](/case-studies/case-study-supply-chain-blockchain-pharma).
+FDA's DSCSA pilot program report (May 2023) describes one team that began with blockchain, found node operation would not be "as cheap as expected," and decided to "re-frame the solution with existing technologies while maintaining the key benefits" ([FDA](https://www.fda.gov/media/168307/download)). Another pilot in the same report studied a digital recalls network to speed recall notification and reconciliation. If your drills keep showing disputes between partners rather than missing data, that is when a shared ledger is worth evaluating. Our [pharmaceutical blockchain development](/services/blockchain-development-pharmaceutical) page covers how we test whether EPCIS exchange alone answers the question before proposing a ledger. For a worked example of a shared lot-tracing design, see our [DSCSA traceability case study](/case-studies/case-study-supply-chain-blockchain-pharma).
 
 ## Common Mistakes During Traceability Exercises
 
@@ -232,6 +232,6 @@ Traceability systems prove their value only when tested with real lots, real par
 
 ## Plan Your Next Traceability Drill
 
-If your drills keep turning up gaps between your records and your partners', we can help you work out whether the fix is in data capture, EPCIS integration or a shared evidence layer, and build the parts you need. See how we approach [blockchain solutions for pharmaceutical supply chains](/service/blockchain-development-pharmaceutical), or talk to us about your traceability records.
+If your drills keep turning up gaps between your records and your partners', we can help you work out whether the fix is in data capture, EPCIS integration or a shared evidence layer, and build the parts you need. See how we approach [blockchain solutions for pharmaceutical supply chains](/services/blockchain-development-pharmaceutical), or talk to us about your traceability records.
 
 **[Discuss Your Project](/contact)**

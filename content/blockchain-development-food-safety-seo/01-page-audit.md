@@ -1,6 +1,6 @@
 # 01 — Page Audit
 
-**Audited:** 8 December 2026, from source (`data/services.ts`, `config/*`) and one request to the local dev server. The shared dev server on port 3011 (started by another session) did not answer `/service/blockchain-development-food-safety` within 60 seconds (HTTP 000; other sessions recorded 500 "Jest worker encountered 2 child process exceptions" on `/service/*`). Per instructions the server was neither stopped nor restarted, so the legacy render is described from source and from the generic legacy service template (see the banks package 01 for that template's blocks).
+**Audited:** 8 December 2026, from source (`data/services.ts`, `config/*`) and one request to the local dev server. The shared dev server on port 3011 (started by another session) did not answer `/services/blockchain-development-food-safety` within 60 seconds (HTTP 000; other sessions recorded 500 "Jest worker encountered 2 child process exceptions" on `/services/*`). Per instructions the server was neither stopped nor restarted, so the legacy render is described from source and from the generic legacy service template (see the banks package 01 for that template's blocks).
 
 ## Before
 
@@ -15,7 +15,7 @@
 | Sources | None linked |
 | Schema | Legacy `schema: ["Service", "FAQPage", "BreadcrumbList"]` declared; the template emits Service and BreadcrumbList |
 | `internalLinks` (unrendered) | `/blockchain-development-supply-chain/`, `/enterprise-blockchain-solutions/`, `/iot-blockchain-integration/` (old URL format; the last has no page) |
-| Inbound links | Hand-written: supply chain hub (FSMA 204 use-case H3), agriculture hub (lot traceability H3 and Related), pharmaceutical page (Related). Generated: `/service` listings and related-card pools |
+| Inbound links | Hand-written: supply chain hub (FSMA 204 use-case H3), agriculture hub (lot traceability H3 and Related), pharmaceutical page (Related). Generated: `/services` listings and related-card pools |
 | Nav | No nav item |
 
 ## Errors in the legacy copy

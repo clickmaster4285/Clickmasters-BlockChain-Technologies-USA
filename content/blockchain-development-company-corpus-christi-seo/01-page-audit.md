@@ -1,13 +1,13 @@
 # 01 — Page Audit (legacy)
 
-**URL:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-company-corpus-christi
+**URL:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-company-corpus-christi
 **Audited:** 10 December 2026, before the content page was registered.
 
 ## Where the legacy page came from
 
 | Source | Location | Notes |
 |---|---|---|
-| `data/services.ts` | One entry, `slug: "blockchain-development-company-corpus-christi"` (~line 4310) | Rendered by the `/service/[slug]` template. No duplicate entry. Now shadowed by the content page; not edited |
+| `data/services.ts` | One entry, `slug: "blockchain-development-company-corpus-christi"` (~line 4310) | Rendered by the `/services/[slug]` template. No duplicate entry. Now shadowed by the content page; not edited |
 | `data/md-services.js` | Two copies (~lines 2966 and 3722) | Mirror of the markdown source; not routed |
 | `md/services/04_final_enterprise_deep_dives.md`, `md/services/06_final_58.md` (~line 61) | Same H1 and intro ("one of the US's largest petrochemical port complexes and is a major LNG export hub") | Source text only |
 | `config/title-overrides-2026.ts` | "Blockchain Development in Corpus Christi, TX \| Clickmasters" | Replaced |

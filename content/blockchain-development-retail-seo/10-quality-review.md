@@ -91,7 +91,7 @@ Not changed: template, route and lib files; any other slug's entry; other packag
 
 ## 7. Unresolved issues
 
-- `/service/blockchain-development-retail` duplicates this page's intent and repeats the old FAQs and the 340% figure as "documented". Report to the content owner (file 05 §3).
+- `/services/blockchain-development-retail` duplicates this page's intent and repeats the old FAQs and the 340% figure as "documented". Report to the content owner (file 05 §3).
 - Walmart's current leafy-green blockchain requirement and IBM Food Trust status not confirmed.
 - Nike/RTFKT arbitration outcome unknown.
 - PayPal's post-promotion merchant rate (1.5% per its page) not confirmed on a live merchant account.

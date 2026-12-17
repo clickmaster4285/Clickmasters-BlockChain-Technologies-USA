@@ -1,6 +1,6 @@
 # Blockchain Development Company, Chattanooga (city service page): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-company-chattanooga (URL unchanged; no `/faqs/…chattanooga` redirect exists)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-company-chattanooga (URL unchanged; no `/faqs/…chattanooga` redirect exists)
 **Prepared:** 10 December 2026
 **Status:** cannibalization decision (no `/locations`, `/industries` or `/hire` twin; keep as the Chattanooga city page, no redirect), then the full package. Seventh city page and second in Tennessee (after Knoxville); follows the City page pattern in `content/blockchain-development-company-fort-collins-seo/10-quality-review.md` §8 plus the Huntsville, Shreveport, Laredo, Corpus Christi and Knoxville additions (three more in this package's `10-quality-review.md` §8). Registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (13 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (795/0/0), `check-titles` and `tsc` pass. **Render-checked** on a dev server started on port 3110 and stopped afterwards. Not committed or deployed.
 

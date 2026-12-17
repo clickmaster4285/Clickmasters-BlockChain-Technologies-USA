@@ -14,6 +14,6 @@
 
 **Supporting terms (body):** bank blockchain operating model, validator node governance, network operator, rulebook, upgrade governance, third-party risk, operational resilience, exit and wind-down.
 
-**Not targeted:** "blockchain consulting for banks" (owned by /service/blockchain-consulting-banks; used only as link anchor), "enterprise blockchain governance" (owned by the service and process pages).
+**Not targeted:** "blockchain consulting for banks" (owned by /services/blockchain-consulting-banks; used only as link anchor), "enterprise blockchain governance" (owned by the service and process pages).
 
 **Why the bank-locked primary:** the brief forbids a duplicate of the enterprise governance pages. "blockchain consortium governance" alone overlaps them, so the bank-specific framework phrase leads, with the consortium phrase in the H1.

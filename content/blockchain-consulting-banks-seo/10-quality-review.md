@@ -74,9 +74,9 @@ IL 1170 and "OCC 2021 guidance" as the current position; 2023 joint statements a
 ## 7. Unresolved issues (other pages and template)
 
 - Duplicate legacy record for this slug in `data/services.ts` (~3105) and a draft in `data/md-services.js` (~326); not rendered. Left in place, consistent with earlier packages.
-- `/service/enterprise-blockchain-banking`: unsourced and outdated figures (file 05 §5.2); upgrade next in the banking cluster.
+- `/services/enterprise-blockchain-banking`: unsourced and outdated figures (file 05 §5.2); upgrade next in the banking cluster.
 - Finance hub: optional sentence linking to this page's timeline (file 05 §5.4); NDA and fixed-scope wording flagged by the finance-service package.
-- Legacy `data/services.ts` title for this slug still feeds `/service` listing cards ("…— Digital Asset Strategy and Implementation"); optional shortening.
+- Legacy `data/services.ts` title for this slug still feeds `/services` listing cards ("…— Digital Asset Strategy and Implementation"); optional shortening.
 - Optional nav entry "Banks & Credit Unions" under Who We Serve (file 09 §6).
 - Port 3000 on 192.168.88.38 serves another app; the site's own dev server was not running there.
 - Core Web Vitals and mobile rendering not measured.

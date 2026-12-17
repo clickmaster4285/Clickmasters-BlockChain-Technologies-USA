@@ -10,7 +10,7 @@
 | Second source entry | `data/services.ts` defines the slug **twice**. The second entry (~line 11935–11972, title "Blockchain Development for Supply Chain — Multi-Tier Traceability That Delivers ROI", old `url: "/blockchain-development-supply-chain/"`) is dropped by `dedupeBySlug` (~line 12147; first entry wins) and never renders. It holds the worst claims (see below) |
 | Title | "Blockchain for Supply Chain \| Clickmasters" (no override) |
 | Meta description | "We build supply chain blockchain solutions: product traceability, supplier compliance, FSMA and DSCSA compliance, and cold chain monitoring." (excerpt-derived) |
-| Canonical / robots | Self-canonical `/service/blockchain-development-supply-chain`; `index, follow`. Listed in `sitemap-services.xml` |
+| Canonical / robots | Self-canonical `/services/blockchain-development-supply-chain`; `index, follow`. Listed in `sitemap-services.xml` |
 | H1 | "Blockchain for Supply Chain — Traceability, Provenance, and Compliance" |
 | Body (rendered) | One "Overview" featured answer truncated mid-sentence ("...DSCSA pharmaceutical compliance (200ms query response), co..."), four credibility tags shown twice, template blocks "Technical deliverables" (smart contract source, CI, IaC), "Integrations: The Graph, Alchemy/Infura, OpenZeppelin Defender, and popular wallet providers", "Timeline: Discovery 1-2 weeks / Build 3-8 weeks / Launch 1-2 weeks", "Quick estimate: Small module 2–4 weeks · Medium 6–10 weeks · Large 10+ weeks", two FAQs, related cards. Roughly 250 words of page-specific text |
 | Body (source, not rendered) | Four H3 groups with bullets: Traceability and Provenance, Regulatory Compliance, Supplier Management, IoT and Cold Chain |

@@ -1,10 +1,10 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
-Page type: inner page of the "Why ClickMasters › Our Difference" pillar (/service/clickmasters-difference)
+Page type: inner page of the "Why ClickMasters › Our Difference" pillar (/services/clickmasters-difference)
 SEO title: Why Choose ClickMasters: Reasons to Verify | Clickmasters
 Meta description: Why choose ClickMasters for blockchain development: seven reasons you can check, how we compare with your other options, and when we're not the right fit.
-URL: /service/why-choose-clickmasters
+URL: /services/why-choose-clickmasters
 Breadcrumb: Home › Services › Why Choose ClickMasters
 Primary keyword: why choose ClickMasters
 Not targeted (owned elsewhere): "blockchain development partner" (pillar), "blockchain development company" (homepage), "hire blockchain developers" (/hire), "questions to ask before hiring a blockchain firm" (listicle).
@@ -23,7 +23,7 @@ No [CONFIRM] items are in this file. Company claims: approved "since 2022" and "
 
 > - **Who this is for:** founders, CTOs and procurement teams who have a shortlist that includes ClickMasters and want reasons they can test, not slogans.
 > - **The short version:** every claim on this page comes with a check. If a reason does not hold up when you test it, that is useful to know before you sign.
-> - **Wider context:** to compare any partner, not only us, start with [what to expect from a blockchain development partner](/service/clickmasters-difference).
+> - **Wider context:** to compare any partner, not only us, start with [what to expect from a blockchain development partner](/services/clickmasters-difference).
 
 ---
 
@@ -63,7 +63,7 @@ Our cost guides publish ranges by project type, with what each range includes, s
 
 ### 6. Honest advice, including "don't build"
 
-The first planning question is whether a blockchain is needed at all. If a database or an existing payment processor would do the job, we will say so. See how we approach [blockchain project planning](/service/blockchain-project-planning).
+The first planning question is whether a blockchain is needed at all. If a database or an existing payment processor would do the job, we will say so. See how we approach [blockchain project planning](/services/blockchain-project-planning).
 
 ### 7. Sourced, dated information
 
@@ -104,7 +104,7 @@ Choosing us is the wrong decision if:
 1. **Strategy call.** You speak with a solution architect about the problem, the users and the systems involved. We will tell you if a blockchain does not fit.
 2. **Discovery and planning.** We test the idea, choose the network and write down the architecture, the threat model and the key plan.
 3. **Scope and estimate.** You receive a written scope and estimate tied to the planning documents, so changes are visible.
-4. **Build, audit and launch.** Development passes through quality gates, an independent audit and a staged launch, with the same team supporting it afterwards. See [blockchain quality and outcomes](/service/blockchain-quality-outcomes) for the gates and measures.
+4. **Build, audit and launch.** Development passes through quality gates, an independent audit and a staged launch, with the same team supporting it afterwards. See [blockchain quality and outcomes](/services/blockchain-quality-outcomes) for the gates and measures.
 
 ## Proof You Can Check Today
 
@@ -118,10 +118,10 @@ You do not have to take our word for any of this. Before a call, you can use:
 
 ## Related
 
-- [The ClickMasters difference](/service/clickmasters-difference) for what to expect from any blockchain development partner.
-- [Blockchain quality and outcomes](/service/blockchain-quality-outcomes) for quality gates and measures.
-- [Blockchain engineering](/service/blockchain-engineering) for everything we build.
-- [Blockchain advisory and security](/service/blockchain-advisory-security) for security reviews, keys and incident response.
+- [The ClickMasters difference](/services/clickmasters-difference) for what to expect from any blockchain development partner.
+- [Blockchain quality and outcomes](/services/blockchain-quality-outcomes) for quality gates and measures.
+- [Blockchain engineering](/services/blockchain-engineering) for everything we build.
+- [Blockchain advisory and security](/services/blockchain-advisory-security) for security reviews, keys and incident response.
 
 ## FAQ
 
@@ -155,7 +155,7 @@ It depends on scope. Our cost guides publish ranges by project type with what ea
 
 ### Are your case studies real client projects?
 
-Our case studies are labelled illustrative where they are, so you know what you are reading. To judge any partner, including us, ask for the evidence listed on [the ClickMasters difference](/service/clickmasters-difference) page: code and tests, audit history, a decision record and named people.
+Our case studies are labelled illustrative where they are, so you know what you are reading. To judge any partner, including us, ask for the evidence listed on [the ClickMasters difference](/services/clickmasters-difference) page: code and tests, audit history, a decision record and named people.
 
 ## Talk to an Engineer, Not a Sales Script
 

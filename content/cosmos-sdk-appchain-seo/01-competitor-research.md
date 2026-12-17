@@ -1,6 +1,6 @@
 # 01 — Competitor Research: Cosmos SDK Appchain Development
 
-**Target page:** https://clickmastersblockchaintechnologies.com/service/cosmos-sdk-appchain-development
+**Target page:** https://clickmastersblockchaintechnologies.com/services/cosmos-sdk-appchain-development
 **Research date:** 26 November 2026
 **Method:** Live web searches for 10+ target queries (US index), then live fetches of every competing page that would load. Heading outlines were captured from the fetched HTML and are near-verbatim, not guaranteed exact. **All prices, timelines and performance figures quoted below are the competitors' own marketing claims, not verified facts.**
 

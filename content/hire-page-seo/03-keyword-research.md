@@ -66,20 +66,20 @@
 
 | Term | Owner |
 |---|---|
-| hire solidity developer | /hire/hire-solidity-developer (duplicate: /service/hire-solidity-developer) |
+| hire solidity developer | /hire/hire-solidity-developer (duplicate: /services/hire-solidity-developer) |
 | hire smart contract developer | /hire/hire-smart-contract-developer |
-| hire web3 developer | /hire/hire-web3-developer (overlap: /service/hire-web3-full-stack-developer) |
+| hire web3 developer | /hire/hire-web3-developer (overlap: /services/hire-web3-full-stack-developer) |
 | hire defi developer | /hire/hire-defi-developer (overlap: /hire/hire-defi-protocol-developer) |
 | hire solana developer | /hire/hire-solana-developer |
 | hire nft developer | /hire/hire-nft-developer |
 | hire polkadot developer | /hire/hire-polkadot-developer |
 | hire hyperledger (fabric) developer | /hire/hire-hyperledger-fabric-developer (overlaps /hire/hire-hyperledger-developer and /hire/hire-enterprise-blockchain-developer) |
 | hire crypto exchange developer | /hire/hire-crypto-exchange-developer (overlap: …-engineering-team) |
-| hire gamefi developer | /hire/hire-gamefi-developer (overlap: /service/hire-gamefi-developer) |
+| hire gamefi developer | /hire/hire-gamefi-developer (overlap: /services/hire-gamefi-developer) |
 | hire security token developer | /hire/hire-security-token-developer |
 | hire smart contract auditor | /hire/hire-smart-contract-auditor |
-| hire blockchain developer for startup | /hire/hire-blockchain-developer-startup (overlap: /service/blockchain-development-startups) |
-| hire dao governance consultant | /service/hire-dao-governance-consultant |
+| hire blockchain developer for startup | /hire/hire-blockchain-developer-startup (overlap: /services/blockchain-development-startups) |
+| hire dao governance consultant | /services/hire-dao-governance-consultant |
 
 ## 5. Long-tail and question queries
 
@@ -101,8 +101,8 @@
 | Transactional (hub) | hire blockchain developers; blockchain developers for hire; dedicated blockchain development team | **/hire** |
 | Transactional (role) | hire [role] developer | /hire/[slug] |
 | Informational (cost) | blockchain developer cost / rates | /hire/hire-blockchain-developer (recommended); /cost/blockchain-development-cost (project cost) |
-| Commercial (project) | blockchain development services/company | /service/blockchain-development-services |
-| Commercial (advice) | blockchain consulting services | /service/blockchain-consulting |
+| Commercial (project) | blockchain development services/company | /services/blockchain-development-services |
+| Commercial (advice) | blockchain consulting services | /services/blockchain-consulting |
 | Navigational | blockchain solutions / platforms | /solution, /technologies |
 
 ## 7. Keyword map (cannibalization control)
@@ -112,9 +112,9 @@
 | **/hire** | hire blockchain developers; dedicated blockchain development team | blockchain development services; consulting; individual role terms; rate/cost informational terms |
 | /hire/hire-blockchain-developer | blockchain developer rates / cost to hire (recommended retitle) | "hire blockchain developers" as title lead |
 | /hire/[role] | hire [role] developer | the hub term |
-| /service/hire-* (4 pages) | **Consolidate** into /hire/* equivalents (301) or differentiate | duplicate role terms |
-| /service/blockchain-development-services | blockchain development services | hire terms |
-| /service/blockchain-development-startups vs /hire/hire-blockchain-developer-startup | Decide one owner for startup intent | — |
+| /services/hire-* (4 pages) | **Consolidate** into /hire/* equivalents (301) or differentiate | duplicate role terms |
+| /services/blockchain-development-services | blockchain development services | hire terms |
+| /services/blockchain-development-startups vs /hire/hire-blockchain-developer-startup | Decide one owner for startup intent | — |
 | /cost/blockchain-development-cost | blockchain development cost (project) | developer hourly rates |
 
 **Anchor rules:**

@@ -502,7 +502,7 @@ export default async function CaseStudiesPage({
                 </Link>
 
                 <Link
-                  href="/service"
+                  href="/services"
                   className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full border border-border-default bg-bg-base px-7 py-3 text-sm font-black text-text-primary transition-all hover:-translate-y-1 hover:border-amber-base/30 hover:text-amber-base"
                 >
                   Explore Services

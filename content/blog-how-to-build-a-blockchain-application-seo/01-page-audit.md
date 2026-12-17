@@ -12,8 +12,8 @@
 | `/howto/how-to-build-web3-application` | "From Idea to Production", generic steps (June 2025) | **Medium–high.** Same intent with "web3" wording |
 | `/howto/how-to-build-web3-app` | "From Concept to Production" (June 2025) | **Medium–high.** Near-duplicate of the above |
 | `/process` (hub) | Six phases, timelines, phase costs, mistakes | Medium. Owns "blockchain development process" |
-| `/service/dapp-development` | Commercial dApp service | Low (link target) |
-| `/process/blockchain-architecture-design`, `/process/smart-contract-audit-process`, `/service/blockchain-qa-testing-strategy`, `/process/crypto-wallet-key-management` | Phase depth | Low (link targets) |
+| `/services/dapp-development` | Commercial dApp service | Low (link target) |
+| `/process/blockchain-architecture-design`, `/process/smart-contract-audit-process`, `/services/blockchain-qa-testing-strategy`, `/process/crypto-wallet-key-management` | Phase depth | Low (link targets) |
 | `/comparison/hardhat-vs-foundry`, `/listicles/best-blockchain-development-tools` | Tooling | Low (link targets) |
 | `/cost/web3-development-cost`, `/blogs/blockchain-development-cost-factors` | Cost | Low (link targets) |
 | `/blogs/what-is-blockchain-development`, `/blogs/how-to-choose-the-right-blockchain`, `/blogs/blockchain-vs-traditional-software-development` | Cluster | Low (cross-links) |

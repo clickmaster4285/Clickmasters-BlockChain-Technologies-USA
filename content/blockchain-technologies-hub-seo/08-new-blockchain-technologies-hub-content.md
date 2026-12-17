@@ -131,7 +131,7 @@ The order of cards within each group is not a ranking.
 - **Often a fit for:** products that need their own fee, governance or execution rules, and native IBC connections
 - **Watch for:** recruiting and incentivising validators, and running infrastructure
 
-[Cosmos SDK development guide](https://clickmastersblockchaintechnologies.com/technologies/cosmos-blockchain-development) · [Cosmos SDK appchain development service](https://clickmastersblockchaintechnologies.com/service/cosmos-sdk-appchain-development)
+[Cosmos SDK development guide](https://clickmastersblockchaintechnologies.com/technologies/cosmos-blockchain-development) · [Cosmos SDK appchain development service](https://clickmastersblockchaintechnologies.com/services/cosmos-sdk-appchain-development)
 
 ### Avalanche (C-Chain and Avalanche L1s)
 - **Type:** public network with an EVM C-Chain, plus a framework for launching custom "Avalanche L1s" (formerly called subnets)
@@ -165,7 +165,7 @@ The order of cards within each group is not a ranking.
 - **Often a fit for:** multi-organisation records where members are identified and some data must stay private between them
 - **Watch for:** consortium governance, partner onboarding and operations. Check the support lifecycle: version 2.5 is the long-term support release, and 3.x is the newest line
 
-[Hyperledger Fabric development guide](https://clickmastersblockchaintechnologies.com/technologies/hyperledger-development) · [Fabric network setup service](https://clickmastersblockchaintechnologies.com/service/hyperledger-fabric-network-setup) · Compare: [Hyperledger Fabric vs Corda](https://clickmastersblockchaintechnologies.com/comparison/hyperledger-vs-corda) · [Public, private and consortium blockchains](https://clickmastersblockchaintechnologies.com/comparison/public-vs-private-vs-consortium-blockchain)
+[Hyperledger Fabric development guide](https://clickmastersblockchaintechnologies.com/technologies/hyperledger-development) · [Fabric network setup service](https://clickmastersblockchaintechnologies.com/services/hyperledger-fabric-network-setup) · Compare: [Hyperledger Fabric vs Corda](https://clickmastersblockchaintechnologies.com/comparison/hyperledger-vs-corda) · [Public, private and consortium blockchains](https://clickmastersblockchaintechnologies.com/comparison/public-vs-private-vs-consortium-blockchain)
 
 ---
 
@@ -184,7 +184,7 @@ The order of cards within each group is not a ranking.
 6. **Prototype the riskiest assumption** on a test network, such as realistic load, an integration or the privacy approach.
 7. **Plan operations and an exit.** Cover audits, key management, monitoring, upgrades, and what you would do if the platform or a managed service changed.
 
-[Get help shortlisting platforms](https://clickmastersblockchaintechnologies.com/service/blockchain-consulting) · [Blockchain architecture design](https://clickmastersblockchaintechnologies.com/process/blockchain-architecture-design)
+[Get help shortlisting platforms](https://clickmastersblockchaintechnologies.com/services/blockchain-consulting) · [Blockchain architecture design](https://clickmastersblockchaintechnologies.com/process/blockchain-architecture-design)
 
 ---
 
@@ -228,7 +228,7 @@ If you're still deciding whether blockchain belongs in your product, start with 
 
 Tell us what you're building, who will use it, and any constraints on cost, speed, privacy or regulation. We'll help you narrow the options and plan the architecture. [CONFIRM-1]
 
-**[Discuss your requirements](https://clickmastersblockchaintechnologies.com/contact)** · or [explore our blockchain development services](https://clickmastersblockchaintechnologies.com/service/blockchain-development-services)
+**[Discuss your requirements](https://clickmastersblockchaintechnologies.com/contact)** · or [explore our blockchain development services](https://clickmastersblockchaintechnologies.com/services/blockchain-development-services)
 
 ---
 

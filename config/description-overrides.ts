@@ -15,7 +15,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "How to tokenize real estate legally in the US: SPV formation, Reg D, Reg A+ and Reg CF exemptions, KYC and AML, transfer restrictions, and lawful resale.",
   "/templates":
     "Blockchain RFP template guidance, vendor email templates and project documents: what an RFP must include, how to score responses, which template to use.",
-  "/service/defi-liquidation-bot-architecture":
+  "/services/defi-liquidation-bot-architecture":
     "The best infrastructure for DeFi liquidation bots: dedicated nodes vs RPC, private bundles, flash loans, simulation, latency, monitoring and keys.",
   "/resources/top-blockchain-conferences":
     "Top blockchain conferences in 2027 with dates and cities checked on organizer sites: Consensus, ETHDenver, EthCC, TOKEN2049, Devcon, DAS and more.",
@@ -138,11 +138,11 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "Indicative Web3 development costs for dApps, platforms and integrations, including indexing, wallet onboarding and compliance work quotes often miss.",
 
   /* Services, hire, technologies ------------------------------------- */
-  "/service/defi-development-company":
+  "/services/defi-development-company":
     "DeFi development company building DEXs, lending markets, ERC-4626 vaults and perps, with risk modeling, independent audits, launch caps and monitoring.",
   "/process/blockchain-architecture-design":
     "Blockchain architecture design for production: chain choice, data placement, keys, upgrades, indexing and RPC, with decision records and a threat model.",
-  "/service/blockchain-qa-testing-strategy":
+  "/services/blockchain-qa-testing-strategy":
     "Blockchain testing services for smart contracts and dApps: invariant and fuzz testing, mutation scores, fork and testnet rehearsals, and wallet E2E tests.",
   "/process": "The blockchain development process in six phases, from discovery to mainnet: deliverables, exit gates, timelines and cost for each phase, plus 12 guides.",
   "/case-studies": "Blockchain case studies: 20 illustrative scenarios in 11 industries, plus sourced public deployments, failed projects, and how to check vendor results.",
@@ -224,11 +224,11 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "Blockchain development for legal services: document attestation, evidence records, escrow logic with licensed holders and DAO legal wrappers.",
   "/industries/blockchain-for-small-business":
     "Blockchain for small business: when to accept crypto or stablecoins through a processor, loyalty rewards, milestone escrow, and what is worth building.",
-  "/service/blockchain-engineering":
+  "/services/blockchain-engineering":
     "Blockchain engineering services from architecture to operations: smart contracts, custom chains, apps, enterprise networks and integrations.",
-  "/service/web3-digital-assets":
+  "/services/web3-digital-assets":
     "Web3 and digital asset development: tokens, stablecoin payments, NFTs, wallets, exchanges and tokenized assets, with costs, custody and US rules.",
-  "/service/blockchain-advisory-security":
+  "/services/blockchain-advisory-security":
     "Blockchain advisory and security services: feasibility, architecture review, audit readiness, key management and incident response, with costs.",
   "/blogs/what-is-blockchain-development":
     "Blockchain development explained: how it works, the main types, the tech stack, the six-phase process, team roles, costs and how to pick a partner.",
@@ -242,35 +242,35 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "Blockchain vs traditional software development: how upgrades, security, testing, deployment, privacy, skills and cost differ, with real incidents.",
   "/blogs/how-to-build-a-blockchain-application":
     "How to build a blockchain application from scratch in 10 steps: one escrow dApp from idea to launch, with 2026 tools, tested code, timelines and costs.",
-  "/service/blockchain-development-for-businesses":
+  "/services/blockchain-development-for-businesses":
     "Blockchain development for businesses of every type: startups, enterprises, banks, fintechs, DeFi teams and small firms, with first projects and costs.",
-  "/service/blockchain-project-planning":
+  "/services/blockchain-project-planning":
     "Blockchain project planning: decide if you need a blockchain, then plan network, data, keys, audit and launch, with timelines, costs and templates.",
-  "/service/clickmasters-difference":
+  "/services/clickmasters-difference":
     "What sets a blockchain development partner apart: engineers who write the code, security in every step, tools picked per project and one accountable team.",
-  "/service/blockchain-quality-outcomes":
+  "/services/blockchain-quality-outcomes":
     "Blockchain development quality you can measure: quality gates from design to launch, outcome metrics to track, and what support looks like after go-live.",
-  "/service/why-choose-clickmasters":
+  "/services/why-choose-clickmasters":
     "Why choose ClickMasters for blockchain development: seven reasons you can check, how we compare with your other options, and when we're not the right fit.",
-  "/service/blockchain-expertise":
+  "/services/blockchain-expertise":
     "Our blockchain expertise in planning, smart contracts, security and Web3 apps: the hard problems we solve, the sectors we know and where we stop.",
-  "/service/blockchain-technology-stack":
+  "/services/blockchain-technology-stack":
     "Our blockchain technology stack: the networks, contract languages, standards and infrastructure we use, why we chose each, and how we keep it current.",
-  "/service/blockchain-development-benefits":
+  "/services/blockchain-development-benefits":
     "Blockchain development benefits of a specialist team: built-in security, faster production, lower long-term cost, no lock-in, compliance and support.",
-  "/service/blockchain-post-launch-support":
+  "/services/blockchain-post-launch-support":
     "Blockchain maintenance and support after launch: smart contract and node monitoring, incident response, upgrades and migrations, and new features.",
-  "/service/crypto-exchange-aml-compliance":
+  "/services/crypto-exchange-aml-compliance":
     "Crypto exchange AML compliance systems for US operators: transaction monitoring, OFAC screening, Travel Rule messaging and SAR case management.",
-  "/service/hardware-wallet-integration":
+  "/services/hardware-wallet-integration":
     "Hardware wallet integration for wallets, exchanges and dApps: Ledger DMK, Trezor Connect 10, QR signers, PSBT and ERC-7730 clear signing.",
-  "/service/real-estate-tokenization-platform":
+  "/services/real-estate-tokenization-platform":
     "Real estate tokenization platform development: property SPV tokens, ERC-3643 transfer rules, investor onboarding, rent payouts, registers and exits.",
-  "/service/concentrated-liquidity-market-making":
+  "/services/concentrated-liquidity-market-making":
     "Concentrated liquidity market making systems: Uniswap v3 and v4 range strategies, LP vaults, rebalancing keepers, liquidity hooks and LVR monitoring.",
-  "/service/token-burn-mechanisms":
+  "/services/token-burn-mechanisms":
     "Token burn mechanisms designed and built: fee burns, buyback-and-burn, redemption burns and ERC-20 burn contracts, with supply models and audits.",
-  "/service/blockchain-development-startups":
+  "/services/blockchain-development-startups":
     "Blockchain development for startups: test if you need a chain, scope an MVP, budget for audits, add a token only after traction, and launch safely.",
 
   /* Locations (service relevance only — no office claims) ------------- */
@@ -315,105 +315,105 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "DAO governance design: voting models, quorum, delegation and safeguards against gridlock and whale capture — the failures that break most DAOs.",
   "/process/enterprise-blockchain-governance":
     "Consortium blockchain governance design: membership, voting, onboarding, upgrades and dispute rules that keep multi-organization networks working.",
-  "/service/healthcare-data-exchange-blockchain":
+  "/services/healthcare-data-exchange-blockchain":
     "Healthcare data exchange blockchain development: consent registries, record locators and tamper-evident audit logs beside FHIR and TEFCA. No PHI on-chain.",
-  "/service/gamefi-development-company":
+  "/services/gamefi-development-company":
     "GameFi development company building game economies, NFT item and token contracts, embedded player wallets and store-ready builds, audited before launch.",
-  "/service/crypto-payment-gateway-development":
+  "/services/crypto-payment-gateway-development":
     "Crypto payment gateway development for US merchants and platforms: stablecoin checkout, confirmation rules, refunds, fiat settlement and reconciliation.",
-  "/service/blockchain-consulting-banks":
+  "/services/blockchain-consulting-banks":
     "Blockchain consulting for banks and credit unions: digital asset strategy, OCC and GENIUS Act readiness, custody, tokenized deposits and vendor diligence.",
-  "/service/blockchain-development-real-estate-agents":
+  "/services/blockchain-development-real-estate-agents":
     "Blockchain for real estate agents and brokerages: earnest money records, signed wire instructions, agreement trails and commission splits under state law.",
-  "/service/blockchain-development-pharmaceutical":
+  "/services/blockchain-development-pharmaceutical":
     "Pharmaceutical blockchain development for DSCSA: package-level tracing, product verification, saleable returns, suspect product records and GMP data.",
-  "/service/blockchain-development-food-safety":
+  "/services/blockchain-development-food-safety":
     "Food safety blockchain for FSMA 204: Key Data Elements, traceability lot codes and the 24-hour FDA spreadsheet, shared by processors and distributors.",
-  "/service/biometric-wallet-authentication":
+  "/services/biometric-wallet-authentication":
     "Biometric wallet authentication with passkeys: Face ID unlock, P-256 smart account signers, RIP-7212 and EIP-7951 by chain, and lost-phone recovery.",
-  "/service/crypto-exchange-kyc-aml":
+  "/services/crypto-exchange-kyc-aml":
     "Crypto exchange KYC built into onboarding: ID and liveness checks, deepfake defenses, KYB beneficial owners and risk tiers your compliance team sets.",
-  "/service/asset-tokenization-multi-tranche-architecture":
+  "/services/asset-tokenization-multi-tranche-architecture":
     "Multi-tranche tokenization built as contracts: senior and junior tranche tokens, waterfalls, arrears, bottom-up losses, OC/IC triggers and pull payouts.",
-  "/service/blockchain-development-sports":
+  "/services/blockchain-development-sports":
     "Blockchain for sports teams and leagues: fan tokens, digital tickets, collectibles and memorabilia records, built around 2026 SEC, FTC and ticketing rules.",
-  "/service/crypto-tax-reporting-integration":
+  "/services/crypto-tax-reporting-integration":
     "Crypto tax reporting integration for US brokers, exchanges and DeFi apps: Form 1099-DA files, wallet-by-wallet cost basis, lot tracking and reconciliation.",
-  "/service/blockchain-disaster-recovery-planning":
+  "/services/blockchain-disaster-recovery-planning":
     "Blockchain disaster recovery planning: recovery targets for nodes and data, signer and key recovery, pause runbooks, RPC failover and tested drills.",
-  "/service/blockchain-medical-device-manufacturer":
+  "/services/blockchain-medical-device-manufacturer":
     "Blockchain for medical device manufacturers: UDI and lot records shared with partners, recall and complaint tracing, supplier provenance and SBOM records.",
-  "/service/blockchain-nonprofit-grant-management":
+  "/services/blockchain-nonprofit-grant-management":
     "Blockchain grant management for foundations and nonprofits: tranche releases against evidence, restricted fund tracking, funder reports and an audit trail.",
-  "/service/blockchain-nonprofit-donor-engagement":
+  "/services/blockchain-nonprofit-donor-engagement":
     "Blockchain for nonprofit donor engagement: crypto donations with correct IRS paperwork, impact updates donors can check, giving badges and donor privacy.",
-  "/service/blockchain-regenerative-agriculture":
+  "/services/blockchain-regenerative-agriculture":
     "Blockchain for regenerative agriculture: practice verification, soil carbon MRV evidence and credit records, built on Verra, ICVCM, FTC and USDA rules.",
-  "/service/blockchain-p2p-lending-platform":
+  "/services/blockchain-p2p-lending-platform":
     "P2P lending platform development for US marketplace lenders: borrower-lender matching, loan notes, servicing and collections on a shared loan record.",
-  "/service/blockchain-reit-tokenization":
+  "/services/blockchain-reit-tokenization":
     "REIT tokenization for private and non-traded REITs: share tokens with transfer agent records, 5/50 and 100-holder checks, NAV, distributions, redemptions.",
-  "/service/blockchain-private-equity-venture-capital":
+  "/services/blockchain-private-equity-venture-capital":
     "Private equity fund tokenization for PE and VC managers: feeder-fund tokens, an LP register your administrator keeps, holder caps and transfer rules.",
-  "/service/blockchain-data-marketplace-platform":
+  "/services/blockchain-data-marketplace-platform":
     "Blockchain data marketplace development: dataset licences and stablecoin payments on-chain, compute-to-data access, personal data kept off the chain.",
-  "/service/blockchain-real-estate-crowdfunding":
+  "/services/blockchain-real-estate-crowdfunding":
     "Blockchain real estate crowdfunding for Reg CF and Reg A+ raises: investment limits, a one-year resale lock in the token and on-chain investor records.",
-  "/service/blockchain-political-campaign-finance":
+  "/services/blockchain-political-campaign-finance":
     "Blockchain campaign finance systems for US campaigns, PACs and vendors: crypto contributions, contributor checks, limits, aggregation and FEC reporting.",
-  "/service/sustainable-play-to-earn-design":
+  "/services/sustainable-play-to-earn-design":
     "Sustainable play-to-earn game design: rewards paid from revenue, faucets and sinks, dual-token or no-token models, emission caps and stress tests.",
-  "/service/smart-contract-design-patterns":
+  "/services/smart-contract-design-patterns":
     "Smart contract design patterns for Solidity: access control, checks-effects-interactions, pull payments, proxies, clones, oracle guards and anti-patterns.",
-  "/service/smart-contract-upgrade-patterns":
+  "/services/smart-contract-upgrade-patterns":
     "Smart contract upgrade patterns compared: UUPS, transparent, beacon and diamond proxies, immutable contracts, ERC-7201 storage and timelocked upgrades.",
-  "/service/nft-art-platform-development":
+  "/services/nft-art-platform-development":
     "NFT art platform development for artists, galleries and museums: curated drops, generative art, certificates for physical works and artist royalties.",
-  "/service/nft-game-asset-royalties":
+  "/services/nft-game-asset-royalties":
     "NFT royalties for game assets: ERC-2981 item royalties, in-game markets that enforce them, UGC creator shares, and what outside marketplaces pay in 2026.",
-  "/service/defi-stablecoin-mechanisms":
+  "/services/defi-stablecoin-mechanisms":
     "Stablecoin mechanisms for builders: reserve-backed, CDP, delta-neutral and algorithmic designs, how each holds its peg, how each has failed, and US rules.",
-  "/service/social-recovery-wallet":
+  "/services/social-recovery-wallet":
     "Social recovery wallet development: guardians who can replace a lost key but not spend, recovery delays, Safe and ERC-7579 modules, and EIP-7702 limits.",
-  "/service/crypto-wallet-push-notifications":
+  "/services/crypto-wallet-push-notifications":
     "Crypto wallet push notifications: on-chain event monitoring, APNs and FCM delivery, reorg-safe transaction alerts, security alerts and private payloads.",
-  "/service/blockchain-development-company-fort-collins":
+  "/services/blockchain-development-company-fort-collins":
     "Remote blockchain development for Fort Collins research, manufacturing, agtech and clean energy teams: shared records, Colorado rules, no local office.",
-  "/service/blockchain-development-company-huntsville":
+  "/services/blockchain-development-company-huntsville":
     "Remote blockchain development for Huntsville aerospace, defense supplier and research teams: part traceability, CUI kept off-chain, no local office.",
-  "/service/blockchain-development-company-shreveport":
+  "/services/blockchain-development-company-shreveport":
     "Remote blockchain development for Shreveport-Bossier gas, healthcare and freight teams: royalty records, PHI kept off-chain, no local office.",
-  "/service/blockchain-development-company-knoxville":
+  "/services/blockchain-development-company-knoxville":
     "Remote blockchain development for Knoxville nuclear suppliers and manufacturers: shared quality records, dedication evidence, no local office.",
-  "/service/blockchain-development-company-chattanooga":
+  "/services/blockchain-development-company-chattanooga":
     "Remote blockchain development for Chattanooga carriers, shippers and cargo insurers: shared freight claim records, salvage trails, no local office.",
-  "/service/blockchain-development-company-tallahassee":
+  "/services/blockchain-development-company-tallahassee":
     "Remote blockchain development for Tallahassee firms that act for Florida agencies: public records request and transfer trails, no local office.",
-  "/service/blockchain-development-company-augusta":
+  "/services/blockchain-development-company-augusta":
     "Remote blockchain development for Augusta hospitals, clinics and firms: shared security incident and breach notice records, no local office.",
-  "/service/blockchain-development-company-greensboro":
+  "/services/blockchain-development-company-greensboro":
     "Remote blockchain development for Greensboro yarn mills, finishers and apparel brands: one shared record per fiber claim, lot to label. No local office.",
-  "/service/blockchain-development-company-winston-salem":
+  "/services/blockchain-development-company-winston-salem":
     "Remote blockchain development for Winston-Salem hospitals, biobanks and labs: one shared record per research specimen, consent to use. No local office.",
-  "/service/blockchain-development-company-columbia-sc":
+  "/services/blockchain-development-company-columbia-sc":
     "Remote blockchain development for Columbia, SC insurers and third-party administrators: one shared record, premium in to claim paid. No local office.",
-  "/service/blockchain-development-company-savannah":
+  "/services/blockchain-development-company-savannah":
     "Remote blockchain development for Savannah importers and port users: one shared record per container, free time to demurrage invoice. No local office.",
-  "/service/blockchain-development-company-brownsville":
+  "/services/blockchain-development-company-brownsville":
     "Remote blockchain development for Brownsville ship recyclers: one shared record per vessel, hazardous materials to scrap steel sale. No local office.",
-  "/service/blockchain-development-company-huntington-beach":
+  "/services/blockchain-development-company-huntington-beach":
     "Remote blockchain development for Huntington Beach: one shared record per old oil well, from plugging to leak tests and construction. No local office.",
-  "/service/blockchain-development-company-west-palm-beach":
+  "/services/blockchain-development-company-west-palm-beach":
     "Remote blockchain development for West Palm Beach family offices, trustees and fund managers: one shared record per fund commitment, no local office.",
-  "/service/blockchain-development-company-fort-lauderdale":
+  "/services/blockchain-development-company-fort-lauderdale":
     "Remote blockchain development for Fort Lauderdale yacht brokers, yards and lenders: one shared vessel record from listing to closing, no local office.",
-  "/service/blockchain-development-company-corpus-christi":
+  "/services/blockchain-development-company-corpus-christi":
     "Remote blockchain development for Corpus Christi crude and LNG exporters and terminals: shared cargo records, inspection evidence, no local office.",
-  "/service/blockchain-development-company-laredo":
+  "/services/blockchain-development-company-laredo":
     "Remote blockchain development for Laredo importers, carriers and forwarders: shared cross-border shipment records, USMCA origin files, no local office.",
-  "/service/employee-stock-option-tokenization-esop":
+  "/services/employee-stock-option-tokenization-esop":
     "ESOP tokenization for US companies: on-chain stock ledgers, option and RSU records, vesting and token grants, built around Rule 701, 409A and 83(b).",
-  "/service/blockchain-development-publishing-ebooks":
+  "/services/blockchain-development-publishing-ebooks":
     "Blockchain book publishing for publishers, authors and ebook stores: tokenized ebook licences, licensed resale, royalty splits and rights records.",
 
   /* Smart contract audit cluster (distinct intents) ------------------- */
@@ -544,7 +544,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "Illustrative scenario: smart contract escrow for commercial real estate with wallet-confirmed closing conditions, and how closing times are modeled.",
   // Audit fix BCT S2 (7 Dec 2026): generated descriptions that ran past 155
   // characters, written by hand instead of cut.
-  "/service/dapp-development":
+  "/services/dapp-development":
     "DApp development from smart contracts to wallet onboarding: decentralized apps with clear transactions, fast data and production-grade UX.",
   "/locations/blockchain-development-boston":
     "Blockchain development for Boston organizations in financial services, research and healthcare: tokenization, data records and compliance-ready builds.",

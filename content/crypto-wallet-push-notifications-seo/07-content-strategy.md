@@ -2,7 +2,7 @@
 
 ## Positioning
 
-The notification satellite of the wallet cluster. Where competitors list "what to send" and stop, this page answers what a wallet team has to settle before building alerts: when a transaction is real enough to alert on, what Apple, Google, providers and their own server learn, which platform rules changed (and are changing), and whether web3 notification protocols are still a safe base. It hands the full wallet build to `/service/crypto-wallet-development`, the app to `/service/web3-mobile-app-development`, and operator monitoring to the how-to and the support page.
+The notification satellite of the wallet cluster. Where competitors list "what to send" and stop, this page answers what a wallet team has to settle before building alerts: when a transaction is real enough to alert on, what Apple, Google, providers and their own server learn, which platform rules changed (and are changing), and whether web3 notification protocols are still a safe base. It hands the full wallet build to `/services/crypto-wallet-development`, the app to `/services/web3-mobile-app-development`, and operator monitoring to the how-to and the support page.
 
 ## Split from related pages
 
@@ -12,8 +12,8 @@ The notification satellite of the wallet cluster. Where competitors list "what t
 | Confirmation rules, reorgs, poisoning | Full | — |
 | Push privacy | Full | — |
 | APNs/FCM/Web Push rules | Full (dated) | Mobile page: stack row |
-| Operator monitoring (Tenderly, Forta, circuit breakers) | Not covered; linked | `/howto/how-to-set-up-blockchain-monitoring`, `/service/blockchain-post-launch-support` |
-| Recovery delays | One sentence + link | `/service/social-recovery-wallet` |
+| Operator monitoring (Tenderly, Forta, circuit breakers) | Not covered; linked | `/howto/how-to-set-up-blockchain-monitoring`, `/services/blockchain-post-launch-support` |
+| Recovery delays | One sentence + link | `/services/social-recovery-wallet` |
 | Cost | One quoted row | Cost guide |
 
 ## Outline (as built)

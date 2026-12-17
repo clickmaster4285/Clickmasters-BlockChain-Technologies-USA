@@ -40,10 +40,10 @@ See `10-images.md`; all eight images have descriptive alt text.
 | 1 | /industries/blockchain-development-real-estate | blockchain development for real estate; real estate page | Covers; land H3; related |
 | 2 | /industries/blockchain-development-education | blockchain development for education | Covers; related |
 | 3 | /comparison/blockchain-customer-identity-management | blockchain customer identity management | Covers; related |
-| 4 | /service/blockchain-government-solutions | government procurement blockchain service | Procurement H3; related |
+| 4 | /services/blockchain-government-solutions | government procurement blockchain service | Procurement H3; related |
 | 5 | /case-studies/case-study-blockchain-government-procurement | illustrative procurement case study | Procurement H3 (labelled) |
 | 6 | /news/us-stablecoin-legislation | summary of US stablecoin legislation | Payments H3 |
-| 7 | /service/hyperledger-fabric-network-setup | Hyperledger Fabric network setup | Platform |
+| 7 | /services/hyperledger-fabric-network-setup | Hyperledger Fabric network setup | Platform |
 | 8 | /comparison/public-vs-private-blockchain-enterprise | public versus private blockchains for enterprise | Platform |
 | 9 | /cost/enterprise-blockchain-cost | enterprise blockchain cost guide | Cost |
 | 10 | /cost/smart-contract-development-cost | smart contract development cost guide | Cost |
@@ -51,7 +51,7 @@ See `10-images.md`; all eight images have descriptive alt text.
 | 12 | /process/crypto-wallet-key-management | Crypto wallet key management | Related |
 | 13 | /listicles/blockchain-news-government-2025 | Blockchain in government: 2025 roundup | Related |
 | 14 | /comparison/blockchain-government-solutions | Blockchain for government use cases | Related |
-| 15 | /service/blockchain-development-government | Government blockchain services overview | Related |
+| 15 | /services/blockchain-development-government | Government blockchain services overview | Related |
 | 16 | /industries | All industries we serve | Related |
 | 17 | /contact | Book a Free Strategy Call; Request a government project assessment | Hero, CTA |
 
@@ -59,9 +59,9 @@ See `10-images.md`; all eight images have descriptive alt text.
 
 | Source page | Anchor |
 |---|---|
-| /service/blockchain-development-government | blockchain development for government (or 301; file 05 §3) — and remove the "78%" figure |
+| /services/blockchain-development-government | blockchain development for government (or 301; file 05 §3) — and remove the "78%" figure |
 | /comparison/blockchain-government-solutions | government blockchain development |
-| /service/blockchain-government-solutions | blockchain development for government |
+| /services/blockchain-government-solutions | blockchain development for government |
 | /listicles/blockchain-news-government-2025 | blockchain development for government agencies |
 | /industries/blockchain-development-real-estate | county recorder records and public-sector systems |
 | /industries/blockchain-development-education | government-issued credentials (already linked; check anchor) |

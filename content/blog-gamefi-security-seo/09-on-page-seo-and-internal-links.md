@@ -9,19 +9,19 @@
 ## Internal links (all 200 on the local production build)
 | Anchor | Target |
 |---|---|
-| GameFi development services; GameFi development company (×2); custom GameFi development; related list | /service/gamefi-development-company |
+| GameFi development services; GameFi development company (×2); custom GameFi development; related list | /services/gamefi-development-company |
 | smart contract admin keys and multisig governance | /blogs/smart-contract-admin-keys-multisig-governance |
-| smart contract upgrade patterns | /service/smart-contract-upgrade-patterns |
+| smart contract upgrade patterns | /services/smart-contract-upgrade-patterns |
 | crypto wallet security testing checklist | /blogs/crypto-wallet-security-testing-checklist |
-| sustainable play-to-earn design | /service/sustainable-play-to-earn-design |
+| sustainable play-to-earn design | /services/sustainable-play-to-earn-design |
 | smart contract security checklist | /tools/smart-contract-security-checklist |
 | smart contract audit process | /process/smart-contract-audit-process |
-| GameFi smart contract suite | /service/gamefi-smart-contract-suite |
+| GameFi smart contract suite | /services/gamefi-smart-contract-suite |
 | blockchain development for gaming | /industries/blockchain-development-gaming |
 | GameFi development cost guide | /cost/gamefi-development-cost |
-| Blockchain advisory and security | /service/blockchain-advisory-security |
-| Smart contract development | /service/smart-contract-development |
-| Post-launch support | /service/blockchain-post-launch-support |
+| Blockchain advisory and security | /services/blockchain-advisory-security |
+| Smart contract development | /services/smart-contract-development |
+| Post-launch support | /services/blockchain-post-launch-support |
 | Discuss Your GameFi Project (CTA) | /contact |
 
 Blog listing card (data/blogs.ts) services rail: GameFi Development Company, GameFi Smart Contract Suite, Blockchain Advisory and Security.

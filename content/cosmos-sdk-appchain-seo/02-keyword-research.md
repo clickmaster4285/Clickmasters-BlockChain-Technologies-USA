@@ -150,14 +150,14 @@ From the brief, plus questions observed on competitor FAQs (see 01) and in real 
 **Resolution adopted in this content package:**
 | URL | Should own | Intent |
 |---|---|---|
-| /service/cosmos-sdk-appchain-development (this page) | cosmos sdk appchain development, cosmos appchain development (company), custom cosmos blockchain development, application-specific blockchain development, cosmos sdk development company, hire/IBC/validator/launch long-tails | **Commercial: "build and launch our chain"** |
+| /services/cosmos-sdk-appchain-development (this page) | cosmos sdk appchain development, cosmos appchain development (company), custom cosmos blockchain development, application-specific blockchain development, cosmos sdk development company, hire/IBC/validator/launch long-tails | **Commercial: "build and launch our chain"** |
 | /technologies/cosmos-blockchain-development | cosmos sdk technology, what is cosmos sdk, cosmos ecosystem overview, IBC/CosmWasm explainer topics | **Informational / technology hub** |
 
 **Recommended change on the technologies page (for ClickMasters to decide; not made by us):** retitle it to an informational title such as "Cosmos SDK Technology Overview: Modules, IBC & CosmWasm | Clickmasters". Stop using "Development Services" there, and add a prominent contextual link to this page with the anchor "Cosmos SDK appchain development services". If that page cannot change, keep "Cosmos SDK Development Services" **out of this page's title tag** and use it only in body copy and an H2. The title in 06-on-page-seo.md already follows this rule.
 
 **Other rules:**
-- **Do not target on this page:** "cosmos wallet development", "cosmos dApp development", "cosmos token development", "cosmos NFT marketplace". Link out to `/service/crypto-wallet-development`, `/service/smart-contract-development` etc. instead.
-- **CosmWasm:** no dedicated CosmWasm page exists (verified 404 for /service/cosmwasm-development). Cover it here as an execution option, without building a CosmWasm sales page inside this page.
+- **Do not target on this page:** "cosmos wallet development", "cosmos dApp development", "cosmos token development", "cosmos NFT marketplace". Link out to `/services/crypto-wallet-development`, `/services/smart-contract-development` etc. instead.
+- **CosmWasm:** no dedicated CosmWasm page exists (verified 404 for /services/cosmwasm-development). Cover it here as an execution option, without building a CosmWasm sales page inside this page.
 - **Polkadot/Substrate:** `/technologies/polkadot-development` owns Substrate. This page mentions Substrate only in a framework comparison and links there.
 
 ## Sources used for SERP observation

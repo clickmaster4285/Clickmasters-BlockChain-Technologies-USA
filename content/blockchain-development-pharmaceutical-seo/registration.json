@@ -2,7 +2,7 @@
   "key": "blockchain-development-pharmaceutical",
   "source": "blockchain-development-pharmaceutical-seo/11-page-content.md",
   "h1": "Pharmaceutical Blockchain Development: DSCSA Tracing, Product Verification and GMP Records",
-  "path": "/service/blockchain-development-pharmaceutical",
+  "path": "/services/blockchain-development-pharmaceutical",
   "navLabel": "Pharmaceutical Blockchain",
   "kicker": "Pharmaceutical Companies",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

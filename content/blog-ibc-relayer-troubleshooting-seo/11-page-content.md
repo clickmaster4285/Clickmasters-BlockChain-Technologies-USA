@@ -7,7 +7,7 @@ Meta description: Learn how to diagnose stuck IBC packets, relayer backlogs, tim
 URL: /blogs/ibc-relayer-troubleshooting
 Breadcrumb: Home › Blog › IBC Relayer Troubleshooting
 Primary keyword: IBC relayer troubleshooting; secondary: IBC stuck packets, Hermes clear packets, IBC packet timeout, IBC client expired, frozen IBC client, MsgRecoverClient, Hermes relayer pending packets
-Supports: /service/cosmos-sdk-appchain-development (keeps "Cosmos SDK appchain development", "IBC integration", "Cosmos appchain"). Not targeted: Cosmos SDK tutorial, IBC explainer, cross-chain bridge architecture (/process/cross-chain-bridge-architecture), EVM monitoring (/howto/how-to-set-up-blockchain-monitoring)
+Supports: /services/cosmos-sdk-appchain-development (keeps "Cosmos SDK appchain development", "IBC integration", "Cosmos appchain"). Not targeted: Cosmos SDK tutorial, IBC explainer, cross-chain bridge architecture (/process/cross-chain-bridge-architecture), EVM monitoring (/howto/how-to-set-up-blockchain-monitoring)
 Versions: Hermes v1.13.x (commands verified against hermes.informal.systems), ibc-go v10–v11 (IBC classic). IBC v2 differences flagged, not mixed.
 Placeholders only: <CHAIN_ID>, <PORT_ID>, <CHANNEL_ID>, <CLIENT_ID>, <CONNECTION_ID>. No real chain IDs, no invented output.
 Author: Clickmasters Blockchain Team · Published 16 December 2026
@@ -197,7 +197,7 @@ Add a scheduled `hermes query client status` check for every client that carries
 
 Relayer configuration fixes most incidents. Clients that keep expiring, ordered channels closed by timeouts, failing acknowledgement callbacks or upgrades that break counterparties' clients are design problems, and belong in an architecture review rather than an on-call runbook.
 
-If your team is planning IBC routes for a new chain or keeps losing time to the same incidents, our [Cosmos IBC integration services](/service/cosmos-sdk-appchain-development) cover channel design, relayer operations, monitoring and upgrade planning, with multi-chain tests before changes reach mainnet. The [blockchain QA and testing](/service/blockchain-qa-testing-strategy) and [disaster recovery planning](/service/blockchain-disaster-recovery-planning) services cover the test suites and runbooks around them.
+If your team is planning IBC routes for a new chain or keeps losing time to the same incidents, our [Cosmos IBC integration services](/services/cosmos-sdk-appchain-development) cover channel design, relayer operations, monitoring and upgrade planning, with multi-chain tests before changes reach mainnet. The [blockchain QA and testing](/services/blockchain-qa-testing-strategy) and [disaster recovery planning](/services/blockchain-disaster-recovery-planning) services cover the test suites and runbooks around them.
 
 ## Frequently Asked Questions
 
@@ -227,7 +227,7 @@ No. This guide uses Hermes v1.13.x commands for IBC classic. Other relayers, inc
 
 ## Conclusion
 
-IBC troubleshooting is easiest when you work methodically: confirm the relayer can submit transactions, check clients, check channel state, list what is pending, and only then clear or recover. Most incidents turn out to be fees, funds, node history or a missed client refresh. The serious ones, expired or frozen clients and closed ordered channels, need governance or design changes, not a restart. If you are building a chain that will depend on IBC, plan relayer redundancy, client monitoring and upgrade coordination from the start; that is the part of [Cosmos SDK appchain development](/service/cosmos-sdk-appchain-development) that keeps a chain connected after launch.
+IBC troubleshooting is easiest when you work methodically: confirm the relayer can submit transactions, check clients, check channel state, list what is pending, and only then clear or recover. Most incidents turn out to be fees, funds, node history or a missed client refresh. The serious ones, expired or frozen clients and closed ordered channels, need governance or design changes, not a restart. If you are building a chain that will depend on IBC, plan relayer redundancy, client monitoring and upgrade coordination from the start; that is the part of [Cosmos SDK appchain development](/services/cosmos-sdk-appchain-development) that keeps a chain connected after launch.
 
 ## Sources
 
@@ -239,7 +239,7 @@ IBC troubleshooting is easiest when you work methodically: confirm the relayer c
 
 - [Cosmos blockchain development](/technologies/cosmos-blockchain-development): an overview of the Cosmos SDK, CometBFT and IBC stack
 - [Cross-chain bridge architecture](/process/cross-chain-bridge-architecture): how light-client verification compares with other bridge designs
-- [Blockchain QA and testing strategy](/service/blockchain-qa-testing-strategy): test plans for protocol and integration changes
+- [Blockchain QA and testing strategy](/services/blockchain-qa-testing-strategy): test plans for protocol and integration changes
 
 ## Need Help with an IBC Route?
 

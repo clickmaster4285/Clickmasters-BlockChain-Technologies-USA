@@ -6,18 +6,18 @@ The case studies on this site are illustrative scenarios with modeled figures, n
 
 ## Services
 
-- [Blockchain development services](https://clickmastersblockchaintechnologies.com/service/blockchain-development-services): end-to-end blockchain development, from planning to launch
-- [Smart contract development](https://clickmastersblockchaintechnologies.com/service/smart-contract-development): design, testing and audit preparation
-- [DApp development](https://clickmastersblockchaintechnologies.com/service/dapp-development): decentralized applications with wallet onboarding
-- [DeFi development](https://clickmastersblockchaintechnologies.com/service/defi-development-company): lending, AMM and yield protocols
-- [Crypto wallet development](https://clickmastersblockchaintechnologies.com/service/crypto-wallet-development): custodial, non-custodial, MPC and smart account wallets
-- [Crypto exchange development](https://clickmastersblockchaintechnologies.com/service/crypto-exchange-development): centralized and decentralized exchange platforms
-- [NFT development](https://clickmastersblockchaintechnologies.com/service/nft-development-company): NFT contracts, marketplaces and minting
-- [Asset tokenization platforms](https://clickmastersblockchaintechnologies.com/service/asset-tokenization-platform): permissioned security tokens (ERC-3643) and RWA platforms
+- [Blockchain development services](https://clickmastersblockchaintechnologies.com/services/blockchain-development-services): end-to-end blockchain development, from planning to launch
+- [Smart contract development](https://clickmastersblockchaintechnologies.com/services/smart-contract-development): design, testing and audit preparation
+- [DApp development](https://clickmastersblockchaintechnologies.com/services/dapp-development): decentralized applications with wallet onboarding
+- [DeFi development](https://clickmastersblockchaintechnologies.com/services/defi-development-company): lending, AMM and yield protocols
+- [Crypto wallet development](https://clickmastersblockchaintechnologies.com/services/crypto-wallet-development): custodial, non-custodial, MPC and smart account wallets
+- [Crypto exchange development](https://clickmastersblockchaintechnologies.com/services/crypto-exchange-development): centralized and decentralized exchange platforms
+- [NFT development](https://clickmastersblockchaintechnologies.com/services/nft-development-company): NFT contracts, marketplaces and minting
+- [Asset tokenization platforms](https://clickmastersblockchaintechnologies.com/services/asset-tokenization-platform): permissioned security tokens (ERC-3643) and RWA platforms
 - [Enterprise blockchain solutions](https://clickmastersblockchaintechnologies.com/services/enterprise-blockchain-solutions): permissioned networks such as Hyperledger Fabric
-- [Web3 development](https://clickmastersblockchaintechnologies.com/service/web3-development-company): full-stack Web3 applications
-- [Blockchain consulting](https://clickmastersblockchaintechnologies.com/service/blockchain-consulting): feasibility, platform selection and vendor review
-- [Post-launch support](https://clickmastersblockchaintechnologies.com/service/blockchain-post-launch-support): monitoring, maintenance and upgrades
+- [Web3 development](https://clickmastersblockchaintechnologies.com/services/web3-development-company): full-stack Web3 applications
+- [Blockchain consulting](https://clickmastersblockchaintechnologies.com/services/blockchain-consulting): feasibility, platform selection and vendor review
+- [Post-launch support](https://clickmastersblockchaintechnologies.com/services/blockchain-post-launch-support): monitoring, maintenance and upgrades
 - [All services](https://clickmastersblockchaintechnologies.com/service)
 
 ## Industries and technologies
@@ -39,7 +39,7 @@ The case studies on this site are illustrative scenarios with modeled figures, n
 ## Company
 
 - [About](https://clickmastersblockchaintechnologies.com/about)
-- [Why choose ClickMasters](https://clickmastersblockchaintechnologies.com/service/why-choose-clickmasters)
+- [Why choose ClickMasters](https://clickmastersblockchaintechnologies.com/services/why-choose-clickmasters)
 - [Case studies](https://clickmastersblockchaintechnologies.com/case-studies): illustrative scenarios, public deployments and failed projects
 - [Contact](https://clickmastersblockchaintechnologies.com/contact)
 

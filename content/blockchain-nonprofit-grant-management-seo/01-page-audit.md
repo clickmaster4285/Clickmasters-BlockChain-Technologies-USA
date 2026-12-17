@@ -1,6 +1,6 @@
 # 01 — Page Audit
 
-**URL:** https://clickmastersblockchaintechnologies.com/service/blockchain-nonprofit-grant-management
+**URL:** https://clickmastersblockchaintechnologies.com/services/blockchain-nonprofit-grant-management
 **Audited:** 9 December 2026, from the source that renders the page (`data/services.ts` entry `blockchain-nonprofit-grant-management`, lines ~2652–2717; mirror text in `md/services/03_medical_insurance_nonprofit_campaign_p2e.md` line 137 onwards, `md/services/03_healthcare_token_burn.md` line 139, and two copies in `data/md-services.js`, lines ~5322 and ~6643). No content page was registered, so `app/service/[...slug]` rendered the legacy template.
 
 ## What the live page shows
@@ -27,7 +27,7 @@ About 90 words of prose plus one contract. No section on grant rules (Uniform Gu
 3. Replace the Form 990 FAQ with a specific Schedule I answer (instructions revised December 2024).
 4. Add the rules a grant system must support, dated: 2 CFR 200 (2024 revision), ASU 2016-14, ASU 2018-08, Schedule I, 26 CFR 53.4945-5, OFAC.
 5. Fix internal links to live URLs; drop carbon credits.
-6. Separate donor engagement (fundraising, donor transparency, crypto donations) to `/service/blockchain-nonprofit-donor-engagement`.
+6. Separate donor engagement (fundraising, donor transparency, crypto donations) to `/services/blockchain-nonprofit-donor-engagement`.
 
 ## Duplicate entries
 

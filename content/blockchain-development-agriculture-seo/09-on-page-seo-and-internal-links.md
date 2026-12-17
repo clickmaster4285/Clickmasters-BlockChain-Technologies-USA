@@ -56,19 +56,19 @@ Eight images, alt text in `10-images.md` and `scripts/content-pages/pages.mjs`. 
 | 1 | /industries/blockchain-development-supply-chain | blockchain development for supply chain; supply chain page | Covers; lot traceability H3; related | Hand multi-tier intent to its owner |
 | 2 | /industries/blockchain-development-logistics | blockchain development for logistics | Covers | Freight intent |
 | 3 | /industries/blockchain-development-insurance | blockchain development for insurance | Covers; insurance H3; related | Insurer systems |
-| 4 | /service/blockchain-development-food-safety | food and beverage blockchain services | Lot traceability H3; related | FSMA 204 at food brands |
-| 5 | /service/blockchain-regenerative-agriculture | regenerative agriculture blockchain service | Certification H3; sustainability H3; related | Certification and soil carbon owner |
-| 6 | /service/commodity-tokenization | commodity tokenization service | Trade H3; related | Custody-backed tokens |
+| 4 | /services/blockchain-development-food-safety | food and beverage blockchain services | Lot traceability H3; related | FSMA 204 at food brands |
+| 5 | /services/blockchain-regenerative-agriculture | regenerative agriculture blockchain service | Certification H3; sustainability H3; related | Certification and soil carbon owner |
+| 6 | /services/commodity-tokenization | commodity tokenization service | Trade H3; related | Custody-backed tokens |
 | 7 | /process/blockchain-oracle-integration | blockchain oracle integration | Insurance H3 | Data feeds |
 | 8 | /case-studies/case-study-carbon-credit-tokenization | illustrative carbon credit tokenization case study | Sustainability H3 | Labelled illustrative |
 | 9 | /case-studies/case-study-supply-chain-transparency-coffee | Illustrative coffee traceability case study | Related | Labelled illustrative |
-| 10 | /service/hyperledger-fabric-network-setup | Hyperledger Fabric network setup | Platform table | Permissioned option |
+| 10 | /services/hyperledger-fabric-network-setup | Hyperledger Fabric network setup | Platform table | Permissioned option |
 | 11 | /comparison/public-vs-private-blockchain-enterprise | public versus private blockchains for enterprise | Platform section | Decision support |
 | 12 | /news/us-stablecoin-legislation | summary of US stablecoin legislation | Regulation | GENIUS Act detail |
 | 13 | /cost/enterprise-blockchain-cost | enterprise blockchain cost guide | Cost | Line items |
 | 14 | /cost/smart-contract-development-cost | smart contract development cost guide | Cost | Line items |
-| 15 | /service/smart-contract-development | Smart contract development | Related | Service |
-| 16 | /service/blockchain-development-agriculture | Agriculture blockchain services overview | Related | Makes the duplicate's role explicit |
+| 15 | /services/smart-contract-development | Smart contract development | Related | Service |
+| 16 | /services/blockchain-development-agriculture | Agriculture blockchain services overview | Related | Makes the duplicate's role explicit |
 | 17 | /industries | All industries we serve | Related | Hub |
 | 18 | /contact | Book a Free Strategy Call; Request an agriculture project assessment | Hero, CTA | Conversion |
 
@@ -78,9 +78,9 @@ Eight images, alt text in `10-images.md` and `scripts/content-pages/pages.mjs`. 
 |---|---|---|
 | /industries/blockchain-development-supply-chain | farm-level traceability, certification and crop programs | "What … Covers" paragraph (link exists; anchor could be more descriptive) |
 | /industries/blockchain-development-insurance | index-based crop and weather insurance for agriculture | Parametric use case (link exists) |
-| /service/blockchain-regenerative-agriculture | blockchain development for agriculture | Intro or related services |
-| /service/blockchain-development-food-safety | farm key data elements under FSMA 204 | FSMA section |
-| /service/commodity-tokenization | grain trade documents and warehouse receipts | Related services |
+| /services/blockchain-regenerative-agriculture | blockchain development for agriculture | Intro or related services |
+| /services/blockchain-development-food-safety | farm key data elements under FSMA 204 | FSMA section |
+| /services/commodity-tokenization | grain trade documents and warehouse receipts | Related services |
 | /case-studies/case-study-supply-chain-transparency-coffee | agriculture blockchain development | Related links |
 
 ## 7. Schema

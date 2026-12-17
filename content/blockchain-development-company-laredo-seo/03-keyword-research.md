@@ -23,10 +23,10 @@
 |---|---|
 | blockchain development for logistics | /industries/blockchain-development-logistics |
 | blockchain development for supply chain | /industries/blockchain-development-supply-chain |
-| crypto payment gateway development | /service/crypto-payment-gateway-development |
+| crypto payment gateway development | /services/crypto-payment-gateway-development |
 | enterprise blockchain solutions | /services/enterprise-blockchain-solutions |
 | blockchain architecture design | /process/blockchain-architecture-design |
-| blockchain consulting | /service/blockchain-consulting |
+| blockchain consulting | /services/blockchain-consulting |
 | enterprise blockchain cost | /cost/enterprise-blockchain-cost |
 | blockchain development Austin / Dallas / Houston | /locations pages (not linked; see 10 §6) |
 | blockchain development Texas (statewide) | No statewide page; this page does not target it beyond the rules table |

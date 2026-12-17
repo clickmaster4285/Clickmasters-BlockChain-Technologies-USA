@@ -9,7 +9,7 @@
 | SEO title | Blockchain Testing Services and QA \| Clickmasters (49 chars) |
 | Meta description | Blockchain testing services for smart contracts and dApps: invariant and fuzz testing, mutation scores, fork and testnet rehearsals, and wallet E2E tests. (154 chars) |
 | H1 | Blockchain QA and Testing Services for Smart Contracts and dApps |
-| URL | /service/blockchain-qa-testing-strategy (unchanged) |
+| URL | /services/blockchain-qa-testing-strategy (unchanged) |
 | Breadcrumb | Home › Services › QA and Testing |
 | Primary keyword | blockchain testing services |
 | Secondary | blockchain QA testing, smart contract testing services, blockchain testing strategy, fuzz and invariant testing, dApp testing |
@@ -145,7 +145,7 @@ Trail of Bits makes the same argument in its guidance on invariant-driven develo
 
 **Mainnet fork tests.** We test integrations against a copy of the live chain, pinned to a block so results are reproducible; Foundry's own guidance is to "always use `--fork-block-number` for reproducible tests" ([Foundry](https://getfoundry.sh/forge/tests/fork-testing)). Fork tests use fee-on-transfer and rebasing tokens, tokens that return no value, stale and extreme oracle prices, and real pool states.
 
-**Upgrade rehearsals.** For upgradeable contracts we check storage layouts in CI, then run the real upgrade on a fork with the real admin path: multisig proposal, timelock delay and execution. See [smart contract upgrade patterns](/service/smart-contract-upgrade-patterns).
+**Upgrade rehearsals.** For upgradeable contracts we check storage layouts in CI, then run the real upgrade on a fork with the real admin path: multisig proposal, timelock delay and execution. See [smart contract upgrade patterns](/services/smart-contract-upgrade-patterns).
 
 **Testnet rehearsals.** Deployment scripts, keepers, oracle updates and admin actions run on a public testnet for days, not minutes. On Ethereum, Sepolia is the default testnet for applications and Hoodi is the testnet for validators and staking; Holesky was retired in 2025 ([ethereum.org](https://ethereum.org/developers/docs/networks/)). We rehearse each network upgrade early. Glamsterdam has run on Sepolia since October 2026 and raises the contract size limit and reprices state creation, which changes deployment and gas tests ([ethereum.org](https://ethereum.org/roadmap/glamsterdam/)).
 
@@ -158,7 +158,7 @@ Most users meet your contracts through a web or mobile app and a wallet. We test
 - **Every commit:** the app runs against a local Anvil chain with the wagmi mock connector, which can simulate rejected connections, failed signatures and wrong networks ([wagmi](https://wagmi.sh/core/api/connectors/mock)). viem's test client mines blocks and impersonates accounts to set up exact states.
 - **Every release candidate:** Playwright with Synpress drives real browser wallets through connection, network switching, approvals, signing and transaction failure, on a fork or testnet.
 
-We build the wallet matrix from your analytics: browser extensions, mobile wallets over WalletConnect, smart accounts and multisig signers. Every flow checks that the amounts and addresses on screen match what is sent and what the chain records, because users approve what the screen shows. Mobile apps are covered in our [crypto wallet development](/service/crypto-wallet-development) and [dApp development](/service/dapp-development) work.
+We build the wallet matrix from your analytics: browser extensions, mobile wallets over WalletConnect, smart accounts and multisig signers. Every flow checks that the amounts and addresses on screen match what is sent and what the chain records, because users approve what the screen shows. Mobile apps are covered in our [crypto wallet development](/services/crypto-wallet-development) and [dApp development](/services/dapp-development) work.
 
 ## Solana and Other Chains
 
@@ -213,7 +213,7 @@ These are typical ranges for testing work only, not quotes. [CONFIRM: testing en
 | dApp release QA | Wallet end-to-end suite, fork and testnet rehearsal, release report | $8,000–$20,000 to set up; then per release | 2–4 weeks |
 | Ongoing QA retainer | Tests for every change, campaigns rerun, release reports, monitoring rules kept current | From $6,000 a month | Monthly |
 
-Costs grow with the amount of value-moving code, the number of chains and integrations, upgradeable contracts, non-EVM languages and how much test debt exists. For comparison, generalist QA firms rarely publish prices; one lists a three-person QA team at about $12,000–$15,000 a month ([QASource](https://qasource.com/blockchain-testing-services)). Build costs are on our [blockchain development services](/service/blockchain-development-services) and [startups](/service/blockchain-development-startups) pages.
+Costs grow with the amount of value-moving code, the number of chains and integrations, upgradeable contracts, non-EVM languages and how much test debt exists. For comparison, generalist QA firms rarely publish prices; one lists a three-person QA team at about $12,000–$15,000 a month ([QASource](https://qasource.com/blockchain-testing-services)). Build costs are on our [blockchain development services](/services/blockchain-development-services) and [startups](/services/blockchain-development-startups) pages.
 
 ## When We Are Not the Right Fit
 
@@ -237,8 +237,8 @@ Costs grow with the amount of value-moving code, the number of chains and integr
 
 ## Related Services and Guides
 
-- [Smart contract development](/service/smart-contract-development) for contracts built with this testing from the start.
-- [DeFi development](/service/defi-development-company) for protocols where economic invariants matter most.
+- [Smart contract development](/services/smart-contract-development) for contracts built with this testing from the start.
+- [DeFi development](/services/defi-development-company) for protocols where economic invariants matter most.
 - [DeFi protocol security](/process/defi-protocol-security) for attack categories to test against.
 - [Blockchain oracle integration](/process/blockchain-oracle-integration) and [cross-chain bridge architecture](/process/cross-chain-bridge-architecture) for integration risks.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks that need test evidence for risk reviews.

@@ -29,7 +29,7 @@
 | 11 | OpenZeppelin Defender shut down 1 July 2026; monitor and relayer open-sourced | Verified (QA package, 4 Dec 2026) | [OpenZeppelin](https://www.openzeppelin.com/news/doubling-down-on-open-source-and-phasing-out-defender) |
 | 12 | Glamsterdam on Sepolia since October 2026; changes contract size limit and state-creation gas | Verified (QA package; EIP-7954, EIP-8037) | [ethereum.org](https://ethereum.org/roadmap/glamsterdam/) |
 | 13 | "Published lifecycles range from four steps to more than ten" | Supported by file 02 (4, 5, 7, 8 and 11 phases among ranking pages) | File 02 |
-| 14 | Phase durations and project timelines | Consistent with `/service/blockchain-development-services` (stage table) and the architecture, testing and startups pages | Site |
+| 14 | Phase durations and project timelines | Consistent with `/services/blockchain-development-services` (stage table) and the architecture, testing and startups pages | Site |
 | 15 | Architecture $8K–$20K / $25K–$60K; testing sprint $12K–$35K; support from $5K/month | Same figures as the architecture, QA and startups pages, all `[CONFIRM]` there | Site; `[CONFIRM]` |
 
 ## 3. `[CONFIRM]` items

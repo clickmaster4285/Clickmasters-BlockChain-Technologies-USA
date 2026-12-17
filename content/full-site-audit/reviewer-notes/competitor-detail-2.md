@@ -67,7 +67,7 @@ High for PixelPlex, Clutch and Cleveroad (read in full). Not opened: Alchemy, Re
 
 ---
 
-## 2. "crypto wallet development" → /service/crypto-wallet-development
+## 2. "crypto wallet development" → /services/crypto-wallet-development
 
 ### SERP
 | # | URL | Type |
@@ -124,7 +124,7 @@ High for the three pages read. Not opened: Shakuro, Chainlink tutorial, Koombea,
 
 ---
 
-## 3. "real estate tokenization" → /service/real-estate-tokenization-platform and /industries/blockchain-development-real-estate
+## 3. "real estate tokenization" → /services/real-estate-tokenization-platform and /industries/blockchain-development-real-estate
 
 ### SERP
 | # | URL | Type |
@@ -182,7 +182,7 @@ High for Deloitte, Innowise and Chainlink. Not opened: academic PDFs, AWS blog, 
 
 ---
 
-## 4. "hyperledger fabric development" → /technologies/hyperledger-development and /service/hyperledger-fabric-network-setup
+## 4. "hyperledger fabric development" → /technologies/hyperledger-development and /services/hyperledger-fabric-network-setup
 
 ### SERP
 Search A ("hyperledger fabric development") was documentation-dominated:
@@ -421,7 +421,7 @@ Medium-high. The Helius page 404'd, and NerdWallet, CoinMarketCap and Cointelegr
 
 ---
 
-## 8. "blockchain consulting services" → /service/blockchain-consulting
+## 8. "blockchain consulting services" → /services/blockchain-consulting
 
 ### SERP
 | # | URL | Type |

@@ -21,16 +21,16 @@
 | Term | Owner |
 |---|---|
 | blockchain development for energy; REC, carbon credit, P2P energy trading platforms | /industries/blockchain-development-energy |
-| commodity tokenization | /service/commodity-tokenization |
+| commodity tokenization | /services/commodity-tokenization |
 | blockchain development for logistics | /industries/blockchain-development-logistics |
 | blockchain development for supply chain | /industries/blockchain-development-supply-chain (not linked from this page) |
 | enterprise blockchain solutions | /services/enterprise-blockchain-solutions |
 | blockchain architecture design | /process/blockchain-architecture-design |
-| blockchain consulting | /service/blockchain-consulting |
+| blockchain consulting | /services/blockchain-consulting |
 | enterprise blockchain cost | /cost/enterprise-blockchain-cost |
 | blockchain development Houston; energy commodity trading settlement; carbon credit tokenization for oil and gas | /locations/blockchain-development-houston (not linked; unsourced company names, see 10 §6) |
 | blockchain development Texas (statewide) | No statewide page; not targeted beyond the rules table |
-| USMCA origin files, cross-border shipment records, truck/rail crossings | /service/blockchain-development-company-laredo |
+| USMCA origin files, cross-border shipment records, truck/rail crossings | /services/blockchain-development-company-laredo |
 | blockchain development company Fort Collins / Huntsville / Shreveport | their city pages |
 
 ## Overlap with other city pages

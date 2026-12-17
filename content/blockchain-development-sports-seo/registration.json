@@ -2,7 +2,7 @@
   "key": "blockchain-development-sports",
   "source": "blockchain-development-sports-seo/11-page-content.md",
   "h1": "Blockchain for Sports Teams and Leagues: Fan Tokens, Ticketing and Collectibles",
-  "path": "/service/blockchain-development-sports",
+  "path": "/services/blockchain-development-sports",
   "navLabel": "Blockchain for Sports",
   "kicker": "Industry Solutions",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

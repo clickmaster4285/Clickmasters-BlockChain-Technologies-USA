@@ -32,13 +32,13 @@ No GSC keyword file exists for this URL in `content/gsc-keywords/`.
 
 | Keyword | Owner |
 |---|---|
-| crypto wallet development; MPC / smart account wallet development | `/service/crypto-wallet-development` (linked 2×, anchors only) |
-| Web3 mobile app development | `/service/web3-mobile-app-development` |
-| social recovery wallet | `/service/social-recovery-wallet` |
-| biometric wallet authentication; passkey wallet | `/service/biometric-wallet-authentication` |
-| hardware wallet integration | `/service/hardware-wallet-integration` (not linked; low relevance) |
+| crypto wallet development; MPC / smart account wallet development | `/services/crypto-wallet-development` (linked 2×, anchors only) |
+| Web3 mobile app development | `/services/web3-mobile-app-development` |
+| social recovery wallet | `/services/social-recovery-wallet` |
+| biometric wallet authentication; passkey wallet | `/services/biometric-wallet-authentication` |
+| hardware wallet integration | `/services/hardware-wallet-integration` (not linked; low relevance) |
 | blockchain monitoring and alerting (operator side: Tenderly, Forta, circuit breakers) | `/howto/how-to-set-up-blockchain-monitoring` |
-| blockchain maintenance and support; smart contract monitoring | `/service/blockchain-post-launch-support` |
+| blockchain maintenance and support; smart contract monitoring | `/services/blockchain-post-launch-support` |
 | crypto wallet key management | `/process/crypto-wallet-key-management` |
 | custodial vs non-custodial wallet | `/comparison/custodial-vs-non-custodial-wallet` |
 | crypto wallet development cost | `/cost/crypto-wallet-development-cost` |

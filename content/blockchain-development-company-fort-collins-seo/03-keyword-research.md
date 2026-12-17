@@ -24,11 +24,11 @@
 | blockchain development for agriculture | `/industries/blockchain-development-agriculture` |
 | blockchain development for energy, REC tracking | `/industries/blockchain-development-energy` |
 | blockchain development for supply chain | `/industries/blockchain-development-supply-chain` |
-| food safety blockchain, FSMA 204 blockchain, FDA sortable spreadsheet | `/service/blockchain-development-food-safety` |
-| blockchain for regenerative agriculture, soil carbon MRV | `/service/blockchain-regenerative-agriculture` |
+| food safety blockchain, FSMA 204 blockchain, FDA sortable spreadsheet | `/services/blockchain-development-food-safety` |
+| blockchain for regenerative agriculture, soil carbon MRV | `/services/blockchain-regenerative-agriculture` |
 | enterprise blockchain solutions, Hyperledger Fabric | `/services/enterprise-blockchain-solutions` |
 | enterprise blockchain cost | `/cost/enterprise-blockchain-cost` |
-| blockchain consulting | `/service/blockchain-consulting` |
+| blockchain consulting | `/services/blockchain-consulting` |
 
 The page mentions FSMA 204, REC/energy and soil carbon only briefly and links to the owners; it does not repeat their depth.
 

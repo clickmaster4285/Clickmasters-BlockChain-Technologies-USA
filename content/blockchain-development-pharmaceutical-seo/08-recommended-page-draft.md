@@ -9,7 +9,7 @@
 | SEO title | Pharmaceutical Blockchain for DSCSA & GMP \| Clickmasters (56 chars, 544px) |
 | Meta description | Pharmaceutical blockchain development for DSCSA: package-level tracing, product verification, saleable returns, suspect product records and GMP data. (149 chars) |
 | H1 | Pharmaceutical Blockchain Development: DSCSA Tracing, Product Verification and GMP Records (90 chars) |
-| URL | /service/blockchain-development-pharmaceutical (unchanged) |
+| URL | /services/blockchain-development-pharmaceutical (unchanged) |
 | Breadcrumb | Home › Services › Pharmaceutical Blockchain |
 | Kicker | Pharmaceutical Companies |
 | OG image | /images/blockchain-development-pharmaceutical/og-blockchain-development-pharmaceutical.webp |
@@ -174,7 +174,7 @@ We work in four ways: advice and specification only, a design phase followed by 
 3. **Design.** Which events and fingerprints go on the ledger, who writes them, key management (see [crypto wallet key management](/process/crypto-wallet-key-management)), network governance and integration with your ERP, serialization and quality systems.
 4. **Build, test and validate.** Chaincode or contracts and services, tested against your partners' real EPCIS files, with validation documentation for any component in GMP scope.
 5. **Independent audit and pilot.** An independent audit of a frozen commit before launch, for example by [Trail of Bits](/partners/partners-trail-of-bits) or [Certora](/partners/partners-certora), then a pilot with one product family and two or three partners.
-6. **Handover and support.** You own the code, keys and accounts from the start; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **Handover and support.** You own the code, keys and accounts from the start; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 ## Cost and Timeline
 
@@ -202,9 +202,9 @@ What moves the cost: the number of trading partners and their EPCIS versions, ho
 
 - [Blockchain development for supply chain](/industries/blockchain-development-supply-chain), the hub for product traceability across industries, with FSMA 204, DSCSA and UFLPA side by side.
 - [Blockchain development for healthcare](/industries/blockchain-development-healthcare) for consent, access audit trails, clinical trial data and pharmaceutical chargebacks.
-- [Healthcare data exchange blockchain](/service/healthcare-data-exchange-blockchain) for consent and audit records alongside FHIR and TEFCA exchange.
-- [Blockchain for medical device manufacturers](/service/blockchain-medical-device-manufacturer) for UDI and device quality records.
-- [Blockchain for food safety](/service/blockchain-development-food-safety) for FSMA 204 traceability records.
+- [Healthcare data exchange blockchain](/services/healthcare-data-exchange-blockchain) for consent and audit records alongside FHIR and TEFCA exchange.
+- [Blockchain for medical device manufacturers](/services/blockchain-medical-device-manufacturer) for UDI and device quality records.
+- [Blockchain for food safety](/services/blockchain-development-food-safety) for FSMA 204 traceability records.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks outside life sciences.
 - [Smart contract audit process](/process/smart-contract-audit-process) for how contracts and chaincode are reviewed before launch.
 

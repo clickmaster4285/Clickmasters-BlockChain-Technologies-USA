@@ -4,7 +4,7 @@ A quality engineer pulls a lot number from a supplier's nonconformance notice an
 
 This guide covers the work that comes before any blockchain integration in a device traceability project: checking that UDI data, supplier records, component genealogy and distribution records are correct and consistent enough to anchor. It explains how to map the data flow, validate the device identifier and production identifier, reconcile supplier lots, test genealogy in both directions, reconcile distribution, run a validation matrix, handle exceptions, and set a gate that only approved records pass.
 
-It is written for device manufacturers, quality and regulatory teams, supply chain and manufacturing data teams, and the engineers and architects who design traceability systems. Regulatory references were checked against the FDA's UDI, GUDID and Quality Management System Regulation pages and the current text of 21 CFR on 16 December 2026. This article is engineering guidance, not regulatory or legal advice. Your quality and regulatory teams decide how the rules apply to your devices. For how a shared ledger fits into a device maker's quality records and recall work as a whole, see our page on [blockchain for medical device manufacturers](/service/blockchain-medical-device-manufacturer). This article goes deeper into one part: making sure the data is fit to anchor.
+It is written for device manufacturers, quality and regulatory teams, supply chain and manufacturing data teams, and the engineers and architects who design traceability systems. Regulatory references were checked against the FDA's UDI, GUDID and Quality Management System Regulation pages and the current text of 21 CFR on 16 December 2026. This article is engineering guidance, not regulatory or legal advice. Your quality and regulatory teams decide how the rules apply to your devices. For how a shared ledger fits into a device maker's quality records and recall work as a whole, see our page on [blockchain for medical device manufacturers](/services/blockchain-medical-device-manufacturer). This article goes deeper into one part: making sure the data is fit to anchor.
 
 ## Why Source Data Validation Comes First
 
@@ -195,7 +195,7 @@ Once records pass the gate, a ledger can add properties that a single company's 
 
 What a hash cannot do is prove that the original record was true. If receiving entered the wrong supplier lot and the record passed a weak gate, the ledger will prove, accurately and permanently, that the wrong lot was recorded. That is why the validation gate, the exception process and the systems of record matter more to traceability quality than the choice of ledger.
 
-Keep identifiable data off the ledger. A common pattern anchors salted hashes and event metadata while the documents and identifiers stay in the QMS, ERP and MES. Our [medical device blockchain traceability](/service/blockchain-medical-device-manufacturer) page sets out what usually goes on-chain and what stays off it, and covers Part 11, EU MDR UDI and EUDAMED, and when a ledger is not the right fit.
+Keep identifiable data off the ledger. A common pattern anchors salted hashes and event metadata while the documents and identifiers stay in the QMS, ERP and MES. Our [medical device blockchain traceability](/services/blockchain-medical-device-manufacturer) page sets out what usually goes on-chain and what stays off it, and covers Part 11, EU MDR UDI and EUDAMED, and when a ledger is not the right fit.
 
 ## Worked Example: Tracing a Supplier Lot Before Anchoring
 
@@ -268,15 +268,15 @@ Our team builds traceability integrations for regulated supply chains, including
 
 Related reading:
 
-- [Pharmaceutical blockchain development](/service/blockchain-development-pharmaceutical) covers DSCSA, which applies to prescription drugs rather than devices.
+- [Pharmaceutical blockchain development](/services/blockchain-development-pharmaceutical) covers DSCSA, which applies to prescription drugs rather than devices.
 - [How to run a pharmaceutical traceability drill](/blogs/pharmaceutical-traceability-drill) shows how to test recall readiness across trading partners.
 - [Blockchain development for supply chain](/industries/blockchain-development-supply-chain) covers traceability across industries.
 - [Blockchain development for healthcare](/industries/blockchain-development-healthcare) is the hub for healthcare records and consent.
-- [Blockchain QA and testing strategy](/service/blockchain-qa-testing-strategy) covers how ledger integrations and contracts are tested before launch.
+- [Blockchain QA and testing strategy](/services/blockchain-qa-testing-strategy) covers how ledger integrations and contracts are tested before launch.
 
 ## Plan Device Traceability That Starts With Clean Data
 
-Tell us which systems hold your UDI, supplier, genealogy and distribution records, and where your last trace or mock recall slowed down. In a free strategy call, a solution architect will help you work out what to validate first and whether a shared ledger would add anything once the data is right. **[See how we build device traceability systems](/service/blockchain-medical-device-manufacturer)**
+Tell us which systems hold your UDI, supplier, genealogy and distribution records, and where your last trace or mock recall slowed down. In a free strategy call, a solution architect will help you work out what to validate first and whether a shared ledger would add anything once the data is right. **[See how we build device traceability systems](/services/blockchain-medical-device-manufacturer)**
 
 ## Sources
 

@@ -195,7 +195,7 @@ Policies, claims and reinsurance treaties are agreements between a few parties, 
 
 ### Digital asset tokenization
 
-The key question is custody: if investors hold tokens in their own wallets, a public layer 2 with ERC-3643-style transfer rules is often simpler; if transfers stay between institutions, Canton or a private Besu network fits better. Our [asset tokenization platform](/service/asset-tokenization-platform) page covers the build.
+The key question is custody: if investors hold tokens in their own wallets, a public layer 2 with ERC-3643-style transfer rules is often simpler; if transfers stay between institutions, Canton or a private Besu network fits better. Our [asset tokenization platform](/services/asset-tokenization-platform) page covers the build.
 
 ### Identity and document verification
 
@@ -303,7 +303,7 @@ Not for new projects. Consensys archived the GoQuorum and Tessera repositories i
 - [Hyperledger development](/technologies/hyperledger-development): building on Fabric
 - [Hire Hyperledger developers](/hire/hire-hyperledger-developer): roles and screening questions
 - [Blockchain architecture design](/process/blockchain-architecture-design): the decisions to make before code
-- [Blockchain consulting](/service/blockchain-consulting): an independent platform recommendation
+- [Blockchain consulting](/services/blockchain-consulting): an independent platform recommendation
 
 ## Get a Platform Recommendation
 

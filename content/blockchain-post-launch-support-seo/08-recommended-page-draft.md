@@ -4,7 +4,7 @@ Metadata and body are identical to `11-page-content.md` (the build source). Edit
 
 - **SEO title:** Blockchain Maintenance and Support | Clickmasters
 - **Meta description:** Blockchain maintenance and support after launch: smart contract and node monitoring, incident response, upgrades and migrations, and new features.
-- **URL:** /service/blockchain-post-launch-support
+- **URL:** /services/blockchain-post-launch-support
 - **[CONFIRM] items:** none
 
 ---
@@ -12,13 +12,13 @@ Metadata and body are identical to `11-page-content.md` (the build source). Edit
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
-Page type: inner page of the "Why ClickMasters › Quality & Outcomes" pillar (/service/blockchain-quality-outcomes); also the "How We Work › Maintenance & Support" nav item (one page, two nav entries)
+Page type: inner page of the "Why ClickMasters › Quality & Outcomes" pillar (/services/blockchain-quality-outcomes); also the "How We Work › Maintenance & Support" nav item (one page, two nav entries)
 SEO title: Blockchain Maintenance and Support | Clickmasters
 Meta description: Blockchain maintenance and support after launch: smart contract and node monitoring, incident response, upgrades and migrations, and new features.
-URL: /service/blockchain-post-launch-support
+URL: /services/blockchain-post-launch-support
 Breadcrumb: Home › Services › Blockchain Maintenance and Support
 Primary keyword: blockchain maintenance and support (secondary: post-launch blockchain support, smart contract monitoring)
-Not targeted (owned elsewhere): "blockchain development quality" (pillar), "blockchain development benefits" (Client Benefits), "smart contract audit process" (/process/smart-contract-audit-process), "crypto wallet key management" (/process/crypto-wallet-key-management), "blockchain development cost" incl. ongoing cost figures (/cost/blockchain-development-cost), "blockchain technology stack" (/service/blockchain-technology-stack).
+Not targeted (owned elsewhere): "blockchain development quality" (pillar), "blockchain development benefits" (Client Benefits), "smart contract audit process" (/process/smart-contract-audit-process), "crypto wallet key management" (/process/crypto-wallet-key-management), "blockchain development cost" incl. ongoing cost figures (/cost/blockchain-development-cost), "blockchain technology stack" (/services/blockchain-technology-stack).
 No [CONFIRM] items are in this file. Company claims: approved "since 2022" and "1,000+ projects"; the homepage's post-launch support list (Benefits.tsx: contract and node monitoring, incident response, upgrades and migrations, new features); same project lead from discovery to post-launch support (WhyChooseAgency.tsx); site policies (independent audit; client ownership). Not used: response-time SLAs, uptime guarantees, 24/7 claims, support prices. External facts are dated and sourced (file 06).
 -->
 
@@ -47,7 +47,7 @@ No [CONFIRM] items are in this file. Company claims: approved "since 2022" and "
 | Upgrades and migrations | Track network upgrades, library fixes and retiring tools; plan, test and release changes | A system that keeps working as the platform changes | Upgrades shipped without incident |
 | New features | Build new functionality through the same review and testing as the original launch | Growth without new risk | Change fail rate; findings per release |
 
-These measures come from our [blockchain quality and outcomes](/service/blockchain-quality-outcomes) framework, where each one is defined.
+These measures come from our [blockchain quality and outcomes](/services/blockchain-quality-outcomes) framework, where each one is defined.
 
 ## Smart Contract Monitoring: What We Watch
 
@@ -93,7 +93,7 @@ How a contract changes depends on how it was built:
 | Upgradeable proxy (for example [EIP-1967](https://eips.ethereum.org/EIPS/eip-1967)) | New implementation behind the same address | Multisig approval, a timelock so users can see the change, and independent review of new code |
 | Immutable contract | Deploy a new contract and migrate users and balances | A migration plan, user communication and a tested path for funds |
 
-Our [blockchain technology stack](/service/blockchain-technology-stack) lists the tools we keep current.
+Our [blockchain technology stack](/services/blockchain-technology-stack) lists the tools we keep current.
 
 ## New Features After Launch
 
@@ -124,10 +124,10 @@ For budget ranges, including ongoing costs after launch, see our [blockchain dev
 
 ## Related
 
-- [Blockchain quality and outcomes](/service/blockchain-quality-outcomes) for quality gates and measures.
-- [Blockchain development benefits](/service/blockchain-development-benefits) for what support adds to a specialist team.
+- [Blockchain quality and outcomes](/services/blockchain-quality-outcomes) for quality gates and measures.
+- [Blockchain development benefits](/services/blockchain-development-benefits) for what support adds to a specialist team.
 - [Smart contract audit process](/process/smart-contract-audit-process) for how changed code is reviewed.
-- [Blockchain QA and testing strategy](/service/blockchain-qa-testing-strategy) for the tests every release runs.
+- [Blockchain QA and testing strategy](/services/blockchain-qa-testing-strategy) for the tests every release runs.
 - [Blockchain development process](/process) for all phases from discovery to support.
 
 ## FAQ

@@ -9,7 +9,7 @@
 | SEO title | Blockchain Consulting for Banks \| Clickmasters (46 chars, 418px) |
 | Meta description | Blockchain consulting for banks and credit unions: digital asset strategy, OCC and GENIUS Act readiness, custody, tokenized deposits and vendor diligence. (154 chars) |
 | H1 | Blockchain Consulting for Banks: Digital Asset Strategy, Permissions and Vendor Choice (85 chars) |
-| URL | /service/blockchain-consulting-banks (unchanged) |
+| URL | /services/blockchain-consulting-banks (unchanged) |
 | Breadcrumb | Home › Services › Blockchain Consulting for Banks |
 | Kicker | Banking |
 | OG image | /images/blockchain-consulting-banks/og-blockchain-consulting-banks.webp |
@@ -53,11 +53,11 @@ Most bank engagements need some of these workstreams, rarely all of them. We sco
 | Network and platform choice | Permissioned, public or hybrid, with the reasons and the exit path | [Choosing a platform](/industries/blockchain-development-finance#choosing-a-platform-permissioned-public-or-hybrid) |
 | Vendor due diligence | A shortlist and a scored evaluation of custody, tokenization, analytics, node and core-integration vendors against third-party risk expectations | This page, "Vendor Selection and Third-Party Risk" |
 | Core and ledger integration plan | How on-chain records reach the core, the general ledger and regulatory reports, and who reconciles them | [Blockchain development for financial services](/industries/blockchain-development-finance) |
-| BSA/AML and sanctions design | Where screening, monitoring and Travel Rule data sit in the flow, and what your existing program must add | [Crypto exchange AML compliance](/service/crypto-exchange-aml-compliance) |
+| BSA/AML and sanctions design | Where screening, monitoring and Travel Rule data sit in the flow, and what your existing program must add | [Crypto exchange AML compliance](/services/crypto-exchange-aml-compliance) |
 | Control and documentation pack | Risk assessment, key ceremony and incident runbooks, change control, and a board paper | This page, "What You Receive" |
 | Pilot design | A bounded, production-quality pilot with success criteria, limits and an independent audit of a frozen commit before launch | [Smart contract audit process](/process/smart-contract-audit-process) |
 
-If you already know the instrument and only need a vendor evaluation or a custody review, we scope that alone. If your question is broader than banking, such as whether a blockchain fits at all, start with our general [blockchain consulting services](/service/blockchain-consulting).
+If you already know the instrument and only need a vendor evaluation or a custody review, we scope that alone. If your question is broader than banking, such as whether a blockchain fits at all, start with our general [blockchain consulting services](/services/blockchain-consulting).
 
 ## What Changed for Banks in 2025 and 2026
 
@@ -166,7 +166,7 @@ We work in four ways: advice and specification only, a consulting phase followed
 3. **Architecture and vendor shortlist.** Custody model, network choice, integration with the core and general ledger, and a scored vendor evaluation.
 4. **Controls and documentation.** Risk assessment, key management and incident runbooks, BSA/AML and sanctions touchpoints, change control, customer disclosures to be reviewed by counsel, and a board paper.
 5. **Pilot.** One bounded process with limited participants, limits and success criteria. Contracts and critical systems get an independent audit of a frozen commit before launch, for example by [Trail of Bits](/partners/partners-trail-of-bits) or [Certora](/partners/partners-certora).
-6. **Handover or build.** You take the documents and specifications to your own team or vendor, or we build and operate the production system with you; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **Handover or build.** You take the documents and specifications to your own team or vendor, or we build and operate the production system with you; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the deliverables, and any code, contracts, keys and vendor accounts, from the start.
 
@@ -222,12 +222,12 @@ Use these to test any plan, ours included.
 ## Related
 
 - [Blockchain development for financial services](/industries/blockchain-development-finance), the hub for building tokenization, settlement and shared-ledger systems for banks, asset managers and capital markets.
-- [Enterprise blockchain for banking](/service/enterprise-blockchain-banking) for interbank use cases such as intraday liquidity and correspondent settlement.
-- [Blockchain consulting services](/service/blockchain-consulting) for feasibility, platform and vendor decisions outside banking.
+- [Enterprise blockchain for banking](/services/enterprise-blockchain-banking) for interbank use cases such as intraday liquidity and correspondent settlement.
+- [Blockchain consulting services](/services/blockchain-consulting) for feasibility, platform and vendor decisions outside banking.
 - [Blockchain development for fintech](/industries/blockchain-development-fintech) if you are a bank partner to fintechs offering stablecoin payments.
-- [Crypto payment gateway development](/service/crypto-payment-gateway-development) for merchant stablecoin acceptance.
-- [Crypto exchange AML compliance](/service/crypto-exchange-aml-compliance) for monitoring, screening and Travel Rule systems.
-- [Asset tokenization platform development](/service/asset-tokenization-platform) for tokenized funds and securities.
+- [Crypto payment gateway development](/services/crypto-payment-gateway-development) for merchant stablecoin acceptance.
+- [Crypto exchange AML compliance](/services/crypto-exchange-aml-compliance) for monitoring, screening and Travel Rule systems.
+- [Asset tokenization platform development](/services/asset-tokenization-platform) for tokenized funds and securities.
 - [Enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) for indicative budgets.
 
 ## FAQ

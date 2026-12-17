@@ -1,6 +1,6 @@
 # 05 — New Page Content: Smart Contract Development Services
 
-**Target URL (unchanged):** https://clickmastersblockchaintechnologies.com/service/smart-contract-development
+**Target URL (unchanged):** https://clickmastersblockchaintechnologies.com/services/smart-contract-development
 **Primary keyword:** smart contract development services
 **Status:** Final copy, ready for integration. Lines marked **[VERIFY]** need business confirmation before publishing. Editor notes (in `> Editor:` blocks) are instructions, not page copy, and must be removed before going live.
 
@@ -75,9 +75,9 @@ A token contract is simple to deploy and easy to get wrong commercially. We desi
 - **Ownership and admin powers.** Every privileged function is documented, held by a multisig rather than a single key, and renounced when it is no longer needed.
 - **Vesting and distribution.** Cliff-plus-linear schedules, revocable or irrevocable grants, and batch distribution. We test edge cases such as revocation in the middle of a cliff and tokens sent to a schedule before it starts.
 
-Holders, exchanges and analysts read token contracts closely. A token with an unexplained mint function or an owner-controlled blocklist creates doubts that no marketing can remove. Our job is to make every power in the contract intentional and visible. If you are planning a launch, our guide on [how to launch a token](/howto/how-to-launch-a-token) covers the steps around the contract, and [token burn mechanisms](/service/token-burn-mechanisms) explains supply-reduction designs.
+Holders, exchanges and analysts read token contracts closely. A token with an unexplained mint function or an owner-controlled blocklist creates doubts that no marketing can remove. Our job is to make every power in the contract intentional and visible. If you are planning a launch, our guide on [how to launch a token](/howto/how-to-launch-a-token) covers the steps around the contract, and [token burn mechanisms](/services/token-burn-mechanisms) explains supply-reduction designs.
 
-> Editor: ClickMasters has no dedicated token development service URL (`/service/token-development` returns 404). Link to `/howto/how-to-launch-a-token` and `/service/token-burn-mechanisms` until a token page exists. See 07-internal-linking-strategy.md.
+> Editor: ClickMasters has no dedicated token development service URL (`/services/token-development` returns 404). Link to `/howto/how-to-launch-a-token` and `/services/token-burn-mechanisms` until a token page exists. See 07-internal-linking-strategy.md.
 
 ### DeFi Smart Contract Development
 
@@ -89,7 +89,7 @@ DeFi contracts hold pooled user funds and are attacked by people who read the co
 - **Tokenized vaults.** ERC-4626 vaults with protection against the first-depositor share-inflation attack, and rounding that always favours the vault over the caller.
 - **Protocol economics.** We model what happens at extremes: a 50% price drop in one block, a whale withdrawing all liquidity, rewards running out. Then we encode the expected behaviour as invariants the test suite enforces.
 
-For full protocol builds that include front ends, indexers and tokenomics, see our [DeFi development services](/service/defi-development-company). To see how attacks on lending and AMM logic are reproduced before launch, read about [flash loan attack simulation](/service/flash-loan-attack-simulation).
+For full protocol builds that include front ends, indexers and tokenomics, see our [DeFi development services](/services/defi-development-company). To see how attacks on lending and AMM logic are reproduced before launch, read about [flash loan attack simulation](/services/flash-loan-attack-simulation).
 
 ### NFT Smart Contract Development
 
@@ -99,13 +99,13 @@ For full protocol builds that include front ends, indexers and tokenomics, see o
 - **Royalties.** We implement ERC-2981 royalty information. We are also clear about its limits: ERC-2981 tells marketplaces what royalty to pay, but marketplaces decide whether to honour it. Where royalties are central to your business model, we discuss enforcement options and their trade-offs.
 - **Marketplace contracts.** Listing, offer and settlement logic, usually with orders signed off-chain and settled on-chain.
 
-For marketplace platforms and full NFT product builds, see our [NFT development services](/service/nft-development-company).
+For marketplace platforms and full NFT product builds, see our [NFT development services](/services/nft-development-company).
 
 ### DAO Governance Contracts
 
 Governance contracts decide who controls the treasury and the protocol's upgrade keys, so a design flaw here can hand over everything at once. We implement token-weighted governance with proposal thresholds, quorum, voting periods and a timelock between a vote passing and its execution. That delay gives token holders time to react to a malicious proposal. We also design the transition from a founding team's multisig to community control, so decentralisation happens in planned stages. Our [DAO governance design](/process/dao-governance-design) page covers voting models and treasury controls.
 
-> Editor: Link "governance design" to `/process/dao-governance-design`. No DAO service page exists (`/service/dao-development` returns 404).
+> Editor: Link "governance design" to `/process/dao-governance-design`. No DAO service page exists (`/services/dao-development` returns 404).
 
 ### Enterprise Smart Contract Solutions
 
@@ -118,11 +118,11 @@ Enterprise smart contract development has different priorities from consumer Web
 - **Regulated asset tokens.** For tokenized securities and real-world assets, permissioned token standards such as ERC-3643 limit transfers to verified, eligible holders and support the recovery and forced-transfer functions regulators may require. We implement these against the standard's reference interfaces; the contract enforces the rules you define, while legal structuring and compliance remain a matter for your counsel. **[VERIFY: confirm ERC-3643 delivery experience; otherwise reduce this to a link to the tokenization page.]**
 - **Permissioned ledgers.** Where data must not be public, we build Go chaincode on Hyperledger Fabric, using channels and private data collections to control who sees what.
 
-For broader enterprise programmes, see [enterprise blockchain solutions](/services/enterprise-blockchain-solutions). For tokenization platforms, see [asset tokenization platform development](/service/asset-tokenization-platform).
+For broader enterprise programmes, see [enterprise blockchain solutions](/services/enterprise-blockchain-solutions). For tokenization platforms, see [asset tokenization platform development](/services/asset-tokenization-platform).
 
 ### Smart Accounts and Account Abstraction
 
-Wallet friction loses users, and account abstraction can remove much of it. We build ERC-4337 smart accounts and paymaster logic for sponsored gas, session keys and batched actions. We also work with EIP-7702, which has let existing Ethereum wallets delegate to smart-account code since the Pectra upgrade in May 2025. Delegation targets have full control of the account that delegates to them, so we treat them with the same care as a vault contract. If you need the full wallet product as well as the contracts, see [crypto wallet development](/service/crypto-wallet-development).
+Wallet friction loses users, and account abstraction can remove much of it. We build ERC-4337 smart accounts and paymaster logic for sponsored gas, session keys and batched actions. We also work with EIP-7702, which has let existing Ethereum wallets delegate to smart-account code since the Pectra upgrade in May 2025. Delegation targets have full control of the account that delegates to them, so we treat them with the same care as a vault contract. If you need the full wallet product as well as the contracts, see [crypto wallet development](/services/crypto-wallet-development).
 
 **[VERIFY: confirm in-house ERC-4337 / EIP-7702 delivery experience before publishing this subsection; the homepage lists ERC-4337 support.]**
 
@@ -204,9 +204,9 @@ Upgradeability lets you fix bugs and add features. It also means users must trus
 | **Transparent proxy** | Systems where admin and user call paths must be strictly separated | Dedicated proxy admin held by multisig |
 | **Phased approach** | Early-stage protocols | Upgradeable at launch, with a published plan to lock or hand upgrade rights to governance |
 
-For upgradeable contracts we use namespaced storage layouts (ERC-7201) and automated storage-layout validation. Before every upgrade goes live we rehearse it on a fork of the live network. A storage collision during an upgrade can corrupt every balance in the system, so this step is never skipped. Our [smart contract upgrade patterns](/service/smart-contract-upgrade-patterns) page goes deeper on proxies and migrations, and [upgradeable vs immutable contracts](/comparison/upgradeable-vs-immutable-smart-contracts) compares the two approaches.
+For upgradeable contracts we use namespaced storage layouts (ERC-7201) and automated storage-layout validation. Before every upgrade goes live we rehearse it on a fork of the live network. A storage collision during an upgrade can corrupt every balance in the system, so this step is never skipped. Our [smart contract upgrade patterns](/services/smart-contract-upgrade-patterns) page goes deeper on proxies and migrations, and [upgradeable vs immutable contracts](/comparison/upgradeable-vs-immutable-smart-contracts) compares the two approaches.
 
-> Editor: Link "upgrade patterns" to `/service/smart-contract-upgrade-patterns` and "upgradeable versus immutable" to `/comparison/upgradeable-vs-immutable-smart-contracts`.
+> Editor: Link "upgrade patterns" to `/services/smart-contract-upgrade-patterns` and "upgradeable versus immutable" to `/comparison/upgradeable-vs-immutable-smart-contracts`.
 
 ### Gas Optimization Without Sacrificing Clarity
 
@@ -266,7 +266,7 @@ Code coverage is reported for every release. **[VERIFY: the current page states 
 
 Our [smart contract vulnerabilities](/comparison/smart-contract-vulnerabilities) guide explains each class with examples, and the [smart contract security checklist](/tools/smart-contract-security-checklist) turns them into pre-launch checks. Our tooling choice is explained in [Hardhat vs Foundry](/comparison/hardhat-vs-foundry).
 
-> Editor: Link "common smart contract vulnerabilities" to `/comparison/smart-contract-vulnerabilities` and "flash loan attack simulation" to `/service/flash-loan-attack-simulation`.
+> Editor: Link "common smart contract vulnerabilities" to `/comparison/smart-contract-vulnerabilities` and "flash loan attack simulation" to `/services/flash-loan-attack-simulation`.
 
 ---
 
@@ -290,7 +290,7 @@ Our [smart contract audit process](/process/smart-contract-audit-process) page e
 
 No development process or audit can guarantee that a contract is free of vulnerabilities. Testing, independent audits, bug bounties and monitoring each reduce risk in different ways, and production systems holding significant value should use all of them.
 
-> Editor: Link "independent audit" to `/process/smart-contract-audit-process` and "audit preparation checklist" to `/resources/smart-contract-audit-preparation`. A dedicated security audit service page does not exist yet (`/service/smart-contract-audit` returns 404).
+> Editor: Link "independent audit" to `/process/smart-contract-audit-process` and "audit preparation checklist" to `/resources/smart-contract-audit-preparation`. A dedicated security audit service page does not exist yet (`/services/smart-contract-audit` returns 404).
 
 ---
 
@@ -470,12 +470,12 @@ Tell us what you are building, whether it is a token launch, a DeFi protocol, an
 
 ## Related Services and Guides
 
-- [Blockchain development services](/service/blockchain-development-services)
-- [DeFi development company](/service/defi-development-company)
-- [NFT development company](/service/nft-development-company)
-- [Web3 development company](/service/web3-development-company)
+- [Blockchain development services](/services/blockchain-development-services)
+- [DeFi development company](/services/defi-development-company)
+- [NFT development company](/services/nft-development-company)
+- [Web3 development company](/services/web3-development-company)
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions)
-- [Asset tokenization platform development](/service/asset-tokenization-platform)
+- [Asset tokenization platform development](/services/asset-tokenization-platform)
 - [Hire smart contract developers](/hire/hire-smart-contract-developer)
 - [Smart contract audit process](/process/smart-contract-audit-process)
 - [Hardhat vs Foundry](/comparison/hardhat-vs-foundry)

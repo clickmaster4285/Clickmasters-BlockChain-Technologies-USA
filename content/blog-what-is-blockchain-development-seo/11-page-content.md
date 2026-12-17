@@ -15,7 +15,7 @@ No [CONFIRM] items are in this file. Company claims are limited to the approved 
 
 **Blockchain development is the work of designing, building, testing, launching and running software that records data or moves value on a blockchain. It covers the smart contracts that hold the business rules, the apps people use, the links to outside data and systems and, for some projects, the network itself.**
 
-This guide explains how those parts fit together: how a blockchain application actually runs, the main types of blockchain development, the technology stack, the six phases a project moves through, who does the work and what it usually costs. It is written for founders, product owners and technology leaders who want to understand the field before they plan a project or compare [blockchain development services](/service/blockchain-development-services).
+This guide explains how those parts fit together: how a blockchain application actually runs, the main types of blockchain development, the technology stack, the six phases a project moves through, who does the work and what it usually costs. It is written for founders, product owners and technology leaders who want to understand the field before they plan a project or compare [blockchain development services](/services/blockchain-development-services).
 
 > - **In one line:** blockchain development is software engineering for systems where code is public, records are permanent and keys replace passwords.
 > - **Main types:** smart contracts, applications, custom chains, enterprise networks, integrations and digital assets.
@@ -29,13 +29,13 @@ A blockchain is a ledger that many computers keep in sync. New records are added
 
 Blockchain development is that building work. A real project usually combines several kinds of engineering:
 
-- **On-chain rules.** Through [smart contract development](/service/smart-contract-development), business rules become programs that run on the chain, hold assets and enforce who may do what.
-- **Apps people use.** The work of [blockchain application development](/service/web3-mobile-app-development) produces the web and mobile apps, wallet sign-in and dashboards that sit in front of the contracts.
+- **On-chain rules.** Through [smart contract development](/services/smart-contract-development), business rules become programs that run on the chain, hold assets and enforce who may do what.
+- **Apps people use.** The work of [blockchain application development](/services/web3-mobile-app-development) produces the web and mobile apps, wallet sign-in and dashboards that sit in front of the contracts.
 - **Outside data and systems.** Specialist [blockchain integration services](/process/blockchain-oracle-integration) connect contracts to prices, payments, shipment scans and ERP records through oracles and APIs.
-- **A network of your own.** Some products call for [custom blockchain development](/service/cosmos-sdk-appchain-development): a dedicated chain with its own fees, validators and upgrade rules.
+- **A network of your own.** Some products call for [custom blockchain development](/services/cosmos-sdk-appchain-development): a dedicated chain with its own fees, validators and upgrade rules.
 - **Shared business networks.** Groups of known companies use [enterprise blockchain solutions](/services/enterprise-blockchain-solutions) to share one permissioned ledger that plugs into the systems they already run.
 
-Taken together, these tracks form one system, which we describe on our [blockchain engineering](/service/blockchain-engineering) page. Few projects need all five, but almost every project needs at least contracts, an app and one integration.
+Taken together, these tracks form one system, which we describe on our [blockchain engineering](/services/blockchain-engineering) page. Few projects need all five, but almost every project needs at least contracts, an app and one integration.
 
 ### How it differs from ordinary software development
 
@@ -63,7 +63,7 @@ The easiest way to see the moving parts is to follow one action through a system
 5. **Outside facts arrive through an oracle.** A contract cannot fetch a shipment scan or an exchange rate by itself. As ethereum.org notes, "Ethereum-based smart contracts cannot, by default, access information stored outside the blockchain" ([ethereum.org](https://ethereum.org/developers/docs/oracles/), updated November 2026). Delivering that data safely is the job of [blockchain integration](/process/blockchain-oracle-integration).
 6. **The app shows the result.** The contract emits events. An indexer stores them in an ordinary database, so the app can display status and history in a fraction of a second instead of scanning the chain.
 
-Blockchain development is the work of building each of those pieces and, just as important, the joins between them. The contract is often the smallest part of the codebase, which is why careful [smart contract work](/service/smart-contract-development) begins with a written specification of roles, limits and failure cases. Many production incidents start at the joins: a deployer key left on one laptop, an indexer that misses events during a node outage, or an oracle price that nobody checks for staleness.
+Blockchain development is the work of building each of those pieces and, just as important, the joins between them. The contract is often the smallest part of the codebase, which is why careful [smart contract work](/services/smart-contract-development) begins with a written specification of roles, limits and failure cases. Many production incidents start at the joins: a deployer key left on one laptop, an indexer that misses events during a node outage, or an oracle price that nobody checks for staleness.
 
 ## Types of Blockchain Development
 
@@ -80,15 +80,15 @@ Most projects fall into one of six types, or combine two or three of them. The t
 
 ### Smart contract development
 
-Contracts are the rules that run on-chain. On Ethereum and compatible chains they are usually written in Solidity or Vyper; on Solana, in Rust; on Hyperledger Fabric, as Go chaincode. The hard decisions come before the code: what must live on-chain, who holds admin powers, how upgrades are approved and which statements must always stay true. Our [smart contract development](/service/smart-contract-development) page shows how those decisions turn into a specification and a test suite.
+Contracts are the rules that run on-chain. On Ethereum and compatible chains they are usually written in Solidity or Vyper; on Solana, in Rust; on Hyperledger Fabric, as Go chaincode. The hard decisions come before the code: what must live on-chain, who holds admin powers, how upgrades are approved and which statements must always stay true. Our [smart contract development](/services/smart-contract-development) page shows how those decisions turn into a specification and a test suite.
 
 ### Blockchain application development
 
-Most users never see a contract. They see an app, and they judge the whole product by its sign-in and signing screens. Application work covers wallet onboarding (an existing wallet through WalletConnect, or an embedded wallet with email or passkey login), readable signing requests, fast data through an indexer and, on phones, App Store and Google Play rules. For web products see [dApp development](/service/dapp-development); for phones, see [blockchain app development for iOS and Android](/service/web3-mobile-app-development).
+Most users never see a contract. They see an app, and they judge the whole product by its sign-in and signing screens. Application work covers wallet onboarding (an existing wallet through WalletConnect, or an embedded wallet with email or passkey login), readable signing requests, fast data through an indexer and, on phones, App Store and Google Play rules. For web products see [dApp development](/services/dapp-development); for phones, see [blockchain app development for iOS and Android](/services/web3-mobile-app-development).
 
 ### Custom blockchain development
 
-Some products outgrow shared blockspace. An order book, an auction or a payments network may need its own transaction ordering, fees and validator set. The usual route is an appchain built with the Cosmos SDK, CometBFT consensus and IBC for connections to other chains. It is a long-term commitment: someone has to recruit validators, fund security and run upgrades for as long as the chain exists. Read [custom chain development](/service/cosmos-sdk-appchain-development) and our [Cosmos technology overview](/technologies/cosmos-blockchain-development) before deciding.
+Some products outgrow shared blockspace. An order book, an auction or a payments network may need its own transaction ordering, fees and validator set. The usual route is an appchain built with the Cosmos SDK, CometBFT consensus and IBC for connections to other chains. It is a long-term commitment: someone has to recruit validators, fund security and run upgrades for as long as the chain exists. Read [custom chain development](/services/cosmos-sdk-appchain-development) and our [Cosmos technology overview](/technologies/cosmos-blockchain-development) before deciding.
 
 ### Enterprise blockchain development
 
@@ -100,7 +100,7 @@ Contracts are only as good as the data they act on. Integration work connects th
 
 ### Web3 and digital asset development
 
-Tokens, stablecoin payments, NFTs, wallets, exchanges and tokenized real-world assets form their own family, because custody and regulation shape most of the design. Start with our [Web3 and digital asset development](/service/web3-digital-assets) overview, or go straight to [crypto wallet development](/service/crypto-wallet-development) if users will hold assets in your product.
+Tokens, stablecoin payments, NFTs, wallets, exchanges and tokenized real-world assets form their own family, because custody and regulation shape most of the design. Start with our [Web3 and digital asset development](/services/web3-digital-assets) overview, or go straight to [crypto wallet development](/services/crypto-wallet-development) if users will hold assets in your product.
 
 ## Choosing Where Your Blockchain Software Runs
 
@@ -111,7 +111,7 @@ The network decides your fees, how fast transactions become final, who can see t
 | [Ethereum mainnet](/technologies/ethereum-blockchain-development) | High-value assets, settlement, DeFi that needs deep liquidity | Higher and more variable fees |
 | Ethereum layer 2, such as [Arbitrum](/technologies/arbitrum-development) or [Base](/technologies/base-blockchain-development) | Consumer apps, payments, NFTs, most new DeFi | Sequencer and bridge assumptions; liquidity spread across many layer 2s |
 | High-throughput layer 1, such as [Solana](/technologies/solana-development) | High-volume payments and trading | Different language (Rust), tools and wallets from the EVM world |
-| Appchain | Products that need their own ordering, fees or validators | You own validator recruitment, security budget and upgrades; see [custom blockchain](/service/cosmos-sdk-appchain-development) options |
+| Appchain | Products that need their own ordering, fees or validators | You own validator recruitment, security budget and upgrades; see [custom blockchain](/services/cosmos-sdk-appchain-development) options |
 | Permissioned ledger | Known organizations sharing private records | Governance between members; little or no public liquidity |
 
 A simple rule holds up well: build where your users, partners and liquidity already are, then check fees, finality, privacy and tooling against your requirements. Our [blockchain platforms comparison](/technologies) and [public vs private blockchain](/comparison/public-vs-private-blockchain) guide go deeper. For a full decision framework with a scoring worksheet, read our guide on [how to choose the right blockchain for your business](/blogs/how-to-choose-the-right-blockchain).
@@ -149,7 +149,7 @@ A well-run project moves through six phases. Each one ends with something you ca
 1. **Discovery and feasibility.** Map the users, assets and parties, and who would have to trust whom without a blockchain. A common and useful outcome is "use a database instead".
 2. **Architecture and threat model.** Choose the network, split data between on-chain and off-chain storage, design contract roles and the key plan, and list how the system could be attacked. Our [blockchain architecture design](/process/blockchain-architecture-design) guide covers this phase.
 3. **Proof of concept.** Worth paying for only when one assumption carries most of the risk, such as a new mechanism or an unproven integration. A standard token does not need one.
-4. **Build and test.** Short sprints with testnet releases. Tests are written alongside the code, including invariants (rules that must always hold) attacked by fuzzers. See [blockchain QA and testing](/service/blockchain-qa-testing-strategy).
+4. **Build and test.** Short sprints with testnet releases. Tests are written alongside the code, including invariants (rules that must always hold) attacked by fuzzers. See [blockchain QA and testing](/services/blockchain-qa-testing-strategy).
 5. **Audit and launch.** A separate firm reviews a frozen version of the code; fixes are re-checked; admin keys move to a multisig; launch is staged with limits. Our [smart contract audit process](/process/smart-contract-audit-process) explains what auditors need.
 6. **Operate and evolve.** Monitoring, incident response, key rotation and upgrades. Every upgrade repeats build, test and review at a smaller scale.
 
@@ -183,14 +183,14 @@ These ranges come from our published service pages and cost guides. They are sta
 | Single smart contract (token, vesting, NFT collection or escrow), including review | $10,000–$40,000 | 3–8 weeks |
 | Wallet connection added to an existing mobile app | $17,000–$40,000 | 3–6 weeks |
 | Testnet MVP: contracts, web app, wallet sign-in and indexer | $40,000–$90,000 | 8–14 weeks |
-| iOS and Android app for an existing Web3 product ([mobile blockchain app](/service/web3-mobile-app-development) development) | $60,000–$140,000 | 10–16 weeks |
+| iOS and Android app for an existing Web3 product ([mobile blockchain app](/services/web3-mobile-app-development) development) | $60,000–$140,000 | 10–16 weeks |
 | Focused pilot of [enterprise blockchain solutions](/services/enterprise-blockchain-solutions) (one process, limited participants) | $100,000–$200,000 | 12–18 weeks |
 | Mainnet launch: hardened MVP, independent audit, multisig, timelock and monitoring | $120,000–$220,000 | 5–7 months from start |
 | Independent audit, paid to the audit firm | Most DeFi audits $25,000–$100,000; each re-audit $5,000–$20,000 | Book weeks ahead |
 
 Audit figures come from Sherlock's 2026 market reference, which also notes that Rust and Solana audits cost about 25–40% more ([Sherlock](https://sherlock.xyz/post/smart-contract-audit-pricing-a-market-reference-for-2026)). Legal advice, liquidity, node and RPC plans and embedded-wallet fees sit outside these ranges.
 
-For whole projects, our process guide gives these planning lengths: feasibility and architecture alone 2–8 weeks; a proof of concept 4–10 weeks; an MVP on a testnet or with low limits 2–4 months; a production platform with an independent audit 4–9 months; and an enterprise or consortium network 6–12 months or more. For budgets by project type, read the [blockchain development cost guide](/cost/blockchain-development-cost), or see how phases are scoped on our [blockchain development services](/service/blockchain-development-services) page.
+For whole projects, our process guide gives these planning lengths: feasibility and architecture alone 2–8 weeks; a proof of concept 4–10 weeks; an MVP on a testnet or with low limits 2–4 months; a production platform with an independent audit 4–9 months; and an enterprise or consortium network 6–12 months or more. For budgets by project type, read the [blockchain development cost guide](/cost/blockchain-development-cost), or see how phases are scoped on our [blockchain development services](/services/blockchain-development-services) page.
 
 ## Security Is Part of Development, Not the Last Step
 
@@ -204,7 +204,7 @@ On the code side, the OWASP Smart Contract Top 10: 2026 puts access control vuln
 - an independent audit of a frozen version before real value goes in
 - monitoring, a pause path and an incident runbook from launch day
 
-Keys deserve as much attention as code. Our guide to [crypto wallet key management](/process/crypto-wallet-key-management) covers custody options, and our [blockchain advisory and security](/service/blockchain-advisory-security) services cover independent reviews.
+Keys deserve as much attention as code. Our guide to [crypto wallet key management](/process/crypto-wallet-key-management) covers custody options, and our [blockchain advisory and security](/services/blockchain-advisory-security) services cover independent reviews.
 
 ## Common Blockchain Development Mistakes
 
@@ -222,7 +222,7 @@ Keys deserve as much attention as code. Our guide to [crypto wallet key manageme
 
 Blockchain earns its cost when several parties who do not fully trust each other need the same record, when assets or rights move between them, and when an independent check of the history has real value. It is usually the wrong tool when one company controls the data and its users already trust it; a conventional database is cheaper, faster and easier to change.
 
-If you are unsure, compare the two on our [blockchain vs traditional database](/comparison/blockchain-vs-traditional-database) page, or start with [blockchain consulting](/service/blockchain-consulting), which tests the use case before any build is scoped.
+If you are unsure, compare the two on our [blockchain vs traditional database](/comparison/blockchain-vs-traditional-database) page, or start with [blockchain consulting](/services/blockchain-consulting), which tests the use case before any build is scoped.
 
 ## How to Choose a Blockchain Development Partner
 
@@ -237,7 +237,7 @@ When you are ready to build, the questions below separate teams that ship safe s
 - **What happens after launch?** Monitoring, upgrades and incident response need an owner and a price.
 - **Have they shipped on your chain and stack?** EVM, Solana, Cosmos and Fabric work need different skills.
 
-Clickmasters, founded in 2022, has delivered 1,000+ projects. To see how we scope, price and deliver this work, read our [blockchain development services](/service/blockchain-development-services) page, or start from the [blockchain engineering](/service/blockchain-engineering) overview if you are still deciding which kind of build you need.
+Clickmasters, founded in 2022, has delivered 1,000+ projects. To see how we scope, price and deliver this work, read our [blockchain development services](/services/blockchain-development-services) page, or start from the [blockchain engineering](/services/blockchain-engineering) overview if you are still deciding which kind of build you need.
 
 ## Frequently Asked Questions
 
@@ -289,13 +289,13 @@ Design it securely, then keep checking. Write a threat model before coding, keep
 
 - [How blockchain is transforming industries](/blogs/how-blockchain-is-transforming-industries) for what works in production, what is still a pilot and what failed, sector by sector.
 - [What is blockchain?](/technologies/what-is-blockchain): the technology explained for business readers
-- [Blockchain engineering](/service/blockchain-engineering): every track of blockchain work in one overview
+- [Blockchain engineering](/services/blockchain-engineering): every track of blockchain work in one overview
 - [Blockchain development process](/process): six phases, deliverables and exit gates
 - [Blockchain development cost guide](/cost/blockchain-development-cost): budgets by project type
 - [Smart contract development cost](/cost/smart-contract-development-cost) and [enterprise blockchain cost](/cost/enterprise-blockchain-cost)
 - [Blockchain architecture design](/process/blockchain-architecture-design): the decisions to make before code
-- [Blockchain QA and testing](/service/blockchain-qa-testing-strategy): how blockchain products are tested
-- [Blockchain development for startups](/service/blockchain-development-startups): from MVP to mainnet on a startup budget
+- [Blockchain QA and testing](/services/blockchain-qa-testing-strategy): how blockchain products are tested
+- [Blockchain development for startups](/services/blockchain-development-startups): from MVP to mainnet on a startup budget
 - [Blockchain development by industry](/industries): use cases for finance, supply chain, healthcare and more
 - [Blockchain development cost factors](/blogs/blockchain-development-cost-factors): pricing models, sample budgets and running costs
 - [Blockchain vs traditional software development](/blogs/blockchain-vs-traditional-software-development): key differences across the lifecycle

@@ -1,7 +1,7 @@
 # NFT Development Company — New Service Page Content
 
 > **Editor's notes (delete before publishing)**
-> - Page URL: `/service/nft-development-company`. It stays the same.
+> - Page URL: `/services/nft-development-company`. It stays the same.
 > - The SEO title, meta description, schema and image specs are in `07-on-page-seo.md` and `09-schema-recommendations.md`.
 > - `[CONFIRM: …]` marks text ClickMasters must confirm, edit or remove before publishing. Nothing inside those brackets has been verified.
 > - `[IMAGE: …]` marks a recommended visual. Specs and alt text are in 07.
@@ -57,11 +57,11 @@ Engage us for a complete NFT product or for one layer of it.
 
 ### Custom NFT Product Development
 
-You get one team for the whole build: discovery, contracts, minting or marketplace application, backend, storage, wallet onboarding, launch and support. This suits brands and startups that want a product, not a pile of parts from different vendors. If NFTs are one part of a larger decentralized app, our [Web3 development](/service/web3-development-company) team builds the rest.
+You get one team for the whole build: discovery, contracts, minting or marketplace application, backend, storage, wallet onboarding, launch and support. This suits brands and startups that want a product, not a pile of parts from different vendors. If NFTs are one part of a larger decentralized app, our [Web3 development](/services/web3-development-company) team builds the rest.
 
 ### NFT Smart Contract Development
 
-We build ERC-721, ERC-721A and ERC-1155 contracts using audited OpenZeppelin components. They include the minting rules, supply caps, allowlists, royalty information (ERC-2981), access control and upgrade decisions your product needs. All contracts are tested and verified on the block explorer. [More on our contract work below](#nft-smart-contract-development). Teams that need only the contracts can work with us as an [NFT smart contract development company](/service/smart-contract-development#nft-smart-contract-development) on a contract-only engagement.
+We build ERC-721, ERC-721A and ERC-1155 contracts using audited OpenZeppelin components. They include the minting rules, supply caps, allowlists, royalty information (ERC-2981), access control and upgrade decisions your product needs. All contracts are tested and verified on the block explorer. [More on our contract work below](#nft-smart-contract-development). Teams that need only the contracts can work with us as an [NFT smart contract development company](/services/smart-contract-development#nft-smart-contract-development) on a contract-only engagement.
 
 ### NFT Minting Platform Development
 
@@ -69,7 +69,7 @@ We build branded minting websites and flows: wallet connection, allowlist and pu
 
 ### NFT Collection and Generative Art Development
 
-For collections, we build the pipeline that turns layered artwork into thousands of unique tokens. It covers trait rarity weighting, duplicate checks, metadata generation, upload to decentralized storage, and a verifiable delayed reveal. For art-focused platforms, see [NFT art platform development](/service/nft-art-platform-development).
+For collections, we build the pipeline that turns layered artwork into thousands of unique tokens. It covers trait rarity weighting, duplicate checks, metadata generation, upload to decentralized storage, and a verifiable delayed reveal. For art-focused platforms, see [NFT art platform development](/services/nft-art-platform-development).
 
 ### NFT Launchpad Development
 
@@ -95,7 +95,7 @@ We build certificates, credentials, authentication records and digital ownership
 
 ### NFT Gaming Assets
 
-We build in-game items, characters and resources as ERC-1155 or ERC-721 tokens, plus in-game trading and the backend that keeps game state and token state in sync. For royalty design on game items, see [NFT game asset royalties](/service/nft-game-asset-royalties). For full game economies, see [GameFi development](/service/gamefi-development-company).
+We build in-game items, characters and resources as ERC-1155 or ERC-721 tokens, plus in-game trading and the backend that keeps game state and token state in sync. For royalty design on game items, see [NFT game asset royalties](/services/nft-game-asset-royalties). For full game economies, see [GameFi development](/services/gamefi-development-company).
 
 ### NFT Integration, Maintenance and Optimisation
 
@@ -169,7 +169,7 @@ This is the most misunderstood part of NFT development, so here's the straight v
 - **Enforced royalties are possible, but only with specific designs.** Contracts built on transfer-restricting standards (such as Limit Break's ERC721-C) let compatible marketplaces enforce creator earnings. OpenSea currently enforces fees for these and for some collections created in its own tools. The trade-off is that restricting which apps can move your tokens can also block legitimate uses.
 - **Primary sales and your own marketplace are fully in your control.** Royalties on your own platform's secondary trades can be enforced in its contracts.
 
-We'll recommend the royalty model that fits your goals and be clear about what it can and can't guarantee. For the technical detail, see our [NFT royalty enforcement architecture](/service/nft-royalty-enforcement-architecture) and [how NFT royalties work](/process/nft-royalty-mechanics).
+We'll recommend the royalty model that fits your goals and be clear about what it can and can't guarantee. For the technical detail, see our [NFT royalty enforcement architecture](/services/nft-royalty-enforcement-architecture) and [how NFT royalties work](/process/nft-royalty-mechanics).
 
 ---
 
@@ -233,7 +233,7 @@ Royalty amounts are capped so a malicious NFT contract can't take the buyer's pa
 
 **Admin and moderation.** Collection verification, delisting and hiding, reports from users, fee configuration, featured collections, and analytics on sales volume, users and fees.
 
-For the contract-level detail, including auction and fixed-price logic, see our [NFT marketplace smart contract](/service/nft-marketplace-smart-contract) page. For how all of these parts fit together, from signed orders to indexing and chain reorganisations, read our guide to [NFT marketplace architecture](/blogs/nft-marketplace-architecture).
+For the contract-level detail, including auction and fixed-price logic, see our [NFT marketplace smart contract](/services/nft-marketplace-smart-contract) page. For how all of these parts fit together, from signed orders to indexing and chain reorganisations, read our guide to [NFT marketplace architecture](/blogs/nft-marketplace-architecture).
 
 ---
 
@@ -271,7 +271,7 @@ Most of your customers don't have a crypto wallet, and asking them to install on
 - **Existing wallets supported too.** MetaMask, Coinbase Wallet and mobile wallets through WalletConnect, for customers who already have them.
 - **Clear transaction states.** Pending, confirmed or failed, with plain-language errors and what to do next. No silent spinners.
 - **Fee estimates before signing**, and a preview of what the customer will receive.
-- **Mobile-first, responsive design.** Most ticket, loyalty and collectible interactions happen on a phone. For native apps, see [Web3 mobile app development](/service/web3-mobile-app-development).
+- **Mobile-first, responsive design.** Most ticket, loyalty and collectible interactions happen on a phone. For native apps, see [Web3 mobile app development](/services/web3-mobile-app-development).
 - **Collection management.** Customers can see, filter and use their NFTs, such as showing a ticket QR code or redeeming a reward, without leaving your app.
 
 Choosing between wallet models? See [custodial vs non-custodial wallets](/comparison/custodial-vs-non-custodial-wallet).
@@ -340,7 +340,7 @@ NFTs are useful when ownership, access or authenticity needs to be provable and 
 
 **Enterprise digital ownership.** Warranties, licences and asset records that need to be shared across organisations. These often integrate with existing ERP or CRM systems.
 
-**Real-world asset representation.** NFTs can represent claims on property or other assets. This usually means securities regulation and custody arrangements, so we handle it through our [asset tokenization platform](/service/asset-tokenization-platform) service.
+**Real-world asset representation.** NFTs can represent claims on property or other assets. This usually means securities regulation and custody arrangements, so we handle it through our [asset tokenization platform](/services/asset-tokenization-platform) service.
 
 **When NFTs aren't the right fit.** If only your company needs to see the records, if items never change hands, or if customers gain nothing from holding the token themselves, a conventional database is cheaper and simpler. We'll tell you if that's the case.
 
@@ -502,7 +502,7 @@ We recommend a chain after looking at your audience, budget per mint and marketp
 
 ### Can you build a custom NFT marketplace?
 
-Yes. We build custom marketplaces with fixed-price listings, auctions, offers, collection pages, search and filters, creator profiles, wallet integration, royalty handling and admin and moderation tools. We can also integrate with existing marketplaces. See [NFT marketplace smart contracts](/service/nft-marketplace-smart-contract).
+Yes. We build custom marketplaces with fixed-price listings, auctions, offers, collection pages, search and filters, creator profiles, wallet integration, royalty handling and admin and moderation tools. We can also integrate with existing marketplaces. See [NFT marketplace smart contracts](/services/nft-marketplace-smart-contract).
 
 ### How do NFT royalties work?
 

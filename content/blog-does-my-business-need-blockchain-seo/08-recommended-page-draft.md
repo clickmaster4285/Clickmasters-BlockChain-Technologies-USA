@@ -7,7 +7,7 @@ Meta description: Does your business need blockchain? A practical feasibility ch
 URL: /blogs/does-my-business-need-blockchain
 Breadcrumb: Home › Blog › Does Your Business Need Blockchain?
 Primary keyword: does my business need blockchain (variants: does your business need blockchain, do I need a blockchain); secondary: blockchain decision framework, when to use blockchain vs database, blockchain feasibility assessment, blockchain readiness assessment, blockchain business case, blockchain implementation strategy (pilot)
-Supports: /service/blockchain-consulting (keeps "blockchain consulting services"). Not targeted as primary: blockchain vs database (comparison page), vendor comparison (tool), consulting for banks, blockchain development services
+Supports: /services/blockchain-consulting (keeps "blockchain consulting services"). Not targeted as primary: blockchain vs database (comparison page), vendor comparison (tool), consulting for banks, blockchain development services
 Author: Clickmasters Blockchain Team · Published 15 December 2026
 Company claims: only those already on the service page (an assessment can end in a no-go; independent of vendors). No ROI figures, prices, client results or statistics.
 -->
@@ -101,7 +101,7 @@ None is universally better. Our [public vs private vs consortium blockchain comp
 
 ## How to Run a Blockchain Feasibility Assessment
 
-A structured [blockchain feasibility assessment](/service/blockchain-consulting) usually follows these steps:
+A structured [blockchain feasibility assessment](/services/blockchain-consulting) usually follows these steps:
 
 1. **Define the business problem.** Describe today's process, its cost and its failure points without mentioning technology.
 2. **Identify all participants.** List every organization that would write, read or govern the record, and who would pay.
@@ -199,9 +199,9 @@ Independent advice is most useful when:
 - You have vendor proposals that are hard to compare. Our [blockchain vendor comparison tool](/tools/blockchain-vendor-comparison) helps structure that review.
 - A consortium is forming and needs neutral architecture and governance options.
 - You need a business case for a board or investment committee.
-- You are a regulated institution; see our [blockchain consulting for banks](/service/blockchain-consulting-banks).
+- You are a regulated institution; see our [blockchain consulting for banks](/services/blockchain-consulting-banks).
 
-A good consultant should be willing to recommend against blockchain and should not be tied to one platform. Our [blockchain consulting services](/service/blockchain-consulting) cover feasibility assessment, platform selection, architecture planning and vendor review, and an assessment can end with a recommendation not to build. If the answer is yes, our [enterprise blockchain solutions](/services/enterprise-blockchain-solutions) and [blockchain project planning](/service/blockchain-project-planning) pages describe the next steps.
+A good consultant should be willing to recommend against blockchain and should not be tied to one platform. Our [blockchain consulting services](/services/blockchain-consulting) cover feasibility assessment, platform selection, architecture planning and vendor review, and an assessment can end with a recommendation not to build. If the answer is yes, our [enterprise blockchain solutions](/services/enterprise-blockchain-solutions) and [blockchain project planning](/services/blockchain-project-planning) pages describe the next steps.
 
 ## Frequently Asked Questions
 
@@ -242,14 +242,14 @@ It can, with care. EU regulators advise keeping personal data off-chain, documen
 
 ## Related Guides and Services
 
-- [Blockchain consulting services](/service/blockchain-consulting): feasibility, platform selection and vendor review
+- [Blockchain consulting services](/services/blockchain-consulting): feasibility, platform selection and vendor review
 - [Blockchain vs traditional database](/comparison/blockchain-vs-traditional-database): detailed comparison
 - [Blockchain vendor comparison tool](/tools/blockchain-vendor-comparison): compare proposals side by side
 - [Enterprise blockchain proof of concept](/blogs/enterprise-blockchain-proof-of-concept): what to test after a positive assessment
-- [Blockchain development services](/service/blockchain-development-services): when you are ready to build
+- [Blockchain development services](/services/blockchain-development-services): when you are ready to build
 
 ## Get an Honest Assessment Before You Build
 
-Before you commit a development budget, test the use case against the questions in this guide. If you want an independent view, our team can review your use case, the alternatives and the costs with you, and tell you plainly whether blockchain is worth it, through a [blockchain strategy consulting](/service/blockchain-consulting) engagement.
+Before you commit a development budget, test the use case against the questions in this guide. If you want an independent view, our team can review your use case, the alternatives and the costs with you, and tell you plainly whether blockchain is worth it, through a [blockchain strategy consulting](/services/blockchain-consulting) engagement.
 
 **[Discuss Your Use Case](/contact)**

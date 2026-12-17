@@ -109,7 +109,7 @@ Open external links in the same tab (or a new tab with `rel="noopener"`). Check 
 
 ## 6. URL decision
 
-**Keep `/process/blockchain-oracle-integration`.** The page has existing equity, it appears in the process sitemap, and the slug already contains the primary keyword. The `/process/` folder suggests a guide rather than a service page, and a `/service/blockchain-oracle-integration` URL would match commercial intent slightly better. That's not enough to justify a redirect. If the team ever restructures, they could move it with a 301 and update the sitemap, but **no change is recommended now**.
+**Keep `/process/blockchain-oracle-integration`.** The page has existing equity, it appears in the process sitemap, and the slug already contains the primary keyword. The `/process/` folder suggests a guide rather than a service page, and a `/services/blockchain-oracle-integration` URL would match commercial intent slightly better. That's not enough to justify a redirect. If the team ever restructures, they could move it with a 301 and update the sitemap, but **no change is recommended now**.
 
 ## 7. Breadcrumbs
 

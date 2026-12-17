@@ -16,7 +16,7 @@ The brief's title "Hardhat vs Foundry: Solidity Framework Comparison (2026)" is 
 
 ## Internal links out (all 200 on local build, 11 Dec 2026)
 
-/service/smart-contract-development (×2) · /service/blockchain-qa-testing-strategy (×2) · /hire/hire-solidity-developer (×2) · /resources/blockchain-developer-learning-path (×2) · /comparison/solidity-vs-rust-smart-contracts · /comparison/solidity-vs-vyper · /cost/smart-contract-development-cost · /listicles/best-blockchain-development-tools · /howto/how-to-deploy-smart-contract-multi-chain · /service/blockchain-development-services · /contact. Anchors descriptive and varied.
+/services/smart-contract-development (×2) · /services/blockchain-qa-testing-strategy (×2) · /hire/hire-solidity-developer (×2) · /resources/blockchain-developer-learning-path (×2) · /comparison/solidity-vs-rust-smart-contracts · /comparison/solidity-vs-vyper · /cost/smart-contract-development-cost · /listicles/best-blockchain-development-tools · /howto/how-to-deploy-smart-contract-multi-chain · /services/blockchain-development-services · /contact. Anchors descriptive and varied.
 
 External: 29 official sources (Hardhat docs, Foundry docs, GitHub repos/releases, OpenZeppelin).
 

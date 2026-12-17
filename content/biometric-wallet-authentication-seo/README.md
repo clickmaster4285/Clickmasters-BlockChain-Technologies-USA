@@ -1,6 +1,6 @@
 # Biometric Wallet Authentication (service depth page under Crypto Wallet Development): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/biometric-wallet-authentication (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/biometric-wallet-authentication (URL unchanged)
 **Prepared:** 8 December 2026
 **Status:** registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (17 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched; it holds two identical copies of this slug, slug lines 2166 and 2928). `seo-validate --static` (752/0/0) and `tsc` pass. **Not render-checked**: no dev server was running and none was started. Not committed or deployed.
 

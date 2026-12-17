@@ -13,12 +13,12 @@
 
 | Anchor | Target | Where |
 |---|---|---|
-| blockchain disaster recovery planning | /service/blockchain-disaster-recovery-planning | Intro (strongest, contextual) and "Where ClickMasters Fits" |
-| Plan your recovery with our blockchain disaster recovery team | /service/blockchain-disaster-recovery-planning | CTA |
+| blockchain disaster recovery planning | /services/blockchain-disaster-recovery-planning | Intro (strongest, contextual) and "Where ClickMasters Fits" |
+| Plan your recovery with our blockchain disaster recovery team | /services/blockchain-disaster-recovery-planning | CTA |
 | crypto wallet key management | /process/crypto-wallet-key-management | Backup checklist |
-| blockchain QA and testing | /service/blockchain-qa-testing-strategy | Test matrix intro |
+| blockchain QA and testing | /services/blockchain-qa-testing-strategy | Test matrix intro |
 | setting up blockchain monitoring | /howto/how-to-set-up-blockchain-monitoring | Monitoring |
-| blockchain maintenance and support | /service/blockchain-post-launch-support | Monitoring |
+| blockchain maintenance and support | /services/blockchain-post-launch-support | Monitoring |
 
 ## Inbound link recommendations (not implemented: service-page edits were out of scope)
 

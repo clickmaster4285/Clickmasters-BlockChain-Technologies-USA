@@ -346,7 +346,7 @@ export default function BlogPost({
                       Engineers and architects at Clickmasters, building blockchain
                       systems since {company.foundingYear.value}. See{" "}
                       <Link
-                        href="/service/blockchain-engineering"
+                        href="/services/blockchain-engineering"
                         className="font-semibold text-amber-700 hover:text-amber-800"
                       >
                         how we engineer blockchain products

@@ -35,15 +35,15 @@ See `10-images.md`; eight images with descriptive alt text.
 | # | Destination | Anchor | Section |
 |---|---|---|---|
 | 1 | /industries/blockchain-development-finance | blockchain development for finance | Covers; related |
-| 2 | /service/crypto-wallet-development | crypto wallet development | Covers; related |
-| 3 | /service/crypto-payment-gateway-development | crypto payment gateway development | Covers; related |
-| 4 | /service/crypto-exchange-development | crypto exchange development | Covers; use case; related |
+| 2 | /services/crypto-wallet-development | crypto wallet development | Covers; related |
+| 3 | /services/crypto-payment-gateway-development | crypto payment gateway development | Covers; related |
+| 4 | /services/crypto-exchange-development | crypto exchange development | Covers; use case; related |
 | 5 | /howto/how-to-accept-crypto-payments | how to accept crypto payments | Use case |
 | 6 | /case-studies/case-study-cross-border-payment-blockchain | illustrative cross-border payment case study | Use case (labelled) |
 | 7 | /comparison/custodial-vs-non-custodial-wallet | custodial and non-custodial wallets | Use case |
 | 8 | /process/crypto-wallet-key-management | wallet key management | Use case |
-| 9 | /service/blockchain-p2p-lending-platform | P2P lending platform | Use case |
-| 10 | /service/crypto-exchange-aml-compliance | crypto exchange AML compliance | Use case; related |
+| 9 | /services/blockchain-p2p-lending-platform | P2P lending platform | Use case |
+| 10 | /services/crypto-exchange-aml-compliance | crypto exchange AML compliance | Use case; related |
 | 11 | /comparison/public-vs-private-blockchain-enterprise | public versus private blockchains for enterprise | Platform |
 | 12 | /news/us-stablecoin-legislation | summary of US stablecoin legislation | Regulation |
 | 13 | /cost/crypto-wallet-development-cost | crypto wallet development cost guide | Cost |
@@ -58,9 +58,9 @@ See `10-images.md`; eight images with descriptive alt text.
 | Source page | Anchor |
 |---|---|
 | /industries/blockchain-development-finance | consumer fintech, wallets and payment apps (link exists; check anchor) |
-| /service/crypto-payment-gateway-development | blockchain development for fintech |
-| /service/crypto-wallet-development | stablecoin features for fintech apps |
-| /service/crypto-exchange-aml-compliance | fintech compliance tooling |
+| /services/crypto-payment-gateway-development | blockchain development for fintech |
+| /services/crypto-wallet-development | stablecoin features for fintech apps |
+| /services/crypto-exchange-aml-compliance | fintech compliance tooling |
 | /industries/blockchain-development-logistics, /industries/blockchain-development-hr | (links exist) |
 
 ## 7. Schema

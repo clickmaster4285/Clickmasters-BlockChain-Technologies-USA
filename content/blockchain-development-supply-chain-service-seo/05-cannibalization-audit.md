@@ -1,10 +1,10 @@
 # 05 — Cannibalization Audit
 
-**Checked:** 8 December 2026 against the local sitemap (553 paths incl. `/service/page/2`–`7`, every one fetched from http://192.168.88.38:3000 and searched for `href="/service/blockchain-development-supply-chain"`), a repo grep, `data/services.ts`, `data/industries.js`, `data/content-pages/*.json`, `components/landing/nav-config.ts`, `components/landing/Audience.tsx`, `config/*`, `lib/related-links.ts`, and the earlier packages `content/blockchain-development-supply-chain-seo/` and `content/blockchain-development-logistics-seo/`.
+**Checked:** 8 December 2026 against the local sitemap (553 paths incl. `/services/page/2`–`7`, every one fetched from http://192.168.88.38:3000 and searched for `href="/services/blockchain-development-supply-chain"`), a repo grep, `data/services.ts`, `data/industries.js`, `data/content-pages/*.json`, `components/landing/nav-config.ts`, `components/landing/Audience.tsx`, `config/*`, `lib/related-links.ts`, and the earlier packages `content/blockchain-development-supply-chain-seo/` and `content/blockchain-development-logistics-seo/`.
 
 ## 1. Decision: not distinct. Recommend a 301 to the supply chain industry pillar
 
-The question was whether `/service/blockchain-development-supply-chain` can own a search intent that `/industries/blockchain-development-supply-chain`, `/industries/blockchain-development-logistics` and the narrower supply-chain service pages do not. It cannot.
+The question was whether `/services/blockchain-development-supply-chain` can own a search intent that `/industries/blockchain-development-supply-chain`, `/industries/blockchain-development-logistics` and the narrower supply-chain service pages do not. It cannot.
 
 **Evidence**
 
@@ -14,22 +14,22 @@ The question was whether `/service/blockchain-development-supply-chain` can own 
    - "blockchain development supply chain" returned informational results (Deloitte, Oracle "Blockchain for Supply Chain: Uses and Benefits", SCMR, arXiv, Cardiff University white paper). The industry page already serves that intent with its deployment-status table, failure modes and fit section.
 3. **Content overlap is total.** Every legacy topic (provenance, certifications, FSMA 204, DSCSA, organic, conflict minerals, supplier portal, ERP middleware, IoT/cold chain, Fabric) already has a section on the industry page (file 01, coverage table). The legacy page adds only unsourced figures ("200ms", "3 days → 45 minutes", "2–4 hours", "80–90%", "75–90%", "11–14 months", second entry "78%", "$800 and 4 hours") and "compliant" claims.
 4. **The narrower intents are already owned.**
-   - Food / FSMA 204 depth: `/service/blockchain-development-food-safety` ("Blockchain for Food and Beverage Companies").
-   - Pharma / DSCSA depth: `/service/blockchain-development-pharmaceutical` ("Blockchain for Pharmaceutical Manufacturers").
-   - Farm level: `/service/blockchain-development-agriculture`, `/service/blockchain-regenerative-agriculture`, `/industries/blockchain-development-agriculture`.
+   - Food / FSMA 204 depth: `/services/blockchain-development-food-safety` ("Blockchain for Food and Beverage Companies").
+   - Pharma / DSCSA depth: `/services/blockchain-development-pharmaceutical` ("Blockchain for Pharmaceutical Manufacturers").
+   - Farm level: `/services/blockchain-development-agriculture`, `/services/blockchain-regenerative-agriculture`, `/industries/blockchain-development-agriculture`.
    - Freight, eBL, carriers, cold chain in transit: `/industries/blockchain-development-logistics` (its file 05 §2).
-   - Platform build: `/service/hyperledger-fabric-network-setup`, `/technologies/hyperledger-development`.
+   - Platform build: `/services/hyperledger-fabric-network-setup`, `/technologies/hyperledger-development`.
    - Informational list: `/listicles/best-blockchain-use-cases-supply-chain`. ROI tool: `/calculators/supply-chain-blockchain-roi-calculator`. Cost: `/cost/enterprise-blockchain-cost`.
    - There is no supply-chain page under `/process`, `/comparison` or `/locations` (sitemap checked), so nothing there to protect or conflict with.
 5. **Repositioning was considered and rejected.** The industry package (file 05 §3.1) offered "reposition to a narrow service (e.g. supply chain traceability pilot / EPCIS integration service)". Checked:
    - "Supply chain traceability pilot": the pilot is a row in the industry page's cost table and stage C of its TRACE method; a page for it would compete for the same commercial query with a thinner answer.
    - "EPCIS integration / EPCIS blockchain": low demand signal (results are GS1 standards pages and technical papers, not buyers), and EPCIS is already the industry page's "Data Standards and System Integration" H2. A page would also need to be written from scratch; nothing on the legacy URL supports it.
-   - "Supply chain blockchain consulting": owned by `/service/blockchain-consulting` plus the industry page's assessment stage.
+   - "Supply chain blockchain consulting": owned by `/services/blockchain-consulting` plus the industry page's assessment stage.
    - "Product authentication / anti-counterfeiting": split between the industry page H3 and the retail industry page; a third page would fragment it further.
 6. **Precedent.** Same recommendation as the industry package (README Key findings 3, file 05 §3.1, file 09 "Not linked on purpose") and the just-completed healthcare twin (`content/blockchain-development-healthcare-service-seo/`). The industry package left "301 or reposition" open; this audit closes it as 301.
-7. **Inbound equity is small and internal.** No nav item, no footer link, no homepage card. Inbound links are three hand-written body links on registered content pages, the paginated `/service` listing and auto-generated related cards (§3). The legacy page has no sources or unique content that would earn external links.
+7. **Inbound equity is small and internal.** No nav item, no footer link, no homepage card. Inbound links are three hand-written body links on registered content pages, the paginated `/services` listing and auto-generated related cards (§3). The legacy page has no sources or unique content that would earn external links.
 
-**Decision:** 301 `/service/blockchain-development-supply-chain` → `/industries/blockchain-development-supply-chain`. Not to the logistics page: the legacy page is about product traceability, provenance and FSMA/DSCSA, which the supply chain page owns; logistics owns freight movement. Owner to apply. Nothing registered, no redirect added, `data/services.ts` untouched.
+**Decision:** 301 `/services/blockchain-development-supply-chain` → `/industries/blockchain-development-supply-chain`. Not to the logistics page: the legacy page is about product traceability, provenance and FSMA/DSCSA, which the supply chain page owns; logistics owns freight movement. Owner to apply. Nothing registered, no redirect added, `data/services.ts` untouched.
 
 ## 2. Related pages
 
@@ -37,26 +37,26 @@ The question was whether `/service/blockchain-development-supply-chain` can own 
 |---|---|---|---|
 | `/industries/blockchain-development-supply-chain` (registered content page; nav "Supply Chain") | Blockchain Development for Supply Chain \| Clickmasters | Total: same intent, same topics, same supplier FAQ | **Redirect target.** Does not link to this URL (correct) |
 | `/industries/blockchain-development-logistics` (registered) | Blockchain Development for Logistics | Low–medium: traceability vs freight | Keep. **Links to this URL** from "Related Services for Logistics Teams" (§3 row 1) |
-| `/service/blockchain-development-food-safety` (legacy) | Blockchain for Food and Beverage Companies \| Clickmasters | Low–medium: FSMA 204 depth | Keep; deeper page. Its unrendered `internalLinks` (~3829, ~5237) list `/blockchain-development-supply-chain/` |
-| `/service/blockchain-development-pharmaceutical` (legacy, defined twice) | Blockchain for Pharmaceutical Manufacturers \| Clickmasters | Low–medium: DSCSA | Keep |
-| `/service/blockchain-development-agriculture`, `/service/blockchain-regenerative-agriculture` (legacy) | Blockchain for Agriculture \| Clickmasters; … | Low: farm-to-table traceability | Keep. Note: `/service/blockchain-development-agriculture` is itself a candidate twin of `/industries/blockchain-development-agriculture` — check in its own turn |
-| `/service/hyperledger-fabric-network-setup` | Hyperledger Fabric Network Setup \| Clickmasters | Low: platform intent | Keep |
-| `/service/blockchain-development-finance` | (being handled concurrently by another task) | None | Its related cards link here (§3) |
+| `/services/blockchain-development-food-safety` (legacy) | Blockchain for Food and Beverage Companies \| Clickmasters | Low–medium: FSMA 204 depth | Keep; deeper page. Its unrendered `internalLinks` (~3829, ~5237) list `/blockchain-development-supply-chain/` |
+| `/services/blockchain-development-pharmaceutical` (legacy, defined twice) | Blockchain for Pharmaceutical Manufacturers \| Clickmasters | Low–medium: DSCSA | Keep |
+| `/services/blockchain-development-agriculture`, `/services/blockchain-regenerative-agriculture` (legacy) | Blockchain for Agriculture \| Clickmasters; … | Low: farm-to-table traceability | Keep. Note: `/services/blockchain-development-agriculture` is itself a candidate twin of `/industries/blockchain-development-agriculture` — check in its own turn |
+| `/services/hyperledger-fabric-network-setup` | Hyperledger Fabric Network Setup \| Clickmasters | Low: platform intent | Keep |
+| `/services/blockchain-development-finance` | (being handled concurrently by another task) | None | Its related cards link here (§3) |
 | `/listicles/best-blockchain-use-cases-supply-chain` | Best Blockchain Use Cases for Supply Chain \| Clickmasters | Low: informational list | Keep |
 | `/calculators/supply-chain-blockchain-roi-calculator` | Supply Chain Blockchain ROI Calculator \| Clickmasters | Low: tool intent | Keep. Meta "12 documented supply chain deployments" still unverified (industry package) |
 | Case studies: pharma, coffee, manufacturing | Illustrative | Low | Unchanged |
 
-## 3. Inbound links to `/service/blockchain-development-supply-chain`
+## 3. Inbound links to `/services/blockchain-development-supply-chain`
 
-Full crawl hits (15 sitemap pages, plus `/service` page 1 confirmed separately) and source grep. See README §"Internal links to repoint" for the action on each.
+Full crawl hits (15 sitemap pages, plus `/services` page 1 confirmed separately) and source grep. See README §"Internal links to repoint" for the action on each.
 
 | # | Where (rendered) | How it is produced | Anchor |
 |---|---|---|---|
 | 1 | `/industries/blockchain-development-logistics` | Hand-written: `content/blockchain-development-logistics-seo/11-page-content.md` ~247 (compiled to `data/content-pages/blockchain-development-logistics.json`); same bullet in `data/industries.js` ~7564 (legacy entry, feeds cards); draft copy in `08-recommended-page-draft.md` ~271 | "Supply chain blockchain services" |
 | 2 | `/services/enterprise-blockchain-solutions` | Hand-written: `content/enterprise-blockchain-solutions-seo/05-new-enterprise-blockchain-content.md` ~257 (compiled to `data/content-pages/enterprise-blockchain-solutions.json`) | "blockchain for supply chain" |
 | 3 | `/process/blockchain-oracle-integration` | Hand-written: `content/blockchain-oracle-integration-seo/05-new-blockchain-oracle-integration-content.md` ~288 (compiled to `data/content-pages/blockchain-oracle-integration.json`) | "blockchain for supply chain" |
-| 4 | `/service`, `/service/page/2` … `/service/page/7` | Service listing generated from `data/services.ts` | "Blockchain for Supply Chain" |
-| 5 | Related-card blocks on `/case-studies/case-study-supply-chain-blockchain-pharma`, `/case-studies/case-study-supply-chain-transparency-coffee`, `/glossary/regulatory-glossary`, `/listicles/blockchain-partner-law-firms`, `/process/asset-tokenization-legal-structure`, `/service/blockchain-development-finance` | `components/RelatedLinks.tsx` via `lib/related-links.ts` over `data/services.ts` | "Blockchain for Supply Chain" |
+| 4 | `/services`, `/services/page/2` … `/services/page/7` | Service listing generated from `data/services.ts` | "Blockchain for Supply Chain" |
+| 5 | Related-card blocks on `/case-studies/case-study-supply-chain-blockchain-pharma`, `/case-studies/case-study-supply-chain-transparency-coffee`, `/glossary/regulatory-glossary`, `/listicles/blockchain-partner-law-firms`, `/process/asset-tokenization-legal-structure`, `/services/blockchain-development-finance` | `components/RelatedLinks.tsx` via `lib/related-links.ts` over `data/services.ts` | "Blockchain for Supply Chain" |
 | 6 | Unrendered `internalLinks` arrays in `data/services.ts`: food-safety ~3829 and ~5237; Laredo ~6862; Corpus Christi ~6955; Greensboro ~7702; Savannah ~7967; Brownsville ~8054; Ontario CA ~8229; Fremont ~8316; plus the duplicate entry's own `url` ~11939 | Old-URL format `/blockchain-development-supply-chain/`; not rendered | — |
 | 7 | Planning docs only (not rendered): `content/blockchain-development-logistics-seo/09` ~65, ~80; `content/blockchain-oracle-integration-seo/07` ~25; `content/enterprise-blockchain-solutions-seo/02` ~84–85, `07` ~31, ~77; `content/blockchain-solutions-hub-seo/01` ~86, `04` ~49, `10` ~60; `content/dapp-development-seo/02` ~125; `content/case-study-luxury-goods-authentication-blockchain-seo/05` ~6; `CLICKMASTERS_CONTENT_STYLE_GUIDE.md` ~424 (old format) | Markdown | — |
 
@@ -70,12 +70,12 @@ Not linked from: `components/landing/nav-config.ts` (nav "Supply Chain" already 
 |---|---|
 | blockchain development for supply chain; supply chain blockchain development company / services; blockchain for supply chain; supply chain traceability / provenance blockchain; supply chain blockchain cost | `/industries/blockchain-development-supply-chain` |
 | blockchain for logistics; eBL; freight / carrier blockchain; shipment visibility | `/industries/blockchain-development-logistics` |
-| FSMA 204 blockchain; food traceability blockchain (food-company depth) | `/service/blockchain-development-food-safety` |
-| DSCSA blockchain (manufacturer depth) | `/service/blockchain-development-pharmaceutical` |
+| FSMA 204 blockchain; food traceability blockchain (food-company depth) | `/services/blockchain-development-food-safety` |
+| DSCSA blockchain (manufacturer depth) | `/services/blockchain-development-pharmaceutical` |
 | farm-to-table, crop, commodity | agriculture industry and service pages |
-| Hyperledger Fabric network setup | `/service/hyperledger-fabric-network-setup` |
+| Hyperledger Fabric network setup | `/services/hyperledger-fabric-network-setup` |
 | supply chain blockchain use cases (list) | `/listicles/best-blockchain-use-cases-supply-chain` |
-| `/service/blockchain-development-supply-chain` | **None — redirect** |
+| `/services/blockchain-development-supply-chain` | **None — redirect** |
 
 ## 5. Issues found on other pages (not actioned)
 

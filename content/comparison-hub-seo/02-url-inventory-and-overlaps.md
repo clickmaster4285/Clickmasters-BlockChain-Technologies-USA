@@ -15,7 +15,7 @@ Because per-URL performance and backlink data are missing, **no page was redirec
 
 ## Existing redirects (unchanged)
 
-Only these comparison redirects exist in `config/content-redirects.json`: `cex-vs-dex-exchange`, the custodial wallet variants, and `/service/blockchain-vs-traditional-database`. None was added.
+Only these comparison redirects exist in `config/content-redirects.json`: `cex-vs-dex-exchange`, the custodial wallet variants, and `/services/blockchain-vs-traditional-database`. None was added.
 
 ## Overlap groups
 

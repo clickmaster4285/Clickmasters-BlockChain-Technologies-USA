@@ -1,7 +1,7 @@
 # Blog SEO package — Blockchain Property Records
 
 **URL:** /blogs/blockchain-property-records
-**Supports:** /service/blockchain-development-real-estate-agents
+**Supports:** /services/blockchain-development-real-estate-agents
 **Published:** 16 December 2026 · Category: Guides · Author: Clickmasters Blockchain Team
 
 | File | Contents |

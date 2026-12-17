@@ -54,10 +54,10 @@
 | best blockchain platform for enterprise; best blockchain for finance / NFTs | /listicles/* |
 | how to choose a blockchain development company | /howto/how-to-choose-blockchain-development-company |
 | blockchain vs traditional database | /comparison/blockchain-vs-traditional-database |
-| blockchain development solutions / services | /service/blockchain-development-services |
-| custom blockchain networks / development | /service/cosmos-sdk-appchain-development |
-| blockchain application development | /service/web3-mobile-app-development |
-| smart contract development services | /service/smart-contract-development |
+| blockchain development solutions / services | /services/blockchain-development-services |
+| custom blockchain networks / development | /services/cosmos-sdk-appchain-development |
+| blockchain application development | /services/web3-mobile-app-development |
+| smart contract development services | /services/smart-contract-development |
 | enterprise blockchain development / solutions | /services/enterprise-blockchain-solutions |
 | blockchain integration solutions / services | /process/blockchain-oracle-integration |
 | what is blockchain development | /blogs/what-is-blockchain-development |

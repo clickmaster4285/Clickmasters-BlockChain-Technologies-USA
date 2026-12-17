@@ -1,6 +1,6 @@
 # Enterprise Blockchain Solutions: SEO Content Package
 
-**Target page (URL unchanged):** https://clickmastersblockchaintechnologies.com/service/enterprise-blockchain-solutions
+**Target page (URL unchanged):** https://clickmastersblockchaintechnologies.com/services/enterprise-blockchain-solutions
 **Prepared:** 26 November 2026
 **Status:** draft for ClickMasters review. Nothing has been published, deployed or changed on the live site.
 
@@ -43,7 +43,7 @@ These are marked `[CONFIRM: …]` in file 05 (9 notes). Remove every note before
 
 **Site and technical**
 12. **Remove "FedRAMP-ready"** unless it can be substantiated (see file 03, section 12)
-13. **Canonical services index** for breadcrumbs: `/service` or `/services`?
+13. **Canonical services index** for breadcrumbs: `/services` or `/services`?
 14. **Logo URL and official social/profile URLs** for schema
 15. **`areaServed`**: Worldwide or United States?
 16. **Cooley LLP "Partnership" link** in the current template: confirm the relationship, or remove the link

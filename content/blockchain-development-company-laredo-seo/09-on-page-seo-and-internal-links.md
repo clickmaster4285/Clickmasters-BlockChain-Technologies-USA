@@ -7,7 +7,7 @@
 | SEO title | Laredo Blockchain Development Company \| Clickmasters | 52 chars; passes `check-titles` (≤561px). City-pattern rule 10 form |
 | Meta description | Remote blockchain development for Laredo importers, carriers and forwarders: shared cross-border shipment records, USMCA origin files, no local office. | 151 chars (≤152); ends with "no local office" |
 | H1 | Blockchain Development Company for Laredo: Cross-Border Shipment Records, USMCA Origin Files and Freight Settlement | Primary keyword at the start |
-| URL | /service/blockchain-development-company-laredo | Unchanged |
+| URL | /services/blockchain-development-company-laredo | Unchanged |
 | Canonical | Self | Set by the content page template |
 | OG image | og-blockchain-development-company-laredo.webp (1200×630) | Generated |
 
@@ -37,16 +37,16 @@
 | See where blockchain fits the Laredo trade economy (in-page) | #where-blockchain-fits-in-the-laredo-trade-economy |
 | blockchain development for logistics (×2) | /industries/blockchain-development-logistics |
 | blockchain development for supply chain (×2) | /industries/blockchain-development-supply-chain |
-| crypto payment gateway development (×2) | /service/crypto-payment-gateway-development |
+| crypto payment gateway development (×2) | /services/crypto-payment-gateway-development |
 | blockchain technical due diligence | /tools/blockchain-technical-due-diligence |
-| Hyperledger Fabric | /service/hyperledger-fabric-network-setup |
+| Hyperledger Fabric | /services/hyperledger-fabric-network-setup |
 | blockchain architecture design | /process/blockchain-architecture-design |
 | smart contract audit process | /process/smart-contract-audit-process |
-| blockchain maintenance and support | /service/blockchain-post-launch-support |
+| blockchain maintenance and support | /services/blockchain-post-launch-support |
 | enterprise blockchain cost guide (×2) | /cost/enterprise-blockchain-cost |
 | Enterprise blockchain solutions | /services/enterprise-blockchain-solutions |
-| Blockchain consulting | /service/blockchain-consulting |
-| Blockchain development in Shreveport / in Huntsville / in Fort Collins | /service/blockchain-development-company-shreveport, …-huntsville, …-fort-collins |
+| Blockchain consulting | /services/blockchain-consulting |
+| Blockchain development in Shreveport / in Huntsville / in Fort Collins | /services/blockchain-development-company-shreveport, …-huntsville, …-fort-collins |
 
 15 distinct internal destinations (plus the in-page anchor). The legacy dead link `/blockchain-cross-border-payments/` and the non-canonical `/blockchain-development-supply-chain/` are gone. No `/locations` pages are linked (Austin and Dallas carry errors; see 10 §6).
 

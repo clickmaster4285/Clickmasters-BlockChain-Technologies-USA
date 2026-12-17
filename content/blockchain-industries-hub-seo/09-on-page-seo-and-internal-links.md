@@ -36,7 +36,7 @@ H1 → Find Your Industry · The Six Core Industries (H3 × 6) · Browse All Ind
 
 ## 4. Other internal links
 
-29 unique destinations in the body (all 200): the 18 industry pages, `/service/blockchain-development-for-businesses`, `/solution`, `/services/enterprise-blockchain-solutions`, `/service/blockchain-engineering`, `/case-studies`, `/blogs/how-blockchain-is-transforming-industries`, `/blogs/how-to-choose-the-right-blockchain`, `/cost/enterprise-blockchain-cost`, `/process`, `/contact`, `/calculators/blockchain-development-cost-estimator`.
+29 unique destinations in the body (all 200): the 18 industry pages, `/services/blockchain-development-for-businesses`, `/solution`, `/services/enterprise-blockchain-solutions`, `/services/blockchain-engineering`, `/case-studies`, `/blogs/how-blockchain-is-transforming-industries`, `/blogs/how-to-choose-the-right-blockchain`, `/cost/enterprise-blockchain-cost`, `/process`, `/contact`, `/calculators/blockchain-development-cost-estimator`.
 
 ## 5. Schema (rendered)
 

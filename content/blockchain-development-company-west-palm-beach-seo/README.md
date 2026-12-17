@@ -1,6 +1,6 @@
 # Blockchain Development Company, West Palm Beach (city service page): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-company-west-palm-beach (URL unchanged; no `/faqs/…west-palm-beach` redirect exists)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-company-west-palm-beach (URL unchanged; no `/faqs/…west-palm-beach` redirect exists)
 **Prepared:** 10 December 2026
 **Status:** cannibalization decision (no `/locations`, `/industries` or `/hire` twin; keep as the West Palm Beach city page, no redirect), then the full package. Eleventh city page and the third in Florida (after Tallahassee and Fort Lauderdale; same metropolitan area as Fort Lauderdale); follows the City page pattern in `content/blockchain-development-company-fort-collins-seo/10-quality-review.md` §8 plus the Huntsville, Shreveport, Laredo, Corpus Christi, Knoxville, Chattanooga, Tallahassee, Fort Lauderdale and Augusta additions (three more in this package's `10-quality-review.md` §8, rules 37–39). Registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (13 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (799/0/0), `check-titles` and `tsc` pass. **Render-checked** on a dev server started on port 3110 and stopped afterwards. No commit, push or deploy by this work; git index untouched. (Two commits that include part of this work appeared on the branch during the session; see 10 §1.)
 
@@ -46,6 +46,6 @@ No relationship with the City, county, BDB, OFR, SEC or any family office/fund/a
 ## Problems found elsewhere
 
 - Miami `/locations` FAQ: "Florida Digital Assets Bill (2023)" put crypto outside money transmission — not supported (HB 273 did the opposite from 1 Jan 2023).
-- Legacy `/service/blockchain-private-equity-venture-capital`: unsourced "as of 2025" market claim, trailing-slash links.
+- Legacy `/services/blockchain-private-equity-venture-capital`: unsourced "as of 2025" market claim, trailing-slash links.
 - Legacy West Palm Beach entry/markdown: Eastern hours, on-site visits, "compliant venue", Elliott claim, tokenized-fund lead, LocalBusiness, trailing-slash links, unlinked cost; listing cards may still show the legacy title and description.
 - `id="S:0"` appeared once in `next dev`, as on Fort Lauderdale and Tallahassee (dev artifact; check in a production build).

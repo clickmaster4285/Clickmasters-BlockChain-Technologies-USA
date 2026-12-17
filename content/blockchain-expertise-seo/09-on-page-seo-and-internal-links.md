@@ -7,7 +7,7 @@
 | SEO title | Blockchain Development Expertise \| Clickmasters | 47 |
 | Meta description | Our blockchain development expertise in planning, smart contracts, security and Web3 apps: the hard problems we solve, the sectors we know and where we stop. | 157 |
 | H1 | Our Blockchain Development Expertise: Hard Problems We Know How to Solve | 72 |
-| URL | /service/blockchain-expertise | — |
+| URL | /services/blockchain-expertise | — |
 | Breadcrumb | Home › Services › Blockchain Development Expertise | — |
 | Kicker / navLabel | Why ClickMasters / Blockchain Development Expertise | — |
 | OG image | /images/blockchain-expertise/og-blockchain-expertise.webp | 1200×630 |
@@ -23,7 +23,7 @@ Why ClickMasters › Our Difference (pillar) › **Our Expertise** (this page). 
 
 ## 4. Internal links (20 unique paths, all 200)
 
-/contact; /service/blockchain-engineering; /service/blockchain-consulting; /service/smart-contract-development; /process/smart-contract-audit-process; /service/web3-development-company; /service/blockchain-project-planning; six /industries/blockchain-development-* pages; /industries; /service/blockchain-quality-outcomes; /listicles/top-smart-contract-auditors; /service/clickmasters-difference; /service/why-choose-clickmasters; /service/blockchain-advisory-security; /case-studies.
+/contact; /services/blockchain-engineering; /services/blockchain-consulting; /services/smart-contract-development; /process/smart-contract-audit-process; /services/web3-development-company; /services/blockchain-project-planning; six /industries/blockchain-development-* pages; /industries; /services/blockchain-quality-outcomes; /listicles/top-smart-contract-auditors; /services/clickmasters-difference; /services/why-choose-clickmasters; /services/blockchain-advisory-security; /case-studies.
 
 External (7, all 200): OWASP, CertiK, LayerZero, four EIPs.
 

@@ -15,7 +15,7 @@
 
 ## Internal links (all 200 on localhost, 4 Dec 2026)
 
-/contact, /process/defi-protocol-security, /process/smart-contract-audit-process, /service/defi-development-company, /case-studies/case-study-defi-protocol-launch-arbitrum, /case-studies/case-study-defi-lending-protocol, /service/smart-contract-development, /example-engagements, /case-studies. In-page anchor: #results-at-6-months.
+/contact, /process/defi-protocol-security, /process/smart-contract-audit-process, /services/defi-development-company, /case-studies/case-study-defi-protocol-launch-arbitrum, /case-studies/case-study-defi-lending-protocol, /services/smart-contract-development, /example-engagements, /case-studies. In-page anchor: #results-at-6-months.
 
 External: rekt.news (Harvest Finance), Immunefi report #41638.
 

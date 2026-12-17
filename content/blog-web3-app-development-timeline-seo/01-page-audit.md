@@ -1,6 +1,6 @@
 # 01 — Target service page audit
 
-**Supported page:** https://clickmastersblockchaintechnologies.com/service/web3-development-company
+**Supported page:** https://clickmastersblockchaintechnologies.com/services/web3-development-company
 **Checked:** 15 December 2026
 
 ## What the service page owns
@@ -14,8 +14,8 @@
 | /process | Delivery phases with ranges: feasibility 2–8 wk, PoC 4–10 wk, MVP 2–4 months, production with audit 4–9 months, enterprise 6–12+ months ("not quotes") | Blog ranges must match these; link to /process |
 | /cost/web3-development-cost | Web3 cost guide (~2,760 words) | Cost topic is owned; don't compete |
 | /blogs/blockchain-development-cost-factors | Pricing models / cost drivers | Cost topic is owned |
-| /service/dapp-development | dApp service with factors-only cost/timeline section | Link, don't duplicate |
-| /service/web3-mobile-app-development | Mobile 10–16 wk; multi-chain wallets 14–22 wk | Blog mobile range must match |
+| /services/dapp-development | dApp service with factors-only cost/timeline section | Link, don't duplicate |
+| /services/web3-mobile-app-development | Mobile 10–16 wk; multi-chain wallets 14–22 wk | Blog mobile range must match |
 | /process/smart-contract-audit-process | Audit process | Link from the audit section |
 
 ## Gap the blog fills

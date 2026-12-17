@@ -32,7 +32,7 @@ This page is for organizations that create, own, license, distribute or sell acc
 
 We cover three uses: automated royalty distribution, an IP rights registry and direct fan monetization through NFTs. Royalty splits are shown where they fit alongside The MLC, performing rights organizations and SoundExchange, which a smart contract cannot replace. The rights registry is described as evidence that supports a Copyright Office registration, not a substitute for one. And fan tokens are described with the securities and ticketing rules that now apply to them.
 
-Generic NFT development is covered on our [NFT development company](/service/nft-development-company) page, and resale royalties on NFT marketplaces in our guide to [NFT royalty mechanics](/process/nft-royalty-mechanics). Game assets are covered on [blockchain development for gaming](/industries/blockchain-development-gaming). This page covers the media business: rights, royalties, provenance, fans and events.
+Generic NFT development is covered on our [NFT development company](/services/nft-development-company) page, and resale royalties on NFT marketplaces in our guide to [NFT royalty mechanics](/process/nft-royalty-mechanics). Game assets are covered on [blockchain development for gaming](/industries/blockchain-development-gaming). This page covers the media business: rights, royalties, provenance, fans and events.
 
 Clickmasters, founded in 2022, has delivered 1,000+ projects. On a media project the first deliverable is not a smart contract. It is a rights and revenue map: which works, recordings and titles are in scope, which identifiers and agreements define who owns what, where revenue arrives and on what schedule, who must be paid and reported to, and which copyright, securities, ticketing, payment and tax rules apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named media client appears on the site]
 
@@ -99,7 +99,7 @@ Producers, talent and investors in a film or series are paid from revenue waterf
 
 ### Fan access passes and digital collectibles
 
-Artists, studios and sports and media brands issue passes that unlock presales, members-only content or experiences, and collectibles tied to a release or event. Fans should not need to understand crypto: wallets can be created behind a normal login. Passes should promise access, not returns. For build detail, see our [NFT development company](/service/nft-development-company) page.
+Artists, studios and sports and media brands issue passes that unlock presales, members-only content or experiences, and collectibles tied to a release or event. Fans should not need to understand crypto: wallets can be created behind a normal login. Passes should promise access, not returns. For build detail, see our [NFT development company](/services/nft-development-company) page.
 
 ### Event ticketing
 
@@ -245,11 +245,11 @@ Running costs are separate: hosting and monitoring, network fees, media storage,
 
 ## Related Services for Media Teams
 
-- [NFT development company](/service/nft-development-company) for fan passes, collectibles and ticket contracts.
-- [NFT royalty enforcement architecture](/service/nft-royalty-enforcement-architecture) for resale royalty options on marketplaces.
-- [Asset tokenization platform](/service/asset-tokenization-platform) for royalty interests offered under a securities exemption.
-- [Smart contract development](/service/smart-contract-development) for split and payout logic.
-- [Crypto wallet development](/service/crypto-wallet-development) for fan and payee wallets.
+- [NFT development company](/services/nft-development-company) for fan passes, collectibles and ticket contracts.
+- [NFT royalty enforcement architecture](/services/nft-royalty-enforcement-architecture) for resale royalty options on marketplaces.
+- [Asset tokenization platform](/services/asset-tokenization-platform) for royalty interests offered under a securities exemption.
+- [Smart contract development](/services/smart-contract-development) for split and payout logic.
+- [Crypto wallet development](/services/crypto-wallet-development) for fan and payee wallets.
 - [Blockchain development for gaming](/industries/blockchain-development-gaming) for in-game assets.
 - [Blockchain for media rights and royalties](/comparison/blockchain-media-entertainment) for a short comparison of music and film use cases.
 - [All industries we serve](/industries).

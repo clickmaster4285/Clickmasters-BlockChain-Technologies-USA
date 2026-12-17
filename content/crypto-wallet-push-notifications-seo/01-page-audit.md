@@ -1,6 +1,6 @@
 # 01 — Page Audit (legacy state)
 
-**URL:** https://clickmastersblockchaintechnologies.com/service/crypto-wallet-push-notifications
+**URL:** https://clickmastersblockchaintechnologies.com/services/crypto-wallet-push-notifications
 **Audited:** 10 December 2026, from `data/services.ts` and the legacy markdown sources, before registration.
 
 ## Where the legacy page came from

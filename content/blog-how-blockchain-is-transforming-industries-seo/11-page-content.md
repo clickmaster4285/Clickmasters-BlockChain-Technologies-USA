@@ -15,7 +15,7 @@ No [CONFIRM] items are in this file. Company claims are limited to the approved 
 
 **Blockchain is transforming industries where several organizations must trust one shared record. In 2026 the clearest results are in payments, tokenized funds, interbank settlement and product provenance. Healthcare records, land titles and energy trading remain mostly pilots, and several well-funded networks, such as TradeLens and B3i, have shut down.**
 
-This guide looks across 17 industries as of December 2026: what actually changes when a sector adopts blockchain, which projects are in production, which are still pilots and which failed, and what a build involves. It is an overview. Each industry has its own detailed page, linked below, and the [blockchain development solutions](/service/blockchain-development-services) we offer start from the same honest question: does this process need a shared ledger at all? If you are new to the subject, start with [what blockchain development is](/blogs/what-is-blockchain-development).
+This guide looks across 17 industries as of December 2026: what actually changes when a sector adopts blockchain, which projects are in production, which are still pilots and which failed, and what a build involves. It is an overview. Each industry has its own detailed page, linked below, and the [blockchain development solutions](/services/blockchain-development-services) we offer start from the same honest question: does this process need a shared ledger at all? If you are new to the subject, start with [what blockchain development is](/blogs/what-is-blockchain-development).
 
 > - **Working at scale:** stablecoin settlement, tokenized Treasury funds, bank payment networks and luxury or diamond provenance.
 > - **Still mostly pilots:** patient records, land and deed registries, peer-to-peer energy trading and government services.
@@ -29,11 +29,11 @@ This guide looks across 17 industries as of December 2026: what actually changes
 Blockchain changes how an industry works in four ways. Most successful projects rely on one or two of them, not all four.
 
 1. **One shared record instead of many private copies.** Banks, shippers, insurers or suppliers stop reconciling separate databases and read from a ledger that no single member can quietly edit. For companies that know each other, [enterprise blockchain solutions](/services/enterprise-blockchain-solutions) usually take the form of a permissioned ledger with private channels.
-2. **Programmable money and assets.** Stablecoins, tokenized fund shares and digital titles can move and settle at any hour, with rules attached, such as who may hold them. These assets reach customers through wallets and apps, which is why [blockchain app development services](/service/web3-mobile-app-development) are scoped alongside the ledger, not afterwards. Our [web3 and digital asset](/service/web3-digital-assets) overview covers the token side.
+2. **Programmable money and assets.** Stablecoins, tokenized fund shares and digital titles can move and settle at any hour, with rules attached, such as who may hold them. These assets reach customers through wallets and apps, which is why [blockchain app development services](/services/web3-mobile-app-development) are scoped alongside the ledger, not afterwards. Our [web3 and digital asset](/services/web3-digital-assets) overview covers the token side.
 3. **Provenance.** A product, certificate or document gets a tamper-evident history from its origin, which helps with counterfeits, recalls and compliance checks. Usually only a fingerprint (a hash) goes on-chain; the data itself stays in ordinary systems.
-4. **Automation between parties.** Business rules run as code that all parties can inspect: release payment on delivery, pay a claim when a published index crosses a threshold, distribute income to token holders. Writing those rules safely is the work of [smart contract development solutions](/service/smart-contract-development), and a few sectors need rules at the network level, which is where [custom blockchain development](/service/cosmos-sdk-appchain-development) of an application-specific chain comes in.
+4. **Automation between parties.** Business rules run as code that all parties can inspect: release payment on delivery, pay a claim when a published index crosses a threshold, distribute income to token holders. Writing those rules safely is the work of [smart contract development solutions](/services/smart-contract-development), and a few sectors need rules at the network level, which is where [custom blockchain development](/services/cosmos-sdk-appchain-development) of an application-specific chain comes in.
 
-None of these changes works in isolation. A ledger that existing ERP, payment, registry or clinical systems cannot read and write will not be used, so [blockchain integration with existing systems](/process/blockchain-oracle-integration) is usually the deciding part of any industry project. Our [blockchain engineering](/service/blockchain-engineering) overview shows how the layers fit together.
+None of these changes works in isolation. A ledger that existing ERP, payment, registry or clinical systems cannot read and write will not be used, so [blockchain integration with existing systems](/process/blockchain-oracle-integration) is usually the deciding part of any industry project. Our [blockchain engineering](/services/blockchain-engineering) overview shows how the layers fit together.
 
 ## Where Blockchain Is Working, Where It Is Still a Pilot, and Where It Failed
 
@@ -74,11 +74,11 @@ For fintechs the change is stablecoin settlement: money moves in minutes, at wee
 
 ### Insurance
 
-Insurers apply shared records to claims recovery between carriers, parametric cover that pays when a weather or flight index is triggered, and tokenized reinsurance. State Farm and USAA said in January 2021 that they had moved auto subrogation payments between them onto a blockchain ([State Farm](https://www.statefarm.com/newsroom/news-releases/blockchain-solution)). The bigger bet, the B3i industry platform, failed for lack of demand. Parametric payouts depend on reliable data feeds and on [smart contract development](/service/smart-contract-development) that handles disputes and late data. **Status: narrow production and pilots.** See [blockchain development for insurance](/industries/blockchain-development-insurance).
+Insurers apply shared records to claims recovery between carriers, parametric cover that pays when a weather or flight index is triggered, and tokenized reinsurance. State Farm and USAA said in January 2021 that they had moved auto subrogation payments between them onto a blockchain ([State Farm](https://www.statefarm.com/newsroom/news-releases/blockchain-solution)). The bigger bet, the B3i industry platform, failed for lack of demand. Parametric payouts depend on reliable data feeds and on [smart contract development](/services/smart-contract-development) that handles disputes and late data. **Status: narrow production and pilots.** See [blockchain development for insurance](/industries/blockchain-development-insurance).
 
 ### Healthcare and Pharma
 
-The working use case is pharmaceutical verification, not patient records. The MediLedger network handles drug product verification for the US Drug Supply Chain Security Act, and the National Association of Boards of Pharmacy bought its product verification system from Chronicled on 14 June 2023 ([NABP](https://nabp.pharmacy/news/news-releases/nabp-acquires-patient-safety-tool-from-chronicled-inc/)). Patient health data must stay off-chain under privacy law, and national record exchange has grown without blockchain. **Status: production in pharma supply chains; patient records mostly pilots.** See [blockchain development for healthcare](/industries/blockchain-development-healthcare), and for the narrower job of sharing consent and access history between providers, our [consent registries and audit trails for health data exchange](/service/healthcare-data-exchange-blockchain).
+The working use case is pharmaceutical verification, not patient records. The MediLedger network handles drug product verification for the US Drug Supply Chain Security Act, and the National Association of Boards of Pharmacy bought its product verification system from Chronicled on 14 June 2023 ([NABP](https://nabp.pharmacy/news/news-releases/nabp-acquires-patient-safety-tool-from-chronicled-inc/)). Patient health data must stay off-chain under privacy law, and national record exchange has grown without blockchain. **Status: production in pharma supply chains; patient records mostly pilots.** See [blockchain development for healthcare](/industries/blockchain-development-healthcare), and for the narrower job of sharing consent and access history between providers, our [consent registries and audit trails for health data exchange](/services/healthcare-data-exchange-blockchain).
 
 ### Supply Chain
 
@@ -106,11 +106,11 @@ Agriculture uses blockchain for commodity trade documents, origin and certificat
 
 ### Retail
 
-Retail touches blockchain at checkout and on the product. Shopify opened USDC payments on Base, with Coinbase and Stripe, in early access on 12 June 2025 ([Shopify](https://www.shopify.com/news/stablecoins-on-shopify)). Luxury brands use digital product passports to prove authenticity. NFT loyalty has a poor record: Starbucks closed its Odyssey beta on 31 March 2024 ([Restaurant Dive](https://www.restaurantdive.com/news/starbucks-shutters-nft-beta-test/710544/)). Customer features usually ship as [wallet-based mobile apps](/service/web3-mobile-app-development). **Status: production for stablecoin checkout and authentication; NFT loyalty largely abandoned.** See [blockchain development for retail](/industries/blockchain-development-retail).
+Retail touches blockchain at checkout and on the product. Shopify opened USDC payments on Base, with Coinbase and Stripe, in early access on 12 June 2025 ([Shopify](https://www.shopify.com/news/stablecoins-on-shopify)). Luxury brands use digital product passports to prove authenticity. NFT loyalty has a poor record: Starbucks closed its Odyssey beta on 31 March 2024 ([Restaurant Dive](https://www.restaurantdive.com/news/starbucks-shutters-nft-beta-test/710544/)). Customer features usually ship as [wallet-based mobile apps](/services/web3-mobile-app-development). **Status: production for stablecoin checkout and authentication; NFT loyalty largely abandoned.** See [blockchain development for retail](/industries/blockchain-development-retail).
 
 ### Gaming
 
-Games tried player-owned items and token rewards. Most failed: CoinGecko classed 75.5% of web3 games launched between 2018 and 2023 as dead, meaning daily users had fallen 99% or more from their peak. Studios that continue use blockchain quietly for item ownership and marketplaces rather than as the reason to play, sometimes on an [application-specific chain](/service/cosmos-sdk-appchain-development) that controls fees. **Status: niche production after a large wave of failures.** See [blockchain development for gaming](/industries/blockchain-development-gaming).
+Games tried player-owned items and token rewards. Most failed: CoinGecko classed 75.5% of web3 games launched between 2018 and 2023 as dead, meaning daily users had fallen 99% or more from their peak. Studios that continue use blockchain quietly for item ownership and marketplaces rather than as the reason to play, sometimes on an [application-specific chain](/services/cosmos-sdk-appchain-development) that controls fees. **Status: niche production after a large wave of failures.** See [blockchain development for gaming](/industries/blockchain-development-gaming).
 
 ### Media and Entertainment
 
@@ -188,7 +188,7 @@ Integration is where budgets usually slip. Whether the ledger must exchange data
 | Crypto payment gateway (entry level) | From $15,000 | — | [Blockchain development cost guide](/cost/blockchain-development-cost) |
 | Asset tokenization platform (entry level) | From $60,000 | — | Blockchain development cost guide |
 
-These are starting ranges from our published cost pages, not quotes. Browse all [blockchain cost guides](/cost) for other project types. Contract-heavy products, such as tokenized funds or parametric insurance, also need [smart contract work](/service/smart-contract-development) with an independent audit before real money is involved. Once scope is clear, the build itself runs through our [blockchain development services](/service/blockchain-development-services).
+These are starting ranges from our published cost pages, not quotes. Browse all [blockchain cost guides](/cost) for other project types. Contract-heavy products, such as tokenized funds or parametric insurance, also need [smart contract work](/services/smart-contract-development) with an independent audit before real money is involved. Once scope is clear, the build itself runs through our [blockchain development services](/services/blockchain-development-services).
 
 ## Common Mistakes When Bringing Blockchain Into an Industry
 
@@ -204,7 +204,7 @@ These are starting ranges from our published cost pages, not quotes. Browse all 
 
 A good partner should tell you when an industry idea does not need a blockchain, and should be able to show working, audited systems in the model you are considering. Clickmasters, founded in 2022, has delivered 1,000+ projects. We publish [illustrative case studies](/case-studies) that show how typical industry engagements are structured; they are examples of scope and approach, not independently verified results.
 
-For industry work we usually combine three pieces: [blockchain application development](/service/web3-mobile-app-development) for the people who use the system, [blockchain development](/service/blockchain-development-services) of the contracts and network, and [permissioned ledger work](/services/enterprise-blockchain-solutions) when known companies share the record.
+For industry work we usually combine three pieces: [blockchain application development](/services/web3-mobile-app-development) for the people who use the system, [blockchain development](/services/blockchain-development-services) of the contracts and network, and [permissioned ledger work](/services/enterprise-blockchain-solutions) when known companies share the record.
 
 ## Frequently Asked Questions
 
@@ -253,10 +253,10 @@ Check that several parties need one shared record, that no trusted party already
 - [Blockchain solutions by industry](/industries): every industry page in one place
 - [What is blockchain development?](/blogs/what-is-blockchain-development): how blockchain software is built, from contracts to costs
 - [How to choose the right blockchain](/blogs/how-to-choose-the-right-blockchain): a scoring method for picking a platform
-- [Blockchain engineering](/service/blockchain-engineering): all the layers of a blockchain system in one overview
-- [Web3 and digital assets](/service/web3-digital-assets): tokens, wallets and tokenization
+- [Blockchain engineering](/services/blockchain-engineering): all the layers of a blockchain system in one overview
+- [Web3 and digital assets](/services/web3-digital-assets): tokens, wallets and tokenization
 - [Enterprise blockchain cost guide](/cost/enterprise-blockchain-cost): pilots, platforms and integration pricing
-- [Blockchain consulting](/service/blockchain-consulting): independent feasibility and platform advice
+- [Blockchain consulting](/services/blockchain-consulting): independent feasibility and platform advice
 - [Blockchain development cost factors](/blogs/blockchain-development-cost-factors): pricing models, sample budgets and running costs
 - [Blockchain vs traditional software development](/blogs/blockchain-vs-traditional-software-development): key differences across the lifecycle
 - [How to build a blockchain application](/blogs/how-to-build-a-blockchain-application): ten steps, one escrow app, tested code

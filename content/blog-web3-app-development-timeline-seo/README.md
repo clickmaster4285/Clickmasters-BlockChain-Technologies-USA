@@ -1,7 +1,7 @@
 # Blog SEO package — How Long Does It Take to Build a Web3 App?
 
 **URL:** /blogs/web3-app-development-timeline
-**Supports:** /service/web3-development-company
+**Supports:** /services/web3-development-company
 **Published:** 15 December 2026 · Category: Guides · Author: Clickmasters Blockchain Team
 
 | File | Contents |

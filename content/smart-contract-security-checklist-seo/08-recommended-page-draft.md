@@ -12,13 +12,13 @@ Metadata and body are identical to `11-page-content.md` (the build source). Edit
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
-Page type: tool page and inner page of the "Why ClickMasters › Quality & Outcomes" pillar (/service/blockchain-quality-outcomes), nav label "Security & Quality Standards"
+Page type: tool page and inner page of the "Why ClickMasters › Quality & Outcomes" pillar (/services/blockchain-quality-outcomes), nav label "Security & Quality Standards"
 SEO title: Smart Contract Security Checklist: 60 Checks | Clickmasters
 Meta description: A 60-point smart contract security checklist for audit readiness: access control, logic, oracles, signatures, upgrades and testing, mapped to OWASP 2026.
 URL: /tools/smart-contract-security-checklist
 Breadcrumb: Home › Tools › Smart Contract Security Checklist
 Primary keyword: smart contract security checklist (secondary: smart contract audit checklist, pre-audit checklist)
-Not targeted (owned elsewhere): "smart contract audit process" (/process/smart-contract-audit-process), "blockchain testing services" (/service/blockchain-qa-testing-strategy), "DeFi protocol security" (/process/defi-protocol-security), "blockchain development quality" (pillar), "blockchain maintenance and support" (/service/blockchain-post-launch-support).
+Not targeted (owned elsewhere): "smart contract audit process" (/process/smart-contract-audit-process), "blockchain testing services" (/services/blockchain-qa-testing-strategy), "DeFi protocol security" (/process/defi-protocol-security), "blockchain development quality" (pillar), "blockchain maintenance and support" (/services/blockchain-post-launch-support).
 No [CONFIRM] items are in this file. Company claims: approved "since 2022" and "1,000+ projects"; site policy that an independent firm audits code for launch. External facts are dated and sourced (file 06). No Clickmasters prices are quoted.
 -->
 
@@ -199,13 +199,13 @@ Sections 9 and 10 (testing and deployment) aren't OWASP categories. They are how
 - **It is not an audit.** A full score means you are ready for an independent review, not that the code is secure. We never audit our own code for launch: an independent firm does.
 - **Keys and people.** CertiK counted about $445 million lost to 33 wallet compromises in the same period, more than code vulnerabilities. Check 56 helps, but key management needs its own plan; see [crypto wallet key management](/process/crypto-wallet-key-management).
 - **Protocol-specific risks.** Lending, bridges, governance and exchanges each add their own checks. See [DeFi protocol security](/process/defi-protocol-security) and [cross-chain bridge architecture](/process/cross-chain-bridge-architecture).
-- **After launch.** Monitoring, incident response and upgrades are covered in [blockchain maintenance and support](/service/blockchain-post-launch-support).
+- **After launch.** Monitoring, incident response and upgrades are covered in [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 ## Related
 
-- [Blockchain quality and outcomes](/service/blockchain-quality-outcomes) for the quality gates this checklist belongs to.
+- [Blockchain quality and outcomes](/services/blockchain-quality-outcomes) for the quality gates this checklist belongs to.
 - [Smart contract audit process](/process/smart-contract-audit-process) for what happens once you submit.
-- [Blockchain testing services](/service/blockchain-qa-testing-strategy) for how the testing checks are met.
+- [Blockchain testing services](/services/blockchain-qa-testing-strategy) for how the testing checks are met.
 - [Token launch checklist](/tools/token-launch-checklist) for the business side of a token launch.
 
 ## FAQ

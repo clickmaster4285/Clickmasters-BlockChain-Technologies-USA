@@ -1,13 +1,13 @@
 # 01 — Page Audit (legacy)
 
-**URL:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-company-chattanooga
+**URL:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-company-chattanooga
 **Audited:** 10 December 2026, before the content page was registered.
 
 ## Where the legacy page came from
 
 | Source | Location | Notes |
 |---|---|---|
-| `data/services.ts` | One entry, `slug: "blockchain-development-company-chattanooga"` (~lines 4491–4590) | Rendered by the `/service/[slug]` template. No duplicate entry. Now shadowed by the content page; not edited |
+| `data/services.ts` | One entry, `slug: "blockchain-development-company-chattanooga"` (~lines 4491–4590) | Rendered by the `/services/[slug]` template. No duplicate entry. Now shadowed by the content page; not edited |
 | `data/md-services.js` | Two copies (~lines 2978 and 3734) | Mirror of the markdown source ("Smart Grid Pioneer" H1 and EPB intro); not routed |
 | `md/services/04_final_enterprise_deep_dives.md` (~line 85), `md/services/06_final_58.md` (~line 85) | Same H1 and intro: "Chattanooga's EPB (Electric Power Board) operates one of the most advanced municipal electric grids in the US ... a natural testbed for blockchain-enabled peer-to-peer energy trading" | Source text only |
 | `md/locations/06_us_cities_251_to_300.md` (line 1), `md/locations/101_to_150_location_pages.md` (~line 556), `md/locations/05_us_cities_201_to_250.md` (~line 309), `md/locations/01_to_50_location_pages.md` (~line 1155), `md/faq_hubs/04_final_faq_news_resources.md` | Older drafts: "first US citywide gigabit internet", "the most sophisticated smart grid in the US", "EU Battery Passport compliance", VW ID.4 and Nissan named, "Tennessee cities we serve" | Source text only, not routed; unsourced superlatives and a "compliance" claim |

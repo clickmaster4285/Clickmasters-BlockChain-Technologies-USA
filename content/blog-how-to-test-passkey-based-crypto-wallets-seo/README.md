@@ -1,7 +1,7 @@
 # Blog SEO package — How to Test Passkey-Based Crypto Wallets
 
 **URL:** /blogs/how-to-test-passkey-based-crypto-wallets
-**Supports:** /service/biometric-wallet-authentication
+**Supports:** /services/biometric-wallet-authentication
 **Published:** 16 December 2026 · Category: Guides · Author: Clickmasters Blockchain Team
 
 | File | Contents |

@@ -1,10 +1,10 @@
 # 01 — Page Audit
 
-**URL:** https://clickmastersblockchaintechnologies.com/service/sustainable-play-to-earn-design
-**Merged into it:** https://clickmastersblockchaintechnologies.com/service/blockchain-gaming-economy-design (301, see file 05)
+**URL:** https://clickmastersblockchaintechnologies.com/services/sustainable-play-to-earn-design
+**Merged into it:** https://clickmastersblockchaintechnologies.com/services/blockchain-gaming-economy-design (301, see file 05)
 **Audited:** 9 December 2026, from the sources that render the pages: `data/services.ts` entry `sustainable-play-to-earn-design` (~line 2731) and entry `blockchain-gaming-economy-design` (~line 7765, now removed). Mirror text: `md/services/03_healthcare_token_burn.md` and `md/services/03_medical_insurance_nonprofit_campaign_p2e.md` (line ~307, P2E 2.0), `md/services/11_to_20_enterprise_gamefi_tokenization.md` (line ~534, gaming economy design), and `data/md-services.js` (two P2E 2.0 copies ~lines 5334 and 6655, one gaming economy copy ~line 13373, plus a related "Play-to-Earn Economics 2.0" entry ~line 7490 at the dead path `/play-to-earn-economics-sustainable/`). No content page was registered for either URL, so `app/service/[...slug]` rendered the legacy template.
 
-## Page 1: /service/sustainable-play-to-earn-design (legacy)
+## Page 1: /services/sustainable-play-to-earn-design (legacy)
 
 | Element | Live value | Problem |
 |---|---|---|
@@ -16,12 +16,12 @@
 | "Dynamic reward adjustment" | "Fewer players = each player earns a larger share" | Kept as the reward budget principle, with caps |
 | Python code "The Sustainable P2E Revenue Model" | Function computing revenue, profit and a 50% reward pool | Runs (Python 3, checked in the scratch folder: 50,000 MAU example returns a $64,962.50 pool, $1.30 per player) but: tournament entry fees counted as revenue although they normally fund prizes; the 50% share is arbitrary; no output shown on the page; not a design tool. Replaced by an illustrative worked example table, no code |
 | FAQ (1) | Why SLP collapsed "when the game was generating hundreds of millions in revenue"; "millions of players in developing countries sold 100% of their SLP rewards daily" | **Unsourced** revenue and behaviour claims; "never a mechanism tying SLP emission to actual game revenue" is plausible but stated as fact without source. Replaced by the dated Decrypt/Sky Mavis account (February 2022) |
-| Internal links (data) | `/gamefi-development-company/`, `/play-to-earn-economics-sustainable/`, `/gamefi-anti-bot-sybil-resistance/` | All three are dead legacy root paths (no such routes; the GameFi page lives at `/service/gamefi-development-company`) |
+| Internal links (data) | `/gamefi-development-company/`, `/play-to-earn-economics-sustainable/`, `/gamefi-anti-bot-sybil-resistance/` | All three are dead legacy root paths (no such routes; the GameFi page lives at `/services/gamefi-development-company`) |
 | Schema | Article, FAQPage, BreadcrumbList | FAQPage with one question |
 
 About 330 words of prose plus code. Nothing on faucets and sinks as a system, currency models, emission caps, contract enforcement, stress tests, Ronin, STEPN facts, Axie's 2026 changes, store rules, securities or gambling questions, roles, process or cost.
 
-## Page 2: /service/blockchain-gaming-economy-design (legacy, merged)
+## Page 2: /services/blockchain-gaming-economy-design (legacy, merged)
 
 | Element | Live value | Problem |
 |---|---|---|

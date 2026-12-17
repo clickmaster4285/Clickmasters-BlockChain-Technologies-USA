@@ -1,4 +1,4 @@
-# 01 — Page audit: /service/blockchain-consulting-banks and related content
+# 01 — Page audit: /services/blockchain-consulting-banks and related content
 
 ## Target service page
 - Source: `content/blockchain-consulting-banks-seo/11-page-content.md`. Primary keyword "blockchain consulting for banks".
@@ -8,12 +8,12 @@
 ## Related site content (checked so the blog does not duplicate it)
 | URL | What it owns | Status |
 |---|---|---|
-| /service/enterprise-blockchain-governance | Generic consortium governance: structure options, governance documents, admission/exit | 200, self-canonical |
+| /services/enterprise-blockchain-governance | Generic consortium governance: structure options, governance documents, admission/exit | 200, self-canonical |
 | /process/enterprise-blockchain-governance | Process steps: membership, decision thresholds, governance legal entity (`data/process.js`) | live; `/enterprise-blockchain-governance` redirects here |
-| /service/enterprise-blockchain-banking | Banking use cases (intraday liquidity, trade finance LC, correspondent banking) | 200 |
-| /service/blockchain-consulting | Generic consulting | 200 |
+| /services/enterprise-blockchain-banking | Banking use cases (intraday liquidity, trade finance LC, correspondent banking) | 200 |
+| /services/blockchain-consulting | Generic consulting | 200 |
 | /blogs/smart-contract-admin-keys-multisig-governance | Multisig upgrade keys | 200 |
-| /service/blockchain-disaster-recovery-planning | Recovery design | 200 |
+| /services/blockchain-disaster-recovery-planning | Recovery design | 200 |
 | /comparison/public-vs-private-vs-consortium-blockchain | Network types | 200 |
 | /industries/blockchain-development-finance | Finance industry hub | 200 |
 

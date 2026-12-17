@@ -38,10 +38,10 @@ Each target is linked 2–3 times; the exact anchor (lowercase, mid-sentence) ap
 
 | Anchor (exact) | Target | Link 1 (first, exact) | Link 2 | Link 3 | Count |
 |---|---|---|---|---|---|
-| blockchain development solutions | /service/blockchain-development-services | Hero scope paragraph | H2 "What It Takes…", closing: "blockchain development services" | H2 "How a Blockchain Development Partner Helps": "blockchain development" | 3 |
-| custom blockchain development | /service/cosmos-sdk-appchain-development | H2 1, item 4 (automation) | H3 Gaming: "application-specific chain" | — | 2 |
-| blockchain app development services | /service/web3-mobile-app-development | H2 1, item 2 (programmable assets) | H3 Retail: "wallet-based mobile apps" | Partner H2: "blockchain application development" | 3 |
-| smart contract development solutions | /service/smart-contract-development | H2 1, item 4 (automation) | H3 Insurance: "smart contract development" | H2 "What It Takes…": "smart contract work" | 3 |
+| blockchain development solutions | /services/blockchain-development-services | Hero scope paragraph | H2 "What It Takes…", closing: "blockchain development services" | H2 "How a Blockchain Development Partner Helps": "blockchain development" | 3 |
+| custom blockchain development | /services/cosmos-sdk-appchain-development | H2 1, item 4 (automation) | H3 Gaming: "application-specific chain" | — | 2 |
+| blockchain app development services | /services/web3-mobile-app-development | H2 1, item 2 (programmable assets) | H3 Retail: "wallet-based mobile apps" | Partner H2: "blockchain application development" | 3 |
+| smart contract development solutions | /services/smart-contract-development | H2 1, item 4 (automation) | H3 Insurance: "smart contract development" | H2 "What It Takes…": "smart contract work" | 3 |
 | enterprise blockchain solutions | /services/enterprise-blockchain-solutions | H2 1, item 1 (shared record) | H3 Supply Chain: "enterprise blockchain" | Partner H2: "permissioned ledger work" | 3 |
 | blockchain integration with existing systems | /process/blockchain-oracle-integration | H2 1, closing paragraph | H2 "What It Takes…": "oracle and ERP integration" | Mistakes #3: "blockchain integration" | 3 |
 
@@ -57,8 +57,8 @@ None of the six phrases is in the title, H1, meta description or any H2/H3.
 | /industries (hub) | 2 | H2 3 intro "blockchain solutions by industry"; Related |
 | /blogs/what-is-blockchain-development | 2 | Hero "what blockchain development is"; Related |
 | /blogs/how-to-choose-the-right-blockchain | 2 | Patterns H2 "how to choose the right blockchain"; Related |
-| /service/blockchain-engineering (pillar) | 2 | H2 1 "blockchain engineering"; Related |
-| /service/web3-digital-assets (pillar) | 2 | H2 1 "web3 and digital asset"; Related |
+| /services/blockchain-engineering (pillar) | 2 | H2 1 "blockchain engineering"; Related |
+| /services/web3-digital-assets (pillar) | 2 | H2 1 "web3 and digital asset"; Related |
 | /listicles/best-blockchain-use-cases-enterprise | 1 | H2 2 "enterprise blockchain use cases" |
 | /comparison/blockchain-use-cases-proven-roi | 1 | H2 2 "blockchain use cases with documented results" |
 | /listicles/best-blockchain-use-cases-supply-chain | 1 | Supply Chain H3 "supply chain use cases ranking" |
@@ -69,7 +69,7 @@ None of the six phrases is in the title, H1, meta description or any H2/H3.
 | /cost/enterprise-blockchain-cost | 2 | Cost table "Enterprise cost guide"; Related |
 | /cost/blockchain-development-cost | 1 | Cost table "Blockchain development cost guide" |
 | /comparison/blockchain-vs-traditional-database | 1 | Mistakes #1 |
-| /service/blockchain-consulting | 1 | Related |
+| /services/blockchain-consulting | 1 | Related |
 | /contact | 1 | CTA "Book a Free Strategy Call" |
 
 ## 6. Inbound links to add after the post ships (shared files; not actioned)
@@ -91,11 +91,11 @@ None of the six phrases is in the title, H1, meta description or any H2/H3.
   excerpt:
     "Blockchain across 17 industries in December 2026: what works, what is still a pilot, what failed, with dated examples, a comparison table and build costs.",
   services: [
-    { label: "Blockchain Development", href: "/service/blockchain-development-services", desc: "Industry systems built end to end." },
+    { label: "Blockchain Development", href: "/services/blockchain-development-services", desc: "Industry systems built end to end." },
     { label: "Enterprise Blockchain Solutions", href: "/services/enterprise-blockchain-solutions", desc: "Shared ledgers for companies that work together." },
-    { label: "Smart Contract Development", href: "/service/smart-contract-development", desc: "Business rules as audited code." },
-    { label: "Blockchain App Development", href: "/service/web3-mobile-app-development", desc: "Wallet-based apps for customers and staff." },
-    { label: "Custom Blockchain Development", href: "/service/cosmos-sdk-appchain-development", desc: "An application-specific chain with its own rules." },
+    { label: "Smart Contract Development", href: "/services/smart-contract-development", desc: "Business rules as audited code." },
+    { label: "Blockchain App Development", href: "/services/web3-mobile-app-development", desc: "Wallet-based apps for customers and staff." },
+    { label: "Custom Blockchain Development", href: "/services/cosmos-sdk-appchain-development", desc: "An application-specific chain with its own rules." },
     { label: "Blockchain Integration", href: "/process/blockchain-oracle-integration", desc: "Connect the ledger to ERP, banking and registries." },
   ],
 },

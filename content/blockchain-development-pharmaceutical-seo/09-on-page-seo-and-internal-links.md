@@ -7,7 +7,7 @@
 | Title | Pharmaceutical Blockchain for DSCSA & GMP \| Clickmasters | 56 chars, 544px (limit 60 chars / 561px, `scripts/check-titles.cjs` glyph table). New override in `config/title-overrides-2026.ts` (there was none). Rejected: "Blockchain for Pharmaceutical Companies: DSCSA \| Clickmasters" (61 chars, 586px), "Pharmaceutical Blockchain: DSCSA & Batch Data \| Clickmasters" (574px) |
 | Meta description | Pharmaceutical blockchain development for DSCSA: package-level tracing, product verification, saleable returns, suspect product records and GMP data. | 149 chars (validator limit 155); in `config/description-overrides.ts` and `pages.mjs` meta |
 | H1 | Pharmaceutical Blockchain Development: DSCSA Tracing, Product Verification and GMP Records | 90 chars; primary keyword first |
-| URL | /service/blockchain-development-pharmaceutical | Unchanged |
+| URL | /services/blockchain-development-pharmaceutical | Unchanged |
 | OG | og-blockchain-development-pharmaceutical.webp, 1200×630 | Replaces the site-wide fallback |
 
 ## 2. Heading tree
@@ -48,9 +48,9 @@
 |---|---|---|
 | /industries/blockchain-development-supply-chain (×3) | blockchain development for supply chain | **Hub** (traceability) |
 | /industries/blockchain-development-healthcare (×3) | Blockchain development for healthcare / healthcare | **Hub** (healthcare) |
-| /service/healthcare-data-exchange-blockchain | Healthcare data exchange blockchain | Lateral |
-| /service/blockchain-medical-device-manufacturer | Blockchain for medical device manufacturers | Lateral |
-| /service/blockchain-development-food-safety | Blockchain for food safety | Lateral |
+| /services/healthcare-data-exchange-blockchain | Healthcare data exchange blockchain | Lateral |
+| /services/blockchain-medical-device-manufacturer | Blockchain for medical device manufacturers | Lateral |
+| /services/blockchain-development-food-safety | Blockchain for food safety | Lateral |
 | /case-studies/case-study-clinical-trial-blockchain | illustrative clinical trial case study | Evidence (labelled illustrative) |
 | /services/enterprise-blockchain-solutions | Enterprise blockchain solutions | Lateral (general) |
 | /technologies/hyperledger-development | Hyperledger development | Depth |
@@ -59,7 +59,7 @@
 | /process/enterprise-blockchain-governance | enterprise blockchain governance | Process |
 | /process/crypto-wallet-key-management | crypto wallet key management | Process |
 | /process/smart-contract-audit-process | Smart contract audit process | Process |
-| /service/blockchain-post-launch-support | blockchain maintenance and support | Process |
+| /services/blockchain-post-launch-support | blockchain maintenance and support | Process |
 | /cost/enterprise-blockchain-cost | enterprise blockchain cost guide | Cost owner |
 | /partners/partners-blockchain-legal-counsel, /partners/partners-trail-of-bits, /partners/partners-certora | Cooley LLP, Trail of Bits, Certora | Trust |
 | /contact (×2) | Book a Free Strategy Call | Conversion |
@@ -78,7 +78,7 @@ Every destination exists in `data/content-pages/paths.json` or the legacy data f
 | /industries/blockchain-development-supply-chain | pharmaceutical blockchain | Change the existing anchor "blockchain for pharmaceutical manufacturers" (DSCSA use-case H3) to "pharmaceutical blockchain"; also link "DSCSA" in its regulatory H3 and FAQ to this page |
 | /industries/blockchain-development-healthcare | DSCSA tracing and verification records | In the "Drug supply chain records under DSCSA" H3 and FAQ, which currently send DSCSA readers only to the supply chain page |
 | /case-studies/case-study-supply-chain-blockchain-pharma | pharmaceutical blockchain | Related list, once its framing is settled |
-| /service/blockchain-medical-device-manufacturer | pharmaceutical blockchain (DSCSA) | When it gets its package, replacing "DSCSA" in its title |
+| /services/blockchain-medical-device-manufacturer | pharmaceutical blockchain (DSCSA) | When it gets its package, replacing "DSCSA" in its title |
 
 Nav: optional entry under Who We Serve beside "Healthcare" ("Pharmaceutical" → this URL). Do not add the hubs' head terms to this page.
 

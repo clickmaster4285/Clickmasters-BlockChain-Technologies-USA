@@ -14,14 +14,14 @@
 ## Internal links
 | Anchor | Target | Location |
 |---|---|---|
-| Cosmos IBC integration services | /service/cosmos-sdk-appchain-development | When to Bring in an Engineering Review |
-| Cosmos SDK appchain development | /service/cosmos-sdk-appchain-development | Conclusion |
-| blockchain QA and testing | /service/blockchain-qa-testing-strategy | Engineering review |
-| disaster recovery planning | /service/blockchain-disaster-recovery-planning | Engineering review |
+| Cosmos IBC integration services | /services/cosmos-sdk-appchain-development | When to Bring in an Engineering Review |
+| Cosmos SDK appchain development | /services/cosmos-sdk-appchain-development | Conclusion |
+| blockchain QA and testing | /services/blockchain-qa-testing-strategy | Engineering review |
+| disaster recovery planning | /services/blockchain-disaster-recovery-planning | Engineering review |
 | setting up blockchain monitoring | /howto/how-to-set-up-blockchain-monitoring | Monitoring |
 | Cosmos blockchain development | /technologies/cosmos-blockchain-development | Related |
 | Cross-chain bridge architecture | /process/cross-chain-bridge-architecture | Related |
-| Blockchain QA and testing strategy | /service/blockchain-qa-testing-strategy | Related |
+| Blockchain QA and testing strategy | /services/blockchain-qa-testing-strategy | Related |
 | Discuss Your Project | /contact | CTA |
 
 The brief's third anchor, "Cosmos blockchain infrastructure engineering", was not used. Two links to the service page are enough, and a third exact-intent anchor to the same URL would add little.

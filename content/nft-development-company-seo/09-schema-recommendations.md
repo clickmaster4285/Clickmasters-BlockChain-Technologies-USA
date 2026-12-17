@@ -23,14 +23,14 @@
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": "https://clickmastersblockchaintechnologies.com/service/nft-development-company#webpage",
-      "url": "https://clickmastersblockchaintechnologies.com/service/nft-development-company",
+      "@id": "https://clickmastersblockchaintechnologies.com/services/nft-development-company#webpage",
+      "url": "https://clickmastersblockchaintechnologies.com/services/nft-development-company",
       "name": "NFT Development Company | Custom NFT Services | ClickMasters",
       "description": "NFT development company building ERC-721/1155 contracts, minting sites, marketplaces and utility NFTs for tickets, loyalty and games. Book a free call.",
       "inLanguage": "en-US",
       "isPartOf": { "@id": "https://clickmastersblockchaintechnologies.com/#website" },
-      "about": { "@id": "https://clickmastersblockchaintechnologies.com/service/nft-development-company#service" },
-      "breadcrumb": { "@id": "https://clickmastersblockchaintechnologies.com/service/nft-development-company#breadcrumb" },
+      "about": { "@id": "https://clickmastersblockchaintechnologies.com/services/nft-development-company#service" },
+      "breadcrumb": { "@id": "https://clickmastersblockchaintechnologies.com/services/nft-development-company#breadcrumb" },
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "url": "https://clickmastersblockchaintechnologies.com/media/nft-marketplace-architecture.webp"
@@ -39,20 +39,20 @@
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://clickmastersblockchaintechnologies.com/service/nft-development-company#breadcrumb",
+      "@id": "https://clickmastersblockchaintechnologies.com/services/nft-development-company#breadcrumb",
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://clickmastersblockchaintechnologies.com/" },
         { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://clickmastersblockchaintechnologies.com/service" },
-        { "@type": "ListItem", "position": 3, "name": "NFT Development Company", "item": "https://clickmastersblockchaintechnologies.com/service/nft-development-company" }
+        { "@type": "ListItem", "position": 3, "name": "NFT Development Company", "item": "https://clickmastersblockchaintechnologies.com/services/nft-development-company" }
       ]
     },
     {
       "@type": "Service",
-      "@id": "https://clickmastersblockchaintechnologies.com/service/nft-development-company#service",
+      "@id": "https://clickmastersblockchaintechnologies.com/services/nft-development-company#service",
       "name": "NFT Development Services",
       "serviceType": "NFT development",
       "description": "Custom NFT development: ERC-721, ERC-721A and ERC-1155 smart contracts, minting platforms, collection and generative art pipelines, NFT marketplaces, utility NFTs for ticketing, membership and loyalty, metadata and decentralized storage, wallet onboarding, security testing and post-launch maintenance.",
-      "url": "https://clickmastersblockchaintechnologies.com/service/nft-development-company",
+      "url": "https://clickmastersblockchaintechnologies.com/services/nft-development-company",
       "provider": { "@id": "https://clickmastersblockchaintechnologies.com/#organization" },
       "areaServed": { "@type": "Country", "name": "United States" },
       "audience": {
@@ -65,9 +65,9 @@
         "itemListElement": [
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "NFT smart contract development" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "NFT minting platform development" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "NFT collection and generative art development", "url": "https://clickmastersblockchaintechnologies.com/service/nft-art-platform-development" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "NFT collection and generative art development", "url": "https://clickmastersblockchaintechnologies.com/services/nft-art-platform-development" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "NFT launchpad development" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "NFT marketplace development", "url": "https://clickmastersblockchaintechnologies.com/service/nft-marketplace-smart-contract" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "NFT marketplace development", "url": "https://clickmastersblockchaintechnologies.com/services/nft-marketplace-smart-contract" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Utility NFTs for ticketing, membership and loyalty" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Enterprise NFT solutions" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "NFT gaming assets" } }
@@ -95,7 +95,7 @@ Use the 16 questions and answers from 06, word for word. Remove any `[CONFIRM]` 
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "@id": "https://clickmastersblockchaintechnologies.com/service/nft-development-company#faq",
+  "@id": "https://clickmastersblockchaintechnologies.com/services/nft-development-company#faq",
   "mainEntity": [
     {
       "@type": "Question",

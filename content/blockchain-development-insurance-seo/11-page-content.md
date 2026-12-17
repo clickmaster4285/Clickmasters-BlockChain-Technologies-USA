@@ -96,7 +96,7 @@ Mechanism: the carrier or its agent records a fingerprint and status for each ce
 
 ### Tokenized insurance-linked securities and reinsurance collateral
 
-Mechanism: a special purpose insurer or reinsurance sidecar issues notes or shares representing a slice of catastrophe risk, and the ownership record, collateral holdings and payout calculation are kept on a ledger. Outcome: smaller ticket sizes, faster settlement of transfers between eligible investors, and a shared view of collateral. The market is still small. The catastrophe bond market reached a record $61.3 billion outstanding at the end of 2025 ([Artemis, January 2026](https://www.artemis.bm/marketreports/q4-2025-record-q4-and-full-year-issuance-lifts-outstanding-market-24-to-more-than-60bn/)), while the tokenized deals in the table above are measured in millions, and respondents to the Bermuda Monetary Authority's 2025 tokenization discussion paper said demand for tokenized ILS has not yet materialised. Tokenized notes are securities, so investor eligibility, custody and transfer rules are part of the design (see the regulatory section below). Our [asset tokenization platform service](/service/asset-tokenization-platform) covers the issuance and transfer components.
+Mechanism: a special purpose insurer or reinsurance sidecar issues notes or shares representing a slice of catastrophe risk, and the ownership record, collateral holdings and payout calculation are kept on a ledger. Outcome: smaller ticket sizes, faster settlement of transfers between eligible investors, and a shared view of collateral. The market is still small. The catastrophe bond market reached a record $61.3 billion outstanding at the end of 2025 ([Artemis, January 2026](https://www.artemis.bm/marketreports/q4-2025-record-q4-and-full-year-issuance-lifts-outstanding-market-24-to-more-than-60bn/)), while the tokenized deals in the table above are measured in millions, and respondents to the Bermuda Monetary Authority's 2025 tokenization discussion paper said demand for tokenized ILS has not yet materialised. Tokenized notes are securities, so investor eligibility, custody and transfer rules are part of the design (see the regulatory section below). Our [asset tokenization platform service](/services/asset-tokenization-platform) covers the issuance and transfer components.
 
 ## How a Parametric Payout Works, Step by Step
 
@@ -139,7 +139,7 @@ The oracle is the part of a parametric system most likely to fail. A single data
 | Public chain or layer 2 | Ethereum, Avalanche, Solana | Tokenized reinsurance and parametric capital where investors sit outside a consortium, as at Oxbridge Re, OnRe and the Lemonade coalition | Entries are public and permanent; key custody, wallet screening and securities law apply |
 | No ledger | A shared database run by a trusted bureau or vendor, ACORD message exchange, an existing industry network | One trusted operator, or an existing service such as an industry claims database that already covers the need | Members must trust the operator; usually cheaper and faster to start |
 
-For workflows among carriers that already know each other, a permissioned ledger is usually the right choice. A public chain makes sense when outside capital or third-party verification is the point, and then only for non-identifying records. Our comparison of [public and private blockchains for enterprise](/comparison/public-vs-private-blockchain-enterprise) sets out the trade-offs, and [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) covers the permissioned option.
+For workflows among carriers that already know each other, a permissioned ledger is usually the right choice. A public chain makes sense when outside capital or third-party verification is the point, and then only for non-identifying records. Our comparison of [public and private blockchains for enterprise](/comparison/public-vs-private-blockchain-enterprise) sets out the trade-offs, and [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) covers the permissioned option.
 
 ## US Regulatory and Compliance Requirements
 
@@ -242,8 +242,8 @@ We recommend against a ledger in these situations, and we say so in the Fit Asse
 
 ## Related Services for Insurance Teams
 
-- [Smart contract development](/service/smart-contract-development): contract design, testing and deployment for parametric and settlement logic.
-- [Blockchain consulting](/service/blockchain-consulting): use-case selection, business cases and member workshops before any build.
+- [Smart contract development](/services/smart-contract-development): contract design, testing and deployment for parametric and settlement logic.
+- [Blockchain consulting](/services/blockchain-consulting): use-case selection, business cases and member workshops before any build.
 - [On-chain vs off-chain storage](/comparison/on-chain-vs-off-chain-storage): how to decide what belongs on a ledger.
 - [DeFi insurance in 2025](/news/defi-insurance-2025): how on-chain cover for smart contract risk works, which is a different market from regulated insurance.
 - [Blockchain development for financial services](/industries/blockchain-development-finance): payment, settlement and tokenization work for banks and capital markets firms.

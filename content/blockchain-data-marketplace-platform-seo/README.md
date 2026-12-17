@@ -1,6 +1,6 @@
 # Blockchain Data Marketplace (service page): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-data-marketplace-platform (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-data-marketplace-platform (URL unchanged)
 **Prepared:** 10 December 2026
 **Status:** twin check first (not a twin: no page targets "blockchain data marketplace"; the healthcare data exchange page explicitly does not serve health data marketplaces; storage, oracle and database pages own other intents; no redirect), then the full package. Registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, description override added; existing title override kept) and built (14 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (801/0/0), `check-titles` and `tsc` pass. **Render-checked** on a dev server started on port 3110 and stopped afterwards. Not committed, staged or deployed.
 

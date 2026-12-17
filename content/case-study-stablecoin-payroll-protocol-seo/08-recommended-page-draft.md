@@ -106,8 +106,8 @@ The saving in the table is the company's saving. A contractor who converts USDC 
 
 ## Related Pages
 
-- [Smart contract development](/service/smart-contract-development): how we build and test payment contracts.
-- [Crypto wallet development](/service/crypto-wallet-development): embedded and email-login wallets.
+- [Smart contract development](/services/smart-contract-development): how we build and test payment contracts.
+- [Crypto wallet development](/services/crypto-wallet-development): embedded and email-login wallets.
 - [Blockchain for fintech](/industries/blockchain-development-fintech): payment use cases we build.
 - [US–Philippines payment rail case study](/case-studies/case-study-cross-border-payment-blockchain): 200 contractors in one corridor, with local peso cash-out.
 - [Blockchain settlement case study](/case-studies/case-study-blockchain-settlement-financial-services): B2B vendor payments at volume on Hyperledger Fabric and USDC.
@@ -143,4 +143,4 @@ $38,000 over 8 weeks. Monthly payment processing cost fell from an average of $5
 
 Paying contractors in several countries by wire? Tell us how many you pay, where they are and what each run costs today, and we will show you what a USDC pay run would cost to build and operate.
 
-**[Book a Free Strategy Call](/contact)** · [Explore smart contract development](/service/smart-contract-development)
+**[Book a Free Strategy Call](/contact)** · [Explore smart contract development](/services/smart-contract-development)

@@ -65,7 +65,7 @@ There is no universal winner in CeFi vs DeFi. Match the model to your users, you
 - **Build DeFi** if your value is transparent, composable on-chain logic and your users are comfortable holding keys.
 - **Build a hybrid** if you need mainstream onboarding but want on-chain settlement or liquidity.
 
-Our [crypto exchange development](/service/crypto-exchange-development) team builds custodial platforms, and our [DeFi development company](/service/defi-development-company) page covers protocol work and audits. The custody side of the decision is covered in [custodial vs non-custodial wallet](/comparison/custodial-vs-non-custodial-wallet).
+Our [crypto exchange development](/services/crypto-exchange-development) team builds custodial platforms, and our [DeFi development company](/services/defi-development-company) page covers protocol work and audits. The custody side of the decision is covered in [custodial vs non-custodial wallet](/comparison/custodial-vs-non-custodial-wallet).
 
 ## FAQ
 

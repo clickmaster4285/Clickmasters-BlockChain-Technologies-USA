@@ -1,7 +1,7 @@
 # 01 — Page Audit
 
 **Date:** 7 December 2026
-**Target:** new URL `/service/why-choose-clickmasters`, inner page of the "Why ClickMasters › Our Difference" pillar (`/service/clickmasters-difference`).
+**Target:** new URL `/services/why-choose-clickmasters`, inner page of the "Why ClickMasters › Our Difference" pillar (`/services/clickmasters-difference`).
 
 ## 1. Before
 

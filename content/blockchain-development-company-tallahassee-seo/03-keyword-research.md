@@ -22,10 +22,10 @@
 |---|---|
 | blockchain development for government; public records integrity in general, procurement and benefits audit trails, credential trust lists, election custody | /industries/blockchain-development-government |
 | blockchain development for education; digital diplomas, transcripts, learner records, badges, continuing education credits, research records | /industries/blockchain-development-education |
-| blockchain grant management; subaward and subrecipient tracking | /service/blockchain-nonprofit-grant-management (not linked: not this page's subject) |
+| blockchain grant management; subaward and subrecipient tracking | /services/blockchain-nonprofit-grant-management (not linked: not this page's subject) |
 | enterprise blockchain solutions | /services/enterprise-blockchain-solutions |
 | blockchain architecture design | /process/blockchain-architecture-design |
-| blockchain consulting | /service/blockchain-consulting |
+| blockchain consulting | /services/blockchain-consulting |
 | enterprise blockchain cost | /cost/enterprise-blockchain-cost |
 | blockchain development Miami; statewide "blockchain development Florida" | /locations/blockchain-development-miami (not linked; error noted in 10 §6) |
 | research provenance; part traceability; royalty statements; load records; cargo records; heat-number records; freight claims | Fort Collins, Huntsville, Shreveport, Laredo, Corpus Christi, Knoxville, Chattanooga city pages |

@@ -23,7 +23,7 @@ The legacy entry in `data/services.ts` was not edited: it still feeds the servic
 | `build.mjs` | 19 sections, 12 FAQs; `[CONFIRM]` in JSON = 0; other pages' JSON unchanged |
 | `npx tsc --noEmit -p .` | 0 errors |
 | Forbidden words | 0 |
-| Internal links (23 paths + /contact) | All 200; all in the sitemap except `/service/dapp-development` (sitemap issue) |
+| Internal links (23 paths + /contact) | All 200; all in the sitemap except `/services/dapp-development` (sitemap issue) |
 | External citations (27 unique) | 21 return 200 to curl. Blocked to automated checks: SEC ×2, DLA Piper (429), Crypto Briefing, The Block (all read by the research agent), Goodwin (snippet only; Med) |
 | Images | 11 generated and inspected; overlaps fixed on the funding and security diagrams |
 | Render check (port 3000) | 200; title, meta and H1 as specified; At a glance; 31 image URLs (incl. srcset); anchor `#the-prove-delivery-method`; 21 H2 / 29 H3; Service, BreadcrumbList ×2, FAQPage (12); `[CONFIRM]` = 0 |
@@ -89,7 +89,7 @@ ScienceSoft keeps the edge on named clients and certifications; this page leads 
 
 - Startup MVP prices still conflict on `/cost/blockchain-development-cost` ($8K–$30K) and `/hire/hire-blockchain-developer-startup` ($50K–$120K MVP; $15K–$60K audit): align (file 05 §3).
 - `/resources/blockchain-grant-funding` carries dated grant figures.
-- `/service/dapp-development` is absent from the sitemap.
+- `/services/dapp-development` is absent from the sitemap.
 - Duplicate BreadcrumbList (template); the legacy breadcrumb name "Blockchain Development Startups".
 - Inbound links pending (file 09 §6); Core Web Vitals not measured.
 - Regulation Crypto Assets and the CLARITY Act may change quickly; Sepolia may be replaced in 2027 (proposal only).

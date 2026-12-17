@@ -90,7 +90,7 @@ Title transfer is a core use, with the county in the loop. A recorder or title p
 
 ### Property tokenization and fractional ownership
 
-The model: a property is held by a special purpose LLC, and investors buy tokens that represent membership interests, with income distributed pro rata by smart contract. Worked example: a $5 million property split into 5,000 tokens at $1,000 each. What changes is the legal frame. Interests in the LLC are securities, so the offering uses an SEC exemption, investors pass identity and eligibility checks, and the token contract enforces transfer restrictions, typically with the ERC-3643 permissioned token standard. Under Rule 506(c), a $1,000 minimum means each investor's accredited status must be verified with documents, because the SEC staff's March 2025 relief for minimum-investment verification applies only at $200,000 or more for individuals ([SEC](https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/latham-watkins-503c-031225)). See our [real estate tokenization platform service](/service/real-estate-tokenization-platform) for the platform build.
+The model: a property is held by a special purpose LLC, and investors buy tokens that represent membership interests, with income distributed pro rata by smart contract. Worked example: a $5 million property split into 5,000 tokens at $1,000 each. What changes is the legal frame. Interests in the LLC are securities, so the offering uses an SEC exemption, investors pass identity and eligibility checks, and the token contract enforces transfer restrictions, typically with the ERC-3643 permissioned token standard. Under Rule 506(c), a $1,000 minimum means each investor's accredited status must be verified with documents, because the SEC staff's March 2025 relief for minimum-investment verification applies only at $200,000 or more for individuals ([SEC](https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/latham-watkins-503c-031225)). See our [real estate tokenization platform service](/services/real-estate-tokenization-platform) for the platform build.
 
 ### Smart contract settlement and escrow
 
@@ -141,7 +141,7 @@ The SEC staff's January 2026 statement on tokenized securities says that whether
 | Regulation CF | The public, with investment limits | $5 million in 12 months | One-year resale restriction; offered through a registered funding portal or broker-dealer | Small single-property raises |
 | Regulation S | Non-US investors outside the US | No cap | Distribution compliance period and resale limits into the US | Offerings with overseas investors, alongside Reg D |
 
-Limits are from the SEC's [small business compliance guide](https://www.sec.gov/resources-small-businesses/small-business-compliance-guides/facilitating-capital-formation-expanding-investment-opportunities-improving-access-capital-private). State notice filings, Form D and investor disclosure duties apply as well. For crowdfunding structures see [blockchain for real estate crowdfunding](/service/blockchain-real-estate-crowdfunding), and for the entity and filing steps see the [asset tokenization legal structure guide](/process/asset-tokenization-legal-structure).
+Limits are from the SEC's [small business compliance guide](https://www.sec.gov/resources-small-businesses/small-business-compliance-guides/facilitating-capital-formation-expanding-investment-opportunities-improving-access-capital-private). State notice filings, Form D and investor disclosure duties apply as well. For crowdfunding structures see [blockchain for real estate crowdfunding](/services/blockchain-real-estate-crowdfunding), and for the entity and filing steps see the [asset tokenization legal structure guide](/process/asset-tokenization-legal-structure).
 
 ## Reference Architecture: What Goes On-Chain and What Stays Off-Chain
 
@@ -255,9 +255,9 @@ Running costs are separate: the cost guide lists securities counsel retainers of
 
 ## Related Services for Real Estate Teams
 
-- [Real estate tokenization platform](/service/real-estate-tokenization-platform): investor onboarding, token issuance and distributions for property offerings.
-- [Asset tokenization platform development](/service/asset-tokenization-platform): multi-asset platforms covering property, funds and private credit.
-- [REIT tokenization](/service/blockchain-reit-tokenization): tokenized interests in private REITs and their distribution contracts.
+- [Real estate tokenization platform](/services/real-estate-tokenization-platform): investor onboarding, token issuance and distributions for property offerings.
+- [Asset tokenization platform development](/services/asset-tokenization-platform): multi-asset platforms covering property, funds and private credit.
+- [REIT tokenization](/services/blockchain-reit-tokenization): tokenized interests in private REITs and their distribution contracts.
 - [How to tokenize real estate](/howto/how-to-tokenize-real-estate): a step-by-step guide to structuring and launching a property offering.
 - [Smart contract audit process](/process/smart-contract-audit-process): how token and escrow contracts are reviewed before launch.
 - [Blockchain development for proptech](/industries/blockchain-development-proptech): smart building data, tenant credentials and property data networks. That page covers buildings and tenants; this one covers transactions, title and tokenization.

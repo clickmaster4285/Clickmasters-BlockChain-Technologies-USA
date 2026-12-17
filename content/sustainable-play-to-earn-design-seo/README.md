@@ -1,13 +1,13 @@
 # Sustainable Play-to-Earn Design (service page): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/sustainable-play-to-earn-design (URL unchanged)
-**Merged into it:** https://clickmastersblockchaintechnologies.com/service/blockchain-gaming-economy-design → **301 to this page** (approved by the owner on 8 December 2026)
+**Page:** https://clickmastersblockchaintechnologies.com/services/sustainable-play-to-earn-design (URL unchanged)
+**Merged into it:** https://clickmastersblockchaintechnologies.com/services/blockchain-gaming-economy-design → **301 to this page** (approved by the owner on 8 December 2026)
 **Prepared:** 9 December 2026
 **Status:** cannibalization decision (keep this URL; merge and 301 the gaming economy design twin), then the full package. Registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, description override; the existing title override is kept) and built (16 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (left in place, shadowed). `seo-validate --static` (773/0/0), `check-titles` and `tsc` pass. **Render-checked** on a temporary local dev server (port 3110, stopped afterwards), including the 301. Not committed or deployed.
 
 ## The merge (no separate package for the merged slug)
 
-`/service/blockchain-gaming-economy-design` covered the same intent (a game economy that lasts). Its valid substance — the five-stage player journey, retention mechanics and the four player types — now lives in the H2 "The Player Journey From First Session to Ownership". Its unsourced numbers (Axie "$300–$1,000 to start", the 60–70% / 20–30% / 5–10% / 5% player mix, "US players are the largest market by ARPU") were dropped. The 301 is in `config/content-redirects.json`, its single `data/services.ts` entry was removed, and exact internal links to it on the gaming industry page, the GameFi page, the solutions hub and the legacy `data/industries.js` entry now point here. Details in file 05.
+`/services/blockchain-gaming-economy-design` covered the same intent (a game economy that lasts). Its valid substance — the five-stage player journey, retention mechanics and the four player types — now lives in the H2 "The Player Journey From First Session to Ownership". Its unsourced numbers (Axie "$300–$1,000 to start", the 60–70% / 20–30% / 5–10% / 5% player mix, "US players are the largest market by ARPU") were dropped. The 301 is in `config/content-redirects.json`, its single `data/services.ts` entry was removed, and exact internal links to it on the gaming industry page, the GameFi page, the solutions hub and the legacy `data/industries.js` entry now point here. Details in file 05.
 
 ## Files
 

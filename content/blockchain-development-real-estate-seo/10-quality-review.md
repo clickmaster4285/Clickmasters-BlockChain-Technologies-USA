@@ -91,7 +91,7 @@ Not changed: template, route and lib files; any other slug's entry; the six fini
 
 ## 7. Unresolved issues
 
-- `/service/blockchain-development-real-estate` states illustrative figures as facts (340 investors, 22-day close, 21 days → 48 hours, "$12 gas") and has a title close to this page's keyword. Report to the content owner.
+- `/services/blockchain-development-real-estate` states illustrative figures as facts (340 investors, 22-day close, 21 days → 48 hours, "$12 gas") and has a title close to this page's keyword. Report to the content owner.
 - Bergen County rollout status and Teton County's current use not confirmed from official sources.
 - RealT events after July 2026 (fiduciary report due end of October 2026, French investor action) not confirmed.
 - FinCEN rule appeal (Fifth Circuit) pending; outcome unknown.

@@ -8,13 +8,13 @@ Checked 9 December 2026: `data/industries.js`, `data/hire.js`, `data/comparisons
 
 | Candidate | Overlap | Verdict |
 |---|---|---|
-| `/service/nft-royalty-enforcement-architecture` (legacy `data/services.ts` ~line 8784, **not registered**) | Generic NFT royalty enforcement: ERC-2981 signal, Operator Filter ("deprecated"), closed marketplace, "when to use each" with one line on gaming NFTs | **Not a twin of this page.** It is generic (PFPs, 1/1 art, gaming as one row) and overlaps `/process/nft-royalty-mechanics` instead. Folding this page into it would send a game-specific URL with inbound game anchors to a legacy page with outdated content; folding it into this page would make this page generic. Recommendation for that slug (not applied; out of scope): 301 it to `/process/nft-royalty-mechanics`, or rewrite it as the "architecture" companion to that page. See 10 §6 |
+| `/services/nft-royalty-enforcement-architecture` (legacy `data/services.ts` ~line 8784, **not registered**) | Generic NFT royalty enforcement: ERC-2981 signal, Operator Filter ("deprecated"), closed marketplace, "when to use each" with one line on gaming NFTs | **Not a twin of this page.** It is generic (PFPs, 1/1 art, gaming as one row) and overlaps `/process/nft-royalty-mechanics` instead. Folding this page into it would send a game-specific URL with inbound game anchors to a legacy page with outdated content; folding it into this page would make this page generic. Recommendation for that slug (not applied; out of scope): 301 it to `/process/nft-royalty-mechanics`, or rewrite it as the "architecture" companion to that page. See 10 §6 |
 | `/process/nft-royalty-mechanics` (legacy `data/process.js`) | Generic "how EIP-2981 works, why enforcement is fragile" | **Owns "NFT royalties" generically.** Linked from this page's key points and Related; this page does not use the head term without a game qualifier |
-| `/service/nft-art-platform-development` (registered today) | Artist royalties: four levels of enforcement for art | Different audience (artists, galleries). Its 03 assigns "NFT artist royalties" to itself and generic mechanics to the process page. This page links to it from Related |
-| `/service/sustainable-play-to-earn-design` (registered today) | Economy design; its 03 lists "NFT royalties for game assets" as owned by **this URL**; links here from Related | Not a twin. This page links back for economy modelling |
-| `/service/gamefi-development-company` (registered) | Its fit-check table row "Marketplace and royalties" links here with the anchor "NFT royalties for game assets"; its 03 assigns that keyword here | Not a twin; the parent build page |
+| `/services/nft-art-platform-development` (registered today) | Artist royalties: four levels of enforcement for art | Different audience (artists, galleries). Its 03 assigns "NFT artist royalties" to itself and generic mechanics to the process page. This page links to it from Related |
+| `/services/sustainable-play-to-earn-design` (registered today) | Economy design; its 03 lists "NFT royalties for game assets" as owned by **this URL**; links here from Related | Not a twin. This page links back for economy modelling |
+| `/services/gamefi-development-company` (registered) | Its fit-check table row "Marketplace and royalties" links here with the anchor "NFT royalties for game assets"; its 03 assigns that keyword here | Not a twin; the parent build page |
 | `/industries/blockchain-development-gaming` (registered) | One paragraph on marketplaces and ERC-2981, linking here; store rules table | Industry overview. This page repeats only the store rules that bear on royalties and links to its store-rules anchor |
-| `/service/gamefi-smart-contract-suite`, `/service/nft-marketplace-smart-contract` (legacy) | Contract code pages | Linked from Related / code section; this page's sketch is limited to royalty settlement |
+| `/services/gamefi-smart-contract-suite`, `/services/nft-marketplace-smart-contract` (legacy) | Contract code pages | Linked from Related / code section; this page's sketch is limited to royalty settlement |
 | `/cost/gamefi-development-cost`, `/cost/nft-development-cost` | Costs incl. "in-game marketplace" and "NFT in-game asset system" rows | Source of the labelled starting points; "cost" not targeted beyond this page's own scope |
 | `/hire/hire-gamefi-developer`, `/faqs/gamefi-development-faq`, `/comparison/gamefi-vs-traditional-gaming`, `/listicles/best-blockchain-for-nfts`, `/howto/how-to-launch-nft-collection` | Adjacent intents | No overlap on game item royalties |
 | `data/blockchain-services.ts` `nft-marketplace-development` card | Generic marketplace card | Card only |
@@ -27,14 +27,14 @@ No `/industries/...` or `/hire/...` page targets game item royalties, so the 301
 |---|---|
 | NFT royalties for game assets, in-game item royalties, game NFT marketplace royalties, UGC creator royalties in games, enforce royalties in a game marketplace, ERC-721C for game items | **This page** |
 | NFT royalties (generic), ERC-2981 explained, generic royalty enforcement | `/process/nft-royalty-mechanics` |
-| NFT artist royalties | `/service/nft-art-platform-development` |
-| GameFi development company | `/service/gamefi-development-company` |
+| NFT artist royalties | `/services/nft-art-platform-development` |
+| GameFi development company | `/services/gamefi-development-company` |
 | blockchain gaming, store and US law in depth | `/industries/blockchain-development-gaming` |
-| play-to-earn design | `/service/sustainable-play-to-earn-design` |
+| play-to-earn design | `/services/sustainable-play-to-earn-design` |
 
 ## Inbound links
 
-Existing (exact anchors to `/service/nft-game-asset-royalties`): `/service/gamefi-development-company` (product table), `/industries/blockchain-development-gaming` (marketplaces paragraph), `/service/sustainable-play-to-earn-design` (Related), `/service` listing card. No change needed.
+Existing (exact anchors to `/services/nft-game-asset-royalties`): `/services/gamefi-development-company` (product table), `/industries/blockchain-development-gaming` (marketplaces paragraph), `/services/sustainable-play-to-earn-design` (Related), `/services` listing card. No change needed.
 
 Recommended (not applied): `/process/nft-royalty-mechanics` could link "royalties on in-game items" here when that legacy page is rewritten.
 

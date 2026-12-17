@@ -10,14 +10,14 @@
 | Duplicate entries | **Two identical entries**: lines 2216–2267 (renders, first match) and 3088–3139 (dead copy). `diff` of the two blocks: no output (52 lines each) |
 | Title | No entry in `config/title-overrides-2026.ts`; derived from the entry title "Crypto Exchange KYC/AML Pipeline — Complete Compliance Architecture" |
 | Meta description | No entry in `config/description-overrides.ts`; excerpt-derived from the first section |
-| Canonical / robots | Self-canonical `/service/crypto-exchange-kyc-aml`; indexable; in the services sitemap (no redirect in `config/content-redirects.json`) |
+| Canonical / robots | Self-canonical `/services/crypto-exchange-kyc-aml`; indexable; in the services sitemap (no redirect in `config/content-redirects.json`) |
 | H1 | Same as the entry title |
 | Body | One intro sentence, one "Pipeline Stages" paragraph (tiers 1–3 plus ongoing monitoring), two TypeScript samples (Persona webhook + OFAC screening + transaction screening; SAR trigger rules). Plus the template's generic deliverables / timeline / estimate blocks |
 | FAQs | One: SAR filing deadline (30 days, 60 if no suspect) |
 | Sources | None |
 | `internalLinks` (not rendered) | `/crypto-exchange-development/`, `/crypto-exchange-fincen-compliance/`, `/blockchain-regulatory-compliance-us/` (old URL format; the last two do not exist as routes) |
 | Nav | No nav item |
-| Page type | Half KYC onboarding, half AML monitoring and SAR. The title ("Complete Compliance Architecture") claims the whole compliance stack, which is now the scope of `/service/crypto-exchange-aml-compliance` minus onboarding |
+| Page type | Half KYC onboarding, half AML monitoring and SAR. The title ("Complete Compliance Architecture") claims the whole compliance stack, which is now the scope of `/services/crypto-exchange-aml-compliance` minus onboarding |
 
 ## Claims and code in the legacy copy
 
@@ -42,10 +42,10 @@ No NDA, fixed-price, award, client-name, 24/7 or uptime claims on the legacy pag
 
 | Legacy topic | Where it is already covered |
 |---|---|
-| Sanctions and address screening, transaction monitoring, KYT | `/service/crypto-exchange-aml-compliance` (screening, monitoring rules, FAQ "What is KYT, and how is it different from KYC?") |
-| SAR triggers, SAR deadline, case management | `/service/crypto-exchange-aml-compliance` ("SAR Case Management: From Alert to Filing") |
-| Identity verification, verification tiers, PEP screening at onboarding | **Only a bullet** on `/service/crypto-exchange-development` ("KYC/AML and Compliance Integrations": "Identity verification (documents, selfie and liveness, business verification), with verification tiers…"). The AML page explicitly excludes it: "This page starts after the customer is verified." |
-| Licensing, MSB registration | `/service/crypto-exchange-regulatory-strategy` |
+| Sanctions and address screening, transaction monitoring, KYT | `/services/crypto-exchange-aml-compliance` (screening, monitoring rules, FAQ "What is KYT, and how is it different from KYC?") |
+| SAR triggers, SAR deadline, case management | `/services/crypto-exchange-aml-compliance` ("SAR Case Management: From Alert to Filing") |
+| Identity verification, verification tiers, PEP screening at onboarding | **Only a bullet** on `/services/crypto-exchange-development` ("KYC/AML and Compliance Integrations": "Identity verification (documents, selfie and liveness, business verification), with verification tiers…"). The AML page explicitly excludes it: "This page starts after the customer is verified." |
+| Licensing, MSB registration | `/services/crypto-exchange-regulatory-strategy` |
 
 The monitoring half of the legacy page is fully duplicated. The onboarding half (identity verification, tiers, onboarding screening) has no owner page other than this URL.
 

@@ -32,7 +32,7 @@ This page is for non-bank financial technology companies and the banks that part
 
 Three uses come up most often: cross-border payment rails, lending protocol integration and compliance automation, along with the licensing questions they raise. Each is covered below. Customer deposits are not something a neobank can place in DeFi protocols: customer funds sit at partner banks, and the permissioned DeFi products once marketed for this are no longer operating. And compliance is described as tooling inside an anti-money-laundering program, not code that replaces one.
 
-Banks, asset managers, tokenized funds and wholesale settlement are covered on our page on [blockchain development for finance](/industries/blockchain-development-finance). Build detail for specific products is on our pages for [crypto wallet development](/service/crypto-wallet-development), [crypto payment gateway development](/service/crypto-payment-gateway-development) and [crypto exchange development](/service/crypto-exchange-development). This page covers the fintech product: what to build, with which partners, under which rules.
+Banks, asset managers, tokenized funds and wholesale settlement are covered on our page on [blockchain development for finance](/industries/blockchain-development-finance). Build detail for specific products is on our pages for [crypto wallet development](/services/crypto-wallet-development), [crypto payment gateway development](/services/crypto-payment-gateway-development) and [crypto exchange development](/services/crypto-exchange-development). This page covers the fintech product: what to build, with which partners, under which rules.
 
 Clickmasters, founded in 2022, has delivered 1,000+ projects. On a fintech project the first deliverable is not a smart contract. It is a money flow and licence map: where customer funds sit at each step, which entity holds which licence, which partner bank, stablecoin issuer and on- and off-ramp providers are involved, and which state, federal and card-network rules apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named fintech client appears on the site]
 
@@ -95,7 +95,7 @@ Fintechs that settle with card networks, processors or overseas partners can hol
 
 ### Crypto buy, sell and hold through licensed partners
 
-Apps can offer customers crypto buying, selling and holding through licensed partners that hold the money transmitter, BitLicense or trust licences and the custody, while the fintech owns the experience. We build the integration, the customer ledger, statements and disclosures. Building your own exchange is a different project, covered on our [crypto exchange development](/service/crypto-exchange-development) page.
+Apps can offer customers crypto buying, selling and holding through licensed partners that hold the money transmitter, BitLicense or trust licences and the custody, while the fintech owns the experience. We build the integration, the customer ledger, statements and disclosures. Building your own exchange is a different project, covered on our [crypto exchange development](/services/crypto-exchange-development) page.
 
 ### Embedded wallets
 
@@ -103,11 +103,11 @@ Wallets created behind a normal login let customers hold stablecoins or crypto w
 
 ### Crypto-backed lending
 
-Lenders can offer dollar or stablecoin loans secured by customers' crypto, with collateral held by a custodian or a lending protocol, automated margin calls and liquidation rules disclosed up front. State lending licences, truth-in-lending disclosures and the 2022 failures of crypto lenders shape the design. Our [P2P lending platform](/service/blockchain-p2p-lending-platform) page covers platform builds.
+Lenders can offer dollar or stablecoin loans secured by customers' crypto, with collateral held by a custodian or a lending protocol, automated margin calls and liquidation rules disclosed up front. State lending licences, truth-in-lending disclosures and the 2022 failures of crypto lenders shape the design. Our [P2P lending platform](/services/blockchain-p2p-lending-platform) page covers platform builds.
 
 ### Compliance tooling
 
-Wallet screening, transaction monitoring rules, Travel Rule message exchange, sanctions checks and case management connect to your existing compliance stack. Our [crypto exchange AML compliance](/service/crypto-exchange-aml-compliance) page covers the controls in detail.
+Wallet screening, transaction monitoring rules, Travel Rule message exchange, sanctions checks and case management connect to your existing compliance stack. Our [crypto exchange AML compliance](/services/crypto-exchange-aml-compliance) page covers the controls in detail.
 
 ## How a Cross-Border Stablecoin Payout Works, Step by Step
 
@@ -246,10 +246,10 @@ Running costs are separate: provider and ramp fees, network fees, custody, block
 ## Related Services for FinTech Teams
 
 - [Blockchain development for finance](/industries/blockchain-development-finance) for banks, asset managers and tokenized funds.
-- [Crypto wallet development](/service/crypto-wallet-development) for embedded and non-custodial wallets.
-- [Crypto payment gateway development](/service/crypto-payment-gateway-development) for merchant acceptance.
-- [Crypto exchange development](/service/crypto-exchange-development) for trading platforms.
-- [Crypto exchange AML compliance](/service/crypto-exchange-aml-compliance) for monitoring and Travel Rule controls.
+- [Crypto wallet development](/services/crypto-wallet-development) for embedded and non-custodial wallets.
+- [Crypto payment gateway development](/services/crypto-payment-gateway-development) for merchant acceptance.
+- [Crypto exchange development](/services/crypto-exchange-development) for trading platforms.
+- [Crypto exchange AML compliance](/services/crypto-exchange-aml-compliance) for monitoring and Travel Rule controls.
 - [Blockchain development for HR](/industries/blockchain-development-hr) for contractor payouts.
 - [CBDC vs stablecoin](/comparison/cbdc-vs-stablecoin) for the difference between public and private digital dollars.
 - [All industries we serve](/industries).

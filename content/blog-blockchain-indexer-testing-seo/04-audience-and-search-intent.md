@@ -8,7 +8,7 @@
 
 ## Intent
 
-Informational and practical ("how to test"). Readers want failure modes, concrete test cases and code they can adapt. A secondary commercial intent (finding a team to do it) is served by the CTA and the "When to Bring in a QA Team" section, which link to /service/blockchain-qa-testing-strategy.
+Informational and practical ("how to test"). Readers want failure modes, concrete test cases and code they can adapt. A secondary commercial intent (finding a team to do it) is served by the CTA and the "When to Bring in a QA Team" section, which link to /services/blockchain-qa-testing-strategy.
 
 ## What they need from the page
 

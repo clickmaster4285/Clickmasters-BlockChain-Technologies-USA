@@ -1,7 +1,7 @@
 # Blog SEO package — Food Cold Chain Temperature Excursions
 
 **URL:** /blogs/food-cold-chain-temperature-excursions
-**Supports:** /service/blockchain-development-food-safety
+**Supports:** /services/blockchain-development-food-safety
 **Published:** 16 December 2026 · Category: Guides · Author: Clickmasters Blockchain Team
 
 | File | Contents |

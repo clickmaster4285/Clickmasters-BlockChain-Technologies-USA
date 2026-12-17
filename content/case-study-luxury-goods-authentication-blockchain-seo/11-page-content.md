@@ -92,7 +92,7 @@ The largest surprise was the warranty number. Before, registration meant filling
 
 ## Related Pages
 
-- [NFT development company](/service/nft-development-company): how we build NFT systems.
+- [NFT development company](/services/nft-development-company): how we build NFT systems.
 - [Blockchain development for retail](/industries/blockchain-development-retail): authentication, passports and loyalty.
 - [Blockchain for supply chain](/industries/blockchain-development-supply-chain): traceability from factory to customer.
 - [Auto parts supply chain case study](/case-studies/case-study-manufacturing-supply-chain-blockchain): part-level traceability in manufacturing.
@@ -134,4 +134,4 @@ In the EU, digital product passports are being introduced product group by produ
 
 Fighting counterfeits or getting authentication requests from wholesale partners? Tell us your product range, volumes and sales channels, and we will tell you how we would tag and register them.
 
-**[Book a Free Strategy Call](/contact)** · [Explore NFT development](/service/nft-development-company)
+**[Book a Free Strategy Call](/contact)** · [Explore NFT development](/services/nft-development-company)

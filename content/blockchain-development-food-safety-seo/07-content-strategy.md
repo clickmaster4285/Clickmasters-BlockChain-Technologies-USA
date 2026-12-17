@@ -13,7 +13,7 @@ The engineers who tell a food company whether a shared ledger adds anything to t
 | `/industries/blockchain-development-retail` (hub) | Retailer's end of recalls, authentication, product passports, loyalty | Processor and distributor side; draft enforcement policy for retailers and restaurants stated with a link to the hub |
 | `/industries/blockchain-development-logistics` | Transport cold chain | Related only |
 | `/case-studies/case-study-supply-chain-transparency-coffee` | Consumer origin QR story | Not linked |
-| `/service/blockchain-development-pharmaceutical` | DSCSA | Related only |
+| `/services/blockchain-development-pharmaceutical` | DSCSA | Related only |
 
 ## Outline
 

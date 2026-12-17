@@ -26,13 +26,13 @@
 | Keyword | Owner |
 |---|---|
 | blockchain development for real estate; real estate blockchain; blockchain in real estate (head terms); deed and title on blockchain; closing settlement for title and escrow companies | `/industries/blockchain-development-real-estate` (hub; linked as such) |
-| real estate tokenization platform; fractional real estate tokens | `/service/real-estate-tokenization-platform` |
-| REIT tokenization | `/service/blockchain-reit-tokenization` |
-| real estate crowdfunding blockchain; Reg CF / Reg A+ platforms | `/service/blockchain-real-estate-crowdfunding` |
+| real estate tokenization platform; fractional real estate tokens | `/services/real-estate-tokenization-platform` |
+| REIT tokenization | `/services/blockchain-reit-tokenization` |
+| real estate crowdfunding blockchain; Reg CF / Reg A+ platforms | `/services/blockchain-real-estate-crowdfunding` |
 | proptech blockchain; lease, rent, deposit and building data | `/industries/blockchain-development-proptech` |
 | how to tokenize real estate | `/howto/how-to-tokenize-real-estate` |
 | smart contract development cost; enterprise blockchain cost | `/cost/smart-contract-development-cost`, `/cost/enterprise-blockchain-cost` |
-| blockchain consulting services | `/service/blockchain-consulting` |
+| blockchain consulting services | `/services/blockchain-consulting` |
 
 "Wire fraud" appears on the hub as one H3 aimed at title and escrow companies; here it is framed for agents and brokerages and links to the hub's H3 for the title-side design.
 

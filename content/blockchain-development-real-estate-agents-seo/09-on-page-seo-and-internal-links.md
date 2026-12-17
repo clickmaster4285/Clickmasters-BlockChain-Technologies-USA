@@ -7,7 +7,7 @@
 | Title | Blockchain for Real Estate Agents & Brokers \| Clickmasters | 58 chars, 526px (limit 60 chars / 561px, `scripts/check-titles.cjs` glyph table). Replaces the 2026 override "Blockchain for Real Estate Agents \| Clickmasters" (433px) to add the brokerage buyer. "…Agents and Brokerages" (63 chars, 580px) and "…Agents & Brokerages" (61 chars, 560px) fail the 60-char limit |
 | Meta description | Blockchain for real estate agents and brokerages: earnest money records, signed wire instructions, agreement trails and commission splits under state law. | 154 chars (validator limit 155); in `config/description-overrides.ts` and `pages.mjs` meta. First draft (164) failed the limit |
 | H1 | Blockchain for Real Estate Agents and Brokerages: Earnest Money, Wire Safety and Deal Records | 93 chars; primary keyword first |
-| URL | /service/blockchain-development-real-estate-agents | Unchanged |
+| URL | /services/blockchain-development-real-estate-agents | Unchanged |
 | OG | og-blockchain-development-real-estate-agents.webp, 1200×630 | Replaces the site-wide fallback |
 
 ## 2. Heading tree
@@ -46,15 +46,15 @@
 |---|---|---|
 | /industries/blockchain-development-real-estate (×4, incl. `#wire-fraud-resistant-payment-instructions`) | blockchain development for real estate / wire-fraud section of our real estate page | **Hub** (upward) |
 | /industries/blockchain-development-proptech (×2) | proptech / Blockchain development for proptech | Lateral |
-| /service/real-estate-tokenization-platform (×2) | real estate tokenization platform (development) | Lateral |
-| /service/blockchain-reit-tokenization | REIT tokenization | Lateral |
-| /service/blockchain-real-estate-crowdfunding | real estate crowdfunding | Lateral |
+| /services/real-estate-tokenization-platform (×2) | real estate tokenization platform (development) | Lateral |
+| /services/blockchain-reit-tokenization | REIT tokenization | Lateral |
+| /services/blockchain-real-estate-crowdfunding | real estate crowdfunding | Lateral |
 | /howto/how-to-tokenize-real-estate | How to tokenize real estate | Depth |
 | /process/crypto-wallet-key-management | crypto wallet key management | Process |
 | /process/smart-contract-audit-process | Smart contract audit process | Process |
 | /comparison/blockchain-vs-traditional-database | blockchain vs a traditional database | Fit check |
-| /service/blockchain-consulting | Blockchain consulting services | Lateral (general) |
-| /service/blockchain-post-launch-support | blockchain maintenance and support | Process |
+| /services/blockchain-consulting | Blockchain consulting services | Lateral (general) |
+| /services/blockchain-post-launch-support | blockchain maintenance and support | Process |
 | /cost/enterprise-blockchain-cost (×2), /cost/smart-contract-development-cost | Enterprise / Smart contract development cost guide | Cost owners |
 | /partners/partners-blockchain-legal-counsel, /partners/partners-trail-of-bits, /partners/partners-certora | Cooley LLP, Trail of Bits, Certora | Trust |
 | /contact (×2) | Book a Free Strategy Call | Conversion |
@@ -71,7 +71,7 @@ Every destination exists in `data/content-pages/paths.json` or the legacy data f
 | From | Anchor | Where |
 |---|---|---|
 | /industries/blockchain-development-real-estate | blockchain for real estate agents | One sentence in the wire-fraud H3 or the "Use Cases" intro (file 05 §5.6); and a Related bullet |
-| /service/real-estate-tokenization-platform | where agents fit | Hero "who this is for" after "brokerages" (file 05 §5.4) |
+| /services/real-estate-tokenization-platform | where agents fit | Hero "who this is for" after "brokerages" (file 05 §5.4) |
 | /industries/blockchain-development-proptech | blockchain for real estate agents | Related, for sales-side questions |
 | /cost/smart-contract-development-cost | Brokerage earnest money records | Note on the "Escrow / conditional payment" row |
 

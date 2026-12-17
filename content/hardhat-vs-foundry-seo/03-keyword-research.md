@@ -26,9 +26,9 @@ Is Hardhat or Foundry better; Hardhat 3 vs Foundry difference; is Foundry faster
 
 | Keyword | Owner |
 |---|---|
-| blockchain QA / smart contract testing strategy | /service/blockchain-qa-testing-strategy |
+| blockchain QA / smart contract testing strategy | /services/blockchain-qa-testing-strategy |
 | best blockchain development tools | /listicles/best-blockchain-development-tools |
-| smart contract development (service) | /service/smart-contract-development |
+| smart contract development (service) | /services/smart-contract-development |
 | solidity vs rust / solidity vs vyper | their comparison pages |
 | smart contract development cost | /cost/smart-contract-development-cost |
 

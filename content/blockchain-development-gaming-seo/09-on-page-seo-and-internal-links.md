@@ -70,25 +70,25 @@ Generated with the diagrams; full list and markup in `10-images.md`. Each alt de
 
 | # | Destination | Anchor | Section | Rationale |
 |---|---|---|---|---|
-| 1 | /service/sustainable-play-to-earn-design | sustainable play-to-earn design | Failure mode 1 | Owner of P2E design |
-| 2 | /service/nft-development-company | NFT development | NFT assets H3 | Contract work |
-| 3 | /service/gamefi-smart-contract-suite | GameFi smart contract suite | NFT assets H3 | Contract suite |
-| 4 | /service/nft-game-asset-royalties | NFT royalties for game assets | Marketplaces H3 | Royalty implementation |
+| 1 | /services/sustainable-play-to-earn-design | sustainable play-to-earn design | Failure mode 1 | Owner of P2E design |
+| 2 | /services/nft-development-company | NFT development | NFT assets H3 | Contract work |
+| 3 | /services/gamefi-smart-contract-suite | GameFi smart contract suite | NFT assets H3 | Contract suite |
+| 4 | /services/nft-game-asset-royalties | NFT royalties for game assets | Marketplaces H3 | Royalty implementation |
 | 5 | /calculators/token-economics-simulator | token economics simulator | Rewards H3 | Tool |
 | 6 | /howto/how-to-integrate-chainlink-vrf | Chainlink VRF | Randomness H3 | How-to |
-| 7 | /service/crypto-wallet-development | crypto wallet development | Wallets H3 | Wallet build |
+| 7 | /services/crypto-wallet-development | crypto wallet development | Wallets H3 | Wallet build |
 | 8 | /comparison/custodial-vs-non-custodial-wallet | custodial vs non-custodial wallet comparison | Wallets H3 | Decision aid |
 | 9 | /comparison/ipfs-vs-arweave-vs-on-chain-nft | IPFS vs Arweave vs on-chain comparison | Metadata H3 | Storage choice |
 | 10 | /case-studies/case-study-gamefi-tokenomics-bear-market | illustrative tokenomics case study | Economy H2 | Labelled example |
-| 11 | /service/blockchain-gaming-economy-design | blockchain gaming economy design | Economy H2 | Owner of economy design |
-| 12 | /service/token-burn-mechanisms | token burn mechanisms | Economy H2 | Sinks |
+| 11 | /services/blockchain-gaming-economy-design | blockchain gaming economy design | Economy H2 | Owner of economy design |
+| 12 | /services/token-burn-mechanisms | token burn mechanisms | Economy H2 | Sinks |
 | 13 | /technologies/arbitrum-development | Arbitrum development | Chain table | Technology depth |
 | 14 | /technologies/polygon-blockchain-development | Polygon development | Chain table | Technology depth |
 | 15 | /technologies/avalanche-blockchain-development | Avalanche development | Chain H2 | L1 builds |
 | 16 | /process/smart-contract-audit-process | smart contract audit process | Method H2 | Review process |
 | 17 | /cost/gamefi-development-cost | GameFi development cost guide | Cost H2 | Owner of cost keywords |
 | 18 | /cost/nft-development-cost | NFT development cost guide | Cost H2 | Line items |
-| 19 | /service/gamefi-development-company | GameFi development | Related | Owner of GameFi service |
+| 19 | /services/gamefi-development-company | GameFi development | Related | Owner of GameFi service |
 | 20 | /comparison/gamefi-vs-traditional-gaming | GameFi vs traditional gaming | Related | Economic models |
 | 21 | /faqs/gamefi-development-faq | GameFi development FAQ | Related | Definitions |
 | 22 | /hire/hire-gamefi-developer | Hire GameFi developers | Related | Team extension |
@@ -101,8 +101,8 @@ Deliberately not linked: `/technologies/immutable-x-development` (presents the c
 
 | Source page | Anchor | Where |
 |---|---|---|
-| /service/gamefi-development-company | blockchain development for gaming | Overview or chain FAQ ("store and regulatory questions") |
-| /service/sustainable-play-to-earn-design | what happened to play-to-earn | Intro |
+| /services/gamefi-development-company | blockchain development for gaming | Overview or chain FAQ ("store and regulatory questions") |
+| /services/sustainable-play-to-earn-design | what happened to play-to-earn | Intro |
 | /cost/gamefi-development-cost | store rules and US regulation for blockchain games | App Store FAQ (#6) |
 | /faqs/gamefi-development-faq | blockchain development for gaming | Q5 (chain choice) |
 | /comparison/gamefi-vs-traditional-gaming | blockchain game development | "What determines GameFi success" |

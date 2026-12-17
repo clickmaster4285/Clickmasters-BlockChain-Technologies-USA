@@ -21,16 +21,16 @@
 
 | Keyword | Owner |
 |---|---|
-| real estate tokenization platform, property tokenization platform | `/service/real-estate-tokenization-platform` |
-| asset tokenization platform / company | `/service/asset-tokenization-platform` |
+| real estate tokenization platform, property tokenization platform | `/services/real-estate-tokenization-platform` |
+| asset tokenization platform / company | `/services/asset-tokenization-platform` |
 | blockchain for real estate, real estate tokenization (what is / is it legal) | `/industries/blockchain-development-real-estate` |
 | how to tokenize real estate | `/howto/how-to-tokenize-real-estate` |
-| multi-tranche tokenization, tranche waterfall | `/service/asset-tokenization-multi-tranche-architecture` |
+| multi-tranche tokenization, tranche waterfall | `/services/asset-tokenization-multi-tranche-architecture` |
 | asset tokenization cost, real estate tokenization cost | `/cost/asset-tokenization-cost` |
 | Reg D vs Reg A+ vs Reg CF | `/comparison/regulation-d-vs-regulation-a-plus-vs-cf` |
 | asset tokenization legal structure | `/process/asset-tokenization-legal-structure` |
-| real estate crowdfunding blockchain | `/service/blockchain-real-estate-crowdfunding` |
-| blockchain for real estate agents / brokers | `/service/blockchain-development-real-estate-agents` |
+| real estate crowdfunding blockchain | `/services/blockchain-real-estate-crowdfunding` |
+| blockchain for real estate agents / brokers | `/services/blockchain-development-real-estate-agents` |
 | proptech blockchain | `/industries/blockchain-development-proptech` |
 | hire security token developer | `/hire/hire-security-token-developer` |
 | ERC-3643 / security token standard (as a head term) | Not owned here; mentioned only |

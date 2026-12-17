@@ -29,7 +29,7 @@ Domestic law is what binds an exchange, and it differs:
 
 Two US developments matter for anyone reading older guides. On 9 November 2026, FinCEN and the Federal Reserve Board withdrew their 2020 proposal to cut the threshold to $250 for cross-border transfers and to spell out that the rules cover convertible virtual currency. The $3,000 threshold continues to apply. On 6 October 2026, FinCEN also withdrew its 2020 proposal on reporting and recordkeeping for transactions with unhosted wallets.
 
-Adoption is uneven. FATF's July 2026 update found that 91 of 109 responding jurisdictions (83%) had passed Travel Rule legislation, and that 55 of those 91 had not yet taken any supervisory or enforcement action on it. Your counterparties will include exchanges in places where the rule is not yet in force, which is often called the "sunrise" problem. Which jurisdictions you are licensed in, and so which rules bind you, is a [regulatory strategy](/service/crypto-exchange-regulatory-strategy) decision made before any of this is built.
+Adoption is uneven. FATF's July 2026 update found that 91 of 109 responding jurisdictions (83%) had passed Travel Rule legislation, and that 55 of those 91 had not yet taken any supervisory or enforcement action on it. Your counterparties will include exchanges in places where the rule is not yet in force, which is often called the "sunrise" problem. Which jurisdictions you are licensed in, and so which rules bind you, is a [regulatory strategy](/services/crypto-exchange-regulatory-strategy) decision made before any of this is built.
 
 ## How the Travel Rule Fits Into a Crypto Exchange Compliance Architecture
 
@@ -46,7 +46,7 @@ The Travel Rule sits between systems an exchange already has. It uses their outp
 | Case management | A queue for held transfers and data gaps | Investigations and reporting decisions |
 | Recordkeeping | The record of what was sent, received and decided | The wider retention program |
 
-If your onboarding data is incomplete, the Travel Rule exposes it on every outbound transfer. Our [crypto exchange KYC and onboarding pipeline](/service/crypto-exchange-kyc-aml) page covers how that customer data is collected and verified in the first place.
+If your onboarding data is incomplete, the Travel Rule exposes it on every outbound transfer. Our [crypto exchange KYC and onboarding pipeline](/services/crypto-exchange-kyc-aml) page covers how that customer data is collected and verified in the first place.
 
 ## The Travel Rule Transfer Lifecycle
 
@@ -308,7 +308,7 @@ KYC verifies who your customer is. AML monitoring looks for suspicious patterns 
 
 Travel Rule handling works when it is part of the transfer flow, not bolted on after it: the policy engine decides before anything is signed, the messaging layer is reliable and auditable, and every on-chain transaction reconciles to a compliance record. That depends on clean customer data from onboarding and on the monitoring and screening systems around it.
 
-If you are building or fixing this for an exchange, start with the [KYC and identity verification layer for crypto exchanges](/service/crypto-exchange-kyc-aml), since every outbound message depends on the customer data it produces. Our [crypto exchange AML compliance](/service/crypto-exchange-aml-compliance) work covers the transaction monitoring, screening and Travel Rule messaging systems that sit on top of it, and our [crypto exchange development](/service/crypto-exchange-development) team builds the withdrawal and custody flows they plug into. For the red flags those systems should surface, see [crypto AML red flags](/blogs/crypto-aml-red-flags).
+If you are building or fixing this for an exchange, start with the [KYC and identity verification layer for crypto exchanges](/services/crypto-exchange-kyc-aml), since every outbound message depends on the customer data it produces. Our [crypto exchange AML compliance](/services/crypto-exchange-aml-compliance) work covers the transaction monitoring, screening and Travel Rule messaging systems that sit on top of it, and our [crypto exchange development](/services/crypto-exchange-development) team builds the withdrawal and custody flows they plug into. For the red flags those systems should surface, see [crypto AML red flags](/blogs/crypto-aml-red-flags).
 
 We build the software. Your compliance officer and counsel own the policy, and no software on its own makes an exchange compliant.
 

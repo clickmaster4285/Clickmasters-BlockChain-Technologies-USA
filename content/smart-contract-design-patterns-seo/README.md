@@ -1,6 +1,6 @@
 # Smart Contract Design Patterns (service page): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/smart-contract-design-patterns (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/smart-contract-design-patterns (URL unchanged)
 **Prepared:** 9 December 2026
 **Status:** cannibalization decision (no live page owns "smart contract design patterns"; keep, no redirect), then the full package. Registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (18 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (774/0/0), `check-titles` and `tsc` pass. **Render-checked** on a temporary local dev server (port 3110, stopped afterwards). Not committed or deployed.
 
@@ -47,6 +47,6 @@ Services offered on this page (incl. takeover or rescue); no relationship with O
 
 ## Problems found elsewhere
 
-- `/service/smart-contract-upgrade-patterns` and `/calculators/smart-contract-upgrade-patterns` compete for the same head term; the calculator page also has a wrong "self-destroy the implementation to make it immutable" claim.
+- `/services/smart-contract-upgrade-patterns` and `/calculators/smart-contract-upgrade-patterns` compete for the same head term; the calculator page also has a wrong "self-destroy the implementation to make it immutable" claim.
 - `/templates/smart-contract-templates` ("Production-Tested" vs "not copy-paste ready"; OZ 4-style code), `/listicles/biggest-smart-contract-exploits` (unsourced "$8B+"), `/cost/smart-contract-development-cost` ($68,000 worked example reads as a client result).
 - `data/md-services.js` / `md/` still hold the legacy text and dead `/smart-contract-design-patterns/` links.

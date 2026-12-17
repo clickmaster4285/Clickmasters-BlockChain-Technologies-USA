@@ -2,7 +2,7 @@
   "key": "real-estate-tokenization-platform",
   "source": "real-estate-tokenization-platform-seo/11-page-content.md",
   "h1": "Real Estate Tokenization Platform Development: SPVs, Investors and Rent Payouts",
-  "path": "/service/real-estate-tokenization-platform",
+  "path": "/services/real-estate-tokenization-platform",
   "navLabel": "Real Estate Tokenization Platform",
   "kicker": "Asset Tokenization",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

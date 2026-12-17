@@ -1,6 +1,6 @@
 # 04 — Search Intent and Content Strategy
 
-**Target page:** https://clickmastersblockchaintechnologies.com/service/web3-development-company. The URL stays the same.
+**Target page:** https://clickmastersblockchaintechnologies.com/services/web3-development-company. The URL stays the same.
 
 ---
 

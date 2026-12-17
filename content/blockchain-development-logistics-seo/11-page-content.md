@@ -152,7 +152,7 @@ A freight record that a partner's system cannot read does not help anyone. We us
 |---|---|---|
 | No blockchain: a shared portal or EDI hub with signed documents | One shipper or broker working with its own carriers | Usually the cheapest and quickest. We cost it beside every ledger option |
 | Join an approved eBL platform through the DCSA standard | Ocean shippers, forwarders, carriers and banks issuing or receiving negotiable bills | Integrate rather than build; P&I approval and rulebooks decide legal effect |
-| Permissioned ledger shared by trading partners (for example Hyperledger Fabric) | A large shipper or broker network that requires its carriers to share invoices and events | Needs a governance agreement and someone to run nodes; see our [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) |
+| Permissioned ledger shared by trading partners (for example Hyperledger Fabric) | A large shipper or broker network that requires its carriers to share invoices and events | Needs a governance agreement and someone to run nodes; see our [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) |
 | Public chain anchoring or stablecoin payments | Proof that documents existed unchanged; cross-border carrier payments | Only fingerprints go public; stablecoin choice, payee onboarding and tax reporting |
 
 For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain-enterprise). The legal framework and partner participation matter more than the chain. Whatever platform you choose, plan how records move if you change it later.
@@ -245,7 +245,7 @@ Running costs are separate: hosting and monitoring, node operation, eBL platform
 
 - [Blockchain development for supply chain](/industries/blockchain-development-supply-chain) for product traceability, DSCSA, FSMA 204 and the TradeLens story.
 - [Blockchain development for fintech](/industries/blockchain-development-fintech) for payments and lending products.
-- [Smart contract development](/service/smart-contract-development) for payment release and document logic.
+- [Smart contract development](/services/smart-contract-development) for payment release and document logic.
 - [Blockchain architecture design](/process/blockchain-architecture-design) for platform and governance choices.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks across companies.
 - [Illustrative cross-border payment case study](/case-studies/case-study-cross-border-payment-blockchain): an example scenario, not a verified client result.

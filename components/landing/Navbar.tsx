@@ -17,7 +17,7 @@ import { siteConfig } from "@/config/site";
 
 /** Pages whose header CTA is reported as a consulting CTA click. */
 const CONSULTING_PAGES = new Set([
-  "/service/blockchain-consulting",
+  "/services/blockchain-consulting",
   "/faqs/blockchain-development-consulting-enterprise",
 ]);
 
@@ -46,7 +46,7 @@ function useContactHref() {
   // The consulting pages must not describe the enquiry as "free" (handoff §5).
   // Labels are the primary CTAs from the consulting handoff (section 5).
   const label =
-    pathname === "/service/blockchain-consulting"
+    pathname === "/services/blockchain-consulting"
       ? "Request a Consulting Discussion"
       : pathname === "/faqs/blockchain-development-consulting-enterprise"
         ? "Discuss Your Blockchain Use Case"

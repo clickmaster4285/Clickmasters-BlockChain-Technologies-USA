@@ -2,12 +2,12 @@
   "key": "blockchain-engineering",
   "source": "blockchain-engineering-seo/11-page-content.md",
   "h1": "Blockchain Engineering Services: From Architecture to Production",
-  "path": "/service/blockchain-engineering",
+  "path": "/services/blockchain-engineering",
   "navLabel": "Blockchain Engineering",
   "kicker": "Blockchain Engineering",
   "breadcrumb": [
     { "name": "Home", "path": "/" },
-    { "name": "Services", "path": "/service" }
+    { "name": "Services", "path": "/services" }
   ],
   "meta": {
     "title": "Blockchain Engineering Services, End to End",

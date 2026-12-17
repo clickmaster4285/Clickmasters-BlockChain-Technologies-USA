@@ -105,7 +105,7 @@ Where competitors remain stronger: ScienceSoft has a named client case (FIDÉwin
 
 ## 7. Unresolved issues
 
-- `/service/blockchain-development-supply-chain` duplicates this page and carries unsourced ROI figures (file 05).
+- `/services/blockchain-development-supply-chain` duplicates this page and carries unsourced ROI figures (file 05).
 - `/calculators/supply-chain-blockchain-roi-calculator` meta claims "12 documented supply chain deployments" (unverified).
 - Duplicate BreadcrumbList on the rendered page (route + content page).
 - Inbound links from related pages not yet added (file 09 §7).

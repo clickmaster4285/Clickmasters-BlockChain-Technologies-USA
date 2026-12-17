@@ -78,7 +78,7 @@ See `10-quality-review.md` §5–7. Top items: company claims ([CONFIRM]); Royal
 ## Recommended next steps
 
 1. Company confirms or removes the `[CONFIRM]` items (`10-quality-review.md` §5).
-2. Fix `/service/blockchain-development-media` (retitle and replace the sampling FAQ, or 301) and refocus `/comparison/blockchain-media-entertainment`.
+2. Fix `/services/blockchain-development-media` (retitle and replace the sampling FAQ, or 301) and refocus `/comparison/blockchain-media-entertainment`.
 3. Remove the duplicate route-level BreadcrumbList (template change).
 4. Add the inbound links in file 09 §6.
 5. Build and deploy through the normal process (see the build-while-serving note in project memory).

@@ -7,16 +7,16 @@
 | Page | Intent | Overlap with this page |
 |---|---|---|
 | `/industries/blockchain-development-finance` (upgraded) | Banks, asset managers, broker-dealers, tokenized funds, wholesale settlement | **Medium.** Its at-a-glance card and FAQ already send consumer wallets, neobank features and payment apps to this page |
-| `/service/crypto-payment-gateway-development` | Merchant crypto payment gateways | Medium: owns merchant acceptance build detail; linked |
-| `/service/crypto-wallet-development` | Wallet builds | Medium: owns wallet build detail; linked |
-| `/service/crypto-exchange-development` | Exchange builds | Medium: owns exchange build; this page covers adding buy/sell through licensed partners |
-| `/service/crypto-exchange-aml-compliance` | Exchange AML | Medium: compliance build detail; linked |
-| `/service/blockchain-p2p-lending-platform` | P2P lending | Low–medium: lending build; linked |
+| `/services/crypto-payment-gateway-development` | Merchant crypto payment gateways | Medium: owns merchant acceptance build detail; linked |
+| `/services/crypto-wallet-development` | Wallet builds | Medium: owns wallet build detail; linked |
+| `/services/crypto-exchange-development` | Exchange builds | Medium: owns exchange build; this page covers adding buy/sell through licensed partners |
+| `/services/crypto-exchange-aml-compliance` | Exchange AML | Medium: compliance build detail; linked |
+| `/services/blockchain-p2p-lending-platform` | P2P lending | Low–medium: lending build; linked |
 | `/industries/blockchain-development-hr` (upgraded) | Contractor payouts | Low–medium: payroll payouts stay on HR; this page covers payout infrastructure for fintech platforms |
 | `/howto/how-to-accept-crypto-payments`, `/listicles/best-crypto-payment-gateways`, `/comparison/cbdc-vs-stablecoin` | Informational | Low: supporting links |
 | `/case-studies/case-study-cross-border-payment-blockchain`, `/case-studies/case-study-defi-lending-protocol` | Case studies (check labels) | Low |
 
-There is **no** `/service/blockchain-development-fintech` page, so there is no duplicate service page.
+There is **no** `/services/blockchain-development-fintech` page, so there is no duplicate service page.
 
 ## 2. Keyword-to-page ownership
 

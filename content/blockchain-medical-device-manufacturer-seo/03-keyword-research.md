@@ -27,11 +27,11 @@ How is blockchain used by medical device manufacturers? · Does the FDA require 
 | Keyword | Owner |
 |---|---|
 | blockchain development for healthcare, healthcare blockchain, clinical trial records, consent registry | `/industries/blockchain-development-healthcare` |
-| pharmaceutical blockchain, DSCSA blockchain, EPCIS, VRS, GMP batch records | `/service/blockchain-development-pharmaceutical` |
+| pharmaceutical blockchain, DSCSA blockchain, EPCIS, VRS, GMP batch records | `/services/blockchain-development-pharmaceutical` |
 | supply chain blockchain, FSMA 204, UFLPA | `/industries/blockchain-development-supply-chain` |
-| healthcare data exchange, FHIR, TEFCA | `/service/healthcare-data-exchange-blockchain` |
+| healthcare data exchange, FHIR, TEFCA | `/services/healthcare-data-exchange-blockchain` |
 | enterprise blockchain cost | `/cost/enterprise-blockchain-cost` (starting points repeated and linked) |
-| Hyperledger Fabric network setup | `/service/hyperledger-fabric-network-setup` |
+| Hyperledger Fabric network setup | `/services/hyperledger-fabric-network-setup` |
 | enterprise blockchain solutions | `/services/enterprise-blockchain-solutions` |
 | medical device regulatory consulting, 510(k) submissions | Not offered; not targeted |
 

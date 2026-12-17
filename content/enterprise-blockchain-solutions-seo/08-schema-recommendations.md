@@ -23,7 +23,7 @@ Place it in a single `<script type="application/ld+json">` in the page `<head>` 
 
 **Before publishing:**
 - Add `"logo": "https://…/logo.png"` to Organization once the URL is confirmed.
-- Confirm that `/service` (not `/services`) is the canonical services index for the breadcrumb.
+- Confirm that `/services` (not `/services`) is the canonical services index for the breadcrumb.
 - `areaServed: "Worldwide"` assumes the company serves international clients. **CONFIRM**, or change it to `"United States"`.
 - Remove any service from `hasOfferCatalog` that the company doesn't actually offer.
 

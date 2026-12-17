@@ -11,9 +11,9 @@
 |---|---|---|
 | `/comparison/blockchain-vs-traditional-database` | Data layer: when a shared ledger beats a database, performance, decision framework | **Medium.** Same "vs traditional" framing but about storage, not the development process |
 | `/comparison/blockchain-vs-traditional-database-comprehensive` | Longer version of the same comparison | Medium (same note) |
-| `/comparison/upgradeable-vs-immutable-smart-contracts`, `/service/smart-contract-upgrade-patterns` | Upgrade patterns | Low (link targets for the immutability section) |
+| `/comparison/upgradeable-vs-immutable-smart-contracts`, `/services/smart-contract-upgrade-patterns` | Upgrade patterns | Low (link targets for the immutability section) |
 | `/comparison/solidity-vs-rust-smart-contracts` | Language choice | Low (link target for tooling) |
-| `/process`, `/process/smart-contract-audit-process`, `/service/blockchain-qa-testing-strategy`, `/process/blockchain-architecture-design`, `/process/crypto-wallet-key-management` | Lifecycle, audit, testing, architecture, keys | Low (link targets) |
+| `/process`, `/process/smart-contract-audit-process`, `/services/blockchain-qa-testing-strategy`, `/process/blockchain-architecture-design`, `/process/crypto-wallet-key-management` | Lifecycle, audit, testing, architecture, keys | Low (link targets) |
 | `/blogs/what-is-blockchain-development` | What blockchain development is, layers, process | Low–medium: explains blockchain development on its own; this post contrasts it with conventional software |
 | `/blogs/blockchain-development-cost-factors` | Cost, pricing, budgets | Low (link target for the cost row) |
 

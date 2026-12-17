@@ -16,7 +16,7 @@ All sources checked 15 December 2026. Figures in the article are either (a) sour
 | Google Play review hours to 7 days or longer | https://support.google.com/googleplay/android-developer/answer/9859654 | Verified |
 | New personal Play accounts: closed test, 12 testers, 14 days | https://support.google.com/googleplay/android-developer/answer/14151465 | Verified |
 | Scope ranges (PoC 4–10 wk, MVP 2–4 months, production with audit 4–9 months, enterprise 6–12+ months) | Site's own /process page | Consistent with site; labelled planning ranges |
-| Mobile Web3 app 10–16 weeks | Site's own /service/web3-mobile-app-development | Consistent with site |
+| Mobile Web3 app 10–16 weeks | Site's own /services/web3-mobile-app-development | Consistent with site |
 
 ## Not used / removed
 - Vendor KYC "go live in 1–7 days" (Sumsub) — vendor claim; the article describes KYC integration vs licensing qualitatively instead.

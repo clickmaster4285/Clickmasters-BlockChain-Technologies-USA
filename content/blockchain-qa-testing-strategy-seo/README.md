@@ -1,6 +1,6 @@
 # Blockchain QA and Testing Strategy: SEO Content Package
 
-**Page:** /service/blockchain-qa-testing-strategy
+**Page:** /services/blockchain-qa-testing-strategy
 **Prepared:** 4 December 2026
 **Status:** Applied to the repository. The content page is registered, title and description overrides are added, and images are generated. Not built for production, committed or deployed.
 

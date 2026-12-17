@@ -96,7 +96,7 @@ Full evidence and sources in file 06. Summary:
 
 ## 8. Cannibalization summary
 
-See file 05. Main findings: `/service/blockchain-development-supply-chain` duplicates this page's intent and repeats unverified figures; logistics, agriculture and retail industry pages overlap on traceability; `/service/blockchain-development-food-safety` and `/service/blockchain-development-pharmaceutical` are the right deeper pages for FSMA and DSCSA respectively.
+See file 05. Main findings: `/services/blockchain-development-supply-chain` duplicates this page's intent and repeats unverified figures; logistics, agriculture and retail industry pages overlap on traceability; `/services/blockchain-development-food-safety` and `/services/blockchain-development-pharmaceutical` are the right deeper pages for FSMA and DSCSA respectively.
 
 ## 9. Keep / fix / remove
 

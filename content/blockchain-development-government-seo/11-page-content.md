@@ -151,7 +151,7 @@ A record no other office can read does not help an auditor. We use the standards
 | Option | Suits | Watch for |
 |---|---|---|
 | No blockchain: an append-only audit log or signed records database | One agency that controls the system and its auditors trust the controls | Usually the cheapest and quickest. We cost it beside every ledger option |
-| Permissioned ledger run by the agency or a group of agencies (for example Hyperledger Fabric) | Records shared by several agencies, levels of government or contractors | Needs a governance agreement, an authorized hosting environment and someone to run nodes; see our [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) |
+| Permissioned ledger run by the agency or a group of agencies (for example Hyperledger Fabric) | Records shared by several agencies, levels of government or contractors | Needs a governance agreement, an authorized hosting environment and someone to run nodes; see our [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) |
 | Public chain anchoring | Independent public proof that records existed unchanged, such as published datasets or recorded documents | Only fingerprints go public; choose a network and anchoring method that will last as long as the records |
 | Verifiable credentials with trust lists | Mobile IDs, permits and licences checked by many relying parties | Wallet support, revocation and privacy; a ledger is optional |
 

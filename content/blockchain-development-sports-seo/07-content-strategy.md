@@ -10,7 +10,7 @@ A sector service page for people who would run a sports fan product. It leads wi
 |---|---|
 | This page | Sports organizations: fan tokens, tickets, collectibles, memorabilia records, under 2026 US rules |
 | `/industries/blockchain-development-media` | Music, film, TV, live events outside sports: royalties, rights, provenance |
-| `/service/nft-development-company` | Contract engineering for any NFT product |
+| `/services/nft-development-company` | Contract engineering for any NFT product |
 | `/process/nft-royalty-mechanics` | How royalties are paid or ignored |
 | `/howto/how-to-build-blockchain-loyalty-program` | Step-by-step loyalty build |
 

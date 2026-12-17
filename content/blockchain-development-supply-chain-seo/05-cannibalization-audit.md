@@ -6,19 +6,19 @@
 
 | Page | Live title / meta focus | Overlap with this page |
 |---|---|---|
-| `/service/blockchain-development-supply-chain` | "Blockchain for Supply Chain \| Clickmasters"; meta: "We build supply chain blockchain solutions: product traceability, supplier compliance, FSMA and DSCSA compliance, and cold chain monitoring." | **High — same intent.** Same topics, same two FAQs (supplier adoption) plus an ROI FAQ with unsourced figures ("audit cost reduction of 80–90%", "reconciliation FTE reduction of 75–90%", "recall scope 3 days → 45 minutes", "payback 11–14 months") and "DSCSA … (200ms query)", "onboarding 2–4 hours" |
+| `/services/blockchain-development-supply-chain` | "Blockchain for Supply Chain \| Clickmasters"; meta: "We build supply chain blockchain solutions: product traceability, supplier compliance, FSMA and DSCSA compliance, and cold chain monitoring." | **High — same intent.** Same topics, same two FAQs (supplier adoption) plus an ROI FAQ with unsourced figures ("audit cost reduction of 80–90%", "reconciliation FTE reduction of 75–90%", "recall scope 3 days → 45 minutes", "payback 11–14 months") and "DSCSA … (200ms query)", "onboarding 2–4 hours" |
 | `/industries/blockchain-development-logistics` | "Blockchain Development for Logistics"; shipment tracking, freight automation, carrier compliance | Medium: "traceability", cold chain, FSMA mentions |
 | `/industries/blockchain-development-agriculture` | Farm-to-table traceability, crop insurance, commodity trading | Medium: "traceability", FSMA mentions |
 | `/industries/blockchain-development-retail` | Product authenticity, crypto payments, NFT loyalty | Medium: anti-counterfeiting / authenticity |
-| `/service/blockchain-development-food-safety` | "Blockchain for Food and Beverage Companies"; FSMA traceability | Low-medium: deeper FSMA page (good link target) |
-| `/service/blockchain-development-pharmaceutical` | "Blockchain for Pharmaceutical Manufacturers"; GMP/CMC data integrity | Low-medium: deeper pharma page (good link target) |
+| `/services/blockchain-development-food-safety` | "Blockchain for Food and Beverage Companies"; FSMA traceability | Low-medium: deeper FSMA page (good link target) |
+| `/services/blockchain-development-pharmaceutical` | "Blockchain for Pharmaceutical Manufacturers"; GMP/CMC data integrity | Low-medium: deeper pharma page (good link target) |
 | `/listicles/best-blockchain-use-cases-supply-chain` | Use cases ranked by maturity | Low: informational list intent |
 | `/cost/enterprise-blockchain-cost` | Indicative enterprise costs incl. "Supply chain traceability" row | Low: cost intent |
 | `/calculators/supply-chain-blockchain-roi-calculator` | Meta: "Based on actual results from our 12 documented supply chain deployments." | Low intent overlap; **unverified claim in its meta** |
 | `/case-studies/case-study-supply-chain-blockchain-pharma` | Illustrative DSCSA scenario | Labelled illustrative; old industry page presented its (different) figures as results |
 | `/case-studies/case-study-supply-chain-transparency-coffee` | Illustrative coffee origin scenario | Labelled illustrative |
 | `/case-studies/case-study-manufacturing-supply-chain-blockchain` (also reached via 301 from `/faqs/…`) | "Auto Parts Supply Chain Case Study"; illustrative | Labelled illustrative |
-| `/services/enterprise-blockchain-solutions`, `/service/hyperledger-fabric-network-setup` | Enterprise/platform builds | Low: technology intent |
+| `/services/enterprise-blockchain-solutions`, `/services/hyperledger-fabric-network-setup` | Enterprise/platform builds | Low: technology intent |
 
 ## 2. Keyword-to-page ownership
 
@@ -26,8 +26,8 @@
 |---|---|---|
 | blockchain development for supply chain; supply chain blockchain development company/services | **This page** | Own |
 | blockchain supply chain traceability / provenance (multi-party, manufacturing, pharma, food, consumer goods) | **This page** | Own |
-| FSMA 204 blockchain (food-company depth) | `/service/blockchain-development-food-safety` | Summarise + link |
-| DSCSA blockchain (pharma depth) | `/service/blockchain-development-pharmaceutical` | Summarise + link |
+| FSMA 204 blockchain (food-company depth) | `/services/blockchain-development-food-safety` | Summarise + link |
+| DSCSA blockchain (pharma depth) | `/services/blockchain-development-pharmaceutical` | Summarise + link |
 | shipment tracking, bill of lading, freight, carrier compliance, cold chain in transit | `/industries/blockchain-development-logistics` | One-line route + link |
 | farm-to-table, crop, commodity | `/industries/blockchain-development-agriculture` | One-line route + link |
 | retail authenticity for consumers, loyalty, crypto payments | `/industries/blockchain-development-retail` | Route; this page keeps manufacturer-side serialization |
@@ -36,7 +36,7 @@
 
 ## 3. Per-overlap decisions
 
-1. **`/service/blockchain-development-supply-chain` (duplicate intent).**
+1. **`/services/blockchain-development-supply-chain` (duplicate intent).**
    - Owner: this industry page (deeper, sourced, and it is the slug the nav and industry index link).
    - Different intent? No. Both target "blockchain for supply chain" commercial searches with the same scope.
    - Recommendation: **301 the service URL to this page**, or reposition it to a narrow service (e.g. "supply chain traceability pilot / EPCIS integration service") with a distinct title. In either case **remove its unsourced ROI FAQ figures and the "200ms" / "2–4 hours" claims**, which are not supported by any verified client result. The new industry page does not link to it.
@@ -51,7 +51,7 @@
 
 | # | Action | Priority |
 |---|---|---|
-| 1 | Decide 301 vs reposition for `/service/blockchain-development-supply-chain`; remove its unsourced ROI figures | High |
+| 1 | Decide 301 vs reposition for `/services/blockchain-development-supply-chain`; remove its unsourced ROI figures | High |
 | 2 | Rewrite or confirm the ROI calculator meta ("12 documented supply chain deployments") | High |
 | 3 | Add inbound links from logistics, agriculture, retail, food-safety and pharmaceutical pages (file 09 §6) | Medium |
 | 4 | Remove "since 2022" supply-chain-specific claims and unsourced statistics on logistics/agriculture/retail excerpts when those slugs are upgraded | Medium (handled per slug by other tasks) |

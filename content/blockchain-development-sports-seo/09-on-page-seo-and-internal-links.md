@@ -7,7 +7,7 @@
 | Title | Blockchain for Sports: Fan Tokens, Ticketing \| Clickmasters | `config/title-overrides-2026.ts`, `pages.mjs` meta.title |
 | Description | Blockchain for sports teams and leagues: fan tokens, digital tickets, collectibles and memorabilia records, built around 2026 SEC, FTC and ticketing rules. | `config/description-overrides.ts`, `pages.mjs` |
 | H1 | Blockchain for Sports Teams and Leagues: Fan Tokens, Ticketing and Collectibles | `pages.mjs` h1 and file 11 |
-| Canonical | /service/blockchain-development-sports | Route default |
+| Canonical | /services/blockchain-development-sports | Route default |
 | OG image | og-blockchain-development-sports.webp (1200×630) | `pages.mjs` og |
 
 ## Heading tree (rendered, checked on a local dev server, 9 Dec 2026)
@@ -33,18 +33,18 @@
 
 | Anchor | Destination | Section |
 |---|---|---|
-| NFT development company | /service/nft-development-company | Key points, Related |
+| NFT development company | /services/nft-development-company | Key points, Related |
 | blockchain loyalty program guide | /howto/how-to-build-blockchain-loyalty-program | Product table |
-| asset tokenization platform | /service/asset-tokenization-platform | Fan token section, Related |
-| biometric wallet authentication | /service/biometric-wallet-authentication | Ticketing step 1 |
+| asset tokenization platform | /services/asset-tokenization-platform | Fan token section, Related |
+| biometric wallet authentication | /services/biometric-wallet-authentication | Ticketing step 1 |
 | NFT royalty mechanics | /process/nft-royalty-mechanics | Ticketing step 3, Related |
 | blockchain technical due diligence | /tools/blockchain-technical-due-diligence | How We Build It |
 | smart contract audit process | /process/smart-contract-audit-process | How We Build It |
-| blockchain maintenance and support | /service/blockchain-post-launch-support | How We Build It |
+| blockchain maintenance and support | /services/blockchain-post-launch-support | How We Build It |
 | NFT development cost guide | /cost/nft-development-cost | Cost |
 | Blockchain for media and entertainment | /industries/blockchain-development-media | Related |
 | Blockchain for gaming | /industries/blockchain-development-gaming | Related |
-| GameFi development company | /service/gamefi-development-company | Related |
+| GameFi development company | /services/gamefi-development-company | Related |
 | Book a Free Strategy Call | /contact | Hero, closing |
 
 All destinations exist (seo-validate static link check: 765 passed, 0 failed).
@@ -54,7 +54,7 @@ All destinations exist (seo-validate static link check: 765 passed, 0 failed).
 | From | Anchor | Note |
 |---|---|---|
 | `/industries/blockchain-development-media` ("Artists, studios and sports and media brands issue passes…") | blockchain for sports | Owner approval; edits another package |
-| `/service/nft-development-company` (use cases list, if it mentions tickets or fan passes) | sports fan tokens and ticketing | Check wording first |
+| `/services/nft-development-company` (use cases list, if it mentions tickets or fan passes) | sports fan tokens and ticketing | Check wording first |
 | `/howto/how-to-build-blockchain-loyalty-program` | blockchain for sports | Optional |
 
 ## Schema

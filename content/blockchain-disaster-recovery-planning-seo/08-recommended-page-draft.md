@@ -9,7 +9,7 @@
 | SEO title | Blockchain Disaster Recovery Planning \| Clickmasters (52 chars, passes the 561px check) |
 | Meta description | Blockchain disaster recovery planning: recovery targets for nodes and data, signer and key recovery, pause runbooks, RPC failover and tested drills. (148 chars) |
 | H1 | Blockchain Disaster Recovery Planning: Keys, Nodes, Contracts and Drills (72 chars) |
-| URL | /service/blockchain-disaster-recovery-planning (unchanged) |
+| URL | /services/blockchain-disaster-recovery-planning (unchanged) |
 | Breadcrumb | Home › Services › Blockchain Disaster Recovery Planning |
 | Kicker | Advisory & Security |
 | OG image | /images/blockchain-disaster-recovery-planning/og-blockchain-disaster-recovery-planning.webp |
@@ -37,7 +37,7 @@
 
 > - **Who this is for:** CTOs, heads of infrastructure and security, operations leads and multisig signers at teams whose product would stop, or lose funds, if a key, a node provider, a contract or a chain failed.
 > - **The short version:** set a recovery time and a recovery point for each component, not one number for "the blockchain". Make sure no single person, laptop, cloud account or provider can stop recovery. Decide in advance who can pause, who can unpause and who can move funds. Then rehearse it, because the first test should not be the real event.
-> - **What this page is not:** live incident handling, monitoring or day-to-day support. Those are on our [blockchain maintenance and support](/service/blockchain-post-launch-support) page. If an attack is happening now, stop reading and follow your incident runbook.
+> - **What this page is not:** live incident handling, monitoring or day-to-day support. Those are on our [blockchain maintenance and support](/services/blockchain-post-launch-support) page. If an attack is happening now, stop reading and follow your incident runbook.
 
 ---
 
@@ -300,7 +300,7 @@ How an engagement runs:
 3. **Plan and runbooks:** per component and scenario, with named roles, prepared transactions and contact lists.
 4. **Controls:** pause and role changes in contracts, signer and key backups, failover, backups for off-chain data. Contract code changes are independently audited on a frozen commit before they go live.
 5. **Drills:** tabletop and functional exercises, written up with owners and dates for every fix.
-6. **Maintenance:** the plan is reviewed after every incident, signer change, network upgrade and vendor change, and at least once a year. Ongoing operations are covered by our [blockchain maintenance and support](/service/blockchain-post-launch-support) service.
+6. **Maintenance:** the plan is reviewed after every incident, signer change, network upgrade and vendor change, and at least once a year. Ongoing operations are covered by our [blockchain maintenance and support](/services/blockchain-post-launch-support) service.
 
 You own the plan, the runbooks, the keys, the backups and every account throughout.
 
@@ -310,8 +310,8 @@ None of our cost guides publishes a figure for disaster recovery planning on its
 
 ## Related
 
-- [Blockchain advisory and security](/service/blockchain-advisory-security) for the full security service group.
-- [Blockchain maintenance and support](/service/blockchain-post-launch-support) for monitoring, incident response and upgrades.
+- [Blockchain advisory and security](/services/blockchain-advisory-security) for the full security service group.
+- [Blockchain maintenance and support](/services/blockchain-post-launch-support) for monitoring, incident response and upgrades.
 - [Crypto wallet key management](/process/crypto-wallet-key-management) for designing custody and signing.
 - [Multisig vs hardware vs MPC wallets](/comparison/multisig-vs-hardware-vs-mpc-wallet) for choosing a signing setup.
 - [Smart contract audit process](/process/smart-contract-audit-process) for how changed contract code is reviewed.

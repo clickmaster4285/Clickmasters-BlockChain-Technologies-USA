@@ -97,7 +97,7 @@ const TYPE_LABELS: Record<ContentType, string> = {
 };
 
 export const ROUTE_PREFIX: Record<ContentType, string> = {
-  service: "/service",
+  service: "/services",
   hire: "/hire",
   industries: "/industries",
   locations: "/locations",
@@ -698,7 +698,7 @@ export function getSectionLinks(type: ContentType): LinkEntry[] {
     .sort((a, b) => a.title.localeCompare(b.title));
 }
 
-/** Services grouped under their core service — used for the /service category hub. */
+/** Services grouped under their core service — used for the /services category hub. */
 export function getServiceHubGroups() {
   const index = getIndex();
   return CORE_SERVICES.map((core) => {

@@ -32,7 +32,7 @@ This page is for teams that build or buy technology for legal work: law firms an
 
 This page covers three uses: smart contract escrow, digital signatures with on-chain attestation and DAO legal structures. Smart contract escrow is often described as "proven, in production" for M&A and litigation settlements, but we found no public example, and in practice a licensed escrow holder or a lawyer's trust account still holds the money. For Wyoming DAO LLCs, the articles and smart contracts govern the DAO, and membership can be defined by tokens but does not have to be.
 
-Courts, clerks and public records are covered on our page on [blockchain development for government](/industries/blockchain-development-government), and deed recording and real estate closings on our page on [blockchain development for real estate](/industries/blockchain-development-real-estate). Contract engineering is covered on our [smart contract development](/service/smart-contract-development) page page. This page covers the legal use: what to build, for whom, under which rules.
+Courts, clerks and public records are covered on our page on [blockchain development for government](/industries/blockchain-development-government), and deed recording and real estate closings on our page on [blockchain development for real estate](/industries/blockchain-development-real-estate). Contract engineering is covered on our [smart contract development](/services/smart-contract-development) page page. This page covers the legal use: what to build, for whom, under which rules.
 
 Clickmasters, founded in 2022, has delivered 1,000+ projects. On a legal project the first deliverable is not a smart contract. It is a matter and rules map: which documents, parties and funds are involved, who holds keys and money, what must stay confidential, which evidence and ethics rules apply, and which outside counsel signs off. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named legal client appears on the site]
 
@@ -245,7 +245,7 @@ Running costs are separate: ledger fees, node hosting, key management, security 
 
 ## Related Services for Legal Teams
 
-- [Smart contract development](/service/smart-contract-development) for escrow, attestation and governance contracts.
+- [Smart contract development](/services/smart-contract-development) for escrow, attestation and governance contracts.
 - [Smart contract audit process](/process/smart-contract-audit-process) for independent review before launch.
 - [DAO governance design](/process/dao-governance-design) for governance models.
 - [Asset tokenization legal structure](/process/asset-tokenization-legal-structure) for tokenized securities.

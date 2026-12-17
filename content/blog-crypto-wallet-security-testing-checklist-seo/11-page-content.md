@@ -6,7 +6,7 @@ Meta description: A crypto wallet security testing checklist: key generation, de
 URL: /blogs/crypto-wallet-security-testing-checklist
 Breadcrumb: Home › Blog › Crypto Wallet Security Testing Checklist
 Primary keyword: crypto wallet security testing; secondary: crypto wallet security checklist, wallet security testing, test wallet recovery, wallet key generation testing, wallet signing tests
-Supports: /service/crypto-wallet-development. Not targeted: how to build a wallet (/howto/how-to-build-crypto-wallet), custodial key management (/process/crypto-wallet-key-management), smart contract security checklist (/tools/smart-contract-security-checklist).
+Supports: /services/crypto-wallet-development. Not targeted: how to build a wallet (/howto/how-to-build-crypto-wallet), custodial key management (/process/crypto-wallet-key-management), smart contract security checklist (/tools/smart-contract-security-checklist).
 Author: Clickmasters Blockchain Team · Published 12 December 2026
 Company claims: none. No test results, benchmarks or client outcomes.
 -->
@@ -69,7 +69,7 @@ Each threat should map to at least one control, and each control to at least one
 | Smart account (EVM) | Validation logic, modules, recovery, paymaster rules, EntryPoint version compatibility |
 | Embedded (provider) | Provider integration, session handling, export to self-custody, provider outage behaviour |
 
-For how the custody models compare, see our [crypto wallet development](/service/crypto-wallet-development) page.
+For how the custody models compare, see our [crypto wallet development](/services/crypto-wallet-development) page.
 
 ---
 
@@ -210,7 +210,7 @@ Recovery is where account takeovers happen and where users lose funds for good. 
 - Create a test wallet, back it up, wipe the device, restore, and confirm every address and balance on every chain.
 - Start a guardian or support recovery and confirm the owner is alerted and can cancel.
 
-For recovery designs that avoid a single phrase, see our [social recovery wallet](/service/social-recovery-wallet) architecture.
+For recovery designs that avoid a single phrase, see our [social recovery wallet](/services/social-recovery-wallet) architecture.
 
 ---
 
@@ -374,17 +374,17 @@ Unit, derivation and signing tests on every change. Recovery and failure drills 
 
 ## Related Guides and Services
 
-- [Crypto wallet development](/service/crypto-wallet-development): custody models, key management and multi-chain wallets
+- [Crypto wallet development](/services/crypto-wallet-development): custody models, key management and multi-chain wallets
 - [Crypto wallet key management](/process/crypto-wallet-key-management): HSM, MPC and multisig for custodial systems
-- [Hardware wallet integration](/service/hardware-wallet-integration): Ledger and Trezor support with on-device verification
-- [Social recovery wallet](/service/social-recovery-wallet): guardian-based recovery without a seed phrase
-- [Biometric wallet authentication](/service/biometric-wallet-authentication): passkeys and hardware-backed unlock
+- [Hardware wallet integration](/services/hardware-wallet-integration): Ledger and Trezor support with on-device verification
+- [Social recovery wallet](/services/social-recovery-wallet): guardian-based recovery without a seed phrase
+- [Biometric wallet authentication](/services/biometric-wallet-authentication): passkeys and hardware-backed unlock
 - [How to build a crypto wallet](/howto/how-to-build-crypto-wallet): the architecture decisions, step by step
 
 ## Plan Your Wallet Security With Us
 
 Tell us your custody model, the networks you support and where you are in the build. We'll review your architecture and threat model, map the tests your wallet needs before launch, and show where independent audits and penetration tests fit.
 
-**[Discuss Your Wallet Security](/contact)** · [See our crypto wallet development services](/service/crypto-wallet-development)
+**[Discuss Your Wallet Security](/contact)** · [See our crypto wallet development services](/services/crypto-wallet-development)
 
 *This guide is general information, current to 12 December 2026. It is not a substitute for an independent security assessment.*
