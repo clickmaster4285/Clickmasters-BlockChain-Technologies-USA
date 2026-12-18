@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "blockchain maintenance and support", "smart con
 Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code only), four ways to work, written scope and estimate after a first call. No clients or past incidents claimed; named products (Safe, OpenZeppelin, Infura, AWS) are examples or incident subjects only, with no relationship. No uptime, recovery-time or SLA figures. Prices only as labelled starting points copied from /cost pages. Not legal advice. External facts are dated and sourced (file 06).
 -->
 
-# Blockchain Disaster Recovery Planning: Keys, Nodes, Contracts and Drills
+# Blockchain Disaster Recovery Planning: Keys, Nodes and Contracts
 
 **Blockchain disaster recovery planning is the written, tested plan for getting a blockchain product working again after a major failure: lost or compromised signing keys, a contract that has to be paused or replaced, nodes and RPC providers that go down, a chain that halts or reorganizes, and off-chain data that has to be restored. The chain keeps its own history, but almost everything around it does not. We build the plan, the controls it depends on and the drills that prove it works, for teams running DeFi protocols, exchanges, wallets, token programs, appchains and enterprise networks.**
 

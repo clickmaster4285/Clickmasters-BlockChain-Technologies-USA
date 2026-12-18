@@ -1,4 +1,4 @@
-# Offline Blockchain Sports Ticketing: How to Prevent Duplicate Entry and Synchronize Stadium Scanners
+# Offline Blockchain Sports Ticketing: Preventing Duplicate Entry
 
 At kick-off minus thirty, tens of thousands of fans are arriving at once, every phone in the stadium is competing for the same mobile network, and the scanners at forty gates need to decide in under a second whether each ticket gets in. A ticketing system that only works when the network does will fail at exactly that moment.
 

@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "asset tokenization platform" / "tokenized fund 
 Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No fund, GP, administrator or platform clients claimed; Hamilton Lane and Securitize are a dated public example with no relationship. Price: labelled starting points copied from /cost/asset-tokenization-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, partnerships, "compliant". Not legal, tax or investment advice; we are not an investment adviser, broker-dealer, transfer agent, fund administrator, custodian or law firm. External facts are dated and sourced (file 06).
 -->
 
-# Private Equity and Venture Capital Fund Tokenization: LP Interests, Feeder Vehicles and Transfer Rules
+# Private Equity and Venture Capital Fund Tokenization: LP Interests
 
 **Private equity fund tokenization means recording the limited partner interests in a fund, or in a feeder vehicle that invests in it, as tokens on a ledger, so that who holds what, who may buy and every transfer are checked by software that the fund administrator keeps in step with the official register. We build that software for US private equity and venture capital managers: the fund interest token, the transfer rules your counsel writes, LP onboarding and the register tools. The token changes how interests are recorded, not what they are; nothing on this page is legal, tax or investment advice.**
 

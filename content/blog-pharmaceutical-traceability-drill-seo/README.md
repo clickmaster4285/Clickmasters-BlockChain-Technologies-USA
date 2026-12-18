@@ -20,6 +20,6 @@
 | 11-page-content.md | Live source of the page |
 | registration.json | Where the page is registered |
 
-**Implementation:** `scripts/content-pages/pages.mjs` (entry `blog-pharmaceutical-traceability-drill`) → `data/content-pages/blog-pharmaceutical-traceability-drill.json`, `paths.json`, `data/content-pages/index.ts`; listing entry in `data/blogs.ts`; URL in `BlogUrls.md`. Images: `scripts/content-images/pages/blog-pharmaceutical-traceability-drill.mjs` → `public/images/blogs/pharmaceutical-traceability-drill/`.
+**Implementation:** `scripts/content-pages/pages.mjs` (entry `blog-pharmaceutical-traceability-drill`) → `data/content-pages/blog-pharmaceutical-traceability-drill.json`, `paths.json`, `data/content-pages/index.ts`; listing entry in `data/blogs.ts`; URL in `md/BlogUrls.md`. Images: `scripts/content-images/pages/blog-pharmaceutical-traceability-drill.mjs` → `public/images/blogs/pharmaceutical-traceability-drill/`.
 
 Operational and technical guidance, not legal or regulatory advice. No change to the service page (per brief).

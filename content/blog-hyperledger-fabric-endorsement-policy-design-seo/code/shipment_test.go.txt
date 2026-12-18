@@ -1,0 +1,34 @@
+package main
+
+import (
+	"sort"
+	"testing"
+
+	"github.com/hyperledger/fabric-chaincode-go/v2/pkg/statebased"
+	"github.com/hyperledger/fabric-protos-go-apiv2/common"
+	"google.golang.org/protobuf/proto"
+)
+
+func TestHandoverPolicyIsAllOf(t *testing.T) {
+	b, err := handoverPolicy("CarrierMSP", "BuyerMSP")
+	if err != nil {
+		t.Fatal(err)
+	}
+	ep, err := statebased.NewStateEP(b)
+	if err != nil {
+		t.Fatal(err)
+	}
+	orgs := ep.ListOrgs()
+	sort.Strings(orgs)
+	if len(orgs) != 2 || orgs[0] != "BuyerMSP" || orgs[1] != "CarrierMSP" {
+		t.Fatalf("orgs = %v", orgs)
+	}
+	var env common.SignaturePolicyEnvelope
+	if err := proto.Unmarshal(b, &env); err != nil {
+		t.Fatal(err)
+	}
+	if n := env.GetRule().GetNOutOf().GetN(); n != 2 {
+		t.Fatalf("want 2-of-2, got N=%d", n)
+	}
+	t.Logf("rule: %d-of-%d", env.GetRule().GetNOutOf().GetN(), len(env.GetRule().GetNOutOf().GetRules()))
+}

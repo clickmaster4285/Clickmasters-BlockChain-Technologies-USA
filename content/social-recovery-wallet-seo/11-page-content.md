@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "crypto wallet development" / "smart account wal
 Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No wallet clients or past projects claimed; every named wallet, module and vendor is a public example with no relationship. Price: labelled starting points copied from /cost/crypto-wallet-development-cost and /cost/web3-development-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, "compliant". Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
-# Social Recovery Wallet Development: Guardians, Recovery Delays and Smart Accounts
+# Social Recovery Wallet Development: Guardians and Recovery Delays
 
 **A social recovery wallet is a smart contract wallet with one signing key for everyday use and a set of guardians (the owner's other devices, trusted people or a recovery service) who can together replace that key if it is lost. Guardians cannot spend the funds, and a recovery waits out a delay during which the owner can cancel it. We design and build social recovery for US wallet teams, fintech and consumer apps: the account contracts, the guardian and recovery flows, and the alerts that make the delay work.**
 

@@ -20,4 +20,4 @@
 | 11-page-content.md | Live source of the page |
 | registration.json | Where the page is registered |
 
-**Implementation:** `scripts/content-pages/pages.mjs` (entry `blog-gamefi-security`) → `data/content-pages/blog-gamefi-security.json`, `paths.json`, `data/content-pages/index.ts`; listing entry in `data/blogs.ts`; URL in `BlogUrls.md`. Images: `scripts/content-images/pages/blog-gamefi-security.mjs` → `public/images/blogs/gamefi-security/`.
+**Implementation:** `scripts/content-pages/pages.mjs` (entry `blog-gamefi-security`) → `data/content-pages/blog-gamefi-security.json`, `paths.json`, `data/content-pages/index.ts`; listing entry in `data/blogs.ts`; URL in `md/BlogUrls.md`. Images: `scripts/content-images/pages/blog-gamefi-security.mjs` → `public/images/blogs/gamefi-security/`.

@@ -61,6 +61,8 @@ export function organizationSchema(): JsonLdObject {
     "@type": "Organization",
     "@id": ORGANIZATION_ID,
     name: siteConfig.name,
+    // The site's own name (domain and copy); not a legal-name claim.
+    alternateName: "Clickmasters Blockchain Technologies",
     url: `${siteConfig.url}/`,
     logo: organizationLogo,
     image: absoluteUrl(siteConfig.shareImage.path),

@@ -7,5 +7,5 @@
 Files 01–11 as in the other packages; `registration.json` holds the metadata used to register the page.
 
 - **Title:** Procurement Blockchain: 78% Fewer Bid Complaints | Clickmasters
-- **H1:** Government Procurement on Blockchain: 78% Fewer Bid Manipulation Complaints, Audit Prep in 4 Hours
+- **H1:** Government Procurement on Blockchain: Tamper-Evident Bid Records
 - **SEO score:** 35 → 86 (best competitor 56)

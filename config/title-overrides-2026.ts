@@ -10,8 +10,7 @@
 export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/technologies/immutable-x-development":
     "Immutable X Migration & Immutable zkEVM | Clickmasters",
-  "/about":
-    "About Us: Blockchain Engineers Since 2022 | Clickmasters",
+  "/about": "About Us: Blockchain Engineers Since 2022 | Clickmasters",
   "/partners/blockchain-partner-alchemy":
     "Alchemy Partnership: RPC Infrastructure | Clickmasters",
   "/partners/blockchain-partner-chainlink":
@@ -63,7 +62,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Alchemy vs Infura vs QuickNode RPC Guide | Clickmasters",
   "/comparison/hyperledger-fabric-vs-ethereum":
     "Hyperledger Fabric vs Ethereum Architecture | Clickmasters",
-  "/comparison": "Blockchain Comparisons: Platforms and Tools | Clickmasters",
+  "/comparison": "Blockchain Comparison Guides | Clickmasters",
   "/comparison/custodial-vs-non-custodial-wallet":
     "Custodial vs Non-Custodial Wallet Guide | Clickmasters",
   "/case-studies/case-study-token-launch-dao-governance":
@@ -115,6 +114,15 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "NFT Ticketing: Illustrative Case Study | Clickmasters",
   "/case-studies/case-study-tokenized-real-estate-fund":
     "Tokenized Real Estate Fund: Illustrative Case | Clickmasters",
+  // New comparison guides, 18 Dec 2026.
+  "/comparison/erc-3643-vs-erc-1400":
+    "ERC-3643 vs ERC-1400: Security Tokens | Clickmasters",
+  "/comparison/arbitrum-vs-base-vs-optimism-payments":
+    "Arbitrum vs Base vs Optimism Payments | Clickmasters",
+  "/comparison/ccip-vs-layerzero-vs-wormhole":
+    "CCIP vs LayerZero vs Wormhole | Clickmasters",
+  "/comparison/erc-4337-vs-eip-7702":
+    "ERC-4337 vs EIP-7702 Compared | Clickmasters",
   "/comparison/arbitrum-vs-optimism-vs-base":
     "Arbitrum vs Optimism vs Base Compared | Clickmasters",
   "/comparison/blockchain-government-solutions":
@@ -497,11 +505,11 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/services/blockchain-development-company-brownsville":
     "Brownsville Blockchain Development Company | Clickmasters",
   "/services/blockchain-development-company-chattanooga":
-    "Chattanooga Blockchain Development Company | Clickmasters",
+    "Blockchain Development in Chattanooga | Clickmasters",
   "/services/blockchain-development-company-columbia-sc":
-    "Columbia, SC Blockchain Development Company | Clickmasters",
+    "Blockchain Development in Columbia, SC | Clickmasters",
   "/services/blockchain-development-company-corpus-christi":
-    "Corpus Christi Blockchain Development Company | Clickmasters",
+    "Blockchain Development in Corpus Christi | Clickmasters",
   "/services/blockchain-development-company-fort-collins":
     "Fort Collins Blockchain Development Company | Clickmasters",
   "/services/blockchain-development-company-fort-lauderdale":
@@ -527,9 +535,9 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/services/blockchain-development-company-tallahassee":
     "Tallahassee Blockchain Development Company | Clickmasters",
   "/services/blockchain-development-company-west-palm-beach":
-    "Blockchain Development in West Palm Beach, FL | Clickmasters",
+    "Blockchain Development in West Palm Beach | Clickmasters",
   "/services/blockchain-development-company-winston-salem":
-    "Winston-Salem Blockchain Development Company | Clickmasters",
+    "Blockchain Development in Winston-Salem | Clickmasters",
   "/services/blockchain-development-publishing-ebooks":
     "Blockchain Book Publishing: eBooks, Royalties | Clickmasters",
   "/services/blockchain-development-pharmaceutical":

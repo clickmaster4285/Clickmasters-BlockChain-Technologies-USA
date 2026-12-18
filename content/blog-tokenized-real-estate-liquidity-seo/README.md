@@ -2,7 +2,7 @@
 
 **Page:** https://clickmastersblockchaintechnologies.com/blogs/tokenized-real-estate-liquidity (supports /services/real-estate-tokenization-platform)
 **Prepared:** 11 December 2026
-**Status:** written, 5 images generated, registered (`pages.mjs`, `data/content-pages/index.ts`, `data/blogs.ts`, title override, `BlogUrls.md`), built and checked locally on :3110. Not committed or deployed.
+**Status:** written, 5 images generated, registered (`pages.mjs`, `data/content-pages/index.ts`, `data/blogs.ts`, title override, `md/BlogUrls.md`), built and checked locally on :3110. Not committed or deployed.
 
 Full research (service audit, GSC limits, keywords, SERP and competitors, cannibalization, 10 topics): `docs/real-estate-tokenization-blog-keyword-research-2026-12-11.md`.
 
@@ -24,4 +24,4 @@ Full research (service audit, GSC limits, keywords, SERP and competitors, cannib
 
 - **SEO title (54):** Tokenized Real Estate Liquidity & Exits | Clickmasters
 - **Meta description (153):** Tokenized real estate liquidity, with evidence: why property tokens rarely trade, US resale rules, buybacks, ATS venues and how to design investor exits.
-- **H1:** Tokenized Real Estate Liquidity: Why Property Tokens Rarely Trade, and How to Design the Exits
+- **H1:** Tokenized Real Estate Liquidity: Why Property Tokens Rarely Trade

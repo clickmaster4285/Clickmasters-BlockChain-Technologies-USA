@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "crypto exchange KYC" / "KYC/AML integration" / 
 No [CONFIRM] items are in this file. Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work. Responsibility split matches /services/crypto-exchange-development. Not used: provider partnerships, client names, prices, SLAs, 24/7, uptime. ClickMasters is an engineering firm, not a law firm or compliance provider; stated in the answer, the "Who Does What" section and an FAQ. External facts are dated and sourced (file 06).
 -->
 
-# Crypto Exchange AML Compliance Systems: Monitoring, Screening and Travel Rule
+# Crypto Exchange AML Compliance: Monitoring, Screening, Travel Rule
 
 **Crypto exchange AML compliance is the set of controls a US exchange uses to meet its Bank Secrecy Act duties: screening deposits and withdrawals against sanctions lists, monitoring transactions for suspicious activity, exchanging Travel Rule data with other providers, and giving your compliance team the case records it needs to file suspicious activity reports on time. We engineer those systems. Your compliance officer and counsel own the program, the rules and every filing decision; we are an engineering firm, not a law firm or a compliance provider, and nothing on this page is legal advice.**
 

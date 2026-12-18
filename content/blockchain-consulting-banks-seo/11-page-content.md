@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "blockchain development for financial services" 
 Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; partners Trail of Bits, Certora, OpenZeppelin, Chainlink, Magic & Privy, Fireblocks, Alchemy, AWS, Cooley LLP (real, /partners). Owner to confirm: partner disclosure wording in vendor evaluations, core-banking integration experience by vendor name (not named on the page), credit union engagements (file 10 §5). Not used: client names, prices beyond the published cost guide, team size, NDA or fixed-price promises. We are engineers and advisers, not a law firm, a custodian, a bank or a regulator. Not legal advice. External facts are dated and sourced (file 06).
 -->
 
-# Blockchain Consulting for Banks: Digital Asset Strategy, Permissions and Vendor Choice
+# Blockchain Consulting for Banks: Digital Asset Strategy and Vendors
 
 **Blockchain consulting for banks is advice that helps a bank or credit union decide which digital asset activities to take on, under which permissions, with which vendors and controls, before money is spent on a build. We work with US banks and credit unions on custody, tokenized deposits, stablecoin plans under the GENIUS Act, network choice and vendor due diligence, and we write down the evidence your board, auditors and examiners will ask for.**
 

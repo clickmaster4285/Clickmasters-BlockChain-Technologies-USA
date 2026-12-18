@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "blockchain for media and entertainment" / music
 Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No publishers, authors, stores, libraries or DRM vendors claimed; Book.io, Ingram, Internet Archive, EDRLab and Readium are public examples with no relationship stated or implied. Price: labelled starting points copied from /cost/nft-development-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, "compliant". Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
-# Blockchain Development for Book Publishing: eBook Licences, Author Royalties and Rights Records
+# Blockchain Development for Book Publishing: Licences and Royalties
 
 **Blockchain book publishing uses a shared ledger to record who holds a licence to an ebook, which rights a publisher holds in each title and territory, and how each sale is split between publisher, author, agent and other contributors. We build those systems for US publishers, authors, self-publishing platforms, ebook stores and library services, starting from what the law allows: a token does not transfer copyright, and an ebook cannot be resold or lent the way a printed book can unless the rights holder licenses it. Nothing on this page is legal advice.**
 

@@ -19,7 +19,7 @@ Run on 16 December 2026 against a local production build (`next build`, then `ne
 | ESLint | New image script clean after Prettier; pages.mjs at 233 errors, the HEAD baseline |
 | Mobile (390×844 CDP emulation) | scrollWidth 390 = clientWidth 390. The validation comparison table and the test matrix scroll inside their own containers |
 | Desktop (1440×900) | Duplicate-entry diagram and table of contents render correctly |
-| Line endings | md, blogs.ts, index.ts and BlogUrls.md CRLF; pages.mjs LF |
+| Line endings | md, blogs.ts, index.ts and md/BlogUrls.md CRLF; pages.mjs LF |
 
 ## Editorial review
 

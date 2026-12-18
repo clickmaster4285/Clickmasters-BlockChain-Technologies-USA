@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "real estate tokenization platform" / "property 
 Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No sponsor, portal, broker-dealer or transfer agent clients claimed; no platform is named. Price: labelled starting points copied from /cost/asset-tokenization-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, partnerships, "compliant". Not legal, tax or investment advice; we are not a funding portal, broker-dealer, transfer agent, investment adviser, custodian or law firm. External facts are dated and sourced (file 06).
 -->
 
-# Blockchain Real Estate Crowdfunding: Reg CF and Reg A+ Platforms With On-Chain Investor Records
+# Blockchain Real Estate Crowdfunding: Reg CF and Reg A+ Platforms
 
 **Blockchain real estate crowdfunding means raising money for a property from the public, under Regulation Crowdfunding or Regulation A+, and recording the investors' interests as tokens on a ledger that the issuer or its transfer agent keeps in step with the official register. We build that software for US real estate sponsors, funding portals and broker-dealers: the offering and commitment flow, investment limit checks, a token that enforces the one-year resale restriction, and the investor records an issuer needs for years after the raise. We are an engineering firm, not a funding portal, broker-dealer or transfer agent, and nothing on this page is legal or investment advice.**
 

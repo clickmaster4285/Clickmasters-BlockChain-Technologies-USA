@@ -7,6 +7,6 @@
 Files 01–11 as in the other packages; `registration.json` holds the metadata used to register the page.
 
 - **Title:** DeFi Vault Launch on Arbitrum: $15M TVL in 90 Days | Clickmasters
-- **H1:** DeFi Protocol Launch on Arbitrum: Yield Vault at $15.2M TVL in 90 Days
+- **H1:** DeFi Protocol Launch on Arbitrum: An Illustrative Yield Vault Build
 - **SEO score:** 36 → 86 (best competitor 59)
 - **Flags:** audit firm must not be named; revenue/fee structure to confirm (06)

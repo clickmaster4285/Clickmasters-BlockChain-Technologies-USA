@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/defi-stablecoin-mechanisms.mjs` → `publi
 
 - **SEO title (58):** Stablecoin Mechanisms: Peg Design and Risks | Clickmasters (was "DeFi Stablecoin Mechanisms — Algorithmic, Overcollateralized, and RWA-Backed", 76 chars)
 - **Meta description (154):** Stablecoin mechanisms for builders: reserve-backed, CDP, delta-neutral and algorithmic designs, how each holds its peg, how each has failed, and US rules.
-- **H1:** Stablecoin Mechanisms: How Each Design Holds Its Peg, and How We Build One
+- **H1:** Stablecoin Mechanisms: How Each Design Holds Its Peg
 
 ## Key decisions
 

@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-private-equity-venture-capital.
 
 - **SEO title (54):** Private Equity and VC Fund Tokenization | Clickmasters (was "Blockchain for Private Equity & VC | Clickmasters")
 - **Meta description (149):** Private equity fund tokenization for PE and VC managers: feeder-fund tokens, an LP register your administrator keeps, holder caps and transfer rules.
-- **H1:** Private Equity and Venture Capital Fund Tokenization: LP Interests, Feeder Vehicles and Transfer Rules
+- **H1:** Private Equity and Venture Capital Fund Tokenization: LP Interests
 
 ## Key decisions
 

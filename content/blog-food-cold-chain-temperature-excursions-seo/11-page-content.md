@@ -12,7 +12,7 @@ Regulatory statements are labelled as rule (21 CFR text), guidance (FDA 2010 gui
 Author: Clickmasters Blockchain Team · Published 16 December 2026
 -->
 
-# How to Handle Food Cold Chain Temperature Excursions: Monitoring, Investigation, and Corrective Actions
+# How to Handle Food Cold Chain Temperature Excursions
 
 **A cold chain temperature excursion is any period when refrigerated or frozen food, or the space it is held in, goes outside the temperature range specified for it. Handling one well means holding the affected product, working out which lots and shipments were exposed and for how long, checking whether the readings can be trusted, and having a qualified person decide whether the food is still safe before it moves again. A reading that returns to normal is not, by itself, that decision.**
 

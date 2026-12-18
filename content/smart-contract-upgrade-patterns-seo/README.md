@@ -30,7 +30,7 @@ Code: four sketches (FeeVaultV1, FeeVaultV2, PoolBeaconFactory, UpgradeTimelock)
 
 - **SEO title (58, 539px):** Smart Contract Upgrade Patterns and Proxies | Clickmasters (was "Smart Contract Upgrade Patterns — UUPS, Transparent Proxy, and Diamond Standard Compared", 88 chars)
 - **Meta description (151):** Smart contract upgrade patterns compared: UUPS, transparent, beacon and diamond proxies, immutable contracts, ERC-7201 storage and timelocked upgrades.
-- **H1:** Smart Contract Upgrade Patterns: UUPS, Transparent, Beacon and Diamond Proxies
+- **H1:** Smart Contract Upgrade Patterns: UUPS, Transparent, Beacon, Diamond
 
 ## Key decisions
 
@@ -50,5 +50,5 @@ Services offered on this page (incl. takeover or rescue); no relationship with O
 
 - `/comparison/upgradeable-vs-immutable-smart-contracts`: unsourced "Uniswap V3 periphery contracts are upgradeable"; 3-of-5 and 48-hour "minimums"; no link here.
 - Legacy `data/services.ts` / `data/md-services.js` / `md/` text still carries the old title, the non-compiling sample and legacy paths (not rendered here).
-- Older packages and `BLOCKCHAIN_SEO_FIX_REPORT.md` still name the calculator URL as live.
+- Older packages and `md/BLOCKCHAIN_SEO_FIX_REPORT.md` still name the calculator URL as live.
 - Render check note: a `next dev` for this folder was already running on port 3000 (not started here, left running), so `next dev -p 3110` refused to start; the check ran on port 3000.

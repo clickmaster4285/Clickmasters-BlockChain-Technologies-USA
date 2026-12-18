@@ -7,6 +7,6 @@
 Files 01–11 as in the other packages; `registration.json` holds the metadata used to register the page.
 
 - **Title:** GameFi Tokenomics Case Study: +34% in a Bear Market | Clickmasters
-- **H1:** GameFi Tokenomics: Game Token Up 34% at Six Months, With No Death Spiral
+- **H1:** GameFi Tokenomics: Designing a Game Token for a Bear Market
 - **SEO score:** 39 → 85 (best competitor 55)
 - **Flags:** −91% comparison unsourced; sink ratio and burn figures to confirm; no timeline (06)

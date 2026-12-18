@@ -7,5 +7,5 @@
 Files 01–11 as in the other packages; `registration.json` holds the metadata used to register the page.
 
 - **Title:** Carbon Credit Tokenization: 30-Second Transfers | Clickmasters
-- **H1:** Carbon Credit Tokenization: A Registry on Polygon With 30-Second Transfers and No Double Counting Since Launch
+- **H1:** Carbon Credit Tokenization: A Credit Registry on Polygon
 - **SEO score:** 27 → 86 (best competitor 61)

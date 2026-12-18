@@ -137,11 +137,6 @@ export const comparisons = [
     ],
     faqs: [
       {
-        question: "What is the difference between fintech and DeFi?",
-        answer:
-          "Fintech uses technology to improve conventional financial services such as banking, payments, lending, and investing, often through licensed intermediaries and regulated accounts. DeFi uses smart contracts to provide financial functions with protocol-defined rules, which may reduce intermediaries but introduces smart-contract, custody, liquidity, and legal risks.",
-      },
-      {
         question: "Can we migrate from Fabric to Ethereum later?",
         answer:
           "Not trivially. The data models, query patterns, and permission structures are architecturally different. If migration is a possibility: design with it in mind from the start (standard data formats, minimal Fabric-specific API dependencies). Some organizations run parallel Fabric (private operations) and Ethereum (token issuance) simultaneously.",
@@ -451,7 +446,7 @@ export const comparisons = [
       {
         question: "Can we deploy on multiple L2s simultaneously?",
         answer:
-          "Yes — EVM-identical contracts can be deployed to all three chains from the same codebase (different addresses, same bytecode). The primary complexity is managing multiple RPC endpoints, transaction monitoring, and user routing. Most DeFi protocols in 2025 deploy on 2–4 chains at launch.",
+          "Yes. Arbitrum and Optimism run standard EVM bytecode, so the same compiled contracts deploy to both. zkSync Era compiles Solidity with its own compiler (zksolc) and has some behavioural differences, so contracts must be recompiled and retested there. Beyond that, the main work is managing multiple RPC endpoints, transaction monitoring and user routing.",
       },
     ],
     cta: {
@@ -2347,7 +2342,7 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "If you need a network where Participant A and Participant B can transact on the same infrastructure but cannot see each other's transaction data — Hyperledger Fabric's channel architecture solves this natively. Private Ethereum requires additional privacy layers (a privacy manager (Tessera privacy support in Besu was deprecated from release 24.12) on Quorum) to achieve the same result, adding complexity and cost.",
+        text: "If you need a network where Participant A and Participant B can transact on the same infrastructure but cannot see each other's transaction data — Hyperledger Fabric's channel architecture solves this natively. Private Ethereum needs an additional privacy layer to achieve the same result, such as a private transaction manager like Tessera on GoQuorum (Besu deprecated its built-in private transactions from release 24.12), which adds complexity and cost.",
       },
       {
         type: "paragraph",
@@ -5280,11 +5275,11 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "Drawbacks: Full EVM compatibility has been technically challenging (ZK provers were historically not EVM-compatible). Now largely solved: zkSync Era, Polygon zkEVM, and Scroll all offer full EVM equivalence. Higher proof generation cost (being reduced rapidly with hardware acceleration and proof system improvements).",
+        text: "Drawbacks: Full EVM compatibility has been technically challenging (ZK provers were historically not EVM-compatible). Now largely solved: zkSync Era, Scroll and Linea offer high EVM compatibility (Polygon has announced it is winding down Polygon zkEVM). Higher proof generation cost (being reduced rapidly with hardware acceleration and proof system improvements).",
       },
       {
         type: "paragraph",
-        text: "Leaders: zkSync Era, Starknet, Polygon zkEVM, Scroll.",
+        text: "Leaders: zkSync Era, Starknet, Scroll, Linea.",
       },
       {
         type: "heading",
@@ -5440,9 +5435,9 @@ export const comparisons = [
     faqs: [
       {
         question:
-          "Which key management approach does Clickmasters use for exchange builds?",
+          "Which key management approach is common for exchange builds?",
         answer:
-          "HSM (Hardware Security Module) or MPC for hot wallet operations. Safe multi-sig for admin and governance keys. Cold storage in physically secured MPC or multi-sig for the majority of reserves.",
+          "A common pattern is an HSM (Hardware Security Module) or MPC for hot wallet operations. Safe multi-sig for admin and governance keys. Cold storage in physically secured MPC or multi-sig for the majority of reserves.",
       },
       {
         question: "Can I use a hardware wallet as a Safe signer?",
@@ -7787,7 +7782,7 @@ contract EquipmentMaintenanceLedger {
             "35+ chains including Solana",
           ],
           ["TVL secured", "$50B+", "$500M+", "$1B+"],
-          ["Cost to use", "Free (paid by sponsors)", "BAND token", "Free"],
+          ["Cost to use", "Free to read (paid by sponsors)", "BAND token", "Small per-update fee when an app posts a price"],
           [
             "Manipulation resistance",
             "Very high (many nodes)",

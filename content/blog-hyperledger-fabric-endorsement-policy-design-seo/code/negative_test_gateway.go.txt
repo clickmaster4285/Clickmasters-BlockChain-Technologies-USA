@@ -1,0 +1,25 @@
+package policytest
+
+import (
+	"errors"
+	"fmt"
+
+	"github.com/hyperledger/fabric-gateway/pkg/client"
+	"github.com/hyperledger/fabric-protos-go-apiv2/peer"
+)
+
+// expectPolicyFailure forces endorsement from the carrier's peers only.
+// The key-level policy for this step needs carrier AND buyer, so the
+// transaction is ordered but must be marked invalid at commit.
+func expectPolicyFailure(contract *client.Contract, shipmentID string) error {
+	_, err := contract.Submit("ConfirmReceipt",
+		client.WithArguments(shipmentID),
+		client.WithEndorsingOrganizations("CarrierMSP"),
+	)
+	var commitErr *client.CommitError
+	if errors.As(err, &commitErr) &&
+		commitErr.Code == peer.TxValidationCode_ENDORSEMENT_POLICY_FAILURE {
+		return nil // rejected as designed
+	}
+	return fmt.Errorf("expected ENDORSEMENT_POLICY_FAILURE, got: %v", err)
+}

@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-development-company-corpus-chri
 
 - **SEO title (60):** Corpus Christi Blockchain Development Company | Clickmasters (was "Blockchain Development in Corpus Christi, TX | Clickmasters")
 - **Meta description (147):** Remote blockchain development for Corpus Christi crude and LNG exporters and terminals: shared cargo records, inspection evidence, no local office.
-- **H1:** Blockchain Development Company for Corpus Christi: Export Cargo Records, Inspection Evidence and LNG Methane Data
+- **H1:** Blockchain Development Company for Corpus Christi: Export Records
 
 ## Key decisions
 

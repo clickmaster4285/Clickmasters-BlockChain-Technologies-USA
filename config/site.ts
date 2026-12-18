@@ -6,7 +6,7 @@ export const siteConfig = {
   logo: "/media/logo.webp",
   /** Sales line shared with the ClickMasters sister sites (same WhatsApp number). */
   phone: {
-    display: "+1 (325) 202-4074",
+    display: "+1 325 202 4074",
     e164: "+13252024074",
   },
   email: "sales@clickmastersblockchaintechnologies.com",

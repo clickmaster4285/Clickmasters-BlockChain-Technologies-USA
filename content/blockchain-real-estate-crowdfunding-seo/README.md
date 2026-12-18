@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-real-estate-crowdfunding.mjs` â
 
 - **SEO title (59):** Blockchain Real Estate Crowdfunding Platform | Clickmasters (was "Blockchain for Real Estate Crowdfunding | Clickmasters")
 - **Meta description (151):** Blockchain real estate crowdfunding for Reg CF and Reg A+ raises: investment limits, a one-year resale lock in the token and on-chain investor records.
-- **H1:** Blockchain Real Estate Crowdfunding: Reg CF and Reg A+ Platforms With On-Chain Investor Records
+- **H1:** Blockchain Real Estate Crowdfunding: Reg CF and Reg A+ Platforms
 
 ## Key decisions
 

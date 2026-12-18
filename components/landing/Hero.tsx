@@ -177,9 +177,10 @@ export function Hero() {
           </h1>
 
           <p className="mt-6 max-w-xl text-lg leading-8 text-slate-300">
-            We design, build and secure smart contracts, decentralized apps,
-            wallets and enterprise blockchain systems, from the first
-            architecture call to production launch and beyond.
+            As a custom blockchain development company, we design, build and
+            secure smart contracts, decentralized apps, wallets and enterprise
+            blockchain systems for startups and established businesses, from the
+            first architecture call to production launch and beyond.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3">

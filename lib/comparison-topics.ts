@@ -35,7 +35,8 @@ export const COMPARISON_TOPICS: ComparisonTopic[] = [
     label: "Chains & Consensus",
     desc: "Base-layer networks and how they agree on transactions: Ethereum, Solana, Bitcoin, Hedera and Avalanche, Layer 1 vs Layer 2, and proof of work vs proof of stake.",
     icon: Network,
-    match: /ethereum-vs-(solana|bitcoin)|hedera|proof-of|layer1/,
+    match:
+      /ethereum-vs-(solana|bitcoin)|hedera|proof-of|layer1|ccip|layerzero|wormhole/,
   },
   {
     id: "enterprise",
@@ -63,14 +64,14 @@ export const COMPARISON_TOPICS: ComparisonTopic[] = [
     label: "Wallets, Data & Oracles",
     desc: "Who holds the keys and where the data lives: custodial vs non-custodial wallets, multisig vs MPC vs hardware, on-chain vs off-chain storage, IPFS and Arweave, and oracle networks.",
     icon: Wallet,
-    match: /wallet|on-chain|ipfs|arweave|oracle|chainlink/,
+    match: /wallet|on-chain|ipfs|arweave|oracle|chainlink|erc-4337|eip-7702/,
   },
   {
     id: "tokens",
     label: "Tokens, NFTs & Offerings",
     desc: "Designing and issuing tokens: ERC-20 vs ERC-721 vs ERC-1155, what NFTs change about ownership, GameFi economics, token launches and US offering exemptions.",
     icon: Boxes,
-    match: /erc[0-9]|nft|gamefi|token|regulation/,
+    match: /erc-?[0-9]|nft|gamefi|token|regulation/,
   },
   {
     id: "use-cases",

@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/social-recovery-wallet.mjs` → `public/im
 
 - **SEO title (49):** Social Recovery Wallet Development | Clickmasters (was the 80-character legacy title)
 - **Meta description (152):** Social recovery wallet development: guardians who can replace a lost key but not spend, recovery delays, Safe and ERC-7579 modules, and EIP-7702 limits.
-- **H1:** Social Recovery Wallet Development: Guardians, Recovery Delays and Smart Accounts
+- **H1:** Social Recovery Wallet Development: Guardians and Recovery Delays
 
 ## Key decisions
 

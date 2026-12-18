@@ -191,7 +191,7 @@ export const PAGES = [
     key: "smart-contract-development",
     source:
       "smart-contract-development-seo/05-new-smart-contract-development-content.md",
-    h1: "Smart Contract Development Services",
+    h1: "Smart Contract Development Company: Secure Contracts for Real Value",
     path: "/services/smart-contract-development",
     navLabel: "Smart Contract Development",
     kicker: "Smart Contract Development",
@@ -263,9 +263,9 @@ export const PAGES = [
       { name: "Services", path: "/services" },
     ],
     meta: {
-      title: "Enterprise Blockchain Solutions & Development",
+      title: "Enterprise Blockchain Development Company",
       description:
-        "Enterprise blockchain solutions for multi-party processes: consulting, Hyperledger Fabric and Besu networks, ERP integration, security and operations.",
+        "Enterprise blockchain development company building private, permissioned Hyperledger Fabric and Besu networks, ERP integrations, security and operations.",
     },
     imageDir: "enterprise-blockchain-solutions",
     og: "enterprise-blockchain-solutions-og.webp",
@@ -938,7 +938,7 @@ export const PAGES = [
     ],
     meta: {
       title: "Blockchain Consulting Services: Feasibility, Platform & Vendor",
-      description: "Blockchain consulting for feasibility, platform selection, architecture planning and vendor evaluation. See deliverables, a sample assessment and how fees are set."
+      description: "Blockchain consulting services for feasibility, platform selection, architecture and vendor evaluation, with written deliverables your team can act on."
     },
     imageDir: "blockchain-consulting",
     og: "blockchain-consulting-services-og.webp",
@@ -2588,7 +2588,7 @@ export const PAGES = [
   {
     key: "case-study-defi-lending-protocol",
     source: "case-study-defi-lending-protocol-seo/11-page-content.md",
-    h1: "DeFi Lending Protocol: $48M TVL, Zero Bad Debt, Critical Flaw Caught Before Launch",
+    h1: "DeFi Lending Protocol: Illustrative Case of a Pre-Launch Critical Fix",
     path: "/case-studies/case-study-defi-lending-protocol",
     navLabel: "DeFi Lending Protocol",
     kicker: "Case Study",
@@ -2628,7 +2628,7 @@ export const PAGES = [
   {
     key: "case-study-supply-chain-blockchain-pharma",
     source: "case-study-supply-chain-blockchain-pharma-seo/11-page-content.md",
-    h1: "Pharmaceutical Supply Chain: DSCSA Traceability on Hyperledger Fabric and 90% Lower Audit Cost",
+    h1: "Pharmaceutical Supply Chain: DSCSA Traceability on Hyperledger Fabric",
     path: "/case-studies/case-study-supply-chain-blockchain-pharma",
     navLabel: "Pharma DSCSA Traceability",
     kicker: "Case Study",
@@ -2668,7 +2668,7 @@ export const PAGES = [
   {
     key: "case-study-manufacturing-supply-chain-blockchain",
     source: "case-study-manufacturing-supply-chain-blockchain-seo/11-page-content.md",
-    h1: "Automotive Parts Supply Chain: 22 Suppliers on Hyperledger Fabric and 5-Second Component Traceability",
+    h1: "Automotive Parts Supply Chain: Supplier Traceability on Fabric",
     path: "/case-studies/case-study-manufacturing-supply-chain-blockchain",
     navLabel: "Auto Parts Supply Chain",
     kicker: "Case Study",
@@ -2703,7 +2703,7 @@ export const PAGES = [
   {
     key: "case-study-supply-chain-transparency-coffee",
     source: "case-study-supply-chain-transparency-coffee-seo/11-page-content.md",
-    h1: "Specialty Coffee Supply Chain Transparency: Single-Origin Traceability on Polygon and a $3–5/lb Wholesale Premium",
+    h1: "Specialty Coffee Supply Chain: Single-Origin Traceability on Polygon",
     path: "/case-studies/case-study-supply-chain-transparency-coffee",
     navLabel: "Specialty Coffee Traceability",
     kicker: "Case Study",
@@ -2738,7 +2738,7 @@ export const PAGES = [
   {
     key: "case-study-tokenized-real-estate-fund",
     source: "case-study-tokenized-real-estate-fund-seo/11-page-content.md",
-    h1: "Tokenized Real Estate Fund: $2M Raised From 182 Investors at a $1,000 Minimum",
+    h1: "Tokenized Real Estate Fund: An Illustrative Small-Investor Raise",
     path: "/case-studies/case-study-tokenized-real-estate-fund",
     navLabel: "Tokenized Real Estate Fund",
     kicker: "Case Study",
@@ -2773,7 +2773,7 @@ export const PAGES = [
   {
     key: "case-study-real-estate-tokenization",
     source: "case-study-real-estate-tokenization-seo/11-page-content.md",
-    h1: "Real Estate Tokenization: $5M Property, 340 Investors, Fully Subscribed in 22 Days",
+    h1: "Real Estate Tokenization: An Illustrative Single-Property Offering",
     path: "/case-studies/case-study-real-estate-tokenization",
     navLabel: "Real Estate Tokenization",
     kicker: "Case Study",
@@ -2808,7 +2808,7 @@ export const PAGES = [
   {
     key: "case-study-smart-contract-escrow-real-estate",
     source: "case-study-smart-contract-escrow-real-estate-seo/11-page-content.md",
-    h1: "Smart Contract Escrow for Commercial Real Estate: Closings Cut From 23 Days to 47 Hours",
+    h1: "Smart Contract Escrow for Commercial Real Estate Closings",
     path: "/case-studies/case-study-smart-contract-escrow-real-estate",
     navLabel: "Smart Contract Escrow",
     kicker: "Case Study",
@@ -2848,7 +2848,7 @@ export const PAGES = [
   {
     key: "case-study-nft-loyalty-program-retail",
     source: "case-study-nft-loyalty-program-retail-seo/11-page-content.md",
-    h1: "NFT Loyalty Program for a 14-Location Restaurant Group: 340% More Repeat Visits in 90 Days",
+    h1: "NFT Loyalty Program for a Multi-Location Restaurant Group",
     path: "/case-studies/case-study-nft-loyalty-program-retail",
     navLabel: "NFT Loyalty Program",
     kicker: "Case Study",
@@ -2888,7 +2888,7 @@ export const PAGES = [
   {
     key: "case-study-nft-ticketing-music-festival",
     source: "case-study-nft-ticketing-music-festival-seo/11-page-content.md",
-    h1: "NFT Ticketing for a Music Festival: $47,200 in Resale Royalties and Zero Fake Tickets",
+    h1: "NFT Ticketing for a Music Festival: Resale Royalties and Anti-Fraud",
     path: "/case-studies/case-study-nft-ticketing-music-festival",
     navLabel: "NFT Ticketing for a Music Festival",
     kicker: "Case Study",
@@ -2923,7 +2923,7 @@ export const PAGES = [
   {
     key: "case-study-luxury-goods-authentication-blockchain",
     source: "case-study-luxury-goods-authentication-blockchain-seo/11-page-content.md",
-    h1: "Luxury Goods Authentication: NFC Chips and NFT Passports for 14,200 Leather Products",
+    h1: "Luxury Goods Authentication: NFC Chips and NFT Product Passports",
     path: "/case-studies/case-study-luxury-goods-authentication-blockchain",
     navLabel: "Luxury Goods Authentication",
     kicker: "Case Study",
@@ -2958,7 +2958,7 @@ export const PAGES = [
   {
     key: "case-study-blockchain-government-procurement",
     source: "case-study-blockchain-government-procurement-seo/11-page-content.md",
-    h1: "Government Procurement on Blockchain: 78% Fewer Bid Manipulation Complaints, Audit Prep in 4 Hours",
+    h1: "Government Procurement on Blockchain: Tamper-Evident Bid Records",
     path: "/case-studies/case-study-blockchain-government-procurement",
     navLabel: "Government Procurement",
     kicker: "Case Study",
@@ -2998,7 +2998,7 @@ export const PAGES = [
   {
     key: "case-study-clinical-trial-blockchain",
     source: "case-study-clinical-trial-blockchain-seo/11-page-content.md",
-    h1: "Clinical Trial Data on Blockchain: A Part 11 Audit Trail Finding Resolved, FDA Data Requests in 15 Minutes",
+    h1: "Clinical Trial Data on Blockchain: A Part 11 Audit Trail",
     path: "/case-studies/case-study-clinical-trial-blockchain",
     navLabel: "Clinical Trial Data Integrity",
     kicker: "Case Study",
@@ -3038,7 +3038,7 @@ export const PAGES = [
   {
     key: "case-study-carbon-credit-tokenization",
     source: "case-study-carbon-credit-tokenization-seo/11-page-content.md",
-    h1: "Carbon Credit Tokenization: A Registry on Polygon With 30-Second Transfers and No Double Counting Since Launch",
+    h1: "Carbon Credit Tokenization: A Credit Registry on Polygon",
     path: "/case-studies/case-study-carbon-credit-tokenization",
     navLabel: "Carbon Credit Tokenization",
     kicker: "Case Study",
@@ -3078,7 +3078,7 @@ export const PAGES = [
   {
     key: "case-study-blockchain-settlement-financial-services",
     source: "case-study-blockchain-settlement-financial-services-seo/11-page-content.md",
-    h1: "Blockchain Settlement Case Study: $1.86M Saved a Year, 10 Business Days to 4 Minutes",
+    h1: "Blockchain Settlement for Financial Services: Illustrative Case",
     path: "/case-studies/case-study-blockchain-settlement-financial-services",
     navLabel: "Blockchain Settlement (Financial Services)",
     kicker: "Case Study",
@@ -3118,7 +3118,7 @@ export const PAGES = [
   {
     key: "case-study-stablecoin-payroll-protocol",
     source: "case-study-stablecoin-payroll-protocol-seo/11-page-content.md",
-    h1: "USDC Contractor Payroll: 340 Contractors Paid in One Transaction, $417,840 Saved a Year",
+    h1: "USDC Contractor Payroll: Paying Contractors in One Transaction",
     path: "/case-studies/case-study-stablecoin-payroll-protocol",
     navLabel: "Stablecoin Payroll (USDC)",
     kicker: "Case Study",
@@ -3158,7 +3158,7 @@ export const PAGES = [
   {
     key: "case-study-cross-border-payment-blockchain",
     source: "case-study-cross-border-payment-blockchain-seo/11-page-content.md",
-    h1: "US–Philippines Payment Rail: 200 Contractors Paid in USDC, Friction Cost Down 94%",
+    h1: "US–Philippines Payment Rail: Paying Contractors in USDC",
     path: "/case-studies/case-study-cross-border-payment-blockchain",
     navLabel: "US–Philippines Payment Rail",
     kicker: "Case Study",
@@ -3193,7 +3193,7 @@ export const PAGES = [
   {
     key: "case-study-defi-protocol-launch-arbitrum",
     source: "case-study-defi-protocol-launch-arbitrum-seo/11-page-content.md",
-    h1: "DeFi Protocol Launch on Arbitrum: Yield Vault at $15.2M TVL in 90 Days",
+    h1: "DeFi Protocol Launch on Arbitrum: An Illustrative Yield Vault Build",
     path: "/case-studies/case-study-defi-protocol-launch-arbitrum",
     navLabel: "DeFi Protocol Launch on Arbitrum",
     kicker: "Case Study",
@@ -3210,7 +3210,7 @@ export const PAGES = [
     og: "og-case-study-defi-protocol-launch-arbitrum.webp",
     hero: {
       file: "case-study-defi-protocol-launch-arbitrum.webp",
-      alt: "ERC-4626 yield vault on Arbitrum with Aave, Compound and Morpho strategies, timelocked upgrades and a 3-of-5 multisig; $15.2M TVL and 862 depositors 90 days after launch",
+      alt: "ERC-4626 yield vault on Arbitrum with Aave, Compound and Morpho strategies, timelocked upgrades and a 3-of-5 multisig (illustrative scenario)",
     },
     images: [
       {
@@ -3233,7 +3233,7 @@ export const PAGES = [
   {
     key: "case-study-defi-yield-aggregator",
     source: "case-study-defi-yield-aggregator-seo/11-page-content.md",
-    h1: "DeFi Yield Aggregator: $28.4M TVL, Zero Incidents, Critical Harvest Bug Fixed Before Launch",
+    h1: "DeFi Yield Aggregator: A Harvest Bug Caught Before Launch",
     path: "/case-studies/case-study-defi-yield-aggregator",
     navLabel: "DeFi Yield Aggregator",
     kicker: "Case Study",
@@ -3273,7 +3273,7 @@ export const PAGES = [
   {
     key: "case-study-token-launch-dao-governance",
     source: "case-study-token-launch-dao-governance-seo/11-page-content.md",
-    h1: "Protocol Token Launch: 12,000-Address Airdrop, 3,400 Holders, DAO Governance Live in 90 Days",
+    h1: "Protocol Token Launch: Airdrop, Holder Distribution and DAO Governance",
     path: "/case-studies/case-study-token-launch-dao-governance",
     navLabel: "Token Launch and DAO Governance",
     kicker: "Case Study",
@@ -3313,7 +3313,7 @@ export const PAGES = [
   {
     key: "case-study-gamefi-tokenomics-bear-market",
     source: "case-study-gamefi-tokenomics-bear-market-seo/11-page-content.md",
-    h1: "GameFi Tokenomics: Game Token Up 34% at Six Months, With No Death Spiral",
+    h1: "GameFi Tokenomics: Designing a Game Token for a Bear Market",
     path: "/case-studies/case-study-gamefi-tokenomics-bear-market",
     navLabel: "GameFi Tokenomics",
     kicker: "Case Study",
@@ -3814,7 +3814,7 @@ export const PAGES = [
     key: "blog-how-to-choose-a-blockchain-development-company",
     source:
       "blog-how-to-choose-a-blockchain-development-company-seo/11-page-content.md",
-    h1: "How to Choose a Blockchain Development Company: A Technical Buyer's Checklist",
+    h1: "How to Choose a Blockchain Development Company: A Buyer's Checklist",
     path: "/blogs/how-to-choose-a-blockchain-development-company",
     navLabel: "How to Choose a Blockchain Development Company",
     kicker: "Guide",
@@ -3850,7 +3850,7 @@ export const PAGES = [
     key: "blog-smart-contract-admin-keys-multisig-governance",
     source:
       "blog-smart-contract-admin-keys-multisig-governance-seo/11-page-content.md",
-    h1: "Smart Contract Admin Keys and Multisig Governance: A Practical Security Guide",
+    h1: "Smart Contract Admin Keys and Multisig Governance: A Security Guide",
     path: "/blogs/smart-contract-admin-keys-multisig-governance",
     navLabel: "Smart Contract Admin Keys and Multisig Governance",
     kicker: "Guide",
@@ -3961,7 +3961,7 @@ export const PAGES = [
   {
     key: "blog-gamefi-security",
     source: "blog-gamefi-security-seo/11-page-content.md",
-    h1: "GameFi Security: Common Risks, Real Exploits and How to Protect Blockchain Games",
+    h1: "GameFi Security: Common Risks, Real Exploits and How to Protect Games",
     path: "/blogs/gamefi-security",
     navLabel: "GameFi Security: Risks and Protection",
     kicker: "Guide",
@@ -4041,7 +4041,7 @@ export const PAGES = [
   {
     key: "blog-crypto-payment-reconciliation",
     source: "blog-crypto-payment-reconciliation-seo/11-page-content.md",
-    h1: "Crypto Payment Reconciliation: How to Match Blockchain Transactions to Orders and Accounting Records",
+    h1: "Crypto Payment Reconciliation: Matching Transactions to Orders",
     path: "/blogs/crypto-payment-reconciliation",
     navLabel: "Crypto Payment Reconciliation",
     kicker: "Guide",
@@ -4081,7 +4081,7 @@ export const PAGES = [
   {
     key: "blog-nonprofit-grant-cost-allocation",
     source: "blog-nonprofit-grant-cost-allocation-seo/11-page-content.md",
-    h1: "How Nonprofits Allocate Shared Costs Across Multiple Grants: Expense Reconciliation and Audit Trails",
+    h1: "How Nonprofits Allocate Shared Costs Across Multiple Grants",
     path: "/blogs/nonprofit-grant-cost-allocation",
     navLabel: "Nonprofit Grant Cost Allocation",
     kicker: "Guide",
@@ -4112,7 +4112,7 @@ export const PAGES = [
     key: "blog-concentrated-liquidity-strategy-backtesting",
     source:
       "blog-concentrated-liquidity-strategy-backtesting-seo/11-page-content.md",
-    h1: "How to Backtest Concentrated Liquidity Strategies: Fees, Impermanent Loss, LVR and Rebalancing Costs",
+    h1: "How to Backtest Concentrated Liquidity Strategies: Fees, IL and LVR",
     path: "/blogs/concentrated-liquidity-strategy-backtesting",
     navLabel: "Concentrated Liquidity Backtesting",
     kicker: "Guide",
@@ -4152,7 +4152,7 @@ export const PAGES = [
   {
     key: "blog-enterprise-blockchain-integration",
     source: "blog-enterprise-blockchain-integration-seo/11-page-content.md",
-    h1: "Enterprise Blockchain Integration: Connecting ERP, CRM and Legacy Systems",
+    h1: "Enterprise Blockchain Integration With ERP, CRM and Legacy Systems",
     path: "/blogs/enterprise-blockchain-integration",
     navLabel: "Enterprise Blockchain Integration",
     kicker: "Guide",
@@ -4182,7 +4182,7 @@ export const PAGES = [
   {
     key: "blog-ethereum-account-abstraction-erc-4337",
     source: "blog-ethereum-account-abstraction-erc-4337-seo/11-page-content.md",
-    h1: "Ethereum Account Abstraction: ERC-4337 Smart Accounts, Paymasters, and Bundlers",
+    h1: "Ethereum Account Abstraction: ERC-4337 Smart Accounts and Paymasters",
     path: "/blogs/ethereum-account-abstraction-erc-4337",
     navLabel: "Ethereum Account Abstraction (ERC-4337)",
     kicker: "Guide",
@@ -4210,10 +4210,46 @@ export const PAGES = [
     ],
   },
   {
+    key: "blog-hyperledger-fabric-endorsement-policy-design",
+    source:
+      "blog-hyperledger-fabric-endorsement-policy-design-seo/11-page-content.md",
+    h1: "Hyperledger Fabric Endorsement Policy Design for Multi-Org Networks",
+    path: "/blogs/hyperledger-fabric-endorsement-policy-design",
+    navLabel: "Hyperledger Fabric Endorsement Policies",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Hyperledger Fabric Endorsement Policy Design",
+      description:
+        "How to design Hyperledger Fabric endorsement policies: chaincode, collection and key-level rules, multi-org approval matrices, testing and fixes.",
+    },
+    imageDir: "blogs/hyperledger-fabric-endorsement-policy-design",
+    og: "og-hyperledger-fabric-endorsement-policy-design.webp",
+    hero: {
+      file: "hyperledger-fabric-endorsement-policy-design-hero.webp",
+      alt: "Hyperledger Fabric endorsement policies at three levels: a chaincode-level policy covers all writes, a collection-level policy overrides it for one private data collection, and a key-level policy overrides both for a single state key",
+    },
+    images: [
+      {
+        heading: "How Hyperledger Fabric Transaction Endorsement Works",
+        file: "hyperledger-fabric-endorsement-policy-design-transaction-flow.webp",
+        alt: "Hyperledger Fabric transaction flow with the Fabric Gateway: the client sends a signed proposal to the gateway peer, which simulates it and builds an endorsement plan from the chaincode, collection and key-level policies; endorsing peers of the required organizations simulate against their own world state and return signed read-write sets; the gateway checks the responses match, the client signs the transaction, and the gateway submits it to the ordering service; the orderer delivers a block to every peer, each peer validates endorsement policies and read versions, commits valid writes and marks failed transactions invalid, and the client receives the commit status. Simplified sequence",
+      },
+      {
+        heading: "Scenario A: Supply chain delivery confirmation",
+        file: "hyperledger-fabric-endorsement-policy-design-handover.webp",
+        alt: "Key-level endorsement handover for one shipment: the supplier creates the shipment, checked against the chaincode-level policy of any two of supplier, carrier and buyer; in state CREATED the key-level policy requires supplier and carrier peers, so the carrier confirms pickup; in state IN_TRANSIT it requires carrier and buyer peers, so the buyer confirms receipt; in state DELIVERED it requires supplier and buyer peers for corrections or disputes. Each transaction sets the policy for the next write. Illustrative example with invented organizations",
+      },
+    ],
+  },
+  {
     key: "blog-medical-device-traceability-data-validation",
     source:
       "blog-medical-device-traceability-data-validation-seo/11-page-content.md",
-    h1: "How to Validate Medical Device Traceability Data Before Blockchain Integration",
+    h1: "How to Validate Medical Device Traceability Data for Blockchain",
     path: "/blogs/medical-device-traceability-data-validation",
     navLabel: "Medical Device Traceability Data Validation",
     kicker: "Guide",
@@ -4243,7 +4279,7 @@ export const PAGES = [
   {
     key: "blog-walletconnect-deep-link-testing",
     source: "blog-walletconnect-deep-link-testing-seo/11-page-content.md",
-    h1: "How to Test WalletConnect Deep Links in Web3 Mobile Apps: iOS and Android Failure Scenarios",
+    h1: "How to Test WalletConnect Deep Links in Web3 Mobile Apps",
     path: "/blogs/walletconnect-deep-link-testing",
     navLabel: "WalletConnect Deep Link Testing",
     kicker: "Guide",
@@ -4273,7 +4309,7 @@ export const PAGES = [
   {
     key: "blog-ethereum-validator-disaster-recovery",
     source: "blog-ethereum-validator-disaster-recovery-seo/11-page-content.md",
-    h1: "Ethereum Validator Disaster Recovery: Safe Failover, Slashing Protection and Key Recovery",
+    h1: "Ethereum Validator Disaster Recovery: Safe Failover and Key Recovery",
     path: "/blogs/ethereum-validator-disaster-recovery",
     navLabel: "Ethereum Validator Disaster Recovery",
     kicker: "Guide",
@@ -4304,7 +4340,7 @@ export const PAGES = [
     key: "blog-cross-chain-crypto-transfer-reconciliation",
     source:
       "blog-cross-chain-crypto-transfer-reconciliation-seo/11-page-content.md",
-    h1: "How to Reconcile Cross-Chain Crypto Transfers for Tax Reporting: Bridge Matching, Fees and Cost Basis",
+    h1: "How to Reconcile Cross-Chain Crypto Transfers for Tax Reporting",
     path: "/blogs/cross-chain-crypto-transfer-reconciliation",
     navLabel: "Cross-Chain Transfer Reconciliation",
     kicker: "Guide",
@@ -4334,7 +4370,7 @@ export const PAGES = [
   {
     key: "blog-blockchain-indexer-testing",
     source: "blog-blockchain-indexer-testing-seo/11-page-content.md",
-    h1: "How to Test Blockchain Indexers: Reorgs, Event Replay and On-Chain Data Consistency",
+    h1: "How to Test Blockchain Indexers: Reorgs, Event Replay and Consistency",
     path: "/blogs/blockchain-indexer-testing",
     navLabel: "Blockchain Indexer Testing",
     kicker: "Guide",
@@ -4369,7 +4405,7 @@ export const PAGES = [
   {
     key: "blog-offline-blockchain-ticketing",
     source: "blog-offline-blockchain-ticketing-seo/11-page-content.md",
-    h1: "Offline Blockchain Sports Ticketing: How to Prevent Duplicate Entry and Synchronize Stadium Scanners",
+    h1: "Offline Blockchain Sports Ticketing: Preventing Duplicate Entry",
     path: "/blogs/offline-blockchain-ticketing",
     navLabel: "Offline Blockchain Ticketing",
     kicker: "Guide",
@@ -4405,7 +4441,7 @@ export const PAGES = [
   {
     key: "blog-loan-tape-data-validation",
     source: "blog-loan-tape-data-validation-seo/11-page-content.md",
-    h1: "Loan Tape Data Validation for Tokenized Private Credit: A Practical Guide",
+    h1: "Loan Tape Data Validation for Tokenized Private Credit",
     path: "/blogs/loan-tape-data-validation",
     navLabel: "Loan Tape Data Validation",
     kicker: "Guide",
@@ -4440,7 +4476,7 @@ export const PAGES = [
   {
     key: "blog-crypto-travel-rule-implementation",
     source: "blog-crypto-travel-rule-implementation-seo/11-page-content.md",
-    h1: "Crypto Travel Rule Implementation: How Exchanges Share Originator and Beneficiary Data",
+    h1: "Crypto Travel Rule Implementation: How Exchanges Share Transfer Data",
     path: "/blogs/crypto-travel-rule-implementation",
     navLabel: "Crypto Travel Rule Implementation",
     kicker: "Guide",
@@ -4513,7 +4549,7 @@ export const PAGES = [
     key: "blog-food-cold-chain-temperature-excursions",
     source:
       "blog-food-cold-chain-temperature-excursions-seo/11-page-content.md",
-    h1: "How to Handle Food Cold Chain Temperature Excursions: Monitoring, Investigation, and Corrective Actions",
+    h1: "How to Handle Food Cold Chain Temperature Excursions",
     path: "/blogs/food-cold-chain-temperature-excursions",
     navLabel: "Food Cold Chain Temperature Excursions",
     kicker: "Guide",
@@ -4553,7 +4589,7 @@ export const PAGES = [
   {
     key: "blog-ibc-relayer-troubleshooting",
     source: "blog-ibc-relayer-troubleshooting-seo/11-page-content.md",
-    h1: "IBC Relayer Troubleshooting: How to Diagnose Stuck Packets, Timeouts, and Client Errors on Cosmos Chains",
+    h1: "IBC Relayer Troubleshooting: Stuck Packets, Timeouts, Client Errors",
     path: "/blogs/ibc-relayer-troubleshooting",
     navLabel: "IBC Relayer Troubleshooting",
     kicker: "Guide",
@@ -4593,7 +4629,7 @@ export const PAGES = [
   {
     key: "blog-pharmaceutical-traceability-drill",
     source: "blog-pharmaceutical-traceability-drill-seo/11-page-content.md",
-    h1: "How to Run a Pharmaceutical Supply Chain Traceability Drill: A Practical Guide to Recall Readiness",
+    h1: "How to Run a Pharmaceutical Supply Chain Traceability Drill",
     path: "/blogs/pharmaceutical-traceability-drill",
     navLabel: "Pharmaceutical Traceability Drill",
     kicker: "Guide",
@@ -4633,7 +4669,7 @@ export const PAGES = [
   {
     key: "blog-blockchain-property-records",
     source: "blog-blockchain-property-records-seo/11-page-content.md",
-    h1: "Blockchain Property Records: What Real Estate Agents Can Verify and What Still Needs a Title Search",
+    h1: "Blockchain Property Records: What Real Estate Agents Can Verify",
     path: "/blogs/blockchain-property-records",
     navLabel: "Blockchain Property Records",
     kicker: "Guide",
@@ -4678,7 +4714,7 @@ export const PAGES = [
   {
     key: "blog-blockchain-consortium-governance-for-banks",
     source: "blog-blockchain-consortium-governance-for-banks-seo/11-page-content.md",
-    h1: "Blockchain Consortium Governance for Banks: Operating Models and Risk Controls",
+    h1: "Blockchain Consortium Governance for Banks: Operating Models",
     path: "/blogs/blockchain-consortium-governance-for-banks",
     navLabel: "Blockchain Consortium Governance for Banks",
     kicker: "Guide",
@@ -4861,7 +4897,7 @@ export const PAGES = [
   {
     key: "blog-patient-consent-management-blockchain",
     source: "blog-patient-consent-management-blockchain-seo/11-page-content.md",
-    h1: "Patient Consent Management on Blockchain: How a Shared Consent Registry Works",
+    h1: "Patient Consent Management on Blockchain: A Shared Consent Registry",
     path: "/blogs/patient-consent-management-blockchain",
     navLabel: "Patient Consent Management on Blockchain",
     kicker: "Guide",
@@ -4901,7 +4937,7 @@ export const PAGES = [
   {
     key: "blog-uniswap-v3-price-range",
     source: "blog-uniswap-v3-price-range-seo/11-page-content.md",
-    h1: "How to Choose a Uniswap v3 Price Range: Width, Volatility, Time in Range and Rebalancing Costs",
+    h1: "How to Choose a Uniswap v3 Price Range: Width, Volatility and Costs",
     path: "/blogs/uniswap-v3-price-range",
     navLabel: "Uniswap v3 Price Range",
     kicker: "Guide",
@@ -4941,7 +4977,7 @@ export const PAGES = [
   {
     key: "blog-tokenized-real-estate-liquidity",
     source: "blog-tokenized-real-estate-liquidity-seo/11-page-content.md",
-    h1: "Tokenized Real Estate Liquidity: Why Property Tokens Rarely Trade, and How to Design the Exits",
+    h1: "Tokenized Real Estate Liquidity: Why Property Tokens Rarely Trade",
     path: "/blogs/tokenized-real-estate-liquidity",
     navLabel: "Tokenized Real Estate Liquidity",
     kicker: "Guide",
@@ -4981,7 +5017,7 @@ export const PAGES = [
   {
     key: "blog-integrate-ledger-trezor-web3-app",
     source: "blog-integrate-ledger-trezor-web3-app-seo/11-page-content.md",
-    h1: "How to Integrate Ledger and Trezor Into a Web3 App: A 2026 Developer Guide",
+    h1: "How to Integrate Ledger and Trezor Into a Web3 App (2026 Guide)",
     path: "/blogs/integrate-ledger-trezor-web3-app",
     navLabel: "Integrate Ledger and Trezor",
     kicker: "Guide",
@@ -5021,7 +5057,7 @@ export const PAGES = [
   {
     key: "blog-crypto-aml-red-flags",
     source: "blog-crypto-aml-red-flags-seo/11-page-content.md",
-    h1: "Crypto AML Red Flags: How Exchanges Turn FATF and FinCEN Indicators Into Monitoring Rules",
+    h1: "Crypto AML Red Flags: Turning FATF and FinCEN Indicators Into Rules",
     path: "/blogs/crypto-aml-red-flags",
     navLabel: "Crypto AML Red Flags",
     kicker: "Guide",
@@ -5568,7 +5604,7 @@ export const PAGES = [
   {
     key: "crypto-exchange-aml-compliance",
     source: "crypto-exchange-aml-compliance-seo/11-page-content.md",
-    h1: "Crypto Exchange AML Compliance Systems: Monitoring, Screening and Travel Rule",
+    h1: "Crypto Exchange AML Compliance: Monitoring, Screening, Travel Rule",
     path: "/services/crypto-exchange-aml-compliance",
     navLabel: "Crypto Exchange AML Compliance",
     kicker: "Crypto Exchange Development",
@@ -5643,7 +5679,7 @@ export const PAGES = [
   {
     key: "hardware-wallet-integration",
     source: "hardware-wallet-integration-seo/11-page-content.md",
-    h1: "Hardware Wallet Integration: Ledger, Trezor and QR Signers, With Clear Signing",
+    h1: "Hardware Wallet Integration: Ledger, Trezor and QR Signers",
     path: "/services/hardware-wallet-integration",
     navLabel: "Hardware Wallet Integration",
     kicker: "Crypto Wallet Development",
@@ -5683,7 +5719,7 @@ export const PAGES = [
   {
     key: "real-estate-tokenization-platform",
     source: "real-estate-tokenization-platform-seo/11-page-content.md",
-    h1: "Real Estate Tokenization Platform Development: SPVs, Investors and Rent Payouts",
+    h1: "Real Estate Tokenization Platform Development: SPVs and Investors",
     path: "/services/real-estate-tokenization-platform",
     navLabel: "Real Estate Tokenization Platform",
     kicker: "Asset Tokenization",
@@ -5723,7 +5759,7 @@ export const PAGES = [
   {
     key: "concentrated-liquidity-market-making",
     source: "concentrated-liquidity-market-making-seo/11-page-content.md",
-    h1: "Concentrated Liquidity Market Making: Range Strategies, LP Vaults and v4 Hooks",
+    h1: "Concentrated Liquidity Market Making: Range Strategies and LP Vaults",
     path: "/services/concentrated-liquidity-market-making",
     navLabel: "Concentrated Liquidity Market Making",
     kicker: "DeFi Development",
@@ -5848,7 +5884,7 @@ export const PAGES = [
   {
     key: "gamefi-development-company",
     source: "gamefi-development-company-seo/11-page-content.md",
-    h1: "GameFi Development Company: Game Economies, Item Contracts and Player Wallets",
+    h1: "GameFi Development Company: Game Economies, Items and Player Wallets",
     path: "/services/gamefi-development-company",
     navLabel: "GameFi Development Company",
     kicker: "GameFi",
@@ -5888,7 +5924,7 @@ export const PAGES = [
   {
     key: "crypto-payment-gateway-development",
     source: "crypto-payment-gateway-development-seo/11-page-content.md",
-    h1: "Crypto Payment Gateway Development: Stablecoin Checkout, Settlement and Reconciliation",
+    h1: "Crypto Payment Gateway Development: Stablecoin Checkout, Settlement",
     path: "/services/crypto-payment-gateway-development",
     navLabel: "Crypto Payment Gateway Development",
     kicker: "Payments",
@@ -5928,7 +5964,7 @@ export const PAGES = [
   {
     key: "blockchain-consulting-banks",
     source: "blockchain-consulting-banks-seo/11-page-content.md",
-    h1: "Blockchain Consulting for Banks: Digital Asset Strategy, Permissions and Vendor Choice",
+    h1: "Blockchain Consulting for Banks: Digital Asset Strategy and Vendors",
     path: "/services/blockchain-consulting-banks",
     navLabel: "Blockchain Consulting for Banks",
     kicker: "Banking",
@@ -5968,7 +6004,7 @@ export const PAGES = [
   {
     key: "blockchain-development-real-estate-agents",
     source: "blockchain-development-real-estate-agents-seo/11-page-content.md",
-    h1: "Blockchain for Real Estate Agents and Brokerages: Earnest Money, Wire Safety and Deal Records",
+    h1: "Blockchain for Real Estate Agents: Earnest Money, Wires and Records",
     path: "/services/blockchain-development-real-estate-agents",
     navLabel: "Blockchain for Real Estate Agents",
     kicker: "Real Estate Brokerages",
@@ -6008,7 +6044,7 @@ export const PAGES = [
   {
     key: "blockchain-development-pharmaceutical",
     source: "blockchain-development-pharmaceutical-seo/11-page-content.md",
-    h1: "Pharmaceutical Blockchain Development: DSCSA Tracing, Product Verification and GMP Records",
+    h1: "Pharmaceutical Blockchain Development: DSCSA Tracing and GMP Records",
     path: "/services/blockchain-development-pharmaceutical",
     navLabel: "Pharmaceutical Blockchain",
     kicker: "Pharmaceutical Companies",
@@ -6048,7 +6084,7 @@ export const PAGES = [
   {
     key: "blockchain-development-food-safety",
     source: "blockchain-development-food-safety-seo/11-page-content.md",
-    h1: "Food Safety Blockchain Development: FSMA 204 Traceability Records for Food Companies",
+    h1: "Food Safety Blockchain Development: FSMA 204 Traceability Records",
     path: "/services/blockchain-development-food-safety",
     navLabel: "Food Safety Blockchain",
     kicker: "Food Companies",
@@ -6088,7 +6124,7 @@ export const PAGES = [
   {
     key: "biometric-wallet-authentication",
     source: "biometric-wallet-authentication-seo/11-page-content.md",
-    h1: "Biometric Wallet Authentication: Passkeys, Face ID and P-256 Smart Account Signers",
+    h1: "Biometric Wallet Authentication: Passkeys, Face ID and P-256 Signers",
     path: "/services/biometric-wallet-authentication",
     navLabel: "Biometric Wallet Authentication",
     kicker: "Wallet Security",
@@ -6208,7 +6244,7 @@ export const PAGES = [
   {
     key: "blockchain-development-sports",
     source: "blockchain-development-sports-seo/11-page-content.md",
-    h1: "Blockchain for Sports Teams and Leagues: Fan Tokens, Ticketing and Collectibles",
+    h1: "Blockchain for Sports Teams: Fan Tokens, Ticketing and Collectibles",
     path: "/services/blockchain-development-sports",
     navLabel: "Blockchain for Sports",
     kicker: "Industry Solutions",
@@ -6248,7 +6284,7 @@ export const PAGES = [
   {
     key: "crypto-tax-reporting-integration",
     source: "crypto-tax-reporting-integration-seo/11-page-content.md",
-    h1: "Crypto Tax Reporting Integration: Form 1099-DA, Cost Basis and Reconciliation",
+    h1: "Crypto Tax Reporting Integration: Form 1099-DA and Cost Basis",
     path: "/services/crypto-tax-reporting-integration",
     navLabel: "Crypto Tax Reporting Integration",
     kicker: "Crypto Exchange Development",
@@ -6288,7 +6324,7 @@ export const PAGES = [
   {
     key: "blockchain-disaster-recovery-planning",
     source: "blockchain-disaster-recovery-planning-seo/11-page-content.md",
-    h1: "Blockchain Disaster Recovery Planning: Keys, Nodes, Contracts and Drills",
+    h1: "Blockchain Disaster Recovery Planning: Keys, Nodes and Contracts",
     path: "/services/blockchain-disaster-recovery-planning",
     navLabel: "Blockchain Disaster Recovery Planning",
     kicker: "Advisory & Security",
@@ -6328,7 +6364,7 @@ export const PAGES = [
   {
     key: "blockchain-medical-device-manufacturer",
     source: "blockchain-medical-device-manufacturer-seo/11-page-content.md",
-    h1: "Blockchain for Medical Device Manufacturers: UDI, Quality Records and Recall Traceability",
+    h1: "Blockchain for Medical Device Manufacturers: UDI and Recall Tracing",
     path: "/services/blockchain-medical-device-manufacturer",
     navLabel: "Blockchain for Medical Device Manufacturers",
     kicker: "Medical Device Manufacturers",
@@ -6368,7 +6404,7 @@ export const PAGES = [
   {
     key: "blockchain-nonprofit-grant-management",
     source: "blockchain-nonprofit-grant-management-seo/11-page-content.md",
-    h1: "Blockchain for Nonprofit Grant Management: Tranches, Restricted Funds and Audit Trails",
+    h1: "Blockchain for Nonprofit Grant Management: Tranches and Audit Trails",
     path: "/services/blockchain-nonprofit-grant-management",
     navLabel: "Blockchain Grant Management",
     kicker: "Industry Solutions",
@@ -6408,7 +6444,7 @@ export const PAGES = [
   {
     key: "blockchain-political-campaign-finance",
     source: "blockchain-political-campaign-finance-seo/11-page-content.md",
-    h1: "Blockchain for Political Campaign Finance: Crypto Contributions, Limits and Reporting",
+    h1: "Blockchain for Political Campaign Finance: Contributions and Limits",
     path: "/services/blockchain-political-campaign-finance",
     navLabel: "Blockchain Campaign Finance",
     kicker: "Industry Solutions",
@@ -6448,7 +6484,7 @@ export const PAGES = [
   {
     key: "sustainable-play-to-earn-design",
     source: "sustainable-play-to-earn-design-seo/11-page-content.md",
-    h1: "Sustainable Play-to-Earn Game Design: Reward Budgets, Sinks and Tokenomics That Last",
+    h1: "Sustainable Play-to-Earn Game Design: Reward Budgets and Token Sinks",
     path: "/services/sustainable-play-to-earn-design",
     navLabel: "Sustainable Play-to-Earn Design",
     kicker: "GameFi",
@@ -6488,7 +6524,7 @@ export const PAGES = [
   {
     key: "smart-contract-design-patterns",
     source: "smart-contract-design-patterns-seo/11-page-content.md",
-    h1: "Smart Contract Design Patterns: Access Control, Reentrancy, Upgrades and Oracles",
+    h1: "Smart Contract Design Patterns: Access Control, Upgrades and Oracles",
     path: "/services/smart-contract-design-patterns",
     navLabel: "Smart Contract Design Patterns",
     kicker: "Smart Contract Development",
@@ -6568,7 +6604,7 @@ export const PAGES = [
   {
     key: "smart-contract-upgrade-patterns",
     source: "smart-contract-upgrade-patterns-seo/11-page-content.md",
-    h1: "Smart Contract Upgrade Patterns: UUPS, Transparent, Beacon and Diamond Proxies",
+    h1: "Smart Contract Upgrade Patterns: UUPS, Transparent, Beacon, Diamond",
     path: "/services/smart-contract-upgrade-patterns",
     navLabel: "Smart Contract Upgrade Patterns",
     kicker: "Smart Contract Development",
@@ -6608,7 +6644,7 @@ export const PAGES = [
   {
     key: "employee-stock-option-tokenization-esop",
     source: "employee-stock-option-tokenization-esop-seo/11-page-content.md",
-    h1: "Employee Stock Option Tokenization: On-Chain Equity Records, Vesting and Token Grants",
+    h1: "Employee Stock Option Tokenization: On-Chain Equity and Vesting",
     path: "/services/employee-stock-option-tokenization-esop",
     navLabel: "ESOP Tokenization",
     kicker: "Asset Tokenization",
@@ -6648,7 +6684,7 @@ export const PAGES = [
   {
     key: "blockchain-development-publishing-ebooks",
     source: "blockchain-development-publishing-ebooks-seo/11-page-content.md",
-    h1: "Blockchain Development for Book Publishing: eBook Licences, Author Royalties and Rights Records",
+    h1: "Blockchain Development for Book Publishing: Licences and Royalties",
     path: "/services/blockchain-development-publishing-ebooks",
     navLabel: "Blockchain for Book Publishing",
     kicker: "Industry Solutions",
@@ -6688,7 +6724,7 @@ export const PAGES = [
   {
     key: "blockchain-nonprofit-donor-engagement",
     source: "blockchain-nonprofit-donor-engagement-seo/11-page-content.md",
-    h1: "Blockchain for Nonprofit Donor Engagement: Crypto Donations, Receipts and Impact Updates",
+    h1: "Blockchain for Nonprofit Donor Engagement: Donations and Receipts",
     path: "/services/blockchain-nonprofit-donor-engagement",
     navLabel: "Blockchain Donor Engagement",
     kicker: "Industry Solutions",
@@ -6728,7 +6764,7 @@ export const PAGES = [
   {
     key: "blockchain-regenerative-agriculture",
     source: "blockchain-regenerative-agriculture-seo/11-page-content.md",
-    h1: "Blockchain for Regenerative Agriculture: Practice Verification, Soil Carbon MRV and Credits",
+    h1: "Blockchain for Regenerative Agriculture: Practice and Soil Carbon MRV",
     path: "/services/blockchain-regenerative-agriculture",
     navLabel: "Blockchain for Regenerative Agriculture",
     kicker: "Industry Solutions",
@@ -6768,7 +6804,7 @@ export const PAGES = [
   {
     key: "blockchain-p2p-lending-platform",
     source: "blockchain-p2p-lending-platform-seo/11-page-content.md",
-    h1: "Blockchain P2P Lending Platform Development: Matching, Loan Notes, Servicing and Collections",
+    h1: "Blockchain P2P Lending Platform Development: Loan Notes and Servicing",
     path: "/services/blockchain-p2p-lending-platform",
     navLabel: "P2P Lending Platform Development",
     kicker: "Industry Solutions",
@@ -6848,7 +6884,7 @@ export const PAGES = [
   {
     key: "nft-game-asset-royalties",
     source: "nft-game-asset-royalties-seo/11-page-content.md",
-    h1: "NFT Royalties for Game Assets: In-Game Markets, Creator Shares and ERC-2981",
+    h1: "NFT Royalties for Game Assets: In-Game Markets and ERC-2981",
     path: "/services/nft-game-asset-royalties",
     navLabel: "NFT Royalties for Game Assets",
     kicker: "GameFi",
@@ -6888,7 +6924,7 @@ export const PAGES = [
   {
     key: "defi-stablecoin-mechanisms",
     source: "defi-stablecoin-mechanisms-seo/11-page-content.md",
-    h1: "Stablecoin Mechanisms: How Each Design Holds Its Peg, and How We Build One",
+    h1: "Stablecoin Mechanisms: How Each Design Holds Its Peg",
     path: "/services/defi-stablecoin-mechanisms",
     navLabel: "Stablecoin Mechanisms",
     kicker: "DeFi Development",
@@ -6928,7 +6964,7 @@ export const PAGES = [
   {
     key: "social-recovery-wallet",
     source: "social-recovery-wallet-seo/11-page-content.md",
-    h1: "Social Recovery Wallet Development: Guardians, Recovery Delays and Smart Accounts",
+    h1: "Social Recovery Wallet Development: Guardians and Recovery Delays",
     path: "/services/social-recovery-wallet",
     navLabel: "Social Recovery Wallet",
     kicker: "Wallet Security",
@@ -6968,7 +7004,7 @@ export const PAGES = [
   {
     key: "crypto-wallet-push-notifications",
     source: "crypto-wallet-push-notifications-seo/11-page-content.md",
-    h1: "Crypto Wallet Push Notifications: Transaction Alerts, Security Alerts and Privacy",
+    h1: "Crypto Wallet Push Notifications: Transaction and Security Alerts",
     path: "/services/crypto-wallet-push-notifications",
     navLabel: "Crypto Wallet Push Notifications",
     kicker: "Wallet Infrastructure",
@@ -7008,7 +7044,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-fort-collins",
     source: "blockchain-development-company-fort-collins-seo/11-page-content.md",
-    h1: "Blockchain Development Company for Fort Collins: Research, Manufacturing and Agtech Records",
+    h1: "Blockchain Development Company for Fort Collins: Agtech Records",
     path: "/services/blockchain-development-company-fort-collins",
     navLabel: "Blockchain Development in Fort Collins",
     kicker: "Fort Collins, Colorado",
@@ -7047,7 +7083,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-huntsville",
     source: "blockchain-development-company-huntsville-seo/11-page-content.md",
-    h1: "Blockchain Development Company for Huntsville: Part Traceability, Test Records and Controlled-Data Design",
+    h1: "Blockchain Development Company for Huntsville: Parts Traceability",
     path: "/services/blockchain-development-company-huntsville",
     navLabel: "Blockchain Development in Huntsville",
     kicker: "Huntsville, Alabama",
@@ -7086,7 +7122,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-shreveport",
     source: "blockchain-development-company-shreveport-seo/11-page-content.md",
-    h1: "Blockchain Development Company for Shreveport-Bossier: Gas Royalty Records, Healthcare Credentials and Freight Custody",
+    h1: "Blockchain Development Company for Shreveport: Royalty Records",
     path: "/services/blockchain-development-company-shreveport",
     navLabel: "Blockchain Development in Shreveport",
     kicker: "Shreveport, Louisiana",
@@ -7125,7 +7161,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-laredo",
     source: "blockchain-development-company-laredo-seo/11-page-content.md",
-    h1: "Blockchain Development Company for Laredo: Cross-Border Shipment Records, USMCA Origin Files and Freight Settlement",
+    h1: "Blockchain Development Company for Laredo: Cross-Border Records",
     path: "/services/blockchain-development-company-laredo",
     navLabel: "Blockchain Development in Laredo",
     kicker: "Laredo, Texas",
@@ -7164,7 +7200,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-corpus-christi",
     source: "blockchain-development-company-corpus-christi-seo/11-page-content.md",
-    h1: "Blockchain Development Company for Corpus Christi: Export Cargo Records, Inspection Evidence and LNG Methane Data",
+    h1: "Blockchain Development Company for Corpus Christi: Export Records",
     path: "/services/blockchain-development-company-corpus-christi",
     navLabel: "Blockchain Development in Corpus Christi",
     kicker: "Corpus Christi, Texas",
@@ -7203,7 +7239,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-knoxville",
     source: "blockchain-development-company-knoxville-seo/11-page-content.md",
-    h1: "Blockchain Development Company for Knoxville: Nuclear Supplier Quality Records, Dedication Evidence and Defect Notice Trails",
+    h1: "Blockchain Development Company for Knoxville: Nuclear Supplier Records",
     path: "/services/blockchain-development-company-knoxville",
     navLabel: "Blockchain Development in Knoxville",
     kicker: "Knoxville, Tennessee",
@@ -7242,7 +7278,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-chattanooga",
     source: "blockchain-development-company-chattanooga-seo/11-page-content.md",
-    h1: "Blockchain Development Company for Chattanooga: Freight Claim Records, Delivery Exceptions and Salvage Trails",
+    h1: "Blockchain Development Company for Chattanooga: Freight Claim Records",
     path: "/services/blockchain-development-company-chattanooga",
     navLabel: "Blockchain Development in Chattanooga",
     kicker: "Chattanooga, Tennessee",
@@ -7281,7 +7317,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-tallahassee",
     source: "blockchain-development-company-tallahassee-seo/11-page-content.md",
-    h1: "Blockchain Development Company for Tallahassee: Contractor Public Records, Request Trails and End-of-Contract Transfers",
+    h1: "Blockchain Development Company for Tallahassee: Contractor Records",
     path: "/services/blockchain-development-company-tallahassee",
     navLabel: "Blockchain Development in Tallahassee",
     kicker: "Tallahassee, Florida",
@@ -7320,7 +7356,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-fort-lauderdale",
     source: "blockchain-development-company-fort-lauderdale-seo/11-page-content.md",
-    h1: "Blockchain Development Company for Fort Lauderdale: Vessel Records From Listing to Closing, With Liens, Surveys and Refits",
+    h1: "Blockchain Development Company for Fort Lauderdale: Vessel Records",
     path: "/services/blockchain-development-company-fort-lauderdale",
     navLabel: "Blockchain Development in Fort Lauderdale",
     kicker: "Fort Lauderdale, Florida",
@@ -7365,7 +7401,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-augusta",
     source: "blockchain-development-company-augusta-seo/11-page-content.md",
-    h1: "Blockchain Development Company for Augusta: Security Incident Records From First Alert to Breach Notice",
+    h1: "Blockchain Development Company for Augusta: Security Incident Records",
     path: "/services/blockchain-development-company-augusta",
     navLabel: "Blockchain Development in Augusta",
     kicker: "Augusta, Georgia",
@@ -7410,7 +7446,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-west-palm-beach",
     source: "blockchain-development-company-west-palm-beach-seo/11-page-content.md",
-    h1: "Blockchain Development Company for West Palm Beach: One Record per Fund Commitment, From Capital Call to Distribution",
+    h1: "Blockchain Development Company for West Palm Beach: Fund Records",
     path: "/services/blockchain-development-company-west-palm-beach",
     navLabel: "Blockchain Development in West Palm Beach",
     kicker: "West Palm Beach, Florida",
@@ -7455,7 +7491,7 @@ export const PAGES = [
   {
     key: "blockchain-private-equity-venture-capital",
     source: "blockchain-private-equity-venture-capital-seo/11-page-content.md",
-    h1: "Private Equity and Venture Capital Fund Tokenization: LP Interests, Feeder Vehicles and Transfer Rules",
+    h1: "Private Equity and Venture Capital Fund Tokenization: LP Interests",
     path: "/services/blockchain-private-equity-venture-capital",
     navLabel: "PE and VC Fund Tokenization",
     kicker: "Asset Tokenization",
@@ -7500,7 +7536,7 @@ export const PAGES = [
   {
     key: "blockchain-data-marketplace-platform",
     source: "blockchain-data-marketplace-platform-seo/11-page-content.md",
-    h1: "Blockchain Data Marketplace Development: Dataset Licences, Payments and Compute-to-Data",
+    h1: "Blockchain Data Marketplace Development: Licences and Compute-to-Data",
     path: "/services/blockchain-data-marketplace-platform",
     navLabel: "Blockchain Data Marketplace",
     kicker: "Enterprise Blockchain",
@@ -7545,7 +7581,7 @@ export const PAGES = [
   {
     key: "blockchain-real-estate-crowdfunding",
     source: "blockchain-real-estate-crowdfunding-seo/11-page-content.md",
-    h1: "Blockchain Real Estate Crowdfunding: Reg CF and Reg A+ Platforms With On-Chain Investor Records",
+    h1: "Blockchain Real Estate Crowdfunding: Reg CF and Reg A+ Platforms",
     path: "/services/blockchain-real-estate-crowdfunding",
     navLabel: "Real Estate Crowdfunding on Blockchain",
     kicker: "Asset Tokenization",
@@ -7590,7 +7626,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-greensboro",
     source: "blockchain-development-company-greensboro-seo/11-page-content.md",
-    "h1": "Blockchain Development Company for Greensboro: One Record per Fiber Claim, From Yarn Lot to Garment Label",
+    "h1": "Blockchain Development Company for Greensboro: Fiber Claim Records",
     path: "/services/blockchain-development-company-greensboro",
     navLabel: "Blockchain Development in Greensboro",
     kicker: "Greensboro, North Carolina",
@@ -7635,7 +7671,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-winston-salem",
     source: "blockchain-development-company-winston-salem-seo/11-page-content.md",
-    "h1": "Blockchain Development Company for Winston-Salem: One Record per Research Specimen, From Signed Consent to Last Aliquot",
+    "h1": "Blockchain Development Company for Winston-Salem: Specimen Records",
     path: "/services/blockchain-development-company-winston-salem",
     navLabel: "Blockchain Development in Winston-Salem",
     kicker: "Winston-Salem, North Carolina",
@@ -7680,7 +7716,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-columbia-sc",
     source: "blockchain-development-company-columbia-sc-seo/11-page-content.md",
-    "h1": "Blockchain Development Company for Columbia, SC: Third-Party Administrator Records, From Premium Received to Claim Paid",
+    "h1": "Blockchain Development Company for Columbia, SC: Insurance TPA Records",
     path: "/services/blockchain-development-company-columbia-sc",
     navLabel: "Blockchain Development in Columbia, SC",
     kicker: "Columbia, South Carolina",
@@ -7725,7 +7761,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-savannah",
     source: "blockchain-development-company-savannah-seo/11-page-content.md",
-    "h1": "Blockchain Development Company for Savannah: Container Demurrage and Detention Records, From Free Time to Invoice Dispute",
+    "h1": "Blockchain Development Company for Savannah: Demurrage Records",
     path: "/services/blockchain-development-company-savannah",
     navLabel: "Blockchain Development in Savannah",
     kicker: "Savannah, Georgia",
@@ -7770,7 +7806,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-brownsville",
     source: "blockchain-development-company-brownsville-seo/11-page-content.md",
-    "h1": "Blockchain Development Company for Brownsville: Ship Recycling Records, From Hazardous Materials to Scrap Steel Sale",
+    "h1": "Blockchain Development Company for Brownsville: Ship Recycling Records",
     path: "/services/blockchain-development-company-brownsville",
     navLabel: "Blockchain Development in Brownsville",
     kicker: "Brownsville, Texas",
@@ -7815,7 +7851,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-huntington-beach",
     source: "blockchain-development-company-huntington-beach-seo/11-page-content.md",
-    "h1": "Blockchain Development Company for Huntington Beach: Old Oil Well Records, From Plugging to Building Over the Site",
+    "h1": "Blockchain Development Company for Huntington Beach: Oil Well Records",
     path: "/services/blockchain-development-company-huntington-beach",
     navLabel: "Blockchain Development in Huntington Beach",
     kicker: "Huntington Beach, California",
@@ -7976,7 +8012,7 @@ export const PAGES = [
   {
     key: "comparison-hardhat-vs-foundry",
     source: "hardhat-vs-foundry-seo/11-page-content.md",
-    h1: "Hardhat vs Foundry: Which Solidity Development Framework Should You Choose?",
+    h1: "Hardhat vs Foundry: Which Solidity Framework Should You Choose?",
     path: "/comparison/hardhat-vs-foundry",
     navLabel: "Hardhat vs Foundry",
     kicker: "Comparison",
@@ -7989,7 +8025,7 @@ export const PAGES = [
       description:
         "Compare Hardhat 3 and Foundry for Solidity testing, fuzzing, deployment, debugging and team workflows, and find the right framework for your project.",
     },
-    dates: { published: "2025-06-23", modified: "2026-12-11" },
+    dates: { published: "2025-06-23", modified: "2026-12-18" },
     schema: "article",
     imageDir: "comparison/hardhat-vs-foundry",
     og: "og-hardhat-vs-foundry.webp",

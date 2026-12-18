@@ -2,7 +2,7 @@
 
 > ClickMasters is a blockchain development company for businesses and startups. We design, build and secure smart contracts, decentralized apps (dApps), wallets, exchanges, tokenization platforms and enterprise blockchain systems, and support them after launch.
 
-The case studies on this site are illustrative scenarios with modeled figures, not verified client results. Cost figures are indicative ranges, not quotes. Contact: sales@clickmastersblockchaintechnologies.com, +1 (325) 202-4074 or https://clickmastersblockchaintechnologies.com/contact
+The case studies on this site are illustrative scenarios that show how a project could be designed; they are not verified client results. Cost figures are indicative ranges, not quotes. Contact: sales@clickmastersblockchaintechnologies.com, +1 (325) 202-4074 or https://clickmastersblockchaintechnologies.com/contact
 
 ## Services
 
@@ -18,7 +18,7 @@ The case studies on this site are illustrative scenarios with modeled figures, n
 - [Web3 development](https://clickmastersblockchaintechnologies.com/services/web3-development-company): full-stack Web3 applications
 - [Blockchain consulting](https://clickmastersblockchaintechnologies.com/services/blockchain-consulting): feasibility, platform selection and vendor review
 - [Post-launch support](https://clickmastersblockchaintechnologies.com/services/blockchain-post-launch-support): monitoring, maintenance and upgrades
-- [All services](https://clickmastersblockchaintechnologies.com/service)
+- [All services](https://clickmastersblockchaintechnologies.com/services)
 
 ## Industries and technologies
 
@@ -28,7 +28,7 @@ The case studies on this site are illustrative scenarios with modeled figures, n
 ## Guides and reference
 
 - [Cost guides](https://clickmastersblockchaintechnologies.com/cost): indicative costs by project type
-- [Comparisons](https://clickmastersblockchaintechnologies.com/comparison): platforms, standards and tools compared
+- [Blockchain comparisons](https://clickmastersblockchaintechnologies.com/comparison): platforms, standards and tools compared
 - [How-to guides](https://clickmastersblockchaintechnologies.com/howto)
 - [Development process](https://clickmastersblockchaintechnologies.com/process)
 - [Glossary](https://clickmastersblockchaintechnologies.com/glossary)
@@ -40,7 +40,7 @@ The case studies on this site are illustrative scenarios with modeled figures, n
 
 - [About](https://clickmastersblockchaintechnologies.com/about)
 - [Why choose ClickMasters](https://clickmastersblockchaintechnologies.com/services/why-choose-clickmasters)
-- [Case studies](https://clickmastersblockchaintechnologies.com/case-studies): illustrative scenarios, public deployments and failed projects
+- [Case studies](https://clickmastersblockchaintechnologies.com/case-studies): illustrative project scenarios (not verified client work)
 - [Contact](https://clickmastersblockchaintechnologies.com/contact)
 
 ## Optional

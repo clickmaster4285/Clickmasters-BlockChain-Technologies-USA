@@ -2,7 +2,7 @@
 // Usage: node scripts/content-images/generate.mjs [page-slug ...]
 // Output: public/images/<slug>/<file>.webp (+ optional .svg) and content/<dir>/10-images.md
 import sharp from "sharp";
-import { writeAvifVariants } from "./avif.mjs";
+import { writeAvifVariants, writeWebpFallback } from "./avif.mjs";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -64,6 +64,7 @@ for (const pf of pageFiles) {
         .toFile(path.join(outDir, `${base}-1920.webp`));
       // AVIF 4:4:4 copies (1280/1920px) that Figure serves via <picture>.
       await writeAvifVariants(webpPath, { force: true });
+      await writeWebpFallback(webpPath, { force: true });
     }
     if (img.alsoSvg) await fs.writeFile(path.join(outDir, `${base}.svg`), svg);
     const kb = ((await fs.stat(webpPath)).size / 1024).toFixed(0);

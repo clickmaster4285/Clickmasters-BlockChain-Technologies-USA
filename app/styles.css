@@ -2215,3 +2215,89 @@
   .cms-pad { padding-top: var(--cms-pt); padding-bottom: var(--cms-pb); }
 }
 .cms-surface-primary .cms-btn-primary { color: #92400e; }
+
+
+/*
+ * Content-page block styles (components/content-page/Blocks.tsx). Each rule
+ * @applies exactly the utilities the elements carried inline. A long article
+ * repeats these hundreds of times, and every class string is sent twice
+ * (HTML + RSC payload), so short names cut 15-20% of the page weight
+ * (Dec 2026 audit PF-05). Parent [&_p]:… overrides still win: they are
+ * utilities, a later layer.
+ */
+@layer components {
+  .cp-p {
+    @apply my-4 text-[1.02rem] leading-8 text-text-secondary;
+  }
+  .cp-b {
+    @apply font-semibold text-text-primary;
+  }
+  .cp-a {
+    @apply font-medium text-amber-700 underline decoration-amber-base/30 underline-offset-[3px] transition-colors hover:text-amber-900 hover:decoration-amber-base;
+  }
+  .cp-code {
+    @apply rounded-md border border-amber-base/15 bg-amber-base/[0.07] px-1.5 py-0.5 font-mono text-[0.86em] text-amber-800;
+  }
+  /* List markers are ::before boxes placed where the old flex layout put
+     its marker element (number: 28px badge, 2px down, 16px gap; dot: 6px,
+     11px down, 12px gap), so list items need no wrapper elements. */
+  .cp-oli {
+    @apply relative min-h-[30px] pl-11 leading-7 text-text-secondary;
+  }
+  .cp-oli::before {
+    content: attr(data-n);
+    @apply absolute top-0.5 left-0 flex h-7 w-7 items-center justify-center rounded-full bg-amber-base/10 text-xs font-bold text-amber-700 ring-1 ring-amber-base/25;
+  }
+  .cp-uli {
+    @apply relative pl-[18px] leading-7 text-text-secondary;
+  }
+  .cp-uli::before {
+    content: "";
+    @apply absolute top-[11px] left-0 h-1.5 w-1.5 rounded-full bg-amber-base;
+  }
+  .cp-uli-n::before {
+    @apply bg-silver-mid;
+  }
+  .cp-tr {
+    @apply border-t border-slate-200 odd:bg-white even:bg-slate-50/70;
+  }
+  .cp-rh {
+    @apply px-4 py-3.5 align-top font-semibold text-text-primary;
+  }
+  .cp-td {
+    @apply px-4 py-3.5 align-top leading-6 text-text-secondary;
+  }
+}
+
+/*
+ * /services hub cards (components/service/ServiceCard.tsx): the same
+ * utilities the card carried inline, moved here because the hub renders
+ * 100+ cards (Dec 2026 audit PF-05). The arrow is lucide's arrow-right drawn
+ * as a CSS mask, so it no longer ships as a client icon per card.
+ */
+@layer components {
+  .svc-link {
+    @apply block h-full rounded-2xl focus:outline-none focus-visible:ring focus-visible:ring-amber-base;
+  }
+  .svc-card {
+    @apply flex h-full flex-col rounded-2xl border border-border bg-surface p-6;
+  }
+  .svc-eyebrow {
+    @apply font-mono text-xs text-primary;
+  }
+  .svc-title {
+    @apply mt-3 text-xl font-semibold;
+  }
+  .svc-short {
+    @apply mt-3 text-sm text-muted-foreground;
+  }
+  .svc-more {
+    @apply mt-auto inline-flex items-center gap-2 pt-4 text-sm font-semibold text-amber-base;
+  }
+  .svc-more::after {
+    content: "";
+    @apply h-4 w-4 shrink-0 bg-current;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14'/%3E%3Cpath d='m12 5 7 7-7 7'/%3E%3C/svg%3E")
+      center / contain no-repeat;
+  }
+}

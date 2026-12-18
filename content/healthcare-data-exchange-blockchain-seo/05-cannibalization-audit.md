@@ -50,7 +50,7 @@
 3. **`/hire/top-blockchain-use-cases-healthcare`** exists in `data/hire.js` but returns 404; remove the entry or fix the route.
 4. **Industry page (`/industries/blockchain-development-healthcare`) renders NDA and fixed-scope claims** (checked 8 Dec 2026): the trust bullet "Mutual NDA before the first call", the CTA "with a mutual NDA signed before the call", and "fixed-scope proposal" three times. The owner rejected NDA claims and fixed-price scoping, so these should be removed from `content/blockchain-development-healthcare-seo/11-page-content.md` and rebuilt. Its source also contains Clickmasters price ranges (assessment, pilot, implementation, network, running costs) that are not marked as coming from a `/cost` page; confirm them against the owner's pricing rule. Not actioned (out of scope).
 5. **Related-card pools** on this URL (legacy template) included unrelated guides (crypto exchange how-to, supply chain ROI calculator, government procurement case study); the content-page template replaces them here, but the same pools may appear on other legacy healthcare pages.
-6. **Style guide conflict (carried over):** `CLICKMASTERS_CONTENT_STYLE_GUIDE.md` still requires an NDA line; the owner rejected it. This page has none.
+6. **Style guide conflict (carried over):** `md/CLICKMASTERS_CONTENT_STYLE_GUIDE.md` still requires an NDA line; the owner rejected it. This page has none.
 
 ---
 
@@ -81,4 +81,4 @@ The brief's suggested title ("Healthcare Blockchain Development for Data Exchang
 
 ### Future blog cluster
 
-See file 12. None of the proposed articles exists yet; `data/blogs.ts` and `BlogUrls.md` have no healthcare posts, so there is no current overlap. Each article's primary keyword was chosen so it does not collide with this page or the pillar.
+See file 12. None of the proposed articles exists yet; `data/blogs.ts` and `md/BlogUrls.md` have no healthcare posts, so there is no current overlap. Each article's primary keyword was chosen so it does not collide with this page or the pillar.

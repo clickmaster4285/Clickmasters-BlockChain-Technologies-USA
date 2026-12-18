@@ -12,7 +12,7 @@ Regulatory statements are labelled as binding rule (statute, CFR), recommendatio
 Author: Clickmasters Blockchain Team · Published 16 December 2026
 -->
 
-# How to Run a Pharmaceutical Supply Chain Traceability Drill: A Practical Guide to Recall Readiness
+# How to Run a Pharmaceutical Supply Chain Traceability Drill
 
 **A pharmaceutical traceability drill, often run as a mock recall, tests whether your company can find every place a lot went, retrieve the transaction records behind each shipment, and get answers from trading partners fast enough to act. It uses a real lot and real records but moves no product. The drill measures what your systems and partners actually return under time pressure, which is often different from what the procedures say they will return.**
 

@@ -8,7 +8,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { writeAvifVariants } from "./avif.mjs";
+import { writeAvifVariants, writeWebpFallback } from "./avif.mjs";
 
 const root = path.resolve(
   path.dirname(fileURLToPath(import.meta.url)),
@@ -41,16 +41,18 @@ const masters = files.filter(
 );
 
 let i = 0,
-  written = 0;
+  written = 0,
+  webpWritten = 0;
 await Promise.all(
   Array.from({ length: concurrency }, async () => {
     while (i < masters.length) {
       const m = masters[i++];
       const n = await writeAvifVariants(m, { force });
       written += n;
+      webpWritten += await writeWebpFallback(m, { force });
     }
   }),
 );
 console.log(
-  `${masters.length} diagrams checked, ${written} AVIF files written`,
+  `${masters.length} diagrams checked, ${written} AVIF and ${webpWritten} WebP fallback files written`,
 );

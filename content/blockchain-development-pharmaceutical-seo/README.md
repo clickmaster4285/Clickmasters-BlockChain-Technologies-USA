@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-development-pharmaceutical.mjs`
 
 - **SEO title (56, 544px):** Pharmaceutical Blockchain for DSCSA & GMP | Clickmasters (no override existed; legacy title "Blockchain for Pharmaceutical Manufacturers — GMP and CMC Data Integrity")
 - **Meta description (149):** Pharmaceutical blockchain development for DSCSA: package-level tracing, product verification, saleable returns, suspect product records and GMP data.
-- **H1 (90):** Pharmaceutical Blockchain Development: DSCSA Tracing, Product Verification and GMP Records
+- **H1 (90):** Pharmaceutical Blockchain Development: DSCSA Tracing and GMP Records
 
 ## Key decisions
 

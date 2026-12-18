@@ -2,7 +2,7 @@
 
 **Page:** https://clickmastersblockchaintechnologies.com/blogs/patient-consent-management-blockchain (supports /services/healthcare-data-exchange-blockchain)
 **Prepared:** 12 December 2026
-**Status:** written, 5 images generated, registered (`pages.mjs`, `data/content-pages/index.ts`, `data/blogs.ts`, title override, `BlogUrls.md`), production build passes, checked locally on :3110. Not committed or deployed.
+**Status:** written, 5 images generated, registered (`pages.mjs`, `data/content-pages/index.ts`, `data/blogs.ts`, title override, `md/BlogUrls.md`), production build passes, checked locally on :3110. Not committed or deployed.
 
 Article #1 of the cluster planned in `content/healthcare-data-exchange-blockchain-seo/12-supporting-blog-cluster.md`.
 
@@ -18,7 +18,7 @@ Article #1 of the cluster planned in `content/healthcare-data-exchange-blockchai
 
 - **SEO title (override):** Patient Consent Management on Blockchain | Clickmasters (passes the 561px check)
 - **Meta description (153):** Patient consent management on blockchain: the consent record, revocation, emergency access, conflicts, FHIR Consent mapping and when not to use a ledger.
-- **H1:** Patient Consent Management on Blockchain: How a Shared Consent Registry Works
+- **H1:** Patient Consent Management on Blockchain: A Shared Consent Registry
 - **Length:** about 5,000 words of prose; 16 sections; 10 FAQs; 22-minute read.
 
 **Checks (12 Dec 2026):**

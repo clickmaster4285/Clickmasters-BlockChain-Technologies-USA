@@ -12,7 +12,7 @@ Author: Clickmasters Blockchain Team · Published 11 December 2026
 Company claims limited to "since 2022". No invented features, statistics, prices or case studies. Buyback numbers are labelled illustrative. Not legal, tax or investment advice; we are not a broker-dealer, transfer agent or law firm.
 -->
 
-# Tokenized Real Estate Liquidity: Why Property Tokens Rarely Trade, and How to Design the Exits
+# Tokenized Real Estate Liquidity: Why Property Tokens Rarely Trade
 
 **Tokenized real estate is easier to transfer than a traditional LLC interest, but it is not liquid in the way a listed stock is. The best study of tokenized rental homes found that ownership of a property token changed hands about once a year on average. Most US property tokens are restricted securities that only eligible investors may buy, usually after a holding period, and there are few licensed venues where they can trade. Investors mostly exit when the property is sold or refinanced, or through a buyback that the sponsor funds. A platform can make transfers possible and orderly. It cannot create buyers.**
 

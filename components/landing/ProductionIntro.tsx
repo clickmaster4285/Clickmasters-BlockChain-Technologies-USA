@@ -25,7 +25,12 @@ const PILLARS = [
   {
     icon: ShieldCheck,
     title: "Security reviews",
-    text: "Threat modelling, internal review and audit-ready delivery for contracts that hold real value.",
+    text: "Threat modelling, internal review and audit-ready delivery: how a",
+    link: {
+      href: "/services/smart-contract-development",
+      label: "smart contract development company",
+    },
+    after: "should treat contracts that hold real value.",
   },
   {
     icon: MessagesSquare,
@@ -63,7 +68,7 @@ export function ProductionIntro() {
         <div className="lg:sticky lg:top-28 lg:self-start">
           <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-amber-700">
             <span className="h-px w-8 bg-amber-500" aria-hidden="true" />
-            Production-ready blockchain solutions
+            Blockchain development company · USA market
           </p>
           <h2
             id="about-intro-title"
@@ -103,6 +108,13 @@ export function ProductionIntro() {
               security reviews, and reliable communication to deliver blockchain
               technology solutions built for real business needs, not short-term
               demos.
+            </p>
+            <p>
+              If you are comparing top blockchain development companies, look
+              past the logo wall: ask who writes the contracts, how they are
+              tested, and who supports them after launch. That is how we work as
+              a blockchain development company in the USA market, and it is what
+              we put in writing before a project starts.
             </p>
           </div>
 
@@ -173,6 +185,18 @@ export function ProductionIntro() {
                 </h3>
                 <p className="mt-2 text-[15px] leading-7 text-slate-600">
                   {p.text}
+                  {"link" in p && p.link && (
+                    <>
+                      {" "}
+                      <Link
+                        href={p.link.href}
+                        className="font-semibold text-amber-700 underline decoration-amber-300 underline-offset-2 hover:text-amber-800"
+                      >
+                        {p.link.label}
+                      </Link>{" "}
+                      {p.after}
+                    </>
+                  )}
                 </p>
               </li>
             );

@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-development-company-huntington-
 
 - **SEO title (57, 537px):** Blockchain Development in Huntington Beach | Clickmasters (existing override kept; the primary form would be 62 chars)
 - **Meta description (150):** Remote blockchain development for Huntington Beach: one shared record per old oil well, from plugging to leak tests and construction. No local office.
-- **H1:** Blockchain Development Company for Huntington Beach: Old Oil Well Records, From Plugging to Building Over the Site
+- **H1:** Blockchain Development Company for Huntington Beach: Oil Well Records
 
 ## Key decisions
 

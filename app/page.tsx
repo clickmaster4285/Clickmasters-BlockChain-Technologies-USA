@@ -1,5 +1,4 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
-import { CinematicEntry } from "@/components/landing/CinematicEntry";
 import { Navbar } from "@/components/landing/Navbar";
 import { ScrollProgress } from "@/components/landing/ScrollProgress";
 import { CursorGlow } from "@/components/landing/CursorGlow";
@@ -30,7 +29,7 @@ export const generateMetadata = () =>
   createPageMetadata({
     title: "Blockchain Development Company | Clickmasters",
     description:
-      "Explore blockchain development services for smart contracts, decentralized applications, and Web3 products.",
+      "Blockchain development company building custom smart contracts, dApps, wallets and private enterprise networks, from architecture to launch and support.",
     path: "/",
     image: heroSide,
   });
@@ -38,7 +37,6 @@ export const generateMetadata = () =>
 export default function Index() {
   return (
     <div className="min-h-screen bg-background text-foreground">
-      <CinematicEntry />
       <ScrollProgress />
       <CursorGlow />
       <Navbar />
@@ -65,11 +63,11 @@ export default function Index() {
         </Reveal>
         <Reveal>
           <Portfolio />
-        </Reveal>  
+        </Reveal>
         <Reveal>
           <Comparison />
         </Reveal>
-         <Reveal>
+        <Reveal>
           <Process />
         </Reveal>
         <Reveal>

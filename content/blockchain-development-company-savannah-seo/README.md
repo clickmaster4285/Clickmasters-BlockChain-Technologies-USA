@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-development-company-savannah.mj
 
 - **SEO title (54):** Savannah Blockchain Development Company | Clickmasters (was "Blockchain Development in Savannah, GA | Clickmasters")
 - **Meta description (150):** Remote blockchain development for Savannah importers and port users: one shared record per container, free time to demurrage invoice. No local office.
-- **H1:** Blockchain Development Company for Savannah: Container Demurrage and Detention Records, From Free Time to Invoice Dispute
+- **H1:** Blockchain Development Company for Savannah: Demurrage Records
 
 ## Key decisions
 

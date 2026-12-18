@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-development-sports.mjs` → `pu
 
 - **SEO title (59):** Blockchain for Sports: Fan Tokens, Ticketing | Clickmasters (was "Blockchain for Sports Teams and Leagues — Fan Tokens and Ticketing Integration", 79 chars)
 - **Meta description (155):** Blockchain for sports teams and leagues: fan tokens, digital tickets, collectibles and memorabilia records, built around 2026 SEC, FTC and ticketing rules.
-- **H1:** Blockchain for Sports Teams and Leagues: Fan Tokens, Ticketing and Collectibles
+- **H1:** Blockchain for Sports Teams: Fan Tokens, Ticketing and Collectibles
 
 ## Key decisions
 

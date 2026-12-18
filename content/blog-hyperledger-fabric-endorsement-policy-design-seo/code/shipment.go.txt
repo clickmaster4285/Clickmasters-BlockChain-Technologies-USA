@@ -1,0 +1,139 @@
+package main
+
+import (
+	"encoding/json"
+	"fmt"
+
+	"github.com/hyperledger/fabric-chaincode-go/v2/pkg/statebased"
+	"github.com/hyperledger/fabric-contract-api-go/v2/contractapi"
+)
+
+// Shipment is the shared record. Each custody handover changes which
+// organizations' peers must endorse the next write to this key.
+type Shipment struct {
+	ID          string `json:"id"`
+	SupplierMSP string `json:"supplierMsp"`
+	CarrierMSP  string `json:"carrierMsp"`
+	BuyerMSP    string `json:"buyerMsp"`
+	Status      string `json:"status"` // CREATED, IN_TRANSIT, DELIVERED
+}
+
+type ShipmentContract struct {
+	contractapi.Contract
+}
+
+// handoverPolicy builds a key-level policy that needs one peer from each
+// listed organization (statebased produces an all-of-N policy).
+// RoleTypePeer requires NodeOUs to be enabled in each org's MSP.
+func handoverPolicy(mspIDs ...string) ([]byte, error) {
+	ep, err := statebased.NewStateEP(nil)
+	if err != nil {
+		return nil, err
+	}
+	if err := ep.AddOrgs(statebased.RoleTypePeer, mspIDs...); err != nil {
+		return nil, err
+	}
+	return ep.Policy()
+}
+
+func callerMSP(ctx contractapi.TransactionContextInterface) (string, error) {
+	return ctx.GetClientIdentity().GetMSPID()
+}
+
+func (c *ShipmentContract) get(ctx contractapi.TransactionContextInterface, id string) (*Shipment, error) {
+	b, err := ctx.GetStub().GetState(id)
+	if err != nil {
+		return nil, err
+	}
+	if b == nil {
+		return nil, fmt.Errorf("shipment %s not found", id)
+	}
+	var s Shipment
+	if err := json.Unmarshal(b, &s); err != nil {
+		return nil, err
+	}
+	return &s, nil
+}
+
+// save writes the record and the key-level policy for its next write.
+func (c *ShipmentContract) save(ctx contractapi.TransactionContextInterface, s *Shipment, nextEndorsers ...string) error {
+	b, err := json.Marshal(s)
+	if err != nil {
+		return err
+	}
+	if err := ctx.GetStub().PutState(s.ID, b); err != nil {
+		return err
+	}
+	ep, err := handoverPolicy(nextEndorsers...)
+	if err != nil {
+		return err
+	}
+	return ctx.GetStub().SetStateValidationParameter(s.ID, ep)
+}
+
+// CreateShipment: only a supplier's client may call it. The first write of a
+// new key is validated against the chaincode-level (or collection) policy.
+func (c *ShipmentContract) CreateShipment(ctx contractapi.TransactionContextInterface, id, carrierMSP, buyerMSP string) error {
+	supplier, err := callerMSP(ctx)
+	if err != nil {
+		return err
+	}
+	existing, err := ctx.GetStub().GetState(id)
+	if err != nil {
+		return err
+	}
+	if existing != nil {
+		return fmt.Errorf("shipment %s already exists", id)
+	}
+	s := &Shipment{ID: id, SupplierMSP: supplier, CarrierMSP: carrierMSP, BuyerMSP: buyerMSP, Status: "CREATED"}
+	// Next write (pickup) needs both sides of the first handover.
+	return c.save(ctx, s, supplier, carrierMSP)
+}
+
+// ConfirmPickup: the carrier asserts custody. Validated against the key-level
+// policy set at creation: AND(supplier peer, carrier peer).
+func (c *ShipmentContract) ConfirmPickup(ctx contractapi.TransactionContextInterface, id string) error {
+	s, err := c.get(ctx, id)
+	if err != nil {
+		return err
+	}
+	caller, err := callerMSP(ctx)
+	if err != nil {
+		return err
+	}
+	if caller != s.CarrierMSP || s.Status != "CREATED" {
+		return fmt.Errorf("pickup not allowed for %s in status %s", caller, s.Status)
+	}
+	s.Status = "IN_TRANSIT"
+	// Next write (delivery) needs the carrier and the buyer.
+	return c.save(ctx, s, s.CarrierMSP, s.BuyerMSP)
+}
+
+// ConfirmReceipt: the buyer confirms delivery. Validated against
+// AND(carrier peer, buyer peer).
+func (c *ShipmentContract) ConfirmReceipt(ctx contractapi.TransactionContextInterface, id string) error {
+	s, err := c.get(ctx, id)
+	if err != nil {
+		return err
+	}
+	caller, err := callerMSP(ctx)
+	if err != nil {
+		return err
+	}
+	if caller != s.BuyerMSP || s.Status != "IN_TRANSIT" {
+		return fmt.Errorf("receipt not allowed for %s in status %s", caller, s.Status)
+	}
+	s.Status = "DELIVERED"
+	// Later corrections or disputes need the two commercial parties.
+	return c.save(ctx, s, s.SupplierMSP, s.BuyerMSP)
+}
+
+func main() {
+	cc, err := contractapi.NewChaincode(&ShipmentContract{})
+	if err != nil {
+		panic(err)
+	}
+	if err := cc.Start(); err != nil {
+		panic(err)
+	}
+}

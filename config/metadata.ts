@@ -185,7 +185,7 @@ const DESCRIPTION_OVERRIDES: Record<string, string> = {
     "Enterprise blockchain consulting: feasibility, platform selection, vendor evaluation and business cases. See deliverables and discuss your requirements.",
   // Handoff copy, trimmed to stay within 155 characters (audit fix, Dec 2026).
   "/services/blockchain-consulting":
-    "Evaluate blockchain feasibility, compare platforms and review vendors. See consulting deliverables and discuss enterprise requirements with ClickMasters.",
+    "Blockchain consulting services for feasibility, platform selection, architecture and vendor evaluation, with written deliverables your team can act on.",
 };
 
 /**

@@ -20,4 +20,4 @@
 | 11-page-content.md | Live source of the page |
 | registration.json | Where the page is registered |
 
-**Implementation:** `scripts/content-pages/pages.mjs` (entry `blog-web3-app-development-timeline`) → `data/content-pages/blog-web3-app-development-timeline.json`, `paths.json`, `data/content-pages/index.ts`; listing entry in `data/blogs.ts`; URL in `BlogUrls.md`. Images: `scripts/content-images/pages/blog-web3-app-development-timeline.mjs` → `public/images/blogs/web3-app-development-timeline/`.
+**Implementation:** `scripts/content-pages/pages.mjs` (entry `blog-web3-app-development-timeline`) → `data/content-pages/blog-web3-app-development-timeline.json`, `paths.json`, `data/content-pages/index.ts`; listing entry in `data/blogs.ts`; URL in `md/BlogUrls.md`. Images: `scripts/content-images/pages/blog-web3-app-development-timeline.mjs` → `public/images/blogs/web3-app-development-timeline/`.

@@ -45,9 +45,9 @@ export default {
         let body = pill(80, 200, "SCENARIO: PRICE −60% FROM LAUNCH", { size: 15, w: 1440, ls: 2, color: C.red, fill: "rgba(248,113,113,0.08)" });
         body += text(80, 300, "Daily flow once investor tokens unlock", { size: 22, weight: 600 });
         body += `<rect x="80" y="330" width="660" height="70" rx="8" fill="${C.red}" fill-opacity="0.18" stroke="${C.red}" stroke-width="2"/>`;
-        body += text(100, 375, "Investor selling ≈ 3×", { size: 22, weight: 700, fill: C.red });
+        body += text(100, 375, "Investor selling", { size: 22, weight: 700, fill: C.red });
         body += `<rect x="80" y="420" width="220" height="70" rx="8" fill="${C.green}" fill-opacity="0.16" stroke="${C.green}" stroke-width="2"/>`;
-        body += text(100, 465, "Buy demand 1×", { size: 20, weight: 700, fill: C.green });
+        body += text(100, 465, "Buy demand", { size: 20, weight: 700, fill: C.green });
         body += text(80, 560, "Without changes, a falling price would", { size: 19, fill: C.muted });
         body += text(80, 588, "have met a wave of unlocked supply.", { size: 19, fill: C.muted });
         body += arrow(780, 410, 860, 410);

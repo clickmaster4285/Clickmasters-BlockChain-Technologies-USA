@@ -51,7 +51,7 @@ Files:
 
 ### 3. Thin content (28)
 
-- 24 service pages were rewritten with researched, page-specific copy: 19 city pages and 5 topic pages, each with 4–6 sections and 3–4 FAQs. There are no office, client or statistic claims that couldn't be verified, and prices are the site's own indicative ranges. Details and factual corrections are in section 13 of `BLOCKCHAIN_SEO_FIX_REPORT.md`.
+- 24 service pages were rewritten with researched, page-specific copy: 19 city pages and 5 topic pages, each with 4–6 sections and 3–4 FAQs. There are no office, client or statistic claims that couldn't be verified, and prices are the site's own indicative ranges. Details and factual corrections are in section 13 of `md/BLOCKCHAIN_SEO_FIX_REPORT.md`.
 - The 3 `/faqs/` city duplicates 301 to their `/service/` pages.
 - The content-library hub now links to every section it describes. It also gained a "how to use this library" guide and a short FAQ.
 

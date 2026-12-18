@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/hardware-wallet-integration.mjs` → `publ
 
 - **SEO title (58):** Hardware Wallet Integration: Ledger, Trezor | Clickmasters
 - **Meta description (137):** Hardware wallet integration for wallets, exchanges and dApps: Ledger DMK, Trezor Connect 10, QR signers, PSBT and ERC-7730 clear signing.
-- **H1 (78):** Hardware Wallet Integration: Ledger, Trezor and QR Signers, With Clear Signing
+- **H1 (78):** Hardware Wallet Integration: Ledger, Trezor and QR Signers
 
 ## Key decisions
 

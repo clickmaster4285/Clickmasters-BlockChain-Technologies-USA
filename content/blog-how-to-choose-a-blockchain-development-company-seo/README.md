@@ -2,7 +2,7 @@
 
 **Page:** https://clickmastersblockchaintechnologies.com/blogs/how-to-choose-a-blockchain-development-company (supports /services/blockchain-development-services)
 **Prepared:** 12 December 2026
-**Status:** written, 4 images generated, registered (`pages.mjs`, `data/content-pages/index.ts`, `data/blogs.ts`, title override, `BlogUrls.md`), production build passes, verified on a local production server. **Not committed or deployed**: it goes live when you commit and deploy.
+**Status:** written, 4 images generated, registered (`pages.mjs`, `data/content-pages/index.ts`, `data/blogs.ts`, title override, `md/BlogUrls.md`), production build passes, verified on a local production server. **Not committed or deployed**: it goes live when you commit and deploy.
 
 | File | Contents |
 |---|---|

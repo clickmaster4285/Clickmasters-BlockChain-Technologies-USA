@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-p2p-lending-platform.mjs` → `
 
 - **SEO title (58):** Blockchain P2P Lending Platform Development | Clickmasters (was "Blockchain for Peer-to-Peer Lending Platforms — Decentralized Credit Scoring", 76 chars)
 - **Meta description (149):** P2P lending platform development for US marketplace lenders: borrower-lender matching, loan notes, servicing and collections on a shared loan record.
-- **H1:** Blockchain P2P Lending Platform Development: Matching, Loan Notes, Servicing and Collections
+- **H1:** Blockchain P2P Lending Platform Development: Loan Notes and Servicing
 
 ## Key decisions
 

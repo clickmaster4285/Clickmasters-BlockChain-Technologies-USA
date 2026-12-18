@@ -20,6 +20,6 @@
 | 11-page-content.md | Live source of the page |
 | registration.json | Where the page is registered |
 
-**Implementation:** `scripts/content-pages/pages.mjs` (entry `blog-ibc-relayer-troubleshooting`) → `data/content-pages/blog-ibc-relayer-troubleshooting.json`, `paths.json`, `data/content-pages/index.ts`; listing entry in `data/blogs.ts`; URL in `BlogUrls.md`. Images: `scripts/content-images/pages/blog-ibc-relayer-troubleshooting.mjs` → `public/images/blogs/ibc-relayer-troubleshooting/`.
+**Implementation:** `scripts/content-pages/pages.mjs` (entry `blog-ibc-relayer-troubleshooting`) → `data/content-pages/blog-ibc-relayer-troubleshooting.json`, `paths.json`, `data/content-pages/index.ts`; listing entry in `data/blogs.ts`; URL in `md/BlogUrls.md`. Images: `scripts/content-images/pages/blog-ibc-relayer-troubleshooting.mjs` → `public/images/blogs/ibc-relayer-troubleshooting/`.
 
 Hermes commands were verified against the documentation, not run against live chains. The service page was not changed (per brief); see the owner note in 01.

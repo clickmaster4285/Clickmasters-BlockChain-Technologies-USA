@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-development-company-brownsville
 
 - **SEO title (57):** Brownsville Blockchain Development Company | Clickmasters (was "Blockchain Development in Brownsville, TX | Clickmasters")
 - **Meta description (149):** Remote blockchain development for Brownsville ship recyclers: one shared record per vessel, hazardous materials to scrap steel sale. No local office.
-- **H1:** Blockchain Development Company for Brownsville: Ship Recycling Records, From Hazardous Materials to Scrap Steel Sale
+- **H1:** Blockchain Development Company for Brownsville: Ship Recycling Records
 
 ## Key decisions
 

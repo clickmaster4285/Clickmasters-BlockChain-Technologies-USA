@@ -13,7 +13,7 @@ Placeholders only: <CHAIN_ID>, <PORT_ID>, <CHANNEL_ID>, <CLIENT_ID>, <CONNECTION
 Author: Clickmasters Blockchain Team · Published 16 December 2026
 -->
 
-# IBC Relayer Troubleshooting: How to Diagnose Stuck Packets, Timeouts, and Client Errors on Cosmos Chains
+# IBC Relayer Troubleshooting: Stuck Packets, Timeouts, Client Errors
 
 **When IBC packets stop moving between two Cosmos chains, the cause is usually one of four things: the relayer is not running or cannot submit transactions, a light client has expired or been frozen, the channel or connection is no longer open, or the packets have run past their timeout. Each needs a different fix. Checking them in that order, with read-only queries first, tells you which one you have before you change anything.**
 

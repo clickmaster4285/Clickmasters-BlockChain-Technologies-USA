@@ -46,13 +46,13 @@ export default {
         });
         body += box(1250, 240, 270, 120, { title: "3–5 days", sub: "$30 + ~3% spread", titleSize: 30, subSize: 18, stroke: C.red });
         body += pill(80, 450, "AFTER: USDC RAIL", { size: 15, w: 230, ls: 1.5, color: C.green, fill: "rgba(52,211,153,0.08)" });
-        const after = [["US company", "Sends USDC on Polygon"], ["Contractor's Coins.ph", "USDC credited in minutes"], ["Pesos", "Converted at ~0.2%"]];
+        const after = [["US company", "Sends USDC on Polygon"], ["Contractor's Coins.ph", "USDC credited in minutes"], ["Pesos", "Converted by the off-ramp"]];
         after.forEach(([t, s], i) => {
           const x = 80 + i * 390;
           body += box(x, 500, 330, 120, { title: t, sub: s, titleSize: 22, subSize: 17, accent: i === 1 });
           if (i < 2) body += arrow(x + 336, 560, x + 384, 560, { color: C.green });
         });
-        body += box(1250, 500, 270, 120, { title: "~15 minutes", sub: "$0.0001 + ~0.2%", titleSize: 30, subSize: 18, stroke: C.green });
+        body += box(1250, 500, 270, 120, { title: "Minutes, not days", sub: "network fee + off-ramp spread", titleSize: 28, subSize: 18, stroke: C.green });
         body += text(80, 700, "Coins.ph is the BSP-licensed exchange the contractors used to cash out; it was not the client.", { size: 19, fill: C.muted });
         return frame({ kicker: K, title: "Wire route compared with the USDC rail", body });
       },

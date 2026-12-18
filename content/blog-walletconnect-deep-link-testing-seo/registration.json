@@ -2,5 +2,5 @@
   "key": "blog-walletconnect-deep-link-testing",
   "source": "blog-walletconnect-deep-link-testing-seo/11-page-content.md",
   "path": "/blogs/walletconnect-deep-link-testing",
-  "note": "Authoritative entry in scripts/content-pages/pages.mjs; also data/content-pages/index.ts, data/blogs.ts, BlogUrls.md."
+  "note": "Authoritative entry in scripts/content-pages/pages.mjs; also data/content-pages/index.ts, data/blogs.ts, md/BlogUrls.md."
 }

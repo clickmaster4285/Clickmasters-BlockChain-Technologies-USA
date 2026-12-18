@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-development-company-laredo.mjs`
 
 - **SEO title (52):** Laredo Blockchain Development Company | Clickmasters (was "Blockchain Development Company in Laredo | Clickmasters")
 - **Meta description (151):** Remote blockchain development for Laredo importers, carriers and forwarders: shared cross-border shipment records, USMCA origin files, no local office.
-- **H1:** Blockchain Development Company for Laredo: Cross-Border Shipment Records, USMCA Origin Files and Freight Settlement
+- **H1:** Blockchain Development Company for Laredo: Cross-Border Records
 
 ## Key decisions
 

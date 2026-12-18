@@ -14,9 +14,9 @@
 
 # Web3 Development Company for Products People Actually Use
 
-**We design and build decentralized applications end to end: the smart contracts, the web app on top of them, the wallet experience, and the infrastructure that keeps it all running after launch.**
+**As a Web3 development company, we design and build decentralized applications end to end: the smart contracts, the web app on top of them, the wallet experience, and the infrastructure that keeps it all running after launch.**
 
-ClickMasters is a Web3 development company for startups, protocols and established businesses that need a working product, not a proof of concept that stalls at the demo. Our Web3 development services cover architecture and chain selection, smart contract engineering, full-stack dApp development, wallet integration and post-launch operations. One team owns how the pieces fit together.
+ClickMasters is a Web3 development company for startups, protocols and established businesses that need a working product, not a proof of concept that stalls at the demo. Our Web3 development services cover architecture and chain selection, smart contract engineering, full-stack dApp development, wallet integration and post-launch operations. One team owns how the pieces fit together. For products serving users in the USA, we plan US compliance needs (securities, money transmission and sanctions screening) into the architecture from the first week.
 
 Some teams arrive with a whitepaper. Others have an existing app and want to add tokens, on-chain payments or wallet login. Either way, we start by deciding what actually needs to be on a blockchain, and what shouldn't be.
 
@@ -419,6 +419,20 @@ Alerts on unusual contract activity and admin actions. Pause mechanisms, where d
 
 ---
 
+## Web3 Development Company in the USA: What US Products Need
+
+If you are building for US users, regulation shapes the architecture as much as the chain does. As a Web3 development company serving clients across the USA, we flag these questions during discovery so your counsel can answer them before contracts are deployed. We work with US teams remotely (the US is our market focus, not an office location), with one accountable lead, written scope and regular progress updates. This is engineering context, not legal advice.
+
+- **Securities law (SEC).** Whether a token is a security depends on the facts, under the Howey test. If counsel says it is, the product may need transfer restrictions, investor accreditation checks or a permissioned token standard, and those have to be designed into the contracts.
+- **Money transmission (FinCEN and the states).** FinCEN's 2019 guidance on convertible virtual currency (FIN-2019-G001) says that people who only build a dApp are generally not money transmitters, but people who use it to move other people's value can be. State money transmitter licensing is a separate question. If your product takes custody of user funds, we design for that early, or design custody out.
+- **Sanctions screening (OFAC).** US businesses must not deal with sanctioned persons or addresses. Front ends and back ends often screen wallet addresses before accepting deposits or executing transfers.
+- **Payment stablecoins.** The GENIUS Act, signed in July 2025, created a federal framework for payment stablecoin issuers. If your product holds or moves stablecoins, check which ones your counsel is comfortable supporting.
+- **Privacy and records.** Anything written on-chain is public and permanent. Personal data stays off-chain, with only hashes or references on-chain.
+
+None of this means Web3 is off-limits in the US. It means the compliance decisions come first, and the contracts follow them.
+
+---
+
 ## Is Web3 the Right Fit for Your Product?
 
 You'll get a better result if we answer this honestly before any code is written.
@@ -581,6 +595,10 @@ No. We recommend an independent audit, by a separate firm, for any contract that
 ### Can you develop multi-chain Web3 applications?
 
 Yes. We design for multiple EVM networks, and we can support Solana where a project requires it. Deploying to several chains is straightforward. Moving assets or messages between them needs careful design, because cross-chain bridges add their own security risks. We plan that up front.
+
+### Do you work with US companies, and how do you handle US compliance?
+
+Yes. We build for companies in the USA and elsewhere. We don't give legal advice, but we raise the questions that affect the design (whether a token may be a security, whether the product touches money transmission, and how wallet addresses are screened against OFAC sanctions lists) and build what your counsel decides into the contracts and the application.
 
 ### Do you provide post-launch maintenance?
 

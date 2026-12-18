@@ -7617,6 +7617,11 @@ const rawServices: RawService[] = [
         href: "/blogs/blockchain-consortium-governance-for-banks",
         desc: "How banks govern shared networks: operating models, validators, upgrades, confidentiality, incidents and exit.",
       },
+      {
+        label: "Hyperledger Fabric endorsement policy design",
+        href: "/blogs/hyperledger-fabric-endorsement-policy-design",
+        desc: "How consortium decision rights become chaincode, collection and key-level endorsement policies.",
+      },
     ],
     cta: {
       text: "Book a Free Strategy Call →",
@@ -7725,6 +7730,13 @@ const rawServices: RawService[] = [
         question: "How long does a Hyperledger Fabric network take to set up?",
         answer:
           "From scratch with no prior Fabric experience: 4–6 weeks for a development network and basic chaincode. Production-ready network with HSM-backed CA, Kubernetes deployment, monitoring, and multi-organization onboarding: 10–16 weeks. Our pre-built Fabric deployment templates reduce this by 40–50%.",
+      },
+    ],
+    relatedGuides: [
+      {
+        label: "Hyperledger Fabric endorsement policy design",
+        href: "/blogs/hyperledger-fabric-endorsement-policy-design",
+        desc: "Turning multi-organization approval rules into chaincode, collection and key-level endorsement policies.",
       },
     ],
     cta: {

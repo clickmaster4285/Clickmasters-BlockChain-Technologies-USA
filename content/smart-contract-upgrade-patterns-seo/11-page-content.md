@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "upgradeable vs immutable smart contracts" (/com
 Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No clients or past projects claimed. Named products and incidents (OpenZeppelin, Parity, Wormhole, Immunefi, Audius) are public examples only, no relationship or involvement. Price: labelled starting points copied from /cost/smart-contract-development-cost. Code samples compiled with solc 0.8.28, OpenZeppelin Contracts 5.4.0 and Contracts Upgradeable 5.4.0, storage layout checked with the OpenZeppelin Upgrades Core validator; labelled illustrative, not tested or audited. External facts are dated and sourced (file 06).
 -->
 
-# Smart Contract Upgrade Patterns: UUPS, Transparent, Beacon and Diamond Proxies
+# Smart Contract Upgrade Patterns: UUPS, Transparent, Beacon, Diamond
 
 **Smart contract upgrade patterns are the ways a deployed contract's logic can be changed while its address, balances and data stay the same: a UUPS, transparent or beacon proxy, a diamond with many facets, or no proxy at all and a planned migration. This page compares them as they work in OpenZeppelin Contracts 5.x, shows the storage and initializer rules that keep upgrades from corrupting state or handing over control, and sets out the multisig, timelock and exit-window governance that makes an upgrade something users can see coming.**
 

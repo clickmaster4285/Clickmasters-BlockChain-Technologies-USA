@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-nonprofit-donor-engagement.mjs`
 
 - **SEO title (56):** Blockchain for Nonprofit Donor Engagement | Clickmasters (was "Blockchain for Nonprofits — Donor Engagement | Clickmasters", 60 chars, on the comparison article's head term)
 - **Meta description (153):** Blockchain for nonprofit donor engagement: crypto donations with correct IRS paperwork, impact updates donors can check, giving badges and donor privacy.
-- **H1:** Blockchain for Nonprofit Donor Engagement: Crypto Donations, Receipts and Impact Updates
+- **H1:** Blockchain for Nonprofit Donor Engagement: Donations and Receipts
 
 ## Key decisions
 

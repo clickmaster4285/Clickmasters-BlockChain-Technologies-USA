@@ -469,15 +469,31 @@ export function BlogCard({
       }`}
     >
       <div className={`bg-[#0a1020] ${featured ? "lg:w-[55%]" : ""}`}>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={image.replace(/\.webp$/, "-1920.webp")}
-          alt={titleAlt(title, "cover image")}
-          width={1920}
-          height={1080}
-          loading={featured ? "eager" : "lazy"}
-          className="aspect-[16/9] h-full w-full object-cover"
-        />
+        {/* Hero diagrams ship as -1280/-1920 AVIF and -1920 WebP. A card is
+            at most about 700px wide, so it no longer downloads the 1920px
+            WebP (about 5 MB on /blogs before, Dec 2026 audit PF-06). */}
+        <picture>
+          <source
+            type="image/avif"
+            srcSet={`${image.replace(/\.webp$/, "-1280.avif")} 1280w, ${image.replace(/\.webp$/, "-1920.avif")} 1920w`}
+            sizes={
+              featured
+                ? "(min-width: 1024px) 55vw, 100vw"
+                : "(min-width: 1280px) 400px, (min-width: 768px) 50vw, 100vw"
+            }
+          />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={image.replace(/\.webp$/, "-1920.webp")}
+            alt={titleAlt(title, "cover image")}
+            width={1920}
+            height={1080}
+            loading={featured ? "eager" : "lazy"}
+            fetchPriority={featured ? "high" : undefined}
+            decoding="async"
+            className="aspect-[16/9] h-full w-full object-cover"
+          />
+        </picture>
       </div>
       <div className={`flex flex-1 flex-col p-6 ${featured ? "lg:justify-center lg:p-10" : ""}`}>
         <p className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.16em] text-amber-700">

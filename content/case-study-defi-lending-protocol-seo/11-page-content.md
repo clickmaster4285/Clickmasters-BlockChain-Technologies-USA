@@ -1,35 +1,35 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
-SEO title: DeFi Lending Case Study: $48M TVL, Zero Bad Debt | Clickmasters
-Meta description: How pre-launch stress testing found a $3.2M bad-debt scenario in a DeFi lending protocol on Arbitrum, and the fix that led to $48M TVL and zero bad debt.
+SEO title: DeFi Lending Protocol Case Study: Illustrative Stress-Test Scenario | Clickmasters
+Meta description: Illustrative scenario: how pre-launch economic stress testing can expose bad-debt risk in a DeFi lending protocol on Arbitrum, and the parameter fix.
 URL: /case-studies/case-study-defi-lending-protocol
 Breadcrumb: Home › Case Studies › DeFi Lending Protocol
 Primary keyword: DeFi lending protocol case study
 Items marked [CONFIRM] are stripped from the published page by scripts/content-pages/build.mjs; resolve them before relying on the claim.
 -->
 
-# DeFi Lending Protocol: $48M TVL, Zero Bad Debt, Critical Flaw Caught Before Launch
+# DeFi Lending Protocol: Illustrative Case of a Pre-Launch Critical Fix
 
-**A DeFi team asked us to build an overcollateralized lending protocol on Arbitrum. Before launch, our economic stress test showed that a fast ETH crash would leave $3.2 million of bad debt within the first weeks.** We changed the liquidation incentives and collateral ratios, re-ran the simulation until every position could be liquidated in time, and then launched. Twelve months later the protocol held $48.2 million in deposits and had recorded zero bad debt across 912 liquidations.
+**This is an illustrative scenario, not a past client project. It shows how we would approach an overcollateralized lending protocol on Arbitrum, and why an economic stress test before launch matters.** In the scenario, a simulated fast ETH crash shows that the proposed parameters would leave bad debt. The design then changes the liquidation incentives and collateral ratios and re-runs the simulation until every position can be liquidated in time.
 
-**[Book a Free Strategy Call](/contact)** · [See the results](#12-month-results)
+**[Book a Free Strategy Call](/contact)** · [See what to measure](#what-to-measure)
 
-- Built on Arbitrum One with ETH and WBTC collateral and USDC loans
-- 22 weeks from design to mainnet, $278,000 build cost including the audit
-- 912 liquidations in 12 months, 100% processed before insolvency
+- Arbitrum One, with ETH and WBTC collateral and USDC loans
+- Tiered liquidation bonuses and per-asset collateral ratios
+- Staged launch with deposit caps; cost and timeline depend on scope ([our cost guides](/cost))
 
-> - **What it is:** a case study of a USDC lending market on Arbitrum, from economic modeling and contract design to audit, launch and 12 months of operation.
+> - **What it is:** an illustrative walkthrough of a USDC lending market on Arbitrum, from economic modeling and contract design to audit and a staged launch.
 > - **Who it is for:** DeFi founders and protocol teams planning a lending market, and anyone deciding how much stress testing a launch needs.
 > - **Key lesson:** a lending protocol can be correct line by line and still fail. The liquidation incentives and collateral ratios decide whether it stays solvent in a crash.
 
 ---
 
-## The Client and the Goal
+## The Scenario and the Goal
 
-The client was a DeFi team with a lending design, a target chain and a launch date, but no audited code. They wanted a simple market at launch: deposit ETH or WBTC as collateral, borrow USDC, and earn yield by supplying USDC.
+In this scenario, a DeFi team has a lending design, a target chain and a launch date, but no audited code. They want a simple market at launch: deposit ETH or WBTC as collateral, borrow USDC, and earn yield by supplying USDC.
 
-Their brief had three requirements:
+The brief has three requirements:
 
 1. **No bad debt.** Depositors must be able to withdraw in full, even after a crash.
 2. **Competitive rates** for USDC suppliers and borrowers against established lending markets on Arbitrum.
@@ -37,21 +37,21 @@ Their brief had three requirements:
 
 ## The Pre-Launch Finding That Changed the Design
 
-Before writing the final contracts, we modeled the protocol's economics under stress. The main test used a crash shaped like 12 March 2020, when ETH fell almost $100 from about $193 within roughly a day and many lending positions could not be liquidated in time. On MakerDAO that day, 36.6% of liquidation auctions were won with zero bids, and $8.32 million of collateral was lost to them ([Whiterabbit analysis](https://medium.com/@whiterabbit_hq/black-thursday-for-makerdao-8-32-million-was-liquidated-for-0-dai-36b83cac56b6)).
+Before writing the final contracts, we would model the protocol's economics under stress. A useful reference case is 12 March 2020, when ETH fell almost $100 from about $193 within roughly a day and many lending positions could not be liquidated in time. On MakerDAO that day, 36.6% of liquidation auctions were won with zero bids, and $8.32 million of collateral was lost to them ([Whiterabbit analysis](https://medium.com/@whiterabbit_hq/black-thursday-for-makerdao-8-32-million-was-liquidated-for-0-dai-36b83cac56b6)).
 
-Our simulation dropped ETH 40% over four hours against the client's proposed parameters:
+In the scenario, the simulation drops ETH 40% over four hours against the team's proposed parameters:
 
-| Parameter | Proposed design | Result under a 40% drop in 4 hours |
+| Parameter | Proposed design | What the simulation shows |
 |---|---|---|
-| Minimum collateral ratio | 140% for all collateral | Positions went underwater before liquidators reached them |
-| Liquidation bonus | Flat 5% | Liquidators had no reason to clear the deepest positions first |
-| Bad debt created | — | **$3.2 million** of undercollateralized positions by week 3 |
+| Minimum collateral ratio | 140% for all collateral | Positions go underwater before liquidators reach them |
+| Liquidation bonus | Flat 5% | Liquidators have no reason to clear the deepest positions first |
+| Bad debt | — | Undercollateralized positions accumulate in the weeks after the drop |
 
-The contracts had no bug. The incentives were wrong. With a flat bonus, liquidating a position just under the threshold paid the same as one deep underwater, so bots took the easy ones while the dangerous ones grew. Academic work on DeFi liquidations describes the same pattern: [Gudgeon et al.](https://ar5iv.labs.arxiv.org/html/2002.08099) showed that a lending protocol can become undercollateralized in a crash for plausible parameters, and [Qin et al.](https://arxiv.org/pdf/2212.07306) recommend liquidation incentives that change with risk.
+The contracts have no bug. The incentives are wrong. With a flat bonus, liquidating a position just under the threshold pays the same as one deep underwater, so bots take the easy ones while the dangerous ones grow. Academic work on DeFi liquidations describes the same pattern: [Gudgeon et al.](https://ar5iv.labs.arxiv.org/html/2002.08099) showed that a lending protocol can become undercollateralized in a crash for plausible parameters, and [Qin et al.](https://arxiv.org/pdf/2212.07306) recommend liquidation incentives that change with risk.
 
 ## The Fix: Tiered Liquidation Bonuses and Higher Collateral Ratios
 
-We made two changes and re-ran every scenario.
+The design makes two changes and re-runs every scenario.
 
 | Health factor | Liquidation bonus | Why |
 |---|---|---|
@@ -59,9 +59,9 @@ We made two changes and re-ran every scenario.
 | 0.8–0.9 | 8% | Makes deeper positions more attractive to liquidate |
 | Below 0.8 | 12% | Ensures the most dangerous positions are cleared first |
 
-The minimum collateral ratio rose from 140% to 150% for ETH and 160% for WBTC, which has thinner on-chain liquidity. With both changes, the March 2020 simulation liquidated every position before it became insolvent: zero bad debt.
+The minimum collateral ratio rises from 140% to 150% for ETH and 160% for WBTC, which has thinner on-chain liquidity. The goal is that the March 2020-style simulation liquidates every position before it becomes insolvent. Parameters are tuned until it does.
 
-We also capped each liquidation at 50% of a position. Smaller liquidations sell less collateral at once, which limits the price impact that can push other positions underwater.
+Each liquidation is also capped at 50% of a position. Smaller liquidations sell less collateral at once, which limits the price impact that can push other positions underwater.
 
 ## Technical Implementation
 
@@ -83,27 +83,26 @@ Most lending exploits start with a wrong price. The oracle adapter rejects price
 
 ### Testing and audit
 
-Contracts were written test-first against invariants the protocol must always keep, such as "total borrows never exceed total supply" and "a position below health factor 1.0 is always liquidatable". Property-based tests in Foundry exercised these rules with random sequences of deposits, borrows, price moves and liquidations. An independent audit firm reviewed the code before mainnet. See our [smart contract audit process](/process/smart-contract-audit-process).
+Contracts are written test-first against invariants the protocol must always keep, such as "total borrows never exceed total supply" and "a position below health factor 1.0 is always liquidatable". Property-based tests in Foundry exercise these rules with random sequences of deposits, borrows, price moves and liquidations. We recommend an independent audit firm review the code before mainnet. See our [smart contract audit process](/process/smart-contract-audit-process).
 
 ### Launch
 
-Mainnet launch was staged, with deposit caps raised over the first weeks as monitoring confirmed the liquidation bots and oracle were behaving as modeled.
+The mainnet launch is staged, with deposit caps raised over the first weeks as monitoring confirms the liquidation bots and oracle behave as modeled.
 
-## 12-Month Results
+## What to Measure
 
-| Metric | Value |
-|---|---|
-| Total value locked (TVL) | $48.2M |
-| Supply APY (USDC) | 8.4% |
-| Borrow APR (USDC, ETH collateral) | 11.2% |
-| Bad debt events | 0 |
-| Liquidations processed | 912 |
-| Liquidation success rate | 100% |
-| Protocol revenue (12 months) | $0.36M |
+No live results are claimed for this illustrative scenario. These are the metrics we would track after launch to check whether the design is working.
 
-Modeled figures for this illustrative scenario, 12 months after launch. Protocol revenue is the 10% reserve share of borrow interest, so it is a small fraction of TVL.
+| Metric | How to measure it | Why it matters |
+|---|---|---|
+| Bad debt events | Positions whose debt exceeds collateral value after liquidation, from on-chain accounting | The core solvency test the design exists to pass |
+| Liquidation timeliness | Share of positions liquidated before health factor reaches the insolvency point | Shows whether tiered bonuses attract liquidators to the riskiest positions |
+| Total value locked | Sum of supplied assets in the protocol contracts | Indicates whether caps can be raised safely |
+| Supply APY and borrow APR | Rate model outputs at observed utilization | Checks the brief's goal of competitive rates |
+| Oracle staleness and circuit-breaker triggers | Event logs from the oracle adapter and breaker | Confirms price safeguards fire when intended |
+| Protocol revenue | Reserve share of borrow interest | Shows whether the market can fund its own reserves |
 
-**Development cost:** $278,000 for economic modeling, smart contracts, frontend and the independent audit. **Timeline:** 22 weeks.
+Cost and timeline depend on scope, collateral types and audit choice. See [our cost guides](/cost) and [example engagements](/example-engagements).
 
 ## What Other Lending Teams Can Take From This
 
@@ -129,23 +128,23 @@ We simulate fast price crashes, such as a 40% ETH drop in four hours, against th
 
 ### What is a tiered liquidation bonus?
 
-A liquidation reward that grows as a position becomes riskier. In this protocol, liquidators earned 5% for health factors between 0.9 and 1.0, 8% between 0.8 and 0.9, and 12% below 0.8, so the most dangerous positions were cleared first.
+A liquidation reward that grows as a position becomes riskier. In this design, liquidators earn 5% for health factors between 0.9 and 1.0, 8% between 0.8 and 0.9, and 12% below 0.8, so the most dangerous positions are cleared first.
 
 ### How does the liquidation engine keep up during a crash?
 
 Three mechanisms: tiered bonuses make liquidators compete for the riskiest positions; a 50% close factor limits how much collateral is sold at once; and the circuit breaker pauses new borrowing, not liquidations, when prices move more than 15% in an hour.
 
-### Why did the protocol launch with only ETH and WBTC?
+### Why launch with only ETH and WBTC?
 
 They have the deepest on-chain liquidity, so liquidations can sell collateral quickly with low price impact. More collateral types can be added once their liquidity and oracle quality are modeled the same way.
 
-### What did the protocol cost and how long did it take?
+### What does a lending protocol like this cost to build?
 
-$278,000 over 22 weeks, covering economic modeling, smart contracts, frontend and an independent audit. See [example engagements](/example-engagements) for typical budgets.
+It depends on scope: the number of collateral types, the depth of economic modeling, the frontend and the audit. See [our cost guides](/cost) and [example engagements](/example-engagements) for typical budgets.
 
 ### Does an audit catch economic risks like this one?
 
-Not usually. Audits focus on whether code behaves as written. The flaw here was in the parameters, so it took economic modeling to find it. We recommend both before any mainnet launch.
+Not usually. Audits focus on whether code behaves as written. The flaw in this scenario is in the parameters, so it takes economic modeling to find it. We recommend both before any mainnet launch.
 
 ## Discuss Your Project
 

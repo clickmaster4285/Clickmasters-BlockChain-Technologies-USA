@@ -33,7 +33,7 @@ Images: `scripts/content-images/pages/sustainable-play-to-earn-design.mjs` → `
 
 - **SEO title (51):** Sustainable Play-to-Earn Game Design | Clickmasters (existing override kept; the legacy H1 was "P2E 2.0 — Sustainable Play-to-Earn Design Without Token Death Spirals", 69 chars)
 - **Meta description (146):** Sustainable play-to-earn game design: rewards paid from revenue, faucets and sinks, dual-token or no-token models, emission caps and stress tests.
-- **H1:** Sustainable Play-to-Earn Game Design: Reward Budgets, Sinks and Tokenomics That Last
+- **H1:** Sustainable Play-to-Earn Game Design: Reward Budgets and Token Sinks
 
 ## Key decisions
 

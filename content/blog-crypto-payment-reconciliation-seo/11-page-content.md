@@ -12,7 +12,7 @@ Example: illustrative only, not a client project. No accounting or tax conclusio
 Author: Clickmasters Blockchain Team · Published 15 December 2026
 -->
 
-# Crypto Payment Reconciliation: How to Match Blockchain Transactions to Orders and Accounting Records
+# Crypto Payment Reconciliation: Matching Transactions to Orders
 
 **Crypto payment reconciliation is the process of proving that every customer order, invoice, on-chain transaction, wallet balance and accounting entry agree. A transaction hash proves that tokens moved between two addresses; it does not say which order they paid for. Reliable reconciliation therefore starts before payment: each invoice gets a unique payment address or reference, the system checks the network, token, amount and confirmation status of what arrives, records the fiat value at receipt, and a regular three-way check catches anything the automation missed.**
 

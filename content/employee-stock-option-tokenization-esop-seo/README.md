@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/employee-stock-option-tokenization-esop.mj
 
 - **SEO title (59):** ESOP Tokenization: On-Chain Options, Vesting | Clickmasters (was "ESOP Tokenization Smart Contracts | Clickmasters" override; legacy page title "Smart Contract for Employee Stock Option Plans — ESOP Tokenization")
 - **Meta description (148):** ESOP tokenization for US companies: on-chain stock ledgers, option and RSU records, vesting and token grants, built around Rule 701, 409A and 83(b).
-- **H1:** Employee Stock Option Tokenization: On-Chain Equity Records, Vesting and Token Grants
+- **H1:** Employee Stock Option Tokenization: On-Chain Equity and Vesting
 
 ## Key decisions
 

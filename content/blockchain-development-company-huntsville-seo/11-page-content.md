@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "blockchain development for supply chain" (/indu
 Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Huntsville or Alabama; no clearances, CMMC status or ITAR registration claimed; every named organization is a public example with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, any "-compliant" claim. Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
-# Blockchain Development Company for Huntsville: Part Traceability, Test Records and Controlled-Data Design
+# Blockchain Development Company for Huntsville: Parts Traceability
 
 **ClickMasters is a blockchain development company focused on the US market. We work with Huntsville organizations remotely. We have no office or staff in Huntsville, and we do not hold security clearances, a CMMC status or ITAR registration. We design and build shared, tamper-evident records for the work the Huntsville economy runs on: electronic part traceability across supplier tiers, test and configuration records for aerospace hardware, and research data shared between labs and sponsors. Controlled unclassified information and export-controlled technical data stay in your own environment; the ledger holds only what your security office approves.**
 

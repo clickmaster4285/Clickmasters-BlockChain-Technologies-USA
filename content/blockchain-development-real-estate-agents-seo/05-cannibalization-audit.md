@@ -38,7 +38,7 @@ The question was whether `/services/blockchain-development-real-estate-agents` o
 |---|---|---|---|---|
 | 1 | `/services` listing pages and related-card blocks on other pages | Generated from `data/services.ts` (legacy title "Blockchain Development for Real Estate Agents and Brokerages") through the listing and `lib/related-links.ts` | Legacy title | None needed; the legacy title still describes the page |
 | 2 | `md/services/02_banking_realestate_insurance_smb_hire.md` ~41, `md/services/02_hire_consulting_technical_guides.md` ~617 | Old briefs, not rendered (`/blockchain-development-real-estate-agents/`, `/blockchain-real-estate-agents/`) | — | None |
-| 3 | `BLOCKCHAIN_SEO_FIX_REPORT.md` ~746 | Report, not rendered | — | None |
+| 3 | `md/BLOCKCHAIN_SEO_FIX_REPORT.md` ~746 | Report, not rendered | — | None |
 
 **No hand-written link from any registered page.** Recommended inbound additions are in file 09 §6 (the hub first).
 

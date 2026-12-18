@@ -30,7 +30,7 @@ Code: six sketches (RewardPool, VaultV1, PoolFactory, PriceReader, SealedBids, S
 
 - **SEO title (58):** Smart Contract Design Patterns for Solidity | Clickmasters (was "Blockchain Smart Contract Design Patterns — Upgradeable, Access-Controlled, and Pausable", 87 chars)
 - **Meta description (154):** Smart contract design patterns for Solidity: access control, checks-effects-interactions, pull payments, proxies, clones, oracle guards and anti-patterns.
-- **H1:** Smart Contract Design Patterns: Access Control, Reentrancy, Upgrades and Oracles
+- **H1:** Smart Contract Design Patterns: Access Control, Upgrades and Oracles
 
 ## Key decisions
 

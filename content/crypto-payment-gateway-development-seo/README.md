@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/crypto-payment-gateway-development.mjs` â†
 
 - **SEO title (49, 482px):** Crypto Payment Gateway Development | Clickmasters
 - **Meta description (152):** Crypto payment gateway development for US merchants and platforms: stablecoin checkout, confirmation rules, refunds, fiat settlement and reconciliation.
-- **H1 (86):** Crypto Payment Gateway Development: Stablecoin Checkout, Settlement and Reconciliation
+- **H1 (86):** Crypto Payment Gateway Development: Stablecoin Checkout, Settlement
 
 ## Key decisions
 

@@ -12,7 +12,7 @@ Author: Clickmasters Blockchain Team · Published 11 December 2026
 Numbers: computed 11 December 2026 (scratch Python; time-in-range formula checked by Monte Carlo); all volatility, fee and cost inputs are illustrative, not market data or forecasts. Code runs on Node 24 (type stripping). Company claim: "since 2022". No APY, return or performance claims. Not investment advice.
 -->
 
-# How to Choose a Uniswap v3 Price Range: Width, Volatility, Time in Range and Rebalancing Costs
+# How to Choose a Uniswap v3 Price Range: Width, Volatility and Costs
 
 **To choose a Uniswap v3 price range, start from the pair's volatility, not from a favourite width. A narrower range multiplies your share of fees while the price is inside it, but it multiplies your loss to arbitrage by the same factor, and the price leaves it sooner: halve the width and the expected time in range falls to about a quarter. A range only pays if the pool's fees beat that arbitrage loss, and the right width is the one where the extra fee share stops covering the cost of moving the range. There is no universal "best" range; there is a method.**
 

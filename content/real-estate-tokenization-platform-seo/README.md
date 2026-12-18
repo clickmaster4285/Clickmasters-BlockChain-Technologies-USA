@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/real-estate-tokenization-platform.mjs` →
 
 - **SEO title (60):** Real Estate Tokenization Platform Development | Clickmasters
 - **Meta description (148):** Real estate tokenization platform development: property SPV tokens, ERC-3643 transfer rules, investor onboarding, rent payouts, registers and exits.
-- **H1 (79):** Real Estate Tokenization Platform Development: SPVs, Investors and Rent Payouts
+- **H1 (79):** Real Estate Tokenization Platform Development: SPVs and Investors
 
 ## Key decisions
 

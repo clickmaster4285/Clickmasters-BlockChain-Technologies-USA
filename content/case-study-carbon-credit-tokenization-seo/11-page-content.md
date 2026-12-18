@@ -1,43 +1,43 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
-SEO title: Carbon Credit Tokenization: 30-Second Transfers | Clickmasters
-Meta description: How a carbon registry issued ERC-1155 credit tokens on Polygon with on-chain retirement: transfers cut from 5–15 days to 30 seconds, zero double counting.
+SEO title: Carbon Credit Tokenization: Illustrative Case | Clickmasters
+Meta description: Illustrative scenario: a carbon registry issuing ERC-1155 credit tokens on Polygon with on-chain retirement to prevent double selling and retirement.
 URL: /case-studies/case-study-carbon-credit-tokenization
 Breadcrumb: Home › Case Studies › Carbon Credit Tokenization
 Primary keyword: carbon credit tokenization case study
 Items marked [CONFIRM] are stripped from the published page by scripts/content-pages/build.mjs; resolve them before relying on the claim.
 -->
 
-# Carbon Credit Tokenization: A Registry on Polygon With 30-Second Transfers and No Double Counting Since Launch
+# Carbon Credit Tokenization: A Credit Registry on Polygon
 
-**A carbon credit verification and registry company had three problems its buyers kept raising: credits took 5–15 business days to transfer, buyers could not easily check what they were buying, and in the prior year the same credits had been sold more than once on three occasions.** We built a token layer for the client's own registry on Polygon: each verified batch of credits is issued as an ERC-1155 token, transfers settle in about 30 seconds, and retirement burns the token and records who retired it and why. Since launch there have been no double-counting incidents, and two in three new corporate buyers chose the blockchain registry.
+**This is an illustrative scenario, not a client project. In it, a carbon credit verification and registry company faces three problems its buyers keep raising: credits take 5–15 business days to transfer, buyers cannot easily check what they are buying, and the same credits have been sold more than once.** The design is a token layer for the registry's own records on Polygon: each verified batch of credits is issued as an ERC-1155 token, transfers settle in seconds, and retirement burns the token and records who retired it and why. It is designed so a credit can sit in only one account at a time and can never be retired twice.
 
-**[Book a Free Strategy Call](/contact)** · [See the results](#results-since-launch)
+**[Book a Free Strategy Call](/contact)** · [See what to measure](#what-to-measure)
 
 - Credits issued at source by the registry, not bridged from another program
 - 1 token = 1 tonne of CO₂e, one token ID per project vintage
-- 22 weeks and $125,000 from design to launch
+- Build cost and timeline depend on scope; see [our cost guides](/cost)
 
-> - **What it is:** a case study of a voluntary carbon credit registry that issues, transfers and retires credits as tokens on Polygon.
+> - **What it is:** an illustrative scenario of a voluntary carbon credit registry that issues, transfers and retires credits as tokens on Polygon.
 > - **Who it is for:** registry operators, project developers and corporate buyers weighing tokenized carbon credits, and anyone checking how tokenization fits with Verra, Gold Standard and ICVCM rules.
 > - **Key lesson:** tokenization fixes double counting only when the token is the registry's own record and retirement destroys it. A token that copies a credit held somewhere else creates a second record, not a better one.
 
 ---
 
-## The Client and the Problem
+## The Scenario and the Problem
 
-The client is a carbon credit verification and registry company in the Pacific Northwest. It verifies projects and keeps the registry where their credits are issued, transferred and retired. Its buyers are mostly companies buying credits for voluntary climate claims.
+In this scenario, the company is a carbon credit verification and registry business. It verifies projects and keeps the registry where their credits are issued, transferred and retired. Its buyers are mostly companies buying credits for voluntary climate claims.
 
-The registry ran on a conventional database with transfers handled by instruction and manual review. Three problems followed:
+The registry runs on a conventional database with transfers handled by instruction and manual review. Three problems follow:
 
-1. **Double counting.** In the year before the project there were three incidents where the same credits were sold to more than one buyer.
-2. **Opacity.** Buyers could not check a credit's project, vintage and verification report without asking the registry, which took 2–4 hours of work per project for each buyer's due diligence.
-3. **Slow settlement.** A transfer took 5–15 business days, so buyers paid for credits long before they held them.
+1. **Double counting.** There have been incidents where the same credits were sold to more than one buyer.
+2. **Opacity.** Buyers cannot check a credit's project, vintage and verification report without asking the registry, which takes hours of work per project for each buyer's due diligence.
+3. **Slow settlement.** A transfer takes 5–15 business days, so buyers pay for credits long before they hold them.
 
 ## Where Tokenization Stands With the Major Standards
 
-Before designing anything, we looked at how the large standards treat tokens, because buyers ask about it and the answer shaped the design.
+Before designing anything, it is worth checking how the large standards treat tokens, because buyers ask about it and the answer shapes the design.
 
 | Date | Body | Position |
 |---|---|---|
@@ -47,7 +47,7 @@ Before designing anything, we looked at how the large standards treat tokens, be
 | September 2022 | Gold Standard | Tokens of its credits need express written consent; consulted on conditions for granting it, including low-carbon blockchains and KYC checks ([Gold Standard](https://www.goldstandard.org/news/gold-standard-announces-proposals-allow-creation-digital-tokens-carbon-credits)) |
 | 2023–2024 | ICVCM | Core Carbon Principles include "Tracking" through a registry and "No double-counting"; the first approved methodologies were announced in 2024 ([ICVCM](https://icvcm.org/core-carbon-principles/), [MSCI](https://www.msci.com/research-and-insights/blog-post/the-first-core-carbon-principles-qualifying-projects-the-vcm-steps-on-the-gas)) |
 
-The common thread is that a token is only trusted if the issuing registry controls it. The 2021–2022 wave of "bridged" tokens copied credits from another registry, often by retiring them first, which is exactly what Verra banned. This client was the registry, so the token could be the credit record itself rather than a copy of it.
+The common thread is that a token is only trusted if the issuing registry controls it. The 2021–2022 wave of "bridged" tokens copied credits from another registry, often by retiring them first, which is exactly what Verra banned. In this scenario the company is the registry, so the token can be the credit record itself rather than a copy of it.
 
 ## The Design: ERC-1155 Credits With On-Chain Retirement
 
@@ -65,27 +65,28 @@ ERC-1155 fits carbon credits well. Credits in the same project vintage are inter
 
 ### How on-chain retirement stops double counting
 
-In the old registry, a credit's status lived in database rows that staff updated by hand, and the three incidents happened when a sale was recorded twice before a transfer was finished. On the ledger, a token sits in exactly one account at a time. Selling it moves it; it cannot be in two buyers' accounts at once. Retiring it burns it, so it can never be sold or retired again, and the retirement record shows the beneficiary for anyone to check.
+In the old registry, a credit's status lives in database rows that staff update by hand, and double sales happen when a sale is recorded twice before a transfer is finished. On the ledger, a token sits in exactly one account at a time. Selling it moves it; it cannot be in two buyers' accounts at once. Retiring it burns it, so it can never be sold or retired again, and the retirement record shows the beneficiary for anyone to check.
 
 This prevents double selling and double retirement inside the registry. It does not, on its own, prevent the same emission reduction being issued by another program, which is why the registry still checks projects against other registries at verification.
 
 ### What buyers see
 
-A buyer's due diligence used to mean emails and document requests. Now the buyer looks up the token ID and sees the project, vintage, verifier and the hash of the verification report, then checks the report against the hash. That check takes about 30 seconds.
+In the old registry, a buyer's due diligence means emails and document requests. In this design the buyer looks up the token ID and sees the project, vintage, verifier and the hash of the verification report, then checks the report against the hash. The aim is a self-service check that takes minutes, not a request to the registry.
 
-## Results Since Launch
+## What to Measure
 
-| Metric | Traditional registry | Blockchain registry | Change |
-|---|---|---|---|
-| Credit transfer time | 5–15 business days | 30 seconds | Days to seconds |
-| Double-counting incidents | 3 in the prior year | 0 since launch | −3 |
-| Buyer audit preparation per project | 2–4 hours | 30 seconds | −99% |
-| New corporate buyers preferring the blockchain registry | — | 67% | Two in three |
-| Average credit price premium | — | +$0.60 per tonne | +6% |
+No results are claimed for this scenario. These are the measures a registry would track, before and after launch, to judge whether the token layer works.
 
-Modeled figures for this illustrative scenario. The premium is a modeled comparison of average prices for credits sold through the blockchain registry against its traditional channel; it has not been separated from other factors such as project type or buyer mix.
+| Metric | How to measure it | Why it matters |
+|---|---|---|
+| Credit transfer time | Time from transfer instruction to tokens in the buyer's account, from on-chain timestamps | Tests whether buyers hold credits when they pay for them |
+| Double-selling and double-retirement incidents | Count of credits recorded against more than one buyer or retired twice | The main problem the design targets; should be zero inside the registry |
+| Buyer due-diligence time | Time a buyer spends confirming project, vintage and verification report per project | Shows whether on-token evidence replaces document requests |
+| Buyer uptake | Share of new buyers who choose to hold credits on the token registry | Indicates whether buyers trust the new record |
+| Price differences | Average price per tonne through each channel, adjusted for project type and buyer mix | Any premium needs to be separated from other factors before it is claimed |
+| Retirement record completeness | Share of retirements with beneficiary, purpose and date recorded | Supports the public claims buyers make |
 
-**Development cost:** $125,000 for smart contracts, registry integration, buyer portal and an independent contract review. **Timeline:** 22 weeks.
+Build cost and timeline depend on scope: smart contracts, registry integration, the buyer portal and an independent contract review. See [our cost guides](/cost) and [example engagements](/example-engagements) for typical ranges.
 
 ## What Other Registries and Buyers Can Take From This
 
@@ -112,7 +113,7 @@ Each credit exists as a token that can sit in only one account at a time, and re
 
 ### Can Verra or Gold Standard credits be tokenized?
 
-Only with the program's consent. Verra said in November 2021 that tokens it has not authorized are not recognized as its credits, and in May 2022 it banned tokens created from retired credits. Gold Standard requires express written consent. This client issued its own credits, so its tokens were the registry record.
+Only with the program's consent. Verra said in November 2021 that tokens it has not authorized are not recognized as its credits, and in May 2022 it banned tokens created from retired credits. Gold Standard requires express written consent. In this scenario the registry issues its own credits, so its tokens are the registry record.
 
 ### Why ERC-1155 instead of ERC-20 or NFTs?
 
@@ -126,9 +127,9 @@ The holder calls retirement on the contract. The tokens are burned and a public 
 
 Low and predictable fees for frequent small transfers, a proof-of-stake chain that avoids the energy concerns standards bodies raised about token platforms, and full compatibility with Ethereum tools and wallets.
 
-### What did it cost and how long did it take?
+### What does a registry token layer cost and how long does it take?
 
-$125,000 over 22 weeks. See [example engagements](/example-engagements) for typical budgets and the [asset tokenization platform](/services/asset-tokenization-platform) page for the build process.
+It depends on scope: the contracts, how deeply the token layer integrates with the existing registry, the buyer portal and the contract review. See [our cost guides](/cost), [example engagements](/example-engagements) and the [asset tokenization platform](/services/asset-tokenization-platform) page for the build process.
 
 ## Discuss Your Project
 

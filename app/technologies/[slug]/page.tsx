@@ -45,6 +45,7 @@ const TITLE_OVERRIDES: Record<string, string> = {
   "what-is-blockchain": "What Is Blockchain? A Business Leader's Guide",
   "immutable-x-development":
     "Immutable X Migration and Immutable zkEVM Development",
+  "cosmos-blockchain-development": "Cosmos Blockchain Development",
 };
 
 export async function generateMetadata({ params }: TechnologyPageProps) {

@@ -12,7 +12,7 @@ Files 01–11 as in other blog packages (audit, competitors, keywords, intent, c
 - `data/content-pages/blog-walletconnect-deep-link-testing.json`, `paths.json`
 - `data/content-pages/index.ts`: require line
 - `data/blogs.ts`: listing entry
-- `BlogUrls.md`: URL appended
+- `md/BlogUrls.md`: URL appended
 - Images: `scripts/content-images/pages/blog-walletconnect-deep-link-testing.mjs` → `public/images/blogs/walletconnect-deep-link-testing/`
 
 ## Owner decisions

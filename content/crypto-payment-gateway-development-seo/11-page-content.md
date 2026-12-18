@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "how to accept crypto payments" (/howto/how-to-a
 Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; partners Trail of Bits, Certora, OpenZeppelin, Chainlink, Magic & Privy, Fireblocks, Alchemy, AWS, Cooley LLP (real, /partners). Owner to confirm: accounting-system integrations (QuickBooks, Xero, NetSuite) and Bitcoin UTXO watching (file 10 §5). Not used: client names, prices beyond the published cost pages, team size, or any claim on the excluded list in file 06 §4. We are engineers, not a payment processor, money services business or law firm. Not legal or tax advice. External facts are dated and sourced (file 06).
 -->
 
-# Crypto Payment Gateway Development: Stablecoin Checkout, Settlement and Reconciliation
+# Crypto Payment Gateway Development: Stablecoin Checkout, Settlement
 
 **Crypto payment gateway development is building the software that lets a business quote a price, take payment in a stablecoin or cryptocurrency, confirm it on-chain, settle it to dollars or a treasury wallet, handle refunds and keep the books straight. We build that software for US merchants, marketplaces and payment companies, and we start by asking whether you should build at all, because for most single merchants a processor is cheaper.**
 

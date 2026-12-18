@@ -1,7 +1,7 @@
 "use client";
 
-import Image from "next/image";
-import { caseStudyImageProps, isCaseStudyCover } from "@/lib/case-study-image";
+import CaseStudyCover from "@/components/case-studies/CaseStudyCover";
+import { isCaseStudyCover } from "@/lib/case-study-image";
 import Link from "next/link";
 import { ArrowUpRight, BarChart3, Clock3, TrendingUp } from "lucide-react";
 
@@ -42,11 +42,9 @@ export default function CaseStudyCard({
       >
         <div className="grid min-h-[500px] lg:grid-cols-[1.08fr_0.92fr]">
           <div className="relative min-h-[320px] overflow-hidden lg:min-h-full">
-            <Image
-              {...caseStudyImageProps(item.image, "card")}
+            <CaseStudyCover
+              src={item.image}
               alt={titleAlt(item.title)}
-              width={1600}
-              height={900}
               priority={item.featured}
               className={`absolute inset-0 h-full w-full ${isCaseStudyCover(item.image) ? "object-contain" : "object-cover"} transition-transform duration-1000 ease-out group-hover:scale-105`}
               sizes="(max-width: 1024px) 100vw, 55vw"
@@ -80,7 +78,7 @@ export default function CaseStudyCard({
                   <TrendingUp className="h-4 w-4" />
 
                   <span className="text-[10px] font-black uppercase tracking-[0.14em]">
-                    {item.resultLabel || "Growth Result"}
+                    Modelled · {item.resultLabel || "result"}
                   </span>
                 </div>
 
@@ -159,11 +157,9 @@ export default function CaseStudyCard({
         className="group flex items-center gap-4 rounded-[1.4rem] border border-white/[0.07] bg-[#0e1929]/80 p-3 transition-all duration-400 hover:-translate-y-1 hover:border-amber-400/25 hover:bg-[#101d30]"
       >
         <div className="relative h-24 w-24 shrink-0 overflow-hidden rounded-[1rem]">
-          <Image
-            {...caseStudyImageProps(item.image, "card")}
+          <CaseStudyCover
+            src={item.image}
             alt={titleAlt(item.title)}
-            width={1600}
-            height={900}
             className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
             sizes="96px"
           />
@@ -184,7 +180,7 @@ export default function CaseStudyCard({
 
           {item.result && (
             <p className="mt-2 text-xs font-bold text-emerald-300">
-              {item.resultLabel || "Result"}: {item.result}
+              Modelled {item.resultLabel || "result"}: {item.result}
             </p>
           )}
         </div>
@@ -205,11 +201,9 @@ export default function CaseStudyCard({
       className="group animate-case-study-card-reveal relative block overflow-hidden rounded-[1.8rem] border border-white/[0.08] bg-[#0d1828] shadow-[0_24px_75px_rgba(0,0,0,0.23)] transition-all duration-500 hover:-translate-y-2 hover:border-amber-400/25 hover:shadow-[0_34px_95px_rgba(0,0,0,0.36)]"
     >
       <div className="relative aspect-[1.25/1] overflow-hidden">
-        <Image
-          {...caseStudyImageProps(item.image, "card")}
+        <CaseStudyCover
+          src={item.image}
           alt={titleAlt(item.title)}
-          width={1600}
-          height={900}
           priority={item.featured}
           className={`absolute inset-0 h-full w-full ${isCaseStudyCover(item.image) ? "object-contain bg-[#0b1524]" : "object-cover"} transition-transform duration-1000 ease-out group-hover:scale-110`}
           sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
@@ -245,7 +239,7 @@ export default function CaseStudyCard({
           <div className="absolute bottom-4 left-4 right-4 flex items-end justify-between gap-3">
             <div className="rounded-[1.2rem] border border-white/10 bg-[#0a1422]/75 px-4 py-3 backdrop-blur-xl">
               <p className="text-[8px] font-black uppercase tracking-[0.15em] text-[#93a0b3]">
-                {item.resultLabel || "Growth achieved"}
+                Modelled · {item.resultLabel || "result"}
               </p>
 
               <p className="mt-1 text-xl font-black text-white">

@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "crypto wallet development" / "smart account wal
 Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; Magic and Privy partnership (real, /partners); Trail of Bits and Certora (real, /partners). Owner to confirm: passkey and WebAuthn smart account work as an offered service, smart account stacks shipped, Magic/Privy passkey flows delivered (file 10 §5). No smart account vendor is named as a past integration. Not used: client names, prices beyond the published cost guides, team size, NDA or fixed-price promises. Not legal advice. External facts are dated and sourced (file 06).
 -->
 
-# Biometric Wallet Authentication: Passkeys, Face ID and P-256 Smart Account Signers
+# Biometric Wallet Authentication: Passkeys, Face ID and P-256 Signers
 
 **Biometric wallet authentication lets a user approve crypto transactions with Face ID, a fingerprint or a device PIN instead of a seed phrase or password. The biometric never leaves the phone or laptop: it only unlocks a private key held in the device's secure hardware, and that key signs. We build the three ways this works in practice: a biometric-gated key that protects a conventional wallet seed, a passkey that signs directly for a smart account, and passkey sign-in to an embedded wallet, together with the recovery plan that each one needs when a device is lost.**
 

@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "DeFi development company", "stablecoin protocol
 Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No clients, issuers or protocols claimed; every named stablecoin is a public example with no relationship stated or implied. Price: labelled starting point copied from /cost/defi-development-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, "compliant". Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
-# Stablecoin Mechanisms: How Each Design Holds Its Peg, and How We Build One
+# Stablecoin Mechanisms: How Each Design Holds Its Peg
 
 **Stablecoin mechanisms are the rules that keep a token worth one dollar: what backs it, who can mint and redeem it, what happens when the backing falls, and who absorbs the loss. There are five main designs (reserve-backed, overcollateralized CDP, delta-neutral synthetic, yield-bearing tokenized funds, and algorithmic), and each has lost its peg at least once in a different way. We design, build and test the contracts, oracles, liquidation and redemption logic behind them for US teams that will build, integrate or issue a stablecoin. Nothing on this page is legal advice.**
 

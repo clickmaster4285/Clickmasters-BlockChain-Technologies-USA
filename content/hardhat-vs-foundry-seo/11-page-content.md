@@ -12,7 +12,7 @@ Author: Clickmasters Blockchain Team · Published 23 June 2025 · Updated 11 Dec
 Company claims: approved "since 2022" and "1,000+ projects" only. No benchmark was run; no performance numbers are given. No client work or team practice is claimed. Every framework fact is sourced in file 06 and was checked on 11 December 2026 against Hardhat 3.25.0 and Foundry 1.10.1.
 -->
 
-# Hardhat vs Foundry: Which Solidity Development Framework Should You Choose?
+# Hardhat vs Foundry: Which Solidity Framework Should You Choose?
 
 **Hardhat vs Foundry is no longer a choice between TypeScript tests and Solidity tests. Hardhat 3 runs Foundry-compatible Solidity tests with fuzzing and invariants, and adds TypeScript integration tests, a plugin system and Hardhat Ignition for deployments. Foundry keeps the whole workflow in Solidity and the command line: forge for tests and scripts, cast for chain calls, anvil for a local node. Pick by team skills, how much TypeScript sits around your contracts, and how you deploy. Using both in one repository is also a valid setup.**
 
@@ -438,6 +438,15 @@ Going the other way, Hardhat publishes an official [guide to migrating from Foun
 | Do the answers point both ways? | Both, with one compiler configuration and clear test ownership |
 
 If you are hiring for either stack, our guide to [hiring a Solidity developer](/hire/hire-solidity-developer) lists what to test for, and the [blockchain developer learning path](/resources/blockchain-developer-learning-path) covers both tools for people learning.
+
+## When Neither Fits
+
+Hardhat and Foundry cover most EVM work, but some teams are better served by another tool. Python-first teams may want a framework in their own language, a quick experiment may not justify a project setup at all, and programs for non-EVM chains need their own toolchain. Older projects may also still depend on a framework that is no longer maintained.
+
+- **Ape (ApeWorX):** a Python framework for teams whose scripts, data work and tests are already in Python. Brownie, its predecessor, is no longer actively maintained, so new Python projects should start with Ape.
+- **Remix IDE:** a browser-based editor for quick prototypes, teaching and one-off contract checks with no local install.
+- **Truffle:** ConsenSys has sunset Truffle and Ganache, so do not start new projects on them. Existing Truffle repositories should plan a move to Hardhat or Foundry.
+- **Anchor:** the standard framework for Solana programs written in Rust. Hardhat and Foundry target EVM chains only.
 
 ## Outdated Claims You Will Still See
 

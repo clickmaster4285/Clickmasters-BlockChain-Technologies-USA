@@ -4,10 +4,10 @@ SEO title: Enterprise Blockchain Integration: ERP, CRM & Legacy | Clickmasters
 Meta description: How enterprise blockchain integration works: connecting ERP, CRM and legacy systems through APIs, middleware and events, with sync and reconciliation.
 URL: /blogs/enterprise-blockchain-integration
 Primary keyword: enterprise blockchain integration
-Research and audit: ENTERPRISE_BLOCKCHAIN_INTEGRATION_BLOG_SEO_AUDIT.md (repo root)
+Research and audit: md/ENTERPRISE_BLOCKCHAIN_INTEGRATION_BLOG_SEO_AUDIT.md (repo root)
 -->
 
-# Enterprise Blockchain Integration: Connecting ERP, CRM and Legacy Systems
+# Enterprise Blockchain Integration With ERP, CRM and Legacy Systems
 
 Enterprise blockchain integration connects a distributed ledger to the systems a company already runs (its ERP, CRM, finance, supply chain and document systems) so that selected business events are recorded on a shared ledger and ledger events flow back into everyday workflows. In most projects nothing is replaced. The ERP stays the system of record for the company's own operations; the ledger becomes a shared record that several independent organizations can check without trusting one another's databases.
 

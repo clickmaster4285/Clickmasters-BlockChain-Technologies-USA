@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-consulting-banks.mjs` → `publ
 
 - **SEO title (46, 418px):** Blockchain Consulting for Banks | Clickmasters
 - **Meta description (154):** Blockchain consulting for banks and credit unions: digital asset strategy, OCC and GENIUS Act readiness, custody, tokenized deposits and vendor diligence.
-- **H1 (85):** Blockchain Consulting for Banks: Digital Asset Strategy, Permissions and Vendor Choice
+- **H1 (85):** Blockchain Consulting for Banks: Digital Asset Strategy and Vendors
 
 ## Key decisions
 

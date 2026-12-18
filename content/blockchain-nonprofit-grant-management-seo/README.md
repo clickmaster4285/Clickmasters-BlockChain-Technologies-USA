@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-nonprofit-grant-management.mjs`
 
 - **SEO title (57):** Blockchain Grant Management for Nonprofits | Clickmasters (was "Blockchain for Nonprofit Grant Management — Transparent Fund Deployment", 71 chars)
 - **Meta description (155):** Blockchain grant management for foundations and nonprofits: tranche releases against evidence, restricted fund tracking, funder reports and an audit trail.
-- **H1:** Blockchain for Nonprofit Grant Management: Tranches, Restricted Funds and Audit Trails
+- **H1:** Blockchain for Nonprofit Grant Management: Tranches and Audit Trails
 
 ## Key decisions
 

@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-development-company-west-palm-b
 
 - **SEO title (60):** Blockchain Development in West Palm Beach, FL | Clickmasters (rule 10 fallback; the "West Palm Beach Blockchain Development Company" form is 61 chars)
 - **Meta description (149):** Remote blockchain development for West Palm Beach family offices, trustees and fund managers: one shared record per fund commitment, no local office.
-- **H1:** Blockchain Development Company for West Palm Beach: One Record per Fund Commitment, From Capital Call to Distribution
+- **H1:** Blockchain Development Company for West Palm Beach: Fund Records
 
 ## Key decisions
 

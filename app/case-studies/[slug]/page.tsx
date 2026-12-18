@@ -6,7 +6,6 @@
 import { faqPageSchema } from "@/lib/schema-primitives";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { createPageMetadata } from "@/lib/cms/page-metadata";
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, ArrowUpRight, ChevronRight, Plus } from "lucide-react";
@@ -16,7 +15,7 @@ import { Navbar } from "@/components/landing/Navbar";
 import BackToTop from "@/components/ui/BackToTop";
 import RelatedLinks from "@/components/RelatedLinks";
 import { caseStudies } from "@/data/case-studies";
-import { caseStudyImageProps } from "@/lib/case-study-image";
+import CaseStudyCover from "@/components/case-studies/CaseStudyCover";
 import { splitHeading } from "@/lib/seo";
 import { Blocks, Inlines } from "@/components/content-page/Blocks";
 import {
@@ -125,7 +124,8 @@ function blocksText(blocks: Block[]): string {
   return blocks
     .map((b) => {
       if (b.t === "p" || b.t === "h") return plain(b.c);
-      if (b.t === "ul" || b.t === "ol") return b.items.map((i) => plain(i.c)).join(" ");
+      if (b.t === "ul" || b.t === "ol")
+        return b.items.map((i) => plain(i.c)).join(" ");
       if (b.t === "quote") return blocksText(b.blocks);
       return "";
     })
@@ -308,25 +308,104 @@ function ContentRenderer({ blocks }: { blocks: ContentBlock[] }) {
 ========================================================= */
 
 type Layout = "split" | "reverse" | "stacked";
-type Theme = { accent: string; ink: string; hero: string; hero2: string; layout: Layout };
+type Theme = {
+  accent: string;
+  ink: string;
+  hero: string;
+  hero2: string;
+  layout: Layout;
+};
 
 const THEMES: Record<string, Theme> = {
-  DeFi: { accent: "#a78bfa", ink: "#7c3aed", hero: "#110d22", hero2: "#18122e", layout: "split" },
-  GameFi: { accent: "#e879f9", ink: "#a21caf", hero: "#170a1d", hero2: "#200f28", layout: "split" },
-  "Real Estate": { accent: "#34d399", ink: "#047857", hero: "#06171a", hero2: "#0a2125", layout: "reverse" },
-  "Financial Services": { accent: "#38bdf8", ink: "#0369a1", hero: "#061425", hero2: "#0a1d33", layout: "reverse" },
-  "Supply Chain": { accent: "#fbbf24", ink: "#b45309", hero: "#0b1524", hero2: "#0d1a2c", layout: "stacked" },
-  Retail: { accent: "#fb7185", ink: "#be123c", hero: "#190b12", hero2: "#22101a", layout: "split" },
-  Entertainment: { accent: "#f472b6", ink: "#be185d", hero: "#160a1b", hero2: "#1f0f26", layout: "split" },
-  "Luxury Goods": { accent: "#e2c27a", ink: "#92702a", hero: "#13110b", hero2: "#1c1810", layout: "reverse" },
-  Climate: { accent: "#4ade80", ink: "#15803d", hero: "#07150e", hero2: "#0b1f15", layout: "stacked" },
-  Healthcare: { accent: "#22d3ee", ink: "#0e7490", hero: "#05151b", hero2: "#082027", layout: "stacked" },
-  Government: { accent: "#93c5fd", ink: "#1d4ed8", hero: "#0a1122", hero2: "#0f182f", layout: "stacked" },
+  DeFi: {
+    accent: "#a78bfa",
+    ink: "#7c3aed",
+    hero: "#110d22",
+    hero2: "#18122e",
+    layout: "split",
+  },
+  GameFi: {
+    accent: "#e879f9",
+    ink: "#a21caf",
+    hero: "#170a1d",
+    hero2: "#200f28",
+    layout: "split",
+  },
+  "Real Estate": {
+    accent: "#34d399",
+    ink: "#047857",
+    hero: "#06171a",
+    hero2: "#0a2125",
+    layout: "reverse",
+  },
+  "Financial Services": {
+    accent: "#38bdf8",
+    ink: "#0369a1",
+    hero: "#061425",
+    hero2: "#0a1d33",
+    layout: "reverse",
+  },
+  "Supply Chain": {
+    accent: "#fbbf24",
+    ink: "#b45309",
+    hero: "#0b1524",
+    hero2: "#0d1a2c",
+    layout: "stacked",
+  },
+  Retail: {
+    accent: "#fb7185",
+    ink: "#be123c",
+    hero: "#190b12",
+    hero2: "#22101a",
+    layout: "split",
+  },
+  Entertainment: {
+    accent: "#f472b6",
+    ink: "#be185d",
+    hero: "#160a1b",
+    hero2: "#1f0f26",
+    layout: "split",
+  },
+  "Luxury Goods": {
+    accent: "#e2c27a",
+    ink: "#92702a",
+    hero: "#13110b",
+    hero2: "#1c1810",
+    layout: "reverse",
+  },
+  Climate: {
+    accent: "#4ade80",
+    ink: "#15803d",
+    hero: "#07150e",
+    hero2: "#0b1f15",
+    layout: "stacked",
+  },
+  Healthcare: {
+    accent: "#22d3ee",
+    ink: "#0e7490",
+    hero: "#05151b",
+    hero2: "#082027",
+    layout: "stacked",
+  },
+  Government: {
+    accent: "#93c5fd",
+    ink: "#1d4ed8",
+    hero: "#0a1122",
+    hero2: "#0f182f",
+    layout: "stacked",
+  },
 };
-const DEFAULT_THEME: Theme = { accent: "#fbbf24", ink: "#b45309", hero: "#0b1524", hero2: "#0d1a2c", layout: "split" };
+const DEFAULT_THEME: Theme = {
+  accent: "#fbbf24",
+  ink: "#b45309",
+  hero: "#0b1524",
+  hero2: "#0d1a2c",
+  layout: "split",
+};
 
 const HERO_GRID: Record<Layout, string> = {
-  split: "mt-10 grid gap-12 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:items-center",
+  split:
+    "mt-10 grid gap-12 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:items-center",
   reverse:
     "mt-10 grid gap-12 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:items-center lg:[&>figure]:order-first",
   stacked: "mt-10 grid gap-12",
@@ -388,9 +467,10 @@ function fromContentPage(page: ContentPageData): CaseView {
   // Results strip: prefer the table in a "Results" section.
   const resultSection =
     main.find((s) => /result/i.test(plain(s.title))) ?? main[main.length - 1];
-  const table = ([...(resultSection?.blocks ?? []), ...main.flatMap((s) => s.blocks)].find(
-    (b) => b.t === "table",
-  )) as Extract<Block, { t: "table" }> | undefined;
+  const table = [
+    ...(resultSection?.blocks ?? []),
+    ...main.flatMap((s) => s.blocks),
+  ].find((b) => b.t === "table") as Extract<Block, { t: "table" }> | undefined;
 
   return {
     heading,
@@ -444,7 +524,10 @@ function fromContentPage(page: ContentPageData): CaseView {
       answer: <Blocks blocks={f.a} />,
       text: f.text,
     })),
-    text: [heroP ? plain(heroP.c) : "", ...main.map((s) => blocksText(s.blocks))].join(" "),
+    text: [
+      heroP ? plain(heroP.c) : "",
+      ...main.map((s) => blocksText(s.blocks)),
+    ].join(" "),
   };
 }
 
@@ -461,12 +544,20 @@ function fromLegacy(
     intro: <p>{excerpt}</p>,
     body: <ContentRenderer blocks={content} />,
     chapters: content
-      .map((b, i) => ({ id: getSectionId(b.text || "", i), label: b.text || "", type: b.type }))
+      .map((b, i) => ({
+        id: getSectionId(b.text || "", i),
+        label: b.text || "",
+        type: b.type,
+      }))
       .filter((c) => c.type === "heading" && c.label),
     ledger: getLedger(content),
     faqs: (rawFaqs || [])
       .filter((f) => f?.question && f?.answer)
-      .map((f) => ({ question: f.question, answer: <p>{f.answer}</p>, text: f.answer })),
+      .map((f) => ({
+        question: f.question,
+        answer: <p>{f.answer}</p>,
+        text: f.answer,
+      })),
     relatedReading: null,
     text: content
       .filter((b) => b.type === "paragraph")
@@ -530,8 +621,22 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
   const contentPage = getContentPage(contentPathFor(caseStudy.slug));
   const view = contentPage
     ? fromContentPage(contentPage)
-    : fromLegacy(caseStudy.content || [], caseStudy.title, caseStudy.excerpt, caseStudy.faqs);
-  const { heading, continuation, intro, body, chapters, ledger, faqs, relatedReading } = view;
+    : fromLegacy(
+        caseStudy.content || [],
+        caseStudy.title,
+        caseStudy.excerpt,
+        caseStudy.faqs,
+      );
+  const {
+    heading,
+    continuation,
+    intro,
+    body,
+    chapters,
+    ledger,
+    faqs,
+    relatedReading,
+  } = view;
   const facts = getProjectFacts(view.text);
 
   const spec = [
@@ -559,7 +664,10 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
   } as CSSProperties;
 
   return (
-    <div className="min-h-screen overflow-x-clip bg-background text-foreground" style={themeVars}>
+    <div
+      className="min-h-screen overflow-x-clip bg-background text-foreground"
+      style={themeVars}
+    >
       <Navbar />
 
       <main className="relative overflow-clip">
@@ -577,7 +685,10 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
                 Home
               </Link>
               <ChevronRight className="h-3 w-3" />
-              <Link href="/case-studies" className="hover:text-[var(--cs-accent)]">
+              <Link
+                href="/case-studies"
+                className="hover:text-[var(--cs-accent)]"
+              >
                 Case studies
               </Link>
               <ChevronRight className="h-3 w-3" />
@@ -610,6 +721,14 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
                     {continuation}
                   </p>
                 )}
+                {/* Template-level notice under the H1 (Dec 2026 brief,
+                    Stage 10): every case file is a modelled scenario. */}
+                <p className="mt-5 max-w-2xl rounded-lg border border-[var(--cs-accent)]/40 bg-white/[0.04] px-4 py-3 text-sm leading-6 text-slate-200">
+                  <strong className="text-white">Illustrative scenario.</strong>{" "}
+                  The client, figures and results in this case file are modelled
+                  examples, not verified client results or a named client
+                  engagement.
+                </p>
 
                 <div
                   className={`cs-intro mt-6 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg [&_a]:text-[var(--cs-accent)] [&_a]:underline [&_b]:text-white [&_strong]:text-white ${DARK_VARS}`}
@@ -654,14 +773,12 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
                 <div className="absolute -inset-3 rounded-[1.75rem] border border-white/10" />
                 <div className="relative overflow-hidden rounded-2xl border border-white/10 shadow-[0_40px_120px_-20px_rgba(0,0,0,0.6)]">
                   <div className="relative aspect-[16/9]">
-                    <Image
-                      {...caseStudyImageProps(caseStudy.image, "full")}
+                    <CaseStudyCover
+                      src={caseStudy.image}
                       alt={titleAlt(
                         heading,
                         "system flow and headline results",
                       )}
-                      width={1600}
-                      height={900}
                       priority
                       className="absolute inset-0 h-full w-full object-cover"
                       sizes="(max-width: 1024px) 100vw, 46vw"
@@ -680,6 +797,9 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
           {ledger && (
             <div className="relative mt-14 border-t border-white/10 bg-[var(--cs-hero2)]">
               <div className="container mx-auto max-w-7xl px-4 sm:px-6">
+                <p className="pt-6 font-mono text-[10px] font-bold uppercase tracking-[0.18em] text-[var(--cs-accent)]">
+                  Modelled figures · not verified client results
+                </p>
                 <dl className="grid grid-cols-2 lg:grid-cols-4">
                   {ledger.cells.map((cell, i) => (
                     <div
@@ -697,11 +817,13 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
                       {cell.before &&
                         cell.before !== cell.value &&
                         !/^(n\/?a|—|-|–)$/i.test(cell.before.trim()) && (
-                        <dd className="mt-2 text-xs text-slate-400">
-                          {ledger.beforeLabel ?? "Before"}:{" "}
-                          <span className="text-slate-300">{cell.before}</span>
-                        </dd>
-                      )}
+                          <dd className="mt-2 text-xs text-slate-400">
+                            {ledger.beforeLabel ?? "Before"}:{" "}
+                            <span className="text-slate-300">
+                              {cell.before}
+                            </span>
+                          </dd>
+                        )}
                     </div>
                   ))}
                 </dl>
@@ -860,11 +982,9 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
                       className="group grid items-center gap-5 py-5 sm:grid-cols-[200px_minmax(0,1fr)_auto]"
                     >
                       <div className="relative aspect-[16/9] overflow-hidden rounded-xl bg-[var(--cs-hero)]">
-                        <Image
-                          {...caseStudyImageProps(item.image, "card")}
+                        <CaseStudyCover
+                          src={item.image}
                           alt={titleAlt(item.title, "cover image")}
-                          width={1600}
-                          height={900}
                           className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                           sizes="200px"
                         />
@@ -874,10 +994,12 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
                           {item.industry} · {item.service}
                         </p>
                         <h3 className="mt-2 text-lg font-black leading-snug text-text-primary group-hover:text-[var(--cs-ink)]">
-                          {getContentPage(contentPathFor(item.slug))?.titleText ?? item.title}
+                          {getContentPage(contentPathFor(item.slug))
+                            ?.titleText ?? item.title}
                         </h3>
                         <p className="mt-1 line-clamp-1 text-sm text-text-secondary">
-                          {getContentPage(contentPathFor(item.slug))?.meta.description ?? item.excerpt}
+                          {getContentPage(contentPathFor(item.slug))?.meta
+                            .description ?? item.excerpt}
                         </p>
                       </div>
                       <span className="hidden h-11 w-11 place-items-center rounded-full border border-border-default text-text-secondary transition-all group-hover:border-[var(--cs-ink)] group-hover:bg-[var(--cs-ink)] group-hover:text-white sm:grid">

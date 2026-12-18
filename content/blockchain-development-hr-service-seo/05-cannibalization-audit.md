@@ -34,7 +34,7 @@
 
 Not referenced in `config/description-overrides.ts` (only the `/industries/` key), nav, footer, `components/landing/Audience.tsx`, `content/gsc-keywords` or other registered source markdown.
 
-Planning docs only (note, no action required): `content/blockchain-development-hr-seo/05` ~9, ~30, `08` ~273, `09` ~50, ~58; `content/blockchain-development-education-seo/01` ~102, `05` ~11, ~49, `09` ~87, `10` ~92, `README` ~86; `BLOCKCHAIN_SEO_FIX_REPORT.md` ~743.
+Planning docs only (note, no action required): `content/blockchain-development-hr-seo/05` ~9, ~30, `08` ~273, `09` ~50, ~58; `content/blockchain-development-education-seo/01` ~102, `05` ~11, ~49, `09` ~87, `10` ~92, `README` ~86; `md/BLOCKCHAIN_SEO_FIX_REPORT.md` ~743.
 
 ## 4. Keyword ownership
 

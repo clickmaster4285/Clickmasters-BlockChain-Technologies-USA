@@ -15,7 +15,7 @@ export default {
           ["Property", "12-unit multifamily, Austin TX. Appraised at $2.4M"],
           ["Delaware LLC", "Holds title to the property"],
           ["2,000 tokens", "LLC membership interests, $1,000 each. ERC-1400 on Polygon PoS"],
-          ["182 investors", "Verified accredited investors. $2M raised"],
+          ["Token holders", "Verified accredited investors"],
         ];
         let body = pill(80, 190, "OWNERSHIP CHAIN", { size: 15, w: 260, ls: 2 });
         top.forEach(([t, s], i) => {
@@ -41,15 +41,15 @@ export default {
         const steps = [
           ["Property manager", "Deposits net monthly rent"],
           ["Distribution contract", "Splits the deposit by token balance"],
-          ["182 holder wallets", "Each receives USDC"],
+          ["Holder wallets", "Each receives USDC"],
         ];
         let body = "";
         steps.forEach(([t, s], i) => {
           body += box(80 + i * 500, 240, 440, 180, { title: t, sub: s, titleSize: 28, subSize: 20, accent: i === 1 });
           if (i < 2) body += arrow(80 + i * 500 + 446, 330, 80 + (i + 1) * 500 - 6, 330);
         });
-        body += box(80, 530, 680, 220, { title: "Wire transfer run", sub: "About 5 business days per monthly distribution", titleSize: 26, subSize: 22, stroke: C.red });
-        body += box(840, 530, 680, 220, { title: "4 minutes", sub: "From the rent deposit to USDC in every holder's wallet", titleSize: 56, subSize: 22, stroke: C.green, accent: true });
+        body += box(80, 530, 680, 220, { title: "Wire transfer run", sub: "A separate payment per investor each month", titleSize: 26, subSize: 22, stroke: C.red });
+        body += box(840, 530, 680, 220, { title: "One transaction", sub: "From the rent deposit to USDC in every holder's wallet", titleSize: 44, subSize: 22, stroke: C.green, accent: true });
         body += text(80, 505, "TRADITIONAL", { size: 15, weight: 700, fill: C.red, ls: 2 });
         body += text(840, 505, "THIS FUND", { size: 15, weight: 700, fill: C.green, ls: 2 });
         return frame({ kicker: K, title: "Monthly rent, paid on-chain", body });

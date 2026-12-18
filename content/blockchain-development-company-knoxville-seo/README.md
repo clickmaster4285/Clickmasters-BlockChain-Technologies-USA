@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-development-company-knoxville.m
 
 - **SEO title (55):** Knoxville Blockchain Development Company | Clickmasters (was "Blockchain Development Company in Knoxville | Clickmasters")
 - **Meta description (142):** Remote blockchain development for Knoxville nuclear suppliers and manufacturers: shared quality records, dedication evidence, no local office.
-- **H1:** Blockchain Development Company for Knoxville: Nuclear Supplier Quality Records, Dedication Evidence and Defect Notice Trails
+- **H1:** Blockchain Development Company for Knoxville: Nuclear Supplier Records
 
 ## Key decisions
 

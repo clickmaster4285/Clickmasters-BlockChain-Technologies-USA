@@ -1,4 +1,4 @@
-# How to Test WalletConnect Deep Links in Web3 Mobile Apps: iOS and Android Failure Scenarios
+# How to Test WalletConnect Deep Links in Web3 Mobile Apps
 
 A user taps "Swap" in your app. The wallet opens, they approve, and they land back on your screen. The spinner keeps spinning. Or the screen says "Success" while the transaction is still waiting for a signature. Or the user taps the wallet's "Return to app" button twice and two approval screens appear. None of these is a WalletConnect bug in the usual sense. They come from the handoff between two apps, two operating-system lifecycles and a relay network, and most of them only appear on real devices.
 

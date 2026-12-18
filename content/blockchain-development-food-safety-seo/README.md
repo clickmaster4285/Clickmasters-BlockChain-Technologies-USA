@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-development-food-safety.mjs` â†
 
 - **SEO title (58, 550px):** Food Safety Blockchain for FSMA 204 Records | Clickmasters (no override existed; legacy title "Blockchain for Food and Beverage Companies â€” FSMA Traceability and Premium Positioning")
 - **Meta description (150):** Food safety blockchain for FSMA 204: Key Data Elements, traceability lot codes and the 24-hour FDA spreadsheet, shared by processors and distributors.
-- **H1 (84):** Food Safety Blockchain Development: FSMA 204 Traceability Records for Food Companies
+- **H1 (84):** Food Safety Blockchain Development: FSMA 204 Traceability Records
 
 ## Key decisions
 

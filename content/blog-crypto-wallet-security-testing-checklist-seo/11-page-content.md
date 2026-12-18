@@ -11,7 +11,7 @@ Author: Clickmasters Blockchain Team · Published 12 December 2026
 Company claims: none. No test results, benchmarks or client outcomes.
 -->
 
-# Crypto Wallet Security Testing Checklist: How to Validate Key Generation, Recovery, Signing and Transactions
+# Crypto Wallet Security Testing Checklist: Keys, Recovery and Signing
 
 **A crypto wallet is only as safe as the paths nobody tested: the import from another wallet, the recovery after a lost phone, the signature requested on the wrong network, the withdrawal retried after a timeout. This checklist walks through what to test before release, in the order the risks appear. Start with the custody and threat model. Then cover key generation and derivation, key storage, transaction previews and signing, replay and nonce handling, every recovery path, MPC, multisig and smart account logic, network failures, the mobile app and the backend. It ends with a release acceptance checklist.**
 

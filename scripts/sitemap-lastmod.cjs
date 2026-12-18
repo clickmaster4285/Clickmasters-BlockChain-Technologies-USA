@@ -41,6 +41,11 @@ const ROOT = path.resolve(__dirname, "..");
 const OUT = path.join(ROOT, "data", "sitemap-lastmod.generated.json");
 const CONTENT_DIR = "data/content-pages";
 const SUPPLEMENTS = "data/keyword-supplements.json";
+/** Slug-keyed additions merged into a section's entries at render time
+ * (lib/comparison.tsx): a later change re-dates that entry's page. */
+const ENTRY_ADDITIONS = {
+  "data/comparison-sections-2026-12.json": "comparison",
+};
 
 /** URL section → data files that hold its entries (first match wins). */
 const SECTIONS = {
@@ -49,7 +54,7 @@ const SECTIONS = {
   partners: ["data/partners.js"],
   howto: ["data/howtos.js"],
   listicles: ["data/listicles.js"],
-  comparison: ["data/comparisons.js"],
+  comparison: ["data/comparisons.js", "data/comparisons-2026-12.json"],
   resources: ["data/resources.js"],
   tools: ["data/tools.js"],
   locations: ["data/locations.js"],
@@ -392,6 +397,23 @@ function main() {
           source = `${rel} entry "${slug}" (dateModified field)`;
         }
         setDate(p, date, source);
+      }
+    }
+  }
+
+  // 2b. Slug-keyed additions rendered inside an entry's page.
+  for (const [rel, section] of Object.entries(ENTRY_ADDITIONS)) {
+    if (!fs.existsSync(path.join(ROOT, rel))) continue;
+    const dates = changeDates(rel, (text) => {
+      const m = new Map();
+      for (const [slug, entry] of Object.entries(JSON.parse(text)))
+        m.set(slug, visibleText(entry));
+      return m;
+    });
+    for (const [slug, date] of dates) {
+      const p = `/${section}/${slug}`;
+      if (result[p] && date > result[p].date) {
+        result[p] = { date, source: `${rel} entry "${slug}" (git)` };
       }
     }
   }

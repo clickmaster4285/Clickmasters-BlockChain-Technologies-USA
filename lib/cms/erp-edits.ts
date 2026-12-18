@@ -107,7 +107,7 @@ const fetchEditedPageCached = isDev
 let lastFailureAt = 0;
 
 // `fresh: true` skips the cache (used by the browser-facing API, so a publish
-// shows on the next check). Server metadata keeps the 60s cache.
+// shows on the next check). Server metadata uses CMS_REVALIDATE_SECONDS.
 type FetchOptions = { fresh?: boolean };
 
 /** Normalized paths ("/a/b", home "/") that have published edits. Empty on any error. */

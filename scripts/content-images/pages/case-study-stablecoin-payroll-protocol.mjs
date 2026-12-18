@@ -19,7 +19,7 @@ export default {
         ];
         let body = timeline(steps, { y: 320, cardH: 130 });
         body += box(80, 640, 460, 140, { title: "8 minutes", sub: "average onboarding time", titleSize: 44, subSize: 19, accent: true });
-        body += box(580, 640, 460, 140, { title: "94%", sub: "of 340 contractors onboarded within 7 days", titleSize: 44, subSize: 19, stroke: C.green });
+        body += box(580, 640, 460, 140, { title: "Email login", sub: "creates the USDC wallet, no seed phrase", titleSize: 34, subSize: 19, stroke: C.green });
         body += box(1080, 640, 440, 140, { title: "Opt-in", sub: "USDC stays the contractor's choice", titleSize: 34, subSize: 19 });
         return frame({ kicker: K, title: "Onboarding a contractor without crypto knowledge", body });
       },
@@ -29,20 +29,20 @@ export default {
       placement: 'H3 "The payroll contract: one transaction for 340 payments"',
       alt: "Batch payroll on Polygon PoS: finance approves 340 invoices, the treasury wallet funds the payroll contract, and a single batchPay() call sends each contractor the exact USDC invoice amount in one transaction for $0.08 to $0.12 in gas",
       svg: () => {
-        let body = box(80, 230, 380, 130, { title: "Approved invoices", sub: "340 contractors, exact USD amounts", titleSize: 24, subSize: 18 });
+        let body = box(80, 230, 380, 130, { title: "Approved invoices", sub: "exact USD amount per contractor", titleSize: 24, subSize: 18 });
         body += box(80, 420, 380, 130, { title: "Treasury wallet", sub: "Funds the contract with the run total", titleSize: 24, subSize: 18 });
         body += pill(560, 252, "ONE TRANSACTION", { size: 14, w: 200, ls: 2 });
         body += box(560, 300, 440, 200, { title: "batchPay()", sub: "Payroll contract on Polygon PoS", titleSize: 40, subSize: 19, accent: true });
         body += arrow(466, 295, 552, 360);
         body += arrow(466, 485, 552, 440);
         const ys = [210, 330, 450, 570];
-        ["Contractor 1", "Contractor 2", "Contractor 3", "… Contractor 340"].forEach((t, i) => {
+        ["Contractor 1", "Contractor 2", "Contractor 3", "… Contractor N"].forEach((t, i) => {
           body += box(1140, ys[i], 380, 90, { title: t, sub: "USDC = invoice amount", titleSize: 21, subSize: 16, dash: i === 3 ? "8 6" : undefined });
           body += arrow(1006, 400, 1132, ys[i] + 45, { color: C.green });
         });
-        body += pill(560, 560, "GAS FOR THE WHOLE RUN: $0.08–$0.12", { size: 16, w: 440, color: C.green, fill: "rgba(52,211,153,0.08)" });
+        body += pill(560, 560, "ONE TRANSACTION, ONE GAS FEE", { size: 16, w: 440, color: C.green, fill: "rgba(52,211,153,0.08)" });
         body += box(80, 700, 1180, 100, { title: "One event per payment, so accounting matches every transfer to its invoice", titleSize: 23, align: "left", pad: 28 });
-        return frame({ kicker: K, title: "One contract call pays 340 contractors", body });
+        return frame({ kicker: K, title: "One contract call pays every contractor", body });
       },
     },
     {

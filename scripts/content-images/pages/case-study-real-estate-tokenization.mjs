@@ -15,7 +15,7 @@ export default {
           ["Mixed-use property", "$5M · $310,000 NOI · 6.2% cap rate"],
           ["Delaware LLC (SPV)", "Owns the property"],
           ["5,000 membership units", "100% of LLC equity · $1,000 each"],
-          ["340 token holders", "Verified accredited investors"],
+          ["Token holders", "Verified accredited investors"],
         ];
         let body = "";
         layers.forEach(([t, s], i) => {

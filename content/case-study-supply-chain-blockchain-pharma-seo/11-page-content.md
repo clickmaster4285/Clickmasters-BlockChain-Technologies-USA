@@ -1,27 +1,27 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
-SEO title: DSCSA Blockchain Case Study: 90% Lower Audit Cost | Clickmasters
-Meta description: How a US drug distributor serving 4,200 pharmacies cut FDA query time from 3–5 days to 200ms and audit cost by 90% with a DSCSA ledger on Hyperledger Fabric.
+SEO title: DSCSA Blockchain Case Study (Illustrative) | Clickmasters
+Meta description: Illustrative scenario: a DSCSA lot-tracing ledger on Hyperledger Fabric shared by a drug distributor, its suppliers and pharmacy chains.
 URL: /case-studies/case-study-supply-chain-blockchain-pharma
 Breadcrumb: Home › Case Studies › Pharma DSCSA Traceability
 Primary keyword: DSCSA blockchain case study
 Items marked [CONFIRM] are stripped from the published page by scripts/content-pages/build.mjs; resolve them before relying on the claim.
 -->
 
-# Pharmaceutical Supply Chain: DSCSA Traceability on Hyperledger Fabric and 90% Lower Audit Cost
+# Pharmaceutical Supply Chain: DSCSA Traceability on Hyperledger Fabric
 
-**A US pharmaceutical distributor serving 4,200 pharmacy accounts needed to answer FDA traceability requests in hours, not days. We built a shared lot-tracing ledger on Hyperledger Fabric with its suppliers and largest pharmacy customers.** FDA query responses dropped from 3–5 business days to 200 milliseconds, annual audit preparation cost fell from $84,000 to $8,400, and when a recall hit three months after go-live, the affected pharmacies were found in 2.3 seconds.
+**This is an illustrative scenario, not a delivered client project. It shows how we would design a shared lot-tracing ledger on Hyperledger Fabric for a US pharmaceutical distributor that must answer FDA traceability requests in hours, not days.** The distributor, its suppliers and its largest pharmacy customers each run a node and sign the events they are responsible for. The aim is to answer FDA, state and recall requests from one trusted record instead of reconciling separate systems by hand.
 
-**[Book a Free Strategy Call](/contact)** · [See the results](#results-at-18-months)
+**[Book a Free Strategy Call](/contact)** · [See what to measure](#what-to-measure)
 
 - 8-node Hyperledger Fabric network: the distributor, 4 suppliers and 3 pharmacy chains
-- $246,000 project cost, 10.7-month payback
-- Recall scope found in 45 minutes instead of 3 business days
+- Lot creation, receipt and dispense events, each signed by the party that records it
+- Built around one question: which pharmacies received lot X, and when?
 
-> - **What it is:** a case study of a permissioned blockchain that records each drug lot from manufacturer to pharmacy, built so a distributor can answer FDA and recall requests from one shared record.
+> - **What it is:** an illustrative scenario for a permissioned blockchain that records each drug lot from manufacturer to pharmacy, designed so a distributor can answer FDA and recall requests from one shared record.
 > - **Who it is for:** compliance, IT and operations leads at drug distributors, manufacturers and pharmacy chains working through the Drug Supply Chain Security Act (DSCSA).
-> - **Key lesson:** DSCSA does not require blockchain. It requires fast, electronic, interoperable tracing. A shared ledger helped here because three kinds of companies had to trust the same record.
+> - **Key lesson:** DSCSA does not require blockchain. It requires fast, electronic, interoperable tracing. A shared ledger fits here because three kinds of companies have to trust the same record.
 
 ---
 
@@ -33,11 +33,11 @@ FDA then gave the industry time to fix data problems. A [one-year stabilization 
 
 For a distributor, the most demanding rule is speed. When FDA or a state official asks for transaction information during a recall or an investigation of suspect product, a wholesale distributor must provide it within one business day and no later than 48 hours (section 582(c)(1)(C) of the [same statute](https://www.govinfo.gov/content/pkg/USCODE-2021-title21/html/USCODE-2021-title21-chap9-subchapV-partH-sec360eee-1.htm)).
 
-The client could not meet that reliably. Answering a single FDA query took 3–5 business days: three full-time coordinators pulled shipping records, supplier paperwork and pharmacy invoices from separate systems and reconciled them by hand. They logged an average of 47 data discrepancies a month and had two near-misses on DSCSA compliance.
+In this scenario, the distributor serves several thousand pharmacy accounts and cannot meet that deadline reliably. Answering a single FDA query takes days: coordinators pull shipping records, supplier paperwork and pharmacy invoices from separate systems and reconcile them by hand. Data discrepancies between those systems turn up every month, and each one puts compliance at risk.
 
-## What We Built
+## What the Design Includes
 
-The client's records were only half the picture. Lot data started with manufacturers, and the end of each trail sat with the pharmacies. So we built a shared network rather than another internal database.
+The distributor's records are only half the picture. Lot data starts with manufacturers, and the end of each trail sits with the pharmacies. So the design is a shared network rather than another internal database.
 
 | Component | Choice |
 |---|---|
@@ -50,51 +50,45 @@ The client's records were only half the picture. Lot data started with manufactu
 
 ### Data model
 
-Each lot moves through three events, and every event is signed by the company that recorded it:
+Each lot moves through three events, and every event is signed by the company that records it:
 
 1. **Lot creation** (manufacturer to distributor): lot number, GTIN, NDC code, expiration date, manufacturer ID, quantity.
 2. **Receipt** (distributor receives from manufacturer): lot number, condition verified, received quantity, received timestamp.
 3. **Dispense** (distributor ships to pharmacy): lot number, quantity, destination pharmacy, ship date, carrier.
 
-Because a supplier writes the creation event and the distributor writes the receipt, quantity mismatches show up when they happen, not months later in an audit. That is where most of the 47 monthly discrepancies used to come from.
+Because a supplier writes the creation event and the distributor writes the receipt, quantity mismatches are designed to show up when they happen, not months later in an audit. That is where most manual discrepancies come from.
 
 ### Why a shared ledger and not one database
 
-Any one company could have hosted a central database. The problem was trust: suppliers and pharmacy chains would have had to rely on records kept and editable by the distributor. On Fabric, each member runs its own node, endorses the events it is responsible for and keeps a full copy of the shared record. Nobody can change a past event without the others seeing it. The Raft ordering service puts events in one agreed order across the network ([Fabric ordering service](https://hyperledger-fabric.readthedocs.io/en/latest/orderer/ordering_service.html)).
+Any one company could host a central database. The problem is trust: suppliers and pharmacy chains would have to rely on records kept and editable by the distributor. On Fabric, each member runs its own node, endorses the events it is responsible for and keeps a full copy of the shared record. Nobody can change a past event without the others seeing it. The Raft ordering service puts events in one agreed order across the network ([Fabric ordering service](https://hyperledger-fabric.readthedocs.io/en/latest/orderer/ordering_service.html)).
 
-Onboarding followed the [enterprise blockchain governance](/process/enterprise-blockchain-governance) model we use for consortium networks: written rules on who runs nodes, who may write which events and how new members join.
+Onboarding follows the [enterprise blockchain governance](/process/enterprise-blockchain-governance) model we use for consortium networks: written rules on who runs nodes, who may write which events and how new members join.
 
-## The Recall Test
+## The Recall Drill
 
-Three months after deployment, a voluntary recall was announced for one lot of a blood pressure medication the client distributed.
+The design is meant to be tested with a mock recall before go-live. Pick one lot, run the lot query and time every step: the query, checking the returned list of pharmacies and preparing notices for the affected accounts.
 
-Before the ledger, finding which of the 4,200 pharmacy accounts had received that lot took 3 business days. On the ledger, the lot query returned every affected pharmacy in 2.3 seconds. The client sent recall notices within 4 hours of the FDA alert.
+Without the ledger, scoping a recall means searching several systems for every account that received the lot. With the ledger, one lot query is designed to return every affected pharmacy directly, because creation, receipt and dispense events are linked by lot number. The drill shows where the remaining manual steps are, which is usually notice preparation rather than the lookup.
 
-The 45-minute recall scope figure in the results covers the full process: the query, checking the list and preparing notices for the affected accounts.
+## What to Measure
 
-## Results at 18 Months
+| Metric | How to measure it | Why it matters |
+|---|---|---|
+| FDA query response time | Time from request received to transaction information sent, logged per request | DSCSA sets a one-business-day, 48-hour maximum |
+| Recall scope time | Time from recall alert to a checked list of affected pharmacies, timed in drills and real events | Shows whether the ledger shortens the full process, not only the query |
+| Data discrepancies | Monthly count of quantity or lot mismatches between partner events | Tests whether two-party event checks improve data quality |
+| Audit preparation effort | Staff hours and external cost spent preparing for each audit | The main operating cost a shared record is meant to reduce |
+| Coordinator workload | Hours spent on manual reconciliation each month | Shows how much manual tracing work remains |
+| Partner participation | Share of lot events written by partners on time | A ledger is only as complete as its partners' inputs |
 
-| Metric | Before | After | Change |
-|---|---|---|---|
-| FDA query response time | 3–5 business days | 200ms (automated) | Days to under a second |
-| Annual audit preparation cost | $84,000 | $8,400 | −90% |
-| Manual coordinator workload | 3.0 FTE | 0.3 FTE | −90% |
-| Data discrepancies per month | 47 | 0.8 | −98% |
-| DSCSA non-compliance incidents | 2 near-misses | 0 | Eliminated |
-| Recall scope determination time | 3 business days | 45 minutes | −99% |
-
-Modeled figures for this illustrative scenario, 18 months after deployment.
-
-**Development cost:** $246,000 for the Fabric network, data model, integrations with the distributor's systems and onboarding of 7 partner nodes. **Payback:** 10.7 months.
-
-The largest savings came from audit preparation and from moving 2.7 full-time coordinators to other work. Data quality improved because each event is checked by two parties when it is written.
+Project cost depends on scope: the number of partner nodes, integrations with each company's systems and onboarding support. See [our cost guides](/cost) for typical ranges.
 
 ## What Other Distributors Can Take From This
 
-1. **Start from the request you must answer.** The design began with one question: "which pharmacies received lot X, and when?" Every event in the data model exists to answer it fast.
-2. **Bring the partners, not just the data.** A ledger only the distributor uses is a database. Suppliers and pharmacy chains running their own nodes made the record trusted.
+1. **Start from the request you must answer.** The design begins with one question: "which pharmacies received lot X, and when?" Every event in the data model exists to answer it fast.
+2. **Bring the partners, not just the data.** A ledger only the distributor uses is a database. Suppliers and pharmacy chains running their own nodes make the record trusted.
 3. **Keep commercial data off the shared channel.** Lot, quantity, destination and dates are enough for tracing. Prices and contract terms stay in each company's own systems.
-4. **Plan for package-level data.** Lot-level tracing answered this client's recall and FDA requests. The enhanced DSCSA rules also expect product identifiers at the package level, so leave room for serial numbers in the data model from day one.
+4. **Plan for package-level data.** Lot-level tracing answers recall and FDA requests. The enhanced DSCSA rules also expect product identifiers at the package level, so leave room for serial numbers in the data model from day one.
 5. **Test with a real recall drill.** Run a mock recall before go-live and time every step, not only the query.
 
 ## Related Pages
@@ -102,7 +96,7 @@ The largest savings came from audit preparation and from moving 2.7 full-time co
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions): how we build permissioned networks.
 - [Blockchain for healthcare](/industries/blockchain-development-healthcare): pharma, records and clinical use cases.
 - [Supply chain blockchain development](/industries/blockchain-development-supply-chain): traceability across industries.
-- [Auto parts supply chain case study](/case-studies/case-study-manufacturing-supply-chain-blockchain): 22 suppliers on Fabric, 5-second component tracing.
+- [Auto parts supply chain case study](/case-studies/case-study-manufacturing-supply-chain-blockchain): 22 suppliers on Fabric tracing components.
 - [Specialty coffee traceability case study](/case-studies/case-study-supply-chain-transparency-coffee): origin records on Polygon.
 - [All case studies](/case-studies)
 
@@ -118,19 +112,19 @@ The enhanced drug distribution security requirements took effect on 27 November 
 
 ### How fast must a distributor answer an FDA traceability request?
 
-During a recall or an investigation of suspect or illegitimate product, a wholesale distributor must provide the transaction information within one business day and no later than 48 hours. This client now answers in about 200 milliseconds.
+During a recall or an investigation of suspect or illegitimate product, a wholesale distributor must provide the transaction information within one business day and no later than 48 hours. An automated lot query on a shared ledger is designed to make the lookup part of that answer near-instant.
 
-### Who ran nodes in the network?
+### Who runs nodes in the network?
 
-Eight organizations: the distributor, four suppliers and three large pharmacy chains. Each ran its own Hyperledger Fabric node on one shared channel, with a Raft ordering service.
+In this scenario, eight organizations: the distributor, four suppliers and three large pharmacy chains. Each runs its own Hyperledger Fabric node on one shared channel, with a Raft ordering service.
 
-### What did the project cost and when did it pay back?
+### What drives the cost of a DSCSA traceability network?
 
-$246,000, with a payback of 10.7 months, mostly from lower audit preparation cost ($84,000 to $8,400 a year) and a coordinator workload cut from 3.0 to 0.3 FTE.
+Mainly the number of partner nodes, the integrations with each company's existing systems and the onboarding and governance work. See [our cost guides](/cost) for typical ranges.
 
 ### Can smaller pharmacies take part without running a node?
 
-Yes. In this network, 3 large chains ran nodes; the other pharmacy accounts appear as destinations on dispense events. Smaller partners can also connect through an application or API run by a node operator.
+Yes. In this design, 3 large chains run nodes; the other pharmacy accounts appear as destinations on dispense events. Smaller partners can also connect through an application or API run by a node operator.
 
 ## Discuss Your Project
 

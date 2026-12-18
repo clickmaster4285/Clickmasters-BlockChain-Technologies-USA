@@ -7,6 +7,6 @@
 Files 01–11 as in the other packages; `registration.json` holds the metadata used to register the page.
 
 - **Title:** US–Philippines USDC Payment Rail: 94% Lower Cost | Clickmasters
-- **H1:** US–Philippines Payment Rail: 200 Contractors Paid in USDC, Friction Cost Down 94%
+- **H1:** US–Philippines Payment Rail: Paying Contractors in USDC
 - **SEO score:** 30 → 85 (best competitor 66)
 - **Data conflict:** 0.3% spread on $600,000 is $1,800 a month, above the reported $1,400 total (file 06). Coins.ph is named only as the off-ramp.

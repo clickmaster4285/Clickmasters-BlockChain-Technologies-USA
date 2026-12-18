@@ -45,7 +45,7 @@
 
 No hits in `app`, `components`, `lib`, `content/gsc-keywords`, other `config` files, or any other registered `source:` markdown file. No other `services.ts` `internalLinks` use the old format.
 
-**Planning docs (not rendered, note only):** `content/blockchain-for-small-business-seo/` 01 ~55, 05 ~9 ~33, 08 ~56, 09 ~42 ~64, 10 ~89, README ~57; `content/blockchain-development-for-businesses-seo/05` ~33, `10` ~41; `content/blockchain-solutions-hub-seo/01` ~92, `04` ~56, `10` ~69; `content/crypto-payment-gateway-development-seo/05` ~23, ~40, ~51; `BLOCKCHAIN_SEO_FIX_REPORT.md` ~748.
+**Planning docs (not rendered, note only):** `content/blockchain-for-small-business-seo/` 01 ~55, 05 ~9 ~33, 08 ~56, 09 ~42 ~64, 10 ~89, README ~57; `content/blockchain-development-for-businesses-seo/05` ~33, `10` ~41; `content/blockchain-solutions-hub-seo/01` ~92, `04` ~56, `10` ~69; `content/crypto-payment-gateway-development-seo/05` ~23, ~40, ~51; `md/BLOCKCHAIN_SEO_FIX_REPORT.md` ~748.
 
 ## 5. Issues on the industry page (not actioned)
 

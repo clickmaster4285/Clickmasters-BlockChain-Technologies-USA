@@ -26,7 +26,7 @@
 
 - **SEO title (53):** Crypto Exchange AML Compliance Systems | Clickmasters
 - **Meta description (143):** Crypto exchange AML compliance systems for US operators: transaction monitoring, OFAC screening, Travel Rule messaging and SAR case management.
-- **H1 (77):** Crypto Exchange AML Compliance Systems: Monitoring, Screening and Travel Rule
+- **H1 (77):** Crypto Exchange AML Compliance: Monitoring, Screening, Travel Rule
 
 ## Key decisions
 

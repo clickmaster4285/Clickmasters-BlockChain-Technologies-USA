@@ -29,7 +29,7 @@
 - `data/content-pages/blog-blockchain-indexer-testing.json` (built by `node scripts/content-pages/build.mjs`) and `paths.json`
 - `data/content-pages/index.ts`: require line
 - `data/blogs.ts`: listing entry
-- `BlogUrls.md`: URL appended
+- `md/BlogUrls.md`: URL appended
 - Images: `scripts/content-images/pages/blog-blockchain-indexer-testing.mjs` writes to `public/images/blogs/blockchain-indexer-testing/`
 
 ## Owner decisions

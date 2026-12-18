@@ -47,7 +47,7 @@ From a full crawl of the 552 sitemap paths plus a source grep. See README §"Int
 | 3 | `/services`, `/services/page/2` … `/services/page/6` | Service listing generated from `data/services.ts` (the full-index link list appears on every listing page) | "Blockchain for Healthcare" |
 | 4 | Related-card blocks on `/services/blockchain-development-pharmaceutical`, `/services/blockchain-data-marketplace-platform`, `/locations/blockchain-development-detroit`, `/comparison/on-chain-vs-off-chain`, `/comparison/on-chain-vs-off-chain-storage`, `/templates/blockchain-analytics-templates` | `components/RelatedLinks.tsx` via `lib/related-links.ts` topic matching over `data/services.ts` | "Blockchain for Healthcare — Patient Data, Clinical Trials, and Pharma Supply Chain" |
 | 5 | Unrendered `internalLinks` arrays in `data/services.ts` (~4390, ~4607, ~6771, ~7415, ~7789) | Old-URL format `/blockchain-development-healthcare/`; not rendered by any component | — |
-| 6 | Planning docs only (not rendered): `content/blockchain-solutions-hub-seo/01, 04, 10`, `content/enterprise-blockchain-solutions-seo/02, 07`, `CLICKMASTERS_CONTENT_STYLE_GUIDE.md` ~425 | Markdown | — |
+| 6 | Planning docs only (not rendered): `content/blockchain-solutions-hub-seo/01, 04, 10`, `content/enterprise-blockchain-solutions-seo/02, 07`, `md/CLICKMASTERS_CONTENT_STYLE_GUIDE.md` ~425 | Markdown | — |
 
 Not linked from: `components/landing/nav-config.ts` (nav "Healthcare" already points to the industry page), the footer, `components/landing/Audience.tsx` (already the industry page), `config/topic-clusters.ts`, the healthcare data exchange page.
 

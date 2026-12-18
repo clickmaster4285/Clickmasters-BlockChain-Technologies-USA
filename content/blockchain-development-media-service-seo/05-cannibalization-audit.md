@@ -40,7 +40,7 @@
 
 No old-format `/blockchain-development-media/` links in `data/services.ts` or `data/industries.js`. No nav, footer, `content/gsc-keywords` or other content-page links.
 
-**Planning docs only (not rendered; note, no action required):** `content/blockchain-development-media-seo/01` ~101, `05` ~9, ~32, `08` ~279, `09` ~78, ~86, `10` ~91, `README` ~81; `content/blockchain-solutions-hub-seo/04` ~54, `10` ~67; `BLOCKCHAIN_SEO_FIX_REPORT.md` ~744.
+**Planning docs only (not rendered; note, no action required):** `content/blockchain-development-media-seo/01` ~101, `05` ~9, ~32, `08` ~279, `09` ~78, ~86, `10` ~91, `README` ~81; `content/blockchain-solutions-hub-seo/04` ~54, `10` ~67; `md/BLOCKCHAIN_SEO_FIX_REPORT.md` ~744.
 
 ## 5. Issues on the industry page (not actioned)
 

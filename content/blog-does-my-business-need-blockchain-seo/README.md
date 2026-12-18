@@ -20,4 +20,4 @@
 | 11-page-content.md | Live source of the page |
 | registration.json | Where the page is registered |
 
-**Implementation:** `scripts/content-pages/pages.mjs` (entry `blog-does-my-business-need-blockchain`) → `data/content-pages/blog-does-my-business-need-blockchain.json`, `paths.json`, `data/content-pages/index.ts`; listing entry in `data/blogs.ts`; URL in `BlogUrls.md`. Images: `scripts/content-images/pages/blog-does-my-business-need-blockchain.mjs` → `public/images/blogs/does-my-business-need-blockchain/`.
+**Implementation:** `scripts/content-pages/pages.mjs` (entry `blog-does-my-business-need-blockchain`) → `data/content-pages/blog-does-my-business-need-blockchain.json`, `paths.json`, `data/content-pages/index.ts`; listing entry in `data/blogs.ts`; URL in `md/BlogUrls.md`. Images: `scripts/content-images/pages/blog-does-my-business-need-blockchain.mjs` → `public/images/blogs/does-my-business-need-blockchain/`.

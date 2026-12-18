@@ -2,7 +2,7 @@
 
 **Page:** https://clickmastersblockchaintechnologies.com/blogs/blockchain-vs-traditional-software-development (fifth post in /blogs)
 **Prepared:** 5 December 2026
-**Status:** registered (`pages.mjs`, `data/content-pages/index.ts`, `data/blogs.ts`, title/description overrides, `BlogUrls.md`), built (14 sections, 10 FAQs), render-checked locally, cross-linked from the four earlier blogs. 8 original images. Not committed or deployed.
+**Status:** registered (`pages.mjs`, `data/content-pages/index.ts`, `data/blogs.ts`, title/description overrides, `md/BlogUrls.md`), built (14 sections, 10 FAQs), render-checked locally, cross-linked from the four earlier blogs. 8 original images. Not committed or deployed.
 
 ## Files
 

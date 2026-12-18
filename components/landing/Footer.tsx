@@ -33,6 +33,8 @@ const FOOTER_COLUMNS: {
       ["Blockchain Consulting", "/services/blockchain-consulting"],
       ["DeFi Development", "/services/defi-development-company"],
       ["Web3 Development", "/services/web3-development-company"],
+      ["Blockchain Engineering", "/services/blockchain-engineering"],
+      ["Advisory & Security", "/services/blockchain-advisory-security"],
     ],
   },
   {
@@ -44,6 +46,7 @@ const FOOTER_COLUMNS: {
       ["Asset Tokenization", "/services/asset-tokenization-platform"],
       ["GameFi Development", "/services/gamefi-development-company"],
       ["Crypto Payment Gateway", "/services/crypto-payment-gateway-development"],
+      ["Web3 & Digital Assets", "/services/web3-digital-assets"],
     ],
   },
   {
@@ -55,6 +58,8 @@ const FOOTER_COLUMNS: {
       ["Locations", "/locations"],
       ["Hire Developers", "/hire"],
       ["Partners", "/partners"],
+      ["By Business Type", "/services/blockchain-development-for-businesses"],
+      ["Project Planning", "/services/blockchain-project-planning"],
     ],
   },
   {
@@ -63,9 +68,12 @@ const FOOTER_COLUMNS: {
       ["How-To Guides", "/howto"],
       ["Comparisons", "/comparison"],
       ["Case Studies", "/case-studies"],
+      ["Portfolio", "/portfolio"],
       ["Cost Guides", "/cost"],
       ["Development Process", "/process"],
       ["Glossary", "/glossary"],
+      ["Insights", "/resources/blockchain-insights"],
+      ["Reference Library", "/resources/blockchain-reference-library"],
     ],
   },
   {
@@ -79,6 +87,7 @@ const FOOTER_COLUMNS: {
       ["Best-Of Lists", "/listicles"],
       ["FAQs", "/faqs"],
       ["News", "/news"],
+      ["Decision Toolkit", "/resources/blockchain-decision-toolkit"],
     ],
   },
   {
@@ -87,12 +96,17 @@ const FOOTER_COLUMNS: {
       ["Solution", "/solution"],
       ["About", "/about"],
       ["Contact", "/contact"],
+      ["Why ClickMasters", "/services/clickmasters-difference"],
+      ["Quality & Outcomes", "/services/blockchain-quality-outcomes"],
     ],
   },
 ];
 
 const EMAIL = siteConfig.email;
 
+// The header's mega-menu panels mount on hover (their markup would add about
+// 129 KB to every page), so the pillar hubs its headings point to are linked
+// here too, keeping the menu's structure in every page's HTML.
 const linkCls =
   "text-[14px] text-slate-400 transition-colors hover:text-amber-300 focus-visible:text-amber-300 outline-none";
 const headingCls = "text-xs font-bold uppercase tracking-[0.16em] text-white";

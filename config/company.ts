@@ -18,7 +18,7 @@
  *   "N years of experience" figure. 2014 is outdated and must not be used.
  * - `null` = the company has not stated this. Do not publish a figure for it.
  *
- * See BLOCKCHAIN_COMPANY_AUTHENTICITY_AUDIT.md for the evidence and the open
+ * See md/BLOCKCHAIN_COMPANY_AUTHENTICITY_AUDIT.md for the evidence and the open
  * questions for the company.
  */
 
@@ -30,7 +30,7 @@ export interface CompanyFact<T> {
   source: string;
 }
 
-const BRAND_GUIDE = "CLICKMASTERS_CONTENT_STYLE_GUIDE.md §1 Brand Foundation";
+const BRAND_GUIDE = "md/CLICKMASTERS_CONTENT_STYLE_GUIDE.md §1 Brand Foundation";
 const CONFIRMED_2026_12_15 =
   "Company confirmation, 15 Dec 2026 (replaces the outdated 2014 brand-guide year)";
 

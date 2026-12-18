@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "blockchain for government", election records an
 Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/data/accounts, four ways to work, written scope and estimate after a first call. No campaigns, committees, parties or vendors claimed as clients; no vendor named. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not legal advice; the committee's treasurer and counsel decide. External facts are dated and sourced (file 06). No code sample (the legacy contract did not compile and is not replaced).
 -->
 
-# Blockchain for Political Campaign Finance: Crypto Contributions, Limits and Reporting
+# Blockchain for Political Campaign Finance: Contributions and Limits
 
 **Blockchain campaign finance means building crypto contributions, and a tamper-evident record of every contribution, into the system a committee already uses to take money in: who gave, what it was worth when it arrived, whether it fits the limits and source rules, and how it reaches the report. We build these systems for US campaign committees, PACs and the payment and compliance vendors that serve them. Federal rules allow a committee to accept bitcoin when it identifies the contributor first, values the contribution at receipt and reports it like an in-kind contribution; the hard part is the controls, not the chain. Your treasurer and counsel decide the rules; the system applies them the same way every time. This page takes no political position and is not legal advice.**
 

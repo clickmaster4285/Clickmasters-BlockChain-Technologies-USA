@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "NFT development company" / NFT minting contract
 Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work. No sports clients, leagues, teams or platforms claimed; every named program is a public example with no relationship stated or implied. Price: labelled starting points copied from /cost/nft-development-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, "compliant". Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
-# Blockchain for Sports Teams and Leagues: Fan Tokens, Ticketing and Collectibles
+# Blockchain for Sports Teams: Fan Tokens, Ticketing and Collectibles
 
 **Blockchain for sports means using tokens and shared records for the things fans buy, hold and pass on: fan tokens and membership passes, digital tickets, collectibles and attendance badges, and records that link game-used memorabilia to the game it came from. We build those systems for US teams, leagues, college programs, venues and the companies that serve them, behind a normal login so fans do not need to understand crypto. The rules changed in 2026, and the design choices below follow them; nothing on this page is legal advice.**
 

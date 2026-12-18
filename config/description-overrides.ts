@@ -66,7 +66,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/comparison/hyperledger-vs-corda":
     "Corda vs Hyperledger Fabric compared on data model, privacy, notaries vs ordering, licensing, Corda 5 status and which suits finance or supply chain.",
   "/comparison":
-    "Compare blockchain platforms, Layer 1 and Layer 2 networks, smart contract tools, wallets and enterprise ledgers, with guides to choose the right one.",
+    "Blockchain comparisons of platforms, Layer 1 and 2 networks, smart contract tools, wallets and enterprise ledgers, with guides to choose the right one.",
   "/comparison/ethereum-vs-solana":
     "A Solana vs. Ethereum blockchain comparison for 2026: architecture, scaling roadmap, token standards, wallets, MEV, development cost and how to choose.",
   "/comparison/ethereum-vs-hyperledger-fabric-enterprise":
@@ -581,5 +581,5 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/technologies/hyperledger-development":
     "Hyperledger Fabric development: permissioned, private networks with channel-based data separation, designed for multi-organization business processes.",
   "/technologies/cosmos-blockchain-development":
-    "Cosmos SDK development: custom application-specific blockchains connected through the Inter-Blockchain Communication (IBC) protocol.",
+    "Cosmos blockchain development with the Cosmos SDK: application-specific chains, IBC interoperability, CosmWasm contracts and validator operations.",
 };

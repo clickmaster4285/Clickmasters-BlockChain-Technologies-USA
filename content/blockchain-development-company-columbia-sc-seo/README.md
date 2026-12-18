@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-development-company-columbia-sc
 
 - **SEO title (58):** Columbia, SC Blockchain Development Company | Clickmasters (rule 10 primary form)
 - **Meta description (149):** Remote blockchain development for Columbia, SC insurers and third-party administrators: one shared record, premium in to claim paid. No local office.
-- **H1:** Blockchain Development Company for Columbia, SC: Third-Party Administrator Records, From Premium Received to Claim Paid
+- **H1:** Blockchain Development Company for Columbia, SC: Insurance TPA Records
 
 ## Key decisions
 

@@ -7,6 +7,6 @@
 Files 01–11 as in the other packages; `registration.json` holds the metadata used to register the page.
 
 - **Title:** Token Launch and DAO Case Study: 3,400 Holders | Clickmasters
-- **H1:** Protocol Token Launch: 12,000-Address Airdrop, 3,400 Holders, DAO Governance Live in 90 Days
+- **H1:** Protocol Token Launch: Airdrop, Holder Distribution and DAO Governance
 - **SEO score:** 34 → 86 (best competitor 58)
 - **Flags:** excerpt/title conflicts on vesting, emission and governance timing; stress-test timing (06)
