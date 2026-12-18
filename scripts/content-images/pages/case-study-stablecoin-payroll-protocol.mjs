@@ -12,13 +12,13 @@ export default {
       alt: "Contractor onboarding with Magic Link: an email invitation, email login that creates a USDC wallet without a seed phrase, confirmation of payment details, then the first USDC pay run; average 8 minutes, 94% of 340 contractors onboarded within 7 days",
       svg: () => {
         const steps = [
-          { title: "Email invitation", sub: "“Claim your USDC wallet in 2 minutes”" },
+          { title: "Email invitation", sub: "“Claim your USDC wallet”" },
           { title: "Email login", sub: "Magic Link creates the wallet; no seed phrase, no app" },
           { title: "Confirm details", sub: "Contractor checks payment details", accent: true },
-          { title: "First pay run", sub: "USDC arrives in under 4 minutes" },
+          { title: "First pay run", sub: "USDC arrives in the contractor wallet" },
         ];
         let body = timeline(steps, { y: 320, cardH: 130 });
-        body += box(80, 640, 460, 140, { title: "8 minutes", sub: "average onboarding time", titleSize: 44, subSize: 19, accent: true });
+        body += box(80, 640, 460, 140, { title: "Self-serve", sub: "onboarding from one email", titleSize: 36, subSize: 19, accent: true });
         body += box(580, 640, 460, 140, { title: "Email login", sub: "creates the USDC wallet, no seed phrase", titleSize: 34, subSize: 19, stroke: C.green });
         body += box(1080, 640, 440, 140, { title: "Opt-in", sub: "USDC stays the contractor's choice", titleSize: 34, subSize: 19 });
         return frame({ kicker: K, title: "Onboarding a contractor without crypto knowledge", body });

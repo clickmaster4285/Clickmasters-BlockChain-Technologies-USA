@@ -38,7 +38,7 @@ export default {
         const steps = [
           ["1 · Verify", "Registry verifies the project vintage"],
           ["2 · Issue", "Mint ERC-1155: 1 token = 1 tCO₂e, one ID per vintage"],
-          ["3 · Transfer", "Between verified accounts in about 30 seconds"],
+          ["3 · Transfer", "Between verified accounts only"],
           ["4 · Retire", "Tokens burned; beneficiary, purpose and date recorded"],
         ];
         let body = "";

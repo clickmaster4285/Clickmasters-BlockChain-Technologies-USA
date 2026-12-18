@@ -464,13 +464,6 @@ function fromContentPage(page: ContentPageData): CaseView {
     | undefined;
   const main = page.sections.filter((s) => !s.kind);
   const related = page.sections.find((s) => s.kind === "related");
-  // Results strip: prefer the table in a "Results" section.
-  const resultSection =
-    main.find((s) => /result/i.test(plain(s.title))) ?? main[main.length - 1];
-  const table = [
-    ...(resultSection?.blocks ?? []),
-    ...main.flatMap((s) => s.blocks),
-  ].find((b) => b.t === "table") as Extract<Block, { t: "table" }> | undefined;
 
   return {
     heading,
@@ -481,12 +474,9 @@ function fromContentPage(page: ContentPageData): CaseView {
       </p>
     ) : null,
     chapters: main.map((s) => ({ id: s.id, label: plain(s.title) })),
-    ledger: table
-      ? ledgerFromTable(
-          table.head.map(plain),
-          table.rows.map((r) => r.map(plain)),
-        )
-      : null,
+    // No results strip: the case files are illustrative scenarios with no
+    // client results, and their tables describe what to measure, not values.
+    ledger: null,
     body: (
       <div>
         {quote && (
@@ -725,9 +715,9 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
                     Stage 10): every case file is a modelled scenario. */}
                 <p className="mt-5 max-w-2xl rounded-lg border border-[var(--cs-accent)]/40 bg-white/[0.04] px-4 py-3 text-sm leading-6 text-slate-200">
                   <strong className="text-white">Illustrative scenario.</strong>{" "}
-                  The client, figures and results in this case file are modelled
-                  examples, not verified client results or a named client
-                  engagement.
+                  This case file shows how a project like this could be designed
+                  and what to measure. It is not a client engagement and reports
+                  no client results.
                 </p>
 
                 <div
@@ -868,8 +858,9 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
               )}
 
               <p className="mt-12 border-t border-border-default pt-5 text-xs leading-6 text-text-muted">
-                Illustrative case study: this scenario and its modeled metrics
-                are examples only and are not verified client results.
+                Illustrative case study: this scenario is an example of how such
+                a project could be designed. It is not a client project and
+                reports no verified results.
               </p>
             </article>
 

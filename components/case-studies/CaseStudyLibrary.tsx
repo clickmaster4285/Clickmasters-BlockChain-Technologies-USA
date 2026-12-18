@@ -71,7 +71,7 @@ export default function CaseStudyLibrary() {
     <div className="mt-6">
       <p className="text-sm text-slate-500">
         {total} illustrative case studies in {groups.length} industries. Each is
-        a worked scenario with modeled figures, not a verified client result.
+        a worked design scenario, not a verified client result.
       </p>
 
       {groups.map((group) => (
