@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: hub / pillar for "Who We Serve" (overview link) and the "By Industry" nav heading; replaces the hand-built /industries hub copy, keeps its guide library (slot)
-SEO title: Blockchain Solutions by Industry | Clickmasters
+SEO title: Blockchain Solutions by Industry | ClickMasters
 Meta description: Blockchain solutions by industry: compare 18 sectors by what is live, the rules that apply and first-project costs, then open the guide for your industry.
 URL: /industries
 Breadcrumb: Home › Industries
@@ -201,4 +201,4 @@ Book a 30-minute call with a solution architect. Tell us your industry and the p
 
 **[Book a Free Strategy Call](/contact)** · [Estimate your project](/calculators/blockchain-development-cost-estimator)
 
-*Status, figures and regulatory dates are current to 5 December 2026. Nothing on this page is legal advice. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*
+*Status, figures and regulatory dates are current to 5 December 2026. Nothing on this page is legal advice. ClickMasters Blockchain Technologies, building blockchain systems since 2022.*

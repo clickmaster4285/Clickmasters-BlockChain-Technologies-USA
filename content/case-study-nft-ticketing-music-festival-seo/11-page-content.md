@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
-SEO title: NFT Ticketing for a Music Festival: Illustrative Case | Clickmasters
+SEO title: NFT Ticketing for a Music Festival: Illustrative Case | ClickMasters
 Meta description: Illustrative scenario: a mid-size music festival moves to ERC-1155 NFT tickets on Polygon with a capped resale contract, royalties and gate checks.
 URL: /case-studies/case-study-nft-ticketing-music-festival
 Breadcrumb: Home › Case Studies › NFT Ticketing for a Music Festival

@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
-SEO title: Web3 & Digital Asset Development Services | Clickmasters
+SEO title: Web3 & Digital Asset Development Services | ClickMasters
 Meta description: Web3 and digital asset development: tokens, stablecoin payments, NFTs, wallets, exchanges and tokenized assets, with costs, custody and US rules.
 URL: /services/web3-digital-assets (new pillar; the "Web3 & Digital Assets" heading in the What We Do menu links here)
 Breadcrumb: Home › Services › Web3 & Digital Assets
@@ -259,9 +259,9 @@ What moves the price most:
 - You need an independent audit of code someone else wrote: use an audit firm. See our list of [smart contract auditors](/listicles/top-smart-contract-auditors).
 - A shared database would do the job and no outside party needs to verify the record.
 
-## Clickmasters Compared With a Typical Digital Asset Vendor
+## ClickMasters Compared With a Typical Digital Asset Vendor
 
-| Question | Typical vendor | Clickmasters |
+| Question | Typical vendor | ClickMasters |
 |---|---|---|
 | Where the project starts | A feature list and a template | The asset, the custody model and the rules that apply to it |
 | Prices | "Starting at" figures with no scope | Ranges by product that match our published cost guides |
@@ -346,4 +346,4 @@ Book a 30-minute call with a solution architect. Here is what happens next:
 
 **[Book a Free Strategy Call](/contact)** · [Request a digital asset architecture review](/contact)
 
-*This page is general information, current to 5 December 2026. It is not legal, tax or investment advice. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*
+*This page is general information, current to 5 December 2026. It is not legal, tax or investment advice. ClickMasters Blockchain Technologies, building blockchain systems since 2022.*

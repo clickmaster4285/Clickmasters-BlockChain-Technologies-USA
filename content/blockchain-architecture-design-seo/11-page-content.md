@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research, sources and fact-check in 01–07, 06)
-SEO title: Blockchain Architecture Design Services | Clickmasters
+SEO title: Blockchain Architecture Design Services | ClickMasters
 Meta description: Blockchain architecture design for production: chain choice, data placement, keys, upgrades, indexing and RPC, with decision records and a threat model.
 URL: /process/blockchain-architecture-design (unchanged)
 Breadcrumb: Home › Development Process › Architecture Design
@@ -41,7 +41,7 @@ An architecture engagement covers:
 
 Many architecture guides still cite out-of-date tools. "WalletConnect 2.0" is now simply the WalletConnect protocol, usually integrated through Reown AppKit ([Reown](https://docs.reown.com/appkit/overview)). "Gnosis Safe" has been called Safe since 2022. Alchemy no longer sells a "Growth" tier ([Alchemy](https://www.alchemy.com/docs/reference/pricing-plans)). OpenZeppelin Defender shut down on 1 July 2026 ([OpenZeppelin](https://www.openzeppelin.com/news/doubling-down-on-open-source-and-phasing-out-defender)).
 
-Clickmasters, founded in 2022, has delivered 1,000+ projects. On an architecture engagement the first deliverable is a written list of the decisions to be made, the options for each and the facts still missing. [CONFIRM: since 2022 and 1,000+ projects are approved positioning]
+ClickMasters, founded in 2022, has delivered 1,000+ projects. On an architecture engagement the first deliverable is a written list of the decisions to be made, the options for each and the facts still missing. [CONFIRM: since 2022 and 1,000+ projects are approved positioning]
 
 ## Why Most Blockchain Losses Are Architecture Failures
 
@@ -201,9 +201,9 @@ For comparison, blockchain discovery packages listed on Clutch in 2026 ranged fr
 - You want a design that keeps personal data on a public chain or launches without admin-key controls.
 - You only need diagrams for a pitch deck, not a design to build from.
 
-## Clickmasters Compared With a Typical Blockchain Vendor
+## ClickMasters Compared With a Typical Blockchain Vendor
 
-| Question | Typical vendor | Clickmasters |
+| Question | Typical vendor | ClickMasters |
 |---|---|---|
 | Where design starts | A preferred chain and a feature list | Requirements, assets and threats, then options |
 | How decisions are recorded | Slides | ADRs with reasons, plus C4 diagrams |

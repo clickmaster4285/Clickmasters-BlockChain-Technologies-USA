@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page (no nav item). Employee equity and token compensation page; sits under the asset tokenization pillar (/services/asset-tokenization-platform), which already links here as "ESOP tokenization".
-SEO title: ESOP Tokenization: On-Chain Options, Vesting | Clickmasters
+SEO title: ESOP Tokenization: On-Chain Options, Vesting | ClickMasters
 Meta description: ESOP tokenization for US companies: on-chain stock ledgers, option and RSU records, vesting and token grants, built around Rule 701, 409A and 83(b).
 URL: /services/employee-stock-option-tokenization-esop
 Breadcrumb: Home › Services › ESOP Tokenization

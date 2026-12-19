@@ -1,13 +1,13 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Page type: blog post (practical testing framework for wallet engineering, QA and security leads), category Guides
-SEO title: Crypto Wallet Security Testing Checklist | Clickmasters
+SEO title: Crypto Wallet Security Testing Checklist | ClickMasters
 Meta description: A crypto wallet security testing checklist: key generation, derivation, storage, signing previews, replay, recovery, MPC, multisig, smart accounts and release gates.
 URL: /blogs/crypto-wallet-security-testing-checklist
 Breadcrumb: Home › Blog › Crypto Wallet Security Testing Checklist
 Primary keyword: crypto wallet security testing; secondary: crypto wallet security checklist, wallet security testing, test wallet recovery, wallet key generation testing, wallet signing tests
 Supports: /services/crypto-wallet-development. Not targeted: how to build a wallet (/howto/how-to-build-crypto-wallet), custodial key management (/process/crypto-wallet-key-management), smart contract security checklist (/tools/smart-contract-security-checklist).
-Author: Clickmasters Blockchain Team · Published 12 December 2026
+Author: ClickMasters Blockchain Team · Published 12 December 2026
 Company claims: none. No test results, benchmarks or client outcomes.
 -->
 

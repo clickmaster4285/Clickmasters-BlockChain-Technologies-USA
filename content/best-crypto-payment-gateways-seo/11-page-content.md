@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation, not visible copy)
 Page type: listicle (editorial comparison), rendered as a content page with Article schema (no Service schema)
-SEO title: Best Crypto Payment Gateway for US Business | Clickmasters (unchanged: GSC queries use the singular)
+SEO title: Best Crypto Payment Gateway for US Business | ClickMasters (unchanged: GSC queries use the singular)
 Meta description: Compare crypto payment gateways for US businesses, including fees, supported cryptocurrencies, fiat settlement, custody, integrations and custom options.
 URL: /listicles/best-crypto-payment-gateways (unchanged)
 Author: ClickMasters Team · Published 23 June 2025 · Updated 11 December 2026

@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
-SEO title: Government Procurement Blockchain: Illustrative Case | Clickmasters
+SEO title: Government Procurement Blockchain: Illustrative Case | ClickMasters
 Meta description: Illustrative scenario: how a state procurement office could use Hyperledger Fabric to make bid records tamper-evident and auditable by oversight bodies.
 URL: /case-studies/case-study-blockchain-government-procurement
 Breadcrumb: Home › Case Studies › Government Procurement

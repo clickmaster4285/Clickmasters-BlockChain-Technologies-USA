@@ -2,14 +2,14 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: research in 02-competitor-research.md and 03-keyword-research.md; fact-check in 06-fact-check-and-evidence.md
 Page type: blog post (governance guide for bank CTOs, CIOs, CROs, digital asset leads and enterprise architects), category Guides
-SEO title: Blockchain Governance Framework for Banks | Clickmasters
+SEO title: Blockchain Governance Framework for Banks | ClickMasters
 Meta description: How banks govern shared blockchain networks: operating models, decision rights, validators, upgrades, privacy between banks, incidents and exit planning.
 URL: /blogs/blockchain-consortium-governance-for-banks
 Breadcrumb: Home › Blog › Blockchain Consortium Governance for Banks
 Primary keyword: blockchain governance framework for banks; secondary: blockchain consortium governance (for banks), consortium blockchain governance model, permissioned blockchain governance, DLT governance for banks, financial institution blockchain governance, shared ledger governance
 Supports: /services/blockchain-consulting-banks (keeps "blockchain consulting for banks"). Not targeted: generic enterprise blockchain governance (/services/enterprise-blockchain-governance, /process/enterprise-blockchain-governance), banking use cases (/services/enterprise-blockchain-banking), tokenized deposits, trade finance, cross-border payments
 Regulatory statements labelled by status (binding rule, supervisory guidance, report). Architecture guidance, not legal or regulatory advice.
-Author: Clickmasters Blockchain Team · Published 15 December 2026
+Author: ClickMasters Blockchain Team · Published 15 December 2026
 -->
 
 # Blockchain Consortium Governance for Banks: Operating Models

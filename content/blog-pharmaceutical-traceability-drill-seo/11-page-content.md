@@ -2,14 +2,14 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: research in 02-competitor-research.md and 03-keyword-research.md; fact-check in 06-fact-check-and-evidence.md
 Page type: blog post (practical guide for pharmaceutical quality, supply chain, distribution and IT teams), category Guides
-SEO title: Pharma Mock Recall & Traceability Drill Guide | Clickmasters
+SEO title: Pharma Mock Recall & Traceability Drill Guide | ClickMasters
 Meta description: How to run a pharmaceutical mock recall that tests lot distribution records, DSCSA transaction information and partner responses, with a checklist.
 URL: /blogs/pharmaceutical-traceability-drill
 Breadcrumb: Home › Blog › Pharmaceutical Traceability Drill
 Primary keyword: pharmaceutical mock recall; secondary: pharmaceutical traceability drill, recall readiness, drug recall exercise, mock recall procedure, DSCSA tracing request, lot-level traceability, distribution records for recall
 Supports: /services/blockchain-development-pharmaceutical (keeps "pharmaceutical blockchain", "DSCSA blockchain", "EPCIS blockchain"). Not targeted: DSCSA explainer, EPCIS guide, product verification/VRS, GMP data integrity (service page), "DSCSA blockchain case study" (case study), supply chain traceability head terms (/industries/blockchain-development-supply-chain)
 Regulatory statements are labelled as binding rule (statute, CFR), recommendation (21 CFR 7.59, EU GDP "should") or industry body work (PDG). Not legal or regulatory advice.
-Author: Clickmasters Blockchain Team · Published 16 December 2026
+Author: ClickMasters Blockchain Team · Published 16 December 2026
 -->
 
 # How to Run a Pharmaceutical Supply Chain Traceability Drill

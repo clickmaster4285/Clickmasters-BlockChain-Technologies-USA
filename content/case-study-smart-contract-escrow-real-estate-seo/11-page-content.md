@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
-SEO title: Smart Contract Escrow for Real Estate: Illustrative Case | Clickmasters
+SEO title: Smart Contract Escrow for Real Estate: Illustrative Case | ClickMasters
 Meta description: Illustrative scenario: smart contract escrow for commercial real estate that releases USDC once title, lender, inspector and appraiser confirm.
 URL: /case-studies/case-study-smart-contract-escrow-real-estate
 Breadcrumb: Home › Case Studies › Smart Contract Escrow

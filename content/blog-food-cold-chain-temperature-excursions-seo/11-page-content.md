@@ -2,14 +2,14 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: research in 02-competitor-research.md and 03-keyword-research.md; fact-check in 06-fact-check-and-evidence.md
 Page type: blog post (operational guide for food quality, food safety, cold storage, transport and supply chain technology teams), category Guides
-SEO title: Food Cold Chain Temperature Excursion Guide | Clickmasters
+SEO title: Food Cold Chain Temperature Excursion Guide | ClickMasters
 Meta description: What to do when a refrigerated food shipment or cold room goes out of range: hold the product, investigate, get a qualified assessment, and document it.
 URL: /blogs/food-cold-chain-temperature-excursions
 Breadcrumb: Home › Blog › Food Cold Chain Temperature Excursions
 Primary keyword: cold chain temperature excursion (food); secondary: food temperature excursion management, temperature deviation in food transportation, cold chain corrective actions, refrigerated transport temperature monitoring, product temperature vs air temperature, EPCIS sensor data, food cold chain monitoring
 Supports: /services/blockchain-development-food-safety (keeps "food safety blockchain", "FSMA 204 blockchain"). Not targeted: logistics blockchain and freight cold chain records (/industries/blockchain-development-logistics), cross-industry traceability (/industries/blockchain-development-supply-chain), FDA Food Code retail holding temperatures.
 Regulatory statements are labelled as rule (21 CFR text), guidance (FDA 2010 guidance, non-binding) or industry practice (GCCA). No universal temperature limits. Not legal, regulatory or food safety advice.
-Author: Clickmasters Blockchain Team · Published 16 December 2026
+Author: ClickMasters Blockchain Team · Published 16 December 2026
 -->
 
 # How to Handle Food Cold Chain Temperature Excursions

@@ -9,7 +9,7 @@
 
 ---
 
-**Title tag:** Blockchain Platforms Compared: How to Choose | Clickmasters
+**Title tag:** Blockchain Platforms Compared: How to Choose | ClickMasters
 **Meta description:** Compare Ethereum, layer 2s, Solana, appchain frameworks and Hyperledger Fabric on security, finality, fees and tooling, and learn how to choose for your project.
 **URL:** /technologies (unchanged) · **Breadcrumb:** Home › Technologies
 

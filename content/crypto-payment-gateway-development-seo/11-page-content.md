@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: core service page (Web3 and Digital Assets cluster). Footer "Crypto Payment Gateway", /solution ("Crypto payment gateways") and the Web3 & Digital Assets pillar link here; the fintech and small-business industry pages link here for merchant gateway builds.
-SEO title: Crypto Payment Gateway Development | Clickmasters
+SEO title: Crypto Payment Gateway Development | ClickMasters
 Meta description: Crypto payment gateway development for US merchants and platforms: stablecoin checkout, confirmation rules, refunds, fiat settlement and reconciliation.
 URL: /services/crypto-payment-gateway-development
 Breadcrumb: Home › Services › Crypto Payment Gateway Development

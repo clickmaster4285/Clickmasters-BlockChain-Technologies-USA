@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research, sources and fact-check in 01–07, 06)
-SEO title: Blockchain Development for Retail | Clickmasters
+SEO title: Blockchain Development for Retail | ClickMasters
 Meta description: Blockchain development for retail: product authentication and passports, tokenized loyalty and stablecoin checkout, built around FTC, FinCEN and EU rules.
 URL: /industries/blockchain-development-retail (unchanged)
 Breadcrumb: Home › Industries › Retail
@@ -32,7 +32,7 @@ This page is for teams that sell physical goods and want a record several outsid
 
 This page covers three uses: product authentication, crypto payment acceptance and NFT loyalty programs. A QR code alone can be copied, so authentication now starts with the tag. Crypto checkout has moved from niche plugins to mainstream processors that settle in dollars. And the best-known brand loyalty tokens of 2022 were closed, which shows what a tradable reward program has to plan for.
 
-Clickmasters, founded in 2022, has delivered 1,000+ projects. On a retail project the first deliverable is not a token contract. It is a program and obligations map: which items and channels are in scope, which tag or code each item carries, which systems hold customer, inventory and payment data, which processors and marketplaces are involved, and which consumer protection, payment and data rules apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named retail client appears on the site]
+ClickMasters, founded in 2022, has delivered 1,000+ projects. On a retail project the first deliverable is not a token contract. It is a program and obligations map: which items and channels are in scope, which tag or code each item carries, which systems hold customer, inventory and payment data, which processors and marketplaces are involved, and which consumer protection, payment and data rules apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named retail client appears on the site]
 
 ## The Retail Problems a Shared Ledger Can Help With
 
@@ -226,9 +226,9 @@ Running costs are separate: tags (per item), network fees, node or API services,
 - Any program whose appeal depends on resale value or speculation: the legal and reputational risk outweighs the marketing benefit.
 - Data that must be deleted on request, if no off-chain design is accepted.
 
-## Clickmasters Compared With a Typical Retail Blockchain Vendor
+## ClickMasters Compared With a Typical Retail Blockchain Vendor
 
-| Question | Typical vendor | Clickmasters |
+| Question | Typical vendor | ClickMasters |
 |---|---|---|
 | Where the project starts | A token or NFT contract | A program and obligations map, with a no-build option [CONFIRM] |
 | Product authentication | QR code linked to a token | Secure tags, replay checks and tag key management designed first |

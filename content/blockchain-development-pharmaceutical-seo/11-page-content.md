@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page (pharmaceutical depth page in the supply chain and healthcare clusters). /industries/blockchain-development-supply-chain is the hub for product traceability across industries and summarises DSCSA in one H3, one regulatory H3 and one FAQ; its keyword research (03 ~32) names this URL as the deeper owner of "DSCSA blockchain". /industries/blockchain-development-healthcare is the hub for consent, access, clinical trial data integrity and pharmaceutical chargebacks; its keyword research (03 ~84) assigns GMP / CMC and pharma manufacturing data integrity to this URL. /services/healthcare-data-exchange-blockchain owns clinical data exchange (its 03 ~34 assigns "pharmaceutical blockchain" here).
-SEO title: Pharmaceutical Blockchain for DSCSA & GMP | Clickmasters
+SEO title: Pharmaceutical Blockchain for DSCSA & GMP | ClickMasters
 Meta description: Pharmaceutical blockchain development for DSCSA: package-level tracing, product verification, saleable returns, suspect product records and GMP data.
 URL: /services/blockchain-development-pharmaceutical
 Breadcrumb: Home › Services › Pharmaceutical Blockchain

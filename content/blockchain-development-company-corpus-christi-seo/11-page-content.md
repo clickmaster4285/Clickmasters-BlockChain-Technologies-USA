@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page, city page (no nav item). Fifth city page in the queue and the second in Texas; follows the "City page pattern" in content/blockchain-development-company-fort-collins-seo/10-quality-review.md §8 plus the Huntsville, Shreveport and Laredo additions (§8 of those packages). Remote, US-wide engineering firm serving the Corpus Christi economy: crude oil and LNG exports through the Port of Corpus Christi, refining, petrochemicals and midstream terminals. No office, local staff, local clients, local projects or address; no LocalBusiness schema. Not a cargo inspector, laboratory, surveyor or export filer; no relationship with the Port of Corpus Christi, any terminal, inspector, carrier or agency is claimed or implied. No defense work, clearances, CMMC status or ITAR registration. Not legal, tax, customs or export-control advice.
-SEO title: Corpus Christi Blockchain Development Company | Clickmasters
+SEO title: Corpus Christi Blockchain Development Company | ClickMasters
 Meta description: Remote blockchain development for Corpus Christi crude and LNG exporters and terminals: shared cargo records, inspection evidence, no local office.
 URL: /services/blockchain-development-company-corpus-christi (no /faqs redirect exists for this slug)
 Breadcrumb: Home › Services › Blockchain Development in Corpus Christi

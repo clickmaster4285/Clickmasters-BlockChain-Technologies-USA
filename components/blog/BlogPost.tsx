@@ -343,7 +343,7 @@ export default function BlogPost({
                   <div>
                     <p className="font-bold text-text-primary">{meta.author}</p>
                     <p className="mt-1 text-sm leading-6 text-text-secondary">
-                      Engineers and architects at Clickmasters, building blockchain
+                      Engineers and architects at ClickMasters, building blockchain
                       systems since {company.foundingYear.value}. See{" "}
                       <Link
                         href="/services/blockchain-engineering"

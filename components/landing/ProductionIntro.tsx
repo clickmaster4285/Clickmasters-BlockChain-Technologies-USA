@@ -98,7 +98,7 @@ export function ProductionIntro() {
 
           <div className="mt-7 space-y-5 text-[17px] leading-8 text-slate-600">
             <p>
-              Clickmasters is a blockchain development company focused on
+              ClickMasters is a blockchain development company focused on
               building secure, scalable, and production-ready blockchain
               solutions. We help startups and enterprises with blockchain
               development services across Ethereum, EVM-compatible chains,

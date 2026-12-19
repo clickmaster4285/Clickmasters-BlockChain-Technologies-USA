@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research, sources and fact-check in 01–07, 06)
-SEO title: Blockchain Development for Startups | Clickmasters
+SEO title: Blockchain Development for Startups | ClickMasters
 Meta description: Blockchain development for startups: test if you need a chain, scope an MVP, budget for audits, add a token only after traction, and launch safely.
 URL: /services/blockchain-development-startups (unchanged)
 Breadcrumb: Home › Services › Blockchain Development for Startups
@@ -33,7 +33,7 @@ Below we cover stage prices, MVP timing, auditing before mainnet and an equity o
 
 Our [blockchain development services](/services/blockchain-development-services) page covers every engagement type. This page covers what changes when the client is a startup: smaller first scope, stage-based budgets, security sized to the money at risk, and decisions about tokens and fundraising. For hiring your own team by funding stage, see our guide to [hiring a blockchain developer for a startup](/hire/hire-blockchain-developer-startup).
 
-Clickmasters, founded in 2022, has delivered 1,000+ projects. On a startup project the first deliverable is not code. It is a short architecture note: what must be on-chain and why, which chain, who holds which keys, what an audit will cost, and which legal questions to take to counsel before launch. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named startup client appears on the site]
+ClickMasters, founded in 2022, has delivered 1,000+ projects. On a startup project the first deliverable is not code. It is a short architecture note: what must be on-chain and why, which chain, who holds which keys, what an audit will cost, and which legal questions to take to counsel before launch. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named startup client appears on the site]
 
 ## Should Your Startup Build On-Chain at All?
 
@@ -243,9 +243,9 @@ Running costs are separate: node and indexing providers, gas sponsorship for use
 - You need an independent audit of code someone else wrote: use an audit firm.
 - You want a long-term in-house team from day one: see [hiring blockchain developers](/hire).
 
-## Clickmasters Compared With a Typical Blockchain Vendor
+## ClickMasters Compared With a Typical Blockchain Vendor
 
-| Question | Typical vendor | Clickmasters |
+| Question | Typical vendor | ClickMasters |
 |---|---|---|
 | Where the project starts | A feature list and a quote | A thesis, an on-chain scope and sometimes a recommendation not to use a blockchain |
 | Prices | One MVP figure with no scope | Ranges by stage with what each includes |

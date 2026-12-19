@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service depth page under /services/defi-development-company (no nav item; not a pillar child)
-SEO title: Concentrated Liquidity Market Making Systems | Clickmasters
+SEO title: Concentrated Liquidity Market Making Systems | ClickMasters
 Meta description: Concentrated liquidity market making systems: Uniswap v3 and v4 range strategies, LP vaults, rebalancing keepers, liquidity hooks and LVR monitoring.
 URL: /services/concentrated-liquidity-market-making
 Breadcrumb: Home › Services › Concentrated Liquidity Market Making

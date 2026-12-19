@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page (no nav item). Build page for US peer-to-peer (marketplace) lending platforms: borrower-lender matching, loan notes, servicing and collections, with a shared loan and payment record. Sits beside /services/defi-development-company (pooled DeFi lending markets) and /industries/blockchain-development-fintech (crypto-backed loans and stablecoin features for fintechs), and does not target their keywords.
-SEO title: Blockchain P2P Lending Platform Development | Clickmasters
+SEO title: Blockchain P2P Lending Platform Development | ClickMasters
 Meta description: P2P lending platform development for US marketplace lenders: borrower-lender matching, loan notes, servicing and collections on a shared loan record.
 URL: /services/blockchain-p2p-lending-platform
 Breadcrumb: Home › Services › P2P Lending Platform Development

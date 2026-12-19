@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page (no nav item). Narrow service page under the agriculture industry page: regenerative practice verification, soil carbon MRV evidence and farm carbon credit and inset records. The industry page /industries/blockchain-development-agriculture owns farm traceability, organic and origin records, grain trade and crop insurance, and links here for regenerative and soil carbon work.
-SEO title: Blockchain for Regenerative Agriculture | Clickmasters
+SEO title: Blockchain for Regenerative Agriculture | ClickMasters
 Meta description: Blockchain for regenerative agriculture: practice verification, soil carbon MRV evidence and credit records, built on Verra, ICVCM, FTC and USDA rules.
 URL: /services/blockchain-regenerative-agriculture (unchanged)
 Breadcrumb: Home › Services › Blockchain for Regenerative Agriculture

@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page (no nav item). Game-specific royalty page: royalties on in-game items, the game's own market, creator and UGC shares, store rules. Sits under /services/gamefi-development-company and beside /industries/blockchain-development-gaming and /services/sustainable-play-to-earn-design; links to /process/nft-royalty-mechanics for generic royalty mechanics.
-SEO title: NFT Royalties for Game Assets and Creators | Clickmasters
+SEO title: NFT Royalties for Game Assets and Creators | ClickMasters
 Meta description: NFT royalties for game assets: ERC-2981 item royalties, in-game markets that enforce them, UGC creator shares, and what outside marketplaces pay in 2026.
 URL: /services/nft-game-asset-royalties
 Breadcrumb: Home › Services › NFT Royalties for Game Assets

@@ -2,12 +2,12 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: pillar hub for the "How We Work › Plan" nav heading
-SEO title: Blockchain Project Planning | Clickmasters
+SEO title: Blockchain Project Planning | ClickMasters
 Meta description: Blockchain project planning: decide if you need a blockchain, then plan network, data, keys, audit and launch, with timelines, costs and templates.
 URL: /services/blockchain-project-planning
 Breadcrumb: Home › Services › Blockchain Project Planning
 Primary keyword: blockchain project planning
-No [CONFIRM] items are in this file. Company claims are limited to the approved "since 2022" and "1,000+ projects". Every Clickmasters price is copied from a page with no [CONFIRM] marker (file 05 §3). External facts are dated and sourced (file 06).
+No [CONFIRM] items are in this file. Company claims are limited to the approved "since 2022" and "1,000+ projects". Every ClickMasters price is copied from a page with no [CONFIRM] marker (file 05 §3). External facts are dated and sourced (file 06).
 -->
 
 # Blockchain Project Planning: From Idea to a Build-Ready Plan
@@ -99,7 +99,7 @@ Planning is a small share of a project's cost and the cheapest place to change c
 | Idea validation package | $6,000 | 1 week | Clutch listing, checked 5 December 2026 |
 | MVP discovery with architecture document | $15,000 | 2 weeks | Clutch listing, checked 5 December 2026 |
 | Go-to-market product discovery | $20,000 | 4 weeks | Clutch listing, checked 5 December 2026 |
-| Enterprise use-case assessment (Clickmasters) | $15,000–$30,000 | 2–4 weeks | [Enterprise cost guide](/cost/enterprise-blockchain-cost) |
+| Enterprise use-case assessment (ClickMasters) | $15,000–$30,000 | 2–4 weeks | [Enterprise cost guide](/cost/enterprise-blockchain-cost) |
 
 The three package prices come from one agency's public listing on [Clutch](https://clutch.co/profile/ideasoft-1/blockchain-package) and show the market range; they are not our prices. For comparison, the UK government's service manual says "around 4 to 8 weeks is typical" for a discovery phase across all kinds of digital services ([GOV.UK](https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works)).
 

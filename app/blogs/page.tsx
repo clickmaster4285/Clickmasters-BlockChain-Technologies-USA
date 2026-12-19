@@ -73,8 +73,8 @@ const TOPICS = [
 
 const FAQS = [
   {
-    q: "Who writes the Clickmasters blog?",
-    a: "Posts are written by the Clickmasters blockchain team. Each post shows its publish date, its reading time and, when it changes, the date of its last update.",
+    q: "Who writes the ClickMasters blog?",
+    a: "Posts are written by the ClickMasters blockchain team. Each post shows its publish date, its reading time and, when it changes, the date of its last update.",
   },
   {
     q: "Which article should I read first?",
@@ -98,7 +98,7 @@ export function generateMetadata() {
   return createPageMetadata({
     title: "Blockchain Development Blog",
     description:
-      "Guides and explainers from Clickmasters engineers on blockchain development, smart contracts, Web3 products and enterprise blockchain.",
+      "Guides and explainers from ClickMasters engineers on blockchain development, smart contracts, Web3 products and enterprise blockchain.",
     path: "/blogs",
     type: "website",
   });
@@ -148,7 +148,7 @@ export default function BlogIndexPage() {
             </nav>
             <p className="inline-flex items-center gap-2 rounded-full border border-amber-light/30 bg-amber-light/10 px-3.5 py-1.5 text-xs font-bold uppercase tracking-[0.16em] text-amber-light">
               <span className="h-1.5 w-1.5 rounded-full bg-amber-light" aria-hidden="true" />
-              Clickmasters Blog
+              ClickMasters Blog
             </p>
             <h1 className="mt-5 max-w-3xl text-4xl font-extrabold leading-[1.08] tracking-tight md:text-6xl">
               Blockchain Development Blog

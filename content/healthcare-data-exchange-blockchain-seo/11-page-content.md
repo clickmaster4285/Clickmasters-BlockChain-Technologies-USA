@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06). Rebuilt 12 December 2026 (v2) after named-competitor review and keyword mapping.
 Page type: service depth page under the healthcare industry page (no nav item; nav "Healthcare" points to /industries/blockchain-development-healthcare, which links here with the exact anchor)
-SEO title: Healthcare Data Exchange Blockchain Solutions | Clickmasters (560px; "Development | Clickmasters" is 595px and truncates)
+SEO title: Healthcare Data Exchange Blockchain Solutions | ClickMasters (560px; "Development | ClickMasters" is 595px and truncates)
 Meta description: Healthcare data exchange blockchain development: consent registries, record locators and tamper-evident audit logs beside FHIR and TEFCA. No PHI on-chain.
 URL: /services/healthcare-data-exchange-blockchain (unchanged)
 Breadcrumb: Home › Services › Healthcare Data Exchange Blockchain
@@ -393,11 +393,11 @@ Where you want outside counsel involved, we work with law firms such as [Cooley 
 
 For budget planning, see the [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost). A written scope and estimate follows the first discovery stage.
 
-## Why Choose Clickmasters for Healthcare Data Exchange
+## Why Choose ClickMasters for Healthcare Data Exchange
 
 Buyers usually compare us with two other kinds of provider: interoperability platforms that move records (interface engines, FHIR API platforms and QHINs), and general blockchain development agencies. We are neither, and the difference matters.
 
-| What you need | Clickmasters | Typical blockchain development agency | Typical interoperability platform |
+| What you need | ClickMasters | Typical blockchain development agency | Typical interoperability platform |
 |---|---|---|---|
 | Moving records between systems | We use your existing FHIR, HIE or QHIN exchange | Often proposes moving records onto a chain | Core product |
 | Consent shared across independent organizations | Designed as a versioned registry with FHIR Consent mapping | Usually described as "patient-controlled access" without a consent model | Usually per platform, held by the operator |
@@ -408,7 +408,7 @@ Buyers usually compare us with two other kinds of provider: interoperability pla
 | Code and keys | You own the code, contracts, keys and vendor accounts | Varies | Platform-owned |
 | Healthcare proof | We do not claim healthcare client deployments we cannot show; our healthcare examples on this site are illustrative | Varies; often unnamed or non-healthcare | Named customers |
 
-Clickmasters, founded in 2022, has delivered 1,000+ projects. Our blockchain experience is in engineering, governance and security reviews generally; for healthcare we show architectures and illustrative case studies, and we say plainly which is which.
+ClickMasters, founded in 2022, has delivered 1,000+ projects. Our blockchain experience is in engineering, governance and security reviews generally; for healthcare we show architectures and illustrative case studies, and we say plainly which is which.
 
 ## Related Services and Guides
 

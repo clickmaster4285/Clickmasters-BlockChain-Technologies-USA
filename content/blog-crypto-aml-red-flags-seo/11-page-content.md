@@ -2,13 +2,13 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in docs/aml-blog-keyword-research-2026-12-11.md and files 01–07; fact-check in 06)
 Page type: blog post (professional guide), category Guides
-SEO title: Crypto AML Red Flags: How Exchanges Detect Them | Clickmasters
+SEO title: Crypto AML Red Flags: How Exchanges Detect Them | ClickMasters
 Meta description: Crypto AML red flags from FATF and FinCEN, mapped to the data, monitoring rule and review step an exchange needs, plus the US SAR rules for MSBs.
 URL: /blogs/crypto-aml-red-flags
 Breadcrumb: Home › Blog › Crypto AML Red Flags
 Primary keyword: crypto AML red flags (secondary: cryptocurrency money laundering red flags, virtual asset red flag indicators, crypto suspicious activity indicators, crypto transaction monitoring rules)
 Supports: /services/crypto-exchange-aml-compliance (keeps "crypto exchange AML compliance" and "crypto exchange transaction monitoring"); /services/crypto-exchange-kyc-aml keeps KYC terms.
-Author: Clickmasters Blockchain Team · Published 11 December 2026
+Author: ClickMasters Blockchain Team · Published 11 December 2026
 No [CONFIRM] items are in this file. Company claims are limited to the approved "since 2022" and "1,000+ projects". No thresholds are invented: rule parameters are shown as settings the compliance officer chooses. ClickMasters is an engineering firm, not a law firm or compliance provider.
 -->
 
@@ -295,4 +295,4 @@ Tell us which assets, products and states you serve, which analytics and Travel 
 
 **[Book a Free Strategy Call](/contact)** · [See our AML compliance systems](/services/crypto-exchange-aml-compliance)
 
-*This guide is general information, current to 11 December 2026. It is not legal advice. Clickmasters Blockchain Technologies is an engineering firm, not a law firm or compliance provider, building blockchain systems since 2022.*
+*This guide is general information, current to 11 December 2026. It is not legal advice. ClickMasters Blockchain Technologies is an engineering firm, not a law firm or compliance provider, building blockchain systems since 2022.*

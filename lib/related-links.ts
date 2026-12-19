@@ -249,7 +249,7 @@ const STOPWORDS = new Set(
 const cleanTitle = (value: unknown) =>
   String(value ?? "")
     .replace(/^H1:\s*/i, "")
-    .replace(/\s*\|\s*Clickmasters.*$/i, "")
+    .replace(/\s*\|\s*ClickMasters.*$/i, "")
     .replace(/\*\*/g, "")
     .replace(/\s+/g, " ")
     .trim();

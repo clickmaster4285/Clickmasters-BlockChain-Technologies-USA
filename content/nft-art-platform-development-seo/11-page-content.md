@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page (no nav item). Art-sector page for artists, galleries, art platforms, auction houses and museums; sits below /services/nft-development-company (generic NFT builds and marketplaces) and links to it for contract and marketplace engineering.
-SEO title: NFT Art Platform Development for Galleries | Clickmasters
+SEO title: NFT Art Platform Development for Galleries | ClickMasters
 Meta description: NFT art platform development for artists, galleries and museums: curated drops, generative art, certificates for physical works and artist royalties.
 URL: /services/nft-art-platform-development
 Breadcrumb: Home › Services › NFT Art Platform Development

@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page (no nav item). Single owner of "smart contract upgrade patterns" since /calculators/smart-contract-upgrade-patterns and /calculators/tools-smart-contract-upgrade-patterns were 301-redirected here (owner decision, 9 December 2026). Sits under /services/smart-contract-design-patterns (general patterns, links here for the upgrade decision) and beside /comparison/upgradeable-vs-immutable-smart-contracts (the trust trade-off), /tools/smart-contract-security-checklist (pre-audit checklist) and /process/smart-contract-audit-process (the audit).
-SEO title: Smart Contract Upgrade Patterns and Proxies | Clickmasters
+SEO title: Smart Contract Upgrade Patterns and Proxies | ClickMasters
 Meta description: Smart contract upgrade patterns compared: UUPS, transparent, beacon and diamond proxies, immutable contracts, ERC-7201 storage and timelocked upgrades.
 URL: /services/smart-contract-upgrade-patterns
 Breadcrumb: Home › Services › Smart Contract Upgrade Patterns

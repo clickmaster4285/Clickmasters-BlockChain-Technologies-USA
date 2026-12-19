@@ -1,13 +1,13 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Page type: blog post (vendor-selection guide for issuers, asset managers, fund sponsors and fintech product leads), category Guides
-SEO title: How to Evaluate an RWA Tokenization Provider | Clickmasters
+SEO title: How to Evaluate an RWA Tokenization Provider | ClickMasters
 Meta description: How to evaluate an RWA tokenization platform provider: licences vs software, token standards, registers, custody, audits, lock-in, pricing and 12 questions.
 URL: /blogs/how-to-evaluate-rwa-tokenization-platform-provider
 Breadcrumb: Home › Blog › How to Evaluate an RWA Tokenization Provider
 Primary keyword: RWA tokenization platform provider; secondary: RWA tokenization platform comparison, asset tokenization platform due diligence, tokenization platform vendor selection, tokenization software provider, tokenization platform compliance infrastructure
 Supports: /services/asset-tokenization-platform. Not targeted: what asset tokenization is (/faqs/asset-tokenization-faq), legal structure (/process/asset-tokenization-legal-structure), cost (/cost/asset-tokenization-cost), real estate build (/services/real-estate-tokenization-platform), private credit (/services/private-credit-tokenization), generic developer selection (/blogs/how-to-choose-a-blockchain-development-company).
-Author: Clickmasters Blockchain Team · Published 12 December 2026
+Author: ClickMasters Blockchain Team · Published 12 December 2026
 Company claims: none. No named provider is assessed; no licences, clients, partnerships or results are claimed for any provider, including ClickMasters.
 -->
 

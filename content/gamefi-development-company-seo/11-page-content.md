@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: core service page (Digital Assets cluster). Footer "GameFi Development" and /solution link here; nav "Gaming" points to /industries/blockchain-development-gaming, which links here with the anchor "GameFi development".
-SEO title: GameFi Development Company and Services | Clickmasters
+SEO title: GameFi Development Company and Services | ClickMasters
 Meta description: GameFi development company building game economies, NFT item and token contracts, embedded player wallets and store-ready builds, audited before launch.
 URL: /services/gamefi-development-company
 Breadcrumb: Home › Services › GameFi Development Company
@@ -226,7 +226,7 @@ Two store rules did not change and still decide most designs. Steam does not acc
 
 ## How We Work
 
-Clickmasters, founded in 2022, has delivered 1,000+ projects. One project lead runs your engagement from the fit check to launch. Choose one of four ways to work:
+ClickMasters, founded in 2022, has delivered 1,000+ projects. One project lead runs your engagement from the fit check to launch. Choose one of four ways to work:
 
 - **Full build:** we design and build the economy model, contracts, wallet integration, backend and marketplace, and work with your game team or art studio on the client.
 - **Team extension:** our blockchain engineers join your game team for contracts, wallet and backend work.

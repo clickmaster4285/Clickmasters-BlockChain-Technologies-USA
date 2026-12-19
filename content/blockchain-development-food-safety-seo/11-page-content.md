@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page (food-company depth page for FSMA 204 in the supply chain, agriculture and retail clusters). /industries/blockchain-development-supply-chain is the hub for product traceability across industries and summarises FSMA 204 in one use-case H3, one regulatory H3 and one FAQ; its keyword research (03 ~31) names this URL as the deeper owner of "FSMA 204 blockchain". /industries/blockchain-development-agriculture owns the farm side of FSMA 204 (harvesting, cooling, initial packing, farm map) and links here "for FSMA 204 records at food brands". /industries/blockchain-development-retail covers the retailer's end (supplier traceability and recalls H3, food traceability H3, one FAQ).
-SEO title: Food Safety Blockchain for FSMA 204 Records | Clickmasters
+SEO title: Food Safety Blockchain for FSMA 204 Records | ClickMasters
 Meta description: Food safety blockchain for FSMA 204: Key Data Elements, traceability lot codes and the 24-hour FDA spreadsheet, shared by processors and distributors.
 URL: /services/blockchain-development-food-safety
 Breadcrumb: Home › Services › Food Safety Blockchain

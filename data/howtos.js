@@ -5581,7 +5581,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       },
       {
         type: "heading",
-        text: "What Clickmasters Offers on Each Criterion",
+        text: "What ClickMasters Offers on Each Criterion",
       },
       {
         type: "table",

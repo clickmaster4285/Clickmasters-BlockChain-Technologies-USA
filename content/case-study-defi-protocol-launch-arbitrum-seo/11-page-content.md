@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
-SEO title: DeFi Vault Launch on Arbitrum: Illustrative ERC-4626 Build | Clickmasters
+SEO title: DeFi Vault Launch on Arbitrum: Illustrative ERC-4626 Build | ClickMasters
 Meta description: Illustrative scenario: how we would build and launch an audited ERC-4626 yield vault on Arbitrum with Aave, Compound and Morpho strategies.
 URL: /case-studies/case-study-defi-protocol-launch-arbitrum
 Breadcrumb: Home › Case Studies › DeFi Protocol Launch on Arbitrum

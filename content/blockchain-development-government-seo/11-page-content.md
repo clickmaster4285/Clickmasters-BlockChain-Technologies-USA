@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research, sources and fact-check in 01–07, 06)
-SEO title: Blockchain Development for Government | Clickmasters
+SEO title: Blockchain Development for Government | ClickMasters
 Meta description: Blockchain development for government: tamper-evident public records, procurement and benefits audit trails, mobile ID trust lists, election custody logs.
 URL: /industries/blockchain-development-government (unchanged)
 Breadcrumb: Home › Industries › Government
@@ -34,7 +34,7 @@ This page covers four uses: procurement transparency, benefits payment automatio
 
 Deed and title records for buyers, lenders and title companies are covered on our page on [blockchain development for real estate](/industries/blockchain-development-real-estate). Academic credentials are covered on [blockchain development for education](/industries/blockchain-development-education), and general self-sovereign identity on our [blockchain customer identity management](/comparison/blockchain-customer-identity-management) comparison. This page covers the agency: its records, purchases, payments, credentials and elections.
 
-Clickmasters, founded in 2022, has delivered 1,000+ projects. On a government project the first deliverable is not a smart contract. It is a records and obligations map: which records and decisions are in scope, who creates and signs each one, which must stay confidential and for how long, who needs to verify them, and which security, records, procurement, privacy, accessibility and election rules apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named government client appears on the site]
+ClickMasters, founded in 2022, has delivered 1,000+ projects. On a government project the first deliverable is not a smart contract. It is a records and obligations map: which records and decisions are in scope, who creates and signs each one, which must stay confidential and for how long, who needs to verify them, and which security, records, procurement, privacy, accessibility and election rules apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named government client appears on the site]
 
 ## The Public-Sector Problems a Shared Ledger Can Help With
 
@@ -232,9 +232,9 @@ Running costs are separate: authorized hosting, node operation, key management, 
 - Programs that need to publish confidential bid, case or personal data to be useful: the law will not allow it.
 - Projects with no budget for authorization, operations and maintenance after the pilot.
 
-## Clickmasters Compared With a Typical Government Blockchain Vendor
+## ClickMasters Compared With a Typical Government Blockchain Vendor
 
-| Question | Typical vendor | Clickmasters |
+| Question | Typical vendor | ClickMasters |
 |---|---|---|
 | Where the project starts | A platform demo | A records and obligations map, with a no-build option [CONFIRM] |
 | Confidential data | "Fully transparent and public" | Fingerprints only; records released as law allows |

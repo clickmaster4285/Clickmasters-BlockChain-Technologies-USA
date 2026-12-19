@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
-SEO title: Tokenized Real Estate Fund Case Study (Illustrative) | Clickmasters
+SEO title: Tokenized Real Estate Fund Case Study (Illustrative) | ClickMasters
 Meta description: Illustrative scenario: a single-property real estate fund tokenized as ERC-1400 security tokens under SEC Rule 506(c), with USDC rent distributions.
 URL: /case-studies/case-study-tokenized-real-estate-fund
 Breadcrumb: Home › Case Studies › Tokenized Real Estate Fund

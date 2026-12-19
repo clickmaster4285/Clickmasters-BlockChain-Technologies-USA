@@ -30,7 +30,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "how-to-build-a-blockchain-application",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-05",
     readMinutes: 18,
     excerpt:
@@ -71,7 +71,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "blockchain-vs-traditional-software-development",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-05",
     readMinutes: 16,
     excerpt:
@@ -112,7 +112,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "blockchain-development-cost-factors",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-05",
     readMinutes: 17,
     excerpt:
@@ -153,7 +153,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "how-blockchain-is-transforming-industries",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-05",
     readMinutes: 18,
     excerpt:
@@ -194,7 +194,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "how-to-choose-the-right-blockchain",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-05",
     readMinutes: 21,
     excerpt:
@@ -235,7 +235,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "what-is-blockchain-development",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-05",
     readMinutes: 19,
     excerpt:
@@ -276,7 +276,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "crypto-aml-red-flags",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-11",
     readMinutes: 19,
     excerpt:
@@ -307,7 +307,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "integrate-ledger-trezor-web3-app",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-11",
     readMinutes: 17,
     excerpt:
@@ -338,7 +338,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "tokenized-real-estate-liquidity",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-11",
     readMinutes: 18,
     excerpt:
@@ -369,7 +369,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "uniswap-v3-price-range",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-11",
     readMinutes: 16,
     excerpt:
@@ -400,7 +400,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "patient-consent-management-blockchain",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-12",
     readMinutes: 22,
     excerpt:
@@ -431,7 +431,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "how-to-choose-a-blockchain-development-company",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-12",
     readMinutes: 18,
     excerpt:
@@ -462,7 +462,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "smart-contract-admin-keys-multisig-governance",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-12",
     readMinutes: 17,
     excerpt:
@@ -488,7 +488,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "how-to-scope-a-defi-protocol-mvp",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-12",
     readMinutes: 16,
     excerpt:
@@ -514,7 +514,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "nft-marketplace-architecture",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-12",
     readMinutes: 15,
     excerpt:
@@ -540,7 +540,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "crypto-wallet-security-testing-checklist",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-12",
     readMinutes: 16,
     excerpt:
@@ -566,7 +566,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "enterprise-blockchain-proof-of-concept",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-12",
     readMinutes: 15,
     excerpt:
@@ -592,7 +592,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "how-to-evaluate-rwa-tokenization-platform-provider",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-12",
     readMinutes: 18,
     excerpt:
@@ -618,7 +618,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "web3-app-development-timeline",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-15",
     readMinutes: 13,
     excerpt:
@@ -644,7 +644,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "gamefi-security",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-15",
     readMinutes: 13,
     excerpt:
@@ -670,7 +670,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "does-my-business-need-blockchain",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-15",
     readMinutes: 13,
     excerpt:
@@ -696,7 +696,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "crypto-payment-reconciliation",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-15",
     readMinutes: 13,
     excerpt:
@@ -722,7 +722,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "blockchain-consortium-governance-for-banks",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-15",
     readMinutes: 13,
     excerpt:
@@ -748,7 +748,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "blockchain-property-records",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-16",
     readMinutes: 14,
     excerpt:
@@ -769,7 +769,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "pharmaceutical-traceability-drill",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-16",
     readMinutes: 13,
     excerpt:
@@ -790,7 +790,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "ibc-relayer-troubleshooting",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-16",
     readMinutes: 12,
     excerpt:
@@ -811,7 +811,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "food-cold-chain-temperature-excursions",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-16",
     readMinutes: 16,
     excerpt:
@@ -832,7 +832,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "how-to-test-passkey-based-crypto-wallets",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-16",
     readMinutes: 18,
     excerpt:
@@ -853,7 +853,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "crypto-travel-rule-implementation",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-16",
     readMinutes: 19,
     excerpt:
@@ -874,7 +874,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "loan-tape-data-validation",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-16",
     readMinutes: 20,
     excerpt:
@@ -895,7 +895,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "offline-blockchain-ticketing",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-16",
     readMinutes: 21,
     excerpt:
@@ -916,7 +916,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "blockchain-indexer-testing",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-16",
     readMinutes: 25,
     excerpt:
@@ -937,7 +937,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "cross-chain-crypto-transfer-reconciliation",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-16",
     readMinutes: 25,
     excerpt:
@@ -958,7 +958,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "ethereum-validator-disaster-recovery",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-16",
     readMinutes: 34,
     excerpt:
@@ -979,7 +979,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "walletconnect-deep-link-testing",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-16",
     readMinutes: 27,
     excerpt:
@@ -1000,7 +1000,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "medical-device-traceability-data-validation",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-16",
     readMinutes: 24,
     excerpt:
@@ -1021,7 +1021,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "nonprofit-grant-cost-allocation",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-16",
     readMinutes: 21,
     excerpt:
@@ -1042,7 +1042,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "concentrated-liquidity-strategy-backtesting",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-17",
     readMinutes: 24,
     excerpt:
@@ -1073,7 +1073,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "enterprise-blockchain-integration",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-17",
     readMinutes: 19,
     excerpt:
@@ -1099,7 +1099,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "ethereum-account-abstraction-erc-4337",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-17",
     readMinutes: 18,
     excerpt:
@@ -1125,7 +1125,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "hyperledger-fabric-endorsement-policy-design",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-18",
     readMinutes: 24,
     excerpt:
@@ -1151,7 +1151,7 @@ export const blogs: BlogMeta[] = [
   {
     slug: "blockchain-grant-milestone-verification",
     category: "Guides",
-    author: "Clickmasters Blockchain Team",
+    author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-19",
     readMinutes: 28,
     excerpt:

@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page, city page (no nav item). Second city page in the queue; follows the "City page pattern" in content/blockchain-development-company-fort-collins-seo/10-quality-review.md §8. Remote, US-wide engineering firm serving the Huntsville economy: aerospace and defense suppliers, space hardware and test, university research, engineering and IT services, advanced manufacturing and bioscience. No office, local staff, local clients, local projects or address; no LocalBusiness schema. No security clearance, CMMC status, ITAR registration, defense contract or agency work is claimed or implied.
-SEO title: Huntsville Blockchain Development Company | Clickmasters
+SEO title: Huntsville Blockchain Development Company | ClickMasters
 Meta description: Remote blockchain development for Huntsville aerospace, defense supplier and research teams: part traceability, CUI kept off-chain, no local office.
 URL: /services/blockchain-development-company-huntsville (/faqs/blockchain-development-company-huntsville 301s here; kept)
 Breadcrumb: Home › Services › Blockchain Development in Huntsville

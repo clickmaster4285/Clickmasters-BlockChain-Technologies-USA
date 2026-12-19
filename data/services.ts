@@ -2931,7 +2931,7 @@ const rawServices: RawService[] = [
       },
       {
         type: "text",
-        heading: "The Clickmasters Methodology: The TRADE Framework",
+        heading: "The ClickMasters Methodology: The TRADE Framework",
         content:
           "Our exchange development methodology was built from delivering financial infrastructure on blockchain. We call it the TRADE Framework:\n\n**T — Technical and Regulatory Blueprint:** Before architecture begins, we define the exchange's technical requirements (order types, trading pairs, throughput targets) and regulatory requirements (licensing jurisdiction, KYC tier, AML programme, sanctions screening). The blueprint governs every subsequent decision.\n\n**R — Real-Time Architecture:** We design the exchange architecture for the throughput and latency requirements your trading volume requires — not the volume you have on day one, but the volume you need to support at 18 months and 36 months. This covers the matching engine, order book, trade history, and balance management systems.\n\n**A — Asset and Wallet Security:** We design the custodial architecture: hot wallet allocation (for operational liquidity), cold storage (for reserve assets), multi-signature governance, and key management protocol. For CEX builds, wallet security is typically the highest-risk component. We design it as a first-class system, not an integration.\n\n**D — Development and Integration:** Exchange development proceeds in parallel tracks: matching engine and back-end, wallet infrastructure, KYC/AML integration, admin panel, and front-end trading interface. Two-week sprints. Client access to staging environment throughout.\n\n**E — Evaluation and Hardening:** Full security audit of every surface: matching engine logic review, wallet penetration test, API security assessment, admin panel access control review. Load testing to simulate peak trading conditions. All findings remediated before launch.",
       },
@@ -2943,46 +2943,46 @@ const rawServices: RawService[] = [
       },
       {
         type: "table",
-        heading: "Why Enterprises Choose Clickmasters",
+        heading: "Why Enterprises Choose ClickMasters",
         rows: [
           {
             "Quality Criteria": "Matching engine throughput specification",
-            Clickmasters: "Yes — defined before build",
+            ClickMasters: "Yes — defined before build",
             "Typical Exchange Dev Agency": "Rarely specified upfront",
           },
           {
             "Quality Criteria": "Cold/hot wallet separation architecture",
-            Clickmasters: "Yes — first-class design",
+            ClickMasters: "Yes — first-class design",
             "Typical Exchange Dev Agency": "Often an afterthought",
           },
           {
             "Quality Criteria": "KYC/AML compliance architecture",
-            Clickmasters: "Yes — built in from day one",
+            ClickMasters: "Yes — built in from day one",
             "Typical Exchange Dev Agency": "Usually retrofitted",
           },
           {
             "Quality Criteria": "Independent security audit",
-            Clickmasters: "Yes — every system surface",
+            ClickMasters: "Yes — every system surface",
             "Typical Exchange Dev Agency": "Sometimes",
           },
           {
             "Quality Criteria": "Regulatory market experience",
-            Clickmasters: "Multi-jurisdiction",
+            ClickMasters: "Multi-jurisdiction",
             "Typical Exchange Dev Agency": "Usually single market",
           },
           {
             "Quality Criteria": "Written scope and estimate",
-            Clickmasters: "Yes",
+            ClickMasters: "Yes",
             "Typical Exchange Dev Agency": "Often time-and-materials",
           },
           {
             "Quality Criteria": "Load testing to throughput spec",
-            Clickmasters: "Yes",
+            ClickMasters: "Yes",
             "Typical Exchange Dev Agency": "Rarely",
           },
           {
             "Quality Criteria": "Post-launch support SLA",
-            Clickmasters: "Yes — structured",
+            ClickMasters: "Yes — structured",
             "Typical Exchange Dev Agency": "Ad hoc",
           },
         ],
@@ -3614,7 +3614,7 @@ const rawServices: RawService[] = [
       },
       {
         type: "text",
-        heading: "The Clickmasters Methodology: The KEY Framework",
+        heading: "The ClickMasters Methodology: The KEY Framework",
         content:
           "Our wallet development methodology addresses the security, usability, and compliance requirements of every wallet type.\n\n**K — Key Architecture Design:** Before a line of code is written, we design the key management architecture. This determines how keys are generated, how they are stored, what access controls govern their use, and what happens when a key is compromised or lost. This decision determines the security model for everything built on top of it.\n\n**E — Experience Architecture:** A secure wallet that users cannot use confidently is not a competitive product. We design the user experience alongside the security architecture — ensuring that security mechanisms (confirmation steps, transaction limits, withdrawal whitelisting) are implemented in ways that protect users without creating friction that drives abandonment.\n\n**Y — Your Compliance Requirements:** We assess the regulatory classification of your wallet in your target jurisdictions. Custodial wallets, exchange wallets, and non-custodial wallets carry different regulatory obligations. We design the compliance architecture during the specification phase — not after the regulatory inquiry arrives.\n\nThe framework then proceeds through standard development and audit stages, with security review conducted on the key management system, the transaction signing process, and every API surface that could expose key material.",
       },
@@ -3626,46 +3626,46 @@ const rawServices: RawService[] = [
       },
       {
         type: "table",
-        heading: "Why Enterprises Choose Clickmasters",
+        heading: "Why Enterprises Choose ClickMasters",
         rows: [
           {
             "Quality Criteria": "Key management architecture first",
-            Clickmasters: "Yes — before any other design",
+            ClickMasters: "Yes — before any other design",
             "Typical Wallet Developer": "Usually an implementation detail",
           },
           {
             "Quality Criteria": "HSM or MPC for custodial wallets",
-            Clickmasters: "Yes — recommended for all custodial",
+            ClickMasters: "Yes — recommended for all custodial",
             "Typical Wallet Developer": "Rarely",
           },
           {
             "Quality Criteria": "Regulatory classification advice",
-            Clickmasters: "Yes — during discovery",
+            ClickMasters: "Yes — during discovery",
             "Typical Wallet Developer": "Usually not addressed",
           },
           {
             "Quality Criteria": "Multi-chain from initial architecture",
-            Clickmasters: "Yes — designed in",
+            ClickMasters: "Yes — designed in",
             "Typical Wallet Developer": "Often retrofitted",
           },
           {
             "Quality Criteria": "Independent security audit",
-            Clickmasters: "Yes — every wallet",
+            ClickMasters: "Yes — every wallet",
             "Typical Wallet Developer": "Sometimes",
           },
           {
             "Quality Criteria": "Biometric + backup recovery design",
-            Clickmasters: "Yes — standard",
+            ClickMasters: "Yes — standard",
             "Typical Wallet Developer": "Varies",
           },
           {
             "Quality Criteria": "Exchange wallet integration",
-            Clickmasters: "Yes — cold/hot with rebalancing",
+            ClickMasters: "Yes — cold/hot with rebalancing",
             "Typical Wallet Developer": "Generic implementation",
           },
           {
             "Quality Criteria": "Post-launch monitoring",
-            Clickmasters: "Yes — alert systems configured",
+            ClickMasters: "Yes — alert systems configured",
             "Typical Wallet Developer": "Not included",
           },
         ],
@@ -5799,7 +5799,7 @@ const rawServices: RawService[] = [
       },
       {
         type: "text",
-        heading: "The Clickmasters Methodology: The DECENTRALIZE Framework",
+        heading: "The ClickMasters Methodology: The DECENTRALIZE Framework",
         content:
           "We have refined Web3 product delivery into a methodology that addresses the user experience, technical, and business model requirements simultaneously.\n\n**D — Define the Business Model First:** Every Web3 engagement begins with a business model workshop. We define: how does this product generate revenue? What is the token's role in the economic system, if any? What is the governance model? How does the decentralized architecture create value that the centralized equivalent cannot? If these questions cannot be answered clearly, no architecture work begins.\n\n**E — Experience Architecture:** We design the user experience alongside the smart contract architecture. This means designing wallet connection flows, transaction confirmation UIs, error state handling, and fallback mechanisms for when the chain is congested or the user's wallet is on the wrong network — all before development begins.\n\n**C — Contract Architecture:** Smart contract design that encodes the business model defined in the first phase. Contract architecture, upgradeability, and on-chain/off-chain data partitioning are all defined in this phase.\n\n**E — Engineering:** Full-stack development: smart contracts, back-end indexing layer (The Graph or custom), API, and front-end. Development proceeds in two-week sprints with staging environment access throughout.\n\n**N — Network and Indexing:** Blockchain data is not served like a database. We design and implement the indexing layer — using The Graph, Moralis, or custom event indexers — that allows fast, reliable data queries without hammering the chain directly.\n\n**T — Testing and Audit:** Smart contract audit, front-end Web3 integration testing, load testing for peak concurrent users, and wallet integration compatibility testing across major wallet providers.\n\n**R — Release and Scale:** Staged launch, analytics configuration, user feedback loops, and a roadmap for V2 based on on-chain and off-chain usage data.",
       },
@@ -5811,46 +5811,46 @@ const rawServices: RawService[] = [
       },
       {
         type: "table",
-        heading: "Why Enterprises Choose Clickmasters",
+        heading: "Why Enterprises Choose ClickMasters",
         rows: [
           {
             "Quality Criteria": "Business model workshop before architecture",
-            Clickmasters: "Yes — mandatory",
+            ClickMasters: "Yes — mandatory",
             "Typical Web3 Agency": "Rarely",
           },
           {
             "Quality Criteria": "Web3 UX for non-crypto-native users",
-            Clickmasters: "Yes — explicit design requirement",
+            ClickMasters: "Yes — explicit design requirement",
             "Typical Web3 Agency": "Often overlooked",
           },
           {
             "Quality Criteria": "Regulated industry experience",
-            Clickmasters: "Yes — finance, real estate",
+            ClickMasters: "Yes — finance, real estate",
             "Typical Web3 Agency": "Usually consumer focus",
           },
           {
             "Quality Criteria": "Multi-chain architecture from start",
-            Clickmasters: "Yes — designed in",
+            ClickMasters: "Yes — designed in",
             "Typical Web3 Agency": "Often single-chain",
           },
           {
             "Quality Criteria": "Indexing layer design (The Graph / custom)",
-            Clickmasters: "Yes",
+            ClickMasters: "Yes",
             "Typical Web3 Agency": "Sometimes",
           },
           {
             "Quality Criteria": "Smart contract audit",
-            Clickmasters: "Yes — independent",
+            ClickMasters: "Yes — independent",
             "Typical Web3 Agency": "Sometimes",
           },
           {
             "Quality Criteria": "Analytics and on-chain monitoring",
-            Clickmasters: "Yes",
+            ClickMasters: "Yes",
             "Typical Web3 Agency": "Rarely",
           },
           {
             "Quality Criteria": "Written scope and estimate",
-            Clickmasters: "Yes",
+            ClickMasters: "Yes",
             "Typical Web3 Agency": "Often time-and-materials",
           },
         ],
@@ -5966,7 +5966,7 @@ const rawServices: RawService[] = [
       },
       {
         type: "text",
-        heading: "The Clickmasters Methodology: The ASSET Framework",
+        heading: "The ClickMasters Methodology: The ASSET Framework",
         content:
           "Our tokenization methodology was developed from real estate and finance tokenization projects delivered since 2022.\n\n**A — Asset Classification and Legal Alignment:** Before technical work begins, we classify the asset type and the expected regulatory treatment of the token in the target jurisdiction. We work alongside specialist tokenization legal counsel to ensure the token structure, investor documentation, and trading restrictions are aligned with applicable law. This is the most critical phase — and the one most commonly skipped.\n\n**S — Structure Design:** We design the token economic structure: token supply, rights attached (income distribution, governance, redemption), transfer restrictions, and KYC/AML requirements for investors. For real estate tokenization: property SPV structure, revenue distribution mechanics, and secondary market trading rules. For securities tokenization: prospectus alignment, investor tier restrictions, and reporting obligations.\n\n**S — Smart Contract Architecture:** We design the smart contract system: asset token contract, distribution contract, whitelist (for transfer restrictions), governance contract (where applicable), and oracle integration (for real-world data feeds). Every contract is designed to enforce the legal structure defined in the prior phase.\n\n**E — Engineering and Platform Development:** Full platform development: smart contracts, investor onboarding (KYC/AML), asset dashboard, distribution dashboard, secondary market trading module (if in scope), and admin panel.\n\n**T — Testing, Audit, and Legal Review:** Smart contract audit. Platform security testing. Legal counsel review of the completed system against the regulatory framework. All findings remediated before launch.",
       },
@@ -5978,46 +5978,46 @@ const rawServices: RawService[] = [
       },
       {
         type: "table",
-        heading: "Why Enterprises Choose Clickmasters for Tokenization",
+        heading: "Why Enterprises Choose ClickMasters for Tokenization",
         rows: [
           {
             "Quality Criteria": "Legal counsel alignment before build",
-            Clickmasters: "Yes — mandatory",
+            ClickMasters: "Yes — mandatory",
             "Typical Blockchain Developer": "Rarely",
           },
           {
             "Quality Criteria": "Real estate and finance domain expertise",
-            Clickmasters: "Yes — delivered projects",
+            ClickMasters: "Yes — delivered projects",
             "Typical Blockchain Developer": "Usually not",
           },
           {
             "Quality Criteria": "Secondary market infrastructure included",
-            Clickmasters: "Yes — designed from start",
+            ClickMasters: "Yes — designed from start",
             "Typical Blockchain Developer": "Often omitted",
           },
           {
             "Quality Criteria": "Transfer restriction smart contract",
-            Clickmasters: "Yes — legal compliance",
+            ClickMasters: "Yes — legal compliance",
             "Typical Blockchain Developer": "Sometimes",
           },
           {
             "Quality Criteria": "Distribution contract audited",
-            Clickmasters: "Yes",
+            ClickMasters: "Yes",
             "Typical Blockchain Developer": "Sometimes",
           },
           {
             "Quality Criteria": "Oracle integration for real-world data",
-            Clickmasters: "Yes",
+            ClickMasters: "Yes",
             "Typical Blockchain Developer": "If specified",
           },
           {
             "Quality Criteria": "Investor KYC/AML in platform",
-            Clickmasters: "Yes",
+            ClickMasters: "Yes",
             "Typical Blockchain Developer": "Often separate",
           },
           {
             "Quality Criteria": "Written scope and estimate",
-            Clickmasters: "Yes",
+            ClickMasters: "Yes",
             "Typical Blockchain Developer": "Often time-and-materials",
           },
         ],
@@ -6678,7 +6678,7 @@ const rawServices: RawService[] = [
       },
       {
         type: "text",
-        heading: "The Clickmasters Methodology: The ENTERPRISE Framework",
+        heading: "The ClickMasters Methodology: The ENTERPRISE Framework",
         content:
           "We developed our enterprise delivery methodology from our experience since 2022 delivering blockchain systems to organizations with complex existing infrastructure.\n\n**E — Evaluate the Use Case Honestly:** The first output of every enterprise engagement is a Use Case Assessment — an honest evaluation of whether blockchain creates genuine value for the specific process in question. We document the current-state process, identify where trust, immutability, or multi-party coordination requirements create friction or cost, and assess whether blockchain addresses those specific requirements better than conventional alternatives. If it does not, we say so.\n\n**N — Network Architecture:** Public, private, or consortium? Hyperledger Fabric, private Ethereum, Quorum, or Polygon? On-premise nodes, cloud-hosted, or a managed blockchain service? These decisions are made during the architecture phase based on the specific requirements of the use case — privacy requirements, throughput, regulatory compliance, and integration complexity.\n\n**T — Technical Integration Design:** Every enterprise blockchain system integrates with existing enterprise technology. We design the integration architecture — APIs, webhooks, event listeners, data mapping — alongside the blockchain architecture. Integration is a first-class deliverable, not an afterthought.\n\n**E — Engineering in Sprints:** Development in two-week sprints with stakeholder demos at each sprint end. No black box for six months. Every sprint produces working, testable software that is incrementally closer to the production system.\n\n**R — Regulatory and Compliance Alignment:** Enterprise blockchain systems in finance, real estate, and healthcare operate in regulated environments. Compliance requirements — data residency, audit trail format, access control, reporting — are incorporated into the system design, not bolted on after delivery.\n\n**P — Pilot Before Scale:** Every enterprise blockchain engagement begins with a focused pilot: a single process, a defined set of participants, a measurable outcome. The pilot validates the technical approach and the business case before the organization commits to full-scale deployment.\n\n**R — Review and Scale:** Post-pilot review: did the system achieve the targeted outcome? What needs to change before scale? What additional processes can be brought on-chain? Scale decisions are made on evidence, not executive enthusiasm.\n\n**I — Iterate:** Enterprise blockchain systems evolve. New processes are added. New participants join the network. Regulatory requirements change. We design systems for iteration — with upgrade mechanisms, participant management, and governance processes built in from the start.\n\n**S — Support:** Structured post-launch support: monitoring, bug fixes, security patches, and network participant management.\n\n**E — Expansion:** A documented roadmap for expanding the blockchain system to adjacent processes, additional participants, and new jurisdictions — based on the data from the initial deployment.",
       },
@@ -6690,41 +6690,41 @@ const rawServices: RawService[] = [
       },
       {
         type: "table",
-        heading: "Why Enterprises Choose Clickmasters",
+        heading: "Why Enterprises Choose ClickMasters",
         rows: [
           {
             "Quality Criteria": "Use case assessment (honest)",
-            Clickmasters: "Yes — before any technical work",
+            ClickMasters: "Yes — before any technical work",
             "Typical IT Integrator": "Usually not offered",
           },
           {
             "Quality Criteria": "Regulated industry experience",
-            Clickmasters: "Yes — finance, real estate",
+            ClickMasters: "Yes — finance, real estate",
             "Typical IT Integrator": "General enterprise IT",
           },
           {
             "Quality Criteria": "ERP/CRM integration architecture",
-            Clickmasters: "Yes — first-class design",
+            ClickMasters: "Yes — first-class design",
             "Typical IT Integrator": "Sometimes",
           },
           {
             "Quality Criteria": "Pilot-first delivery model",
-            Clickmasters: "Yes — recommended for all enterprise",
+            ClickMasters: "Yes — recommended for all enterprise",
             "Typical IT Integrator": "Rarely",
           },
           {
             "Quality Criteria": "Compliance architecture included",
-            Clickmasters: "Yes — built in",
+            ClickMasters: "Yes — built in",
             "Typical IT Integrator": "Retrofitted",
           },
           {
             "Quality Criteria": "Written scope and estimate",
-            Clickmasters: "Yes",
+            ClickMasters: "Yes",
             "Typical IT Integrator": "Often T&M",
           },
           {
             "Quality Criteria": "Post-launch network management",
-            Clickmasters: "Yes",
+            ClickMasters: "Yes",
             "Typical IT Integrator": "Separate contract",
           },
         ],
@@ -6841,7 +6841,7 @@ const rawServices: RawService[] = [
       },
       {
         type: "text",
-        heading: "The Clickmasters Methodology: The ENTERPRISE Framework",
+        heading: "The ClickMasters Methodology: The ENTERPRISE Framework",
         content:
           "We developed our enterprise delivery methodology from our experience since 2022 delivering blockchain systems to organizations with complex existing infrastructure.\n\n**E — Evaluate the Use Case Honestly:** The first output of every enterprise engagement is a Use Case Assessment — an honest evaluation of whether blockchain creates genuine value for the specific process in question. We document the current-state process, identify where trust, immutability, or multi-party coordination requirements create friction or cost, and assess whether blockchain addresses those specific requirements better than conventional alternatives. If it does not, we say so.\n\n**N — Network Architecture:** Public, private, or consortium? Hyperledger Fabric, private Ethereum, Quorum, or Polygon? On-premise nodes, cloud-hosted, or a managed blockchain service? These decisions are made during the architecture phase based on the specific requirements of the use case — privacy requirements, throughput, regulatory compliance, and integration complexity.\n\n**T — Technical Integration Design:** Every enterprise blockchain system integrates with existing enterprise technology. We design the integration architecture — APIs, webhooks, event listeners, data mapping — alongside the blockchain architecture. Integration is a first-class deliverable, not an afterthought.\n\n**E — Engineering in Sprints:** Development in two-week sprints with stakeholder demos at each sprint end. No black box for six months. Every sprint produces working, testable software that is incrementally closer to the production system.\n\n**R — Regulatory and Compliance Alignment:** Enterprise blockchain systems in finance, real estate, and healthcare operate in regulated environments. Compliance requirements — data residency, audit trail format, access control, reporting — are incorporated into the system design, not bolted on after delivery.\n\n**P — Pilot Before Scale:** Every enterprise blockchain engagement begins with a focused pilot: a single process, a defined set of participants, a measurable outcome. The pilot validates the technical approach and the business case before the organization commits to full-scale deployment.\n\n**R — Review and Scale:** Post-pilot review: did the system achieve the targeted outcome? What needs to change before scale? What additional processes can be brought on-chain? Scale decisions are made on evidence, not executive enthusiasm.\n\n**I — Iterate:** Enterprise blockchain systems evolve. New processes are added. New participants join the network. Regulatory requirements change. We design systems for iteration — with upgrade mechanisms, participant management, and governance processes built in from the start.\n\n**S — Support:** Structured post-launch support: monitoring, bug fixes, security patches, and network participant management.\n\n**E — Expansion:** A documented roadmap for expanding the blockchain system to adjacent processes, additional participants, and new jurisdictions — based on the data from the initial deployment.",
       },
@@ -6853,41 +6853,41 @@ const rawServices: RawService[] = [
       },
       {
         type: "table",
-        heading: "Why Enterprises Choose Clickmasters",
+        heading: "Why Enterprises Choose ClickMasters",
         rows: [
           {
             "Quality Criteria": "Use case assessment (honest)",
-            Clickmasters: "Yes — before any technical work",
+            ClickMasters: "Yes — before any technical work",
             "Typical IT Integrator": "Usually not offered",
           },
           {
             "Quality Criteria": "Regulated industry experience",
-            Clickmasters: "Yes — finance, real estate",
+            ClickMasters: "Yes — finance, real estate",
             "Typical IT Integrator": "General enterprise IT",
           },
           {
             "Quality Criteria": "ERP/CRM integration architecture",
-            Clickmasters: "Yes — first-class design",
+            ClickMasters: "Yes — first-class design",
             "Typical IT Integrator": "Sometimes",
           },
           {
             "Quality Criteria": "Pilot-first delivery model",
-            Clickmasters: "Yes — recommended for all enterprise",
+            ClickMasters: "Yes — recommended for all enterprise",
             "Typical IT Integrator": "Rarely",
           },
           {
             "Quality Criteria": "Compliance architecture included",
-            Clickmasters: "Yes — built in",
+            ClickMasters: "Yes — built in",
             "Typical IT Integrator": "Retrofitted",
           },
           {
             "Quality Criteria": "Written scope and estimate",
-            Clickmasters: "Yes",
+            ClickMasters: "Yes",
             "Typical IT Integrator": "Often T&M",
           },
           {
             "Quality Criteria": "Post-launch network management",
-            Clickmasters: "Yes",
+            ClickMasters: "Yes",
             "Typical IT Integrator": "Separate contract",
           },
         ],
@@ -6997,7 +6997,7 @@ const rawServices: RawService[] = [
       },
       {
         type: "text",
-        heading: "The Clickmasters Methodology: The PAY Framework",
+        heading: "The ClickMasters Methodology: The PAY Framework",
         content:
           "**P — Payment Flow Design:** We design the complete payment flow before any development begins: invoice generation, payment address allocation, blockchain monitoring, confirmation threshold, exchange rate lock period, settlement currency, and exception handling (partial payment, overpayment, underpayment, expired invoice). Every edge case is defined before it becomes a live problem.\n\n**A — AML and Compliance Architecture:** We assess the AML obligations that apply to your payment volume and business type in your jurisdiction. For businesses with significant payment volumes, we integrate transaction monitoring, blockchain analytics (to screen incoming payments for sanctioned addresses), and compliance reporting. This is built in — not retrofitted.\n\n**Y — Your Settlement Preference:** We implement settlement in your preferred currency: auto-convert to USD, GBP, EUR, or other fiat on receipt; settle in USDT or USDC for stablecoin settlement; or hold native cryptocurrency where your treasury policy permits. The settlement mechanism is designed to match your finance team's requirements, not the payment processor's convenience.",
       },
@@ -7009,42 +7009,42 @@ const rawServices: RawService[] = [
       },
       {
         type: "table",
-        heading: "Why Enterprises Choose Clickmasters",
+        heading: "Why Enterprises Choose ClickMasters",
         rows: [
           {
             "Quality Criteria": "Edge case handling (partial pay, overpay)",
-            Clickmasters: "Designed before build",
+            ClickMasters: "Designed before build",
             "Typical Third-Party Processor": "Usually standardized/limited",
           },
           {
             "Quality Criteria": "Settlement currency control",
-            Clickmasters: "Your choice — fiat, stable, crypto",
+            ClickMasters: "Your choice — fiat, stable, crypto",
             "Typical Third-Party Processor": "Processor's model",
           },
           {
             "Quality Criteria": "AML compliance architecture",
-            Clickmasters: "Built in — your compliance",
+            ClickMasters: "Built in — your compliance",
             "Typical Third-Party Processor": "Processor's programme only",
           },
           {
             "Quality Criteria": "ERP and accounting integration",
-            Clickmasters: "Yes — API-first",
+            ClickMasters: "Yes — API-first",
             "Typical Third-Party Processor": "Usually CSV export",
           },
           {
             "Quality Criteria": "Custom checkout UI",
-            Clickmasters: "Yes — your branding",
+            ClickMasters: "Yes — your branding",
             "Typical Third-Party Processor":
               "Hosted page with limited customization",
           },
           {
             "Quality Criteria": "Multi-chain support",
-            Clickmasters: "Yes — designed in",
+            ClickMasters: "Yes — designed in",
             "Typical Third-Party Processor": "Varies by processor",
           },
           {
             "Quality Criteria": "Revenue from payment fees",
-            Clickmasters: "Yours — no revenue share",
+            ClickMasters: "Yours — no revenue share",
             "Typical Third-Party Processor": "Shared with processor",
           },
         ],
@@ -7931,7 +7931,7 @@ const rawServices: RawService[] = [
       },
       {
         type: "text",
-        heading: "The Clickmasters Methodology: The ECONOMY Framework",
+        heading: "The ClickMasters Methodology: The ECONOMY Framework",
         content:
           "Our GameFi development methodology was built to address the economic failures that destroy most blockchain games.\n\n**E — Economic Model Before Everything:** No code. No art. No whitepaper. First: we build a quantitative economic model of the game's token system. We simulate player behaviour under multiple scenarios — bull market, bear market, low player growth, high player growth, mercenary player influx — and calibrate every tokenomics parameter against the scenarios. The model is the governing document for every subsequent decision.\n\n**C — Core Game Loop First:** The blockchain components of a GameFi project should be invisible to a player who is not interested in them. The game must be playable and enjoyable without any knowledge of NFTs, tokens, or wallets. We design the core game loop — the fun — before designing the earning mechanics. If the core loop is not engaging, the earning mechanics will not save it.\n\n**O — On-Chain Asset Architecture:** NFT asset design for every in-game item type: rarity tiers, stat generation, breeding or crafting mechanics, marketplace trading rules, royalty structure. Smart contract architecture for every on-chain mechanic: item minting, battle resolution, quest completion, reward distribution.\n\n**N — Node and Wallet Architecture:** Blockchain selection for the game's requirements: throughput for in-game transactions, gas cost per transaction (a game with 1,000 transactions per session at $2 gas each is not a viable consumer product), and wallet onboarding approach for non-crypto-native players.\n\n**O — Oracle and Randomness:** On-chain randomness for fair item generation, battle outcome resolution, and loot distribution. Oracle integration for real-world event triggers where applicable. Verifiable randomness that players can audit is a trust-builder — players know the outcomes are not manipulated.\n\n**M — Marketplace and Trading Infrastructure:** In-game NFT marketplace, peer-to-peer trading, rental mechanics (for players who cannot afford high-value NFTs), and secondary market liquidity strategy.\n\n**Y — Yield and Staking Integration:** Staking mechanics for governance participation, yield on idle in-game assets, and liquidity incentives for the token's trading pairs. Designed within the constraints of the token emission model defined in the Economic Model phase.",
       },
@@ -7943,46 +7943,46 @@ const rawServices: RawService[] = [
       },
       {
         type: "table",
-        heading: "Why Studios Choose Clickmasters",
+        heading: "Why Studios Choose ClickMasters",
         rows: [
           {
             "Quality Criteria": "Quantitative economic model before build",
-            Clickmasters: "Yes — mandatory",
+            ClickMasters: "Yes — mandatory",
             "Typical GameFi Studio": "Rarely",
           },
           {
             "Quality Criteria": "Tokenomics stress-tested for bear markets",
-            Clickmasters: "Yes",
+            ClickMasters: "Yes",
             "Typical GameFi Studio": "Usually not",
           },
           {
             "Quality Criteria": "Core game loop designed before earn mechanics",
-            Clickmasters: "Yes",
+            ClickMasters: "Yes",
             "Typical GameFi Studio": "Varies",
           },
           {
             "Quality Criteria": "On-chain randomness (VRF)",
-            Clickmasters: "Yes — verifiable fairness",
+            ClickMasters: "Yes — verifiable fairness",
             "Typical GameFi Studio": "Sometimes",
           },
           {
             "Quality Criteria": "Independent smart contract audit",
-            Clickmasters: "Yes",
+            ClickMasters: "Yes",
             "Typical GameFi Studio": "Sometimes",
           },
           {
             "Quality Criteria": "Non-crypto-native player onboarding",
-            Clickmasters: "Yes — explicit design",
+            ClickMasters: "Yes — explicit design",
             "Typical GameFi Studio": "Often overlooked",
           },
           {
             "Quality Criteria": "Rental mechanics for accessibility",
-            Clickmasters: "Yes",
+            ClickMasters: "Yes",
             "Typical GameFi Studio": "Rarely",
           },
           {
             "Quality Criteria": "Post-launch economic monitoring",
-            Clickmasters: "Yes",
+            ClickMasters: "Yes",
             "Typical GameFi Studio": "Not included",
           },
         ],
@@ -8090,7 +8090,7 @@ const rawServices: RawService[] = [
       },
       {
         type: "text",
-        heading: "The Clickmasters Methodology: The ECONOMY Framework",
+        heading: "The ClickMasters Methodology: The ECONOMY Framework",
         content:
           "Our GameFi development methodology was built to address the economic failures that destroy most blockchain games.\n\n**E — Economic Model Before Everything:** No code. No art. No whitepaper. First: we build a quantitative economic model of the game's token system. We simulate player behaviour under multiple scenarios — bull market, bear market, low player growth, high player growth, mercenary player influx — and calibrate every tokenomics parameter against the scenarios. The model is the governing document for every subsequent decision.\n\n**C — Core Game Loop First:** The blockchain components of a GameFi project should be invisible to a player who is not interested in them. The game must be playable and enjoyable without any knowledge of NFTs, tokens, or wallets. We design the core game loop — the fun — before designing the earning mechanics. If the core loop is not engaging, the earning mechanics will not save it.\n\n**O — On-Chain Asset Architecture:** NFT asset design for every in-game item type: rarity tiers, stat generation, breeding or crafting mechanics, marketplace trading rules, royalty structure. Smart contract architecture for every on-chain mechanic: item minting, battle resolution, quest completion, reward distribution.\n\n**N — Node and Wallet Architecture:** Blockchain selection for the game's requirements: throughput for in-game transactions, gas cost per transaction (a game with 1,000 transactions per session at $2 gas each is not a viable consumer product), and wallet onboarding approach for non-crypto-native players.\n\n**O — Oracle and Randomness:** On-chain randomness for fair item generation, battle outcome resolution, and loot distribution. Oracle integration for real-world event triggers where applicable. Verifiable randomness that players can audit is a trust-builder — players know the outcomes are not manipulated.\n\n**M — Marketplace and Trading Infrastructure:** In-game NFT marketplace, peer-to-peer trading, rental mechanics (for players who cannot afford high-value NFTs), and secondary market liquidity strategy.\n\n**Y — Yield and Staking Integration:** Staking mechanics for governance participation, yield on idle in-game assets, and liquidity incentives for the token's trading pairs. Designed within the constraints of the token emission model defined in the Economic Model phase.",
       },
@@ -8102,46 +8102,46 @@ const rawServices: RawService[] = [
       },
       {
         type: "table",
-        heading: "Why Studios Choose Clickmasters",
+        heading: "Why Studios Choose ClickMasters",
         rows: [
           {
             "Quality Criteria": "Quantitative economic model before build",
-            Clickmasters: "Yes — mandatory",
+            ClickMasters: "Yes — mandatory",
             "Typical GameFi Studio": "Rarely",
           },
           {
             "Quality Criteria": "Tokenomics stress-tested for bear markets",
-            Clickmasters: "Yes",
+            ClickMasters: "Yes",
             "Typical GameFi Studio": "Usually not",
           },
           {
             "Quality Criteria": "Core game loop designed before earn mechanics",
-            Clickmasters: "Yes",
+            ClickMasters: "Yes",
             "Typical GameFi Studio": "Varies",
           },
           {
             "Quality Criteria": "On-chain randomness (VRF)",
-            Clickmasters: "Yes — verifiable fairness",
+            ClickMasters: "Yes — verifiable fairness",
             "Typical GameFi Studio": "Sometimes",
           },
           {
             "Quality Criteria": "Independent smart contract audit",
-            Clickmasters: "Yes",
+            ClickMasters: "Yes",
             "Typical GameFi Studio": "Sometimes",
           },
           {
             "Quality Criteria": "Non-crypto-native player onboarding",
-            Clickmasters: "Yes — explicit design",
+            ClickMasters: "Yes — explicit design",
             "Typical GameFi Studio": "Often overlooked",
           },
           {
             "Quality Criteria": "Rental mechanics for accessibility",
-            Clickmasters: "Yes",
+            ClickMasters: "Yes",
             "Typical GameFi Studio": "Rarely",
           },
           {
             "Quality Criteria": "Post-launch economic monitoring",
-            Clickmasters: "Yes",
+            ClickMasters: "Yes",
             "Typical GameFi Studio": "Not included",
           },
         ],

@@ -1695,7 +1695,7 @@ export const resources = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Top blockchain consulting firms by type: Strategy (Deloitte — financial services, Accenture — trade finance, PwC — asset tokenization, McKinsey — board-level strategy). Technical implementation (ConsenSys — Ethereum, Chainalysis — compliance, Clickmasters — full-stack development, HashiCorp — HSM infrastructure). Most projects need multiple types: strategy first, then technical delivery, then audit, then legal.",
+        text: "Top blockchain consulting firms by type: Strategy (Deloitte — financial services, Accenture — trade finance, PwC — asset tokenization, McKinsey — board-level strategy). Technical implementation (ConsenSys — Ethereum, Chainalysis — compliance, ClickMasters — full-stack development, HashiCorp — HSM infrastructure). Most projects need multiple types: strategy first, then technical delivery, then audit, then legal.",
       },
       {
         type: "heading",
@@ -1723,7 +1723,7 @@ export const resources = [
       },
       {
         type: "heading",
-        text: "8. Clickmasters Blockchain Technologies:",
+        text: "8. ClickMasters Blockchain Technologies:",
       },
       {
         type: "paragraph",

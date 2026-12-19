@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research, sources and fact-check in 01–07, 06)
-SEO title: Blockchain Engineering Services, End to End | Clickmasters
+SEO title: Blockchain Engineering Services, End to End | ClickMasters
 Meta description: Blockchain engineering services from architecture to operations: smart contracts, custom chains, apps, enterprise networks and integrations.
 URL: /services/blockchain-engineering (new pillar; "What We Do → Blockchain Engineering" nav heading)
 Breadcrumb: Home › Services › Blockchain Engineering
@@ -31,7 +31,7 @@ This page is for buyers who know they need blockchain work but not yet which kin
 
 Researchers treat building blockchain-based systems as its own branch of software engineering. A survey led by Mahdi Fahmideh found that the characteristics of these systems raise new challenges across the development lifecycle and require "an extensive improvement of conventional software engineering" ([arXiv](https://arxiv.org/abs/2105.01881)). The reasons are practical. Deployed contracts are hard to change. Every transaction is public. Several organizations or thousands of strangers may run the same software. And the system holds value that attackers can take in a single transaction.
 
-Clickmasters, founded in 2022, has delivered 1,000+ projects. On an engineering engagement, the first deliverable is a written architecture: which network, what goes on-chain, who holds which keys, how upgrades happen, how the system connects to your existing software, and what will be monitored after launch.
+ClickMasters, founded in 2022, has delivered 1,000+ projects. On an engineering engagement, the first deliverable is a written architecture: which network, what goes on-chain, who holds which keys, how upgrades happen, how the system connects to your existing software, and what will be monitored after launch.
 
 ### Engineering, development and core protocol work
 
@@ -217,9 +217,9 @@ If you would rather hire your own engineers, see [hire blockchain developers](/h
 - You want custody of user funds without the licenses or partners to support it.
 - You need work on Ethereum client software or consensus research; that is specialist core-protocol work.
 
-## Clickmasters Compared With a Typical Blockchain Vendor
+## ClickMasters Compared With a Typical Blockchain Vendor
 
-| Question | Typical vendor | Clickmasters |
+| Question | Typical vendor | ClickMasters |
 |---|---|---|
 | Where the project starts | A feature list and a quote | A written architecture and threat model, and sometimes a recommendation not to use a blockchain |
 | Scope of responsibility | Contracts only; integrations and operations left to you | Every layer, from network to monitoring, with a named owner for each |
@@ -308,4 +308,4 @@ Book a 30-minute call with a solution architect. Here is what happens next:
 
 **[Book a Free Strategy Call](/contact)** · [Request an architecture review](/contact)
 
-*This page is general information, current to 5 December 2026. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*
+*This page is general information, current to 5 December 2026. ClickMasters Blockchain Technologies, building blockchain systems since 2022.*

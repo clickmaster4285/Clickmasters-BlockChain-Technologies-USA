@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service depth page under /services/enterprise-blockchain-solutions (no nav item). Owns building a data marketplace on a ledger: dataset listings, time-limited licences paid in stablecoins, key release and compute-to-data access, the privacy design that keeps personal data off-chain, and the EU and US data rules a marketplace operator meets. Health information exchange stays on the healthcare data exchange page; oracles, storage comparisons and costs stay with their owners.
-SEO title: Blockchain Data Marketplace Development | Clickmasters
+SEO title: Blockchain Data Marketplace Development | ClickMasters
 Meta description: Blockchain data marketplace development: dataset licences and stablecoin payments on-chain, compute-to-data access, personal data kept off the chain.
 URL: /services/blockchain-data-marketplace-platform
 Breadcrumb: Home › Services › Blockchain Data Marketplace

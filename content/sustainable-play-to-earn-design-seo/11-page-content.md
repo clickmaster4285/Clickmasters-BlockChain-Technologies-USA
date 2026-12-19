@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page (no nav item). Play-to-earn game design and sustainable P2E tokenomics for game studios and publishers: reward budgets funded by revenue, faucets and sinks, currency models (no token, account-bound, dual token, single token), emission schedules and caps, the player journey from first session to ownership, stress tests, and the store and US rules that shape a design. Absorbs /services/blockchain-gaming-economy-design (301 to this page, approved 8 December 2026). Sits beside /services/gamefi-development-company (the build), /industries/blockchain-development-gaming (industry overview and US law in depth) and /comparison/gamefi-vs-traditional-gaming.
-SEO title: Sustainable Play-to-Earn Game Design | Clickmasters
+SEO title: Sustainable Play-to-Earn Game Design | ClickMasters
 Meta description: Sustainable play-to-earn game design: rewards paid from revenue, faucets and sinks, dual-token or no-token models, emission caps and stress tests.
 URL: /services/sustainable-play-to-earn-design
 Breadcrumb: Home › Services › Sustainable Play-to-Earn Design

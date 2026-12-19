@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
-SEO title: Token Launch and DAO Case Study (Illustrative) | Clickmasters
+SEO title: Token Launch and DAO Case Study (Illustrative) | ClickMasters
 Meta description: Illustrative scenario: a fixed-supply governance token, vesting, a usage-weighted airdrop and an OpenZeppelin Governor DAO for a DeFi protocol.
 URL: /case-studies/case-study-token-launch-dao-governance
 Breadcrumb: Home › Case Studies › Token Launch and DAO Governance

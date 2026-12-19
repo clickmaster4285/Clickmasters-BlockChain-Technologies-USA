@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
-SEO title: DeFi Yield Aggregator Case Study: Illustrative Harvest Bug Fix | Clickmasters
+SEO title: DeFi Yield Aggregator Case Study: Illustrative Harvest Bug Fix | ClickMasters
 Meta description: Illustrative scenario: how a pre-launch audit can catch a harvest race condition in a USDC yield aggregator on Arbitrum, and how to fix it.
 URL: /case-studies/case-study-defi-yield-aggregator
 Breadcrumb: Home › Case Studies › DeFi Yield Aggregator

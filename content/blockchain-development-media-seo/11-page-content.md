@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research, sources and fact-check in 01–07, 06)
-SEO title: Media & Entertainment Blockchain Development | Clickmasters
+SEO title: Media & Entertainment Blockchain Development | ClickMasters
 Meta description: Blockchain development for media and entertainment: royalty splits on DDEX and ISRC data, rights records, C2PA provenance, fan access and ticketing.
 URL: /industries/blockchain-development-media (unchanged)
 Breadcrumb: Home › Industries › Media & Entertainment
@@ -34,7 +34,7 @@ We cover three uses: automated royalty distribution, an IP rights registry and d
 
 Generic NFT development is covered on our [NFT development company](/services/nft-development-company) page, and resale royalties on NFT marketplaces in our guide to [NFT royalty mechanics](/process/nft-royalty-mechanics). Game assets are covered on [blockchain development for gaming](/industries/blockchain-development-gaming). This page covers the media business: rights, royalties, provenance, fans and events.
 
-Clickmasters, founded in 2022, has delivered 1,000+ projects. On a media project the first deliverable is not a smart contract. It is a rights and revenue map: which works, recordings and titles are in scope, which identifiers and agreements define who owns what, where revenue arrives and on what schedule, who must be paid and reported to, and which copyright, securities, ticketing, payment and tax rules apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named media client appears on the site]
+ClickMasters, founded in 2022, has delivered 1,000+ projects. On a media project the first deliverable is not a smart contract. It is a rights and revenue map: which works, recordings and titles are in scope, which identifiers and agreements define who owns what, where revenue arrives and on what schedule, who must be paid and reported to, and which copyright, securities, ticketing, payment and tax rules apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named media client appears on the site]
 
 ## The Media Problems a Shared Ledger Can Help With
 
@@ -230,9 +230,9 @@ Running costs are separate: hosting and monitoring, network fees, media storage,
 - Provenance where C2PA Content Credentials already meet your needs: add a ledger only if an independent public record adds something.
 - Ticketing where your primary seller controls the inventory and will not integrate: a token ticket nobody can scan at the door does not help.
 
-## Clickmasters Compared With a Typical Media Blockchain Vendor
+## ClickMasters Compared With a Typical Media Blockchain Vendor
 
-| Question | Typical vendor | Clickmasters |
+| Question | Typical vendor | ClickMasters |
 |---|---|---|
 | Where the project starts | An NFT drop or token | A rights and revenue map, with a no-build option [CONFIRM] |
 | Rights data | Assumed correct | Built from ISRC, ISWC and IPI, signed by each rights holder, with dispute holds |

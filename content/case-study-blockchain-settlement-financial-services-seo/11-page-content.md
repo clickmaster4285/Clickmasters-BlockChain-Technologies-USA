@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
-SEO title: Blockchain Settlement Case Study: Illustrative Design | Clickmasters
+SEO title: Blockchain Settlement Case Study: Illustrative Design | ClickMasters
 Meta description: Illustrative scenario: a US financial services firm settling overseas vendor payments in USDC, with records on a private Hyperledger Fabric network.
 URL: /case-studies/case-study-blockchain-settlement-financial-services
 Breadcrumb: Home › Case Studies › Blockchain Settlement (Financial Services)

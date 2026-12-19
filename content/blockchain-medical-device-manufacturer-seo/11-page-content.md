@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page (medical device depth page in the healthcare and supply chain clusters). /industries/blockchain-development-healthcare is the healthcare hub and already links here as the page for "medical device and manufacturing quality records"; /services/blockchain-development-pharmaceutical owns DSCSA and drug tracing; /industries/blockchain-development-supply-chain owns cross-industry traceability; /services/healthcare-data-exchange-blockchain owns patient data exchange. All four packages list "medical device blockchain / UDI" as owned by this URL.
-SEO title: Blockchain for Medical Device Manufacturers | Clickmasters
+SEO title: Blockchain for Medical Device Manufacturers | ClickMasters
 Meta description: Blockchain for medical device manufacturers: UDI and lot records shared with partners, recall and complaint tracing, supplier provenance and SBOM records.
 URL: /services/blockchain-medical-device-manufacturer
 Breadcrumb: Home › Services › Blockchain for Medical Device Manufacturers

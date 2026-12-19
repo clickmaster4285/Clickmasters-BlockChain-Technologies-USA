@@ -31,7 +31,7 @@ const heroSide = "/media/cta-bg.webp";
 
 export const generateMetadata = () =>
   createPageMetadata({
-    title: "Blockchain Development Company | Clickmasters",
+    title: "Blockchain Development Company | ClickMasters",
     description:
       "Blockchain development company building custom smart contracts, dApps, wallets and private enterprise networks, from architecture to launch and support.",
     path: "/",

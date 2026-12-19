@@ -2528,7 +2528,7 @@ export const PAGES = [
     og: "og-blockchain-portfolio.webp",
     hero: {
       file: "blockchain-development-portfolio-product-types.webp",
-      alt: "Eight blockchain product types in the Clickmasters portfolio: DeFi protocols, NFT platforms, wallets, DAO and governance tooling, tokenization platforms, payment rails, enterprise ledgers and game economies",
+      alt: "Eight blockchain product types in the ClickMasters portfolio: DeFi protocols, NFT platforms, wallets, DAO and governance tooling, tokenization platforms, payment rails, enterprise ledgers and game economies",
     },
     images: [
       {
@@ -3656,7 +3656,7 @@ export const PAGES = [
       {
         heading: "The Factors That Move the Price",
         file: "blockchain-development-cost-factors.webp",
-        alt: "Blockchain development cost factors with example add-ons from Clickmasters cost guides: on-chain logic from an ERC-20 with vesting at $20,000 to $40,000 to a lending protocol at $120,000 to $260,000; each extra chain $10,000 to $25,000; audit from $5,000 to $12,000 for a simple contract to $80,000 to $150,000 or more for a large protocol; SAP integration $40,000 to $100,000; mobile apps $60,000 to $140,000; social login $8,000 to $20,000; KYC compliance $20,000 to $50,000",
+        alt: "Blockchain development cost factors with example add-ons from ClickMasters cost guides: on-chain logic from an ERC-20 with vesting at $20,000 to $40,000 to a lending protocol at $120,000 to $260,000; each extra chain $10,000 to $25,000; audit from $5,000 to $12,000 for a simple contract to $80,000 to $150,000 or more for a large protocol; SAP integration $40,000 to $100,000; mobile apps $60,000 to $140,000; social login $8,000 to $20,000; KYC compliance $20,000 to $50,000",
       },
       {
         heading: "Pricing Models: Fixed Price, Time and Materials, Milestones or a Dedicated Team",
@@ -5268,7 +5268,7 @@ export const PAGES = [
       {
         heading: "How Long Planning Takes and What It Costs",
         file: "blockchain-planning-cost-and-timeline.webp",
-        alt: "Blockchain planning cost and time, December 2026: idea validation package $6,000 in 1 week, MVP discovery with architecture document $15,000 in 2 weeks and go-to-market product discovery $20,000 in 4 weeks on one Clutch listing; Clickmasters enterprise use-case assessment $15,000 to $30,000 in 2 to 4 weeks",
+        alt: "Blockchain planning cost and time, December 2026: idea validation package $6,000 in 1 week, MVP discovery with architecture document $15,000 in 2 weeks and go-to-market product discovery $20,000 in 4 weeks on one Clutch listing; ClickMasters enterprise use-case assessment $15,000 to $30,000 in 2 to 4 weeks",
       },
       {
         heading: "Where Blockchain Plans Go Wrong",

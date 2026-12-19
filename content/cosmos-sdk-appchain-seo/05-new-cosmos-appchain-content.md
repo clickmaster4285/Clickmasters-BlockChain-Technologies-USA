@@ -1,6 +1,6 @@
 > **FILE NOTES. Not part of the page; do not publish this block.**
 > - **Target URL:** https://clickmastersblockchaintechnologies.com/services/cosmos-sdk-appchain-development
-> - **SEO title:** Cosmos SDK Appchain Development Company | Clickmasters
+> - **SEO title:** Cosmos SDK Appchain Development Company | ClickMasters
 > - **Meta description:** Cosmos SDK appchain development: custom Go modules, CometBFT consensus, IBC integration, tokenomics and secure mainnet launch. Book an architecture review.
 > - **Schema:** Service + BreadcrumbList + FAQPage, values in 08-schema-recommendations.md
 > - **Technical facts verified:** 17 December 2026 (versions per docs.cosmos.network supported-versions page and CosmWasm/wasmd releases). Re-verify every 6 months.

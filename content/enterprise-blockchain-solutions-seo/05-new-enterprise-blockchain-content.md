@@ -377,7 +377,7 @@ The totals include a typical independent audit fee; the audit itself is quoted b
 
 ## Why Work with ClickMasters on Enterprise Blockchain
 
-- **Founded in 2022, 1,000+ projects delivered.** Clickmasters has built software since 2022 across its practices. Most clients ask us not to name them, so this page explains how we work in technical detail instead of showing logos.
+- **Founded in 2022, 1,000+ projects delivered.** ClickMasters has built software since 2022 across its practices. Most clients ask us not to name them, so this page explains how we work in technical detail instead of showing logos.
 - **One project lead from discovery to support.** The person who scopes the work stays with it through delivery and handover.
 - **We'll tell you if you don't need blockchain.** Our first job is to test whether a shared ledger is justified. If it isn't, you'll hear that before you spend on a build.
 - **Production-grade deliverables, not demos.** Projects are handed over with auditable source code, automated test suites with continuous integration, deployment scripts and infrastructure as code, and monitoring dashboards with operational runbooks.

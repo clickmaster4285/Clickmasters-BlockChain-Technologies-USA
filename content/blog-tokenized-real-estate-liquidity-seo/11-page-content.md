@@ -2,13 +2,13 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in docs/real-estate-tokenization-blog-keyword-research-2026-12-11.md and files 01–07; fact-check in 06)
 Page type: blog post (guide for sponsors and platform teams), category Guides
-SEO title: Tokenized Real Estate Liquidity & Exits | Clickmasters (override; meta.title "Tokenized Real Estate Liquidity: How Exits Work")
+SEO title: Tokenized Real Estate Liquidity & Exits | ClickMasters (override; meta.title "Tokenized Real Estate Liquidity: How Exits Work")
 Meta description: Tokenized real estate liquidity, with evidence: why property tokens rarely trade, US resale rules, buybacks, ATS venues and how to design investor exits.
 URL: /blogs/tokenized-real-estate-liquidity
 Breadcrumb: Home › Blog › Tokenized Real Estate Liquidity
 Primary keyword: tokenized real estate liquidity; secondary: tokenized real estate secondary market, can you sell tokenized real estate, how to sell real estate tokens, real estate token buyback, real estate token redemption, ATS for tokenized real estate, real estate token lock-up period
 Supports: /services/real-estate-tokenization-platform (keeps "real estate tokenization platform"). Not targeted: "how to tokenize real estate" (/howto), "REIT tokenization" (/services/blockchain-reit-tokenization), "Reg CF" (/services/blockchain-real-estate-crowdfunding), "asset tokenization platform" (pillar).
-Author: Clickmasters Blockchain Team · Published 11 December 2026
+Author: ClickMasters Blockchain Team · Published 11 December 2026
 Company claims limited to "since 2022". No invented features, statistics, prices or case studies. Buyback numbers are labelled illustrative. Not legal, tax or investment advice; we are not a broker-dealer, transfer agent or law firm.
 -->
 
@@ -238,4 +238,4 @@ Tell us how your offering is structured, who your investors are and how you expe
 
 **[Book a Free Strategy Call](/contact)** · [See our real estate tokenization platform services](/services/real-estate-tokenization-platform)
 
-*This guide is general information, current to 11 December 2026. It is not legal, tax or investment advice. Clickmasters Blockchain Technologies is not a broker-dealer, transfer agent or law firm; your counsel decides the offering structure. Building blockchain systems since 2022.*
+*This guide is general information, current to 11 December 2026. It is not legal, tax or investment advice. ClickMasters Blockchain Technologies is not a broker-dealer, transfer agent or law firm; your counsel decides the offering structure. Building blockchain systems since 2022.*

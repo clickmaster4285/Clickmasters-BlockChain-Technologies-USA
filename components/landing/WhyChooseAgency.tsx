@@ -53,20 +53,20 @@ export function WhyChooseAgency() {
           <div className="lg:sticky lg:top-28 lg:self-start">
             <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-amber-700">
               <span className="h-px w-8 bg-amber-500" aria-hidden="true" />
-              Why choose Clickmasters
+              Why choose ClickMasters
             </p>
             <h2
               id="why-choose-us-title"
               className="mt-5 text-4xl font-extrabold leading-[1.08] tracking-tight text-slate-900 md:text-5xl"
             >
-              Why Choose Clickmasters as Your{" "}
+              Why Choose ClickMasters as Your{" "}
               <span className="text-amber-600">
                 Blockchain Development Agency
               </span>
             </h2>
             <p className="mt-6 text-[17px] leading-8 text-slate-600">
               There&apos;s no shortage of agencies claiming blockchain
-              expertise. Here&apos;s what actually sets Clickmasters apart as a
+              expertise. Here&apos;s what actually sets ClickMasters apart as a
               blockchain development agency:
             </p>
             <Link

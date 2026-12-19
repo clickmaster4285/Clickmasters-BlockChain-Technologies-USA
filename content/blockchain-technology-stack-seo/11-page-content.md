@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: inner page of the "Why ClickMasters › Our Difference" pillar (/services/clickmasters-difference)
-SEO title: Our Blockchain Technology Stack | Clickmasters
+SEO title: Our Blockchain Technology Stack | ClickMasters
 Meta description: Our blockchain technology stack: the networks, contract languages, standards and infrastructure we build with, why we choose each, and how we keep it current.
 URL: /services/blockchain-technology-stack
 Breadcrumb: Home › Services › Blockchain Technology Stack

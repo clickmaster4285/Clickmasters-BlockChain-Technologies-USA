@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page (no nav item). Engineering page for teams running blockchain products (DeFi protocols, exchanges and custodians, wallets, token issuers, appchains, enterprise and consortium networks) that need a written, tested plan to recover keys, contracts, nodes, RPC access and off-chain data after a major failure. Sits under /services/blockchain-advisory-security (pillar, which links here for "a recovery plan") and beside /services/blockchain-post-launch-support (owns "blockchain maintenance and support", monitoring and incident response).
-SEO title: Blockchain Disaster Recovery Planning | Clickmasters
+SEO title: Blockchain Disaster Recovery Planning | ClickMasters
 Meta description: Blockchain disaster recovery planning: recovery targets for nodes and data, signer and key recovery, pause runbooks, RPC failover and tested drills.
 URL: /services/blockchain-disaster-recovery-planning
 Breadcrumb: Home › Services › Blockchain Disaster Recovery Planning

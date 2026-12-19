@@ -2,13 +2,13 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: research in 02-competitor-research.md and 03-keyword-research.md; fact-check in 06-fact-check-and-evidence.md
 Page type: blog post (guide for health IT architects, HIE and network leaders, privacy officers, digital health product teams), category Guides
-SEO title: Patient Consent Management on Blockchain, Explained | Clickmasters
+SEO title: Patient Consent Management on Blockchain, Explained | ClickMasters
 Meta description: Patient consent management on blockchain: the consent record, revocation, emergency access, member conflicts, FHIR Consent mapping and when not to use a ledger.
 URL: /blogs/patient-consent-management-blockchain
 Breadcrumb: Home › Blog › Patient Consent Management on Blockchain
 Primary keyword: patient consent management blockchain; secondary: blockchain consent management healthcare, blockchain-based consent management, shared consent registry, dynamic consent blockchain, consent revocation blockchain, FHIR Consent blockchain, smart contract patient consent
 Supports: /services/healthcare-data-exchange-blockchain (keeps "healthcare data exchange blockchain", development and solutions intent). Not targeted: healthcare blockchain development/solutions/company (/industries/blockchain-development-healthcare), on-chain vs off-chain storage (/comparison/on-chain-vs-off-chain-storage), HIPAA blockchain compliance (pillar FAQ).
-Author: Clickmasters Blockchain Team · Published 12 December 2026
+Author: ClickMasters Blockchain Team · Published 12 December 2026
 Code: TypeScript decision function, type-checked with tsc --strict and 14 assertions passing on Node 24.21 (copies in code/). Company claims: "since 2022" only. No client, deployment, certification or compliance claims. Not legal advice.
 -->
 
@@ -371,4 +371,4 @@ Tell us which organizations need to share consent, which consent types you handl
 
 **[Book a Free Consultation](/contact)** · [See our healthcare data exchange blockchain services](/services/healthcare-data-exchange-blockchain)
 
-*This guide is general technical information, current to 12 December 2026. It is not legal advice; Clickmasters provides software engineering services, and consent rules should be reviewed by your counsel. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*
+*This guide is general technical information, current to 12 December 2026. It is not legal advice; ClickMasters provides software engineering services, and consent rules should be reviewed by your counsel. ClickMasters Blockchain Technologies, building blockchain systems since 2022.*

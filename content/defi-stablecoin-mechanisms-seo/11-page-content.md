@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page (no nav item). The site's one deep page on how stablecoin designs hold or lose their peg and how one is built. Sits under /services/defi-development-company (which links here twice for stablecoin depth) and beside /services/web3-digital-assets (payments), /services/crypto-payment-gateway-development (checkout), /services/blockchain-consulting-banks (bank stablecoin subsidiary decisions) and /news/us-stablecoin-legislation (GENIUS Act news). /services/defi-stablecoin-mechanics 301s here.
-SEO title: Stablecoin Mechanisms: Peg Design and Risks | Clickmasters
+SEO title: Stablecoin Mechanisms: Peg Design and Risks | ClickMasters
 Meta description: Stablecoin mechanisms for builders: reserve-backed, CDP, delta-neutral and algorithmic designs, how each holds its peg, how each has failed, and US rules.
 URL: /services/defi-stablecoin-mechanisms
 Breadcrumb: Home › Services › Stablecoin Mechanisms

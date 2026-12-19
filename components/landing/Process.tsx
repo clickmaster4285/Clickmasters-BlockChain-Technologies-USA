@@ -93,7 +93,7 @@ export function Process() {
             <p className="text-[17px] leading-8 text-slate-600">
               A clear process is part of what makes a blockchain development
               company easy to work with. Here&apos;s how a project with
-              Clickmasters moves from idea to production:
+              ClickMasters moves from idea to production:
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
               <Link

@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page (no nav item). Engineering page for US digital asset brokers, exchanges, wallets and DeFi teams that need tax data: Form 1099-DA files, wallet-by-wallet cost basis, lot tracking and reconciliation. Sits below /services/crypto-exchange-development and beside /services/crypto-payment-gateway-development (payment processor 1099-DA), /services/crypto-exchange-kyc-aml (identity, W-9/W-8 collection at onboarding) and /services/crypto-exchange-regulatory-strategy.
-SEO title: Crypto Tax Reporting Integration for 1099-DA | Clickmasters
+SEO title: Crypto Tax Reporting Integration for 1099-DA | ClickMasters
 Meta description: Crypto tax reporting integration for US brokers, exchanges and DeFi apps: Form 1099-DA files, wallet-by-wallet cost basis, lot tracking and reconciliation.
 URL: /services/crypto-tax-reporting-integration
 Breadcrumb: Home › Services › Crypto Tax Reporting Integration

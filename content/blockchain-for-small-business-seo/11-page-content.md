@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research, sources and fact-check in 01–07, 06)
-SEO title: Blockchain for Small Business | Clickmasters
+SEO title: Blockchain for Small Business | ClickMasters
 Meta description: Blockchain for small business: when to accept crypto or stablecoins through a processor, loyalty rewards, milestone escrow, and what is worth building.
 URL: /industries/blockchain-for-small-business (unchanged)
 Breadcrumb: Home › Industries › Small Business
@@ -34,7 +34,7 @@ This page covers three uses: crypto payment acceptance, NFT customer loyalty and
 
 Brand-scale loyalty, product authentication and store checkout are covered on our page on [blockchain development for retail](/industries/blockchain-development-retail), farm and food traceability on our page on [blockchain development for agriculture](/industries/blockchain-development-agriculture), and stablecoin payouts in depth on our page on [blockchain development for fintech](/industries/blockchain-development-fintech). This page helps you decide.
 
-Clickmasters, founded in 2022, has delivered 1,000+ projects. On a small business project the first deliverable is not a smart contract. It is a short fit and cost review: which customers or partners actually want to pay or be paid this way, which processor already offers it, what it costs per month, and the one or two places a small build might pay for itself. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named small-business client appears on the site]
+ClickMasters, founded in 2022, has delivered 1,000+ projects. On a small business project the first deliverable is not a smart contract. It is a short fit and cost review: which customers or partners actually want to pay or be paid this way, which processor already offers it, what it costs per month, and the one or two places a small build might pay for itself. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named small-business client appears on the site]
 
 ## Buy, Configure or Build: The Decision First
 
@@ -232,9 +232,9 @@ Running costs are separate: processor fees, network fees, hosting and monitoring
 - Anyone hoping a token will raise money or gain value: that is a securities question, not a small business project.
 - Teams with no one to look after keys, refunds and records.
 
-## Clickmasters Compared With a Typical Blockchain Vendor
+## ClickMasters Compared With a Typical Blockchain Vendor
 
-| Question | Typical vendor | Clickmasters |
+| Question | Typical vendor | ClickMasters |
 |---|---|---|
 | Where the project starts | A custom build quote | A fit and cost review that often ends with a processor setting [CONFIRM] |
 | Fees | "Under 0.5%" or "no fees" | Dated processor rates compared with your card costs |

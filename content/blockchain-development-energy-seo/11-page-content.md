@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research, sources and fact-check in 01–07, 06)
-SEO title: Blockchain Development for Energy | Clickmasters
+SEO title: Blockchain Development for Energy | ClickMasters
 Meta description: Blockchain development for energy: REC and carbon credit platforms, hourly certificates and peer-to-peer trading, built around registry, FERC and state rules.
 URL: /industries/blockchain-development-energy (unchanged)
 Breadcrumb: Home › Industries › Energy
@@ -32,7 +32,7 @@ This page is for organizations that issue, trade, buy or account for energy attr
 
 This page covers three uses: renewable energy certificate (REC) tokenization, carbon credit tokenization and peer-to-peer energy trading. What has changed since 2022 is how they have to be built. Carbon registries restrict tokens made without their consent, US REC tracking systems now issue hourly certificates, and most US states still do not let a household sell electricity to a neighbour. A ledger that ignores those facts creates a second record that nobody recognizes.
 
-Clickmasters, founded in 2022, has delivered 1,000+ projects. On an energy project the first deliverable is not a token contract. It is a market and obligations map: which registry issues the attribute, what its terms allow, who must be able to verify each transfer, which meters and data sources feed the record, and which federal and state rules apply to the transaction. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named energy client appears on the site]
+ClickMasters, founded in 2022, has delivered 1,000+ projects. On an energy project the first deliverable is not a token contract. It is a market and obligations map: which registry issues the attribute, what its terms allow, who must be able to verify each transfer, which meters and data sources feed the record, and which federal and state rules apply to the transaction. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named energy client appears on the site]
 
 ## How US Energy Attribute Markets Work Today
 
@@ -249,9 +249,9 @@ We recommend against a ledger in these situations, and we say so in the Fit Reco
 - The business case rests on token price gains. That is a securities question first.
 - Participants will not agree who runs nodes, who can change the rules and how disputes are settled.
 
-## Clickmasters Compared With a Typical Energy Blockchain Vendor
+## ClickMasters Compared With a Typical Energy Blockchain Vendor
 
-| Area | Clickmasters | Typical energy blockchain vendor |
+| Area | ClickMasters | Typical energy blockchain vendor |
 |---|---|---|
 | Starting point | Registry, data and regulatory map before contract code | Often starts with a token contract |
 | Registry | Certificates locked and written back; registry treated as authoritative | Sometimes runs a parallel token record |

@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
-SEO title: Carbon Credit Tokenization: Illustrative Case | Clickmasters
+SEO title: Carbon Credit Tokenization: Illustrative Case | ClickMasters
 Meta description: Illustrative scenario: a carbon registry issuing ERC-1155 credit tokens on Polygon with on-chain retirement to prevent double selling and retirement.
 URL: /case-studies/case-study-carbon-credit-tokenization
 Breadcrumb: Home › Case Studies › Carbon Credit Tokenization

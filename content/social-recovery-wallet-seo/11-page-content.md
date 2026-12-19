@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service depth page under /services/crypto-wallet-development (no nav item; not a pillar child). The wallet hub links "social recovery" here twice and its linking plan (crypto-wallet-development-seo/08 ~15) names this URL the "Satellite page on guardian recovery"; /services/biometric-wallet-authentication hands guardian recovery here from its "Recovery When a Device Is Lost" list and Related list; /solution lists it as "Social recovery wallets".
-SEO title: Social Recovery Wallet Development | Clickmasters
+SEO title: Social Recovery Wallet Development | ClickMasters
 Meta description: Social recovery wallet development: guardians who can replace a lost key but not spend, recovery delays, Safe and ERC-7579 modules, and EIP-7702 limits.
 URL: /services/social-recovery-wallet
 Breadcrumb: Home › Services › Social Recovery Wallet

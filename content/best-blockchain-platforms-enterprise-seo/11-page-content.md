@@ -2,13 +2,13 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: listicle (editorial comparison), rendered as a content page with Article schema (no Service schema)
-SEO title: Best Enterprise Blockchain Platforms in 2026, Compared | Clickmasters
+SEO title: Best Enterprise Blockchain Platforms in 2026, Compared | ClickMasters
 Meta description: Fabric, Besu, Corda, Canton and Ethereum L2s compared on privacy, consensus, languages, governance and operations, with sources and a fit guide.
 URL: /listicles/best-blockchain-platforms-enterprise (unchanged)
 Breadcrumb: Home › Listicles › Best Enterprise Blockchain Platforms
 Primary keyword: best enterprise blockchain platforms (secondary: enterprise blockchain platforms, top enterprise blockchain platforms, best blockchain platforms for enterprise, enterprise blockchain comparison, permissioned blockchain platforms, Hyperledger Fabric vs Besu, enterprise blockchain software)
 Not targeted (owned elsewhere): enterprise blockchain solutions/service/development (/services/enterprise-blockchain-solutions), enterprise blockchain cost (/cost/enterprise-blockchain-cost), Ethereum vs Hyperledger (/comparison/ethereum-vs-hyperledger), Hyperledger vs Corda (/comparison/hyperledger-vs-corda), public vs private blockchain (/comparison/public-vs-private-blockchain), how to choose a blockchain (/blogs/how-to-choose-the-right-blockchain)
-Author: Clickmasters Blockchain Team · Published 28 November 2026 · Updated 11 December 2026
+Author: ClickMasters Blockchain Team · Published 28 November 2026 · Updated 11 December 2026
 Company claims: approved "since 2022" and "1,000+ projects" only. No testing or benchmarking is claimed. Prices are copied, labelled, from /cost/enterprise-blockchain-cost. Every platform fact is dated and sourced in file 06.
 -->
 
@@ -352,4 +352,4 @@ Book a 30-minute call with a solution architect. Tell us who needs to share the 
 
 **[Book a Free Strategy Call](/contact)** · [See how our process works](/process)
 
-*This comparison is general information, current to 11 December 2026. Platform versions and statuses change often; check the linked sources before you decide. It is not legal, financial or investment advice. ClickMasters has no commercial relationship with the platform stewards named. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*
+*This comparison is general information, current to 11 December 2026. Platform versions and statuses change often; check the linked sources before you decide. It is not legal, financial or investment advice. ClickMasters has no commercial relationship with the platform stewards named. ClickMasters Blockchain Technologies, building blockchain systems since 2022.*

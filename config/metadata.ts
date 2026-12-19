@@ -31,7 +31,7 @@ const DESCRIPTION_EXTENSION =
  * Page titles
  * ----------------------------------------------------------------------- */
 
-const TITLE_BRAND = " | Clickmasters";
+const TITLE_BRAND = " | ClickMasters";
 /**
  * ~600px — roughly what Google shows before truncating a title. A hard limit:
  * a title that only fits by running over it gets a TITLE_OVERRIDES entry.
@@ -110,7 +110,7 @@ function titlePrefixes(topic: string, breakpoint: RegExp) {
  *
  * Long titles are shortened at natural breakpoints ("Ethereum Gas Cost
  * Calculator — Estimate Transaction Fees…" → "Ethereum Gas Cost Calculator"),
- * never mid-word and never with an ellipsis. The " | Clickmasters" suffix is
+ * never mid-word and never with an ellipsis. The " | ClickMasters" suffix is
  * kept when it costs little of the title; otherwise the title text wins.
  * Pagination context (" | Page 2 of 6") is always preserved. Pages whose
  * automatic title would collide with another page's use TITLE_OVERRIDES.

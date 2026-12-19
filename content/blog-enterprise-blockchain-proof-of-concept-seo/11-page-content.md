@@ -1,13 +1,13 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Page type: blog post (planning guide for enterprise IT, innovation and operations leaders), category Guides
-SEO title: Enterprise Blockchain Proof of Concept Guide | Clickmasters
+SEO title: Enterprise Blockchain Proof of Concept Guide | ClickMasters
 Meta description: How to plan an enterprise blockchain proof of concept: scope, participants, platform, privacy, ERP integration, success criteria and a go/no-go checklist.
 URL: /blogs/enterprise-blockchain-proof-of-concept
 Breadcrumb: Home › Blog › Enterprise Blockchain Proof of Concept
 Primary keyword: enterprise blockchain proof of concept; secondary: blockchain PoC, blockchain pilot success criteria, blockchain PoC checklist, blockchain go/no-go decision
 Supports: /services/enterprise-blockchain-solutions. Not targeted: business case writing (/howto/how-to-write-blockchain-business-case), integration how-to (/howto/how-to-integrate-blockchain-existing-business), Fabric setup (/howto/how-to-set-up-hyperledger-fabric), vendor choice (/blogs/how-to-choose-a-blockchain-development-company), governance (/services/enterprise-blockchain-governance).
-Author: Clickmasters Blockchain Team · Published 12 December 2026
+Author: ClickMasters Blockchain Team · Published 12 December 2026
 Company claims: none. No benchmarks, savings, client names or outcomes.
 -->
 

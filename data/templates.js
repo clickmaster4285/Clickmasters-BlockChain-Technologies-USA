@@ -227,9 +227,9 @@ export const templates = [
     id: 4,
     slug: "about-clickmasters-blockchain",
     title:
-      "Clickmasters Blockchain Technologies — Blockchain Development Since 2022",
+      "ClickMasters Blockchain Technologies — Blockchain Development Since 2022",
     excerpt:
-      "Founded in 2022, Clickmasters Blockchain Technologies has delivered 1,000+ projects.",
+      "Founded in 2022, ClickMasters Blockchain Technologies has delivered 1,000+ projects.",
     category: "About",
     author: "ClickMasters Team",
     date: "2026-07-16",
@@ -239,9 +239,9 @@ export const templates = [
     hero: {
       badge: "ABOUT US",
       title:
-        "Clickmasters Blockchain Technologies — Blockchain Development Since 2022",
+        "ClickMasters Blockchain Technologies — Blockchain Development Since 2022",
       description:
-        "Founded in 2022, Clickmasters Blockchain Technologies has delivered 1,000+ projects. Here is what our blockchain work looks like in practice.",
+        "Founded in 2022, ClickMasters Blockchain Technologies has delivered 1,000+ projects. Here is what our blockchain work looks like in practice.",
     },
 
     credibility: [
@@ -889,7 +889,7 @@ export const templates = [
       },
       {
         type: "paragraph",
-        text: "Submitted to: [Client Organization] Project: [Project Name from RFP] Submission date: [Date] Submitted by: Clickmasters Blockchain Technologies",
+        text: "Submitted to: [Client Organization] Project: [Project Name from RFP] Submission date: [Date] Submitted by: ClickMasters Blockchain Technologies",
       },
       {
         type: "heading",
@@ -2291,8 +2291,8 @@ ORDER BY day DESC`,
         items: [
           "Client technical lead: [Name, email]",
           "Client business owner: [Name, email]",
-          "Clickmasters technical lead: [Name, email]",
-          "Clickmasters project manager: [Name, email]",
+          "ClickMasters technical lead: [Name, email]",
+          "ClickMasters project manager: [Name, email]",
         ],
       },
       {
@@ -2404,7 +2404,7 @@ ORDER BY day DESC`,
         type: "list",
         items: [
           "1. Client identifies requested change",
-          "2. Clickmasters estimates impact (timeline, cost)",
+          "2. ClickMasters estimates impact (timeline, cost)",
           "3. Both parties sign Change Order before implementation begins",
           "4. Change Orders added to this document as appendices",
         ],

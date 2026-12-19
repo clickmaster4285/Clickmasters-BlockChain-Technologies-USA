@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research, sources and fact-check in 01–07, 06)
-SEO title: Blockchain Development for Real Estate | Clickmasters
+SEO title: Blockchain Development for Real Estate | ClickMasters
 Meta description: Blockchain development for real estate: tokenized property offerings, deed and title records and closing settlement, built around SEC, county and title rules.
 URL: /industries/blockchain-development-real-estate (unchanged)
 Breadcrumb: Home › Industries › Real Estate
@@ -32,7 +32,7 @@ This page is for organizations that move money, ownership or records in property
 
 This page covers three uses: title transfer, property tokenization with fractional ownership, and smart contract settlement and escrow. Each is expanded below. Ten years of pilots show which designs held up: the ones that worked alongside the county recorder and the title company rather than trying to replace them, and the tokenized offerings that treated the token as a security from the first day. Since January 2026 the SEC's staff has said plainly that putting a security on a blockchain does not change how securities law applies to it.
 
-Clickmasters, founded in 2022, has delivered 1,000+ projects. On a real estate project the first deliverable is not a token contract. It is a transaction and obligations map: which entity holds title, which county records it, which securities exemption the offering will use, who acts as transfer agent and escrow holder, which payment rails move the money, and which reporting duties apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named real estate client appears on the site]
+ClickMasters, founded in 2022, has delivered 1,000+ projects. On a real estate project the first deliverable is not a token contract. It is a transaction and obligations map: which entity holds title, which county records it, which securities exemption the offering will use, who acts as transfer agent and escrow holder, which payment rails move the money, and which reporting duties apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named real estate client appears on the site]
 
 ## How a US Property Transaction Works Today
 
@@ -241,9 +241,9 @@ Running costs are separate: the cost guide lists securities counsel retainers of
 - **Settlement must stay in bank wires and no party will sign on-chain.** Then a closing management system with verified payment instructions does the job without a ledger.
 - **The offering has no securities counsel.** We do not build token contracts for an offering whose exemption and documents are not settled.
 
-## Clickmasters Compared With a Typical Real Estate Blockchain Vendor
+## ClickMasters Compared With a Typical Real Estate Blockchain Vendor
 
-| Question | Typical vendor | Clickmasters |
+| Question | Typical vendor | ClickMasters |
 |---|---|---|
 | Where does legal ownership sit? | Token described as the property or the deed | Recorded deed and title policy stay the legal record; tokens represent entity interests |
 | Securities route | "Reg D compliant" platform claim | Exemption chosen with your counsel first; the platform enforces its transfer rules but does not make an offering compliant |

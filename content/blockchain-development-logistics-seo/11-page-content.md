@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research, sources and fact-check in 01–07, 06)
-SEO title: Blockchain Development for Logistics | Clickmasters
+SEO title: Blockchain Development for Logistics | ClickMasters
 Meta description: Blockchain development for logistics: electronic bills of lading on DCSA standards, carrier vetting records, freight audit and payment, shipment events.
 URL: /industries/blockchain-development-logistics (unchanged)
 Breadcrumb: Home › Industries › Logistics
@@ -34,7 +34,7 @@ This page covers three uses: bill of lading automation, carrier compliance recor
 
 Product traceability across suppliers and plants, including FSMA 204, DSCSA and pharmaceutical cold chain, is covered on our page on [blockchain development for supply chain](/industries/blockchain-development-supply-chain), along with the history of TradeLens. Payments and lending products are covered on [blockchain development for fintech](/industries/blockchain-development-fintech). This page covers the movement of freight: documents, carriers, events, charges and payment.
 
-Clickmasters, founded in 2022, has delivered 1,000+ projects. On a logistics project the first deliverable is not a smart contract. It is a lane and document map: which lanes, modes and partners are in scope, which documents and data each handover produces, who must trust them, where money changes hands, and which transport, customs, ocean shipping and payment rules apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named logistics client appears on the site]
+ClickMasters, founded in 2022, has delivered 1,000+ projects. On a logistics project the first deliverable is not a smart contract. It is a lane and document map: which lanes, modes and partners are in scope, which documents and data each handover produces, who must trust them, where money changes hands, and which transport, customs, ocean shipping and payment rules apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named logistics client appears on the site]
 
 ## The Logistics Problems a Shared Ledger Can Help With
 
@@ -228,9 +228,9 @@ Running costs are separate: hosting and monitoring, node operation, eBL platform
 - Networks that need competitors to share operating data with no one to require it: that is how TradeLens ended.
 - Cold chain programs that only need to show temperature records on request: a logger platform may be enough.
 
-## Clickmasters Compared With a Typical Logistics Blockchain Vendor
+## ClickMasters Compared With a Typical Logistics Blockchain Vendor
 
-| Question | Typical vendor | Clickmasters |
+| Question | Typical vendor | ClickMasters |
 |---|---|---|
 | Where the project starts | A tracking platform or token | A lane and document map, with a no-build option [CONFIRM] |
 | Electronic bills of lading | "Bills of lading as tokens" | Approved platforms, DCSA standard and rulebooks; ledger for control records only where it helps |

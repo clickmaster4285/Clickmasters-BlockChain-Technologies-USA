@@ -2,13 +2,13 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: research in 02-competitor-research.md and 03-keyword-research.md; fact-check in 06-fact-check-and-evidence.md
 Page type: blog post (practical scoping guide for DeFi founders, product owners and protocol teams), category Guides
-SEO title: How to Scope a DeFi Protocol MVP | Clickmasters
+SEO title: How to Scope a DeFi Protocol MVP | ClickMasters
 Meta description: How to scope a DeFi protocol MVP: choose between an AMM, lending market or yield vault, size dependencies and audit scope, and decide what ships first.
 URL: /blogs/how-to-scope-a-defi-protocol-mvp
 Breadcrumb: Home › Blog › How to Scope a DeFi Protocol MVP
 Primary keyword: DeFi protocol MVP; secondary: DeFi MVP, scope a DeFi protocol, AMM vs lending protocol, yield vault MVP, DeFi MVP checklist, DeFi protocol scoping
 Supports: /services/defi-development-company (keeps "DeFi development company / services / protocol development"). Not targeted: build phases (/howto/how-to-build-defi-protocol-step-by-step), launch timeline (/howto/how-to-launch-defi-protocol), cost (/cost/defi-development-cost), generic scope templates (/templates/technical-scope-document-template).
-Author: Clickmasters Blockchain Team · Published 12 December 2026
+Author: ClickMasters Blockchain Team · Published 12 December 2026
 Company claims: none. No TVL, returns, user counts or industry statistics. Comparisons are qualitative. Not financial, legal or investment advice.
 -->
 

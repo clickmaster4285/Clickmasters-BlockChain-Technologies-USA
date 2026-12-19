@@ -97,7 +97,7 @@ export default function BlockchainGuidesPage() {
       id: "explainers",
       heading: "Explainers from Our Engineers",
       intro:
-        "Longer articles from the Clickmasters blog that explain how blockchain products are designed, costed and built.",
+        "Longer articles from the ClickMasters blog that explain how blockchain products are designed, costed and built.",
       cards: blogCards("Blog guide"),
     },
   ];

@@ -8,7 +8,7 @@ import HubHero, { HubCTA, HUB_PAGE_CLASS } from "@/components/hub/HubHero";
 
 export const generateMetadata = () =>
   createPageMetadata({
-    title: "Blockchain Development Cost Guides | Clickmasters",
+    title: "Blockchain Development Cost Guides | ClickMasters",
     description:
       "Indicative pricing for smart contracts, DeFi, NFTs, crypto exchanges, wallets, tokenization, and enterprise blockchain projects — broken down by scope, phase, and audit cost.",
     path: "/cost",

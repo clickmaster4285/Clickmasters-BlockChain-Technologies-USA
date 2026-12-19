@@ -2,14 +2,14 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: research in 02-competitor-research.md and 03-keyword-research.md; fact-check in 06-fact-check-and-evidence.md
 Page type: blog post (timeline planning guide for founders, product owners and companies planning a Web3 build), category Guides
-SEO title: How Long Does It Take to Build a Web3 App? | Clickmasters
+SEO title: How Long Does It Take to Build a Web3 App? | ClickMasters
 Meta description: How long it takes to build a Web3 app: timelines by scope, phase-by-phase durations, audit booking and fixes, testnet, app store review and common delays.
 URL: /blogs/web3-app-development-timeline
 Breadcrumb: Home › Blog › How Long Does It Take to Build a Web3 App?
 Primary keyword: how long does it take to build a web3 app / web3 app development timeline; secondary: web3 development timeline, dapp development timeline, how long does it take to build a dapp, web3 MVP timeline, how long does a smart contract audit take
 Supports: /services/web3-development-company (keeps "web3 development company / services"). Not targeted: cost (/cost/web3-development-cost, /blogs/blockchain-development-cost-factors), the general process (/process), dApp services (/services/dapp-development)
 Timeline ranges match /process ("not quotes") and /services/web3-mobile-app-development. The 16-week schedule is illustrative.
-Author: Clickmasters Blockchain Team · Published 15 December 2026
+Author: ClickMasters Blockchain Team · Published 15 December 2026
 Company claims: none beyond "we give a written timeline after discovery" (as stated on the service page). No client results, prices or statistics.
 -->
 

@@ -246,7 +246,7 @@ export function Services() {
             </h2>
           </div>
           <p className="text-base leading-8 text-slate-400 md:text-lg">
-            Clickmasters offers full-spectrum blockchain development services
+            ClickMasters offers full-spectrum blockchain development services
             for teams building on-chain products from the ground up, and for
             organizations adding blockchain technology into systems that already
             exist. Below is an overview of the core blockchain development

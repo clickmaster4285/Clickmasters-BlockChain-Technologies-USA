@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
-SEO title: Clinical Trial Blockchain: Illustrative Part 11 Case | Clickmasters
+SEO title: Clinical Trial Blockchain: Illustrative Part 11 Case | ClickMasters
 Meta description: Illustrative scenario: a CRO replacing an audit log its admin could edit with a Fabric ledger shared with the trial sponsor and an independent auditor.
 URL: /case-studies/case-study-clinical-trial-blockchain
 Breadcrumb: Home › Case Studies › Clinical Trial Data Integrity

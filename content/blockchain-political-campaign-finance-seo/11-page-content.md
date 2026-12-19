@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page (no nav item). Campaign finance systems for US federal and state campaign committees, PACs, and the payment processors, fundraising platforms and compliance software vendors that serve them: accepting crypto contributions, contributor identification, limits and aggregation, prohibited-source checks, reporting and the audit trail. Strictly nonpartisan: no parties, candidates or political positions. Sits beside /industries/blockchain-development-government (public agencies and election offices; no voting systems) and links to payment, KYC/AML, key management and integration pages.
-SEO title: Blockchain Campaign Finance Systems | Clickmasters
+SEO title: Blockchain Campaign Finance Systems | ClickMasters
 Meta description: Blockchain campaign finance systems for US campaigns, PACs and vendors: crypto contributions, contributor checks, limits, aggregation and FEC reporting.
 URL: /services/blockchain-political-campaign-finance
 Breadcrumb: Home › Services › Blockchain Campaign Finance

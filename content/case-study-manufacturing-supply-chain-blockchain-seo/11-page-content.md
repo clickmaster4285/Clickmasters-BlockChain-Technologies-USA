@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
-SEO title: Auto Parts Supply Chain Blockchain: Illustrative Case | Clickmasters
+SEO title: Auto Parts Supply Chain Blockchain: Illustrative Case | ClickMasters
 Meta description: Illustrative scenario: a Tier 1 auto parts maker and its suppliers share component lot records on Hyperledger Fabric to answer recall queries fast.
 URL: /case-studies/case-study-manufacturing-supply-chain-blockchain
 Breadcrumb: Home › Case Studies › Auto Parts Supply Chain

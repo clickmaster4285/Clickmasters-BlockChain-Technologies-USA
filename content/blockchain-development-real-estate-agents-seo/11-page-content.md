@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page (real estate cluster, brokerage operations). The real estate industry page (/industries/blockchain-development-real-estate) is the hub for tokenized offerings, deed and title records and closing settlement; its keyword research (03 ~73) assigns "blockchain for real estate agents" to this URL. /industries/blockchain-development-proptech owns leases, tenants and building data; /services/real-estate-tokenization-platform owns tokenization platform builds.
-SEO title: Blockchain for Real Estate Agents & Brokers | Clickmasters
+SEO title: Blockchain for Real Estate Agents & Brokers | ClickMasters
 Meta description: Blockchain for real estate agents and brokerages: earnest money records, signed wire instructions, agreement trails and commission splits under state law.
 URL: /services/blockchain-development-real-estate-agents
 Breadcrumb: Home › Services › Blockchain for Real Estate Agents

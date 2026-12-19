@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research, sources and fact-check in 01–07, 06)
-SEO title: Blockchain Development for Agriculture | Clickmasters
+SEO title: Blockchain Development for Agriculture | ClickMasters
 Meta description: Blockchain development for agriculture: farm lot traceability, organic and EUDR origin records, grain trade documents and index-based crop insurance.
 URL: /industries/blockchain-development-agriculture (unchanged)
 Breadcrumb: Home › Industries › Agriculture
@@ -34,7 +34,7 @@ This page covers three uses: farm-to-table traceability, parametric crop insuran
 
 Multi-tier traceability across processors, distributors and retailers is covered in depth on our page on [blockchain development for supply chain](/industries/blockchain-development-supply-chain), and freight and shipment tracking on [blockchain development for logistics](/industries/blockchain-development-logistics). Insurer-side systems are covered on [blockchain development for insurance](/industries/blockchain-development-insurance). This page covers the farm end: field, harvest, certification, storage, sale and crop risk.
 
-Clickmasters, founded in 2022, has delivered 1,000+ projects. On an agriculture project the first deliverable is not a smart contract. It is a farm-to-buyer data map: which lots, fields and animals are in scope, who records each event and on what device, which certificates and contracts each record depends on, and which food safety, organic, export, insurance and payment rules apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named agriculture client appears on the site]
+ClickMasters, founded in 2022, has delivered 1,000+ projects. On an agriculture project the first deliverable is not a smart contract. It is a farm-to-buyer data map: which lots, fields and animals are in scope, who records each event and on what device, which certificates and contracts each record depends on, and which food safety, organic, export, insurance and payment rules apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named agriculture client appears on the site]
 
 ## The Agriculture Problems a Shared Ledger Can Help With
 
@@ -236,9 +236,9 @@ Running costs are separate: node hosting and monitoring, oracle and data fees, n
 - Programs where growers will not enter data and no one will pay them to: no technology fixes missing inputs.
 - Claims you cannot evidence in the field, such as regenerative outcomes without measurement: a ledger would make an unproven claim look certain.
 
-## Clickmasters Compared With a Typical Agriculture Blockchain Vendor
+## ClickMasters Compared With a Typical Agriculture Blockchain Vendor
 
-| Question | Typical vendor | Clickmasters |
+| Question | Typical vendor | ClickMasters |
 |---|---|---|
 | Where the project starts | A traceability app or token | A farm-to-buyer data and obligations map, with a no-build option [CONFIRM] |
 | Data capture | Assumes farmers type entries online | Offline capture, scans at handover points, existing farm software |

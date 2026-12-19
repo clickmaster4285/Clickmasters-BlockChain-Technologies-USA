@@ -14,7 +14,7 @@
 
 ---
 
-**Title tag:** Hire Blockchain Developers & Dedicated Teams | Clickmasters
+**Title tag:** Hire Blockchain Developers & Dedicated Teams | ClickMasters
 **Meta description:** Hire blockchain developers through a dedicated team or a scoped project. See the roles we cover, how engagements work and what to send to get started.
 **URL:** /hire (unchanged)
 

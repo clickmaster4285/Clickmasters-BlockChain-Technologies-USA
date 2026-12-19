@@ -219,7 +219,7 @@ export function Benefits() {
             what&apos;s possible for your project: fewer surprises in
             production, smart contracts that hold up under audit, and a platform
             that can grow with your users. Here&apos;s what clients get from
-            working with Clickmasters.
+            working with ClickMasters.
           </p>
         </div>
 

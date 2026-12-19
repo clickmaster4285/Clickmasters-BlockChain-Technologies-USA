@@ -289,11 +289,11 @@ export default function AboutPage() {
                       href={company.parentOrganization.value.url}
                       className="font-semibold text-amber-700 underline-offset-4 hover:underline"
                     >
-                      Clickmasters
+                      ClickMasters
                     </a>
                     , founded by {company.parentOrganization.value.founder}. The
                     project count above is the company-wide figure; this site
-                    covers only our blockchain work. Clickmasters runs its other
+                    covers only our blockchain work. ClickMasters runs its other
                     specialist practices on separate sites:{" "}
                     {company.sisterPractices.map((p, i) => (
                       <span key={p.url}>

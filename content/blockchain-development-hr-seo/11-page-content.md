@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research, sources and fact-check in 01–07, 06)
-SEO title: Blockchain Development for HR and Workforce | Clickmasters
+SEO title: Blockchain Development for HR and Workforce | ClickMasters
 Meta description: Blockchain development for HR: verifiable work history and credentials, candidate identity checks, stablecoin contractor payouts and portable records.
 URL: /industries/blockchain-development-hr (unchanged)
 Breadcrumb: Home › Industries › HR and Workforce
@@ -34,7 +34,7 @@ We cover three uses and one worked example: employee credential verification, in
 
 Credential issuance by universities, colleges and training providers is covered on our page on [blockchain development for education](/industries/blockchain-development-education). Cross-border business payments in general are covered on [blockchain development for fintech](/industries/blockchain-development-fintech), and self-sovereign identity on our [blockchain customer identity management](/comparison/blockchain-customer-identity-management) comparison. This page covers the employer: checking candidates, onboarding them and paying the workforce.
 
-Clickmasters, founded in 2022, has delivered 1,000+ projects. On an HR project the first deliverable is not a smart contract. It is a hiring and payment map: which checks are made, by whom and with what consent, which records come from which issuers, how workers are classified and paid in each country, and which background-check, anti-discrimination, immigration, wage, tax, privacy and sanctions rules apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named HR client appears on the site]
+ClickMasters, founded in 2022, has delivered 1,000+ projects. On an HR project the first deliverable is not a smart contract. It is a hiring and payment map: which checks are made, by whom and with what consent, which records come from which issuers, how workers are classified and paid in each country, and which background-check, anti-discrimination, immigration, wage, tax, privacy and sanctions rules apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named HR client appears on the site]
 
 ## The Workforce Problems a Shared Ledger Can Help With
 
@@ -229,9 +229,9 @@ Running costs are separate: hosting, identity verification and screening fees, p
 - Background reports or adverse information that must be correctable: keep them in systems that can be corrected.
 - Programs where workers will not keep or share credentials: start with employer-to-employer verification.
 
-## Clickmasters Compared With a Typical HR Blockchain Vendor
+## ClickMasters Compared With a Typical HR Blockchain Vendor
 
-| Question | Typical vendor | Clickmasters |
+| Question | Typical vendor | ClickMasters |
 |---|---|---|
 | Where the project starts | A credential wallet or token | A hiring and payment map, with a no-build option [CONFIRM] |
 | Fraud claims | "Credentials cannot be faked" | Issuer checks plus identity proofing, with limits explained |

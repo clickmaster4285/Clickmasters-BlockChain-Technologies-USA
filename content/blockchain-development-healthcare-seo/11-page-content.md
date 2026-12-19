@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research, sources and fact-check in 01–07, 06)
-SEO title: Blockchain Development for Healthcare | Clickmasters
+SEO title: Blockchain Development for Healthcare | ClickMasters
 Meta description: Blockchain development for healthcare: consent registries, access audit trails and clinical trial records, with PHI kept off-chain and HIPAA and Part 11 mapped.
 URL: /industries/blockchain-development-healthcare (unchanged)
 Breadcrumb: Home › Industries › Healthcare
@@ -30,7 +30,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 This page is for organizations that exchange health data or regulated records with other organizations they do not control: health systems and hospital networks, health information exchanges, payers, contract research organizations and trial sponsors, pharmaceutical manufacturers and distributors, and digital health companies that hold consumer health data. Inside one organization, a well-run database with an audit log is usually enough. The problem a ledger can address is narrower: several independent parties need the same answer to questions such as who consented to what, who accessed which record, and whether a trial record has changed since it was signed.
 
-Clickmasters, founded in 2022, has delivered 1,000+ projects. On a healthcare project the first deliverable is a data boundary, not a smart contract: a written map of which data is protected health information (PHI), which systems hold it, and which small set of non-identifying facts the participants will share on a ledger. Everything else on this page follows from that boundary. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no healthcare client or project is named on the site]
+ClickMasters, founded in 2022, has delivered 1,000+ projects. On a healthcare project the first deliverable is a data boundary, not a smart contract: a written map of which data is protected health information (PHI), which systems hold it, and which small set of non-identifying facts the participants will share on a ledger. Everything else on this page follows from that boundary. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no healthcare client or project is named on the site]
 
 The pressure behind these projects is real. The February 2024 ransomware attack on Change Healthcare affected about 192.7 million people, the largest health data breach reported to HHS ([TechTarget, August 2025](https://www.techtarget.com/healthtechsecurity/news/366628716/Change-Healthcare-data-breach-victim-count-rises-to-193-million)). IBM's 2025 Cost of a Data Breach study found that healthcare breaches averaged $7.42 million and remained the most expensive of any industry it studied ([IBM, July 2025](https://newsroom.ibm.com/2025-07-30-ibm-report-13-of-organizations-reported-breaches-of-ai-models-or-applications,-97-of-which-reported-lacking-proper-ai-access-controls)). A ledger does not prevent breaches of the systems that hold PHI. What it can do is remove the need for one organization to hold everyone's consent and access records, and make tampering with shared records detectable.
 
@@ -226,9 +226,9 @@ We recommend against a ledger in these situations, and we say so in the Fit Asse
 - The goal is a patient-facing token or health data marketplace without a clear legal basis for selling or sharing the data.
 - Volume and risk are too low to cover integration, validation and running costs.
 
-## Clickmasters Compared With a Typical Blockchain Vendor
+## ClickMasters Compared With a Typical Blockchain Vendor
 
-| Area | Clickmasters | Typical blockchain vendor |
+| Area | ClickMasters | Typical blockchain vendor |
 |---|---|---|
 | PHI boundary | First stage. Written Data Boundary Map reviewed with your privacy officer before design | Sometimes. PHI handling is often decided during the build |
 | Fit assessment | Written no-go option, including keeping your HIE or TEFCA exchange | Rarely. Scope usually starts at the build |

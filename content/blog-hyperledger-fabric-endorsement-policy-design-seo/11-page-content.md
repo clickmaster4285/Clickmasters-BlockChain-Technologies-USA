@@ -1,6 +1,6 @@
 <!--
 PAGE METADATA (for implementation, not visible copy)
-SEO title: Hyperledger Fabric Endorsement Policy Design | Clickmasters
+SEO title: Hyperledger Fabric Endorsement Policy Design | ClickMasters
 Meta description: How to design Hyperledger Fabric endorsement policies: chaincode, collection and key-level rules, multi-org approval matrices, testing and fixes.
 URL: /blogs/hyperledger-fabric-endorsement-policy-design
 Primary keyword: Hyperledger Fabric endorsement policy

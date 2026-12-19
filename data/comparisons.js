@@ -543,7 +543,7 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "Our government experience: Clickmasters has delivered blockchain engagements for government contractors that work under DFARS 252.204-7012 and ITAR requirements. We understand the extra compliance work that government projects bring.",
+        text: "Our government experience: ClickMasters has delivered blockchain engagements for government contractors that work under DFARS 252.204-7012 and ITAR requirements. We understand the extra compliance work that government projects bring.",
       },
     ],
 

@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page, city page (no nav item). Third city page in the queue; follows the "City page pattern" in content/blockchain-development-company-fort-collins-seo/10-quality-review.md §8 plus the Huntsville additions (§8 of that package). Remote, US-wide engineering firm serving the Shreveport-Bossier economy: Haynesville natural gas, healthcare, freight and distribution, and large data center construction. No office, local staff, local clients, local projects or address; no LocalBusiness schema. No security clearance, CMMC status, defense contract or Barksdale work is claimed or implied.
-SEO title: Shreveport Blockchain Development Company | Clickmasters
+SEO title: Shreveport Blockchain Development Company | ClickMasters
 Meta description: Remote blockchain development for Shreveport-Bossier gas, healthcare and freight teams: royalty records, PHI kept off-chain, no local office.
 URL: /services/blockchain-development-company-shreveport (no /faqs redirect exists for this slug)
 Breadcrumb: Home › Services › Blockchain Development in Shreveport

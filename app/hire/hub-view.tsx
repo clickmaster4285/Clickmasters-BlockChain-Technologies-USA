@@ -66,7 +66,7 @@ export async function generateMetadata({ searchParams }: HirePageProps) {
   // Content-driven /hire (from /content) supplies the title and description;
   // paginated library pages keep their "Page N of M" context.
   const contentPage = getContentPage("/hire");
-  // Pages 2+ use a short topic so "| Page N of M | Clickmasters" fits in 60
+  // Pages 2+ use a short topic so "| Page N of M | ClickMasters" fits in 60
   // characters (the long title lost the brand suffix).
   const metadata = withPageContext(
     currentPage > 1

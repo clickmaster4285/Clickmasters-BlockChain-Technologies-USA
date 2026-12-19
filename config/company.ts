@@ -38,7 +38,7 @@ export const company = {
   /** Brand name used in the header, schema and titles. */
   brandName: "ClickMasters",
   /** Full trading name used in the brand guide. Legal entity name not supplied. */
-  tradingName: "Clickmasters Blockchain Technologies",
+  tradingName: "ClickMasters Blockchain Technologies",
   legalName: null,
 
   foundingYear: {
@@ -68,7 +68,7 @@ export const company = {
   } as CompanyFact<string>,
 
   /**
-   * Parent business. This site is the blockchain practice of Clickmasters
+   * Parent business. This site is the blockchain practice of ClickMasters
    * (clickmasters.pk). Owner-confirmed 19 Dec 2026: the AI Automation and UK
    * AI sites are sister practices of the same parent, founded by Amjad Khan.
    * The 1,000+ project count is the group-wide figure.
@@ -83,7 +83,7 @@ export const company = {
   parentOrganization: {
     value: {
       id: "https://clickmasters.pk#Organization",
-      name: "Clickmasters",
+      name: "ClickMasters",
       url: "https://clickmasters.pk/",
       founder: "Amjad Khan",
       sameAs: [
@@ -119,13 +119,13 @@ export const company = {
    */
   sisterPractices: [
     {
-      name: "Clickmasters AI Automation",
+      name: "ClickMasters AI Automation",
       url: "https://clickmastersaiautomation.com/",
       id: "https://clickmastersaiautomation.com/#organization",
       focus: "AI workflow automation and AI agents for business",
     },
     {
-      name: "Clickmasters Artificial Intelligence Company",
+      name: "ClickMasters Artificial Intelligence Company",
       url: "https://clickmastersartificialintelligencecompany.co.uk/",
       id: "https://clickmastersartificialintelligencecompany.co.uk/#organization",
       focus: "AI software development for UK businesses",

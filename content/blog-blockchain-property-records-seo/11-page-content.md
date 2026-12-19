@@ -2,14 +2,14 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: research in 02-competitor-research.md and 03-keyword-research.md; fact-check in 06-fact-check-and-evidence.md
 Page type: blog post (practical guide for real estate agents, brokers, brokerage owners, transaction coordinators and proptech teams), category Guides
-SEO title: Blockchain Property Records vs Title Search | Clickmasters
+SEO title: Blockchain Property Records vs Title Search | ClickMasters
 Meta description: What a blockchain property record proves, what still needs a title search, and how brokerages can use hash-based document checks without overpromising.
 URL: /blogs/blockchain-property-records
 Breadcrumb: Home › Blog › Blockchain Property Records
 Primary keyword: blockchain property records; secondary: blockchain property verification, blockchain title verification, verify property documents with blockchain, real estate document verification, property document fraud, blockchain vs title search
 Supports: /services/blockchain-development-real-estate-agents (keeps "blockchain for real estate agents"). Not targeted: "blockchain development for real estate" / deed and title on blockchain for recorders and title companies (/industries/blockchain-development-real-estate), tokenization (/services/real-estate-tokenization-platform, /howto/how-to-tokenize-real-estate), smart contract escrow (/case-studies/case-study-smart-contract-escrow-real-estate)
 Not legal advice. No fabricated statistics; every external figure is dated and sourced (file 06).
-Author: Clickmasters Blockchain Team · Published 16 December 2026
+Author: ClickMasters Blockchain Team · Published 16 December 2026
 -->
 
 # Blockchain Property Records: What Real Estate Agents Can Verify

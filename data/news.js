@@ -2615,7 +2615,7 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       },
       {
         type: "paragraph",
-        text: "All Clickmasters prices include: technical specification document, smart contract development, unit testing (95%+ coverage), fuzz and invariant testing, security audit coordination, basic frontend/portal, testnet and mainnet deployment. Excluded: security audit firm fees ($25,000–$150,000), ongoing infrastructure, legal counsel.",
+        text: "All ClickMasters prices include: technical specification document, smart contract development, unit testing (95%+ coverage), fuzz and invariant testing, security audit coordination, basic frontend/portal, testnet and mainnet deployment. Excluded: security audit firm fees ($25,000–$150,000), ongoing infrastructure, legal counsel.",
       },
       {
         type: "heading",

@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page (no nav item). Technical service page for teams designing or reviewing Solidity contracts. Sits beside /services/smart-contract-development (the build service), links down to /services/smart-contract-upgrade-patterns for upgrade depth, /tools/smart-contract-security-checklist for the pre-audit checklist and /process/smart-contract-audit-process for the audit itself.
-SEO title: Smart Contract Design Patterns for Solidity | Clickmasters
+SEO title: Smart Contract Design Patterns for Solidity | ClickMasters
 Meta description: Smart contract design patterns for Solidity: access control, checks-effects-interactions, pull payments, proxies, clones, oracle guards and anti-patterns.
 URL: /services/smart-contract-design-patterns
 Breadcrumb: Home › Services › Smart Contract Design Patterns

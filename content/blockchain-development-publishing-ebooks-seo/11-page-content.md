@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page (no nav item). Book publishing sector page for trade, academic and independent publishers, authors and self-publishing platforms, ebook stores and library services. Music, film and TV royalties and rights stay with /industries/blockchain-development-media; art NFTs with /services/nft-art-platform-development; generic NFT contracts and marketplaces with /services/nft-development-company.
-SEO title: Blockchain Book Publishing: eBooks, Royalties | Clickmasters
+SEO title: Blockchain Book Publishing: eBooks, Royalties | ClickMasters
 Meta description: Blockchain book publishing for publishers, authors and ebook stores: tokenized ebook licences, licensed resale, royalty splits and rights records.
 URL: /services/blockchain-development-publishing-ebooks
 Breadcrumb: Home › Services › Blockchain for Book Publishing

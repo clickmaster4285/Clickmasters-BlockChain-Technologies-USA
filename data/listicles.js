@@ -1400,7 +1400,7 @@ export const listicles = [
       },
       {
         type: "heading",
-        text: "Clickmasters Blockchain Technologies — Our Position",
+        text: "ClickMasters Blockchain Technologies — Our Position",
       },
       {
         type: "paragraph",
@@ -3028,7 +3028,7 @@ export const listicles = [
       },
       {
         type: "heading",
-        text: "Custom Payment Gateway (Built by Clickmasters)",
+        text: "Custom Payment Gateway (Built by ClickMasters)",
       },
       {
         type: "paragraph",
@@ -3240,7 +3240,7 @@ export const listicles = [
     title:
       "How to Evaluate Blockchain ROI — Framework for Enterprise Decision Makers",
     excerpt:
-      "Enterprise blockchain ROI evaluation requires a structured framework. Here is the step-by-step process used by Clickmasters Blockchain Technologies in every enterprise engagement.",
+      "Enterprise blockchain ROI evaluation requires a structured framework. Here is the step-by-step process used by ClickMasters Blockchain Technologies in every enterprise engagement.",
     category: "Business",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -3252,7 +3252,7 @@ export const listicles = [
       title:
         "How to Evaluate Blockchain ROI — Framework for Enterprise Decision Makers",
       description:
-        "Enterprise blockchain ROI evaluation requires a structured framework. Here is the step-by-step process used by Clickmasters Blockchain Technologies in every enterprise engagement.",
+        "Enterprise blockchain ROI evaluation requires a structured framework. Here is the step-by-step process used by ClickMasters Blockchain Technologies in every enterprise engagement.",
     },
 
     credibility: [

@@ -109,7 +109,7 @@ function ContentLibraryPage({ title }: { title: string }) {
 
           <header className="overflow-hidden rounded-3xl border border-slate-200 bg-white p-8 shadow-sm md:p-14">
             <p className="text-sm font-bold uppercase tracking-[0.2em] text-amber-800">
-              Clickmasters resource library
+              ClickMasters resource library
             </p>
             <h1 className="mt-4 max-w-4xl text-4xl font-extrabold leading-tight tracking-tight text-slate-950 md:text-6xl">
               Blockchain Content Library
@@ -281,7 +281,7 @@ function ContentLibraryPage({ title }: { title: string }) {
                 Planning a blockchain project?
               </h2>
               <p className="mt-4 leading-7 text-slate-200">
-                Talk with Clickmasters about your goals, technical requirements,
+                Talk with ClickMasters about your goals, technical requirements,
                 and next steps. We can help turn early research into a practical
                 project plan.
               </p>

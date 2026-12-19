@@ -214,7 +214,7 @@ export function Footer() {
         <CmsFooterLinks />
 
         {/* Group context (owner-confirmed 19 Dec 2026): this site is the
-            blockchain practice of Clickmasters; the sister practices have
+            blockchain practice of ClickMasters; the sister practices have
             their own sites and services. */}
         <p className="mt-12 max-w-3xl text-xs leading-6 text-slate-500">
           ClickMasters Blockchain Technologies is the blockchain practice of{" "}
@@ -222,7 +222,7 @@ export function Footer() {
             href={company.parentOrganization.value.url}
             className="text-slate-400 underline-offset-4 hover:text-white hover:underline"
           >
-            Clickmasters
+            ClickMasters
           </a>
           . Sister practices:{" "}
           {company.sisterPractices.map((p, i) => (

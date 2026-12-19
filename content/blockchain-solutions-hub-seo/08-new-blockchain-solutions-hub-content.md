@@ -8,7 +8,7 @@
 
 ---
 
-**Title tag:** Blockchain Solutions by Use Case & Industry | Clickmasters
+**Title tag:** Blockchain Solutions by Use Case & Industry | ClickMasters
 **Meta description:** Find the blockchain solution that fits your business need, industry or project stage, from smart contracts to tokenization, and see when blockchain isn't needed.
 **URL:** /solution (unchanged) · **Breadcrumb:** Home › Solutions
 

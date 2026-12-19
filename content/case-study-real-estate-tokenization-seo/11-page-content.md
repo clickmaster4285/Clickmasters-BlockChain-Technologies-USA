@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
-SEO title: Real Estate Tokenization: Illustrative Case Study | Clickmasters
+SEO title: Real Estate Tokenization: Illustrative Case Study | ClickMasters
 Meta description: Illustrative scenario: a developer tokenizes a mixed-use property's LLC under SEC Rule 506(c), with verified investors and USDC distributions.
 URL: /case-studies/case-study-real-estate-tokenization
 Breadcrumb: Home › Case Studies › Real Estate Tokenization
