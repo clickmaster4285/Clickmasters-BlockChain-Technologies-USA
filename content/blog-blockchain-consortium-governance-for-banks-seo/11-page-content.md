@@ -12,7 +12,7 @@ Regulatory statements labelled by status (binding rule, supervisory guidance, re
 Author: Clickmasters Blockchain Team · Published 15 December 2026
 -->
 
-# Blockchain Consortium Governance for Banks: Operating Models and Risk Controls
+# Blockchain Consortium Governance for Banks: Operating Models
 
 **A blockchain governance framework for banks sets out who owns a shared network, who runs its validator nodes, who admits and removes members, who approves upgrades, what each bank can see, who acts in an incident and how a bank leaves. It sits alongside each bank's own governance rather than replacing it: supervisors expect every participating bank to remain responsible for its risks and obligations, even when a consortium entity or vendor runs the infrastructure. Most of these decisions are organizational and legal, not technical, and they need to be agreed before production.**
 

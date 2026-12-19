@@ -313,7 +313,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Many institutions end up with a hybrid: private workflow on a permissioned ledger, with distribution or settlement on a public chain. Our [public vs private blockchain comparison for enterprises](/comparison/public-vs-private-blockchain-enterprise) sets out the trade-offs in more detail.",
+        text: "Many institutions end up with a hybrid: private workflow on a permissioned ledger, with distribution or settlement on a public chain. Our [public vs private blockchain comparison for enterprises](/comparison/public-vs-private-blockchain) sets out the trade-offs in more detail.",
       },
       {
         type: "heading",
@@ -961,7 +961,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Many networks combine options: confidential events on a permissioned ledger, with fingerprints anchored to a public chain so third parties can check them. Our [public vs private blockchain comparison for enterprises](/comparison/public-vs-private-blockchain-enterprise) sets out the trade-offs, and [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) covers the permissioned build.",
+        text: "Many networks combine options: confidential events on a permissioned ledger, with fingerprints anchored to a public chain so third parties can check them. Our [public vs private blockchain comparison for enterprises](/comparison/public-vs-private-blockchain) sets out the trade-offs, and [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) covers the permissioned build.",
       },
       {
         type: "heading",
@@ -1592,7 +1592,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "We compare these options against written criteria in the fit assessment. For a broader comparison see [public vs private blockchain for enterprises](/comparison/public-vs-private-blockchain-enterprise).",
+        text: "We compare these options against written criteria in the fit assessment. For a broader comparison see [public vs private blockchain for enterprises](/comparison/public-vs-private-blockchain).",
       },
       {
         type: "heading",
@@ -2240,7 +2240,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "For workflows among carriers that already know each other, a permissioned ledger is usually the right choice. A public chain makes sense when outside capital or third-party verification is the point, and then only for non-identifying records. Our comparison of [public and private blockchains for enterprise](/comparison/public-vs-private-blockchain-enterprise) sets out the trade-offs, and [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) covers the permissioned option."
+        text: "For workflows among carriers that already know each other, a permissioned ledger is usually the right choice. A public chain makes sense when outside capital or third-party verification is the point, and then only for non-identifying records. Our comparison of [public and private blockchains for enterprise](/comparison/public-vs-private-blockchain) sets out the trade-offs, and [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) covers the permissioned option."
       },
       {
         type: "heading",
@@ -3426,7 +3426,7 @@ const industries = [
           [
             "M-RETS (now CleanCounts)",
             "Midwest and many voluntary-market states",
-            "Founded in 2007 as M-RETS and now operating as CleanCounts. Has tracked hourly RECs since 2019, and completed its first hourly REC transaction with Google in 2021 ([M-RETS](https://www.mrets.org/hourlydata))"
+            "Operated by CleanCounts, the creators of M-RETS. CleanCounts says it was the first registry in North America to pilot hourly certificates, working with Google in 2021 ([CleanCounts](https://cleancounts.org/granular.html))"
           ],
           [
             "PJM-GATS (PJM-EIS)",
@@ -4544,7 +4544,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "We compare at least two options, including no chain, in writing before recommending one. For the trade-offs between network types see [public vs private blockchain for enterprise](/comparison/public-vs-private-blockchain-enterprise)."
+        text: "We compare at least two options, including no chain, in writing before recommending one. For the trade-offs between network types see [public vs private blockchain for enterprise](/comparison/public-vs-private-blockchain)."
       },
       {
         type: "heading",
@@ -5859,7 +5859,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain-enterprise). The capture process and governance matter more than the chain. Whatever platform you choose, plan how records move if you change it later."
+        text: "For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain). The capture process and governance matter more than the chain. Whatever platform you choose, plan how records move if you change it later."
       },
       {
         type: "heading",
@@ -6429,7 +6429,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain-enterprise). Issuer vetting, key custody and revocation matter more than the chain. Whatever platform you choose, plan how credentials will be verified if you change it later."
+        text: "For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain). Issuer vetting, key custody and revocation matter more than the chain. Whatever platform you choose, plan how credentials will be verified if you change it later."
       },
       {
         type: "heading",
@@ -6913,7 +6913,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain-enterprise). The rights data and the legal structure matter more than the chain. Whatever platform you choose, plan how records and tokens move if you change it later."
+        text: "For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain). The rights data and the legal structure matter more than the chain. Whatever platform you choose, plan how records and tokens move if you change it later."
       },
       {
         type: "heading",
@@ -7397,7 +7397,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain-enterprise). The legal framework and partner participation matter more than the chain. Whatever platform you choose, plan how records move if you change it later."
+        text: "For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain). The legal framework and partner participation matter more than the chain. Whatever platform you choose, plan how records move if you change it later."
       },
       {
         type: "heading",
@@ -7879,7 +7879,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain-enterprise). Authorization, records law and governance matter more than the chain. Whatever platform you choose, plan how records move if you change it later."
+        text: "For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain). Authorization, records law and governance matter more than the chain. Whatever platform you choose, plan how records move if you change it later."
       },
       {
         type: "heading",
@@ -8370,7 +8370,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain-enterprise). Consent, identity proofing and classification matter more than the chain. Whatever platform you choose, plan how records and payouts move if you change it later."
+        text: "For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain). Consent, identity proofing and classification matter more than the chain. Whatever platform you choose, plan how records and payouts move if you change it later."
       },
       {
         type: "heading",
@@ -8861,7 +8861,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain-enterprise). State rules, consent and data quality matter more than the chain. Whatever platform you choose, plan how records move if you change it later."
+        text: "For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain). State rules, consent and data quality matter more than the chain. Whatever platform you choose, plan how records move if you change it later."
       },
       {
         type: "heading",
@@ -9351,7 +9351,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "For a broader view of chains, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain-enterprise). Licences, partners and reconciliation matter more than the chain."
+        text: "For a broader view of chains, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain). Licences, partners and reconciliation matter more than the chain."
       },
       {
         type: "heading",
@@ -9837,7 +9837,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "For a broader view, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain-enterprise). Who controls keys, funds and confidential data matters more than the chain."
+        text: "For a broader view, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain). Who controls keys, funds and confidential data matters more than the chain."
       },
       {
         type: "heading",

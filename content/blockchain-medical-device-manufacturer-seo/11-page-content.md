@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "blockchain development for healthcare" / "healt
 Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code only), four ways to work, written scope and estimate after a first call. No device clients, manufacturers or hospitals claimed; named programs are public examples with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not regulatory, legal or medical advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
-# Blockchain for Medical Device Manufacturers: UDI, Quality Records and Recall Traceability
+# Blockchain for Medical Device Manufacturers: UDI and Recall Tracing
 
 **Blockchain for medical device manufacturers is a shared, tamper-evident record of the device facts that several companies must agree on: which lots and serial numbers were released, which component lots went into them, where they shipped, which software version and SBOM they carry, and which complaints and corrections touch them. Each company keeps its own quality system; the ledger holds fingerprints and events, not patient data. We build these systems for US device makers, contract manufacturers and their partners. Nothing on this page is regulatory or legal advice.**
 

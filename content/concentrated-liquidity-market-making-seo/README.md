@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/concentrated-liquidity-market-making.mjs` 
 
 - **SEO title (59):** Concentrated Liquidity Market Making Systems | Clickmasters
 - **Meta description (149):** Concentrated liquidity market making systems: Uniswap v3 and v4 range strategies, LP vaults, rebalancing keepers, liquidity hooks and LVR monitoring.
-- **H1 (78):** Concentrated Liquidity Market Making: Range Strategies, LP Vaults and v4 Hooks
+- **H1 (78):** Concentrated Liquidity Market Making: Range Strategies and LP Vaults
 
 ## Key decisions
 

@@ -6,6 +6,7 @@ import Link from "next/link";
 import {
   ArrowRight,
   Mail,
+  Phone,
   Send,
   LoaderCircle,
   CircleCheckBig,
@@ -18,6 +19,8 @@ import { Footer } from "@/components/landing/Footer";
 import { sendContactMail } from "@/app/actions/sendMail";
 import { FormConsentNote } from "@/components/legal/FormConsentNote";
 import { currentSourcePage, trackEvent } from "@/lib/analytics";
+import { siteConfig } from "@/config/site";
+import { TrackedContactLink } from "@/components/landing/TrackedContactLink";
 
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -386,22 +389,38 @@ export default function ContactPage() {
             <aside className="space-y-5 lg:sticky lg:top-28">
               <div className="rounded-2xl bg-[#0a1020] p-6 text-white md:p-8">
                 <h2 className="text-xl font-extrabold tracking-tight">
-                  Prefer email?
+                  Prefer email or phone?
                 </h2>
                 <p className="mt-2 text-sm leading-6 text-slate-300">
-                  Send the same details to our team directly.
+                  Send the same details to our team directly, or call the sales
+                  line.
                 </p>
-                <a
-                  href="mailto:sales@clickmastersblockchaintechnologies.com"
+                <TrackedContactLink
+                  href={`mailto:${siteConfig.email}`}
+                  event="click_to_email"
+                  location="contact_aside"
                   className="mt-5 flex items-center gap-3 rounded-xl border border-white/[0.12] bg-white/[0.05] p-4 transition-colors hover:border-amber-light/50"
                 >
                   <span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-amber-base text-[#0a1020]">
                     <Mail className="h-5 w-5" aria-hidden="true" />
                   </span>
                   <span className="break-all text-sm font-semibold text-amber-light">
-                    sales@clickmastersblockchaintechnologies.com
+                    {siteConfig.email}
                   </span>
-                </a>
+                </TrackedContactLink>
+                <TrackedContactLink
+                  href={`tel:${siteConfig.phone.e164}`}
+                  event="click_to_call"
+                  location="contact_aside"
+                  className="mt-3 flex items-center gap-3 rounded-xl border border-white/[0.12] bg-white/[0.05] p-4 transition-colors hover:border-amber-light/50"
+                >
+                  <span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-amber-base text-[#0a1020]">
+                    <Phone className="h-5 w-5" aria-hidden="true" />
+                  </span>
+                  <span className="text-sm font-semibold text-amber-light">
+                    {siteConfig.phone.display}
+                  </span>
+                </TrackedContactLink>
               </div>
 
               <div className="rounded-2xl border border-amber-base/30 bg-amber-50 p-5">

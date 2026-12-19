@@ -101,12 +101,12 @@ export default function GlossaryContent({
 
               case "subheading":
                 return (
-                  <h2
+                  <h3
                     key={index}
                     className="text-xl font-black leading-tight text-text-primary sm:text-2xl"
                   >
                     {block.text}
-                  </h2>
+                  </h3>
                 );
 
               case "paragraph":
@@ -186,9 +186,9 @@ export default function GlossaryContent({
 
                               <div>
                                 {title && (
-                                  <h2 className="font-black text-text-primary">
+                                  <h3 className="font-black text-text-primary">
                                     {title}
-                                  </h2>
+                                  </h3>
                                 )}
 
                                 <p
@@ -230,9 +230,9 @@ export default function GlossaryContent({
                               </span>
 
                               <div>
-                                <h2 className="text-lg font-black text-text-primary">
+                                <h3 className="text-lg font-black text-text-primary">
                                   {step.title || `Step ${stepIndex + 1}`}
-                                </h2>
+                                </h3>
 
                                 <p className="mt-3 text-sm leading-7 text-silver md:text-base">
                                   {step.description || step.text}

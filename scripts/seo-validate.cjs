@@ -555,7 +555,11 @@ async function fix2026HttpChecks() {
   const descs = new Map();
   for (const p of paths) {
     const res = await get(`${BASE}${p}`);
-    const to = REDIRECTS[p.toLowerCase().replace(/\/$/, "")];
+    const key = p.toLowerCase().replace(/\/$/, "");
+    // /service/* moved to /services/* (Dec 2026); middleware.ts issues that 301.
+    const to =
+      REDIRECTS[key] ||
+      (key.startsWith("/service/") ? key.replace("/service/", "/services/") : null);
     if (to) {
       const loc = res.location ? new URL(res.location, BASE).pathname : null;
       if (res.status !== 301 || loc !== to)

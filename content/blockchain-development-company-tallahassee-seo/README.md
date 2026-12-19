@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-development-company-tallahassee
 
 - **SEO title (57):** Tallahassee Blockchain Development Company | Clickmasters (was "Blockchain Development in Tallahassee, FL | Clickmasters")
 - **Meta description (143):** Remote blockchain development for Tallahassee firms that act for Florida agencies: public records request and transfer trails, no local office.
-- **H1:** Blockchain Development Company for Tallahassee: Contractor Public Records, Request Trails and End-of-Contract Transfers
+- **H1:** Blockchain Development Company for Tallahassee: Contractor Records
 
 ## Key decisions
 

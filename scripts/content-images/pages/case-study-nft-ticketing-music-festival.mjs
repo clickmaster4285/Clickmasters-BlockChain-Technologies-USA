@@ -17,7 +17,7 @@ export default {
           body += box(80 + i * 500, 230, 440, 160, { title: t, sub: s, titleSize: 26, subSize: 19, accent: i === 1 });
           if (i < 2) body += arrow(80 + i * 500 + 446, 310, 80 + (i + 1) * 500 - 6, 310);
         });
-        body += box(580, 520, 440, 200, { title: "Above the cap: rejected", sub: "312 attempts blocked in the first festival", titleSize: 26, subSize: 19, stroke: C.red });
+        body += box(580, 520, 440, 200, { title: "Above the cap: rejected", sub: "listings above 2.5× face value never reach buyers", titleSize: 26, subSize: 19, stroke: C.red });
         body += arrow(800, 396, 800, 512, { color: C.red });
         const split = [["20% to the festival", "$47,200 in the first festival", C.amber], ["80% to the seller", "Ticket moves to the buyer", C.green]];
         split.forEach(([t, s, col], i) => {

@@ -2,7 +2,7 @@
 
 **Page:** https://clickmastersblockchaintechnologies.com/blogs/how-to-scope-a-defi-protocol-mvp (supports /services/defi-development-company)
 **Prepared:** 12 December 2026
-**Status:** written, 4 images generated, registered (`pages.mjs`, `data/content-pages/index.ts`, `data/blogs.ts`, title override, `BlogUrls.md`). **Not committed or deployed.**
+**Status:** written, 4 images generated, registered (`pages.mjs`, `data/content-pages/index.ts`, `data/blogs.ts`, title override, `md/BlogUrls.md`). **Not committed or deployed.**
 
 | File | Contents |
 |---|---|

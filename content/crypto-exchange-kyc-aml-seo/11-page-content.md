@@ -17,7 +17,7 @@ Company claims: approved "since 2022", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See what the rules require at onboarding](#what-us-rules-require-at-onboarding)
 
-- Building blockchain systems since 2022
+- Founded in 2022
 - 1,000+ projects delivered
 - You own the code, data and provider accounts
 
@@ -204,6 +204,7 @@ Our [crypto exchange development cost guide](/cost/crypto-exchange-development-c
 - [Blockchain customer identity management](/comparison/blockchain-customer-identity-management) for reusable, user-held identity credentials.
 - [How to start a crypto exchange](/howto/how-to-start-crypto-exchange) for the launch sequence.
 - [Blockchain regulatory glossary](/glossary/regulatory-glossary) for terms such as MSB, CDD and VASP.
+- [Crypto Travel Rule implementation](/blogs/crypto-travel-rule-implementation): how exchanges share originator and beneficiary data with other VASPs.
 
 ## FAQ
 

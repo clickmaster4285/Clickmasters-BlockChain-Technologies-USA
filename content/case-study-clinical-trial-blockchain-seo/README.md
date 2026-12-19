@@ -7,5 +7,5 @@
 Files 01–11 as in the other packages; `registration.json` holds the metadata used to register the page.
 
 - **Title:** Clinical Trial Blockchain: Part 11 Audit Trail Fix | Clickmasters
-- **H1:** Clinical Trial Data on Blockchain: A Part 11 Audit Trail Finding Resolved, FDA Data Requests in 15 Minutes
+- **H1:** Clinical Trial Data on Blockchain: A Part 11 Audit Trail
 - **SEO score:** 32 → 87 (best competitor 54)

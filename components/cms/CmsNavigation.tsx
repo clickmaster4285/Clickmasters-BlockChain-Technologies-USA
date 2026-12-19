@@ -1,7 +1,7 @@
 "use client";
 // components/cms/CmsNavigation.tsx
 // ERP navigation (data.navigation.header / footer) rendered inside the site's
-// own Navbar and Footer. The root layout loads it once (cached 60s) and
+// own Navbar and Footer. The root layout loads it once (cached, CMS_REVALIDATE_SECONDS) and
 // provides it here. While the ERP has no navigation items (or is down) these
 // components render nothing, so the site looks exactly as before.
 import Link from "next/link";

@@ -28,5 +28,5 @@ Full Phase 1 research: `docs/aml-blog-keyword-research-2026-12-11.md`.
 
 - **SEO title (55):** Crypto AML Red Flags: How to Detect Them | Clickmasters (override; the automatic title dropped the brand on width)
 - **Meta description (147):** Crypto AML red flags from FATF and FinCEN, mapped to the data, monitoring rule and review step an exchange needs, plus the US SAR rules for MSBs.
-- **H1:** Crypto AML Red Flags: How Exchanges Turn FATF and FinCEN Indicators Into Monitoring Rules
+- **H1:** Crypto AML Red Flags: Turning FATF and FinCEN Indicators Into Rules
 - **Blog fields:** Clickmasters Blockchain Team · 2026-12-11 · Guides · 19 min

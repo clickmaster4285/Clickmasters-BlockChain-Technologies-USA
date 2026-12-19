@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-development-publishing-ebooks.m
 
 - **SEO title (60):** Blockchain Book Publishing: eBooks, Royalties | Clickmasters (was "Blockchain for Publishing and eBooks | Clickmasters" override; legacy page title "Blockchain Development for Publishing and eBook Platforms")
 - **Meta description (146):** Blockchain book publishing for publishers, authors and ebook stores: tokenized ebook licences, licensed resale, royalty splits and rights records.
-- **H1:** Blockchain Development for Book Publishing: eBook Licences, Author Royalties and Rights Records
+- **H1:** Blockchain Development for Book Publishing: Licences and Royalties
 
 ## Key decisions
 

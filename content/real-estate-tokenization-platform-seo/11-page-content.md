@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "asset tokenization platform" (/services/asset-t
 No [CONFIRM] items are in this file. Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; Cooley LLP, Fireblocks, Trail of Bits, Certora and OpenZeppelin partnerships (real, /partners). Not used: client names, prices, timelines, SLAs, 24/7, uptime, awards, NDA, fixed price. Not legal, tax or investment advice; we are not a broker-dealer, transfer agent or law firm. External facts are dated and sourced (file 06).
 -->
 
-# Real Estate Tokenization Platform Development: SPVs, Investors and Rent Payouts
+# Real Estate Tokenization Platform Development: SPVs and Investors
 
 **A real estate tokenization platform is the software a property sponsor uses to offer, issue and service tokenized interests in a property-owning entity: investor onboarding and eligibility checks, subscriptions, transfer-restricted tokens, the holder register, rent distributions, investor reporting and the final payout when the property is sold. We build these platforms for sponsors, fund managers and proptech companies in the US, one property or a whole portfolio at a time. Your securities counsel decides the structure and the exemption; we turn their rules into software that enforces them.**
 
@@ -182,7 +182,7 @@ How an engagement runs:
 5. **Audit and launch:** independent audit of a frozen commit, then deployment with keys held by you.
 6. **After launch:** new properties, rule changes and regulatory updates; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
-You own the code, the contracts, the admin keys and the vendor accounts throughout. For budget ranges by scope, see the [asset tokenization cost](/cost/asset-tokenization-cost) guide.
+You own the code, the contracts, the admin keys and the vendor accounts throughout. For budget ranges by scope, see the [asset tokenization cost](/cost/asset-tokenization-cost) guide. If you are comparing us with white-label platforms or other build partners, our guide on [how to evaluate an RWA tokenization platform provider](/blogs/how-to-evaluate-rwa-tokenization-platform-provider) lists the questions to ask.
 
 ## Related
 

@@ -1,6 +1,6 @@
 # ClickMaster Mobile — Migration Guide & Progress
 
-> **⚠️ CONTENT RULE:** All content written in this project **MUST** follow the style guide defined in `CLICKMASTERS_CONTENT_STYLE_GUIDE.md`. Read it fully before writing any page copy, blog post, service description, or marketing text.
+> **⚠️ CONTENT RULE:** All content written in this project **MUST** follow the style guide defined in `md/CLICKMASTERS_CONTENT_STYLE_GUIDE.md`. Read it fully before writing any page copy, blog post, service description, or marketing text.
 
 ## Migration: TanStack Start (Vite/Bun) → Next.js 16 App Router
 
@@ -56,7 +56,7 @@
 
 ### 6. Asset Migration (10 imports across 6 files)
 All `.asset.json` sidecar imports replaced with direct URL strings:
-- `CinematicEntry.tsx` — `"/media/intro.mp4"`
+- ~~`CinematicEntry.tsx` — `"/media/intro.mp4"`~~ (splash removed 18 Dec 2026; component and video deleted)
 - `Hero.tsx` — `"/media/hero-bg.mp4"`, `"/media/cta-bg.png"` (5 occurrences)
 - `FinalCTA.tsx` — `"/media/cta.mp4"`, `"/media/cta-bg.png"`
 - `Services.tsx` — `"/media/services-bg.jpeg"`

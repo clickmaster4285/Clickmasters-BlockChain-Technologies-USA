@@ -10,7 +10,7 @@
 - `data/content-pages/blog-nonprofit-grant-cost-allocation.json`, `paths.json`
 - `data/content-pages/index.ts`: require line
 - `data/blogs.ts`: listing entry
-- `BlogUrls.md`: URL appended
+- `md/BlogUrls.md`: URL appended
 - Images: `scripts/content-images/pages/blog-nonprofit-grant-cost-allocation.mjs` -> `public/images/blogs/nonprofit-grant-cost-allocation/`
 
 ## Owner decisions

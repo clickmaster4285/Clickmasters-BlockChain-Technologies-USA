@@ -280,7 +280,8 @@ function MegaPanel({
 function DesktopMenu({ pathname, cta }: { pathname: string; cta: ContactCta }) {
   const [openId, setOpenId] = useState<string | null>(null);
   // Panels are mounted on first hover/focus so their markup isn't shipped in
-  // every page's HTML; once mounted they stay mounted.
+  // every page's HTML; once mounted they stay mounted. (Server-rendering all
+  // panels was measured on 18 Dec 2026: +129 KB on every page.)
   const [mounted, setMounted] = useState<Set<string>>(() => new Set());
   const rootRef = useRef<HTMLUListElement>(null);
   const closeTimer = useRef<number | undefined>(undefined);
@@ -725,8 +726,8 @@ export function Navbar() {
           <Image
             src={
               scrolled || mobileOpen
-                ? "/media/logo-white-orange.webp"
-                : "/media/logo.webp"
+                ? "/media/logo-blockchain-white-orange.webp"
+                : "/media/logo-blockchain.webp"
             }
             alt="ClickMasters Logo"
             width={170}
@@ -746,7 +747,7 @@ export function Navbar() {
             className="inline-flex h-10 items-center gap-2 whitespace-nowrap rounded-full px-3 text-sm font-semibold text-text-primary outline-none transition-colors hover:bg-amber-glow focus-visible:ring-2 focus-visible:ring-amber-base/60"
           >
             <Phone aria-hidden="true" className="h-4 w-4" />
-            <span className="hidden 2xl:inline">
+            <span className="hidden sm:inline xl:hidden 2xl:inline">
               {siteConfig.phone.display}
             </span>
           </a>
@@ -755,8 +756,16 @@ export function Navbar() {
             onClick={contactCta.onCtaClick}
             className="hidden items-center gap-2 whitespace-nowrap rounded-full bg-amber-base px-4 py-2.5 text-sm font-semibold text-white shadow-[0_8px_24px_-8px_rgba(217,119,6,0.55)] outline-none transition-all duration-200 hover:-translate-y-0.5 hover:bg-amber-dim focus-visible:ring-2 focus-visible:ring-amber-base focus-visible:ring-offset-2 sm:inline-flex"
           >
-            {contactCta.label}
-            <ArrowRight aria-hidden="true" className="h-4 w-4" />
+            {/* 1280-1535px: the desktop menu shares the row, and the full
+                label pushed the button past the header (Dec 2026 brief,
+                Stage 12). A neutral short label: consulting pages must not
+                describe the enquiry as "free". */}
+            <span className="xl:hidden 2xl:inline">{contactCta.label}</span>
+            <span className="hidden xl:inline 2xl:hidden">Book a Call</span>
+            <ArrowRight
+              aria-hidden="true"
+              className="h-4 w-4 xl:hidden 2xl:block"
+            />
           </Link>
 
           <button

@@ -45,3 +45,31 @@ export async function writeAvifVariants(
   }
   return written;
 }
+
+/**
+ * The <img> fallback for browsers without AVIF: a 1280px near-lossless WebP
+ * (<base>-1280.webp). Near-lossless keeps full color resolution, so diagram
+ * text stays as sharp as the lossless copy (checked at 100%), while the file
+ * drops from ~140 KB (lossless 1920px) to under 100 KB. Quality steps down
+ * until the file is under 100 KB. Skips a file newer than the master unless
+ * `force`. Returns 1 if written, else 0.
+ */
+export const WEBP_FALLBACK_WIDTH = 1280;
+export async function writeWebpFallback(
+  masterWebpPath,
+  { force = false } = {},
+) {
+  const out = masterWebpPath.replace(/\.webp$/, `-${WEBP_FALLBACK_WIDTH}.webp`);
+  const src = await mtime(masterWebpPath);
+  if (!src || (!force && (await mtime(out)) >= src)) return 0;
+  let buf;
+  for (const quality of [60, 40, 20, 0]) {
+    buf = await sharp(masterWebpPath)
+      .resize({ width: WEBP_FALLBACK_WIDTH, withoutEnlargement: true })
+      .webp({ nearLossless: true, quality, effort: 6 })
+      .toBuffer();
+    if (buf.length <= 100 * 1024) break;
+  }
+  await fs.writeFile(out, buf);
+  return 1;
+}

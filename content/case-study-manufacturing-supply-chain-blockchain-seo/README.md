@@ -7,5 +7,5 @@
 Files 01–11 as in the other packages; `registration.json` holds the metadata used to register the page.
 
 - **Title:** Auto Parts Blockchain Case Study: 5-Second Trace | Clickmasters
-- **H1:** Automotive Parts Supply Chain: 22 Suppliers on Hyperledger Fabric and 5-Second Component Traceability
+- **H1:** Automotive Parts Supply Chain: Supplier Traceability on Fabric
 - **SEO score:** 35 → 84 (best competitor 56)

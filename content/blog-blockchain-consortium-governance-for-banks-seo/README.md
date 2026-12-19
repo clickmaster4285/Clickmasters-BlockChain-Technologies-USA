@@ -20,6 +20,6 @@
 | 11-page-content.md | Live source of the page |
 | registration.json | Where the page is registered |
 
-**Implementation:** `scripts/content-pages/pages.mjs` (entry `blog-blockchain-consortium-governance-for-banks`) → `data/content-pages/blog-blockchain-consortium-governance-for-banks.json`, `paths.json`, `data/content-pages/index.ts`; listing entry in `data/blogs.ts`; URL in `BlogUrls.md`. Images: `scripts/content-images/pages/blog-blockchain-consortium-governance-for-banks.mjs` → `public/images/blogs/blockchain-consortium-governance-for-banks/`.
+**Implementation:** `scripts/content-pages/pages.mjs` (entry `blog-blockchain-consortium-governance-for-banks`) → `data/content-pages/blog-blockchain-consortium-governance-for-banks.json`, `paths.json`, `data/content-pages/index.ts`; listing entry in `data/blogs.ts`; URL in `md/BlogUrls.md`. Images: `scripts/content-images/pages/blog-blockchain-consortium-governance-for-banks.mjs` → `public/images/blogs/blockchain-consortium-governance-for-banks/`.
 
 Architecture and governance guidance, not legal or regulatory advice.

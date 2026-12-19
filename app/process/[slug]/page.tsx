@@ -114,9 +114,9 @@ export default async function ProcessSlugPage({
                   Guide Summary
                 </p>
 
-                <h2 className="mt-4 text-xl font-black leading-tight text-text-primary">
+                <p className="mt-4 text-xl font-black leading-tight text-text-primary">
                   {process.title}
-                </h2>
+                </p>
 
                 <p className="mt-4 text-sm leading-7 text-silver">
                   {process.excerpt}

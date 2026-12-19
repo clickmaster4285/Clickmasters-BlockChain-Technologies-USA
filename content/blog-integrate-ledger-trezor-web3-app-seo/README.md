@@ -25,4 +25,4 @@ Full research (phases 1–9): `docs/hardware-wallet-blog-keyword-research-2026-1
 
 - **SEO title (60):** How to Integrate Ledger & Trezor in Web3 Apps | Clickmasters
 - **Meta description (153):** Integrate Ledger and Trezor into a Web3 app in 2026: Ledger DMK and Wallet Provider, Trezor Connect 10, EIP-6963, typed data, errors and tests, with code.
-- **H1:** How to Integrate Ledger and Trezor Into a Web3 App: A 2026 Developer Guide
+- **H1:** How to Integrate Ledger and Trezor Into a Web3 App (2026 Guide)

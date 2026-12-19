@@ -27,7 +27,7 @@ const faqHubs = [
     content: [
       {
         type: "featuredAnswer",
-        text: "DeFi development requires specialized knowledge beyond general Solidity: economics modeling, MEV awareness, oracle design, and liquidation engine architecture. Minimum budget for a production DeFi protocol: $150,000–$400,000. Never use spot prices as oracles. Always design for flash loan resistance. Run bear market stress tests before launch.",
+        text: "DeFi development needs specialized knowledge beyond general Solidity: economics modeling, awareness of MEV (profit taken by reordering transactions), oracle design and liquidation engine architecture. Minimum budget for a production DeFi protocol: $150,000–$400,000. Never use spot prices as oracles. Always design for flash loan resistance. Run bear market stress tests before launch.",
       },
       {
         type: "heading",
@@ -35,7 +35,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "Economics modeling + smart contracts + audit + front-end: $150,000–$400,000. Below this, you have cut either the economics modeling (most common fatal mistake) or the audit (most dangerous cut).",
+        text: "Economics modeling, smart contracts, an audit and a front end together cost $150,000–$400,000. If your budget is below this, you have cut either the economics modeling (the most common fatal mistake) or the audit (the most dangerous cut).",
       },
       {
         type: "heading",
@@ -43,7 +43,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "Economics modeling before development. Comprehensive test suite (95%+ coverage, invariant tests). Automated analysis (Slither, Mythril). Independent external audit by a recognized DeFi-focused firm. Post-launch Tenderly monitoring and Immunefi bug bounty.",
+        text: "Model the protocol's economics before writing code. Build a thorough test suite with 95%+ coverage and invariant tests (checks that core rules always hold). Run automated analysis tools such as Slither and Mythril. Commission an independent external audit from a recognized DeFi-focused firm. After launch, monitor with Tenderly and run an Immunefi bug bounty.",
       },
       {
         type: "heading",
@@ -51,7 +51,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "Your protocol does not use spot prices from a liquidity pool as an oracle (because flash loans can manipulate spot price in a single block). Instead: Chainlink Data Feeds (prices aggregated across many independent node operators and exchanges) for all collateral prices, optionally cross-checked against an on-chain TWAP. Circuit breaker if oracle price moves >15% in 1 hour.",
+        text: "It means your protocol never uses a liquidity pool's spot price as an oracle, because a flash loan can move that price within a single block. Use Chainlink Data Feeds for all collateral prices instead; they aggregate prices from many independent node operators and exchanges. You can also cross-check them against an on-chain TWAP. Add a circuit breaker that trips if the oracle price moves more than 15% in 1 hour.",
       },
       {
         type: "heading",
@@ -59,7 +59,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "When collateral prices fall rapidly, many positions become undercollateralized simultaneously. The liquidation engine must process all positions before they go underwater. Defense: tiered liquidation bonus (increasing bonus as health factor drops further incentivizes faster liquidation), adequate collateralization ratio buffer (150% vs 110% gives 40 percentage points more time), oracle circuit breaker (pause new borrowing during extreme price movement).",
+        text: "When collateral prices fall fast, many positions drop below their required collateral at the same time. The liquidation engine has to process them all before they go underwater (the debt is worth more than the collateral). Three defenses help. A tiered liquidation bonus grows as a position's health factor falls, so liquidators act sooner. A healthy collateralization buffer adds room: a 150% ratio gives 40 percentage points more time than 110%. An oracle circuit breaker pauses new borrowing during extreme price moves.",
       },
       {
         type: "heading",
@@ -67,7 +67,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "130–150% minimum collateralization ratio for ETH as collateral in a lending protocol. At 150% minimum CR: a 33% ETH price drop still leaves the position overcollateralized, giving the liquidation engine time to process.",
+        text: "A minimum collateralization ratio (CR) of 130–150% for ETH as collateral in a lending protocol. At a 150% minimum CR, a position stays overcollateralized even after a 33% ETH price drop. That gives the liquidation engine time to act.",
       },
       {
         type: "heading",
@@ -75,7 +75,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "Variable rate (tied to pool utilization) is the DeFi standard — it automatically incentivizes liquidity provision when borrowing demand is high and incentivizes borrowing when utilization is low. Fixed rate products (Notional Finance, Element Finance) serve a market for predictability but require more complex architecture.",
+        text: "A variable rate tied to pool utilization (the share of deposits currently borrowed) is the DeFi standard. When borrowing demand is high, rates rise and attract more lenders. When utilization is low, rates fall and encourage borrowing. Fixed-rate products such as Notional Finance and Element Finance serve users who want predictable rates, but they need a more complex architecture.",
       },
       {
         type: "heading",
@@ -83,7 +83,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "Time-Weighted Average Price — the average price over a defined period (e.g., 30 minutes). Resistant to flash loan manipulation because manipulating a TWAP requires holding the manipulated price for the entire TWAP window — expensive and capital-intensive, making attacks economically irrational.",
+        text: "TWAP stands for Time-Weighted Average Price: the average price over a set period, such as 30 minutes. It resists flash loan manipulation because an attacker must hold the manipulated price for the whole TWAP window. That takes a lot of capital and is expensive, so the attack makes no economic sense.",
       },
       {
         type: "heading",
@@ -91,7 +91,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "A front-running attack where a bot sees your pending transaction in the mempool, places a transaction before yours (to move the price), and one after (to profit from the price impact). Prevention: slippage tolerance limits on AMM swaps (revert if price impact exceeds user's tolerance). MEV protection: private mempool submission via Flashbots Protect.",
+        text: "A front-running attack. A bot spots your pending transaction in the mempool (the queue of unconfirmed transactions). It places one transaction before yours to move the price and one after to profit from the price impact. Prevention: slippage limits on AMM swaps, so a swap reverts if the price impact exceeds the user's tolerance. For MEV protection, submit transactions privately through Flashbots Protect.",
       },
       {
         type: "heading",
@@ -99,7 +99,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "During early stages (first 6–12 months): yes — ability to patch bugs justifies the upgrade mechanism's trust assumption. As TVL grows and community forms: move toward immutability or minimal upgrade paths. TimelockController (48+ hours) on all upgrades. On-chain governance vote required for any upgrade.",
+        text: "In the early stages (the first 6–12 months), yes. Being able to patch bugs is worth the trust that an upgrade mechanism requires. As TVL grows and a community forms, move toward immutability or minimal upgrade paths. Put a TimelockController (48+ hours) on every upgrade, and require an on-chain governance vote for any upgrade.",
       },
       {
         type: "heading",
@@ -107,7 +107,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "Maximal Extractable Value — value extracted by validators/searchers by reordering or inserting transactions within a block. Affects: AMMs (sandwich attacks), lending protocols (liquidation front-running), arbitrage across pools. Mitigation: slippage limits, commit-reveal schemes for sensitive operations, private transaction submission.",
+        text: "MEV stands for Maximal Extractable Value: the value validators and searchers capture by reordering or inserting transactions within a block. It affects AMMs (sandwich attacks), lending protocols (front-running of liquidations) and arbitrage across pools. To reduce it, use slippage limits, commit-reveal schemes for sensitive operations (users submit a hidden commitment first and reveal it later) and private transaction submission.",
       },
     ],
     faqs: [],
@@ -518,7 +518,7 @@ const faqHubs = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Enterprise blockchain is permissioned — only authorized participants can join. Hyperledger Fabric is the most widely deployed enterprise framework. ROI payback: 6–24 months for well-scoped implementations. ERP integration via API layer. Consortium governance design is the most critical success factor — technical failures are less common than governance failures.",
+        text: "Enterprise blockchain is permissioned: only approved participants can join. Hyperledger Fabric is the most widely deployed enterprise framework. Well-scoped implementations typically pay back in 6–24 months. ERP systems connect through an API layer. Consortium governance design matters most, because governance failures are more common than technical ones.",
       },
       {
         type: "heading",
@@ -526,7 +526,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "Enterprise blockchain is permissioned — only authorized participants can join, transact, and validate. Transaction data is private to defined participant sets. Governance is formal. Public blockchain is permissionless — anyone can participate; transactions are public. Enterprise applications require permissioned architecture.",
+        text: "Enterprise blockchain is permissioned: only approved participants can join, transact and validate. Transaction data is visible only to defined groups of participants, and governance follows formal rules. Public blockchain is permissionless: anyone can take part, and transactions are public. Enterprise applications need the permissioned model.",
       },
       {
         type: "heading",
@@ -534,7 +534,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "The most widely deployed enterprise blockchain framework. Developed under the Linux Foundation. Supports: channel-based data segregation (different participants see different data), chaincode (smart contracts in Go, JavaScript, or Java), formal identity management via Membership Service Provider.",
+        text: "The most widely deployed enterprise blockchain framework, developed under the Linux Foundation. It supports channels, which keep data separate so different participants see different data. It also supports chaincode (smart contracts written in Go, JavaScript or Java) and formal identity management through its Membership Service Provider.",
       },
       {
         type: "heading",
@@ -542,7 +542,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "When multiple organizations with competing interests need to share a record they all trust — and no single organization is an acceptable custodian. If one organization's database is acceptable: use a database. If trust requires no single custodian: blockchain.",
+        text: "When several organizations with competing interests need a shared record they all trust, and none of them is acceptable as the sole record keeper. If one organization's database is acceptable to everyone, use a database. If trust depends on having no single custodian, use blockchain.",
       },
       {
         type: "heading",
@@ -550,7 +550,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "A blockchain network jointly operated by multiple organizations — each running nodes, each participating in governance, each with defined data access rights. More decentralized than a single-organization private blockchain; more controlled than a public blockchain.",
+        text: "A blockchain network run jointly by several organizations. Each one runs nodes, takes part in governance and has defined rights to see data. It is more decentralized than a private blockchain run by one organization, and more controlled than a public blockchain.",
       },
       {
         type: "heading",
@@ -558,7 +558,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "Via API integration. An integration layer connects your ERP (SAP, Oracle, Dynamics) to the blockchain network — receiving blockchain events via webhook and triggering blockchain transactions via API. The integration layer translates between your ERP's data model and the blockchain's data structure.",
+        text: "Through API integration. An integration layer sits between your ERP (SAP, Oracle, Dynamics) and the blockchain network. It receives blockchain events by webhook and sends transactions to the blockchain through an API. It also translates between your ERP's data model and the blockchain's data structure.",
       },
       {
         type: "heading",
@@ -566,7 +566,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "12–16 weeks for a focused pilot: one business process, limited participant set, defined success criteria. Full multi-process deployment: 24–40 weeks.",
+        text: "A focused pilot takes 12–16 weeks: one business process, a small group of participants and clear success criteria. A full deployment covering several processes takes 24–40 weeks.",
       },
       {
         type: "heading",
@@ -574,7 +574,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "Document current-state costs: FTE time on reconciliation, error remediation costs, settlement delay working capital cost. Model the blockchain-enabled state: reduced FTE (1 vs 6 for reconciliation), near-zero error rate, same-day settlement. Calculate payback period: typically 6–24 months for well-scoped implementations.",
+        text: "Start by documenting what the current process costs: staff time (FTEs) spent on reconciliation, the cost of fixing errors and the working capital tied up by slow settlement. Then model the process with blockchain: fewer staff (1 instead of 6 for reconciliation), near-zero errors and same-day settlement. Finally, calculate the payback period. For well-scoped implementations it is typically 6–24 months.",
       },
     ],
     faqs: [],
@@ -842,7 +842,7 @@ const faqHubs = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Professional blockchain deployments use automated, reproducible deployment scripts — never manual Remix deploys. Foundry scripts provide Solidity-based deployment with environment variable configuration. Hardhat Ignition offers JavaScript/TypeScript deployment with complex dependency graphs. Always verify initialization, proxy implementation, and multisig ownership after deployment. Run test transactions before announcing production deployment.",
+        text: "Professional blockchain deployments use automated, repeatable scripts, never manual Remix deploys. Foundry scripts are written in Solidity and configured through environment variables. Hardhat Ignition uses JavaScript/TypeScript and handles deployments where many contracts depend on each other. After deployment, always verify initialization, the proxy's implementation address and multisig ownership. Run test transactions before announcing the production deployment.",
       },
       {
         type: "heading",
@@ -866,7 +866,7 @@ const faqHubs = [
         question:
           "Should we use Foundry scripts or Hardhat Ignition for production?",
         answer:
-          "Both are production-ready. Foundry scripts: better for teams already using Foundry for testing (single toolchain). Hardhat Ignition: better for teams with existing Hardhat codebases, complex deployment graphs with many interdependencies, or teams that prefer JavaScript/TypeScript tooling. The most important property of either: idempotent deployments (running the script twice doesn't deploy twice).",
+          "Both are production-ready. Foundry scripts suit teams that already test with Foundry, since everything stays in one toolchain. Hardhat Ignition suits teams with existing Hardhat codebases, deployments where many contracts depend on each other, or a preference for JavaScript/TypeScript tooling. Whichever you choose, the most important property is idempotency: running the script twice should not deploy everything twice.",
       },
     ],
     cta: {
@@ -986,7 +986,7 @@ const faqHubs = [
     content: [
       {
         type: "featuredAnswer",
-        text: "DeFi protocol architecture terms for senior engineers: Abstract Account (EIP-7702/ERC-4337 programmable validation), Clone Factory (EIP-1167 minimal proxies), Dead Shares (ERC-4626 inflation attack prevention), Flash Accounting (deferred token transfers), Hook (Uniswap V4 lifecycle custom logic), Reentrancy Guard (state variable preventing reentrancy), and Timelock (governance delay mechanism).",
+        text: "DeFi protocol architecture terms for senior engineers: Abstract Account (programmable transaction validation under EIP-7702/ERC-4337), Clone Factory (cheap contract copies via EIP-1167 minimal proxies), Dead Shares (protection against ERC-4626 inflation attacks), Flash Accounting (token transfers settled at the end of a transaction), Hook (custom logic at set points in a Uniswap V4 pool's lifecycle), Reentrancy Guard (a lock that blocks reentrant calls) and Timelock (a delay on governance actions).",
       },
       {
         type: "heading",
@@ -994,7 +994,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "An EVM concept under EIP-7702 and ERC-4337 where accounts have programmable validation logic rather than requiring ECDSA signatures from a specific key.",
+        text: "An account whose rules for approving transactions are set by code, instead of requiring an ECDSA signature from one specific key. EIP-7702 and ERC-4337 bring this model to the EVM. For example, an account can require two signers before it acts.",
       },
       {
         type: "heading",
@@ -1002,7 +1002,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "A pattern using EIP-1167 minimal proxy contracts to deploy many identical copies of a contract cheaply — each clone delegatecalls to a single implementation.",
+        text: "A pattern for deploying many identical copies of a contract cheaply, using EIP-1167 minimal proxies. Each clone is a tiny contract that forwards every call, by delegatecall, to one shared implementation.",
       },
       {
         type: "heading",
@@ -1010,7 +1010,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "Initial shares minted to the zero address or a dead address to prevent ERC-4626 inflation attacks by ensuring the initial exchange rate is near 1:1.",
+        text: "A small number of vault shares minted at launch to the zero address or another dead address, where no one can use them. They keep the initial exchange rate near 1:1. This blocks ERC-4626 inflation attacks, in which an attacker inflates the share price so later deposits round down to zero shares.",
       },
       {
         type: "heading",
@@ -1018,7 +1018,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "A pattern (used in Uniswap V4 hooks) deferring token transfers until the end of a transaction and verifying balances at the end, enabling more complex multi-step operations with a single token transfer.",
+        text: "A pattern, used in Uniswap V4 hooks, that delays token transfers until the end of a transaction and then checks the final balances. This allows complex multi-step operations with a single token transfer.",
       },
       {
         type: "heading",
@@ -1026,7 +1026,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "A contract attached to a liquidity pool that executes custom logic at specific points in a swap's lifecycle (before/after swap, before/after liquidity modification).",
+        text: "A contract attached to a liquidity pool that runs custom logic at set points in a swap's lifecycle: before or after a swap, and before or after liquidity is added or removed.",
       },
       {
         type: "heading",
@@ -1034,7 +1034,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "A state variable (or OpenZeppelin's ReentrancyGuard modifier) preventing a contract function from being called again before it finishes executing.",
+        text: "A lock, built from a state variable or OpenZeppelin's ReentrancyGuard modifier, that stops a contract function from being called again before it finishes running.",
       },
       {
         type: "heading",
@@ -1042,7 +1042,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "A governance mechanism delaying execution of sensitive operations (parameter changes, upgrades) by a fixed time period, giving users advance warning to exit if they disagree.",
+        text: "A governance mechanism that delays sensitive operations, such as parameter changes or upgrades, by a fixed period. The delay gives users advance warning, so they can exit if they disagree.",
       },
     ],
     faqs: [],

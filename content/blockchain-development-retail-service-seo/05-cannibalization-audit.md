@@ -34,7 +34,7 @@
 
 No old-format `/blockchain-development-retail/` links in `data/services.ts` or `data/industries.js`. Not referenced in `config/description-overrides.ts`, nav, footer, `content/gsc-keywords` or other registered source markdown.
 
-Planning docs only (note, no action required): `content/blockchain-development-retail-seo/01` ~88, `03` ~70, `05` ~9, ~27, ~34, `08` ~274, `09` ~69, ~77, `10` ~94, `README` ~15, ~57, ~82; `content/crypto-payment-gateway-development-seo/05` ~23, ~40, ~51; `BLOCKCHAIN_SEO_FIX_REPORT.md` ~747.
+Planning docs only (note, no action required): `content/blockchain-development-retail-seo/01` ~88, `03` ~70, `05` ~9, ~27, ~34, `08` ~274, `09` ~69, ~77, `10` ~94, `README` ~15, ~57, ~82; `content/crypto-payment-gateway-development-seo/05` ~23, ~40, ~51; `md/BLOCKCHAIN_SEO_FIX_REPORT.md` ~747.
 
 ## 4. Keyword ownership
 

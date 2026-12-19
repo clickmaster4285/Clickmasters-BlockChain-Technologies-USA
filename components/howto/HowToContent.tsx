@@ -149,7 +149,7 @@ export default function HowToContent({
                               {i + 1}
                             </div>
 
-                            <h2 className="text-lg font-black">{step.title}</h2>
+                            <h3 className="text-lg font-black">{step.title}</h3>
                           </div>
 
                           <p className="leading-7 break-words text-silver">

@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "crypto wallet development" (/services/crypto-wa
 No [CONFIRM] items are in this file. Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; Fireblocks partnership (real, /partners). Devices are phrased as "devices such as…", not as named past integrations. Not used: client names, prices, SLAs, 24/7, uptime, awards. External facts are dated and sourced (file 06).
 -->
 
-# Hardware Wallet Integration: Ledger, Trezor and QR Signers, With Clear Signing
+# Hardware Wallet Integration: Ledger, Trezor and QR Signers
 
 **Hardware wallet integration connects your wallet app, exchange, custody console or dApp to a separate signing device, so private keys never leave the device and the user approves each transaction on the device's own screen. We build those integrations for devices such as Ledger, Trezor, Keystone and GridPlus Lattice1: device discovery and transport, address derivation and on-device verification, transaction and message signing, clear signing metadata so the device shows what is being approved, and the error handling and testing that make it work for real users.**
 

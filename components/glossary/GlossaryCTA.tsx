@@ -18,6 +18,12 @@ export default function GlossaryCTA({
   };
   compact?: boolean;
 }) {
+  // The compact variant is an in-content promo near the top of the page, not
+  // a section of the document: it uses its own title and a <p>, so it does
+  // not repeat the closing CTA's H2 higher up the page.
+  const Heading = compact ? "p" : "h2";
+  const heading = compact ? title : cta.title || title;
+  const body = compact ? description : cta.description || description;
   return (
     <section
       className={`relative overflow-hidden rounded-[2rem] bg-gradient-to-r from-amber-base via-amber-light to-amber-base text-bg-base ${
@@ -33,22 +39,22 @@ export default function GlossaryCTA({
           Expert Guidance
         </div>
 
-        <h2
+        <Heading
           className={`mt-5 max-w-4xl font-black leading-tight ${
             compact
               ? "text-2xl sm:text-3xl"
               : "text-3xl sm:text-4xl md:text-5xl"
           }`}
         >
-          {cta.title || title}
-        </h2>
+          {heading}
+        </Heading>
 
         <p
           className={`mt-5 max-w-3xl text-bg-base/80 ${
             compact ? "text-sm leading-7" : "text-base leading-8 md:text-lg"
           }`}
         >
-          {cta.description || description}
+          {body}
         </p>
 
         <div className="mt-8 flex w-full flex-col items-center justify-center gap-3 sm:flex-row sm:flex-wrap">

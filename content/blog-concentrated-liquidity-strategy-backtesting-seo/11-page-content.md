@@ -1,4 +1,4 @@
-# How to Backtest Concentrated Liquidity Strategies: Fees, Impermanent Loss, LVR and Rebalancing Costs
+# How to Backtest Concentrated Liquidity Strategies: Fees, IL and LVR
 
 A Uniswap v3 position shows 147% APR. Thirty days later it has earned $10,153 in fees on $100,000, it is worth $5,076 less than the tokens it started with, and a fair benchmark says it gave up $6,307 to arbitrageurs. Was the strategy good? None of these numbers answers that alone, and two of them cannot be added together.
 

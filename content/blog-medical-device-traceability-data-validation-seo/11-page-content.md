@@ -1,4 +1,4 @@
-# How to Validate Medical Device Traceability Data Before Blockchain Integration
+# How to Validate Medical Device Traceability Data for Blockchain
 
 A quality engineer pulls a lot number from a supplier's nonconformance notice and asks a simple question: which finished devices used it, and where did they ship? The answer depends on five systems. The supplier portal spells the lot one way, receiving entered it another way, the manufacturing execution system linked it to a work order, the label printer encoded the finished lot inside a barcode, and the ERP recorded the shipment. If those records disagree, putting them on a shared ledger will not fix them. It will make the disagreement permanent and easier for every partner to see.
 

@@ -246,9 +246,9 @@ export default function ResourceCollections({
                   </div>
 
                   {/* Title */}
-                  <h2 className="mt-8 text-2xl font-black leading-tight tracking-[-0.035em] text-white transition-colors duration-300 group-hover:text-amber-50 sm:text-[1.7rem]">
+                  <h3 className="mt-8 text-2xl font-black leading-tight tracking-[-0.035em] text-white transition-colors duration-300 group-hover:text-amber-50 sm:text-[1.7rem]">
                     {collection.title}
-                  </h2>
+                  </h3>
 
                   {collection.description && (
                     <p className="mt-4 text-sm font-medium leading-7 text-[#8997ab]">

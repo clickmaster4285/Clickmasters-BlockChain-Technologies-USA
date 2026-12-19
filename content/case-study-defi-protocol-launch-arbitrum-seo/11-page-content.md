@@ -1,35 +1,35 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
-SEO title: DeFi Vault Launch on Arbitrum: $15M TVL in 90 Days | Clickmasters
-Meta description: How we built and launched an audited ERC-4626 yield vault on Arbitrum with Aave, Compound and Morpho strategies, and how it reached $15.2M TVL in 90 days.
+SEO title: DeFi Vault Launch on Arbitrum: Illustrative ERC-4626 Build | Clickmasters
+Meta description: Illustrative scenario: how we would build and launch an audited ERC-4626 yield vault on Arbitrum with Aave, Compound and Morpho strategies.
 URL: /case-studies/case-study-defi-protocol-launch-arbitrum
 Breadcrumb: Home › Case Studies › DeFi Protocol Launch on Arbitrum
 Primary keyword: DeFi protocol launch case study
 Items marked [CONFIRM] are stripped from the published page by scripts/content-pages/build.mjs; resolve them before relying on the claim.
 -->
 
-# DeFi Protocol Launch on Arbitrum: Yield Vault at $15.2M TVL in 90 Days
+# DeFi Protocol Launch on Arbitrum: An Illustrative Yield Vault Build
 
-**A DeFi startup asked us to build and launch a yield optimization vault on Arbitrum: one deposit, automatically allocated and compounded across Aave, Compound and Morpho.** We built it to the ERC-4626 vault standard, put upgrades behind a 48-hour timelock and a 3-of-5 multisig, and had the code independently audited before mainnet. Ninety days after launch the vault held $15.2 million from 862 depositors, and the standard interface had opened its largest single source of deposits.
+**This is an illustrative scenario, not a past client project. It shows how we would build and launch a yield optimization vault on Arbitrum: one deposit, automatically allocated and compounded across Aave, Compound and Morpho.** The vault follows the ERC-4626 standard, upgrades sit behind a 48-hour timelock and a 3-of-5 multisig, and we would recommend an independent audit before mainnet. The standard interface is also designed to make the vault easy for yield aggregators to list.
 
-**[Book a Free Strategy Call](/contact)** · [See the results](#90-day-results)
+**[Book a Free Strategy Call](/contact)** · [See what to measure](#what-to-measure)
 
-- Built on Arbitrum One as an ERC-4626 vault with pluggable Aave, Compound and Morpho strategies
-- 22 weeks from kickoff to mainnet; $195,000 development plus a $45,000 independent audit
-- $15.2M TVL, 862 depositors and $9,300 cumulative protocol revenue at day 90
+- Arbitrum One, as an ERC-4626 vault with pluggable Aave, Compound and Morpho strategies
+- Timelocked upgrades, a multisig admin and a Morpho-specific circuit breaker
+- Cost and timeline depend on scope and audit choice ([our cost guides](/cost))
 
-> - **What it is:** a case study of a yield vault on Arbitrum, from architecture and security controls to audit, launch and the first 90 days of growth.
+> - **What it is:** an illustrative walkthrough of a yield vault on Arbitrum, from architecture and security controls to audit and launch.
 > - **Who it is for:** DeFi founders planning a vault or yield product, and teams deciding how to split a launch budget between security and distribution.
-> - **Key lesson:** a standard interface is a growth channel. Because the vault followed ERC-4626, a yield aggregator could list it without custom work, and that listing supplied $3.2 million of the $7.4 million TVL at day 60.
+> - **Key lesson:** a standard interface is a growth channel. A vault that follows ERC-4626 exactly can be listed by yield aggregators without custom work.
 
 ---
 
-## The Client and the Goal
+## The Scenario and the Goal
 
-The client was an early-stage DeFi startup. This is an illustrative scenario, so the client is not named. The product idea was simple for users: deposit once, and the vault moves the funds between lending markets and compounds the yield, so nobody has to claim and redeposit rewards by hand.
+In this scenario, an early-stage DeFi startup wants a product that is simple for users: deposit once, and the vault moves the funds between lending markets and compounds the yield, so nobody has to claim and redeposit rewards by hand.
 
-The brief had four requirements:
+The brief has four requirements:
 
 1. **Several yield sources:** Aave, Compound and Morpho at launch, with room to add more without migrating deposits.
 2. **No single key** that could move funds or upgrade the contracts.
@@ -48,7 +48,7 @@ The brief had four requirements:
 | Emergency control | Emergency pause with a 1-hour timelock | A defined, short path to stop the vault if a dependency fails |
 | Chain | Arbitrum One | Low fees for frequent harvests and small deposits |
 
-The [ERC-4626 standard](https://eips.ethereum.org/EIPS/eip-4626) defines how a vault takes deposits, issues shares and converts between the two. Following it exactly, rather than writing a custom interface, mattered more for growth than any feature we added. We explain why under [What Drove TVL Growth](#what-drove-tvl-growth).
+The [ERC-4626 standard](https://eips.ethereum.org/EIPS/eip-4626) defines how a vault takes deposits, issues shares and converts between the two. Following it exactly, rather than writing a custom interface, is likely to matter more for growth than any extra feature. We explain why under [How the Design Supports Growth](#how-the-design-supports-growth).
 
 ## Technical Implementation
 
@@ -58,52 +58,54 @@ Every strategy contract exposes the same small set of functions: deploy assets, 
 
 ### Share accounting
 
-Share-based vaults have a well-known weak point: the first deposits. An attacker who donates assets to a nearly empty vault can inflate the share price so the next depositor receives too few shares. [OpenZeppelin's ERC-4626 documentation](https://docs.openzeppelin.com/contracts/5.x/erc4626) describes this inflation attack and a virtual-offset defense. We tested the vault's share math against this attack, along with rounding on deposits and withdrawals, before the audit.
+Share-based vaults have a well-known weak point: the first deposits. An attacker who donates assets to a nearly empty vault can inflate the share price so the next depositor receives too few shares. [OpenZeppelin's ERC-4626 documentation](https://docs.openzeppelin.com/contracts/5.x/erc4626) describes this inflation attack and a virtual-offset defense. The vault's share math would be tested against this attack, along with rounding on deposits and withdrawals, before the audit.
 
 ### Morpho strategy circuit breaker
 
 Aave and Compound can pause their own markets in an emergency. Morpho Blue cannot. Its markets are permissionless and [immutable once deployed](https://docs.morpho.org/learn/concepts/blue/), oracle included, and there is no pause to fall back on. If a Morpho market's oracle failed, the vault would keep sending funds to it.
 
-We added a separate circuit breaker inside the Morpho strategy. It checks the health of the market's oracle on its own and, if a check fails, stops new allocation to Morpho while the Aave and Compound strategies keep running. Depositors keep earning from the healthy sources instead of the whole vault stopping.
+The design adds a separate circuit breaker inside the Morpho strategy. It checks the health of the market's oracle on its own and, if a check fails, stops new allocation to Morpho while the Aave and Compound strategies keep running. Depositors keep earning from the healthy sources instead of the whole vault stopping.
 
 ### Upgrades, keys and audit
 
-The vault and strategies sit behind a UUPS proxy. Upgrades go through a 48-hour timelock controlled by a 3-of-5 Safe multisig, and an emergency pause runs on a 1-hour timelock. An independent audit firm reviewed the contracts before mainnet; the audit cost $45,000 of the budget. See our [smart contract audit process](/process/smart-contract-audit-process) for how we prepare code for review.
+The vault and strategies sit behind a UUPS proxy. Upgrades go through a 48-hour timelock controlled by a 3-of-5 Safe multisig, and an emergency pause runs on a 1-hour timelock. We recommend an independent audit firm review the contracts before mainnet, budgeted from the start. See our [smart contract audit process](/process/smart-contract-audit-process) for how we prepare code for review.
 
 ### Keepers and launch
 
-Chainlink Automation keepers trigger harvests, so compounding does not depend on a team member being online. After launch the team published weekly oracle health reports and daily TVL figures on a public Dune dashboard.
+Chainlink Automation keepers trigger harvests, so compounding does not depend on a team member being online. After launch, the plan is to publish regular oracle health reports and TVL figures on a public dashboard such as Dune.
 
-## 90-Day Results
+## What to Measure
 
-| Metric | Day 30 | Day 60 | Day 90 |
-|---|---|---|---|
-| Total value locked (TVL) | $2.1M | $7.4M | $15.2M |
-| Unique depositors | 189 | 412 | 862 |
-| Protocol revenue (cumulative) | $600 | $3,200 | $9,300 |
-| APY delivered to users | 5.8% | 6.2% | 5.9% |
+No live results are claimed for this illustrative scenario. These are the metrics we would track after launch.
 
-Modeled figures for this illustrative scenario, covering the first 90 days after launch. TVL grew about 7× between day 30 and day 90, and depositors about 4.5×, while the yield paid to users stayed close to 6%. Protocol revenue is the vault's 10% performance fee on yield earned, so it grows with TVL.
+| Metric | How to measure it | Why it matters |
+|---|---|---|
+| Total value locked (TVL) | Vault `totalAssets()` over time, tracked on a public dashboard | Shows whether deposits are growing and how fast caps can rise |
+| Unique depositors | Distinct addresses holding vault shares | Separates broad adoption from a few large deposits |
+| Deposits by source | Share of deposits arriving through aggregator contracts versus direct users | Tests whether ERC-4626 compliance works as a distribution channel |
+| Net APY to users | Change in share price over time, after fees | The product's core promise to depositors |
+| Protocol revenue | Performance fee collected on harvested yield | Shows whether the vault can fund its own operations |
+| Circuit-breaker and oracle events | Strategy event logs and oracle health checks | Confirms the Morpho safeguard fires when intended |
 
-**Development cost:** $240,000 ($195,000 development plus $45,000 for the independent security audit). **Timeline:** 22 weeks.
+Cost and timeline depend on the number of strategies, security controls and audit scope. See [our cost guides](/cost) and [example engagements](/example-engagements).
 
-## What Drove TVL Growth
+## How the Design Supports Growth
 
-### A standard interface that aggregators could list
+### A standard interface that aggregators can list
 
-Yield aggregators route deposits to whichever vault pays most, but only to vaults they can integrate. Because this vault implemented ERC-4626 exactly, an aggregator could add it like any other compliant vault. A yield aggregator listed it in week 6, and that listing accounted for $3.2 million of the $7.4 million TVL at day 60.
+Yield aggregators route deposits to whichever vault pays most, but only to vaults they can integrate. Because this vault implements ERC-4626 exactly, an aggregator can add it like any other compliant vault. The aim is for aggregator listings to become a distribution channel without custom integration work.
 
 ### Public data instead of marketing
 
-Weekly oracle health reports and a daily TVL dashboard let depositors check the vault for themselves. In the client's view, this built trust faster than paid promotion did.
+Regular oracle health reports and a TVL dashboard let depositors check the vault for themselves. The intent is to build trust with data depositors can verify rather than with paid promotion.
 
 ## What Other DeFi Teams Can Take From This
 
-1. **Follow the standard exactly.** ERC-4626 compliance turned aggregators into a distribution channel at no extra cost.
+1. **Follow the standard exactly.** ERC-4626 compliance lets aggregators act as a distribution channel at no extra integration cost.
 2. **Plan for dependencies that cannot pause.** Each yield source has different emergency controls; design a circuit breaker for the ones that have none.
 3. **Make upgrades slow and visible.** A 48-hour timelock and a multisig give users time to react and remove single-key risk.
-4. **Budget the audit from day one.** Here it was about 19% of the total cost and was scheduled before launch, not after.
-5. **Publish your numbers.** Open oracle and TVL data answered depositor questions before they were asked.
+4. **Budget the audit from day one.** Schedule it before launch, not after.
+5. **Publish your numbers.** Open oracle and TVL data answers depositor questions before they are asked.
 
 ## Related Pages
 
@@ -120,21 +122,21 @@ Weekly oracle health reports and a daily TVL dashboard let depositors check the 
 
 ERC-4626 is the Ethereum standard for tokenized vaults. It defines how a vault accepts deposits, issues shares and converts shares back to assets. Wallets, dashboards and yield aggregators that support the standard can work with any compliant vault without custom integration.
 
-### How did the vault reach $15M TVL in 90 days?
+### Why does ERC-4626 compliance help a vault grow?
 
-Two things drove it. A yield aggregator listed the vault in week 6 because it was ERC-4626 compliant, which brought $3.2 million of the $7.4 million TVL at day 60. Public oracle health reports and a daily TVL dashboard also gave depositors data they could check themselves.
+Yield aggregators can only route deposits to vaults they can integrate. A vault that follows ERC-4626 exactly can be listed without custom work, so aggregators can become a source of deposits. Public oracle health reports and a TVL dashboard also give depositors data they can check themselves.
 
-### How did you handle Morpho having no pause mechanism?
+### How do you handle Morpho having no pause mechanism?
 
-Morpho Blue markets are permissionless and cannot be paused, unlike Aave and Compound markets. We added a circuit breaker in the Morpho strategy contract that monitors the market's oracle health independently and can stop allocation to Morpho while the Aave and Compound strategies keep operating.
+Morpho Blue markets are permissionless and cannot be paused, unlike Aave and Compound markets. The design adds a circuit breaker in the Morpho strategy contract that monitors the market's oracle health independently and can stop allocation to Morpho while the Aave and Compound strategies keep operating.
 
-### How were upgrades and admin keys secured?
+### How are upgrades and admin keys secured?
 
 The contracts use a UUPS upgradeable proxy behind a 48-hour timelock, and the admin role is a 3-of-5 Safe multisig. No single key can move funds or push an upgrade, and every upgrade is visible on-chain two days before it takes effect.
 
-### What did the launch cost and how long did it take?
+### What does a vault launch like this cost?
 
-$240,000 over 22 weeks: $195,000 for development and $45,000 for the independent security audit. See [example engagements](/example-engagements) for typical budgets.
+It depends on scope: the number of strategies, the security controls and the audit firm chosen. See [our cost guides](/cost) and [example engagements](/example-engagements) for typical budgets.
 
 ### What do keepers do in a yield vault?
 

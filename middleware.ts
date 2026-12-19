@@ -18,6 +18,9 @@ const FILTER_KEYS = new Set(["category", "letter", "search", "page"]);
 const QUERY_KEYS = ["page", "category", "letter", "search"] as const;
 const LISTING_REWRITE_HEADER = "x-listing-path-rewrite";
 
+/** Listings shown on one page; /<hub>/page/<n> goes back to the hub. */
+const UNPAGINATED_LISTINGS = new Set(["services", "calculators", "resources"]);
+
 export function middleware(request: NextRequest) {
   const { pathname, searchParams } = request.nextUrl;
 
@@ -63,7 +66,12 @@ export function middleware(request: NextRequest) {
       ? `/services${normalizedPath.slice("/service".length)}`
       : undefined;
   const contentMove = CONTENT_REDIRECTS[normalizedPath];
-  const movedTo = contentMove ?? servicesMove;
+  // /service/page/<n> is not paginated either: straight to /services.
+  const movedTo =
+    contentMove ??
+    (servicesMove && /^\/services\/page\/[^/]+$/.test(servicesMove)
+      ? "/services"
+      : servicesMove);
 
   if (movedTo || pathname !== lowerPath) {
     const url = request.nextUrl.clone();
@@ -158,13 +166,36 @@ export function middleware(request: NextRequest) {
     if (valid && index === segments.length) {
       const url = request.nextUrl.clone();
 
+      // Page and category filters are static routes (app/<hub>/page/[n],
+      // app/<hub>/category/[category]); only send their canonical form
+      // there, in one hop: /<hub>[/category/<slug>][/page/<n>], no page 1.
+      if (!params.has("letter") && !params.has("search")) {
+        const page = params.get("page");
+        if (page !== null && !/^\d+$/.test(page)) return NextResponse.next();
+        const pageNumber = page === null ? 1 : Number(page);
+        const category = params.get("category");
+        const canonical = [
+          segments[0],
+          ...(category ? ["category", category] : []),
+          ...(pageNumber > 1 && !UNPAGINATED_LISTINGS.has(segments[0])
+            ? ["page", String(pageNumber)]
+            : []),
+        ].join("/");
+        if (`/${canonical}` === pathname) return NextResponse.next();
+        url.pathname = `/${canonical}`;
+        url.search = "";
+        return NextResponse.redirect(url, 301);
+      }
+
       if (redirectCategory) {
         url.pathname = `/${canonicalSegments.join("/")}`;
         url.search = "";
         return NextResponse.redirect(url, 301);
       }
 
-      url.pathname = `/${segments[0]}`;
+      // Letter and search filters depend on the value: render them on demand
+      // through the hub's internal filter route (app/<hub>/filter).
+      url.pathname = `/${segments[0]}/filter`;
       url.search = params.toString();
       const requestHeaders = new Headers(request.headers);
       requestHeaders.set(LISTING_REWRITE_HEADER, "1");

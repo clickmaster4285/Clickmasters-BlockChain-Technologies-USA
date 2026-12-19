@@ -18,11 +18,11 @@
 
 - **SEO title (498px):** Concentrated Liquidity Backtesting Guide | Clickmasters (via config/title-overrides-2026.ts; the meta title "How to Backtest Concentrated Liquidity Strategies" measured 575px with the brand and lost it)
 - **Meta description (151):** How to backtest concentrated liquidity LP strategies: event data, fees after protocol fees, IL vs LVR, rebalancing costs, stress tests and overfitting.
-- **H1 (100):** How to Backtest Concentrated Liquidity Strategies: Fees, Impermanent Loss, LVR and Rebalancing Costs
+- **H1 (100):** How to Backtest Concentrated Liquidity Strategies: Fees, IL and LVR
 
 ## Files changed outside this package
 
-- scripts/content-pages/pages.mjs (entry), data/content-pages/blog-concentrated-liquidity-strategy-backtesting.json (generated), data/content-pages/index.ts (require), data/content-pages/paths.json (path), data/blogs.ts (entry), config/title-overrides-2026.ts, BlogUrls.md.
+- scripts/content-pages/pages.mjs (entry), data/content-pages/blog-concentrated-liquidity-strategy-backtesting.json (generated), data/content-pages/index.ts (require), data/content-pages/paths.json (path), data/blogs.ts (entry), config/title-overrides-2026.ts, md/BlogUrls.md.
 - Inbound links: content/concentrated-liquidity-market-making-seo/11-page-content.md + its JSON (one Related bullet); content/blog-uniswap-v3-price-range-seo/11-page-content.md + its JSON (one Related bullet); data/services.ts relatedGuides on the IL and yield pages.
 - build.mjs side effects on ~85 unrelated JSONs were reverted. The CL service JSON's "Founded in 2022" line (hand-edited in the committed JSON; the generator writes "Building blockchain systems since 2022") was kept as committed.
 

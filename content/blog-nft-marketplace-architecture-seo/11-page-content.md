@@ -12,7 +12,7 @@ Author: Clickmasters Blockchain Team · Published 12 December 2026
 Company claims: none. No benchmarks, volumes or client results.
 -->
 
-# NFT Marketplace Architecture Explained: Smart Contracts, Indexers, Off-Chain Orders and Settlement
+# NFT Marketplace Architecture Explained: Contracts, Indexers, Orders
 
 **An NFT marketplace is a trading system split between the blockchain and ordinary servers. On-chain, NFT contracts record ownership and a settlement contract moves tokens and payment when a trade executes. Off-chain, sellers sign orders without paying gas, an order book stores them, an indexer turns blockchain events into searchable data, and a metadata service caches names, images and traits. The hard parts are keeping off-chain data consistent with the chain, including during chain reorganisations, and making sure that what a user signs is exactly what settles.**
 

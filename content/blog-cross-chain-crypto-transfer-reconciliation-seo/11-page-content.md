@@ -1,4 +1,4 @@
-# How to Reconcile Cross-Chain Crypto Transfers for Tax Reporting: Bridge Matching, Fees and Cost Basis
+# How to Reconcile Cross-Chain Crypto Transfers for Tax Reporting
 
 A customer moves tokens from Ethereum to Base through a bridge. Their tax report now shows a sale on Ethereum with a large gain and, on Base, an acquisition with no purchase history. Nothing was sold. The reporting system saw two unrelated transactions on two chains and had no evidence that they were the same position moving.
 

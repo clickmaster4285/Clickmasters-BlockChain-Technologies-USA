@@ -2,5 +2,5 @@
   "key": "blog-crypto-travel-rule-implementation",
   "source": "blog-crypto-travel-rule-implementation-seo/11-page-content.md",
   "path": "/blogs/crypto-travel-rule-implementation",
-  "note": "Authoritative entry in scripts/content-pages/pages.mjs; also data/content-pages/index.ts, data/blogs.ts, BlogUrls.md."
+  "note": "Authoritative entry in scripts/content-pages/pages.mjs; also data/content-pages/index.ts, data/blogs.ts, md/BlogUrls.md."
 }

@@ -20,6 +20,6 @@
 | 11-page-content.md | Live source of the page |
 | registration.json | Where the page is registered |
 
-**Implementation:** `scripts/content-pages/pages.mjs` (entry `blog-food-cold-chain-temperature-excursions`) → `data/content-pages/blog-food-cold-chain-temperature-excursions.json`, `paths.json`, `data/content-pages/index.ts`; listing entry in `data/blogs.ts`; URL in `BlogUrls.md`. Images: `scripts/content-images/pages/blog-food-cold-chain-temperature-excursions.mjs` → `public/images/blogs/food-cold-chain-temperature-excursions/`.
+**Implementation:** `scripts/content-pages/pages.mjs` (entry `blog-food-cold-chain-temperature-excursions`) → `data/content-pages/blog-food-cold-chain-temperature-excursions.json`, `paths.json`, `data/content-pages/index.ts`; listing entry in `data/blogs.ts`; URL in `md/BlogUrls.md`. Images: `scripts/content-images/pages/blog-food-cold-chain-temperature-excursions.mjs` → `public/images/blogs/food-cold-chain-temperature-excursions/`.
 
 Operational and technical guidance, not legal, regulatory or food safety advice. The service page was not changed (per brief).

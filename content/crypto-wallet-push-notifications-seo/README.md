@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/crypto-wallet-push-notifications.mjs` → 
 
 - **SEO title (47):** Crypto Wallet Push Notifications | Clickmasters (was the 71-character legacy title)
 - **Meta description (152):** Crypto wallet push notifications: on-chain event monitoring, APNs and FCM delivery, reorg-safe transaction alerts, security alerts and private payloads.
-- **H1:** Crypto Wallet Push Notifications: Transaction Alerts, Security Alerts and Privacy
+- **H1:** Crypto Wallet Push Notifications: Transaction and Security Alerts
 
 ## Key decisions
 

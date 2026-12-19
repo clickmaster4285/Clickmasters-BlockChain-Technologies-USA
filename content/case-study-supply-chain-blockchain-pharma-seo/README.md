@@ -7,5 +7,5 @@
 Files 01–11 as in the other packages; `registration.json` holds the metadata used to register the page.
 
 - **Title:** DSCSA Blockchain Case Study: 90% Lower Audit Cost | Clickmasters
-- **H1:** Pharmaceutical Supply Chain: DSCSA Traceability on Hyperledger Fabric and 90% Lower Audit Cost
+- **H1:** Pharmaceutical Supply Chain: DSCSA Traceability on Hyperledger Fabric
 - **SEO score:** 35 → 86 (best competitor 56)

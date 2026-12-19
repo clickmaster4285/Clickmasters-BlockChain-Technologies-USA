@@ -15,7 +15,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-brief-delivery-method)
 
-- Building blockchain systems since 2022 [CONFIRM]
+- Founded in 2022 [CONFIRM]
 - Evidence rules and bar opinions mapped
 - Hashes on-chain, client documents off-chain
 - You own the code, keys and accounts
@@ -157,7 +157,7 @@ A blockchain record that lawyers cannot reach from their own tools will not be u
 | Smart contracts on a public chain | DAO governance, digital asset escrow, royalty splits | Contract audits, upgrade rules, key control, entity and securities law |
 | Hybrid: permissioned records anchored to a public chain | Privacy among parties plus public, independent timestamps | Two systems to run and certify |
 
-For a broader view, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain-enterprise). Who controls keys, funds and confidential data matters more than the chain.
+For a broader view, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain). Who controls keys, funds and confidential data matters more than the chain.
 
 ## US Regulatory and Legal Requirements
 

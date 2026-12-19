@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-disaster-recovery-planning.mjs`
 
 - **SEO title (52):** Blockchain Disaster Recovery Planning | Clickmasters (was "Blockchain Disaster Recovery Planning — Node Failure and Network Partition Response", 82 chars)
 - **Meta description (148):** Blockchain disaster recovery planning: recovery targets for nodes and data, signer and key recovery, pause runbooks, RPC failover and tested drills.
-- **H1:** Blockchain Disaster Recovery Planning: Keys, Nodes, Contracts and Drills
+- **H1:** Blockchain Disaster Recovery Planning: Keys, Nodes and Contracts
 
 ## Key decisions
 

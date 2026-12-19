@@ -7,6 +7,6 @@
 Files 01–11 as in the other packages; `registration.json` holds the metadata used to register the page.
 
 - **Title:** DeFi Yield Aggregator Case Study: $28M TVL | Clickmasters
-- **H1:** DeFi Yield Aggregator: $28.4M TVL, Zero Incidents, Critical Harvest Bug Fixed Before Launch
+- **H1:** DeFi Yield Aggregator: A Harvest Bug Caught Before Launch
 - **SEO score:** 37 → 86 (best competitor 50)
 - **Flags:** exploit-path wording, pool names, APY composition (06)

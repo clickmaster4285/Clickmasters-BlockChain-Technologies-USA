@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "blockchain grant management", "restricted funds
 Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code only), four ways to work, written scope and estimate after a first call. No nonprofits, processors or platforms claimed as clients or partners; every named organization is a public example with no relationship. Price: labelled starting points copied from /cost/blockchain-development-cost, /cost/nft-development-cost and /cost/enterprise-blockchain-cost. Not tax, legal or accounting advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
-# Blockchain for Nonprofit Donor Engagement: Crypto Donations, Receipts and Impact Updates
+# Blockchain for Nonprofit Donor Engagement: Donations and Receipts
 
 **Blockchain for nonprofit donor engagement means using digital assets and shared records in the parts of fundraising donors see: accepting crypto donations with the right receipts and IRS paperwork, impact updates donors can check for themselves, and giving badges that mark taking part without becoming something to trade. We build these for US nonprofits and the agencies and platforms that serve them, connected to the donor CRM and accounting systems you already use. Your tax adviser and counsel decide the rules; the system applies them the same way every time. Nothing on this page is tax, legal or accounting advice.**
 

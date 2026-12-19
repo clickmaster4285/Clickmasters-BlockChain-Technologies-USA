@@ -12,6 +12,8 @@ import {
 } from "lucide-react";
 import type { ContentTag } from "@/lib/content-types";
 import type { ToolCardData, ToolData } from "@/lib/tools";
+import { INDEXABLE_LISTING_CATEGORIES } from "@/config/listing-categories";
+import { slugifyCategory } from "@/lib/pagination";
 
 export default function ToolSidebar({
   item,
@@ -24,6 +26,15 @@ export default function ToolSidebar({
 }) {
   const category =
     item?.category || item?.type || item?.group || "Blockchain Tool";
+
+  // Link the category to its listing page when that page is indexable
+  // (other category URLs 301 to /tools), e.g. /tools/category/checklist.
+  const categorySlug = slugifyCategory(String(category));
+  const categoryHref = (INDEXABLE_LISTING_CATEGORIES["/tools"] ?? []).includes(
+    categorySlug,
+  )
+    ? `/tools/category/${categorySlug}`
+    : null;
 
   const faqs = item?.faqs || item?.faq || [];
 
@@ -42,9 +53,9 @@ export default function ToolSidebar({
               Expert Support
             </div>
 
-            <h2 className="mt-4 text-2xl font-black leading-tight text-text-primary">
+            <p className="mt-4 text-2xl font-black leading-tight text-text-primary">
               Need help applying this tool?
-            </h2>
+            </p>
 
             <p className="mt-3 text-sm leading-7 text-silver">
               Get practical guidance on how to use the results for your
@@ -74,9 +85,9 @@ export default function ToolSidebar({
                 Tool Summary
               </p>
 
-              <h2 className="mt-1 text-lg font-black text-text-primary">
+              <p className="mt-1 text-lg font-black text-text-primary">
                 Quick details
-              </h2>
+              </p>
             </div>
           </div>
 
@@ -97,7 +108,16 @@ export default function ToolSidebar({
               </span>
 
               <strong className="max-w-[150px] text-right text-amber-base">
-                {category}
+                {categoryHref ? (
+                  <Link
+                    href={categoryHref}
+                    className="underline-offset-4 hover:underline"
+                  >
+                    {category}
+                  </Link>
+                ) : (
+                  category
+                )}
               </strong>
             </div>
 

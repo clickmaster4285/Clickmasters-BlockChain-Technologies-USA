@@ -661,9 +661,9 @@ export const comparisons = [
   {
     id: 9,
     slug: "case-study-defi-protocol-launch-arbitrum",
-    title: "Case Study: DeFi Protocol Launch — $15M TVL in 90 Days on Arbitrum",
+    title: "DeFi Vault Launch on Arbitrum: Illustrative ERC-4626 Build",
     excerpt:
-      "Yield optimization vault launched on Arbitrum. $15M TVL in 90 days. Independent audit. 3-of-5 Gnosis Safe governance. Here is exactly how it was built.",
+      "An illustrative ERC-4626 yield vault on Arbitrum with pluggable Aave, Compound and Morpho strategies, timelocked upgrades and a multisig admin.",
     category: "Case Studies",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -672,16 +672,11 @@ export const comparisons = [
     hero: {
       badge: "CASE STUDY",
       title:
-        "Case Study: DeFi Protocol Launch — $15M TVL in 90 Days on Arbitrum",
+        "DeFi Vault Launch on Arbitrum: Illustrative ERC-4626 Build",
       description:
-        "Yield optimization vault launched on Arbitrum. $15M TVL in 90 days. Independent audit. 3-of-5 Gnosis Safe governance. Here is exactly how it was built.",
+        "An illustrative ERC-4626 yield vault on Arbitrum with pluggable Aave, Compound and Morpho strategies, timelocked upgrades and a multisig admin.",
     },
-    credibility: [
-      "ERC-4626 compliant vault",
-      "Pluggable strategy system",
-      "Independent audit",
-      "$15M TVL in 90 days",
-    ],
+    credibility: ["ERC-4626 vault standard", "48-hour timelock with multisig admin", "Morpho strategy circuit breaker", "Chainlink Automation keepers"],
     content: [
       {
         type: "featuredAnswer",
@@ -793,9 +788,9 @@ export const comparisons = [
     id: 10,
     slug: "case-study-tokenized-real-estate-fund",
     title:
-      "Case Study: Tokenized Real Estate Fund — $2M Raised, 182 Investors Onboarded",
+      "Illustrative Scenario: Tokenized Single-Property Real Estate Fund",
     excerpt:
-      "A commercial real estate fund manager tokenized a $2.4M multifamily property under Regulation D. Minimum investment of $1,000, against $25,000 for a typical syndication.",
+      "How an LLC owning one Austin apartment building could issue ERC-1400 tokens under Rule 506(c), with verified investors and USDC rent payouts.",
     category: "Case Studies",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -804,16 +799,11 @@ export const comparisons = [
     hero: {
       badge: "CASE STUDY",
       title:
-        "Case Study: Tokenized Real Estate Fund — $2M Raised, 182 Investors Onboarded",
+        "Illustrative Scenario: Tokenized Single-Property Real Estate Fund",
       description:
-        "A commercial real estate fund manager tokenized a $2.4M multifamily property under Regulation D. Minimum investment of $1,000, against $25,000 for a typical syndication. 182 investors. Monthly rent distributions in 4 minutes.",
+        "How an LLC owning one Austin apartment building could issue ERC-1400 tokens under Rule 506(c), with verified investors and USDC rent payouts.",
     },
-    credibility: [
-      "ERC-1400 security token",
-      "Regulation D 506(c)",
-      "Parallel Markets KYC",
-      "4-minute distributions",
-    ],
+    credibility: ["ERC-1400 security token", "SEC Rule 506(c) structure", "Transfer agent and allowlist controls", "USDC rent distribution contract"],
     content: [
       {
         type: "featuredAnswer",
@@ -918,9 +908,9 @@ export const comparisons = [
     id: 11,
     slug: "case-study-nft-loyalty-program-retail",
     title:
-      "Case Study — NFT Loyalty Program: 340% Repeat Visit Increase, $28,000 Development Cost",
+      "NFT Loyalty Tiers for a Multi-Location Restaurant Group",
     excerpt:
-      "A regional restaurant group replaced their $4,800/month point platform with a custom NFT loyalty system. 340% increase in repeat visits within 90 days.",
+      "Illustrative scenario: giftable Bronze, Silver and Gold ERC-1155 loyalty tokens on Polygon, claimed with social login and read at the POS.",
     category: "Case Studies",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -929,16 +919,11 @@ export const comparisons = [
     hero: {
       badge: "CASE STUDY",
       title:
-        "Case Study — NFT Loyalty Program: 340% Repeat Visit Increase, $28,000 Development Cost",
+        "NFT Loyalty Tiers for a Multi-Location Restaurant Group",
       description:
-        "A regional restaurant group with 14 locations replaced their $4,800/month point platform subscription with a custom NFT loyalty system. 340% increase in repeat visits within 90 days. 78% customer wallet adoption. Here is exactly what was built and what happened.",
+        "Illustrative scenario: giftable Bronze, Silver and Gold ERC-1155 loyalty tokens on Polygon, claimed with social login and read at the POS.",
     },
-    credibility: [
-      "Magic Link onboarding",
-      "ERC-1155 tiers",
-      "78% wallet adoption",
-      "6.4 month payback",
-    ],
+    credibility: ["ERC-1155 tier contract on Polygon PoS", "Social login with non-custodial wallets", "POS integration for tier discounts", "Capped, giftable top tier"],
     content: [
       {
         type: "featuredAnswer",
@@ -1025,9 +1010,9 @@ export const comparisons = [
     id: 12,
     slug: "case-study-blockchain-settlement-financial-services",
     title:
-      "Case Study — Cross-Border Payment Settlement: $1.86M Annual Saving, 10 Business Days → 4 Minutes",
+      "Blockchain Settlement for Financial Services: Illustrative Case",
     excerpt:
-      "A US financial services company processing 2,200 cross-border payments monthly was spending $2,058,000 annually. After an 18-week deployment, annual cost dropped to $194,112.",
+      "Illustrative scenario: overseas vendor payments recorded on a private Fabric network and settled in USDC on Polygon, with ERP reconciliation.",
     category: "Case Studies",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1036,16 +1021,11 @@ export const comparisons = [
     hero: {
       badge: "CASE STUDY",
       title:
-        "Case Study — Cross-Border Payment Settlement: $1.86M Annual Saving, 10 Business Days → 4 Minutes",
+        "Blockchain Settlement for Financial Services: Illustrative Case",
       description:
-        "A US financial services company processing 2,200 cross-border payments monthly was spending $2,058,000 annually on fees, reconciliation FTE, and working capital float. After an 18-week deployment, annual cost dropped to $194,112. Here is the complete project.",
+        "Illustrative scenario: overseas vendor payments recorded on a private Fabric network and settled in USDC on Polygon, with ERP reconciliation.",
     },
-    credibility: [
-      "$1.86M annual saving",
-      "4-minute settlement",
-      "Hyperledger Fabric",
-      "1.8 month payback",
-    ],
+    credibility: ["Hyperledger Fabric for payment records", "USDC settlement on Polygon PoS", "Oracle links Fabric records to transfers", "Chainalysis address screening before transfer"],
     content: [
       {
         type: "featuredAnswer",
@@ -1129,9 +1109,9 @@ export const comparisons = [
     id: 13,
     slug: "case-study-real-estate-tokenization",
     title:
-      "Case Study — Real Estate Tokenization: $5M Property, 340 Investors, 22-Day Close",
+      "Real Estate Tokenization: A Rule 506(c) Single-Property Offering",
     excerpt:
-      "A commercial real estate developer tokenized a $5M mixed-use property under SEC Regulation D. 340 investors. Fully subscribed in 22 days. Quarterly distributions in 4 minutes.",
+      "Illustrative scenario: a mixed-use property's Delaware LLC split into tokenized units, sold to verified accredited investors, with USDC payouts.",
     category: "Case Studies",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1140,16 +1120,11 @@ export const comparisons = [
     hero: {
       badge: "CASE STUDY",
       title:
-        "Case Study — Real Estate Tokenization: $5M Property, 340 Investors, 22-Day Close",
+        "Real Estate Tokenization: A Rule 506(c) Single-Property Offering",
       description:
-        "A commercial real estate developer tokenized a $5M mixed-use property under SEC Regulation D. Minimum investment: $1,000 (down from $250,000). 340 investors. Fully subscribed in 22 days. Quarterly USDC distributions in 4 minutes.",
+        "Illustrative scenario: a mixed-use property's Delaware LLC split into tokenized units, sold to verified accredited investors, with USDC payouts.",
     },
-    credibility: [
-      "SEC Regulation D 506(c)",
-      "Parallel Markets KYC",
-      "4-minute distributions",
-      "340 investors",
-    ],
+    credibility: ["Delaware LLC SPV structure", "SEC Rule 506(c) offering", "Allowlisted transfer restrictions", "Automated USDC distributions"],
     content: [
       {
         type: "featuredAnswer",
@@ -1229,9 +1204,9 @@ export const comparisons = [
     id: 14,
     slug: "case-study-supply-chain-blockchain-pharma",
     title:
-      "Case Study — Pharmaceutical Supply Chain: DSCSA Compliance, 90% Audit Cost Reduction",
+      "Illustrative Scenario: DSCSA Drug Traceability on Hyperledger Fabric",
     excerpt:
-      "A US pharmaceutical distributor needed DSCSA-compliant lot-level traceability. Before: 3–5 day FDA query response, $84,000 annual audit cost. After: 200ms FDA query response.",
+      "How a distributor, its suppliers and pharmacy chains could share one signed lot record on Hyperledger Fabric to answer FDA and recall requests.",
     category: "Case Studies",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1240,16 +1215,11 @@ export const comparisons = [
     hero: {
       badge: "CASE STUDY",
       title:
-        "Case Study — Pharmaceutical Supply Chain: DSCSA Compliance, 90% Audit Cost Reduction",
+        "Illustrative Scenario: DSCSA Drug Traceability on Hyperledger Fabric",
       description:
-        "A US pharmaceutical distributor serving 4,200 pharmacy accounts needed DSCSA-compliant lot-level traceability. Before: 3–5 day FDA query response, $84,000 annual audit cost. After: 200ms FDA query response, $8,400 annual audit cost.",
+        "How a distributor, its suppliers and pharmacy chains could share one signed lot record on Hyperledger Fabric to answer FDA and recall requests.",
     },
-    credibility: [
-      "Hyperledger Fabric",
-      "DSCSA compliance",
-      "200ms query response",
-      "10.7 month payback",
-    ],
+    credibility: ["Hyperledger Fabric permissioned network", "Raft ordering service", "Lot events signed by each partner", "Built to DSCSA tracing rules"],
     content: [
       {
         type: "featuredAnswer",
@@ -1326,9 +1296,9 @@ export const comparisons = [
     id: 15,
     slug: "case-study-smart-contract-escrow-real-estate",
     title:
-      "Case Study — Smart Contract Escrow: Commercial Real Estate Closing Time 23 Days → 47 Hours",
+      "Smart Contract Escrow for Commercial Real Estate Closings",
     excerpt:
-      "A commercial real estate technology company built smart contract escrow for CRE transactions. Average closing time reduced from 23 days to 47 hours.",
+      "Illustrative scenario: buyer USDC held in escrow until title, financing, inspection and appraisal are confirmed by authorized wallets.",
     category: "Case Studies",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1337,16 +1307,11 @@ export const comparisons = [
     hero: {
       badge: "CASE STUDY",
       title:
-        "Case Study — Smart Contract Escrow: Commercial Real Estate Closing Time 23 Days → 47 Hours",
+        "Smart Contract Escrow for Commercial Real Estate Closings",
       description:
-        "A commercial real estate technology company built smart contract escrow for CRE transactions. First 6 months: 14 transactions closed, average closing time 47 hours, zero disputes. Here is the technical implementation and the results.",
+        "Illustrative scenario: buyer USDC held in escrow until title, financing, inspection and appraisal are confirmed by authorized wallets.",
     },
-    credibility: [
-      "Multi-condition escrow",
-      "5 condition types",
-      "24-hour dispute window",
-      "$92,000 development",
-    ],
+    credibility: ["Five wallet-confirmed release conditions", "24-hour dispute window", "Named neutral arbitrator wallet", "Payment addresses fixed at signing"],
     content: [
       {
         type: "featuredAnswer",
@@ -1407,9 +1372,9 @@ export const comparisons = [
     id: 16,
     slug: "case-study-gamefi-tokenomics-bear-market",
     title:
-      "Case Study — GameFi Tokenomics: +34% LOOT Token Price at 6 Months in a Bear Market",
+      "GameFi Tokenomics: Illustrative Bear-Market Token Design",
     excerpt:
-      "A mobile RPG with 50,000 monthly active players launched with our dual-token + compulsory-sink tokenomics model. At 6 months: LOOT token price +34% while most GameFi tokens fell sharply.",
+      "An illustrative dual-token economy for a mobile RPG, using compulsory sinks and activity-gated emission to resist a play-to-earn death spiral.",
     category: "Case Studies",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1418,16 +1383,11 @@ export const comparisons = [
     hero: {
       badge: "CASE STUDY",
       title:
-        "Case Study — GameFi Tokenomics: +34% LOOT Token Price at 6 Months in a Bear Market",
+        "GameFi Tokenomics: Illustrative Bear-Market Token Design",
       description:
-        "A mobile RPG with 50,000 monthly active players launched with our dual-token + compulsory-sink tokenomics model. At 6 months: LOOT token price +34% while most GameFi tokens fell sharply. Zero death spiral. Here is the exact model.",
+        "An illustrative dual-token economy for a mobile RPG, using compulsory sinks and activity-gated emission to resist a play-to-earn death spiral.",
     },
-    credibility: [
-      "Dual-token model",
-      "Compulsory sinks",
-      "Activity-gated emission",
-      "Death spiral prevention",
-    ],
+    credibility: ["Dual-token governance and utility model", "Activity-gated emission", "Compulsory in-game token sinks", "Pre-launch bear-market stress test"],
     content: [
       {
         type: "featuredAnswer",
@@ -1496,9 +1456,9 @@ export const comparisons = [
     id: 17,
     slug: "case-study-stablecoin-payroll-protocol",
     title:
-      "Case Study — USDC Contractor Payroll: 340 Contractors, 47 Countries, $0.10 Gas Cost",
+      "Illustrative Scenario: USDC Contractor Payroll on Polygon",
     excerpt:
-      "A US SaaS company paying 340 international contractors via wire transfer was spending about $35,000 a month on wire fees and exchange-rate margins. After an 8-week deployment: same-day USDC payment.",
+      "How we would design USDC payroll for international contractors: Magic Link wallets and one batchPay() transaction for every approved invoice.",
     category: "Case Studies",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1507,16 +1467,11 @@ export const comparisons = [
     hero: {
       badge: "CASE STUDY",
       title:
-        "Case Study — USDC Contractor Payroll: 340 Contractors, 47 Countries, $0.10 Gas Cost",
+        "Illustrative Scenario: USDC Contractor Payroll on Polygon",
       description:
-        "A US SaaS company paying 340 international contractors via wire transfer was spending about $35,000 a month on wire fees and exchange-rate margins. After an 8-week deployment: same-day USDC payment, $0.10 gas cost per pay run, 91% contractor satisfaction.",
+        "How we would design USDC payroll for international contractors: Magic Link wallets and one batchPay() transaction for every approved invoice.",
     },
-    credibility: [
-      "Magic Link onboarding",
-      "Batch payroll contract",
-      "94% onboarding completion",
-      "33 day payback",
-    ],
+    credibility: ["Polygon PoS settlement", "Magic Link email-login wallets", "Single batchPay() pay run", "Per-payment events for reconciliation"],
     content: [
       {
         type: "featuredAnswer",
@@ -1594,9 +1549,9 @@ export const comparisons = [
     id: 18,
     slug: "case-study-defi-lending-protocol",
     title:
-      "Case Study — DeFi Lending Protocol: $48M TVL, Zero Bad Debt, Critical Vulnerability Caught Pre-Launch",
+      "DeFi Lending Protocol: Illustrative Pre-Launch Stress Test",
     excerpt:
-      "A DeFi lending protocol launched on Arbitrum with our pre-launch economics modeling catching a liquidation cascade scenario that would have caused $3.2M in bad debt.",
+      "An illustrative Arbitrum lending market where economic stress testing exposes bad-debt risk, fixed with tiered liquidation bonuses before launch.",
     category: "Case Studies",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1605,16 +1560,11 @@ export const comparisons = [
     hero: {
       badge: "CASE STUDY",
       title:
-        "Case Study — DeFi Lending Protocol: $48M TVL, Zero Bad Debt, Critical Vulnerability Caught Pre-Launch",
+        "DeFi Lending Protocol: Illustrative Pre-Launch Stress Test",
       description:
-        "A DeFi lending protocol launched on Arbitrum with our pre-launch economics modeling catching a liquidation cascade scenario that would have caused $3.2M in bad debt at week 3. Fixed before launch. At 12 months: $48M TVL, zero bad debt, 8.4% supply APY.",
+        "An illustrative Arbitrum lending market where economic stress testing exposes bad-debt risk, fixed with tiered liquidation bonuses before launch.",
     },
-    credibility: [
-      "Economics modeling",
-      "Tiered liquidation bonuses",
-      "Oracle circuit breaker",
-      "Zero bad debt",
-    ],
+    credibility: ["Economic stress testing before launch", "Tiered liquidation bonuses by health factor", "Chainlink oracle with staleness check", "Circuit breaker that never pauses liquidations"],
     content: [
       {
         type: "featuredAnswer",
@@ -1690,9 +1640,9 @@ export const comparisons = [
     id: 19,
     slug: "case-study-blockchain-government-procurement",
     title:
-      "Case Study — Government Procurement Blockchain: 78% Reduction in Bid Manipulation Complaints",
+      "Government Procurement on Blockchain: Tamper-Evident Bids",
     excerpt:
-      "A US state government agency deployed Hyperledger Fabric to create an immutable procurement audit trail. 78% reduction in bid manipulation complaints.",
+      "Illustrative scenario: bid hashes and timestamps on a Fabric ledger shared with auditors, the inspector general and a watchdog.",
     category: "Case Studies",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1701,16 +1651,11 @@ export const comparisons = [
     hero: {
       badge: "CASE STUDY",
       title:
-        "Case Study — Government Procurement Blockchain: 78% Reduction in Bid Manipulation Complaints",
+        "Government Procurement on Blockchain: Tamper-Evident Bids",
       description:
-        "A US state government agency deployed Hyperledger Fabric to create an immutable procurement audit trail. 78% reduction in bid manipulation complaints. 100% audit compliance. Here is the implementation.",
+        "Illustrative scenario: bid hashes and timestamps on a Fabric ledger shared with auditors, the inspector general and a watchdog.",
     },
-    credibility: [
-      "Hyperledger Fabric",
-      "Bid manipulation reduction",
-      "Audit compliance",
-      "$2.25M annual saving",
-    ],
+    credibility: ["Hyperledger Fabric permissioned network", "Bid documents stay off-chain", "SHA-256 bid fingerprints at submission", "Oversight bodies run their own nodes"],
     content: [
       {
         type: "featuredAnswer",
@@ -1787,9 +1732,9 @@ export const comparisons = [
     id: 20,
     slug: "case-study-supply-chain-transparency-coffee",
     title:
-      "Case Study: Supply Chain Transparency for Premium Coffee — Single-Origin Traceability",
+      "Illustrative Scenario: Specialty Coffee Origin Traceability",
     excerpt:
-      "A specialty coffee roaster implemented QR-code + blockchain origin registry, achieving a $3-5/lb wholesale price premium.",
+      "How a roaster could record farm, GPS, elevation, process and harvest date per lot on Polygon, opened by a QR code on each bag.",
     category: "Case Studies",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1798,16 +1743,11 @@ export const comparisons = [
     hero: {
       badge: "CASE STUDY",
       title:
-        "Case Study: Supply Chain Transparency for Premium Coffee — Single-Origin Traceability",
+        "Illustrative Scenario: Specialty Coffee Origin Traceability",
       description:
-        "A specialty coffee roaster implemented QR-code + blockchain origin registry, achieving a $3-5/lb wholesale price premium.",
+        "How a roaster could record farm, GPS, elevation, process and harvest date per lot on Polygon, opened by a QR code on each bag.",
     },
-    credibility: [
-      "Polygon PoS",
-      "QR-code verification",
-      "4,200 consumer scans in 3 months",
-      "3.9× ROI",
-    ],
+    credibility: ["One batch token per lot", "Polygon PoS public chain", "QR access with no wallet or app", "Origin data entered at source"],
     content: [
       {
         type: "featuredAnswer",
@@ -1895,9 +1835,9 @@ export const comparisons = [
     id: 21,
     slug: "case-study-nft-ticketing-music-festival",
     title:
-      "Case Study: NFT Ticketing for Music Festival — Eliminating Scalper Revenue",
+      "NFT Festival Tickets with Capped Resale and Royalties",
     excerpt:
-      "A mid-size music festival implemented ERC-1155 NFT tickets with 20% secondary market royalty, capturing $47,200 in secondary revenue.",
+      "Illustrative scenario: ERC-1155 festival tickets on Polygon, a resale contract that caps price and takes a royalty, and on-chain gate checks.",
     category: "Case Studies",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1906,16 +1846,11 @@ export const comparisons = [
     hero: {
       badge: "CASE STUDY",
       title:
-        "Case Study: NFT Ticketing for Music Festival — Eliminating Scalper Revenue",
+        "NFT Festival Tickets with Capped Resale and Royalties",
       description:
-        "A mid-size music festival implemented ERC-1155 NFT tickets with 20% secondary market royalty, capturing $47,200 in secondary revenue.",
+        "Illustrative scenario: ERC-1155 festival tickets on Polygon, a resale contract that caps price and takes a royalty, and on-chain gate checks.",
     },
-    credibility: [
-      "ERC-1155 tickets",
-      "20% royalty",
-      "Transfer cap",
-      "147% of build cost recovered",
-    ],
+    credibility: ["ERC-1155 tickets on Polygon PoS", "Festival-run resale contract", "Resale price cap with royalty", "On-chain gate validation"],
     content: [
       {
         type: "featuredAnswer",
@@ -1993,9 +1928,9 @@ export const comparisons = [
     id: 22,
     slug: "case-study-cross-border-payment-blockchain",
     title:
-      "Case Study: Cross-Border Payment Rail — 94% Cost Reduction for US-Philippines Corridor",
+      "US–Philippines Payment Rail: Paying Contractors in USDC",
     excerpt:
-      "A US staffing company paying 200 contractors in Philippines reduced monthly friction cost from $24,000 to $1,400 using USDC on Polygon.",
+      "Illustrative scenario: contractors in the Philippines paid in USDC on Polygon and cashed out to pesos through a BSP-licensed exchange.",
     category: "Case Studies",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -2004,16 +1939,11 @@ export const comparisons = [
     hero: {
       badge: "CASE STUDY",
       title:
-        "Case Study: Cross-Border Payment Rail — 94% Cost Reduction for US-Philippines Corridor",
+        "US–Philippines Payment Rail: Paying Contractors in USDC",
       description:
-        "A US staffing company paying 200 contractors in Philippines reduced monthly friction cost from $24,000 to $1,400 using USDC on Polygon.",
+        "Illustrative scenario: contractors in the Philippines paid in USDC on Polygon and cashed out to pesos through a BSP-licensed exchange.",
     },
-    credibility: [
-      "USDC on Polygon",
-      "94% cost reduction",
-      "15-minute settlement",
-      "15× ROI",
-    ],
+    credibility: ["USDC on Polygon PoS", "BSP-licensed peso off-ramp", "Address checks before each payout", "Dollar invoices kept for tax records"],
     content: [
       {
         type: "featuredAnswer",
@@ -2092,9 +2022,9 @@ export const comparisons = [
     id: 23,
     slug: "case-study-luxury-goods-authentication-blockchain",
     title:
-      "Case Study: Luxury Goods Authentication — Digital Passport for Mid-Market Brand",
+      "Luxury Goods Authentication: Illustrative NFC and NFT Passports",
     excerpt:
-      "A premium leather goods brand implemented NFC chip + NFT authentication, achieving a +8% price premium and confirming 763 counterfeits in 12 months.",
+      "An illustrative NFC chip and ERC-721 passport system for a leather goods brand, with wallet-free verification and warranty registration in one tap.",
     category: "Case Studies",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -2103,16 +2033,11 @@ export const comparisons = [
     hero: {
       badge: "CASE STUDY",
       title:
-        "Case Study: Luxury Goods Authentication — Digital Passport for Mid-Market Brand",
+        "Luxury Goods Authentication: Illustrative NFC and NFT Passports",
       description:
-        "A premium leather goods brand implemented NFC chip + NFT authentication, achieving a +8% price premium and confirming 763 counterfeits in 12 months.",
+        "An illustrative NFC chip and ERC-721 passport system for a leather goods brand, with wallet-free verification and warranty registration in one tap.",
     },
-    credibility: [
-      "NFC chip + NFT",
-      "ERC-721",
-      "31% scan rate",
-      "+8% price premium",
-    ],
+    credibility: ["ERC-721 product passports", "Secure NFC chip per product", "Wallet-free verification page", "Counterfeit reports routed to brand team"],
     content: [
       {
         type: "featuredAnswer",
@@ -2191,9 +2116,9 @@ export const comparisons = [
     id: 24,
     slug: "case-study-carbon-credit-tokenization",
     title:
-      "Case Study: Carbon Credit Tokenization — Voluntary Market Registry on Blockchain",
+      "Carbon Credit Tokenization: A Credit Registry on Polygon",
     excerpt:
-      "A carbon credit verification company implemented ERC-1155 tokens with on-chain retirement, achieving a +6% price premium.",
+      "Illustrative scenario: a registry issues ERC-1155 carbon credit tokens on Polygon, with burn-on-retirement records buyers can check.",
     category: "Case Studies",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -2202,16 +2127,11 @@ export const comparisons = [
     hero: {
       badge: "CASE STUDY",
       title:
-        "Case Study: Carbon Credit Tokenization — Voluntary Market Registry on Blockchain",
+        "Carbon Credit Tokenization: A Credit Registry on Polygon",
       description:
-        "A carbon credit verification company implemented ERC-1155 tokens with on-chain retirement, achieving a +6% price premium.",
+        "Illustrative scenario: a registry issues ERC-1155 carbon credit tokens on Polygon, with burn-on-retirement records buyers can check.",
     },
-    credibility: [
-      "ERC-1155 tokens",
-      "On-chain retirement",
-      "30-second transfers",
-      "+6% price premium",
-    ],
+    credibility: ["ERC-1155 token per project vintage", "Burn-on-retirement with beneficiary record", "Verification report hash in metadata", "KYC-verified holder accounts"],
     content: [
       {
         type: "featuredAnswer",
@@ -2293,9 +2213,9 @@ export const comparisons = [
     id: 25,
     slug: "case-study-clinical-trial-blockchain",
     title:
-      "Case Study: Blockchain for Clinical Trial Data Integrity — FDA 21 CFR Part 11",
+      "Clinical Trial Data on Blockchain: A Part 11 Audit Trail",
     excerpt:
-      "A CRO implemented Hyperledger Fabric for FDA 21 CFR Part 11 compliant audit trails, resolving critical FDA findings.",
+      "Illustrative scenario: a CRO moves its audit trail to a Fabric ledger shared with the sponsor and an independent auditor, mapped to 21 CFR Part 11.",
     category: "Case Studies",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -2304,16 +2224,11 @@ export const comparisons = [
     hero: {
       badge: "CASE STUDY",
       title:
-        "Case Study: Blockchain for Clinical Trial Data Integrity — FDA 21 CFR Part 11",
+        "Clinical Trial Data on Blockchain: A Part 11 Audit Trail",
       description:
-        "A CRO implemented Hyperledger Fabric for FDA 21 CFR Part 11 compliant audit trails, resolving critical FDA findings.",
+        "Illustrative scenario: a CRO moves its audit trail to a Fabric ledger shared with the sponsor and an independent auditor, mapped to 21 CFR Part 11.",
     },
-    credibility: [
-      "Hyperledger Fabric",
-      "FDA 21 CFR Part 11",
-      "15-minute data response",
-      "$17,000/year savings",
-    ],
+    credibility: ["Three-party Hyperledger Fabric ledger", "Patient data stays off-chain", "21 CFR Part 11 controls mapped", "Validated like any GxP system"],
     content: [
       {
         type: "featuredAnswer",
@@ -2399,9 +2314,9 @@ export const comparisons = [
     id: 26,
     slug: "case-study-manufacturing-supply-chain-blockchain",
     title:
-      "Case Study — Automotive Parts Supply Chain: 22 Suppliers, 86% Audit Cost Reduction",
+      "Auto Parts Supplier Traceability on Hyperledger Fabric",
     excerpt:
-      "A US automotive parts manufacturer deployed Hyperledger Fabric with 22 suppliers. Traceability: 3-5 days → 5 seconds. Audit cost: $86,000 → $12,000. Payback: 11.3 months.",
+      "Illustrative scenario: a Tier 1 parts maker, its suppliers and automakers share lot-to-VIN component records on a permissioned Fabric network.",
     category: "Case Studies",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -2410,16 +2325,11 @@ export const comparisons = [
     hero: {
       badge: "CASE STUDY",
       title:
-        "Case Study — Automotive Parts Supply Chain: 22 Suppliers, 86% Audit Cost Reduction",
+        "Auto Parts Supplier Traceability on Hyperledger Fabric",
       description:
-        "A US automotive parts manufacturer deployed Hyperledger Fabric with 22 suppliers. Traceability: 3-5 days → 5 seconds. Audit cost: $86,000 → $12,000. Payback: 11.3 months.",
+        "Illustrative scenario: a Tier 1 parts maker, its suppliers and automakers share lot-to-VIN component records on a permissioned Fabric network.",
     },
-    credibility: [
-      "Hyperledger Fabric",
-      "22 supplier network",
-      "5-second traceability",
-      "11.3 month payback",
-    ],
+    credibility: ["Hyperledger Fabric permissioned network", "Lot-to-VIN installation records", "Read-only automaker auditor nodes", "Prices kept off the shared channel"],
     content: [
       {
         type: "featuredAnswer",
@@ -2490,9 +2400,9 @@ export const comparisons = [
     id: 27,
     slug: "case-study-defi-yield-aggregator",
     title:
-      "Case Study — DeFi Yield Aggregator: $28M TVL in 6 Months, Zero Security Incidents",
+      "DeFi Yield Aggregator: Illustrative Pre-Launch Harvest Bug",
     excerpt:
-      "A DeFi protocol team built a yield aggregator on Arbitrum. Critical audit finding (race condition in harvest function) fixed pre-launch. $28M TVL in 6 months.",
+      "An illustrative USDC yield aggregator on Arbitrum where an audit catches a harvest re-entrancy flaw, fixed with a mutex and block interval.",
     category: "Case Studies",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -2501,16 +2411,11 @@ export const comparisons = [
     hero: {
       badge: "CASE STUDY",
       title:
-        "Case Study — DeFi Yield Aggregator: $28M TVL in 6 Months, Zero Security Incidents",
+        "DeFi Yield Aggregator: Illustrative Pre-Launch Harvest Bug",
       description:
-        "A DeFi protocol team built a yield aggregator on Arbitrum. Critical audit finding (race condition in harvest function) fixed pre-launch. $28M TVL in 6 months.",
+        "An illustrative USDC yield aggregator on Arbitrum where an audit catches a harvest re-entrancy flaw, fixed with a mutex and block interval.",
     },
-    credibility: [
-      "Arbitrum deployment",
-      "Critical audit finding",
-      "$28M TVL",
-      "Zero incidents",
-    ],
+    credibility: ["Re-entrancy guard on harvest", "Minimum one-block harvest interval", "Forked-mainnet integration tests", "Pluggable strategy contracts"],
     content: [
       {
         type: "featuredAnswer",
@@ -2579,9 +2484,9 @@ export const comparisons = [
     id: 28,
     slug: "case-study-token-launch-dao-governance",
     title:
-      "Case Study — Protocol Token Launch: 12,000-Address Airdrop, 3,400 Holders, Governance Live in 90 Days",
+      "Illustrative Scenario: Token Launch, Airdrop and DAO Governance",
     excerpt:
-      "A DeFi infrastructure protocol launched a fixed-supply governance token with 4-year team vesting (12-month cliff), 3-year investor vesting (6-month cliff) and a community airdrop to 12,000 users.",
+      "How we would design a DeFi governance token: fixed supply, stress-tested vesting, a usage-weighted airdrop and OpenZeppelin Governor with a timelock.",
     category: "Case Studies",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -2590,16 +2495,11 @@ export const comparisons = [
     hero: {
       badge: "CASE STUDY",
       title:
-        "Case Study — Protocol Token Launch: 12,000-Address Airdrop, 3,400 Holders, Governance Live in 90 Days",
+        "Illustrative Scenario: Token Launch, Airdrop and DAO Governance",
       description:
-        "A DeFi infrastructure protocol launched a fixed-supply governance token with 4-year team vesting (12-month cliff), 3-year investor vesting (6-month cliff) and a community airdrop to 12,000 users.",
+        "How we would design a DeFi governance token: fixed supply, stress-tested vesting, a usage-weighted airdrop and OpenZeppelin Governor with a timelock.",
     },
-    credibility: [
-      "18% above launch price at 6 months",
-      "3,400 holders",
-      "DAO governance live",
-      "Fixed supply model",
-    ],
+    credibility: ["Fixed supply, no inflation", "Usage-weighted retroactive airdrop", "OpenZeppelin Governor and ERC20Votes", "48-hour TimelockController"],
     content: [
       {
         type: "featuredAnswer",
@@ -2780,7 +2680,7 @@ function detectResult(item) {
     ),
   );
 
-  if (!result) return ["Measured", "Project Result"];
+  if (!result) return ["Illustrative", "Scenario"];
 
   const metric = result.match(
     /\$[\d.]+[MBK]?|\d+(\.\d+)?\s?[%×x]|Zero|Resolved|\d+[- ]?minute|\d+[- ]?day|\d+[- ]?month/i,

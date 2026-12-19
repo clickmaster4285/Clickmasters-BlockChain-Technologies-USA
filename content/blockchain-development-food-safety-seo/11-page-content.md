@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "blockchain development for supply chain" / "sup
 Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; partners Trail of Bits, Certora, Cooley LLP (real, /partners). Owner to confirm: FSMA 204 / food traceability work as an offered service, GS1 EPCIS and EDI 856 integration experience, food ERP / WMS integration experience (file 10 §5). Not used: client names, prices beyond the published cost guide, team size, NDA or fixed-price promises, IBM Food Trust (current status not confirmed on IBM's site, file 06). We are engineers, not a food safety consultancy, a traceability platform vendor, a laboratory or a law firm. Not legal or regulatory advice. External facts are dated and sourced (file 06).
 -->
 
-# Food Safety Blockchain Development: FSMA 204 Traceability Records for Food Companies
+# Food Safety Blockchain Development: FSMA 204 Traceability Records
 
 **Food safety blockchain is a shared, permissioned record that lets growers' first receivers, food manufacturers and processors, distributors and grocers agree on where a lot of food came from and where it went, without handing their data to one company's system: which traceability lot code was assigned where, which Key Data Elements each partner recorded for each Critical Tracking Event, and which input lots went into which finished lots. We build these records for US food companies and the software firms that serve them, designed to support the FDA Food Traceability Rule (FSMA section 204), and we tell you when a traceability platform or GS1 data exchange is enough on its own.**
 
@@ -210,6 +210,7 @@ What moves the cost: the number of suppliers and customers and how they send dat
 - [Pharmaceutical blockchain](/services/blockchain-development-pharmaceutical) for DSCSA tracing and verification records.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks in other sectors.
 - [Smart contract audit process](/process/smart-contract-audit-process) for how contracts and chaincode are reviewed before launch.
+- [Handling food cold chain temperature excursions](/blogs/food-cold-chain-temperature-excursions): monitoring, investigation and corrective-action records.
 
 ## FAQ
 

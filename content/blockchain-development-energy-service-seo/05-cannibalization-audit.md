@@ -40,7 +40,7 @@
 
 No nav, footer, `content/gsc-keywords` or other content-page links.
 
-**Planning docs only (not rendered):** `content/blockchain-development-energy-seo/01` ~66, ~118, `05` ~9, ~25, ~35, `08` ~296, `09` ~75, ~91, `10` ~93, `README` ~28, ~59, ~84; `content/blockchain-solutions-hub-seo/01` ~90, `04` ~53, `10` ~65; `BLOCKCHAIN_SEO_FIX_REPORT.md` ~742.
+**Planning docs only (not rendered):** `content/blockchain-development-energy-seo/01` ~66, ~118, `05` ~9, ~25, ~35, `08` ~296, `09` ~75, ~91, `10` ~93, `README` ~28, ~59, ~84; `content/blockchain-solutions-hub-seo/01` ~90, `04` ~53, `10` ~65; `md/BLOCKCHAIN_SEO_FIX_REPORT.md` ~742.
 
 ## 5. Issues on the industry page (not actioned)
 

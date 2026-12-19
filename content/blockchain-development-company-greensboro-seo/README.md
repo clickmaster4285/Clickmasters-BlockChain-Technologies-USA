@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-development-company-greensboro.
 
 - **SEO title (56):** Greensboro Blockchain Development Company | Clickmasters (rule 10 primary form)
 - **Meta description (152):** Remote blockchain development for Greensboro yarn mills, finishers and apparel brands: one shared record per fiber claim, lot to label. No local office.
-- **H1:** Blockchain Development Company for Greensboro: One Record per Fiber Claim, From Yarn Lot to Garment Label
+- **H1:** Blockchain Development Company for Greensboro: Fiber Claim Records
 
 ## Key decisions
 

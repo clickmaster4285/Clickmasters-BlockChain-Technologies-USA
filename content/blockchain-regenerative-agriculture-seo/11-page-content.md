@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "blockchain development for agriculture" / "bloc
 Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (for smart contract code), four ways to work, written scope and estimate after a first call. No farm, food company, registry or verifier clients claimed; every named program is a public example with no relationship stated or implied. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, "compliant". Not legal, tax or agronomic advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
-# Blockchain for Regenerative Agriculture: Practice Verification, Soil Carbon MRV and Credits
+# Blockchain for Regenerative Agriculture: Practice and Soil Carbon MRV
 
 **Blockchain for regenerative agriculture means keeping the evidence behind a regenerative or soil carbon claim (practice records, soil samples, lab results, certifier and verifier sign-offs, and any credits issued) in a shared record that farms, buyers, project developers and verifiers can all check and nobody can quietly change. We build those evidence systems for US project developers, food and beverage companies running regenerative sourcing programs, certifiers and farm groups. A ledger does not measure carbon or prove a field was farmed well; it proves who recorded what, and when.**
 

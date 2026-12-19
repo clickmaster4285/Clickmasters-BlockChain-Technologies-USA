@@ -1,36 +1,36 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
-SEO title: Smart Contract Escrow Case Study: 47-Hour Closings | Clickmasters
-Meta description: How a PropTech company used smart contract escrow for commercial real estate: 5 wallet-confirmed conditions, closings cut from 23 days to 47 hours, 0 disputes.
+SEO title: Smart Contract Escrow for Real Estate: Illustrative Case | Clickmasters
+Meta description: Illustrative scenario: smart contract escrow for commercial real estate that releases USDC once title, lender, inspector and appraiser confirm.
 URL: /case-studies/case-study-smart-contract-escrow-real-estate
 Breadcrumb: Home › Case Studies › Smart Contract Escrow
 Primary keyword: smart contract escrow real estate
 Items marked [CONFIRM] are stripped from the published page by scripts/content-pages/build.mjs; resolve them before relying on the claim.
 -->
 
-# Smart Contract Escrow for Commercial Real Estate: Closings Cut From 23 Days to 47 Hours
+# Smart Contract Escrow for Commercial Real Estate Closings
 
-**A commercial real estate technology company asked us to build escrow that releases funds when the closing conditions are met, not when someone finishes chasing emails. We built a multi-condition smart contract escrow: the buyer's USDC is held until the title company, lender, inspector and appraiser each confirm from their own authorized wallet, and a 24-hour dispute window passes.** In the first six months, 14 transactions closed with an average closing time of 47 hours, against 23 days the year before, and with zero disputes.
+**This is an illustrative scenario, not a delivered client project. It models a commercial real estate technology company that wants escrow to release funds when the closing conditions are met, not when someone finishes chasing emails. The design is a multi-condition smart contract escrow: the buyer's USDC is held until the title company, lender, inspector and appraiser each confirm from their own authorized wallet, and a 24-hour dispute window passes.** The aim is shorter closings, because conditions are confirmed in parallel, with buyer protection kept intact.
 
-**[Book a Free Strategy Call](/contact)** · [See the results](#results-the-first-six-months)
+**[Book a Free Strategy Call](/contact)** · [See what to measure](#what-to-measure)
 
 - Five release conditions, each confirmed by a named professional's wallet
 - 24-hour dispute window with a neutral arbitrator named in the purchase contract
-- $92,000 development cost; non-legal cost per closing down from $4,200 to $380
+- Seller and party addresses fixed in the contract at signing, so payment cannot be redirected by email
 
-> - **What it is:** a case study of smart contract escrow for commercial real estate closings: how the conditions, wallets and dispute process were designed, and six months of results.
+> - **What it is:** an illustrative scenario of smart contract escrow for commercial real estate closings: how the conditions, wallets and dispute process are designed, and what to measure once it runs.
 > - **Who it is for:** PropTech teams, title and escrow businesses, and commercial brokers looking at automated closings.
 > - **Key lesson:** the contract does not do the title search or the inspection. It removes the waiting between them, by letting each party confirm in parallel and releasing funds the moment the last condition is met.
 
 ---
 
-## The Client and the Goal
+## The Scenario and the Goal
 
-The client is a commercial real estate technology (PropTech) company. We do not name the firm. It ran commercial closings on behalf of buyers and sellers and wanted to:
+In this scenario, a commercial real estate technology (PropTech) company runs commercial closings on behalf of buyers and sellers and wants to:
 
 1. **Shorten closings** by running the closing conditions in parallel.
-2. **Cut documentary errors,** which forced documents to be re-signed.
+2. **Cut documentary errors,** which force documents to be re-signed.
 3. **Keep buyer protection** at least as strong as conventional escrow, including a way to dispute a release.
 
 ## The Problem: Sequential, Manually Coordinated Closings
@@ -46,7 +46,7 @@ A standard commercial closing moves through a chain of checks, each coordinated 
 | Documentary review | 3–5 days |
 | **Total closing timeline** | **21–45 days** |
 
-Much of this runs one step after another when it could run at the same time, and every handoff needs someone to notice it is done. In the client's prior year, its closings averaged 23 days, 3 ended in disputes, and 7 documentary errors forced documents to be executed again.
+Much of this runs one step after another when it could run at the same time, and every handoff needs someone to notice it is done. Disputes and documentary errors that force documents to be executed again add further delay.
 
 Payment instructions are a second risk. Emailed wire instructions are a known target for fraud, and real estate fraud overall is rising: the FBI's Internet Crime Complaint Center recorded 9,359 real estate fraud complaints with more than $173 million in losses in 2024, and 12,368 complaints with more than $275 million in 2025, a category that also includes rental and investment scams ([National Association of Realtors, April 2026](https://www.nar.realtor/news/real-estate-news/online-real-estate-fraud-climbed-to-275m-in-2025-fbi-says); [IC3 2024 report](https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf)).
 
@@ -72,7 +72,7 @@ The escrow contract holds the buyer's USDC from signing to release. The seller's
 
 ### Condition wallets and the confirmation interface
 
-We set up wallets for each professional category and built a confirmation interface so title officers, lenders, inspectors and appraisers can confirm their condition without handling crypto directly. Every confirmation is a signed on-chain record of who confirmed what and when.
+The design sets up wallets for each professional category and a confirmation interface so title officers, lenders, inspectors and appraisers can confirm their condition without handling crypto directly. Every confirmation is a signed on-chain record of who confirmed what and when.
 
 ### The 24-hour dispute window and arbitration
 
@@ -80,21 +80,22 @@ Either party can raise a dispute during the 24-hour window. If, for example, the
 
 ### Admin dashboard and testing
 
-An admin dashboard shows every open transaction, which conditions are confirmed and when the dispute window ends. We tested the contract against the rules it must always keep: funds never release with a condition missing, only the assigned wallet can confirm a condition, and a dispute always blocks release until the arbitrator decides.
+An admin dashboard shows every open transaction, which conditions are confirmed and when the dispute window ends. The contract would be tested against the rules it must always keep: funds never release with a condition missing, only the assigned wallet can confirm a condition, and a dispute always blocks release until the arbitrator decides.
 
-## Results: The First Six Months
+## What to Measure
 
-| Metric | Traditional (prior year) | Smart contract | Change |
-|---|---|---|---|
-| Average closing time | 23 days | 47 hours | 91% shorter |
-| Closing disputes | 3 | 0 | −3 |
-| Documentary errors requiring re-execution | 7 | 0 | −7 |
-| Average cost per closing (non-legal) | $4,200 | $380 | 91% lower |
-| Transactions completed | 11 (12 months) | 14 (6 months) | +3 in half the time |
+These are the measures we would track once the escrow is in use. No values are given because this scenario has no measured results.
 
-Modeled figures for this illustrative scenario. The prior-year figures cover 12 months of conventional closings; the smart contract figures cover the first six months of operation.
+| Metric | How to measure it | Why it matters |
+|---|---|---|
+| Average closing time | Time from buyer deposit to fund release, against conventional closings | The main effect parallel confirmation is designed to have |
+| Time per condition | Time from deposit to each wallet confirmation | Shows which party is now the bottleneck |
+| Closing disputes | Disputes raised in the 24-hour window and how they were resolved | Tests whether buyer protection still works |
+| Documentary errors requiring re-execution | Count of documents signed again per closing | Signed on-chain confirmations are meant to reduce these |
+| Cost per closing (non-legal) | Coordination staff time, network fees and platform cost per transaction | Shows whether automation pays for itself |
+| Transactions completed | Closings per period | Shows whether the team can handle more deals |
 
-**Development cost:** $92,000 for the smart contract, the multi-party confirmation interface, wallet setup for each professional category and the admin dashboard.
+You would expect closing time to fall if the title company, lender, inspector and appraiser all confirm through the interface instead of by email. Development cost and timeline depend on the number of parties, the confirmation interface and the admin features; see [our cost guides](/cost).
 
 ## What Other PropTech Teams Can Take From This
 
@@ -110,15 +111,15 @@ Modeled figures for this illustrative scenario. The prior-year figures cover 12 
 - [Blockchain for PropTech](/industries/blockchain-development-proptech): where blockchain fits in property technology.
 - [Blockchain for real estate](/industries/blockchain-development-real-estate)
 - [Smart contract audit process](/process/smart-contract-audit-process): how contracts are reviewed before launch.
-- [Real estate tokenization case study](/case-studies/case-study-real-estate-tokenization): a $5M property, 340 investors in 22 days.
-- [Tokenized real estate fund case study](/case-studies/case-study-tokenized-real-estate-fund): 182 investors at a $1,000 minimum.
+- [Real estate tokenization case study](/case-studies/case-study-real-estate-tokenization): a single-property offering under Rule 506(c).
+- [Tokenized real estate fund case study](/case-studies/case-study-tokenized-real-estate-fund): a tokenized multifamily property fund.
 - [All case studies](/case-studies)
 
 ## Frequently Asked Questions
 
 ### What is smart contract escrow in real estate?
 
-A smart contract that holds the buyer's funds and releases them to the seller automatically when defined closing conditions are met. In this project, five conditions had to be met: title clear, financing confirmed, inspection passed, appraisal at or above the price, and a 24-hour dispute window with no dispute.
+A smart contract that holds the buyer's funds and releases them to the seller automatically when defined closing conditions are met. In this scenario, five conditions must be met: title clear, financing confirmed, inspection passed, appraisal at or above the price, and a 24-hour dispute window with no dispute.
 
 ### Does the buyer keep full protection if something goes wrong?
 
@@ -136,9 +137,9 @@ No. The professionals do the same work. Closings get shorter because conditions 
 
 Funds move from the buyer's deposit to a seller address fixed in the contract at signing. No one can redirect the payment by sending new wire instructions by email, a common route for real estate fraud.
 
-### What did the system cost to build?
+### What drives the cost of a smart contract escrow system?
 
-$92,000, covering the smart contract, the multi-party confirmation interface, wallet setup for each professional category and the admin dashboard. See [example engagements](/example-engagements) for typical budgets.
+The escrow contract, the multi-party confirmation interface, wallet setup for each professional category, the admin dashboard and a security review. See [our cost guides](/cost) and [example engagements](/example-engagements) for typical budgets.
 
 ## Discuss Your Project
 

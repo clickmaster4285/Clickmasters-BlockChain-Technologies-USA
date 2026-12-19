@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/gamefi-development-company.mjs` → `publi
 
 - **SEO title (54, 538px):** GameFi Development Company and Services | Clickmasters
 - **Meta description (152):** GameFi development company building game economies, NFT item and token contracts, embedded player wallets and store-ready builds, audited before launch.
-- **H1 (77):** GameFi Development Company: Game Economies, Item Contracts and Player Wallets
+- **H1 (77):** GameFi Development Company: Game Economies, Items and Player Wallets
 
 ## Key decisions
 

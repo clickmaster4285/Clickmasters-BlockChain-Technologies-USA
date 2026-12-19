@@ -15,7 +15,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-prove-delivery-method)
 
-- Building blockchain systems since 2022 [CONFIRM]
+- Founded in 2022 [CONFIRM]
 - Budgets by stage, audit included
 - Code, repositories and admin keys owned by you
 

@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-development-company-chattanooga
 
 - **SEO title (57):** Chattanooga Blockchain Development Company | Clickmasters (was "Blockchain Development in Chattanooga, TN | Clickmasters")
 - **Meta description (147):** Remote blockchain development for Chattanooga carriers, shippers and cargo insurers: shared freight claim records, salvage trails, no local office.
-- **H1:** Blockchain Development Company for Chattanooga: Freight Claim Records, Delivery Exceptions and Salvage Trails
+- **H1:** Blockchain Development Company for Chattanooga: Freight Claim Records
 
 ## Key decisions
 

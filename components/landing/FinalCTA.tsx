@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, Mail } from "lucide-react";
 import ServiceEnquiryForm from "@/components/content-page/ServiceEnquiryForm";
+import { TrackedContactLink } from "@/components/landing/TrackedContactLink";
 
 /**
  * Final call to action (full-width dark band, no card).
@@ -83,15 +84,17 @@ export function FinalCTA() {
                     <ArrowRight className="h-4 w-4" aria-hidden="true" />
                   </span>
                 </Link>
-                <a
+                <TrackedContactLink
                   href={`mailto:${EMAIL}`}
+                  event="click_to_email"
+                  location="final_cta"
                   className="group inline-flex items-center gap-2 text-sm font-semibold text-slate-200 outline-none hover:text-white focus-visible:ring-2 focus-visible:ring-amber-300"
                 >
                   <Mail className="h-4 w-4 text-amber-400" aria-hidden="true" />
                   <span className="border-b border-white/[0.25] pb-0.5 transition-colors group-hover:border-amber-400">
                     Email us instead
                   </span>
-                </a>
+                </TrackedContactLink>
               </div>
 
               <ul className="mt-9 flex flex-wrap gap-x-6 gap-y-2.5 text-sm text-slate-300">

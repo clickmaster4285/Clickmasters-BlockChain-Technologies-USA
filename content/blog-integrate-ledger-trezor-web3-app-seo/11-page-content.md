@@ -13,7 +13,7 @@ Code: type-checked on 11 December 2026 against @ledgerhq/device-management-kit 1
 Company claims limited to "since 2022" and "1,000+ projects". No invented features, statistics or case studies.
 -->
 
-# How to Integrate Ledger and Trezor Into a Web3 App: A 2026 Developer Guide
+# How to Integrate Ledger and Trezor Into a Web3 App (2026 Guide)
 
 **To integrate Ledger and Trezor into a Web3 app in 2026, first decide whether you need device code at all. Most dApps should not: list wallets with EIP-6963, add WalletConnect, and let the user's wallet talk to the device. If you are building the wallet, an exchange approval flow or a custody console, use Ledger's Device Management Kit (DMK) and Trezor Connect 10, which replaced the libraries most older tutorials still show.**
 

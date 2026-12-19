@@ -24,7 +24,16 @@ import {
   type ErpEdit,
 } from "./erp-edits-shared";
 
+/** On every cached ERP-edits entry: revalidating it flushes them all. */
 export const EDITS_TAG = "erp-edited-pages";
+/** The list of edited paths. Every page reads it (getEditedPage checks it first). */
+export const EDITED_PATHS_TAG = "erp-edited-paths";
+/**
+ * One edited page's cached edits. Per path, so publishing an edit for one page
+ * expires only that page's render: a single shared tag made one publish
+ * re-render every page of the site on its next request (Dec 2026, slow TTFB).
+ */
+export const editedPageTag = (slug: string) => `erp-edited-page:${slug}`;
 const FAILURE_BACKOFF_MS = 30_000;
 
 // Slugs from the list are used to build the page URL; allow only plain paths.
@@ -88,26 +97,28 @@ async function fetchEditedPage(slug: string): Promise<EditedPage | null> {
   };
 }
 
-const cacheOptions = { revalidate: CMS_REVALIDATE_SECONDS, tags: [EDITS_TAG] };
 const fetchEditedPathsCached = isDev
   ? fetchEditedPaths
-  : unstable_cache(
-      fetchEditedPaths,
-      ["erp-edited-paths", CMS_SITE_DOMAIN],
-      cacheOptions,
-    );
-const fetchEditedPageCached = isDev
-  ? fetchEditedPage
-  : unstable_cache(
-      fetchEditedPage,
-      ["erp-edited-page", CMS_SITE_DOMAIN],
-      cacheOptions,
-    );
+  : unstable_cache(fetchEditedPaths, ["erp-edited-paths", CMS_SITE_DOMAIN], {
+      revalidate: CMS_REVALIDATE_SECONDS,
+      tags: [EDITS_TAG, EDITED_PATHS_TAG],
+    });
+const fetchEditedPageCached = (slug: string) =>
+  isDev
+    ? fetchEditedPage(slug)
+    : unstable_cache(
+        () => fetchEditedPage(slug),
+        ["erp-edited-page", CMS_SITE_DOMAIN, slug],
+        {
+          revalidate: CMS_REVALIDATE_SECONDS,
+          tags: [EDITS_TAG, editedPageTag(slug)],
+        },
+      )();
 
 let lastFailureAt = 0;
 
 // `fresh: true` skips the cache (used by the browser-facing API, so a publish
-// shows on the next check). Server metadata keeps the 60s cache.
+// shows on the next check). Server metadata uses CMS_REVALIDATE_SECONDS.
 type FetchOptions = { fresh?: boolean };
 
 /** Normalized paths ("/a/b", home "/") that have published edits. Empty on any error. */

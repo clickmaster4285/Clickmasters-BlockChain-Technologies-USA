@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "blockchain for nonprofits" / donation tracking 
 Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code only), four ways to work, written scope and estimate after a first call. No foundations, nonprofits or agencies claimed as clients; every named program is a public example with no relationship. Price: labelled starting points copied from /cost/smart-contract-development-cost and /cost/enterprise-blockchain-cost. Not legal, tax or accounting advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
-# Blockchain for Nonprofit Grant Management: Tranches, Restricted Funds and Audit Trails
+# Blockchain for Nonprofit Grant Management: Tranches and Audit Trails
 
 **Blockchain grant management means keeping the record of a grant (the award, each tranche released, the evidence behind it, and what the restricted money was spent on) in a shared, tamper-evident ledger that the funder, the grantee and their auditors can all check. We build it for US foundations, intermediaries, federal pass-through entities and the nonprofits that receive their grants, connected to the grants and accounting systems you already run. Your counsel, auditors and accountants decide the rules; the system applies them the same way every time. Nothing on this page is legal, tax or accounting advice.**
 

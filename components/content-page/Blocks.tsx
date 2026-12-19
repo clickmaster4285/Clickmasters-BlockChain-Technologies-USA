@@ -43,19 +43,17 @@ export function Inlines({ nodes }: { nodes: Inline[] }) {
       {nodes.map((n, i) => {
         switch (n.t) {
           case "text":
-            return <span key={i}>{n.v}</span>;
+            // A bare string: no key or wrapper needed, and none in the RSC payload.
+            return n.v;
           case "code":
             return (
-              <code
-                key={i}
-                className="rounded-md border border-amber-base/15 bg-amber-base/[0.07] px-1.5 py-0.5 font-mono text-[0.86em] text-amber-800"
-              >
+              <code key={i} className="cp-code">
                 {n.v}
               </code>
             );
           case "b":
             return (
-              <strong key={i} className="font-semibold text-text-primary">
+              <strong key={i} className="cp-b">
                 <Inlines nodes={n.c} />
               </strong>
             );
@@ -67,11 +65,7 @@ export function Inlines({ nodes }: { nodes: Inline[] }) {
             );
           case "a":
             return (
-              <SmartLink
-                key={i}
-                href={n.href}
-                className="font-medium text-amber-700 underline decoration-amber-base/30 underline-offset-[3px] transition-colors hover:text-amber-900 hover:decoration-amber-base"
-              >
+              <SmartLink key={i} href={n.href} className="cp-a">
                 <Inlines nodes={n.c} />
               </SmartLink>
             );
@@ -86,17 +80,12 @@ function List({ list, nested = false }: { list: ListBlock; nested?: boolean }) {
     return (
       <ol className={`${nested ? "mt-3" : "my-6"} space-y-3`}>
         {list.items.map((it, i) => (
-          <li key={i} className="flex gap-4">
-            {/* Number drawn by CSS so it is not glued to the item text ("1Threat…") in snippets and copy-paste; the <ol> already conveys order. */}
-            <span
-              aria-hidden="true"
-              data-n={i + 1}
-              className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-amber-base/10 text-xs font-bold text-amber-700 ring-1 ring-amber-base/25 before:content-[attr(data-n)]"
-            />
-            <div className="min-w-0 flex-1 leading-7 text-text-secondary">
-              <Inlines nodes={it.c} />
-              {it.children && <List list={it.children} nested />}
-            </div>
+          // Number drawn by CSS (::before from data-n) so it is not glued to
+          // the item text in snippets and copy-paste; the <ol> already
+          // conveys order. No wrapper elements: see .cp-oli in styles.css.
+          <li key={i} data-n={i + 1} className="cp-oli">
+            <Inlines nodes={it.c} />
+            {it.children && <List list={it.children} nested />}
           </li>
         ))}
       </ol>
@@ -105,15 +94,9 @@ function List({ list, nested = false }: { list: ListBlock; nested?: boolean }) {
   return (
     <ul className={`${nested ? "mt-3" : "my-6"} space-y-2.5`}>
       {list.items.map((it, i) => (
-        <li key={i} className="flex gap-3 leading-7 text-text-secondary">
-          <span
-            aria-hidden="true"
-            className={`mt-[11px] h-1.5 w-1.5 shrink-0 rounded-full ${nested ? "bg-silver-mid" : "bg-amber-base"}`}
-          />
-          <div className="min-w-0 flex-1">
-            <Inlines nodes={it.c} />
-            {it.children && <List list={it.children} nested />}
-          </div>
+        <li key={i} className={nested ? "cp-uli cp-uli-n" : "cp-uli"}>
+          <Inlines nodes={it.c} />
+          {it.children && <List list={it.children} nested />}
         </li>
       ))}
     </ul>
@@ -167,6 +150,27 @@ export function CtaButtons({
  * Blocks only renders in server components, so the check runs at build/ISR
  * time and is cached per image.
  */
+/** <base>-1280.webp (near-lossless, written next to the AVIF copies): the
+ * <img> src for browsers without AVIF, under 100 KB instead of ~140 KB. */
+const fallbackCache = new Map<string, boolean>();
+function hasWebpFallback(src: string) {
+  let ok = fallbackCache.get(src);
+  if (ok === undefined) {
+    ok =
+      src.startsWith("/") &&
+      src.endsWith(".webp") &&
+      existsSync(
+        path.join(
+          process.cwd(),
+          "public",
+          src.replace(/\.webp$/, "-1280.webp"),
+        ),
+      );
+    fallbackCache.set(src, ok);
+  }
+  return ok;
+}
+
 const avifCache = new Map<string, boolean>();
 function hasAvif(src: string) {
   let ok = avifCache.get(src);
@@ -193,12 +197,14 @@ export function Figure({
   const { alt, description } = splitAlt(block.alt);
   const sizes = "(min-width: 1024px) 1024px, 100vw";
   return (
-    <figure className="group my-8 overflow-hidden rounded-2xl border border-slate-200 bg-[#0a1020] shadow-[0_20px_50px_-24px_rgba(15,23,42,0.45)]">
+    <figure className="group cp-fig">
       {/* Diagrams are served directly, not through next/image, whose lossy
           4:2:0 re-encode blurs fine colored text. Browsers with AVIF support
           get 4:4:4 AVIF copies at 1280/1920px (about a third of the bytes,
-          same sharpness); others get the lossless WebP: a 1920px copy for most
-          screens and the 3840px master for large high-DPI displays. No hover
+          same sharpness); others get the 1280px near-lossless WebP. The
+          lossless 1920px WebP and 3840px master (often over 100 KB) are only
+          offered when no AVIF/1280px copies exist, so every file a page
+          references stays under 100 KB (Dec 2026 audit, BCT-03). No hover
           zoom either: scaling resamples the image and softens text. */}
       <picture>
         {hasAvif(block.src) && (
@@ -210,9 +216,19 @@ export function Figure({
         )}
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={`${base}-1920.webp`}
-          srcSet={`${base}-1920.webp 1920w, ${block.src} 3840w`}
-          sizes={sizes}
+          src={
+            hasWebpFallback(block.src)
+              ? `${base}-1280.webp`
+              : `${base}-1920.webp`
+          }
+          srcSet={
+            hasAvif(block.src) && hasWebpFallback(block.src)
+              ? undefined
+              : `${hasWebpFallback(block.src) ? `${base}-1280.webp 1280w, ` : ""}${base}-1920.webp 1920w, ${block.src} 3840w`
+          }
+          sizes={
+            hasAvif(block.src) && hasWebpFallback(block.src) ? undefined : sizes
+          }
           alt={alt}
           width={block.w}
           height={block.h}
@@ -247,11 +263,7 @@ export function Blocks({
               <Tag
                 key={i}
                 id={b.id}
-                className={`scroll-mt-28 font-bold tracking-tight text-text-primary ${
-                  b.level <= 3
-                    ? "mt-10 text-xl md:text-[1.35rem]"
-                    : "mt-7 text-lg"
-                }`}
+                className={b.level <= 3 ? "cp-h3" : "cp-h4"}
               >
                 <Inlines nodes={b.c} />
               </Tag>
@@ -259,10 +271,7 @@ export function Blocks({
           }
           case "p":
             return (
-              <p
-                key={i}
-                className="my-4 text-[1.02rem] leading-8 text-text-secondary"
-              >
+              <p key={i} className="cp-p">
                 <Inlines nodes={b.c} />
               </p>
             );
@@ -271,19 +280,16 @@ export function Blocks({
             return <List key={i} list={b} />;
           case "table":
             return (
-              <div
-                key={i}
-                className="my-8 overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm"
-              >
-                <table className="w-full min-w-[640px] border-collapse text-left text-sm">
+              <div key={i} className="cp-tbl">
+                {/* Below md, tables with 5+ columns get more room so cells do not wrap into
+                    very tall rows; the card scrolls sideways instead. */}
+                <table
+                  className={`w-full border-collapse text-left text-sm ${b.head.length > 4 ? "min-w-230 md:min-w-160" : "min-w-160"}`}
+                >
                   <thead>
                     <tr className="bg-slate-900 text-white">
                       {b.head.map((h, j) => (
-                        <th
-                          key={j}
-                          scope="col"
-                          className="px-4 py-3.5 font-semibold"
-                        >
+                        <th key={j} scope="col" className="cp-th">
                           <Inlines nodes={h} />
                         </th>
                       ))}
@@ -291,24 +297,14 @@ export function Blocks({
                   </thead>
                   <tbody>
                     {b.rows.map((r, j) => (
-                      <tr
-                        key={j}
-                        className="border-t border-slate-200 odd:bg-white even:bg-slate-50/70"
-                      >
+                      <tr key={j} className="cp-tr">
                         {r.map((c, k) =>
                           k === 0 ? (
-                            <th
-                              key={k}
-                              scope="row"
-                              className="px-4 py-3.5 align-top font-semibold text-text-primary"
-                            >
+                            <th key={k} scope="row" className="cp-rh">
                               <Inlines nodes={c} />
                             </th>
                           ) : (
-                            <td
-                              key={k}
-                              className="px-4 py-3.5 align-top leading-6 text-text-secondary"
-                            >
+                            <td key={k} className="cp-td">
                               <Inlines nodes={c} />
                             </td>
                           ),

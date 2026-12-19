@@ -1,0 +1,1803 @@
+{
+  "hyperledger-fabric-vs-ethereum": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When Neither Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Some projects that start as a Fabric vs Ethereum decision do not need either platform. If one organization controls all the data and no outside party needs to verify it independently, a blockchain adds operational overhead without adding trust. Other teams need permissioned privacy and EVM tooling at the same time, or a ledger designed around bilateral financial agreements, which points to a different platform rather than a compromise between these two."
+      },
+      {
+        "type": "list",
+        "items": [
+          "A single-owner system with no external verifiers: a conventional database with signed, append-only audit logs is simpler to run and audit.",
+          "Permissioned network but Solidity skills and EVM tooling required: private Ethereum (Hyperledger Besu) with permissioning keeps the EVM without public exposure.",
+          "Bilateral financial agreements where only the counterparties should hold the data: R3 Corda is built around point-to-point data sharing rather than a broadcast ledger.",
+          "Public token access with lower fees than Mainnet: deploy on an Ethereum L2 and keep sensitive records off-chain, anchoring only hashes."
+        ]
+      }
+    ],
+    "table": null,
+    "faqs_add": [
+      {
+        "question": "Does Hyperledger Fabric have a cryptocurrency or gas fees?",
+        "answer": "No. Fabric has no native cryptocurrency and does not charge gas per transaction. Your costs come from running the network itself: peer nodes, ordering service, certificate authorities, hosting and operations for each member organization. Tokens can still be modeled in chaincode, but they exist only inside that permissioned network and cannot be traded on public markets or used in DeFi without a separate bridge."
+      }
+    ]
+  },
+  "zksync-vs-polygon-zkevm-vs-scroll": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When None of These Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "A general-purpose ZK rollup is not always the right home. Teams that depend on an existing DeFi ecosystem or unmodified tooling may be better served by an optimistic rollup today. Applications that need their own gas token, custom throughput, or cheaper data availability often outgrow a shared L2, while the highest-value settlement logic may belong on Ethereum L1 itself, where there is no sequencer or prover dependency."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Liquidity and integrations matter most: an established optimistic rollup such as Arbitrum One, OP Mainnet or Base, accepting the 7-day withdrawal window for native bridging.",
+          "You need a custom gas token, dedicated block space or private sequencing: an app-specific chain built with a rollup framework such as ZK Stack, OP Stack or Arbitrum Orbit.",
+          "Data costs dominate and users accept off-chain data availability: a validium, which keeps validity proofs but posts data to a committee or external DA layer instead of Ethereum.",
+          "Low transaction volume and maximum security: stay on Ethereum L1 and avoid L2 sequencer, prover and bridge risk entirely."
+        ]
+      }
+    ],
+    "table": null,
+    "faqs_add": [
+      {
+        "question": "Can I deploy my existing Solidity contracts on Scroll or zkSync Era without changes?",
+        "answer": "On Scroll, most contracts and tools such as Hardhat and Foundry work with little or no change, because it targets close Ethereum compatibility. zkSync Era has historically had more differences, including block.number returning the L2 block and native account abstraction, and its execution environment changed with the ZKsync OS upgrade. On either network, run your full test suite on testnet and review the current docs before mainnet."
+      },
+      {
+        "question": "What should I do if my application is still deployed on Polygon zkEVM?",
+        "answer": "Plan a migration now. Polygon sunset the zkEVM sequencer in July 2026, so new transactions are no longer processed there. Users recover remaining assets through Polygon's published claims process. On your side, snapshot contract state and balances, redeploy to a live network such as Scroll or zkSync Era, re-run audits on any changed code, and give users clear instructions for claiming and re-bridging funds."
+      }
+    ]
+  },
+  "ethereum-vs-hyperledger": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When Neither Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Private Besu and Fabric both assume a multi-party network that someone has to host, govern and upgrade. If that consortium will never form, or the data has a single owner, neither platform earns its operational cost. Some financial workflows fit a point-to-point ledger better, and some public-facing products only need permissioned logic on a public chain rather than a private network of their own."
+      },
+      {
+        "type": "list",
+        "items": [
+          "One organization owns the data and auditors only need tamper evidence: a standard database with append-only audit logs, optionally anchoring periodic hashes to a public chain.",
+          "Regulated bilateral transactions where each trade should be visible only to its counterparties: R3 Corda's point-to-point model.",
+          "Public users and wallets, but restricted participants: permissioned smart contracts (allowlists, transfer restrictions) deployed on public Ethereum or an L2.",
+          "Consortium members cannot agree on who runs nodes or pays for them: resolve governance first, since no platform choice fixes that."
+        ]
+      }
+    ],
+    "table": null,
+    "faqs_add": []
+  },
+  "nft-vs-traditional-ownership": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When Neither Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Neither a platform license nor a transferable NFT suits every kind of digital right. Credentials and memberships often should not be resellable at all. Rights over physical property usually depend on a legal registry, not a token, and some content is better delivered through a plain subscription where the buyer never expects resale. In those cases the right model sits outside this comparison."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Credentials, certifications or memberships that must stay with one person: non-transferable (soulbound) tokens such as ERC-5192, or a conventional signed credential.",
+          "Physical assets such as real estate or vehicles: the legal title registry still controls ownership, so any token needs a legal wrapper that links it to that title.",
+          "Content consumed once with no resale expectation: a standard license or subscription is simpler and avoids wallet onboarding for buyers.",
+          "Assets that need copyright transfer: a written IP assignment agreement, with or without a token referencing it."
+        ]
+      }
+    ],
+    "table": [
+      {
+        "type": "heading",
+        "text": "NFT vs Traditional Digital Ownership at a Glance"
+      },
+      {
+        "type": "table",
+        "columns": ["Factor", "Traditional Digital License", "NFT"],
+        "rows": [
+          [
+            "What you hold",
+            "A revocable license to access content",
+            "A token recorded on a blockchain"
+          ],
+          [
+            "Resale and transfer",
+            "Generally not resellable",
+            "Transferable to any wallet without the issuer's permission"
+          ],
+          [
+            "If the platform shuts down",
+            "Access usually ends",
+            "Token still exists; metadata depends on where it is stored"
+          ],
+          [
+            "Creator royalties",
+            "Set by licensing contracts and enforced legally",
+            "Signaled on-chain via EIP-2981; payment depends on the marketplace"
+          ],
+          [
+            "Scarcity",
+            "Files can be copied without limit",
+            "Supply limited by the smart contract"
+          ],
+          [
+            "Copyright",
+            "Retained by the publisher",
+            "Retained by the creator unless explicitly transferred"
+          ],
+          [
+            "Consumer protection",
+            "Platform terms and consumer law apply",
+            "Limited oversight; fraud and rug pulls are common"
+          ]
+        ]
+      }
+    ],
+    "faqs_add": []
+  },
+  "defi-vs-traditional-finance-institutional": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When Neither Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Some institutional problems are best solved by neither public DeFi nor unchanged legacy systems. If the problem is slow settlement between known banks, faster payment rails or tokenized deposits may close the gap without any smart-contract risk. If the process is internal, a ledger shared inside the group can end reconciliation work without adding public-chain risk. The answer depends on which step is actually slow or costly."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Slow domestic payments between known parties: instant payment rails such as FedNow or RTP before any on-chain settlement.",
+          "On-chain settlement but bank-grade liability: tokenized deposits issued by a regulated bank rather than DeFi protocols or third-party stablecoins.",
+          "Reconciliation between subsidiaries or a closed group of firms: a permissioned ledger operated within that group.",
+          "The bottleneck is manual operations rather than settlement: workflow automation and APIs on existing systems may deliver the gain at lower risk."
+        ]
+      }
+    ],
+    "table": null,
+    "faqs_add": []
+  },
+  "cbdc-vs-stablecoin": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When Neither Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "For many businesses, neither a stablecoin nor a CBDC is the right settlement tool today. If your counterparties are US banks and customers who already use bank rails, existing payment systems avoid wallet custody, address freezes and new accounting work. Where on-chain settlement is wanted but a non-bank issuer is not acceptable, bank-issued tokenized deposits are a separate category to watch."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Domestic US payments between bank account holders: ACH, wires, FedNow or RTP, with no crypto custody to manage.",
+          "Card-based consumer checkout where chargebacks and dispute handling are expected: existing card networks.",
+          "On-chain settlement that must stay a bank liability: tokenized deposits issued by regulated banks.",
+          "Cross-border payouts in local currencies the recipient actually spends: local payment rails or a payout provider, since recipients may still need to convert stablecoins."
+        ]
+      }
+    ],
+    "table": [
+      {
+        "type": "heading",
+        "text": "Stablecoin vs CBDC at a Glance"
+      },
+      {
+        "type": "table",
+        "columns": [
+          "Factor",
+          "Stablecoin (USDC, USDT)",
+          "US CBDC (Digital Dollar)"
+        ],
+        "rows": [
+          [
+            "Issuer",
+            "Private companies (Circle, Tether)",
+            "The Federal Reserve"
+          ],
+          [
+            "Backing",
+            "Issuer reserves; USDC publishes reserve composition and attestations",
+            "Full faith and credit of the US government"
+          ],
+          [
+            "Legal status",
+            "Not legal tender; GENIUS Act licensing for payment-stablecoin issuers",
+            "Would be legal tender"
+          ],
+          [
+            "Deposit insurance",
+            "Not FDIC-insured",
+            "Would be a direct central bank liability"
+          ],
+          [
+            "Issuer control",
+            "Issuers can freeze addresses",
+            "Privacy and control are an open policy debate"
+          ],
+          [
+            "Availability in the US",
+            "Live today",
+            "Not issued; Executive Order 14178 bars federal agencies from creating one"
+          ]
+        ]
+      }
+    ],
+    "faqs_add": [
+      {
+        "question": "Can a stablecoin issuer freeze my business's funds?",
+        "answer": "Yes. Fiat-backed stablecoins such as USDC and USDT are permissioned: the issuer's contract can freeze specific addresses, and USDC has frozen addresses on government request. Funds held at a frozen address cannot be moved until the issuer acts. Treat this as a counterparty and compliance risk, screen the addresses you transact with, and avoid holding more operating balance in stablecoins than your settlement needs require."
+      },
+      {
+        "question": "What is the difference between a retail CBDC and a wholesale CBDC?",
+        "answer": "A retail CBDC would be held and spent by the public, much like digital cash, which is why it raises privacy and bank-deposit concerns. A wholesale CBDC would be used only between banks and other financial institutions for interbank settlement. For most businesses, a wholesale CBDC would change settlement behind the scenes rather than how customers pay, though it could compete with stablecoins in institutional settlement."
+      }
+    ]
+  },
+  "proof-of-work-vs-proof-of-stake-detailed": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When Neither Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Proof of Work and Proof of Stake both solve one problem: agreeing on state among anonymous validators who may not trust each other. When validators are known and legally accountable, that problem largely disappears, and Byzantine or crash fault tolerant protocols give faster, deterministic finality with no mining or staking. Applications built on rollups also inherit consensus from their base layer rather than choosing one."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Permissioned consortium networks with known validators: BFT protocols such as IBFT 2.0 or QBFT (Hyperledger Besu) or SmartBFT (Fabric), which finalize blocks immediately.",
+          "A small set of trusted operators, for example test or private networks: Proof of Authority, where approved signers produce blocks.",
+          "Single-organization ordering with crash tolerance only: Raft, which tolerates node failures but not malicious nodes.",
+          "Applications on an L2 rollup: consensus is inherited from Ethereum, so the practical choice is the rollup, not the mechanism."
+        ]
+      }
+    ],
+    "table": [
+      {
+        "type": "heading",
+        "text": "Proof of Work vs Proof of Stake at a Glance"
+      },
+      {
+        "type": "table",
+        "columns": [
+          "Factor",
+          "Proof of Work (Bitcoin)",
+          "Proof of Stake (Ethereum)"
+        ],
+        "rows": [
+          [
+            "What secures the chain",
+            "Computational work from mining hardware",
+            "Staked ETH posted as collateral"
+          ],
+          [
+            "Attack requirement",
+            "More than 50% of network hash rate",
+            "33% of stake to disrupt finality; 51% to control the chain"
+          ],
+          [
+            "Penalty for attacking",
+            "No protocol penalty; hardware loses value if the network does",
+            "Stake is slashed (destroyed)"
+          ],
+          [
+            "Finality",
+            "Probabilistic; six confirmations (~60 minutes) for high-value transfers",
+            "Economic finality after two checkpoints (~12.8 minutes)"
+          ],
+          [
+            "Participation cost",
+            "ASIC hardware plus ongoing electricity",
+            "32 ETH per validator"
+          ],
+          [
+            "Validator revenue",
+            "Block reward plus transaction fees",
+            "Block reward, transaction fees and MEV"
+          ]
+        ]
+      }
+    ],
+    "faqs_add": [
+      {
+        "question": "What is slashing in Proof of Stake?",
+        "answer": "Slashing is the protocol penalty that destroys part of a validator's staked ETH and forcibly removes it from the validator set when it provably breaks the rules, such as signing two conflicting blocks or contradictory attestations. It turns an attack into a direct, on-chain financial loss. Simply going offline is not slashable; offline validators lose smaller amounts through missed rewards and inactivity penalties."
+      },
+      {
+        "question": "Why does Bitcoin still use Proof of Work?",
+        "answer": "Bitcoin's community prioritizes conservative changes and a security model tied to physical resources outside the network, which supporters see as harder to capture than staked tokens. Moving to Proof of Stake would need a hard fork with broad agreement from users, node operators and miners, and there is no serious proposal with that support. Its long operating record under Proof of Work is also seen as part of its value."
+      }
+    ]
+  },
+  "optimistic-rollup-vs-zk-rollup": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When Neither Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "A rollup only makes sense when Ethereum security is worth paying for and the application outgrows L1 costs. Low-volume, high-value contracts may be best left on L1. At the other extreme, applications with very high transaction volume and low value per transaction may find even rollup data costs too high, and accept weaker data availability guarantees or run their own chain."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Low volume, high value, maximum security: stay on Ethereum L1 and avoid sequencer and bridge dependencies.",
+          "Rollup-style proofs but cheaper data: a validium (ZK proofs, off-chain data availability) or an optimium (fraud proofs, off-chain data), accepting reliance on a data availability committee or external DA layer.",
+          "Dedicated throughput, custom gas token or governance control: an app-specific chain built with OP Stack, Arbitrum Orbit or ZK Stack.",
+          "No need for Ethereum settlement at all: an alternative L1 or a permissioned network, with its own security assumptions."
+        ]
+      }
+    ],
+    "table": [
+      {
+        "type": "heading",
+        "text": "Optimistic Rollup vs ZK Rollup at a Glance"
+      },
+      {
+        "type": "table",
+        "columns": ["Factor", "Optimistic Rollup", "ZK Rollup"],
+        "rows": [
+          [
+            "How batches are validated",
+            "Assumed valid; anyone can submit a fraud proof",
+            "Validity proof (zk-SNARK or zk-STARK) verified on L1"
+          ],
+          [
+            "Withdrawal to L1",
+            "7-day challenge period; fast bridges add trust assumptions",
+            "After the proof is verified on L1"
+          ],
+          [
+            "EVM compatibility",
+            "Full; same Solidity code and tooling",
+            "Historically limited; now close to equivalent on leading networks"
+          ],
+          [
+            "Main cost driver",
+            "Posting transaction data to L1",
+            "Posting data plus generating proofs"
+          ],
+          [
+            "Maturity",
+            "Arbitrum and Optimism live since 2021; Base since 2023",
+            "Newer production networks"
+          ],
+          [
+            "Examples",
+            "Arbitrum One, Optimism, Base",
+            "zkSync Era, Starknet, Scroll"
+          ]
+        ]
+      }
+    ],
+    "faqs_add": [
+      {
+        "question": "Why do withdrawals from optimistic rollups take 7 days?",
+        "answer": "The rollup posts results to Ethereum without proving them, so there must be time for anyone to dispute an invalid batch with a fraud proof. The 7-day challenge period is that window, and native bridge withdrawals finalize only after it closes. Third-party fast bridges can pay you sooner by fronting liquidity, but you then rely on the bridge operator's contracts and solvency."
+      },
+      {
+        "question": "Are ZK rollups more expensive to use than optimistic rollups?",
+        "answer": "Not necessarily for end users. ZK rollups pay an extra cost to generate proofs, but that cost is shared across every transaction in a batch, and proof systems and hardware keep getting more efficient. For both types, the larger share of user fees usually comes from posting data to Ethereum and from network demand. Compare live fees for your actual transaction types before deciding."
+      }
+    ]
+  },
+  "ethereum-vs-bitcoin": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When Neither Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bitcoin and Ethereum base layers are both built for open, public verification, and that is not every project's goal. If the aim is cheap, high-frequency transactions, their L1 fees and throughput are often the constraint. If participants are known businesses that need private data, a public chain may be the wrong model entirely. And if the only goal is price exposure, building on either chain is unnecessary."
+      },
+      {
+        "type": "list",
+        "items": [
+          "High transaction volume at low cost: an Ethereum L2, Bitcoin's Lightning Network for payments, or an alternative L1, each with its own trust trade-offs.",
+          "Private data shared among known companies: a permissioned ledger such as Hyperledger Fabric or private Besu.",
+          "Dollar-denominated payments: stablecoins, which avoid the price volatility of BTC and ETH.",
+          "Investment exposure only: regulated custody or exchange-traded products rather than building on-chain infrastructure."
+        ]
+      }
+    ],
+    "table": null,
+    "faqs_add": [
+      {
+        "question": "Can Bitcoin run smart contracts like Ethereum?",
+        "answer": "Only in a limited way. Bitcoin Script supports conditions such as multisignature approval, timelocks and, since Taproot, more flexible spending rules, but it is intentionally not a general-purpose programming environment and does not keep complex contract state. Applications such as DeFi protocols, NFT contracts and DAOs are built on Ethereum or other smart contract platforms, or on separate layers that settle to Bitcoin."
+      },
+      {
+        "question": "Do Bitcoin and Ethereum use the same consensus mechanism?",
+        "answer": "No. Bitcoin uses Proof of Work: miners compete with specialized hardware and electricity to produce blocks. Ethereum switched to Proof of Stake at the Merge, so validators lock ETH as collateral and can lose it through slashing if they misbehave. The difference affects energy use, how finality works and what an attacker would need to control, but both are considered secure at their current scale."
+      }
+    ]
+  },
+  "proof-of-work-vs-proof-of-stake-business": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When Neither Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Most businesses do not choose a consensus mechanism directly; they choose a network, and the network comes with one. For permissioned deployments, neither public mechanism applies because the validator set is known. For applications on L2 rollups, consensus is inherited from the base chain. And where no outside party needs to verify the data, a shared database may meet the need without any blockchain consensus."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Permissioned consortium network: BFT consensus such as IBFT or QBFT on Besu, or Raft or SmartBFT ordering on Hyperledger Fabric.",
+          "Public application that needs low fees: deploy on an Ethereum L2, which inherits Ethereum's Proof of Stake security.",
+          "Internal records with no external verifiers: a conventional database with audit logging.",
+          "Holding Bitcoin as a treasury asset only: consensus choice is irrelevant to your build; focus on custody and accounting."
+        ]
+      }
+    ],
+    "table": [
+      {
+        "type": "heading",
+        "text": "Proof of Work vs Proof of Stake for Businesses at a Glance"
+      },
+      {
+        "type": "table",
+        "columns": ["Factor", "Proof of Work", "Proof of Stake"],
+        "rows": [
+          [
+            "Example networks",
+            "Bitcoin, Litecoin",
+            "Ethereum, Solana, Avalanche, Cardano"
+          ],
+          [
+            "Security basis",
+            "Cost of computation (hardware and energy)",
+            "Economic collateral that can be slashed"
+          ],
+          [
+            "Energy use",
+            "Energy intensive by design",
+            "A small fraction of PoW (99.95% lower for Ethereum post-Merge)"
+          ],
+          ["Finality", "Probabilistic", "Economic finality"],
+          [
+            "Attack requirement",
+            "More than 50% of computing power",
+            "33–51% of staked value"
+          ],
+          ["Smart contract support", "Limited on Bitcoin", "Full on Ethereum"],
+          [
+            "Fit for enterprise apps",
+            "Rarely used for applications",
+            "Standard choice for public-chain apps"
+          ]
+        ]
+      }
+    ],
+    "faqs_add": [
+      {
+        "question": "Can an enterprise earn staking rewards on a proof of stake network?",
+        "answer": "Yes, either by running its own validators or by using a staking provider. Before staking, review withdrawal delays, slashing risk, who controls the validator and withdrawal keys, accounting and tax treatment, and how regulators in your jurisdiction view staking services. Treasury policy should set limits on how much of a holding can be staked and through which providers."
+      }
+    ]
+  },
+  "centralized-exchange-vs-dex": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When Neither Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Building a full exchange is a large commitment, and many businesses that ask about a CEX or DEX need something narrower. If you only need users to buy or swap crypto inside your product, integrating a licensed partner or routing through existing DEX liquidity avoids running an order book or liquidity pools yourself. Large negotiated trades between known counterparties also fit an OTC model better than either exchange type."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Crypto buying inside an existing app: embed a licensed on-ramp or brokerage partner through their API instead of becoming the regulated exchange.",
+          "Token swaps without bootstrapping liquidity: a front end or aggregator that routes trades through existing DEX liquidity.",
+          "Large block trades between known institutions: an OTC desk with negotiated pricing and settlement.",
+          "Self-custody with order-book trading: a hybrid design with off-chain matching and on-chain settlement, which carries its own regulatory and operator trust questions."
+        ]
+      }
+    ],
+    "table": null,
+    "faqs_add": [
+      {
+        "question": "Do I need a license to launch a DEX?",
+        "answer": "It depends on your jurisdiction, how the protocol is built and what you operate. A DEX where users keep custody avoids the custodial licensing a CEX needs, but operating a front end, controlling upgrades, listing tokens or collecting fees can still raise securities, money transmission or sanctions questions. Get specialist legal advice on your exact design before launch, and build compliance controls in from the start."
+      },
+      {
+        "question": "Can one platform offer both CEX and DEX features?",
+        "answer": "Yes. Some platforms pair a custodial account for fiat deposits and simple buying with a self-custody wallet or DEX access for on-chain trading. Others keep users in self-custody and run an off-chain matching engine that settles trades on-chain. Each hybrid inherits obligations from both sides, so the custodial parts still need the licensing and controls of a CEX."
+      }
+    ]
+  },
+  "ipfs-vs-arweave-vs-on-chain-nft": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When None of These Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "IPFS, Arweave and on-chain storage all suit metadata that is public and stays the same after mint. Some NFTs break both assumptions. Game items and dynamic NFTs change state often, and rewriting permanent storage on every update is wasteful. Gated or licensed content should not sit in public storage at all, because anyone who finds the content identifier can fetch the file."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Frequently changing metadata such as game stats: serve it from an API, and record a hash or version on-chain so changes are auditable.",
+          "Gated or premium content: encrypt files or keep them in access-controlled storage, and use the NFT only as the key that unlocks access.",
+          "Very large media files with negotiated retention terms: Filecoin storage deals or conventional cloud storage, with the content hash stored in the token metadata.",
+          "Short-lived data: Ethereum blob data is pruned after a few weeks, so it is not a substitute for permanent NFT storage."
+        ]
+      }
+    ],
+    "table": null,
+    "faqs_add": [
+      {
+        "question": "Can NFT metadata on IPFS or Arweave be changed after minting?",
+        "answer": "The files themselves cannot be edited: IPFS addresses content by its hash, and Arweave data is permanent. What can change is the pointer. If the contract owner can update the baseURI or tokenURI, they can point tokens at new files. Collectors should check whether the contract locks or freezes metadata, and creators who promise permanence should freeze it once the collection is final."
+      },
+      {
+        "question": "Is it worth storing NFT images fully on-chain?",
+        "answer": "Only for small assets. On-chain storage gives the strongest permanence because the art lives in contract storage with no external dependency, but the cost scales with file size and is far higher than IPFS or Arweave. It suits compact generative or SVG art that the contract can render itself. For photographs, video or large collections, Arweave or well-pinned IPFS is the practical choice."
+      }
+    ]
+  },
+  "ethereum-vs-solana": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When Neither Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ethereum and Solana are both public, general-purpose chains, so neither is the right base when data must stay confidential between known parties, when you need full control over fees and block space, or when the application has no multi-party trust problem at all. In those cases a different architecture usually fits the requirements better and costs less to run than either of the two largest smart contract platforms."
+      },
+      {
+        "type": "list",
+        "items": [
+          "A permissioned network such as Hyperledger Fabric or R3 Corda when participants are known organizations and transaction data must not be public",
+          "A dedicated rollup or appchain (for example built with the OP Stack, Arbitrum Orbit or the Cosmos SDK) when you need your own fee rules, throughput budget or governance",
+          "Bitcoin, or a Bitcoin layer such as Lightning, when the product is built around holding or paying in BTC",
+          "A conventional database when one organization controls the data and no outside party needs to verify it"
+        ]
+      }
+    ],
+    "table": null,
+    "faqs_add": []
+  },
+  "custodial-vs-non-custodial-wallet": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When Neither Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "The custodial versus non-custodial choice assumes you will build and run a wallet yourself. That is not always the right starting point. If your product only needs to accept digital asset payments, or if you want users to have self-custody without seed phrases, or if regulation requires a licensed custodian, a different model can remove most of the build and compliance burden while still meeting the business requirement."
+      },
+      {
+        "type": "list",
+        "items": [
+          "A regulated third-party custodian or wallet-as-a-service provider when you need custody but do not want to hold the licenses and security program yourself",
+          "A smart contract account (ERC-4337 account abstraction) with passkeys and social recovery when users should keep control but cannot be expected to manage a seed phrase",
+          "A crypto payment processor that converts to fiat on receipt when you only need to accept payments and never need to hold customer assets",
+          "No wallet at all, with users connecting an existing wallet they already own, when your app only needs signatures for specific actions"
+        ]
+      }
+    ],
+    "table": null,
+    "faqs_add": []
+  },
+  "nft-vs-traditional-digital-asset": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When Neither Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Some digital products fit neither model well. A transferable NFT is a poor match for items that must stay tied to one person, and a plain license is a poor match when holders need to prove something to third parties without asking the issuer. Revenue-sharing products raise securities questions that neither format solves on its own. In these cases a different structure is usually more accurate and easier to defend legally."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Non-transferable (soulbound) tokens when the item, such as a credential or membership, must stay with the original holder",
+          "W3C verifiable credentials for diplomas, licenses or certificates that need privacy-preserving verification without a public token",
+          "A conventional license managed in your own database when resale is not a goal and you want full control over refunds and revocation",
+          "A properly structured security offering, with legal counsel, when holders are promised a share of revenue or profits"
+        ]
+      }
+    ],
+    "table": [
+      {
+        "type": "heading",
+        "text": "NFT vs Traditional Digital Asset at a Glance"
+      },
+      {
+        "type": "table",
+        "columns": ["Factor", "Traditional Digital Asset", "NFT"],
+        "rows": [
+          [
+            "What you hold",
+            "A license to view, use or play a file under defined conditions",
+            "A specific token ID in a specific smart contract"
+          ],
+          [
+            "Resale",
+            "Usually not allowed; most licenses are non-transferable",
+            "Transferable without the creator’s permission unless restrictions are encoded"
+          ],
+          [
+            "Copyright",
+            "Creator keeps all rights not explicitly licensed",
+            "Not conferred automatically; requires explicit legal language"
+          ],
+          [
+            "Copies of the file",
+            "The file can be copied without limit",
+            "The image can still be copied; the token itself cannot"
+          ],
+          [
+            "Proof of ownership",
+            "Records held by the seller or platform",
+            "Verifiable on-chain by anyone"
+          ],
+          [
+            "Additional rights",
+            "Only what the license grants",
+            "Only what the contract or accompanying legal documents specify (access, revenue share, IP license)"
+          ],
+          [
+            "Where value comes from",
+            "Access to and use of the content",
+            "Utility, verifiable scarcity and provenance"
+          ]
+        ]
+      }
+    ],
+    "faqs_add": [
+      {
+        "question": "If I buy an NFT, can I stop other people from using the image?",
+        "answer": "Usually not. Owning the token does not give you copyright or exclusive use of the image, and anyone can still save and share the file. You can only restrict others if the accompanying legal terms transfer copyright or grant you exclusive rights, and even then enforcement happens through normal legal channels, not through the smart contract."
+      },
+      {
+        "question": "What happens to my NFT if the marketplace shuts down?",
+        "answer": "The token itself stays in your wallet, because ownership is recorded in the smart contract on the blockchain, not on the marketplace. What can break is everything around it: the media file if it was hosted on a company server rather than IPFS or Arweave, and any utility, such as community access or events, that depended on the project continuing to operate."
+      }
+    ]
+  },
+  "on-chain-vs-off-chain-storage": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When Neither Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Full on-chain storage and plain off-chain storage are the two ends of a range. Some data is too large or too frequent for contract storage but still needs stronger availability or verification guarantees than a database link provides. For those cases, Ethereum and related ecosystems offer intermediate patterns that keep costs down while preserving some of the on-chain properties."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Event logs, which are much cheaper than contract storage and readable by indexers, when the data is a historical record that contracts never need to read back",
+          "A single Merkle root on-chain for a large data set, with users submitting inclusion proofs only when a contract needs to verify one item",
+          "Rollup data blobs or a dedicated data availability layer when data must be publicly available for verification for a period, but not stored by contracts permanently",
+          "Signed off-chain messages (EIP-712) that are verified on-chain only when they are acted on, such as gasless orders or approvals"
+        ]
+      }
+    ],
+    "table": [
+      {
+        "type": "heading",
+        "text": "On-Chain vs Off-Chain Storage at a Glance"
+      },
+      {
+        "type": "table",
+        "columns": ["Factor", "On-Chain", "Off-Chain"],
+        "rows": [
+          [
+            "Typical data",
+            "Token balances, ownership records, votes, settlement records, document hashes",
+            "Images, documents, user profiles, order history, application state"
+          ],
+          [
+            "Mutability",
+            "Immutable once recorded",
+            "Can be updated or deleted"
+          ],
+          [
+            "Visibility",
+            "Publicly verifiable on public chains",
+            "Private and access-controlled"
+          ],
+          [
+            "Cost",
+            "High; every byte costs gas",
+            "Low (database, IPFS, Arweave, S3)"
+          ],
+          [
+            "Smart contract access",
+            "Contracts read it directly",
+            "Not readable by contracts without an oracle or a submitted proof"
+          ],
+          [
+            "Personal data (GDPR, CCPA, HIPAA)",
+            "Avoid storing it",
+            "Appropriate, with only a hash stored on-chain"
+          ],
+          [
+            "Integrity proof",
+            "Built in",
+            "Provided by a SHA-256 hash stored on-chain"
+          ]
+        ]
+      }
+    ],
+    "faqs_add": [
+      {
+        "question": "Can we store personal data on-chain if it is encrypted?",
+        "answer": "It is generally not recommended. Data written to a public chain cannot be deleted, so encrypted personal data stays public forever and becomes readable if a key leaks or the encryption is later broken. That also conflicts with deletion rights under GDPR and similar laws. Keep personal data off-chain and store only a salted hash or a reference on-chain."
+      }
+    ]
+  },
+  "upgradeable-vs-immutable-smart-contracts": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When Neither Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Some protocols need more flexibility than a single immutable contract but do not want a general upgrade key that can replace all the logic. Others outgrow the size limits of one implementation contract. In those cases, teams usually narrow what can change, split the system into parts with different upgrade rules, or replace upgrades with versioned deployments that users choose to adopt."
+      },
+      {
+        "type": "list",
+        "items": [
+          "An immutable core with upgradeable periphery contracts, so funds and core accounting cannot change while routers and integrations can",
+          "Immutable logic with governance-controlled parameters inside fixed bounds, such as fee rates or collateral limits",
+          "Versioned deployments, where a new contract is deployed and users migrate by choice instead of having logic changed under them",
+          "The Diamond pattern (EIP-2535) when a large system needs modular upgrades of individual functions rather than a full implementation swap"
+        ]
+      }
+    ],
+    "table": [
+      {
+        "type": "heading",
+        "text": "Immutable vs Upgradeable Contracts at a Glance"
+      },
+      {
+        "type": "table",
+        "columns": ["Factor", "Immutable", "Upgradeable (Proxy)"],
+        "rows": [
+          [
+            "Code after deployment",
+            "Fixed; cannot be changed",
+            "Implementation can be replaced while state is preserved"
+          ],
+          [
+            "Bug fixes",
+            "Not possible in place; requires a new deployment",
+            "Patched through an upgrade"
+          ],
+          [
+            "Trust model",
+            "Users can verify exactly what code will run",
+            "Users must trust the upgrade admin"
+          ],
+          [
+            "Attack surface",
+            "No upgrade mechanism to attack",
+            "The upgrade function is a critical attack surface"
+          ],
+          [
+            "Storage risk",
+            "No upgrade-related storage risk",
+            "Storage collision risk; strict layout rules on every upgrade"
+          ],
+          [
+            "Required controls",
+            "Careful review before deployment",
+            "Multi-sig admin (minimum 3-of-5 Safe) and timelock (minimum 48-hour delay)"
+          ],
+          [
+            "Best fit",
+            "Simple, stable contracts: tokens, vesting, permanent art, certificates",
+            "Complex protocols where upgrades are expected"
+          ]
+        ]
+      }
+    ],
+    "faqs_add": [
+      {
+        "question": "Can an upgradeable contract be made immutable later?",
+        "answer": "Yes. With a transparent proxy, you can renounce ownership of the proxy admin so no one can call the upgrade function. With UUPS, you can upgrade to a final implementation that has no upgrade function. Either step is permanent, so it should go through the same multi-sig and timelock process as any upgrade and be announced publicly beforehand."
+      }
+    ]
+  },
+  "multisig-vs-hardware-vs-mpc-wallet": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When None of These Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Multisig, MPC and hardware wallets all assume a small group of people or systems holding keys for treasury or operational funds. They are a weaker fit when you are securing keys for many end users, when an automated system must sign at high volume, or when regulation requires a licensed custodian. In those cases a different key management model is usually a better match."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Smart contract accounts (ERC-4337) with passkeys and social recovery for consumer apps where each user controls their own account",
+          "Hardware Security Modules (HSMs) for automated, high-volume signing such as exchange hot wallets, with strict policy controls around them",
+          "A regulated qualified custodian when investors, auditors or regulators require assets to be held by a licensed third party",
+          "A payment processor that settles to fiat when the business only needs to receive payments and never needs to hold keys"
+        ]
+      }
+    ],
+    "table": null,
+    "faqs_add": [
+      {
+        "question": "Is MPC more secure than a multisig wallet?",
+        "answer": "Not inherently; the two make different trade-offs. MPC produces one standard signature, works on chains without smart contract support, and lets you change signers without an on-chain transaction, but its policies are enforced by the provider’s software. Multisig enforces approval rules on-chain where anyone can audit them, but it depends on the smart contract’s security and only works on chains that support it."
+      }
+    ]
+  },
+  "public-vs-private-vs-consortium-blockchain": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When None of These Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "All three models assume a blockchain is needed. If one organization writes all the data and no outside party needs to verify it, a private blockchain adds operational cost without adding much trust, since that organization controls every node. And when parties need public settlement but private data, a combination of models usually works better than picking one."
+      },
+      {
+        "type": "list",
+        "items": [
+          "A conventional database with append-only, signed audit logs when a single organization controls the records and auditors can inspect them directly",
+          "A private or consortium network that anchors periodic hashes to a public chain, giving outside parties independent proof that records were not altered",
+          "A public Layer 2 or appchain with access controls when you need public-chain tooling and settlement but want to limit who can transact",
+          "A shared database run by a neutral operator, such as an industry body, when all participants already trust that operator"
+        ]
+      }
+    ],
+    "table": [
+      {
+        "type": "heading",
+        "text": "Public vs Private vs Consortium Blockchain at a Glance"
+      },
+      {
+        "type": "table",
+        "columns": ["Factor", "Public", "Private", "Consortium"],
+        "rows": [
+          [
+            "Who can participate",
+            "Anyone, with no approval",
+            "One organization",
+            "Approved organizations only"
+          ],
+          [
+            "Governance",
+            "No single controller",
+            "Controlled by one organization",
+            "Shared among member organizations"
+          ],
+          [
+            "Transaction visibility",
+            "Visible to everyone",
+            "Internal to the organization",
+            "Visible to members; finer privacy possible (Fabric channels)"
+          ],
+          [
+            "Trust model",
+            "Permissionless and trustless",
+            "Single-party trust",
+            "Trust among known, approved members"
+          ],
+          [
+            "Typical uses",
+            "Tokens, DeFi, NFTs",
+            "Internal audit trails, single-company regulatory records",
+            "Supply chain, healthcare data sharing, interbank settlement"
+          ],
+          [
+            "Examples",
+            "Bitcoin, Ethereum, Polygon",
+            "A bank’s internal settlement blockchain",
+            "IBM Food Trust, DSCSA pharmaceutical networks, R3 Corda banking networks"
+          ]
+        ]
+      }
+    ],
+    "faqs_add": [
+      {
+        "question": "What is the difference between a private and a consortium blockchain?",
+        "answer": "Both are permissioned, so only approved participants can join. In a private blockchain, one organization runs the nodes and sets every rule. In a consortium blockchain, several organizations run nodes and govern the network together. That shared control is what makes consortium records more credible to each member, but it also requires agreements on membership, cost sharing and dispute resolution."
+      },
+      {
+        "question": "Is a private blockchain better than a regular database?",
+        "answer": "Only in specific cases. A private blockchain gives you tamper-evident history and a structure that can later expand to a consortium. But because one organization controls every node, it could in principle rewrite that history, so outside parties gain limited assurance. If you only need an internal audit trail, a database with append-only, signed logs is usually simpler and cheaper."
+      }
+    ]
+  },
+  "cbdc-vs-stablecoin-vs-cryptocurrency": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When None of These Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Not every payment or treasury problem needs a digital token. If your counterparties cannot or will not hold digital assets, if you only move dollars domestically, or if you need money that is a direct claim on a regulated bank, existing and emerging bank-based options may fit better than a cryptocurrency, a stablecoin or a CBDC that does not exist in the US."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Instant payment rails such as FedNow and RTP for fast domestic dollar transfers between US bank accounts",
+          "Tokenized bank deposits, issued by regulated banks, when counterparties want on-chain settlement with money that remains a bank liability",
+          "Traditional correspondent banking or card networks when counterparties cannot accept digital assets",
+          "Tokenized money market or Treasury funds when the goal is holding idle balances on-chain rather than making payments"
+        ]
+      }
+    ],
+    "table": [
+      {
+        "type": "heading",
+        "text": "CBDC vs Stablecoin vs Cryptocurrency at a Glance"
+      },
+      {
+        "type": "table",
+        "columns": ["Factor", "Cryptocurrency", "Stablecoin", "CBDC"],
+        "rows": [
+          [
+            "Issuer",
+            "No central issuer",
+            "Private entities (Circle for USDC, Tether for USDT)",
+            "A central bank"
+          ],
+          [
+            "Value",
+            "Set by market supply and demand; not pegged",
+            "Pegged to a fiat currency (typically USD) or backed by assets",
+            "Equivalent to the national fiat currency"
+          ],
+          [
+            "Price stability",
+            "Volatile",
+            "Designed to hold a stable value",
+            "Stable, as digital fiat"
+          ],
+          [
+            "Main business uses",
+            "Investment, native chain fees, crypto payments with auto-conversion",
+            "Payments, DeFi, settlement",
+            "None in the US today"
+          ],
+          [
+            "US status",
+            "Legal; treated as property by the IRS; FinCEN BSA rules apply to exchanges and MSBs",
+            "Legal; GENIUS Act requires licensed issuers, 1:1 reserves and monthly reserve reports",
+            "No US CBDC; Executive Order 14178 bars federal agencies from creating one"
+          ],
+          [
+            "Recommendation for US businesses",
+            "Accept with auto-conversion",
+            "Use for settlement (commonly USDC)",
+            "Do not wait for one; monitor wholesale CBDC work abroad"
+          ]
+        ]
+      }
+    ],
+    "faqs_add": []
+  },
+  "chainlink-vs-band-vs-pyth": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When None of These Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Chainlink, Band and Pyth focus mainly on price feeds for widely traded assets. They are a weaker fit when you need a price for a thinly traded token with no published feed, when the data is not a price at all, such as an event outcome, or when the data is proprietary to your own business. Those cases call for a different oracle design."
+      },
+      {
+        "type": "list",
+        "items": [
+          "An optimistic oracle such as UMA, where an answer is proposed and can be disputed, for event outcomes, insurance claims or other questions without a market price",
+          "A DEX time-weighted average price (TWAP) for long-tail tokens, used only where pool liquidity is deep enough to make manipulation expensive",
+          "Signed data published by your own backend and verified on-chain by signature when the data is proprietary and you are the trusted source",
+          "A custom node or off-chain computation service when the contract needs results from an API that no existing feed covers"
+        ]
+      }
+    ],
+    "table": null,
+    "faqs_add": [
+      {
+        "question": "What happens if an oracle price is stale or wrong?",
+        "answer": "The contract will use it unless you add checks. Read the price timestamp and reject values older than a set maximum age, compare against a secondary source such as a DEX TWAP, and add a circuit breaker that pauses borrowing, liquidations or trades when sources diverge sharply. These checks belong in your contracts regardless of which oracle you choose."
+      },
+      {
+        "question": "Can Pyth be used on EVM chains, or only on Solana?",
+        "answer": "Pyth is available on EVM chains as well as Solana. It works on a pull model: your application fetches a signed price update from Pyth’s off-chain service and submits it on-chain in the same transaction before reading the price. That differs from Chainlink’s push feeds, where the price is already on-chain and your contract simply reads the latest value."
+      }
+    ]
+  },
+  "zksync-vs-arbitrum-vs-optimism": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When None of These Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Arbitrum One, OP Mainnet and zkSync Era are general-purpose rollups, and that is not always the right shape. A protocol that settles large positions may prefer Ethereum mainnet itself. A project that needs its own gas token, sequencer rules or throughput may want a dedicated chain. Teams whose users already live on another network, or who want a different execution model, should weigh options outside these three before picking among them."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Ethereum mainnet: for high-value settlement, governance or collateral where L1 security and liquidity matter more than fees.",
+          "An app-specific chain built with Arbitrum Orbit, the OP Stack or the ZK Stack: for a custom gas token, permissioning or dedicated block space.",
+          "Other rollups such as Starknet (Cairo, not EVM) or Scroll and Linea (zkEVMs): when their tooling, ecosystem or proof system suits the product better.",
+          "Solana or another L1: when the target users and liquidity are already there."
+        ]
+      }
+    ],
+    "table": null,
+    "faqs_add": [
+      {
+        "question": "Which of these L2s lets users withdraw to Ethereum fastest?",
+        "answer": "Native bridge withdrawals from Arbitrum One and OP Mainnet wait out a challenge window of about seven days. zkSync Era withdrawals finalize once a validity proof for the batch is verified on Ethereum, which is usually much sooner. On any of the three, third-party liquidity bridges can deliver funds on Ethereum within minutes for a fee, because the bridge provider takes on the waiting period instead of the user."
+      },
+      {
+        "question": "Do Solidity contracts need changes to deploy on zkSync Era?",
+        "answer": "Often not for ordinary contracts, but zkSync Era has historically compiled Solidity with its own toolchain and differs from Ethereum in some areas, such as contract deployment and address derivation, certain opcodes and native account abstraction. Recent protocol upgrades have changed how close it is to the EVM, so check the current ZKsync documentation and run your full test suite on its testnet before deploying. Arbitrum One and OP Mainnet need fewer adjustments."
+      }
+    ]
+  },
+  "blockchain-vs-traditional-database": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When Neither Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Some projects need more trust than a single company database gives, but not a full blockchain network with nodes, consensus and tokens. The usual requirement is tamper evidence: proving that records were not changed after the fact. That can be met with cryptographic logs and signatures on ordinary infrastructure. Other projects really need data sharing between partners, which a well-governed shared database or API with signed records can handle at lower cost and complexity."
+      },
+      {
+        "type": "list",
+        "items": [
+          "A tamper-evident log: an append-only store built on hash chains or Merkle trees (for example, an open-source immutable database or a transparency log) on infrastructure you already run.",
+          "Hash anchoring: keep records in a normal database and periodically write a single hash of them to a public blockchain as a timestamped proof.",
+          "A shared database run by a neutral operator: when partners trust a common operator under contract, with signed records and audit rights.",
+          "Event sourcing: when the goal is a full, replayable change history inside one organization."
+        ]
+      }
+    ],
+    "table": null,
+    "faqs_add": []
+  },
+  "defi-vs-traditional-finance": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When Neither Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Many businesses do not need to choose between public DeFi protocols and legacy banking rails. If the goal is faster payments, domestic instant payment systems may solve it without crypto. If the goal is digital dollars with regulatory oversight, regulated stablecoins or tokenized bank deposits sit between the two. If the goal is crypto exposure, regulated custodians and listed products avoid running wallets or interacting with smart contracts directly."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Instant payment rails such as FedNow or RTP in the US: for 24/7 domestic transfers inside the banking system.",
+          "Regulated stablecoins or tokenized deposits: for programmable dollar settlement with an identifiable, supervised issuer.",
+          "A qualified crypto custodian: for institutions that need to hold digital assets without managing private keys themselves.",
+          "Permissioned DeFi: as covered above, when the efficiency of smart contracts is needed with known, verified participants."
+        ]
+      }
+    ],
+    "table": null,
+    "faqs_add": []
+  },
+  "ethereum-vs-hyperledger-fabric-enterprise": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When Neither Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ethereum mainnet and Hyperledger Fabric sit at two ends of the enterprise spectrum, and some projects fall outside both. Regulated financial workflows that share data only between the parties to each deal may suit a point-to-point ledger. Projects that want public verifiability with lower fees and some privacy may suit a public layer 2 or an app-specific chain. And when all participants already trust one operator, a conventional database with signed audit logs is often the simpler answer."
+      },
+      {
+        "type": "list",
+        "items": [
+          "R3 Corda: for financial agreements where data is shared only between the parties to each transaction.",
+          "A public Ethereum layer 2 or app-specific rollup: when you want public settlement and the EVM auditor pool but lower fees than mainnet.",
+          "Hyperledger Besu with permissioning: when you want EVM compatibility on a private network (see the hybrid option above).",
+          "A shared database with signed audit logs: when one trusted operator is acceptable to every participant."
+        ]
+      }
+    ],
+    "table": null,
+    "faqs_add": []
+  },
+  "gamefi-vs-traditional-gaming": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When Neither Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "A pure play-to-earn economy and a closed publisher-controlled economy are not the only options. Many studios now use a hybrid: a conventional game where blockchain is optional and invisible to players who do not care about it. Others skip tokens entirely and use NFTs only for cosmetic items or proof of ownership, which avoids tying player earnings to token prices. The right model depends on how much of the economy you want players to own and trade."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Optional ownership: a traditional game where players can choose to mint selected items as NFTs and trade them, while everyone else plays normally.",
+          "Free-to-own without a game token: tradeable cosmetic NFTs and marketplace fees, with no play-to-earn reward token.",
+          "Embedded wallets and account abstraction: blockchain features behind email or social login so players never manage seed phrases.",
+          "A conventional game with a closed virtual currency: when legal review of tradeable tokens or real-money trading is not worth the risk."
+        ]
+      }
+    ],
+    "table": [
+      {
+        "type": "heading",
+        "text": "GameFi vs Traditional Gaming at a Glance"
+      },
+      {
+        "type": "table",
+        "columns": ["Factor", "Traditional Gaming", "GameFi"],
+        "rows": [
+          [
+            "Item ownership",
+            "Non-transferable license controlled by the publisher",
+            "NFTs held in the player's wallet"
+          ],
+          [
+            "Reselling items",
+            "Not allowed on official markets",
+            "Tradeable on secondary markets"
+          ],
+          [
+            "Main revenue",
+            "Game sales, microtransactions, battle passes, loot boxes",
+            "Marketplace fees, premium NFT sales, entry fees, cosmetic passes"
+          ],
+          [
+            "Player earnings",
+            "None",
+            "Tokens earned through play, valued at market price"
+          ],
+          [
+            "Main economic risk",
+            "Account bans remove purchased items",
+            "Token price falls can collapse earnings and demand"
+          ],
+          [
+            "What keeps players",
+            "Fun gameplay",
+            "Fun gameplay; token rewards are a bonus"
+          ]
+        ]
+      }
+    ],
+    "faqs_add": [
+      {
+        "question": "Do players need a crypto wallet to play a GameFi game?",
+        "answer": "Not necessarily. Many blockchain games now create an embedded wallet when a player signs in with email or a social account, and use account abstraction so the studio can pay gas fees on the player's behalf. Players who want to move assets to their own wallet or trade on outside marketplaces can connect one later. Hiding wallet setup at the start removes one of the biggest drop-off points for new players."
+      },
+      {
+        "question": "Are play-to-earn tokens regulated?",
+        "answer": "They can be. In the US, a token sold with an expectation of profit from the team's efforts may be treated as a security, and paid randomized rewards can raise gambling questions in some jurisdictions. Rules on money transmission, consumer protection and taxes on player earnings may also apply. Treatment depends on how the token is sold, used and marketed, so get legal advice before designing the economy rather than after launch."
+      }
+    ]
+  },
+  "solidity-vs-rust-smart-contracts": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When Neither Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Solidity and Rust cover most smart contract work, but the target chain decides the language more than preference does. Several networks use languages built for their own execution model, and some EVM chains now accept other languages alongside Solidity. If your chain is already chosen, start from what it supports. If it is not, compare the security tooling and auditor availability for each language, not only syntax."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Move (Sui, Aptos): a resource-oriented language where assets cannot be copied or dropped by accident.",
+          "Cairo (Starknet): the native language for Starknet's ZK rollup, designed for provable computation.",
+          "Vyper: a Python-style EVM language with fewer features, for teams that want a smaller surface than Solidity.",
+          "Rust on Arbitrum Stylus: WebAssembly contracts that run alongside Solidity contracts on Arbitrum chains."
+        ]
+      }
+    ],
+    "table": [
+      {
+        "type": "heading",
+        "text": "Solidity vs Rust at a Glance"
+      },
+      {
+        "type": "table",
+        "columns": ["Factor", "Solidity", "Rust (Anchor on Solana)"],
+        "rows": [
+          [
+            "Main chains",
+            "Ethereum and EVM chains (Polygon, Arbitrum, Optimism, Base, Avalanche C-Chain, BNB Chain)",
+            "Solana; also NEAR and Polkadot (ink!)"
+          ],
+          [
+            "Learning curve",
+            "Moderate, JavaScript-like syntax",
+            "Steep: ownership, borrowing and Solana's account model"
+          ],
+          [
+            "Main tooling",
+            "Hardhat, Foundry, Remix",
+            "Anchor, Solana CLI, Solana Playground"
+          ],
+          [
+            "Security library",
+            "OpenZeppelin Contracts",
+            "No direct equivalent"
+          ],
+          [
+            "Developer and auditor pool",
+            "Largest of any smart contract language",
+            "Smaller"
+          ],
+          [
+            "Best for",
+            "DeFi, NFTs, DAOs, tokenization on EVM chains",
+            "High-throughput apps such as trading and gaming on Solana"
+          ]
+        ]
+      }
+    ],
+    "faqs_add": [
+      {
+        "question": "Is Rust safer than Solidity for smart contracts?",
+        "answer": "Rust prevents some classes of memory bugs at compile time, but most smart contract losses come from logic errors, missing access checks and oracle or economic flaws, which no language prevents. On Solana, account validation mistakes are a common source of bugs. Solidity has more documented attack patterns, more audit tools and the OpenZeppelin library. Safety depends more on design, testing and audits than on the language choice."
+      },
+      {
+        "question": "Can one team build on both Ethereum and Solana?",
+        "answer": "Yes, but treat them as two codebases. Solidity contracts cannot be deployed to Solana, and Solana programs cannot run on EVM chains, so the on-chain logic must be written and audited twice. The front end and backend can share more code, since both ecosystems have TypeScript client libraries. Many teams launch on one chain first and add the second once the product and contract design are stable."
+      }
+    ]
+  },
+  "erc20-vs-erc721-vs-erc1155": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When None of These Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "ERC-20, ERC-721 and ERC-1155 cover fungible, unique and mixed tokens, but several needs are better served by later standards built on top of them. Regulated securities need transfer rules tied to verified identity. Yield-bearing vaults need a standard share accounting interface. Credentials and badges often should not be transferable at all. Picking the right extension early avoids rewriting integrations after launch."
+      },
+      {
+        "type": "list",
+        "items": [
+          "ERC-3643: permissioned tokens for securities, with transfers limited to verified, eligible holders.",
+          "ERC-4626: tokenized vault shares, the standard interface for deposits, withdrawals and share pricing in yield vaults.",
+          "ERC-5192: soulbound (non-transferable) tokens for credentials, certificates and membership badges.",
+          "ERC-6909: a simpler multi-token interface than ERC-1155, without mandatory receiver callbacks or batch functions."
+        ]
+      }
+    ],
+    "table": null,
+    "faqs_add": [
+      {
+        "question": "Can an existing ERC-20 token be converted to ERC-1155?",
+        "answer": "Not in place. A deployed contract's token standard cannot change unless it was built behind an upgradeable proxy, and even then changing standards breaks wallets, exchanges and protocols that integrate it. The usual path is to deploy a new contract and offer holders a migration or a wrapper that locks the old tokens and issues new ones. Plan for snapshot timing, exchange support and clear communication with holders."
+      }
+    ]
+  },
+  "solidity-vs-vyper": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When Neither Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Solidity and Vyper are the two main high-level EVM languages, but some work calls for something else. Gas-critical routines are sometimes written closer to the EVM than either language allows. Some teams want a different language design for the EVM altogether. And if the project is not tied to the EVM, the language should follow the chain, since neither Solidity nor Vyper runs on non-EVM networks."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Yul (inline or standalone): for small, gas-critical routines inside a Solidity codebase, at the cost of harder audits.",
+          "Huff: a low-level EVM assembly language for hand-tuned contracts, suitable only for teams with deep EVM expertise.",
+          "Fe: a Rust-inspired EVM language that is still experimental and not yet a production choice for most teams.",
+          "Rust, Move or Cairo: when the target chain is Solana, Sui, Aptos or Starknet rather than an EVM chain."
+        ]
+      }
+    ],
+    "table": null,
+    "faqs_add": [
+      {
+        "question": "Is Vyper still safe to use after the Curve reentrancy exploit?",
+        "answer": "The exploit came from a compiler bug in certain older Vyper versions that broke reentrancy locks, not from Vyper's language design. Those versions were fixed. To use Vyper safely, pin a current compiler release, check the Vyper security advisories before deploying, and include the compiler version in your audit scope. The incident is a reminder that compiler versions matter for Solidity projects too."
+      },
+      {
+        "question": "Is it harder to hire Vyper developers than Solidity developers?",
+        "answer": "Yes. The Vyper talent pool is very limited compared with Solidity, and fewer auditors specialize in it. Vyper is easy for experienced Python and Solidity developers to pick up, so many teams train existing engineers rather than hire for Vyper specifically. Before choosing it, confirm that your preferred audit firm reviews Vyper code and that your tooling supports it."
+      }
+    ]
+  },
+  "defi-vs-cefi": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When Neither Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Handing assets to an exchange and interacting with DeFi contracts from a personal wallet are not the only two ways to hold crypto. Businesses and larger holders often want self-custody without a single point of failure, or professional custody without exchange risk. Others only want price exposure and do not need to hold coins at all. Each option trades a different mix of control, convenience and counterparty risk."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Multisig smart accounts (such as Safe): self-custody where several keys must approve each transaction, removing a single point of failure.",
+          "Qualified or MPC-based custodians: professional custody separate from any trading venue, used by institutions.",
+          "Regulated exchange-traded products: price exposure through a brokerage account without holding keys.",
+          "A hardware wallet for long-term holdings: simple self-custody for individuals who rarely transact."
+        ]
+      }
+    ],
+    "table": null,
+    "faqs_add": [
+      {
+        "question": "Are crypto deposits on a CeFi exchange insured?",
+        "answer": "Usually not in the way bank deposits are. FDIC insurance covers bank deposits, not crypto, and SIPC protection generally does not cover crypto assets that are not securities. Some exchanges keep customer US dollar balances at partner banks, which may be covered on a pass-through basis, and some carry private insurance for limited losses. Read the platform's terms to see exactly what is covered and what happens if it fails."
+      },
+      {
+        "question": "What are the main risks of using DeFi protocols?",
+        "answer": "The main risks are smart contract bugs that let attackers drain funds, oracle manipulation that misprices collateral, losing or leaking your private keys, and phishing sites that imitate real protocol front ends. Governance attacks and stablecoin de-pegs add further risk. Use audited protocols with a long track record, check contract addresses, limit token approvals and never keep more in a hot wallet than you can afford to lose."
+      }
+    ]
+  },
+  "on-chain-vs-off-chain": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When Neither Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Putting everything on Ethereum mainnet or keeping it in a private database is a false choice for many systems. Rollups, data availability layers and cryptographic proofs give middle-ground options: data can be published cheaply but still be verifiable, and computation can run off-chain while a smart contract checks the result. These patterns suit applications that need trustless verification but cannot afford to store or compute everything on layer 1."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Layer 2 rollups: execute transactions off mainnet while posting the data or proofs needed to verify them to Ethereum.",
+          "Data availability layers (such as Celestia or EigenDA): publish large data sets cheaply where anyone can retrieve and check them.",
+          "Zero-knowledge proofs: compute off-chain and verify a small proof on-chain, keeping inputs such as personal data private.",
+          "Signed off-chain messages (EIP-712): collect votes or orders off-chain and settle them on-chain only when needed."
+        ]
+      }
+    ],
+    "table": null,
+    "faqs_add": []
+  },
+  "arbitrum-vs-optimism-vs-base": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When None of These Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Arbitrum, Optimism and Base are all optimistic rollups that settle to Ethereum, so they share a withdrawal challenge period and an EVM-first toolset. If your product needs fast native withdrawals to Ethereum, a non-EVM execution model, full control over sequencing and fees, or no dependence on Ethereum at all, a different architecture will usually serve you better. Decide on settlement, data availability and sequencer control first, then pick the network."
+      },
+      {
+        "type": "list",
+        "items": [
+          "ZK rollups (zkSync Era, Starknet, Linea, Scroll): validity proofs let withdrawals finalize once a proof is verified on Ethereum, without a multi-day challenge window.",
+          "Your own rollup (an OP Stack or Arbitrum Orbit chain): dedicated blockspace and control over sequencing, fee settings and upgrades, in exchange for operating and securing the chain.",
+          "Ethereum mainnet: high-value contracts that other protocols must call directly, where L1 composability matters more than fees.",
+          "Solana or another high-throughput L1: a single global state with no L1-to-L2 bridging, if your team can work in Rust."
+        ]
+      }
+    ],
+    "table": null,
+    "faqs_add": [
+      {
+        "question": "How long do withdrawals from Arbitrum, Optimism and Base to Ethereum take?",
+        "answer": "Standard withdrawals through each network's native bridge wait out the fraud-proof challenge period, which is about a week on all three because they are optimistic rollups. Third-party bridges and liquidity providers offer faster exits for a fee, but you then rely on that provider's contracts and liquidity. Deposits from Ethereum to the L2 usually arrive within minutes."
+      },
+      {
+        "question": "Do Arbitrum, Optimism and Base have their own tokens?",
+        "answer": "Arbitrum has ARB and Optimism has OP, both used mainly for governance. Base has no network token. On all three, gas is paid in ETH, so users need ETH on the specific network before they can transact. Plan your onboarding around bridging or a fiat on-ramp that delivers ETH directly to the L2 your app uses."
+      }
+    ]
+  },
+  "public-vs-private-blockchain": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When Neither Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Many projects framed as public versus private do not need a blockchain at all. If one organization controls every write and all readers already trust it, a conventional database with tamper-evident audit logs gives the same record integrity with far less operational overhead. A blockchain earns its cost when several parties who do not fully trust each other must share, update and independently verify the same records without handing control to one operator."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Ledger tables in a mainstream database (for example, Azure SQL Database ledger): cryptographically verifiable history for a single owner without running nodes.",
+          "Digital signatures plus a trusted timestamp (RFC 3161): proof that a document existed unaltered at a point in time.",
+          "Shared database run by a neutral operator: when partners already trust an industry body or utility to keep the record.",
+          "Hash anchoring only: keep data in your own systems and publish periodic hashes to a public chain for independent verification."
+        ]
+      }
+    ],
+    "table": null,
+    "faqs_add": [
+      {
+        "question": "Can competitors see our data on a public blockchain?",
+        "answer": "Yes. Every transaction, contract call and stored value on a public blockchain is readable by anyone, including competitors and analytics firms. Addresses are pseudonymous, but activity patterns can often be linked back to a company. If the data is commercially sensitive, keep it off-chain and store only a hash, use zero-knowledge proofs to prove facts without revealing them, or choose a permissioned network."
+      }
+    ]
+  },
+  "crypto-exchange-cex-vs-dex": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When Neither Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Building an exchange makes sense when operating a trading venue is the business. If you only need users to buy, sell or swap crypto inside a wallet, game, marketplace or payments product, integrating existing liquidity is faster and avoids running a matching engine or liquidity pools. Licensing still depends on whether you take custody of funds or transmit value, so confirm the regulatory treatment of whichever integration model you choose."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Fiat on-ramp and off-ramp provider: a licensed third party handles card or bank purchases and KYC inside your app.",
+          "Swap aggregator API: route user swaps across existing DEX liquidity without deploying your own pools.",
+          "Crypto-as-a-service or brokerage partner: a regulated provider holds custody and executes trades while you own the user experience.",
+          "OTC desk relationship: for a small number of large trades where an order book or AMM adds little."
+        ]
+      }
+    ],
+    "table": null,
+    "faqs_add": []
+  },
+  "ethereum-vs-solana-dapp": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When Neither Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ethereum and Solana are both public, general-purpose chains: transactions are visible, fees are paid in a native token, and anyone can deploy or interact. If your application needs restricted participants, confidential records by default, its own validator and fee rules, or users who never touch a token, neither chain fits without extra layers. In those cases, start from the trust and data requirements rather than from throughput or fee comparisons."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Permissioned network (Hyperledger Fabric, Hyperledger Besu with node permissioning): known participants and restricted data visibility.",
+          "App-specific chain (Avalanche L1, Cosmos SDK chain, OP Stack or Arbitrum Orbit chain): your own validator set, gas token and rules.",
+          "Move-based chains (Aptos, Sui): parallel execution and a resource-oriented language, if a smaller ecosystem is acceptable.",
+          "Conventional backend with public hash anchoring: when only proof of record integrity needs to be public."
+        ]
+      }
+    ],
+    "table": null,
+    "faqs_add": [
+      {
+        "question": "Is it cheaper to build a dApp on Ethereum or Solana?",
+        "answer": "Build cost depends more on your team's skills and the app's complexity than on the chain. Solidity developers and smart contract auditors are easier to find, which can shorten hiring and audit scheduling on Ethereum. Solana programs are written in Rust, often with the Anchor framework, and its account model takes time to learn. For high-volume apps, ongoing user fees favor Solana or an Ethereum L2."
+      }
+    ]
+  },
+  "layer1-vs-layer2-blockchain": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When Neither Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "The L1-or-L2 question assumes you want a shared public ledger. Some projects need something else: a consortium that requires known participants and private data, or a game that needs guaranteed blockspace and its own fee rules that shared L2 capacity cannot promise. In those cases an app-specific chain or a permissioned network may fit better, though you take on validator operations and give up some composability with public DeFi."
+      },
+      {
+        "type": "list",
+        "items": [
+          "App-specific chain or L3 (Arbitrum Orbit, OP Stack chain, Avalanche L1, Cosmos SDK chain): dedicated blockspace and custom gas rules.",
+          "Permissioned network (Hyperledger Fabric, Hyperledger Besu): known participants and controlled data visibility.",
+          "Payment channels (for example, Bitcoin's Lightning Network): repeated payments between parties, with only channel opening and closing settled on-chain."
+        ]
+      }
+    ],
+    "table": [
+      {
+        "type": "heading",
+        "text": "Layer 1 vs Layer 2 at a Glance"
+      },
+      {
+        "type": "table",
+        "columns": ["Factor", "Layer 1", "Layer 2"],
+        "rows": [
+          [
+            "Role",
+            "Base protocol that provides consensus and security",
+            "Executes transactions off the main chain and posts proofs or state summaries to L1"
+          ],
+          [
+            "Security source",
+            "Its own validator or miner set",
+            "The L1 it settles to, plus its fraud-proof or validity-proof mechanism"
+          ],
+          [
+            "Throughput",
+            "Fixed by block size and block time",
+            "Higher, because many transactions are batched into each L1 submission"
+          ],
+          [
+            "Transaction cost",
+            "Varies with demand; highest on Ethereum L1",
+            "Lower, because L1 data costs are shared across a batch"
+          ],
+          [
+            "Withdrawals and finality",
+            "Native finality of the chain",
+            "Optimistic rollups: 7-day challenge window; ZK rollups: final once the proof is verified on L1"
+          ],
+          [
+            "Composability",
+            "Direct with existing L1 DeFi protocols",
+            "Strong within the same L2; cross-chain calls need bridges"
+          ],
+          [
+            "Examples",
+            "Ethereum, Bitcoin, Solana, Avalanche",
+            "Arbitrum, Optimism, Base, zkSync Era, Starknet"
+          ],
+          [
+            "Best for",
+            "High-value settlement and protocols other contracts call",
+            "High-volume consumer apps, gaming and NFTs"
+          ]
+        ]
+      }
+    ],
+    "faqs_add": [
+      {
+        "question": "Do I need to rewrite smart contracts to move from Ethereum L1 to an L2?",
+        "answer": "For EVM-equivalent rollups such as Arbitrum, Optimism and Base, most Solidity contracts deploy with little or no change, though you should review differences in block numbers, timestamps, gas pricing and precompiles, and re-run your tests. ZK rollups vary: some are EVM-compatible, while Starknet uses its own language, Cairo, so contracts must be rewritten."
+      },
+      {
+        "question": "Can a Layer 2 go down or censor my transactions?",
+        "answer": "Most L2s today rely on a single sequencer to order transactions. If it halts, the network pauses or slows until it recovers. Many rollups provide a forced-inclusion path for submitting transactions through L1 if the sequencer ignores them, and users can exit through the bridge, but these routes are slower and differ by network. Check each L2's documentation before launch."
+      }
+    ]
+  },
+  "hyperledger-vs-corda": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When Neither Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Fabric and Corda both assume a permissioned network of known organizations that will run nodes and agree on governance. If partners will not operate infrastructure, if the asset must be held or traded by the public, or if one party already acts as the trusted record keeper, neither platform is likely to pay off. Some consortia also choose Ethereum-compatible permissioned networks so they can reuse Solidity tooling and connect to public chains later."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Hyperledger Besu: a permissioned Ethereum client with node and account permissioning and standard Solidity tooling.",
+          "Daml on Canton: sub-transaction privacy for financial workflows, worth evaluating alongside Corda.",
+          "Public chain with permissioned tokens (for example, ERC-3643): regulated assets held in investors' own wallets, with transfer rules enforced by the token contract.",
+          "Shared database run by a neutral operator: when every party already trusts one industry body to keep the record."
+        ]
+      }
+    ],
+    "table": [
+      {
+        "type": "heading",
+        "text": "Hyperledger Fabric vs Corda at a Glance"
+      },
+      {
+        "type": "table",
+        "columns": ["Factor", "Hyperledger Fabric", "Corda"],
+        "rows": [
+          ["Steward", "Linux Foundation", "R3"],
+          [
+            "Licensing",
+            "Open source, no licensing fees",
+            "Open core, with a commercial license for enterprise features"
+          ],
+          [
+            "Contract languages",
+            "Go, JavaScript or Java chaincode",
+            "Kotlin or Java"
+          ],
+          [
+            "Privacy model",
+            "Channels: every member of a channel sees its transactions",
+            "Point-to-point: only the parties to a transaction see it"
+          ],
+          [
+            "Ledger state",
+            "Shared ledger per channel",
+            "No global shared ledger; each node holds the states it is party to"
+          ],
+          [
+            "Typical use cases",
+            "Multi-organization supply chain and cross-industry consortia",
+            "Financial contracts, trade finance, capital markets and insurance"
+          ],
+          ["Developer pool", "Larger", "Smaller"],
+          [
+            "Development cost",
+            "Medium-high",
+            "Highest of the major enterprise platforms"
+          ]
+        ]
+      }
+    ],
+    "faqs_add": [
+      {
+        "question": "Can Hyperledger Fabric and Corda networks work together?",
+        "answer": "Not natively. They use different data models, consensus approaches and identity systems, so connecting them takes an integration layer. Options include API-based middleware between the two networks or interoperability tooling such as Hyperledger Cacti, which includes connectors for both Fabric and Corda. Decide early which network is the record of truth for each asset, so the same asset is never active on both."
+      },
+      {
+        "question": "Do I need a consortium to use Hyperledger Fabric or Corda?",
+        "answer": "Technically one organization can run either platform, but the value comes from several parties validating shared data. If only your organization runs nodes, a conventional database usually achieves the same result at lower cost. Before choosing, confirm that partners will run nodes, fund operations and agree on governance rules for onboarding, upgrades and dispute handling."
+      }
+    ]
+  },
+  "blockchain-oracle-comparison": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When None of These Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "General oracle networks cover common market prices, randomness and some cross-chain data, but they are not always the right source. If your contract depends on data that only you or a partner produce, an asset no feed covers, or a value that can be derived from on-chain activity, a third-party oracle network may add cost and latency without improving trust. Match the oracle design to who is actually trusted for the data."
+      },
+      {
+        "type": "list",
+        "items": [
+          "On-chain time-weighted average price from a deep DEX pool (for example, the Uniswap v3 oracle): no external dependency, but thin pools are open to manipulation.",
+          "First-party oracle (API3's Airnode model): the data provider signs and publishes its own data, useful when the source itself is the trust anchor.",
+          "Optimistic oracle (UMA): subjective or infrequent questions, such as event outcomes, resolved through a dispute window rather than continuous feeds.",
+          "Signed attestations verified in your contract: when a known partner or your own backend is already the trusted source."
+        ]
+      }
+    ],
+    "table": null,
+    "faqs_add": [
+      {
+        "question": "What is the difference between push and pull oracles?",
+        "answer": "A push oracle writes updates on-chain on a schedule or when the price moves past a deviation threshold, and contracts read the latest stored value, as with Chainlink Data Feeds. A pull oracle lets your app fetch a signed price off-chain and submit it with the transaction for on-chain verification, which is Pyth's model. Pull designs reduce stale-price risk but shift update costs to the app or user."
+      },
+      {
+        "question": "How do I protect my protocol if an oracle returns a bad price?",
+        "answer": "Check each price's update timestamp and reject stale values. Compare against a second source or an on-chain average and pause or cap activity when they diverge sharply. Use circuit breakers for extreme moves, read Pyth's confidence interval where available, and on L2s check a sequencer uptime feed before trusting prices. Include oracle failure scenarios in your audit scope."
+      }
+    ]
+  },
+  "crypto-exchange-white-label-vs-custom": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When Neither Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Both paths assume you will operate your own exchange with its own licenses, custody, liquidity and customer support. If trading is a feature of a broader product rather than the core business, or you cannot yet secure licenses and market-making, running a full venue may be premature. For a new exchange, the ability to attract liquidity on day one often matters more than whether the code is licensed or owned."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Crypto-as-a-service or brokerage partner: a licensed provider handles custody, execution and compliance behind your brand or through an API.",
+          "Open-source exchange codebase with your own team: start from code you can audit and fork, a middle path between white-label and fully custom.",
+          "Non-custodial swap front end on existing DEX liquidity: token swaps without running a matching engine or holding user funds."
+        ]
+      }
+    ],
+    "table": null,
+    "faqs_add": [
+      {
+        "question": "Who is responsible for compliance on a white-label exchange?",
+        "answer": "You are, as the operator, not the software vendor. Licensing, such as FinCEN money services business registration and state money transmitter licenses in the US, along with your KYC and AML program, sanctions screening and regulatory reporting, remain your obligations. The vendor supplies tools. Confirm in the contract how security incidents, data access and audit logs are handled."
+      },
+      {
+        "question": "What should we check in a white-label exchange contract?",
+        "answer": "Review who holds custody keys and how wallets are secured, uptime and support commitments, responsibility for security incidents, and how licensing fees can change. Confirm you can export user, order and transaction data in a usable format, whether source code escrow is offered, and the exit terms if you later migrate to a custom build or another vendor."
+      }
+    ]
+  },
+  "hedera-vs-solana-vs-avalanche": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When None of These Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "All three are public networks built for high throughput. An Ethereum L2 is often a closer fit if your application needs deep EVM DeFi liquidity, the widest choice of auditors and tools, or settlement on Ethereum. If records must stay confidential among known counterparties, a permissioned platform suits better. And if decentralized governance is a must, review each network's validators and governance model before you commit."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Ethereum L2 (Arbitrum, Optimism, Base): EVM compatibility with access to Ethereum DeFi liquidity and tooling.",
+          "Permissioned platform (Hyperledger Fabric, Corda): private data shared only with known counterparties.",
+          "Cosmos SDK chain: a sovereign chain with its own validators and IBC interoperability, as an alternative to an Avalanche L1."
+        ]
+      }
+    ],
+    "table": null,
+    "faqs_add": [
+      {
+        "question": "Are Hedera, Solana and Avalanche EVM compatible?",
+        "answer": "Avalanche's C-Chain is EVM compatible, and Avalanche L1s can run an EVM as well. Hedera supports Solidity contracts through its Smart Contract Service and a JSON-RPC relay, so common Ethereum tools work with some differences. Solana is not natively EVM compatible; programs are written in Rust, so Solidity code must be rewritten or run in a separate EVM environment built on Solana."
+      },
+      {
+        "question": "What are Avalanche L1s, and are they the same as subnets?",
+        "answer": "Yes. Avalanche renamed subnets to Avalanche L1s as part of its Avalanche9000 upgrade, which also changed validator requirements so L1 validators no longer need to validate the Primary Network. The concept is the same: a dedicated chain with its own validator set, gas token and rules. Older documentation and tools may still use the subnet name."
+      }
+    ]
+  },
+  "regulation-d-vs-regulation-a-plus-vs-cf": {
+    "neither": [
+      {
+        "type": "heading",
+        "text": "When None of These Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "These three exemptions cover most US private and smaller public raises, but they are not the only routes. If you are raising from investors outside the United States, need shares or tokens that trade freely without offering caps, or are raising only within one state, a different framework may apply. This is general information, not legal advice; securities counsel should confirm which route fits your offering and token design."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Regulation S: offers made outside the United States to non-US persons, often run alongside a Regulation D offering.",
+          "Full SEC registration (such as Form S-1): no offering cap and freely tradable securities, with full public reporting obligations.",
+          "Rule 504 of Regulation D: smaller offerings with a lower dollar cap, subject to state securities registration or exemption.",
+          "Intrastate offerings (Rule 147 or 147A): raising only from residents of one state under that state's rules."
+        ]
+      }
+    ],
+    "table": null,
+    "faqs_add": [
+      {
+        "question": "Can non-accredited investors buy tokens in a Regulation CF offering?",
+        "answer": "Yes. Regulation CF is open to all investors, but non-accredited investors face investment limits over any 12-month period based on their annual income and net worth. The offering must run through an SEC-registered funding portal or broker-dealer, which checks those limits. This is general information, not legal advice; confirm current limits with counsel or your portal."
+      },
+      {
+        "question": "Can tokens sold under Regulation D trade on exchanges right away?",
+        "answer": "No. Securities sold under Regulation D are restricted, so investors generally cannot resell them until a holding period under Rule 144 has passed or another resale exemption applies. Even then, tokens that are securities can only trade on venues permitted to handle securities, such as an alternative trading system run by a registered broker-dealer. This is general information, not legal advice."
+      }
+    ]
+  }
+}

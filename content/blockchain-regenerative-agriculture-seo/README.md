@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-regenerative-agriculture.mjs` â
 
 - **SEO title (54):** Blockchain for Regenerative Agriculture | Clickmasters (unchanged)
 - **Meta description (151):** Blockchain for regenerative agriculture: practice verification, soil carbon MRV evidence and credit records, built on Verra, ICVCM, FTC and USDA rules.
-- **H1:** Blockchain for Regenerative Agriculture: Practice Verification, Soil Carbon MRV and Credits (was "Blockchain Development for Organic and Regenerative Agriculture")
+- **H1:** Blockchain for Regenerative Agriculture: Practice and Soil Carbon MRV (was "Blockchain Development for Organic and Regenerative Agriculture")
 
 ## Key decisions
 

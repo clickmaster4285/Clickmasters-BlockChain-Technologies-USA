@@ -30,7 +30,7 @@
 - `data/content-pages/blog-cross-chain-crypto-transfer-reconciliation.json` and `paths.json`
 - `data/content-pages/index.ts`: require line
 - `data/blogs.ts`: listing entry
-- `BlogUrls.md`: URL appended
+- `md/BlogUrls.md`: URL appended
 - Images: `scripts/content-images/pages/blog-cross-chain-crypto-transfer-reconciliation.mjs` writes to `public/images/blogs/cross-chain-crypto-transfer-reconciliation/`
 
 ## Owner decisions

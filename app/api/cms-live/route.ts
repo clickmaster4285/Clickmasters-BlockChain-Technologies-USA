@@ -11,7 +11,11 @@
 import { revalidateTag } from "next/cache";
 import { NextResponse, type NextRequest } from "next/server";
 import { CMS_PAGE_TAG, getCmsPage, normalizeCmsSlug } from "@/lib/cms/cms";
-import { EDITS_TAG, getEditedPage } from "@/lib/cms/erp-edits";
+import {
+  EDITED_PATHS_TAG,
+  editedPageTag,
+  getEditedPage,
+} from "@/lib/cms/erp-edits";
 import { normalizeEditPath } from "@/lib/cms/erp-edits-shared";
 import { coalesce } from "@/lib/cms/coalesce";
 
@@ -27,8 +31,16 @@ export async function GET(request: NextRequest) {
       getEditedPage(path),
     ]);
     // Keep the server-rendered SEO of edited pages in step with the edits.
-    if ((fresh?.hash ?? null) !== (cached?.hash ?? null))
-      revalidateTag(EDITS_TAG, { expire: 0 });
+    // Only this page's edits expire now. If the page joined or left the
+    // edited-pages list, that list (read by every page) is marked stale
+    // instead of expired, so other pages keep being served from cache while
+    // they refresh in the background, rather than all re-rendering on their
+    // next request (Dec 2026, slow TTFB).
+    if ((fresh?.hash ?? null) !== (cached?.hash ?? null)) {
+      revalidateTag(editedPageTag(path), { expire: 0 });
+      if ((fresh === null) !== (cached === null))
+        revalidateTag(EDITED_PATHS_TAG, "max");
+    }
     return fresh;
   });
   const pagePromise =

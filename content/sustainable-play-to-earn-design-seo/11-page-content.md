@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "GameFi development company" / GameFi developmen
 Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No studios, games or vendors claimed as clients. Price: labelled starting points copied from /cost/gamefi-development-cost. Not legal, tax or financial advice. External facts are dated and sourced (file 06). No code sample (legacy Python model replaced by an illustrative worked example table).
 -->
 
-# Sustainable Play-to-Earn Game Design: Reward Budgets, Sinks and Tokenomics That Last
+# Sustainable Play-to-Earn Game Design: Reward Budgets and Token Sinks
 
 **Sustainable play-to-earn game design means building a game whose rewards are paid from money the game actually earns, not from new players buying in, so the economy still works when the token price falls or growth stops. We design these economies for game studios and publishers: the reward budget, the faucets and sinks, whether you need a tradeable token at all, the emission caps the contracts enforce, and the stress tests that show what happens in a bad month. The first wave of play-to-earn games failed on exactly these points. The game still has to be worth playing without the rewards; the design makes sure the rewards do not destroy it.**
 

@@ -152,6 +152,37 @@ const ROUTES: RouteDef[] = [
 const IGNORED_ROUTES = new Set([
   // ERP/CMS catch-all: pages live in the CMS, not in code.
   "/[...slug]",
+  // Static listing pages 2..N and category landing pages. They are listed by
+  // getListingPagePaths() and INDEXABLE_LISTING_CATEGORIES below, not by
+  // generateStaticParams, so they are not ROUTES entries.
+  ...[
+    "calculators",
+    "case-studies",
+    "comparison",
+    "faqs",
+    "glossary",
+    "hire",
+    "howto",
+    "industries",
+    "listicles",
+    "locations",
+    "news",
+    "partners",
+    "process",
+    "resources",
+    "services",
+    "templates",
+    "tools",
+  ].map((hub) => `/${hub}/page/[n]`),
+  ...["templates", "tools"].flatMap((hub) => [
+    `/${hub}/category/[category]`,
+    `/${hub}/category/[category]/page/[n]`,
+  ]),
+  // Letter/search filter views: reachable only through the middleware
+  // rewrite (x-listing-path-rewrite), 404 when requested directly.
+  ...["glossary", "resources", "templates", "tools"].map(
+    (hub) => `/${hub}/filter`,
+  ),
 ]);
 
 /** Static pages with non-default settings. Everything else: monthly, 0.6. */
@@ -206,6 +237,15 @@ function contentDates(): Record<string, string> {
   return cachedContentDates;
 }
 
+/** The page's last verified content change (same source as <lastmod>), or
+ * undefined. Never the build date. Used for visible "Updated" lines. */
+export function contentLastmod(pathname: string): string | undefined {
+  const date = contentDates()[pathname];
+  return typeof date === "string" && /^\d{4}-\d{2}-\d{2}$/.test(date)
+    ? date
+    : undefined;
+}
+
 function lastmodFor(pathname: string, item?: Item): string | undefined {
   const date = contentDates()[pathname];
   if (typeof date === "string" && /^\d{4}-\d{2}-\d{2}$/.test(date)) return date;
@@ -223,7 +263,9 @@ const isNoIndex = (item: Item) =>
   (item.noIndex === true || item.noindex === true);
 
 const listable = (pathname: string) =>
-  !/%20|\s/i.test(pathname) && !REDIRECTED.has(pathname);
+  !/%20|\s/i.test(pathname) &&
+  !REDIRECTED.has(pathname) &&
+  !IGNORED_ROUTES.has(pathname);
 
 const toLoc = (pathname: string) =>
   pathname === "/" ? SITE_URL : `${SITE_URL}${pathname}`;

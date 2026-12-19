@@ -98,9 +98,9 @@ export default function ProcessDetailPage({
                       Guide Overview
                     </p>
 
-                    <h2 className="mt-1 text-lg font-black text-text-primary">
+                    <p className="mt-1 text-lg font-black text-text-primary">
                       What this covers
-                    </h2>
+                    </p>
                   </div>
                 </div>
 

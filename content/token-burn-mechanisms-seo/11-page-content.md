@@ -17,7 +17,7 @@ No [CONFIRM] items are in this file. Company claims: approved "since 2022", "1,0
 
 **[Book a Free Strategy Call](/contact)** · [See what changed in 2025 and 2026](#what-changed-in-2025-and-2026)
 
-- Building blockchain systems since 2022
+- Founded in 2022
 - 1,000+ projects delivered
 - You own the code, keys and vendor accounts
 

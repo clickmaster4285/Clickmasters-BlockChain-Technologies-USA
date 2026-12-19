@@ -18,7 +18,7 @@
  *   "N years of experience" figure. 2014 is outdated and must not be used.
  * - `null` = the company has not stated this. Do not publish a figure for it.
  *
- * See BLOCKCHAIN_COMPANY_AUTHENTICITY_AUDIT.md for the evidence and the open
+ * See md/BLOCKCHAIN_COMPANY_AUTHENTICITY_AUDIT.md for the evidence and the open
  * questions for the company.
  */
 
@@ -30,7 +30,7 @@ export interface CompanyFact<T> {
   source: string;
 }
 
-const BRAND_GUIDE = "CLICKMASTERS_CONTENT_STYLE_GUIDE.md §1 Brand Foundation";
+const BRAND_GUIDE = "md/CLICKMASTERS_CONTENT_STYLE_GUIDE.md §1 Brand Foundation";
 const CONFIRMED_2026_12_15 =
   "Company confirmation, 15 Dec 2026 (replaces the outdated 2014 brand-guide year)";
 
@@ -66,6 +66,71 @@ export const company = {
     status: "owner-stated",
     source: BRAND_GUIDE,
   } as CompanyFact<string>,
+
+  /**
+   * Parent business. This site is the blockchain practice of Clickmasters
+   * (clickmasters.pk). Owner-confirmed 19 Dec 2026: the AI Automation and UK
+   * AI sites are sister practices of the same parent, founded by Amjad Khan.
+   * The 1,000+ project count is the group-wide figure.
+   *
+   * `id` is the @id clickmasters.pk gives its own Organization node, so the
+   * nodes on all four sites join up. `sameAs` and `address` are the parent's
+   * own published profiles and office (clickmasters.pk footer and JSON-LD, as
+   * also used by the AI Automation site). They describe the parent, so they go
+   * on parentOrganization only, never on this practice's node. There is no
+   * US office.
+   */
+  parentOrganization: {
+    value: {
+      id: "https://clickmasters.pk#Organization",
+      name: "Clickmasters",
+      url: "https://clickmasters.pk/",
+      founder: "Amjad Khan",
+      sameAs: [
+        "https://www.facebook.com/clickmasterspvtltd",
+        "https://www.linkedin.com/company/clickmasters-digital-marketing-agency/",
+        "https://www.youtube.com/@clickmastersofficial",
+        "https://www.pinterest.com/Clickmasters00/",
+      ],
+      address: {
+        streetAddress: "Main PWD Rd, PWD Housing Society Sector A PWD Society",
+        addressLocality: "Islamabad",
+        addressRegion: "Islamabad Capital Territory",
+        postalCode: "45710",
+        addressCountry: "PK",
+      },
+    },
+    status: "verified",
+    source:
+      "Owner approval, 19 Dec 2026 (parent, founder and sister practices); profiles and address as published by clickmasters.pk",
+  } as CompanyFact<{
+    id: string;
+    name: string;
+    url: string;
+    founder: string;
+    sameAs: string[];
+    address: Record<string, string>;
+  }>,
+
+  /**
+   * The other specialist practices of the same parent (owner-confirmed 19 Dec
+   * 2026). Each has its own services; this site does not offer them. `id` is
+   * the @id each site gives its own Organization node (checked 19 Dec 2026).
+   */
+  sisterPractices: [
+    {
+      name: "Clickmasters AI Automation",
+      url: "https://clickmastersaiautomation.com/",
+      id: "https://clickmastersaiautomation.com/#organization",
+      focus: "AI workflow automation and AI agents for business",
+    },
+    {
+      name: "Clickmasters Artificial Intelligence Company",
+      url: "https://clickmastersartificialintelligencecompany.co.uk/",
+      id: "https://clickmastersartificialintelligencecompany.co.uk/#organization",
+      focus: "AI software development for UK businesses",
+    },
+  ],
 
   // Not stated by the company — publish no figure until supplied.
   clientCount: null,

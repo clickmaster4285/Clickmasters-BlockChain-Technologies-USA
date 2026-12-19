@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/crypto-tax-reporting-integration.mjs` → 
 
 - **SEO title (59):** Crypto Tax Reporting Integration for 1099-DA | Clickmasters (was "Crypto Tax Reporting Software Integration — Building DeFi Products Ready for Tax Reporting", 89 chars)
 - **Meta description (155):** Crypto tax reporting integration for US brokers, exchanges and DeFi apps: Form 1099-DA files, wallet-by-wallet cost basis, lot tracking and reconciliation.
-- **H1:** Crypto Tax Reporting Integration: Form 1099-DA, Cost Basis and Reconciliation
+- **H1:** Crypto Tax Reporting Integration: Form 1099-DA and Cost Basis
 
 ## Key decisions
 

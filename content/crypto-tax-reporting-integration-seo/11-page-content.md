@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "crypto payment gateway development" / payment p
 Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/data/keys/accounts, independent audit of a frozen commit before launch (smart contract code only), four ways to work, written scope and estimate after a first call. No clients, brokers or exchanges claimed; every named vendor or product is an example with no relationship. No price: no /cost page lists a tax reporting figure. Not tax or legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
-# Crypto Tax Reporting Integration: Form 1099-DA, Cost Basis and Reconciliation
+# Crypto Tax Reporting Integration: Form 1099-DA and Cost Basis
 
 **Crypto tax reporting integration is the engineering that turns trades, transfers and wallet activity into correct tax records: Form 1099-DA files for the IRS and customers, cost basis tracked lot by lot in each wallet or account, and reconciliation that proves the forms match the ledger. We build it for US brokers, exchanges, wallets and DeFi teams. Your tax advisers decide the tax positions; we make the systems apply them the same way every time. Nothing on this page is tax or legal advice.**
 

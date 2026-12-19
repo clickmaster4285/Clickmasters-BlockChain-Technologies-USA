@@ -73,7 +73,7 @@ const CAPABILITIES = [
       "Monitoring and post-launch support",
     ],
     link: {
-      label: "Web3 development",
+      label: "Web3 development company services",
       href: "/services/web3-development-company",
     },
   },

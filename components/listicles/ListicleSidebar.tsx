@@ -27,9 +27,9 @@ export default function ListicleSidebar({
             Expert Help
           </p>
 
-          <h2 className="mt-3 text-2xl font-black leading-tight">
+          <p className="mt-3 text-2xl font-black leading-tight">
             Need help choosing the right option?
-          </h2>
+          </p>
 
           <p className="mt-3 text-sm leading-6 text-silver">
             Get practical recommendations based on your project goals, budget,

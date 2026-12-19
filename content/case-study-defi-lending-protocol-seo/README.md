@@ -7,5 +7,5 @@
 Files 01–11 as in the other packages; `registration.json` holds the metadata used to register the page.
 
 - **Title:** DeFi Lending Case Study: $48M TVL, Zero Bad Debt | Clickmasters
-- **H1:** DeFi Lending Protocol: $48M TVL, Zero Bad Debt, Critical Flaw Caught Before Launch
+- **H1:** DeFi Lending Protocol: Illustrative Case of a Pre-Launch Critical Fix
 - **SEO score:** 38 → 86 (best competitor 58)

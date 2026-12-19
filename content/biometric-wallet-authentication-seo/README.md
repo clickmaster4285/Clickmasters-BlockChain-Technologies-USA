@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/biometric-wallet-authentication.mjs` → `
 
 - **SEO title (59, 538px):** Biometric Wallet Authentication and Passkeys | Clickmasters (no override existed; legacy title "Biometric Wallet Authentication — Passkeys and Face ID Integration for Crypto Wallets")
 - **Meta description (148):** Biometric wallet authentication with passkeys: Face ID unlock, P-256 smart account signers, RIP-7212 and EIP-7951 by chain, and lost-phone recovery.
-- **H1 (82):** Biometric Wallet Authentication: Passkeys, Face ID and P-256 Smart Account Signers
+- **H1 (82):** Biometric Wallet Authentication: Passkeys, Face ID and P-256 Signers
 
 ## Key decisions
 

@@ -236,6 +236,7 @@ const pages: ContentPageData[] = [
   require("./blog-concentrated-liquidity-strategy-backtesting.json"),
   require("./blog-enterprise-blockchain-integration.json"),
   require("./blog-ethereum-account-abstraction-erc-4337.json"),
+  require("./blog-hyperledger-fabric-endorsement-policy-design.json"),
 ];
 /* eslint-enable @typescript-eslint/no-require-imports */
 

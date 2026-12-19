@@ -2,7 +2,7 @@
 
 **Page:** https://clickmastersblockchaintechnologies.com/blogs/blockchain-development-cost-factors (new blog post, fourth in the /blogs cluster)
 **Prepared:** 5 December 2026
-**Status:** registered (`pages.mjs`, `data/content-pages/index.ts`, `data/blogs.ts`, title and description overrides, `BlogUrls.md`), built (13 sections, 10 FAQs) and render-checked on the local dev server. 8 original images generated. Not committed or deployed.
+**Status:** registered (`pages.mjs`, `data/content-pages/index.ts`, `data/blogs.ts`, title and description overrides, `md/BlogUrls.md`), built (13 sections, 10 FAQs) and render-checked on the local dev server. 8 original images generated. Not committed or deployed.
 
 ## Files
 

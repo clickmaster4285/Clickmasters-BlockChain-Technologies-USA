@@ -29,7 +29,7 @@
 - `data/content-pages/blog-offline-blockchain-ticketing.json` (built by `node scripts/content-pages/build.mjs`) and `paths.json`
 - `data/content-pages/index.ts`: require line
 - `data/blogs.ts`: listing entry
-- `BlogUrls.md`: URL appended
+- `md/BlogUrls.md`: URL appended
 - Images: `scripts/content-images/pages/blog-offline-blockchain-ticketing.mjs` writes to `public/images/blogs/offline-blockchain-ticketing/`
 
 ## Owner decision

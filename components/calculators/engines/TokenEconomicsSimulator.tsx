@@ -1510,9 +1510,9 @@ function InvalidResult() {
         !
       </span>
 
-      <h2 className="mt-5 text-xl font-semibold text-white">
+      <p className="mt-5 text-xl font-semibold text-white">
         Enter valid token data
-      </h2>
+      </p>
 
       <p className="mt-3 text-sm leading-7 text-white/50">
         Total supply, circulating supply, and simulation period must be greater

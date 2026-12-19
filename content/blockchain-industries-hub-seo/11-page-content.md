@@ -16,7 +16,7 @@ No [CONFIRM] items are in this file. Company claims are limited to the approved 
 
 **[Book a Free Strategy Call](/contact)** · [Find your industry](#find-your-industry)
 
-- Building blockchain systems since 2022
+- Founded in 2022
 - 1,000+ projects delivered
 - 18 industry guides
 

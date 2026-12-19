@@ -75,9 +75,9 @@ export default function ServiceEnquiryForm({
       <p className="text-xs font-bold uppercase tracking-[0.18em] text-amber-300">
         Start a conversation
       </p>
-      <h2 className="mt-2 text-2xl font-extrabold tracking-tight sm:text-3xl">
+      <p className="mt-2 text-2xl font-extrabold tracking-tight sm:text-3xl">
         Discuss your project
-      </h2>
+      </p>
       <p className="mt-2 text-sm leading-6 text-slate-300">
         Share a few details and our team will get back to you.
       </p>

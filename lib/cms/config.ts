@@ -18,13 +18,30 @@ export const CMS_ENABLED = Boolean(CMS_API_URL && CMS_SITE_DOMAIN);
  * ERP calls (measured locally: ~3.4x the server CPU of a cache hit), which
  * slowed responses on the shared production server (Dec 2026 audit BCT-01).
  *
- * Publishes still appear immediately: /api/cms-live compares the fresh ERP
- * snapshot with the cached one and calls revalidateTag on any change. This
+ * At 300s (7 Dec) a crawl still found 515 of 552 pages STALE (18 Dec audit,
+ * PF-05): a crawler visits each page less often than every 5 minutes, so
+ * every crawler hit still paid for a background re-render. The default is now
+ * one day.
+ *
+ * Edits still appear immediately: /api/cms-live compares the fresh ERP
+ * snapshot with the cached one and calls revalidateTag on any change, so this
  * interval is only the fallback for pages nobody has opened since a publish.
+ * ERP navigation (getCmsSite) has no live check and follows this interval.
  * Override with CMS_REVALIDATE_SECONDS (min 30).
  */
 export const CMS_REVALIDATE_SECONDS = (() => {
   const v = Number(process.env.CMS_REVALIDATE_SECONDS);
+  return Number.isFinite(v) && v >= 30 ? Math.floor(v) : 86_400;
+})();
+
+/**
+ * Cache interval for pages *created* in the ERP and the created-page list.
+ * Kept short because a lookup that found nothing is cached too: a new page
+ * must not stay a 404 for a day. Only the catch-all CMS route reads these.
+ * Override with CMS_PAGE_REVALIDATE_SECONDS (min 30).
+ */
+export const CMS_PAGE_REVALIDATE_SECONDS = (() => {
+  const v = Number(process.env.CMS_PAGE_REVALIDATE_SECONDS);
   return Number.isFinite(v) && v >= 30 ? Math.floor(v) : 300;
 })();
 export const CMS_TIMEOUT_MS = 4000;
@@ -53,7 +70,7 @@ export function cmsGetJson(path: string): Promise<unknown | null> {
   // `next build` renders hundreds of pages per worker and each one asks for
   // the same few ERP URLs, which trips the ERP rate limit (HTTP 429). Reuse
   // one request per URL for the whole build; pages still refresh from the ERP
-  // at runtime through the normal 60s revalidation.
+  // at runtime through the normal revalidation (CMS_REVALIDATE_SECONDS).
   let pending = buildRequests.get(url);
   if (!pending) {
     pending = fetchCmsJson(url);

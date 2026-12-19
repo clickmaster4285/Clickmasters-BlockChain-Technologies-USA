@@ -1,57 +1,57 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
-SEO title: Real Estate Tokenization Case Study: 340 Investors | Clickmasters
-Meta description: How a developer tokenized a $5M mixed-use property under SEC Rule 506(c): 340 investors at a $1,000 minimum, fully subscribed in 22 days, USDC payouts.
+SEO title: Real Estate Tokenization: Illustrative Case Study | Clickmasters
+Meta description: Illustrative scenario: a developer tokenizes a mixed-use property's LLC under SEC Rule 506(c), with verified investors and USDC distributions.
 URL: /case-studies/case-study-real-estate-tokenization
 Breadcrumb: Home › Case Studies › Real Estate Tokenization
 Primary keyword: real estate tokenization case study
 Items marked [CONFIRM] are stripped from the published page by scripts/content-pages/build.mjs; resolve them before relying on the claim.
 -->
 
-# Real Estate Tokenization: $5M Property, 340 Investors, Fully Subscribed in 22 Days
+# Real Estate Tokenization: An Illustrative Single-Property Offering
 
-**A commercial real estate developer needed to raise $5 million of equity for a mixed-use property. A traditional raise meant 8 to 15 institutional investors at $250,000 or more each and a 60 to 90 day close. We tokenized the property's holding LLC into 5,000 units of $1,000 under SEC Rule 506(c).** The offering was fully subscribed by 340 investors in 22 days, and quarterly distributions now reach every holder in USDC in about 4 minutes for roughly $12 in network fees.
+**This is an illustrative scenario, not a delivered client project. In it, a commercial real estate developer needs to raise $5 million of equity for a mixed-use property. A conventional raise would mean a small number of institutional investors writing large checks and a close measured in months. The design tokenizes the property's holding LLC into 5,000 units of $1,000 under SEC Rule 506(c).** The aim is to open the raise to many more accredited investors at a lower minimum and to pay quarterly distributions to every holder in USDC from a contract instead of by bank transfer.
 
-**[Book a Free Strategy Call](/contact)** · [See the results](#results-traditional-raise-vs-tokenized-offering)
+**[Book a Free Strategy Call](/contact)** · [See what to measure](#what-to-measure)
 
-- $5M mixed-use property, $310,000 annual net operating income (6.2% cap rate)
+- Scenario property: $5M mixed-use, $310,000 annual net operating income (6.2% cap rate)
 - Delaware LLC holding the property, 5,000 membership units at $1,000 each
-- $148,000 development cost; accredited investors verified through Parallel Markets
+- Accredited investors verified through Parallel Markets before any purchase
 
-> - **What it is:** a case study of a $5 million real estate tokenization, from legal structure and investor verification to quarterly on-chain distributions.
+> - **What it is:** an illustrative scenario of a $5 million real estate tokenization, from legal structure and investor verification to quarterly on-chain distributions.
 > - **Who it is for:** developers and sponsors who want to raise property equity from many smaller investors instead of a few institutions.
-> - **Key lesson:** the gains came from a lower minimum and automated payouts. The investor rules did not change: every buyer was a verified accredited investor.
+> - **Key lesson:** the expected gains come from a lower minimum and automated payouts. The investor rules do not change: every buyer must be a verified accredited investor.
 
 ---
 
-## The Client and the Goal
+## The Scenario and the Goal
 
-The client is a commercial real estate developer that had already acquired a $5 million mixed-use property. We do not name the firm. The property produced $310,000 of annual net operating income, a 6.2% cap rate.
+In this scenario, a commercial real estate developer has already acquired a $5 million mixed-use property that produces $310,000 of annual net operating income, a 6.2% cap rate.
 
-The developer wanted to recapitalize the property with outside equity and had two goals:
+The developer wants to recapitalize the property with outside equity and has two goals:
 
 1. **Reach more investors** than a handful of institutions, at a minimum of $1,000.
 2. **Cut the time and cost** of closing the raise and of paying investors every quarter.
 
 ## The Problem With a Traditional Raise
 
-The developer's plan B was a conventional private raise. Its own estimate of what that would look like:
+The alternative is a conventional private raise. The scenario assumes it would look like this:
 
 | Step | Traditional raise |
 |---|---|
-| Investors | 8–15 institutional investors |
-| Minimum check | $250,000–$500,000 |
-| Time to close | 60–90 days |
-| Quarterly distributions | ACH or wire, about 3 business days |
-| Cost per payment | $15–$30 per wire |
-| Annual distribution processing | $12,000–$25,000 |
+| Investors | A small group of institutional investors |
+| Minimum check | Six figures per investor |
+| Time to close | Typically several months |
+| Quarterly distributions | ACH or wire, several business days |
+| Cost per payment | A bank fee on every transfer |
+| Annual distribution processing | Staff time plus per-payment fees, rising with each holder |
 
-A short investor list also concentrates control: with 8 to 15 holders, one large investor leaving can stall the raise.
+A short investor list also concentrates control: with only a few holders, one large investor leaving can stall the raise.
 
 ## Legal Structure: Delaware LLC and Rule 506(c)
 
-| Layer | What we set up |
+| Layer | What the design sets up |
 |---|---|
 | Holding entity | A Delaware LLC special purpose vehicle (SPV) that owns the property |
 | Units | 5,000 membership units, 100% of the LLC's equity |
@@ -60,7 +60,7 @@ A short investor list also concentrates control: with 8 to 15 holders, one large
 | Investors | Accredited investors only, each verified before purchase |
 | Verification | Parallel Markets KYC and accreditation |
 
-Rule 506(c) lets the issuer advertise the offering, which is what made a public campaign to hundreds of investors possible. In exchange, every purchaser must be accredited and the issuer must take reasonable steps to verify it, and a Form D notice is due within 15 days of the first sale ([SEC: Rule 506(c)](https://www.sec.gov/resources-small-businesses/exempt-offerings/general-solicitation-rule-506c)). The accreditation tests for individuals are set out in [17 CFR 230.501](https://www.ecfr.gov/current/title-17/section-230.501) and summarized by the [SEC](https://www.sec.gov/resources-small-businesses/capital-raising-building-blocks/accredited-investors).
+Rule 506(c) lets the issuer advertise the offering, which is what makes a public campaign to a large pool of accredited investors possible. In exchange, every purchaser must be accredited and the issuer must take reasonable steps to verify it, and a Form D notice is due within 15 days of the first sale ([SEC: Rule 506(c)](https://www.sec.gov/resources-small-businesses/exempt-offerings/general-solicitation-rule-506c)). The accreditation tests for individuals are set out in [17 CFR 230.501](https://www.ecfr.gov/current/title-17/section-230.501) and summarized by the [SEC](https://www.sec.gov/resources-small-businesses/capital-raising-building-blocks/accredited-investors).
 
 ## Technical Implementation
 
@@ -70,33 +70,35 @@ Each token represents one membership unit. The token contract only allows transf
 
 ### Investor verification and subscription
 
-Investors completed identity and accreditation checks through Parallel Markets, signed the subscription documents and paid for their units. A wallet was added to the allowlist only after verification, and units were issued only after payment cleared.
+Investors complete identity and accreditation checks through Parallel Markets, sign the subscription documents and pay for their units. A wallet is added to the allowlist only after verification, and units are issued only after payment clears.
 
 ### Quarterly USDC distributions
 
-Each quarter the property's net income for distribution is deposited into a distribution contract, which divides it by unit balance and sends USDC to all 340 holders. The run takes about 4 minutes and costs about $12 in network fees.
+Each quarter the property's net income for distribution is deposited into a distribution contract, which divides it by unit balance and sends USDC to every holder in a single run, at the cost of network fees rather than one bank fee per holder.
 
 ### Testing and launch
 
-We tested the contracts against the rules the offering depends on: unverified wallets cannot hold units, supply never exceeds 5,000, and each distribution pays out exactly the amount deposited. A full distribution was rehearsed on a test network before the offering opened.
+The contracts would be tested against the rules the offering depends on: unverified wallets cannot hold units, supply never exceeds 5,000, and each distribution pays out exactly the amount deposited. A full distribution should be rehearsed on a test network before the offering opens.
 
-## Results: Traditional Raise vs Tokenized Offering
+## What to Measure
 
-| Metric | Traditional | Tokenized | Improvement |
-|---|---|---|---|
-| Minimum investment | $250,000 | $1,000 | 250× lower |
-| Investor count | 8–15 | 340 | 23–43× more |
-| Time to fully subscribed | 60–90 days | 22 days | 63–76% faster |
-| Quarterly distribution time | 3 business days | 4 minutes | 1,080× faster |
-| Distribution cost (340 holders) | $8,500 | $12 | 99.9% lower |
+These are the measures we would track for an offering like this. No values are given because this scenario has no measured results.
 
-"Traditional" is the developer's estimate for a conventional raise; "Tokenized" is the modeled result of this illustrative offering. The $8,500 is the developer's estimate of paying 340 holders by bank transfer each quarter (about $25 a payment); the $12 is the modeled network fee.
+| Metric | How to measure it | Why it matters |
+|---|---|---|
+| Investor count | Verified wallets holding units at close | Shows whether the lower minimum widens the investor base |
+| Average and median check size | Units purchased per investor | Shows who the $1,000 minimum actually reaches |
+| Time to full subscription | Days from the offering opening to the last unit sold | The main speed claim of tokenizing a raise |
+| Verification drop-off | Share of investors who start but do not finish accreditation | Rule 506(c) verification is the most likely bottleneck |
+| Quarterly distribution time | Time from deposit into the distribution contract to the last holder paid | Compares on-chain payouts with bank transfers |
+| Distribution cost per quarter | Network fees plus operations time, against the bank-transfer equivalent | Shows whether automation pays for itself |
+| Register reconciliation | Mismatches between the on-chain holder list and the LLC register | Auditors and investors will check both |
 
-**Development cost:** $148,000.
+You would expect the investor count to rise and distribution cost to fall if the lower minimum draws enough accredited investors and payouts run from the contract. Development cost and timeline depend on the legal structure, verification provider and platform scope; see [our cost guides](/cost).
 
 ## What Did Not Change
 
-Tokenization changed the ticket size, the speed and the cost of payouts. Three things stayed the same:
+Tokenization is designed to change the ticket size, the speed and the cost of payouts. Three things stay the same:
 
 - **Who could invest.** Only verified accredited investors, as under any Rule 506(c) offering.
 - **The legal wrapper.** Investors own LLC membership units; the token is how ownership is recorded and moved.
@@ -104,9 +106,9 @@ Tokenization changed the ticket size, the speed and the cost of payouts. Three t
 
 ## What Other Developers Can Take From This
 
-1. **Lead with the minimum.** Cutting the ticket from $250,000 to $1,000 is what turned 8–15 investors into 340.
+1. **Lead with the minimum.** A $1,000 minimum is what can widen the raise beyond a few institutions.
 2. **Use the advertising rule, and budget for verification.** Rule 506(c) permits public marketing, but every buyer must be verified.
-3. **Automate distributions before launch.** Paying 340 holders by wire every quarter is a cost line; paying them from a contract is a $12 transaction.
+3. **Automate distributions before launch.** Paying hundreds of holders by wire every quarter is a cost line; paying them from a contract is one transaction.
 4. **Keep the on-chain register and the LLC register identical.** Investors and auditors will check both.
 5. **Pick the exemption for the investors you want.** To include non-accredited investors, plan for Regulation A from the start.
 
@@ -115,8 +117,8 @@ Tokenization changed the ticket size, the speed and the cost of payouts. Three t
 - [Asset tokenization platform](/services/asset-tokenization-platform): how we build security token platforms.
 - [Asset tokenization legal structure](/process/asset-tokenization-legal-structure): SPVs, exemptions and transfer rules.
 - [How to tokenize real estate](/howto/how-to-tokenize-real-estate): the steps from property to token.
-- [Tokenized real estate fund case study](/case-studies/case-study-tokenized-real-estate-fund): a 12-unit multifamily property, 182 investors.
-- [Smart contract escrow case study](/case-studies/case-study-smart-contract-escrow-real-estate): commercial closings in 47 hours.
+- [Tokenized real estate fund case study](/case-studies/case-study-tokenized-real-estate-fund): a tokenized multifamily property fund.
+- [Smart contract escrow case study](/case-studies/case-study-smart-contract-escrow-real-estate): multi-party conditions for commercial closings.
 - [Blockchain for real estate](/industries/blockchain-development-real-estate)
 - [All case studies](/case-studies)
 
@@ -124,27 +126,27 @@ Tokenization changed the ticket size, the speed and the cost of payouts. Three t
 
 ### Can non-accredited investors take part in real estate tokenization?
 
-Not under Regulation D Rule 506(c), which this offering used: every buyer must be a verified accredited investor. Regulation A Tier 2 allows offerings of up to $75 million in 12 months to the general public, but it requires SEC qualification, and non-accredited investors are limited to 10% of the greater of their annual income or net worth unless the securities are listed on an exchange ([SEC: Regulation A](https://www.sec.gov/resources-small-businesses/small-business-compliance-guides/regulation-guidance-issuers)).
+Not under Regulation D Rule 506(c), which this offering uses: every buyer must be a verified accredited investor. Regulation A Tier 2 allows offerings of up to $75 million in 12 months to the general public, but it requires SEC qualification, and non-accredited investors are limited to 10% of the greater of their annual income or net worth unless the securities are listed on an exchange ([SEC: Regulation A](https://www.sec.gov/resources-small-businesses/small-business-compliance-guides/regulation-guidance-issuers)).
 
-### How was the offering fully subscribed in 22 days?
+### Why would a tokenized offering fill faster than a traditional raise?
 
-The $1,000 minimum opened the deal to far more accredited investors than a $250,000 minimum, Rule 506(c) allowed the developer to market it publicly, and online verification let investors subscribe without paper documents passing back and forth.
+The $1,000 minimum opens the deal to far more accredited investors than a six-figure minimum, Rule 506(c) allows the developer to market it publicly, and online verification lets investors subscribe without paper documents passing back and forth. How fast it fills still depends on the deal and the marketing.
 
 ### What do investors actually own?
 
 Membership units in the Delaware LLC that owns the property. Each token is one unit, and 5,000 units make up 100% of the LLC's equity.
 
-### How much do quarterly distributions cost on-chain?
+### What do quarterly distributions cost on-chain?
 
-About $12 in network fees to pay all 340 holders, compared with the developer's estimate of $8,500 to pay them by bank transfer. The payout completes in about 4 minutes.
+Network fees for one distribution run, which on a low-fee network are small compared with a bank fee for every holder. The exact amount depends on the chain, the number of holders and network conditions at the time.
 
 ### Can investors resell their units?
 
 Only within the limits for restricted securities. Units can move only to verified wallets, and any resale must meet the LLC agreement and an available securities exemption.
 
-### What did the tokenization cost?
+### What drives the cost of a real estate tokenization?
 
-$148,000 in development. See [example engagements](/example-engagements) for typical tokenization scopes and budgets.
+The legal structure and offering documents, investor verification, the token and distribution contracts, and the investor portal. See [our cost guides](/cost) and [example engagements](/example-engagements) for typical tokenization scopes and budgets.
 
 ## Discuss Your Project
 

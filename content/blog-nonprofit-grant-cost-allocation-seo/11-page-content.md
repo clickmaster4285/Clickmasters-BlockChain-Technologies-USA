@@ -1,4 +1,4 @@
-# How Nonprofits Allocate Shared Costs Across Multiple Grants: Expense Reconciliation and Audit Trails
+# How Nonprofits Allocate Shared Costs Across Multiple Grants
 
 A program coordinator spends part of every week on a federally funded workforce program and the rest on a youth program paid for by a private foundation. The organization rents one office, pays for one case management subscription and hires one evaluator who reports on both programs. At month end, the finance team has to decide how much of each cost each grant should bear, show why, and make sure no dollar is charged twice. That is grant cost allocation, and it is an area auditors and funders look at closely.
 

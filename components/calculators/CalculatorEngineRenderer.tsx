@@ -59,7 +59,12 @@ export default function CalculatorEngineRenderer({
     return <UnsupportedCalculatorEngine title={calculator.title} />;
   }
 
-  return renderCalculatorEngine(engineType, calculator.title);
+  // The tool panel heading uses the calculator's short name (the part before
+  // " — "); the full SEO title is already the page's H1 and <title>.
+  return renderCalculatorEngine(
+    engineType,
+    calculator.title.split(/\s[—–]\s/)[0],
+  );
 }
 
 /* =========================================================

@@ -1,5 +1,5 @@
 {
-  "_comment": "Permanent (301) content redirects, applied by middleware.ts. Keys and values are lowercase paths without trailing slashes. Every destination must be a live, indexable page and never another key (no chains). Validated by scripts/seo-validate.cjs. Rationale per entry: docs/seo-audit-2026-12/redirect-map.md and BLOCKCHAIN_SEO_FIX_REPORT.md.",
+  "_comment": "Permanent (301) content redirects, applied by middleware.ts. Keys and values are lowercase paths without trailing slashes. Every destination must be a live, indexable page and never another key (no chains). Validated by scripts/seo-validate.cjs. Rationale per entry: docs/seo-audit-2026-12/redirect-map.md and md/BLOCKCHAIN_SEO_FIX_REPORT.md.",
   "redirects": {
     "/comparison/cex-vs-dex-exchange": "/comparison/crypto-exchange-cex-vs-dex",
     "/news/defi-regulation-2025": "/news/defi-regulation-us-2025",
@@ -271,6 +271,10 @@
     "/services/enterprise-blockchain-development": "/services/enterprise-blockchain-solutions",
     "/services/nft-marketplace-development": "/services/nft-marketplace-smart-contract",
     "/services/token-development": "/services/web3-digital-assets",
-    "/services/web3-development": "/services/web3-development-company"
+    "/services/web3-development": "/services/web3-development-company",
+    "/comparison/public-vs-private-blockchain-enterprise": "/comparison/public-vs-private-blockchain",
+    "/comparison/proof-of-work-vs-proof-of-stake-enterprise": "/comparison/proof-of-work-vs-proof-of-stake-business",
+    "/comparison/blockchain-vs-traditional-database-comprehensive": "/comparison/blockchain-vs-traditional-database",
+    "/comparison/page/3": "/comparison/page/2"
   }
 }

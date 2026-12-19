@@ -94,8 +94,21 @@ export default function ComparisonHero({
                 Published
               </p>
               <p className="mt-3 text-lg font-semibold text-text-primary">
-                {article.date || "2025"}
+                {article.date ? (
+                  <time dateTime={article.date}>{article.date}</time>
+                ) : (
+                  "2025"
+                )}
               </p>
+              {article.dateModified &&
+                article.dateModified > (article.date ?? "") && (
+                  <p className="mt-2 text-sm text-silver">
+                    Updated{" "}
+                    <time dateTime={article.dateModified}>
+                      {article.dateModified}
+                    </time>
+                  </p>
+                )}
             </div>
           </div>
 

@@ -1,8 +1,8 @@
 // lib/listing-pagination.ts
 // Page sizes of the paginated listing pages (/news/page/2, …)
 // in one place, so the listings and the XML sitemap agree on how many pages
-// each listing has. middleware.ts rewrites /<base>/page/<n> to ?page=<n>.
-import { getAllComparisonArticles } from "@/lib/comparison";
+// each listing has. /<base>/page/<n> is a static route (app/<base>/page/[n]).
+import { getHeadToHeadComparisons } from "@/lib/comparison";
 import { getAllFAQs } from "@/lib/faqs";
 import { getGlossaryCards } from "@/lib/glossary";
 import { getHireCards } from "@/lib/hire";
@@ -21,7 +21,7 @@ type Listing = keyof typeof LISTING_PAGE_SIZE;
 
 const ITEM_COUNT: Record<Listing, () => number> = {
   news: () => getNewsCards().length,
-  comparison: () => getAllComparisonArticles().length,
+  comparison: () => getHeadToHeadComparisons().length,
   locations: () => getLocationCards().length,
   listicles: () => getListicleCards().length,
   faqs: () => getAllFAQs().length,
@@ -36,7 +36,7 @@ const ITEM_COUNT: Record<Listing, () => number> = {
 const ITEM_SLUGS = {
   news: () => getNewsCards().map((x) => x.slug),
   listicles: () => getListicleCards().map((x) => x.slug),
-  comparison: () => getAllComparisonArticles().map((x) => x.slug),
+  comparison: () => getHeadToHeadComparisons().map((x) => x.slug),
   locations: () => getLocationCards().map((x) => x.slug),
 } satisfies Partial<Record<Listing, () => string[]>>;
 
@@ -65,5 +65,20 @@ export function getListingPagePaths(): { section: Listing; path: string }[] {
     for (let n = 2; n <= total; n++)
       out.push({ section, path: `/${section}/page/${n}` });
   }
+  return out;
+}
+
+/**
+ * generateStaticParams for app/<hub>/page/[n]: pages 2..N of a paginated
+ * listing are pre-rendered at build time. Hubs without a page size here
+ * return none and render on first request (then cached).
+ */
+export function listingPageParams(section: string): { n: string }[] {
+  if (!(section in LISTING_PAGE_SIZE)) return [];
+  const total = Math.ceil(
+    ITEM_COUNT[section as Listing]() / LISTING_PAGE_SIZE[section as Listing],
+  );
+  const out: { n: string }[] = [];
+  for (let n = 2; n <= total; n++) out.push({ n: String(n) });
   return out;
 }

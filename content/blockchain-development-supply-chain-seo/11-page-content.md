@@ -15,7 +15,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-trace-delivery-method)
 
-- Building blockchain systems since 2022 [CONFIRM]
+- Founded in 2022 [CONFIRM]
 - GS1 EPCIS-based event design [CONFIRM]
 - FSMA 204, DSCSA and UFLPA mapped
 - You own the code, keys and accounts
@@ -146,7 +146,7 @@ There is no default chain for supply chain work. The choice follows from who the
 | Ethereum layer 2 anchoring | Public rollup that settles to Ethereum | Periodic anchoring of fingerprints from a private system; consumer-facing verification | Never post raw data. Check each network's sequencer and upgrade controls |
 | Shared database with signed audit log | Central operator, no blockchain | One trusted party runs the system, or an existing industry network already meets the rule | Partners must trust the operator. Usually cheaper and faster to build |
 
-Many networks combine options: confidential events on a permissioned ledger, with fingerprints anchored to a public chain so third parties can check them. Our [public vs private blockchain comparison for enterprises](/comparison/public-vs-private-blockchain-enterprise) sets out the trade-offs, and [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) covers the permissioned build.
+Many networks combine options: confidential events on a permissioned ledger, with fingerprints anchored to a public chain so third parties can check them. Our [public vs private blockchain comparison for enterprises](/comparison/public-vs-private-blockchain) sets out the trade-offs, and [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) covers the permissioned build.
 
 ## US Regulatory and Compliance Requirements
 
@@ -243,6 +243,7 @@ We recommend against a ledger in these situations, and we say so in the Fit Asse
 
 - [Blockchain consulting](/services/blockchain-consulting): use-case selection, business cases and partner workshops before any build.
 - [Enterprise blockchain vendor evaluation](/resources/enterprise-blockchain-vendor-evaluation): questions to ask any traceability vendor, including us.
+- [Food cold chain temperature excursions](/blogs/food-cold-chain-temperature-excursions) for a step-by-step guide to excursion records in food logistics.
 
 ## Frequently Asked Questions
 

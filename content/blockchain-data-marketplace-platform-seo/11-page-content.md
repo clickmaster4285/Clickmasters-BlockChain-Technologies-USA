@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "healthcare data exchange blockchain" / health d
 Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No marketplace, data seller or buyer clients claimed; Ocean Protocol is named as a public example with no relationship. Prices: labelled starting points copied from /cost/web3-development-cost and /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, partnerships, "compliant". Not legal advice; we are an engineering firm, not a law firm, data protection officer or data intermediation service. External facts are dated and sourced (file 06).
 -->
 
-# Blockchain Data Marketplace Development: Dataset Licences, Payments and Compute-to-Data
+# Blockchain Data Marketplace Development: Licences and Compute-to-Data
 
 **A blockchain data marketplace is a platform where data sellers list datasets, buyers pay for a licence, and a shared ledger records the listing, the licence terms, the payment and every access grant, while the data itself stays encrypted off-chain or never leaves the seller's environment. We build these marketplaces for US companies and consortia: the licence contracts, stablecoin payments, the key service and compute-to-data gateway that check a licence before releasing anything, and the privacy design that keeps personal data off the chain. Nothing on this page is legal advice.**
 

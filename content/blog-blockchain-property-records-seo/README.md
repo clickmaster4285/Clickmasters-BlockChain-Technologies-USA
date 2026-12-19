@@ -20,6 +20,6 @@
 | 11-page-content.md | Live source of the page |
 | registration.json | Where the page is registered |
 
-**Implementation:** `scripts/content-pages/pages.mjs` (entry `blog-blockchain-property-records`) → `data/content-pages/blog-blockchain-property-records.json`, `paths.json`, `data/content-pages/index.ts`; listing entry in `data/blogs.ts`; URL in `BlogUrls.md`; back-link in `content/blockchain-development-real-estate-agents-seo/11-page-content.md` (Related). Images: `scripts/content-images/pages/blog-blockchain-property-records.mjs` → `public/images/blogs/blockchain-property-records/`.
+**Implementation:** `scripts/content-pages/pages.mjs` (entry `blog-blockchain-property-records`) → `data/content-pages/blog-blockchain-property-records.json`, `paths.json`, `data/content-pages/index.ts`; listing entry in `data/blogs.ts`; URL in `md/BlogUrls.md`; back-link in `content/blockchain-development-real-estate-agents-seo/11-page-content.md` (Related). Images: `scripts/content-images/pages/blog-blockchain-property-records.mjs` → `public/images/blogs/blockchain-property-records/`.
 
 Technical guidance, not legal advice.

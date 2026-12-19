@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-development-real-estate-agents.
 
 - **SEO title (58, 526px):** Blockchain for Real Estate Agents & Brokers | Clickmasters (was "Blockchain for Real Estate Agents | Clickmasters")
 - **Meta description (154):** Blockchain for real estate agents and brokerages: earnest money records, signed wire instructions, agreement trails and commission splits under state law.
-- **H1 (93):** Blockchain for Real Estate Agents and Brokerages: Earnest Money, Wire Safety and Deal Records
+- **H1 (93):** Blockchain for Real Estate Agents: Earnest Money, Wires and Records
 
 ## Key decisions
 

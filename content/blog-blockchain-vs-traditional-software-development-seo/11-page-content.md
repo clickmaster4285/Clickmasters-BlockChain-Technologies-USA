@@ -86,7 +86,7 @@ The record shows what is at stake:
 
 - **The DAO (2016):** a flaw let an attacker drain more than 3.6 million ETH, and Ethereum hard-forked in July 2016 to return the funds ([ethereum.org history](https://ethereum.org/history/)).
 - **Euler Finance (13 March 2023):** a missing check in one function cost about $197 million; the attacker later returned the recoverable funds ([The Block](https://www.theblock.co/post/224705/euler-hacker-returns-funds)).
-- **Ronin bridge (March 2022):** attackers controlled five of nine validator keys and drained 173,600 ETH and 25.5 million USDC ([Ronin](https://roninchain.com/blog/posts/back-to-building-ronin-security-breach-6513cc78a5edc1001b03c364)). The contracts worked as written; the keys were the weakness.
+- **Ronin bridge (March 2022):** attackers controlled five of nine validator keys and drained 173,600 ETH and 25.5 million USDC ([Chainalysis](https://www.chainalysis.com/blog/axie-infinity-ronin-bridge-dprk-hack-seizure/)). The contracts worked as written; the keys were the weakness.
 
 Across the industry, Chainalysis counted more than $3.4 billion stolen from January to early December 2025, including $1.5 billion from the Bybit exchange ([Chainalysis](https://www.chainalysis.com/blog/crypto-hacking-stolen-funds-2026/), 18 December 2025). CertiK's first-half 2026 report is a useful reminder that code is only part of the risk: code vulnerabilities were the most frequent incident type (204 of 344 incidents) but caused $151.6 million of losses, while wallet compromises caused $444.5 million and phishing $366.3 million ([CertiK](https://www.certik.com/blog/certik-hack3d-h1-2026-report), 6 July 2026).
 

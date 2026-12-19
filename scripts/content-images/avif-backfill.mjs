@@ -8,7 +8,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { writeAvifVariants } from "./avif.mjs";
+import { writeAvifVariants, writeWebpFallback } from "./avif.mjs";
 
 const root = path.resolve(
   path.dirname(fileURLToPath(import.meta.url)),
@@ -36,21 +36,25 @@ const set = new Set(files);
 const masters = files.filter(
   (f) =>
     f.endsWith(".webp") &&
-    !/-\d+\.webp$/.test(f) &&
+    // Only the generated widths are variants: masters can end in a year
+    // ("...-rules-2026.webp"), which the old /-\d+\.webp$/ test skipped.
+    !/-(1280|1920)\.webp$/.test(f) &&
     set.has(f.replace(/\.webp$/, "-1920.webp")),
 );
 
 let i = 0,
-  written = 0;
+  written = 0,
+  webpWritten = 0;
 await Promise.all(
   Array.from({ length: concurrency }, async () => {
     while (i < masters.length) {
       const m = masters[i++];
       const n = await writeAvifVariants(m, { force });
       written += n;
+      webpWritten += await writeWebpFallback(m, { force });
     }
   }),
 );
 console.log(
-  `${masters.length} diagrams checked, ${written} AVIF files written`,
+  `${masters.length} diagrams checked, ${written} AVIF and ${webpWritten} WebP fallback files written`,
 );

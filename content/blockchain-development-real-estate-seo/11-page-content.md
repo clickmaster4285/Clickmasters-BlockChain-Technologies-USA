@@ -15,7 +15,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-deed-delivery-method)
 
-- Building blockchain systems since 2022 [CONFIRM]
+- Founded in 2022 [CONFIRM]
 - County record stays the legal title
 - Securities route chosen before code
 - You own the code, keys and accounts
@@ -175,7 +175,7 @@ Identity, accreditation and tax data are personal information, and public ledger
 | Other public networks (Algorand, Stellar, Hedera, XRP Ledger) | Issuers whose transfer agent, ATS or investors already use them | Fewer US transfer agents and ATSs support some networks |
 | Hash anchoring only | Proving that a deed or closing file has not changed | Proves a document existed unchanged, not that it is valid or recorded |
 
-We compare at least two options, including no chain, in writing before recommending one. For the trade-offs between network types see [public vs private blockchain for enterprise](/comparison/public-vs-private-blockchain-enterprise).
+We compare at least two options, including no chain, in writing before recommending one. For the trade-offs between network types see [public vs private blockchain for enterprise](/comparison/public-vs-private-blockchain).
 
 ## US Regulatory and Compliance Requirements
 

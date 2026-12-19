@@ -1,4 +1,4 @@
-# Ethereum Validator Disaster Recovery: Safe Failover, Slashing Protection and Key Recovery
+# Ethereum Validator Disaster Recovery: Safe Failover and Key Recovery
 
 A validator server fails at 3 a.m. The keystores are backed up and a spare machine is ready. Importing the keys and starting the spare takes ten minutes. It is also the most common way to get a validator slashed. If the original machine is still running somewhere, or the spare starts without the original's signing history, the same key can sign two conflicting messages. The protocol treats that as an attack.
 

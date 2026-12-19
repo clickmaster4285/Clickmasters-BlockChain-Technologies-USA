@@ -182,13 +182,13 @@ export default function FeatureGridSection({
                     </div>
 
                     {/* Title - made bolder */}
-                    <h2
+                    <h3
                       className={`mt-4 font-display text-base font-bold transition-all duration-300 ${
                         isHovered ? "text-amber-600" : "text-slate-800"
                       }`}
                     >
                       {cleanInlineMarks(item.label)}
-                    </h2>
+                    </h3>
 
                     {/* Description */}
                     <p

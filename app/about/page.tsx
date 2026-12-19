@@ -49,7 +49,7 @@ const principles = [
   {
     icon: ShieldCheck,
     title: "Security is a build step, not a launch step",
-    desc: "Every contract is threat-modelled and tested as it is written. An independent firm then audits a frozen version before launch.",
+    desc: "Every contract is threat-modelled and tested as it is written. For contracts that will hold value, we recommend an independent audit of a frozen version before launch; the audit firm quotes it separately.",
   },
   {
     icon: KeyRound,
@@ -107,7 +107,7 @@ const processSteps = [
   },
   {
     title: "Build and review",
-    desc: "Short iterations with automated, fuzz and invariant tests, internal security review, then an independent audit of a frozen commit.",
+    desc: "Short iterations with automated, fuzz and invariant tests, internal security review, then, where value is at risk, an independent audit of a frozen commit (recommended, quoted by the audit firm).",
   },
   {
     title: "Launch and operate",
@@ -177,7 +177,7 @@ const faqs = [
   },
   {
     q: "Do you audit your own code?",
-    a: "No. We threat-model, test and review every contract internally, but the audit before launch is done by an independent firm on a frozen version of the code. We then fix and re-check the findings.",
+    a: "No. We threat-model, test and review every contract internally. For contracts that will hold value, we recommend an independent audit firm review a frozen version of the code before launch; the audit is not automatically included and the firm prices it. We then fix and re-check the findings. We do audit contracts written by other teams.",
   },
   {
     q: "Who owns the code and keys after the project?",
@@ -233,7 +233,7 @@ export default function AboutPage() {
           breadcrumbs={[{ label: "About" }]}
           pill="About ClickMasters"
           title={`About ClickMasters: Blockchain Engineers Since ${company.foundingYear.value}`}
-          lead="We design, build and support blockchain software for companies that need it to work with real money and real users. Most of our clients are in the United States, in finance, real estate and enterprise operations."
+          lead="We design, build and support blockchain software for companies that need it to work with real money and real users. Most of our clients are in the United States, in finance, real estate and enterprise operations, and we work with them remotely."
           stats={[
             { value: String(company.foundingYear.value), label: "Founded" },
             {
@@ -281,6 +281,33 @@ export default function AboutPage() {
                     {company.projectsDelivered.value} projects, from single
                     smart contracts to tokenization platforms and permissioned
                     networks shared by several companies.
+                  </p>
+                  <p>
+                    ClickMasters Blockchain Technologies is the blockchain and
+                    Web3 engineering practice of{" "}
+                    <a
+                      href={company.parentOrganization.value.url}
+                      className="font-semibold text-amber-700 underline-offset-4 hover:underline"
+                    >
+                      Clickmasters
+                    </a>
+                    , founded by {company.parentOrganization.value.founder}. The
+                    project count above is the company-wide figure; this site
+                    covers only our blockchain work. Clickmasters runs its other
+                    specialist practices on separate sites:{" "}
+                    {company.sisterPractices.map((p, i) => (
+                      <span key={p.url}>
+                        {i > 0 ? " and " : ""}
+                        <a
+                          href={p.url}
+                          className="font-semibold text-amber-700 underline-offset-4 hover:underline"
+                        >
+                          {p.name}
+                        </a>{" "}
+                        ({p.focus})
+                      </span>
+                    ))}
+                    .
                   </p>
                   <p>
                     Most blockchain failures we are asked to fix were not caused

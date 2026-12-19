@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-development-company-fort-collin
 
 - **SEO title (58):** Fort Collins Blockchain Development Company | Clickmasters (was "Blockchain Development in Fort Collins, CO | Clickmasters")
 - **Meta description (151):** Remote blockchain development for Fort Collins research, manufacturing, agtech and clean energy teams: shared records, Colorado rules, no local office.
-- **H1:** Blockchain Development Company for Fort Collins: Research, Manufacturing and Agtech Records
+- **H1:** Blockchain Development Company for Fort Collins: Agtech Records
 
 ## Key decisions
 

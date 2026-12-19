@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "blockchain development for gaming" / blockchain
 Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; partners Trail of Bits, Certora, OpenZeppelin, Chainlink, Magic & Privy, Fireblocks, Alchemy, AWS, Cooley LLP (real, /partners). Owner to confirm: Unity/Unreal SDK integration capability (FAQ "existing game"). Not used: client names, game titles we built, prices beyond the published cost guide, team size, or any claim on the excluded list in file 06 §4. Not legal advice. External facts are dated and sourced (file 06).
 -->
 
-# GameFi Development Company: Game Economies, Item Contracts and Player Wallets
+# GameFi Development Company: Game Economies, Items and Player Wallets
 
 **A GameFi development company designs and builds the blockchain parts of a game: the economy model, the token and item contracts, the player wallet and sign-in, the marketplace, and the backend that keeps the game server and the chain in step. We do that work for studios and publishers in the US, starting with whether your players want owned items at all, and we keep gameplay on your servers, where it belongs.**
 
@@ -96,7 +96,7 @@ Most players will not install a browser extension, write down a seed phrase or b
 
 - **Embedded wallets.** A wallet is created at sign-up from an email, social or platform login, with keys split or held in secure hardware so neither the player nor the provider holds a full key in one place. Privy, one of the main providers, agreed to be acquired by Stripe in June 2025 and continues as a product ([Decrypt, June 2025](https://decrypt.co/324674/payments-giant-stripe-acquire-crypto-firm-privy)). We work with [Magic and Privy](/partners/blockchain-partner-magic-privy) and choose by recovery model, chain support and pricing.
 - **ERC-4337 smart accounts.** A smart contract account ([ERC-4337](https://eips.ethereum.org/EIPS/eip-4337)) lets a paymaster pay gas for the player, batches several actions into one, and supports session keys: a limited key that can, for example, craft items for an hour without asking the player to approve each step.
-- **EIP-7702.** Ethereum's Pectra upgrade on 7 May 2025 added [EIP-7702](https://eips.ethereum.org/EIPS/eip-7702), which lets an ordinary wallet delegate to smart account code and keep its address. Players who arrive with their own wallet can get sponsored gas and batching too. The original private key still controls the account, and Etherscan reported that most early delegations pointed to scam contracts ([Etherscan](https://kb.etherscan.com/what-you-need-to-know-about-eip-7702-smart-account)), so the game should only request delegation to audited code it names.
+- **EIP-7702.** Ethereum's Pectra upgrade on 7 May 2025 added [EIP-7702](https://eips.ethereum.org/EIPS/eip-7702), which lets an ordinary wallet delegate to smart account code and keep its address. Players who arrive with their own wallet can get sponsored gas and batching too. The original private key still controls the account, and Etherscan reported that most early delegations pointed to scam contracts ([Etherscan](https://info.etherscan.com/what-you-need-to-know-about-eip-7702-smart-account/)), so the game should only request delegation to audited code it names.
 - **Custody and cash-out.** A wallet the player controls keeps the studio out of custody. If your design lets players convert items or currency to money, route that through a licensed partner; money transmission law follows the function, not the label.
 
 Gas sponsorship is a running cost you set a budget for. Cap sponsored actions per player per day, and stop sponsoring actions bots repeat.
@@ -292,6 +292,7 @@ Ask these of every vendor, including us.
 - [Hire a GameFi developer](/hire/hire-gamefi-developer) if you want engineers inside your own team.
 - [GameFi vs traditional gaming](/comparison/gamefi-vs-traditional-gaming) for the economic model comparison.
 - [GameFi development FAQ](/faqs/gamefi-development-faq) for short definitions.
+- [GameFi security](/blogs/gamefi-security) for the exploits that have hit blockchain games and the controls that prevent them.
 
 ## FAQ
 
@@ -333,7 +334,7 @@ Yes. We integrate through the wallet provider's or chain's Unity or Unreal SDK, 
 
 ### How do you protect a GameFi game from bots and key theft?
 
-By limiting what any key or account can do. Reward contracts enforce per-epoch mint budgets and single-use, expiring vouchers; admin keys sit in a multisig behind a timelock; signing keys live in HSMs or MPC custody; sponsored gas is capped per player; and drops use verifiable randomness. Every contract is independently audited on a frozen commit before launch, and monitoring alerts on unusual minting or outflows.
+By limiting what any key or account can do. Reward contracts enforce per-epoch mint budgets and single-use, expiring vouchers; admin keys sit in a multisig behind a timelock; signing keys live in HSMs or MPC custody; sponsored gas is capped per player; and drops use verifiable randomness. We recommend an independent audit of a frozen commit before launch, quoted by the audit firm, and monitoring alerts on unusual minting or outflows.
 
 ### Who owns the code, contracts and keys?
 

@@ -58,7 +58,7 @@ The 19 claims on the live page, with status and action, are in file 01 §4. Summ
 | D40 | Arizona recognizes blockchain records and smart contract terms since 2017 | A.R.S. §44-7061 | 2017 | VO | Retain |
 | D41 | Oracle networks such as Chainlink were used in Etherisc's flight-delay product and the Lemonade coalition | Insurance Edge (Jan 2022, snippet); Lemonade/Artemis (2022) | 2022 | VS | Retain; provider availability "checked per product" |
 | D42 | GLBA privacy applies to insurers through state insurance privacy laws | Statutory structure (GLBA §505 functional regulation) | — | Not separately fetched | Retain as general statement |
-| D43 | Cost and timeline ranges | `CLICKMASTERS_CONTENT_STYLE_GUIDE.md` §5; `/cost/enterprise-blockchain-cost` | Dec 2026 | CO | [CONFIRM] |
+| D43 | Cost and timeline ranges | `md/CLICKMASTERS_CONTENT_STYLE_GUIDE.md` §5; `/cost/enterprise-blockchain-cost` | Dec 2026 | CO | [CONFIRM] |
 | D44 | "Since 2022", "1,000+ projects", mutual NDA, independent review, COVER method | Style guide positioning | — | CO | [CONFIRM] |
 
 ## 3. Claims deliberately not used

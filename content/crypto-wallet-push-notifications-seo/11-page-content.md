@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "crypto wallet development" (/services/crypto-wa
 Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch (smart contract code only), four ways to work, written scope and estimate after a first call. No wallet clients or past projects claimed; every named vendor, protocol and wallet is a public example with no relationship. Price: one labelled starting point copied from /cost/crypto-wallet-development-cost; no published figure exists for a notification service alone, so none is given. Not used: client names, NDA, fixed price, 24/7, uptime, SLA, awards, "compliant". Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
-# Crypto Wallet Push Notifications: Transaction Alerts, Security Alerts and Privacy
+# Crypto Wallet Push Notifications: Transaction and Security Alerts
 
 **Crypto wallet push notifications tell a user, on their phone or browser, that something happened to their wallet: funds arrived, a transaction confirmed or failed, a token approval was granted, a new device signed in or a recovery started. A blockchain cannot push to a phone, so a server watches the chain and sends alerts through Apple Push Notification service (APNs), Firebase Cloud Messaging (FCM) or Web Push. We design and build that pipeline for US wallet teams, fintech and consumer apps, with confirmation rules that survive reorgs and payloads that do not hand balances to third parties.**
 

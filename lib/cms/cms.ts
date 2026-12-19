@@ -8,6 +8,7 @@ import { createMetadata } from "@/config/metadata";
 import { siteConfig } from "@/config/site";
 import {
   CMS_ENABLED,
+  CMS_PAGE_REVALIDATE_SECONDS,
   CMS_REVALIDATE_SECONDS,
   CMS_SITE_DOMAIN,
   absoluteSiteUrl,
@@ -155,8 +156,11 @@ async function fetchCmsPageList(): Promise<CmsPageListItem[]> {
 
 // unstable_cache (not fetch's cache) so 404s are cached too; thrown errors
 // (outages) are never cached. Bypassed in development.
-const opts = (tag: string) => ({
-  revalidate: CMS_REVALIDATE_SECONDS,
+// Created pages use the short interval (cached 404s must expire quickly);
+// site navigation is read by the root layout, so its interval caps every
+// page's ISR interval and uses the long one.
+const opts = (tag: string, revalidate = CMS_PAGE_REVALIDATE_SECONDS) => ({
+  revalidate,
   tags: [tag],
 });
 const fetchCmsPageCached = isDev
@@ -171,7 +175,7 @@ const fetchCmsSiteCached = isDev
   : unstable_cache(
       fetchCmsSite,
       ["cms-site", CMS_SITE_DOMAIN],
-      opts(CMS_SITE_TAG),
+      opts(CMS_SITE_TAG, CMS_REVALIDATE_SECONDS),
     );
 const fetchCmsPageListCached = isDev
   ? fetchCmsPageList

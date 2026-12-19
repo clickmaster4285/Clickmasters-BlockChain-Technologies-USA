@@ -191,7 +191,7 @@ export const PAGES = [
     key: "smart-contract-development",
     source:
       "smart-contract-development-seo/05-new-smart-contract-development-content.md",
-    h1: "Smart Contract Development Services",
+    h1: "Smart Contract Development Company: Secure Contracts for Real Value",
     path: "/services/smart-contract-development",
     navLabel: "Smart Contract Development",
     kicker: "Smart Contract Development",
@@ -265,7 +265,7 @@ export const PAGES = [
     meta: {
       title: "Enterprise Blockchain Solutions & Development",
       description:
-        "Enterprise blockchain solutions for multi-party processes: consulting, Hyperledger Fabric and Besu networks, ERP integration, security and operations.",
+        "Enterprise blockchain solutions: permissioned Fabric and Besu networks, identity and access, ERP integration, security, scaling and operations.",
     },
     imageDir: "enterprise-blockchain-solutions",
     og: "enterprise-blockchain-solutions-og.webp",
@@ -938,7 +938,7 @@ export const PAGES = [
     ],
     meta: {
       title: "Blockchain Consulting Services: Feasibility, Platform & Vendor",
-      description: "Blockchain consulting for feasibility, platform selection, architecture planning and vendor evaluation. See deliverables, a sample assessment and how fees are set."
+      description: "Blockchain consulting services for feasibility, platform selection, architecture and vendor evaluation, with written deliverables your team can act on."
     },
     imageDir: "blockchain-consulting",
     og: "blockchain-consulting-services-og.webp",
@@ -2588,7 +2588,7 @@ export const PAGES = [
   {
     key: "case-study-defi-lending-protocol",
     source: "case-study-defi-lending-protocol-seo/11-page-content.md",
-    h1: "DeFi Lending Protocol: $48M TVL, Zero Bad Debt, Critical Flaw Caught Before Launch",
+    h1: "DeFi Lending Protocol: Illustrative Case of a Pre-Launch Critical Fix",
     path: "/case-studies/case-study-defi-lending-protocol",
     navLabel: "DeFi Lending Protocol",
     kicker: "Case Study",
@@ -2597,22 +2597,17 @@ export const PAGES = [
       { name: "Case Studies", path: "/case-studies" },
     ],
     meta: {
-      title: "DeFi Lending Case Study: $48M TVL, Zero Bad Debt",
+      title: "DeFi Lending Protocol: Illustrative Case",
       description:
-        "How pre-launch stress testing found a $3.2M bad-debt scenario in a DeFi lending protocol on Arbitrum, and the fix that led to $48M TVL and zero bad debt.",
+        "Illustrative scenario: how pre-launch economic stress testing can expose bad-debt risk in a DeFi lending protocol on Arbitrum, and the parameter fix.",
     },
     imageDir: "case-studies",
     og: "og-case-study-defi-lending-protocol.webp",
     hero: {
       file: "case-study-defi-lending-protocol.webp",
-      alt: "DeFi lending protocol on Arbitrum: economic model, stress tests, audit and staged launch; $48M TVL, $3.2M bad-debt scenario fixed before launch, zero bad debt",
+      alt: "Illustrative DeFi lending protocol on Arbitrum: economic model, stress tests, audit and staged launch, with liquidation parameters revised before launch to prevent bad debt",
     },
     images: [
-      {
-        heading: "The Pre-Launch Finding That Changed the Design",
-        file: "defi-lending-stress-test-before-after-fix.webp",
-        alt: "Stress test of a DeFi lending protocol under a 40% ETH drop in four hours: the proposed design (140% collateral ratio, flat 5% liquidation bonus) left $3.2 million of bad debt by week 3; the revised design (150% ETH and 160% WBTC ratios, tiered 5/8/12% bonus, 50% close factor) liquidated every position in time with zero bad debt",
-      },
       {
         heading: "The Fix: Tiered Liquidation Bonuses",
         file: "defi-lending-tiered-liquidation-bonus.webp",
@@ -2628,7 +2623,7 @@ export const PAGES = [
   {
     key: "case-study-supply-chain-blockchain-pharma",
     source: "case-study-supply-chain-blockchain-pharma-seo/11-page-content.md",
-    h1: "Pharmaceutical Supply Chain: DSCSA Traceability on Hyperledger Fabric and 90% Lower Audit Cost",
+    h1: "Pharmaceutical Supply Chain: DSCSA Traceability on Hyperledger Fabric",
     path: "/case-studies/case-study-supply-chain-blockchain-pharma",
     navLabel: "Pharma DSCSA Traceability",
     kicker: "Case Study",
@@ -2637,15 +2632,15 @@ export const PAGES = [
       { name: "Case Studies", path: "/case-studies" },
     ],
     meta: {
-      title: "DSCSA Blockchain Case Study: 90% Lower Audit Cost",
+      title: "DSCSA Blockchain: Illustrative Case Study",
       description:
-        "How a US drug distributor serving 4,200 pharmacies cut FDA query time from 3–5 days to 200ms and audit cost by 90% with a DSCSA ledger on Hyperledger Fabric.",
+        "Illustrative scenario: a DSCSA lot-tracing ledger on Hyperledger Fabric shared by a drug distributor, its suppliers and pharmacy chains.",
     },
     imageDir: "case-studies",
     og: "og-case-study-supply-chain-blockchain-pharma.webp",
     hero: {
       file: "case-study-supply-chain-blockchain-pharma.webp",
-      alt: "Pharmaceutical supply chain on Hyperledger Fabric: distributor, suppliers and pharmacy chains share lot records; FDA queries in 200ms, audit cost $84,000 to $8,400, recall scope in 45 minutes",
+      alt: "Pharmaceutical supply chain on Hyperledger Fabric: a distributor, suppliers and pharmacy chains share signed lot creation, receipt and dispense records for FDA queries and recall lookups",
     },
     images: [
       {
@@ -2654,21 +2649,16 @@ export const PAGES = [
         alt: "DSCSA timeline: law passed November 2013; enhanced drug distribution security requirements effective 27 November 2023; FDA stabilization period to 27 November 2024; exemptions ended 27 May 2025 for manufacturers and repackagers, 27 August 2025 for wholesale distributors and 27 November 2025 for larger dispensers; small dispensers exempt to 27 November 2027",
       },
       {
-        heading: "What We Built",
+        heading: "What the Design Includes",
         file: "pharma-dscsa-fabric-network.webp",
         alt: "Hyperledger Fabric network for DSCSA lot tracing: 8 nodes (one distributor, four suppliers and three pharmacy chains) on one shared channel with a Raft ordering service; each member keeps a full copy of lot creation, receipt and dispense events",
-      },
-      {
-        heading: "The Recall Test",
-        file: "pharma-dscsa-recall-lot-query.webp",
-        alt: "Recall lot query: lot creation, receipt and dispense events are linked by lot number, so one query returned every affected pharmacy out of 4,200 accounts in 2.3 seconds, against 3 business days before the ledger; recall notices went out within 4 hours of the FDA alert",
       },
     ],
   },
   {
     key: "case-study-manufacturing-supply-chain-blockchain",
     source: "case-study-manufacturing-supply-chain-blockchain-seo/11-page-content.md",
-    h1: "Automotive Parts Supply Chain: 22 Suppliers on Hyperledger Fabric and 5-Second Component Traceability",
+    h1: "Automotive Parts Supply Chain: Supplier Traceability on Fabric",
     path: "/case-studies/case-study-manufacturing-supply-chain-blockchain",
     navLabel: "Auto Parts Supply Chain",
     kicker: "Case Study",
@@ -2677,15 +2667,15 @@ export const PAGES = [
       { name: "Case Studies", path: "/case-studies" },
     ],
     meta: {
-      title: "Auto Parts Blockchain Case Study: 5-Second Trace",
+      title: "Auto Parts Traceability: Illustrative Case",
       description:
-        "How a Tier 1 auto parts maker put 22 suppliers on Hyperledger Fabric: component tracing from 3–5 days to 5 seconds, audit cost down 86%, payback 11.3 months.",
+        "Illustrative scenario: a Tier 1 auto parts maker and its suppliers share component lot records on Hyperledger Fabric to answer recall queries fast.",
     },
     imageDir: "case-studies",
     og: "og-case-study-manufacturing-supply-chain-blockchain.webp",
     hero: {
       file: "case-study-manufacturing-supply-chain-blockchain.webp",
-      alt: "Automotive parts supply chain on Hyperledger Fabric: 22 suppliers, a Tier 1 manufacturer and 3 automakers share component records; tracing in 5 seconds, audit cost $86,000 to $12,000, payback 11.3 months",
+      alt: "Automotive parts supply chain on Hyperledger Fabric: suppliers, a Tier 1 manufacturer and automakers share component lot records linked to vehicle VINs, with read-only auditor nodes for the automakers",
     },
     images: [
       {
@@ -2693,17 +2683,12 @@ export const PAGES = [
         file: "auto-parts-fabric-network-26-nodes.webp",
         alt: "Hyperledger Fabric network for auto parts traceability: 22 supplier nodes write component lots, the Tier 1 manufacturer node records custody and installation, 3 automaker nodes have read-only auditor access, and a Raft ordering service with 3 ordering nodes serves one shared channel without prices or commercial terms",
       },
-      {
-        heading: "Data recorded on-chain",
-        file: "auto-parts-recall-trace-before-after.webp",
-        alt: "Recall trace before and after: in 2022 a manual trace through 22 suppliers' paper and PDF records took 4.5 days against a 24-hour automaker SLA; on the ledger a query from vehicle VIN to installation, component lot, custody transfers and supplier batch with its quality test hash takes 5 seconds",
-      },
     ],
   },
   {
     key: "case-study-supply-chain-transparency-coffee",
     source: "case-study-supply-chain-transparency-coffee-seo/11-page-content.md",
-    h1: "Specialty Coffee Supply Chain Transparency: Single-Origin Traceability on Polygon and a $3–5/lb Wholesale Premium",
+    h1: "Specialty Coffee Supply Chain: Single-Origin Traceability on Polygon",
     path: "/case-studies/case-study-supply-chain-transparency-coffee",
     navLabel: "Specialty Coffee Traceability",
     kicker: "Case Study",
@@ -2712,33 +2697,28 @@ export const PAGES = [
       { name: "Case Studies", path: "/case-studies" },
     ],
     meta: {
-      title: "Coffee Blockchain Traceability: $3–5/lb Premium",
+      title: "Coffee Traceability: Illustrative Case Study",
       description:
-        "How a specialty coffee roaster put farm-to-roast origin records on Polygon with QR codes: 4,200 consumer scans, 7 new wholesale accounts and a $3–5/lb premium.",
+        "Illustrative scenario: a specialty coffee roaster puts farm-to-roast origin records on Polygon PoS, with a QR code on each bag that opens the lot record.",
     },
     imageDir: "case-studies",
     og: "og-case-study-supply-chain-transparency-coffee.webp",
     hero: {
       file: "case-study-supply-chain-transparency-coffee.webp",
-      alt: "Specialty coffee origin traceability: farm GPS, elevation, process and harvest date recorded per lot on Polygon PoS and opened by a QR code on each bag; 4,200 consumer scans and a $3–5/lb wholesale premium modeled for the scenario",
+      alt: "Specialty coffee origin traceability: farm GPS, elevation, process and harvest date recorded per lot on Polygon PoS and opened by a QR code on each bag",
     },
     images: [
       {
-        heading: "What We Built",
+        heading: "What the Design Includes",
         file: "coffee-origin-farm-to-bag-flow.webp",
         alt: "Coffee origin registry flow: origin data from the farm (GPS coordinates, farm name, elevation, process method, harvest date) is registered as one batch token per lot on Polygon PoS, the roaster links the lot to retail bags, and a QR code on each bag opens a web page that reads the on-chain record, with no wallet or app needed",
-      },
-      {
-        heading: "The premium",
-        file: "coffee-origin-premium-economics.webp",
-        alt: "Coffee origin premium economics modeled for this illustrative scenario: an average wholesale premium of $3.50 per pound across 50,000 pounds a year gives about $175,000 of additional annual revenue, 3.9 times the $45,000 build cost in the first year",
       },
     ],
   },
   {
     key: "case-study-tokenized-real-estate-fund",
     source: "case-study-tokenized-real-estate-fund-seo/11-page-content.md",
-    h1: "Tokenized Real Estate Fund: $2M Raised From 182 Investors at a $1,000 Minimum",
+    h1: "Tokenized Real Estate Fund: An Illustrative Small-Investor Raise",
     path: "/case-studies/case-study-tokenized-real-estate-fund",
     navLabel: "Tokenized Real Estate Fund",
     kicker: "Case Study",
@@ -2747,33 +2727,33 @@ export const PAGES = [
       { name: "Case Studies", path: "/case-studies" },
     ],
     meta: {
-      title: "Tokenized Real Estate Fund: $2M From 182 Investors",
+      title: "Tokenized Real Estate Fund: Illustrative Case",
       description:
-        "How a Texas fund manager tokenized a $2.4M Austin multifamily property under SEC Rule 506(c): $2M raised from 182 accredited investors at a $1,000 minimum.",
+        "Illustrative scenario: a single-property real estate fund tokenized as ERC-1400 security tokens under SEC Rule 506(c), with USDC rent distributions.",
     },
     imageDir: "case-studies",
     og: "og-case-study-tokenized-real-estate-fund.webp",
     hero: {
       file: "case-study-tokenized-real-estate-fund.webp",
-      alt: "Tokenized real estate fund for a 12-unit Austin multifamily property: Delaware LLC, 2,000 ERC-1400 tokens at $1,000 on Polygon PoS, $2M raised from 182 accredited investors, monthly USDC rent in 4 minutes",
+      alt: "Tokenized real estate fund for a 12-unit Austin multifamily property: a Delaware LLC whose membership interests are issued as ERC-1400 tokens on Polygon PoS to verified accredited investors, with monthly USDC rent distributions",
     },
     images: [
       {
         heading: "The Structure: One Property, One LLC, 2,000 Tokens",
         file: "re-fund-token-structure.webp",
-        alt: "Structure of a tokenized real estate fund: a 12-unit Austin multifamily property appraised at $2.4 million is owned by a Delaware LLC, whose membership interests are split into 2,000 ERC-1400 tokens at $1,000 on Polygon PoS and sold to 182 verified accredited investors for $2 million; Rule 506(c), Parallel Markets KYC and accreditation, and Securitize as transfer agent form the compliance layer",
+        alt: "Structure of a tokenized real estate fund in this illustrative scenario: a 12-unit multifamily property appraised at $2.4 million is owned by a Delaware LLC, whose membership interests are split into 2,000 ERC-1400 tokens at $1,000 on Polygon PoS and offered to verified accredited investors; Rule 506(c), KYC and accreditation checks, and a transfer agent form the compliance layer",
       },
       {
         heading: "Monthly rent distributions",
         file: "re-fund-rent-distribution-flow.webp",
-        alt: "Monthly rent distribution in a tokenized real estate fund: the property manager deposits net rent, the distribution contract splits it by token balance and pays USDC to all 182 holders within 4 minutes, compared with about 5 business days for a wire transfer run",
+        alt: "Monthly rent distribution in a tokenized real estate fund: the property manager deposits net rent, the distribution contract splits it by token balance and pays USDC to every holder wallet in one transaction, instead of a separate payment per investor",
       },
     ],
   },
   {
     key: "case-study-real-estate-tokenization",
     source: "case-study-real-estate-tokenization-seo/11-page-content.md",
-    h1: "Real Estate Tokenization: $5M Property, 340 Investors, Fully Subscribed in 22 Days",
+    h1: "Real Estate Tokenization: An Illustrative Single-Property Offering",
     path: "/case-studies/case-study-real-estate-tokenization",
     navLabel: "Real Estate Tokenization",
     kicker: "Case Study",
@@ -2782,33 +2762,28 @@ export const PAGES = [
       { name: "Case Studies", path: "/case-studies" },
     ],
     meta: {
-      title: "Real Estate Tokenization Case Study: 340 Investors",
+      title: "Real Estate Tokenization: Illustrative Case",
       description:
-        "How a developer tokenized a $5M mixed-use property under SEC Rule 506(c): 340 investors at a $1,000 minimum, fully subscribed in 22 days, USDC payouts.",
+        "Illustrative scenario: a developer tokenizes a mixed-use property's LLC under SEC Rule 506(c), with verified investors and USDC distributions.",
     },
     imageDir: "case-studies",
     og: "og-case-study-real-estate-tokenization.webp",
     hero: {
       file: "case-study-real-estate-tokenization.webp",
-      alt: "Real estate tokenization of a $5M mixed-use property: Delaware LLC with 5,000 units at $1,000 under Rule 506(c), 340 investors, fully subscribed in 22 days, quarterly USDC distributions in 4 minutes",
+      alt: "Real estate tokenization of a mixed-use property: a Delaware LLC split into membership units sold as tokens to verified accredited investors under Rule 506(c), with quarterly USDC distributions",
     },
     images: [
       {
         heading: "Legal Structure: Delaware LLC and Rule 506(c)",
         file: "re-token-spv-structure.webp",
-        alt: "Legal structure of a $5 million real estate tokenization: a mixed-use property with $310,000 net operating income is owned by a Delaware LLC SPV, whose equity is split into 5,000 membership units at $1,000 each, held as tokens by 340 investors; Rule 506(c) allows public advertising, requires every buyer to be accredited and verified, and requires a Form D within 15 days of the first sale",
-      },
-      {
-        heading: "Results: Traditional Raise vs Tokenized Offering",
-        file: "re-token-traditional-vs-tokenized.webp",
-        alt: "Traditional raise compared with the tokenized offering for a $5 million property: minimum investment $250,000 vs $1,000; 8 to 15 investors vs 340; 60 to 90 days to close vs 22 days to full subscription; quarterly distributions in 3 business days at an estimated $8,500 vs 4 minutes at about $12 in network fees",
+        alt: "Legal structure of an illustrative $5 million real estate tokenization: a mixed-use property is owned by a Delaware LLC SPV whose equity is split into 5,000 membership units at $1,000 each, held as tokens by verified accredited investors; Rule 506(c) allows public advertising, requires every buyer to be accredited and verified, and requires a Form D within 15 days of the first sale",
       },
     ],
   },
   {
     key: "case-study-smart-contract-escrow-real-estate",
     source: "case-study-smart-contract-escrow-real-estate-seo/11-page-content.md",
-    h1: "Smart Contract Escrow for Commercial Real Estate: Closings Cut From 23 Days to 47 Hours",
+    h1: "Smart Contract Escrow for Commercial Real Estate Closings",
     path: "/case-studies/case-study-smart-contract-escrow-real-estate",
     navLabel: "Smart Contract Escrow",
     kicker: "Case Study",
@@ -2817,15 +2792,15 @@ export const PAGES = [
       { name: "Case Studies", path: "/case-studies" },
     ],
     meta: {
-      title: "Smart Contract Escrow Case Study: 47-Hour Closings",
+      title: "Smart Contract Escrow: Illustrative Case",
       description:
-        "How a PropTech company used smart contract escrow for commercial real estate: 5 wallet-confirmed conditions, closings cut from 23 days to 47 hours, 0 disputes.",
+        "Illustrative scenario: smart contract escrow for commercial real estate that releases USDC once title, lender, inspector and appraiser confirm.",
     },
     imageDir: "case-studies",
     og: "og-case-study-smart-contract-escrow-real-estate.webp",
     hero: {
       file: "case-study-smart-contract-escrow-real-estate.webp",
-      alt: "Smart contract escrow for commercial real estate: buyer USDC held until title, financing, inspection and appraisal are confirmed by authorized wallets and a 24-hour dispute window passes; 14 closings in 6 months, 0 disputes",
+      alt: "Smart contract escrow for commercial real estate: buyer USDC held until title, financing, inspection and appraisal are confirmed by authorized wallets and a 24-hour dispute window passes",
     },
     images: [
       {
@@ -2848,7 +2823,7 @@ export const PAGES = [
   {
     key: "case-study-nft-loyalty-program-retail",
     source: "case-study-nft-loyalty-program-retail-seo/11-page-content.md",
-    h1: "NFT Loyalty Program for a 14-Location Restaurant Group: 340% More Repeat Visits in 90 Days",
+    h1: "NFT Loyalty Program for a Multi-Location Restaurant Group",
     path: "/case-studies/case-study-nft-loyalty-program-retail",
     navLabel: "NFT Loyalty Program",
     kicker: "Case Study",
@@ -2857,15 +2832,15 @@ export const PAGES = [
       { name: "Case Studies", path: "/case-studies" },
     ],
     meta: {
-      title: "NFT Loyalty Case Study: 340% More Repeat Visits",
+      title: "NFT Loyalty Program: Illustrative Case Study",
       description:
-        "How a 14-location restaurant group replaced a $4,800/month points platform with NFT loyalty tokens on Polygon: 340% more repeat visits, 6.4-month payback.",
+        "Illustrative scenario: a multi-location restaurant group swaps a points platform for giftable ERC-1155 loyalty tiers on Polygon with social login.",
     },
     imageDir: "case-studies",
     og: "og-case-study-nft-loyalty-program-retail.webp",
     hero: {
       file: "case-study-nft-loyalty-program-retail.webp",
-      alt: "NFT loyalty program for a 14-location restaurant group: Bronze, Silver and Gold ERC-1155 tokens on Polygon claimed with a Google or Apple login; repeat visits up 340% and platform cost down from $4,800 to $420 a month",
+      alt: "NFT loyalty program for a multi-location restaurant group: Bronze, Silver and Gold ERC-1155 tokens on Polygon claimed with a Google or Apple login and applied as discounts at the till",
     },
     images: [
       {
@@ -2876,19 +2851,14 @@ export const PAGES = [
       {
         heading: "Onboarding without a seed phrase",
         file: "nft-loyalty-social-login-flow.webp",
-        alt: "Customer onboarding flow: sign in with Google or Apple, Magic creates a non-custodial wallet in the background, the customer sees Your loyalty token, the POS counts visits and the till applies the tier discount; 78% of new loyalty signups finished setup on the first visit",
-      },
-      {
-        heading: "Results at 90 Days",
-        file: "nft-loyalty-cost-payback.webp",
-        alt: "Loyalty program cost before and after: the points platform cost $4,800 a month, the NFT program costs $420 a month in infrastructure, a 91% cut; the $28,000 build paid back in 6.4 months while monthly repeat visits rose from 1,840 to 8,096",
+        alt: "Customer onboarding flow: sign in with Google or Apple, Magic creates a non-custodial wallet in the background, the customer sees Your loyalty token, the POS counts visits and the till applies the tier discount, with no seed phrase or app install",
       },
     ],
   },
   {
     key: "case-study-nft-ticketing-music-festival",
     source: "case-study-nft-ticketing-music-festival-seo/11-page-content.md",
-    h1: "NFT Ticketing for a Music Festival: $47,200 in Resale Royalties and Zero Fake Tickets",
+    h1: "NFT Ticketing for a Music Festival: Resale Royalties and Anti-Fraud",
     path: "/case-studies/case-study-nft-ticketing-music-festival",
     navLabel: "NFT Ticketing for a Music Festival",
     kicker: "Case Study",
@@ -2897,33 +2867,28 @@ export const PAGES = [
       { name: "Case Studies", path: "/case-studies" },
     ],
     meta: {
-      title: "NFT Ticketing Case Study: $47,200 Resale Revenue",
+      title: "NFT Ticketing: Illustrative Case Study",
       description:
-        "How a mid-size festival moved to ERC-1155 NFT tickets with a 2.5× resale cap and 20% royalty: $47,200 in resale revenue and zero fake tickets at the gate.",
+        "Illustrative scenario: a mid-size music festival moves to ERC-1155 NFT tickets on Polygon with a capped resale contract, royalties and gate checks.",
     },
     imageDir: "case-studies",
     og: "og-case-study-nft-ticketing-music-festival.webp",
     hero: {
       file: "case-study-nft-ticketing-music-festival.webp",
-      alt: "NFT ticketing for a mid-size music festival: ERC-1155 tickets on Polygon with a 2.5× resale cap and a 20% royalty to the festival; $47,200 in resale revenue and zero counterfeit disputes at the gate",
+      alt: "NFT ticketing for a mid-size music festival: ERC-1155 tickets on Polygon with a 2.5× resale cap and a 20% royalty to the festival enforced by its own resale contract, checked on-chain at the gate",
     },
     images: [
       {
         heading: "How the resale cap and royalty work",
         file: "festival-tickets-resale-cap-royalty.webp",
-        alt: "Resale flow for NFT festival tickets: a fan lists a ticket, the festival's resale contract rejects any price above 2.5 times face value, and on a valid sale sends 20% to the festival and 80% to the seller before moving the ticket to the buyer; 312 listings above the cap were blocked",
-      },
-      {
-        heading: "Results After the First Festival",
-        file: "festival-tickets-before-after.webp",
-        alt: "Festival ticketing before and after NFT tickets: counterfeit gate disputes fell from 18 to 0, festival resale revenue rose from $0 to $47,200, the average GA resale price fell from 4.2 to 2.3 times face value, and VIP sell-through went from 5 weeks to 11 hours",
+        alt: "Resale flow for NFT festival tickets: a fan lists a ticket, the festival's resale contract rejects any price above 2.5 times face value, and on a valid sale sends 20% to the festival and 80% to the seller before moving the ticket to the buyer",
       },
     ],
   },
   {
     key: "case-study-luxury-goods-authentication-blockchain",
     source: "case-study-luxury-goods-authentication-blockchain-seo/11-page-content.md",
-    h1: "Luxury Goods Authentication: NFC Chips and NFT Passports for 14,200 Leather Products",
+    h1: "Luxury Goods Authentication: Illustrative NFC and NFT Passport Build",
     path: "/case-studies/case-study-luxury-goods-authentication-blockchain",
     navLabel: "Luxury Goods Authentication",
     kicker: "Case Study",
@@ -2932,33 +2897,28 @@ export const PAGES = [
       { name: "Case Studies", path: "/case-studies" },
     ],
     meta: {
-      title: "Luxury Goods Authentication Case Study: NFC + NFT",
+      title: "Luxury Authentication: Illustrative Case",
       description:
-        "How a US leather brand added NFC chips and Ethereum NFT passports to 14,200 products: 763 counterfeits found, 31% scan rate, warranty signups 12% to 67%.",
+        "Illustrative scenario: how a leather goods brand could add NFC chips and Ethereum NFT passports to fight counterfeits and tie warranty signup to each scan.",
     },
     imageDir: "case-studies",
     og: "og-case-study-luxury-goods-authentication-blockchain.webp",
     hero: {
       file: "case-study-luxury-goods-authentication-blockchain.webp",
-      alt: "Luxury goods authentication for a US leather goods brand: NFC chips linked to ERC-721 passports on Ethereum; 14,200 products registered, 763 counterfeits confirmed and warranty registration up from 12% to 67%",
+      alt: "Illustrative luxury goods authentication for a leather goods brand: NFC chips linked to ERC-721 passports on Ethereum, with tap-to-verify and warranty registration",
     },
     images: [
       {
         heading: "The customer scan",
         file: "luxury-passport-scan-flow.webp",
-        alt: "Luxury goods authentication scan: the buyer taps the product's NFC chip with a phone, a verification page looks up the matching ERC-721 passport on Ethereum, a genuine product shows its passport and offers warranty registration, and an unrecognized product is reported to the brand's team, which confirmed 763 counterfeits in 12 months",
-      },
-      {
-        heading: "Results at 12 Months",
-        file: "luxury-passport-results.webp",
-        alt: "Twelve-month results of NFC and NFT authentication for a leather goods brand: 14,200 products authenticated, 763 counterfeits confirmed, 31% customer verification rate, warranty registration up from 12% to 67%, 12 new wholesale accounts and an 8% average price premium",
+        alt: "Luxury goods authentication scan: the buyer taps the product's NFC chip with a phone, a verification page looks up the matching ERC-721 passport on Ethereum, a genuine product shows its passport and offers warranty registration, and an unrecognized product is reported to the brand's team",
       },
     ],
   },
   {
     key: "case-study-blockchain-government-procurement",
     source: "case-study-blockchain-government-procurement-seo/11-page-content.md",
-    h1: "Government Procurement on Blockchain: 78% Fewer Bid Manipulation Complaints, Audit Prep in 4 Hours",
+    h1: "Government Procurement on Blockchain: Tamper-Evident Bid Records",
     path: "/case-studies/case-study-blockchain-government-procurement",
     navLabel: "Government Procurement",
     kicker: "Case Study",
@@ -2967,19 +2927,19 @@ export const PAGES = [
       { name: "Case Studies", path: "/case-studies" },
     ],
     meta: {
-      title: "Procurement Blockchain: 78% Fewer Bid Complaints",
+      title: "Procurement Blockchain: Illustrative Case",
       description:
-        "How a US state procurement office used Hyperledger Fabric to make bids tamper-evident: 78% fewer bid complaints and audit prep cut from 60 days to 4 hours.",
+        "Illustrative scenario: how a state procurement office could use Hyperledger Fabric to make bid records tamper-evident and auditable by oversight bodies.",
     },
     imageDir: "case-studies",
     og: "og-case-study-blockchain-government-procurement.webp",
     hero: {
       file: "case-study-blockchain-government-procurement.webp",
-      alt: "State procurement blockchain on Hyperledger Fabric: bid hashes and timestamps shared with auditors, inspector general and a watchdog; complaints down 78%, audit preparation from 60 days to 4 hours",
+      alt: "State procurement blockchain on Hyperledger Fabric: bid hashes and timestamps recorded at submission and shared with the state and federal auditors, the inspector general and an independent watchdog",
     },
     images: [
       {
-        heading: "The Network We Built",
+        heading: "The Network Design",
         file: "procurement-fabric-oversight-network.webp",
         alt: "Hyperledger Fabric procurement network with five nodes: the state procurement office submits bid records, while the state auditor, federal auditor and inspector general hold read-only copies and an independent anti-corruption watchdog holds an oversight copy of the same ledger",
       },
@@ -2988,17 +2948,12 @@ export const PAGES = [
         file: "procurement-sealed-bid-hash-lifecycle.webp",
         alt: "Sealed bid lifecycle: the vendor submits a bid through the portal, the portal computes a SHA-256 hash, the hash and submission time are written to the ledger, the documents stay encrypted off-chain, and at opening the bid is hashed again and matched against the ledger",
       },
-      {
-        heading: "Why complaints fell rather than disappeared",
-        file: "procurement-investigation-cost-before-after.webp",
-        alt: "Bid manipulation complaints fell from 34 to an average of 7.5 a year, a 78% reduction, cutting annual investigation cost at $85,000 per case from $2.89 million to $637,500, a saving of about $2.25 million a year against a $318,000 build cost",
-      },
     ],
   },
   {
     key: "case-study-clinical-trial-blockchain",
     source: "case-study-clinical-trial-blockchain-seo/11-page-content.md",
-    h1: "Clinical Trial Data on Blockchain: A Part 11 Audit Trail Finding Resolved, FDA Data Requests in 15 Minutes",
+    h1: "Clinical Trial Data on Blockchain: A Part 11 Audit Trail",
     path: "/case-studies/case-study-clinical-trial-blockchain",
     navLabel: "Clinical Trial Data Integrity",
     kicker: "Case Study",
@@ -3007,15 +2962,15 @@ export const PAGES = [
       { name: "Case Studies", path: "/case-studies" },
     ],
     meta: {
-      title: "Clinical Trial Blockchain: Part 11 Audit Trail Fix",
+      title: "Clinical Trial Ledger: Illustrative Case",
       description:
-        "How a CRO replaced an audit log its admin could edit with a Fabric ledger shared with the sponsor and an auditor. FDA data requests now take 15 minutes.",
+        "Illustrative scenario: a CRO replacing an audit log its admin could edit with a Fabric ledger shared with the trial sponsor and an independent auditor.",
     },
     imageDir: "case-studies",
     og: "og-case-study-clinical-trial-blockchain.webp",
     hero: {
       file: "case-study-clinical-trial-blockchain.webp",
-      alt: "Clinical trial audit trail on Hyperledger Fabric shared by a CRO, the sponsor and an independent auditor: FDA audit-trail finding resolved, data requests answered in 15 minutes instead of 2 to 5 days",
+      alt: "Clinical trial audit trail on Hyperledger Fabric shared by a CRO, the trial sponsor and an independent auditor, so no single administrator can alter audit history",
     },
     images: [
       {
@@ -3038,7 +2993,7 @@ export const PAGES = [
   {
     key: "case-study-carbon-credit-tokenization",
     source: "case-study-carbon-credit-tokenization-seo/11-page-content.md",
-    h1: "Carbon Credit Tokenization: A Registry on Polygon With 30-Second Transfers and No Double Counting Since Launch",
+    h1: "Carbon Credit Tokenization: A Credit Registry on Polygon",
     path: "/case-studies/case-study-carbon-credit-tokenization",
     navLabel: "Carbon Credit Tokenization",
     kicker: "Case Study",
@@ -3047,15 +3002,15 @@ export const PAGES = [
       { name: "Case Studies", path: "/case-studies" },
     ],
     meta: {
-      title: "Carbon Credit Tokenization: 30-Second Transfers",
+      title: "Carbon Credit Tokenization: Illustrative Case",
       description:
-        "How a carbon registry issued ERC-1155 credit tokens on Polygon with on-chain retirement: transfers cut from 5–15 days to 30 seconds, zero double counting.",
+        "Illustrative scenario: a carbon registry issuing ERC-1155 credit tokens on Polygon with on-chain retirement to prevent double selling and retirement.",
     },
     imageDir: "case-studies",
     og: "og-case-study-carbon-credit-tokenization.webp",
     hero: {
       file: "case-study-carbon-credit-tokenization.webp",
-      alt: "Carbon credit registry on Polygon issuing ERC-1155 tokens with on-chain retirement: transfers in 30 seconds instead of 5 to 15 business days and no double-counting incidents since launch",
+      alt: "Carbon credit registry on Polygon issuing ERC-1155 tokens, one token ID per project vintage, with transfers between verified holders and on-chain retirement that burns the tokens",
     },
     images: [
       {
@@ -3066,19 +3021,14 @@ export const PAGES = [
       {
         heading: "The Design: ERC-1155 Credits With On-Chain Retirement",
         file: "carbon-registry-token-lifecycle.webp",
-        alt: "Carbon credit token lifecycle on Polygon: the registry verifies a project and mints ERC-1155 tokens, one token ID per project vintage and one token per tonne of CO2e with the verification report hash in metadata; verified holders transfer them in about 30 seconds; retirement burns the tokens and records beneficiary, purpose and date",
-      },
-      {
-        heading: "How on-chain retirement stops double counting",
-        file: "carbon-registry-double-count-before-after.webp",
-        alt: "Before and after: in the database registry credit status was updated by hand and the same credits were sold twice in three incidents in the prior year; on the token registry a credit sits in one account at a time and retirement burns it, with zero double-counting incidents since launch",
+        alt: "Carbon credit token lifecycle on Polygon: the registry verifies a project and mints ERC-1155 tokens, one token ID per project vintage and one token per tonne of CO2e with the verification report hash in metadata; only verified holders can transfer them; retirement burns the tokens and records beneficiary, purpose and date",
       },
     ],
   },
   {
     key: "case-study-blockchain-settlement-financial-services",
     source: "case-study-blockchain-settlement-financial-services-seo/11-page-content.md",
-    h1: "Blockchain Settlement Case Study: $1.86M Saved a Year, 10 Business Days to 4 Minutes",
+    h1: "Blockchain Settlement for Financial Services: Illustrative Case",
     path: "/case-studies/case-study-blockchain-settlement-financial-services",
     navLabel: "Blockchain Settlement (Financial Services)",
     kicker: "Case Study",
@@ -3087,22 +3037,17 @@ export const PAGES = [
       { name: "Case Studies", path: "/case-studies" },
     ],
     meta: {
-      title: "Blockchain Settlement Case Study: $1.86M Saved",
+      title: "Blockchain Settlement: Illustrative Case",
       description:
-        "How a US financial services firm moved 2,200 monthly vendor payments to USDC settlement on Hyperledger Fabric: 10 days to 4 minutes and $1.86M saved a year.",
+        "Illustrative scenario: a US financial services firm settling overseas vendor payments in USDC, with records on a private Hyperledger Fabric network.",
     },
     imageDir: "case-studies",
     og: "og-case-study-blockchain-settlement-financial-services.webp",
     hero: {
       file: "case-study-blockchain-settlement-financial-services.webp",
-      alt: "Blockchain settlement network for a US financial services company: Hyperledger Fabric for payment records and USDC on Polygon for settlement; 2,200 vendor payments a month, 10 business days to 4 minutes, annual cost $2,058,000 to $194,112",
+      alt: "Blockchain settlement network for a US financial services company: Hyperledger Fabric for payment instructions and records, and USDC on Polygon for settlement to receiving banks",
     },
     images: [
-      {
-        heading: "The Client and the Problem",
-        file: "settlement-annual-cost-before-after.webp",
-        alt: "Annual cost of 2,200 monthly cross-border vendor payments before and after blockchain settlement: wire fees fell from $1,188,000 to $2,112, reconciliation staff from $476,000 to $60,000 and working capital float from $394,000 to zero, while compliance tooling ($48,000) and network infrastructure ($84,000) were added; total $2,058,000 to $194,112",
-      },
       {
         heading: "Network design",
         file: "settlement-fabric-network-usdc.webp",
@@ -3111,14 +3056,14 @@ export const PAGES = [
       {
         heading: "Payment flow",
         file: "settlement-payment-flow-4-minutes.webp",
-        alt: "Payment flow in about 4 minutes: the accounts payable system creates an instruction, an integration layer submits it to Fabric, chaincode validates vendor, limits and screening, USDC moves on Polygon, the oracle confirms and Fabric records settlement, and a webhook lets the ERP reconcile automatically",
+        alt: "Payment flow: the accounts payable system creates an instruction, an integration layer submits it to Fabric, chaincode validates vendor, limits and screening, USDC moves on Polygon, the oracle confirms and Fabric records settlement, and a webhook lets the ERP reconcile automatically",
       },
     ],
   },
   {
     key: "case-study-stablecoin-payroll-protocol",
     source: "case-study-stablecoin-payroll-protocol-seo/11-page-content.md",
-    h1: "USDC Contractor Payroll: 340 Contractors Paid in One Transaction, $417,840 Saved a Year",
+    h1: "USDC Contractor Payroll: Paying Contractors in One Transaction",
     path: "/case-studies/case-study-stablecoin-payroll-protocol",
     navLabel: "Stablecoin Payroll (USDC)",
     kicker: "Case Study",
@@ -3127,38 +3072,33 @@ export const PAGES = [
       { name: "Case Studies", path: "/case-studies" },
     ],
     meta: {
-      title: "Stablecoin Payroll Case Study: $418K Saved a Year",
+      title: "Stablecoin Payroll: Illustrative Case Study",
       description:
-        "How a US SaaS company moved 340 contractors in 47 countries from wires to USDC payroll on Polygon: one batch transaction a run and $417,840 saved a year.",
+        "Illustrative scenario: USDC contractor payroll on Polygon PoS, with email-login wallet onboarding and one batch transaction per pay run.",
     },
     imageDir: "case-studies",
     og: "og-case-study-stablecoin-payroll-protocol.webp",
     hero: {
       file: "case-study-stablecoin-payroll-protocol.webp",
-      alt: "USDC contractor payroll on Polygon PoS for a US SaaS company: Magic Link wallet onboarding and one batch payment transaction for 340 contractors in 47 countries; payment cost $35,000 to $180 a month",
+      alt: "USDC contractor payroll on Polygon PoS for a US SaaS company: Magic Link wallet onboarding and one batch payment transaction that pays every approved contractor invoice",
     },
     images: [
       {
         heading: "Contractor onboarding with Magic Link",
         file: "payroll-magic-link-onboarding.webp",
-        alt: "Contractor onboarding with Magic Link: an email invitation, email login that creates a USDC wallet without a seed phrase, confirmation of payment details, then the first USDC pay run; average 8 minutes, 94% of 340 contractors onboarded within 7 days",
+        alt: "Contractor onboarding with Magic Link: an email invitation, email login that creates a USDC wallet without a seed phrase, confirmation of payment details, then the first USDC pay run",
       },
       {
-        heading: "The payroll contract: one transaction for 340 payments",
+        heading: "The payroll contract: one transaction for every payment",
         file: "payroll-batchpay-one-transaction.webp",
-        alt: "Batch payroll on Polygon PoS: finance approves 340 invoices, the treasury wallet funds the payroll contract, and a single batchPay() call sends each contractor the exact USDC invoice amount in one transaction for $0.08 to $0.12 in gas",
-      },
-      {
-        heading: "What Changed for Contractors",
-        file: "payroll-wire-vs-usdc-contractor-view.webp",
-        alt: "Wire transfers compared with USDC payroll after 12 months: arrival time 3 to 7 business days versus under 4 minutes, failed or returned payments 8.4 a month versus 0, contractor satisfaction 54% versus 91%, and monthly processing cost $35,000 versus $180",
+        alt: "Batch payroll on Polygon PoS: finance approves the contractor invoices, the treasury wallet funds the payroll contract, and a single batchPay() call sends each contractor the exact USDC invoice amount in one transaction for one gas fee",
       },
     ],
   },
   {
     key: "case-study-cross-border-payment-blockchain",
     source: "case-study-cross-border-payment-blockchain-seo/11-page-content.md",
-    h1: "US–Philippines Payment Rail: 200 Contractors Paid in USDC, Friction Cost Down 94%",
+    h1: "US–Philippines Payment Rail: Paying Contractors in USDC",
     path: "/case-studies/case-study-cross-border-payment-blockchain",
     navLabel: "US–Philippines Payment Rail",
     kicker: "Case Study",
@@ -3167,33 +3107,28 @@ export const PAGES = [
       { name: "Case Studies", path: "/case-studies" },
     ],
     meta: {
-      title: "US–Philippines USDC Payment Rail: 94% Lower Cost",
+      title: "USDC Payment Rail: Illustrative Case Study",
       description:
-        "How a US staffing company paid 200 contractors in the Philippines in USDC on Polygon with local peso cash-out: 15-minute settlement, $271,200 saved a year.",
+        "Illustrative scenario: a US staffing company paying Philippine contractors in USDC on Polygon, with peso cash-out through a licensed local exchange.",
     },
     imageDir: "case-studies",
     og: "og-case-study-cross-border-payment-blockchain.webp",
     hero: {
       file: "case-study-cross-border-payment-blockchain.webp",
-      alt: "US–Philippines payment rail for a US staffing company: USDC on Polygon to 200 contractors with peso cash-out at a local exchange; monthly friction cost $24,000 to $1,400, settlement 3–5 business days to 15 minutes",
+      alt: "US–Philippines payment rail for a US staffing company: USDC on Polygon sent to contractors, who cash out to pesos at a licensed local exchange instead of waiting for an international wire",
     },
     images: [
       {
-        heading: "The Client and the Problem",
-        file: "ph-rail-monthly-friction-cost.webp",
-        alt: "Monthly friction cost of paying 200 contractors in the Philippines about $600,000: by wire, $6,000 in wire fees plus about $18,000 in exchange-rate spread, $24,000 in total; by USDC on Polygon with Coins.ph cash-out, $1,400, a 94% reduction",
-      },
-      {
         heading: "How the Rail Works",
         file: "ph-rail-payment-route-before-after.webp",
-        alt: "Payment route before and after: by wire, the US company's bank sends through a correspondent bank to the contractor's Philippine bank in 3 to 5 business days for $30 plus a 3% spread; by USDC, the company sends USDC on Polygon to the contractor's Coins.ph account, which converts it to pesos at about 0.2%, in about 15 minutes",
+        alt: "Payment route before and after in this illustrative scenario: by wire, the US company's bank sends through a correspondent bank to the contractor's Philippine bank over several business days; by USDC, the company sends USDC on Polygon to the contractor's local exchange account, which converts it to pesos within minutes",
       },
     ],
   },
   {
     key: "case-study-defi-protocol-launch-arbitrum",
     source: "case-study-defi-protocol-launch-arbitrum-seo/11-page-content.md",
-    h1: "DeFi Protocol Launch on Arbitrum: Yield Vault at $15.2M TVL in 90 Days",
+    h1: "DeFi Protocol Launch on Arbitrum: An Illustrative Yield Vault Build",
     path: "/case-studies/case-study-defi-protocol-launch-arbitrum",
     navLabel: "DeFi Protocol Launch on Arbitrum",
     kicker: "Case Study",
@@ -3202,15 +3137,15 @@ export const PAGES = [
       { name: "Case Studies", path: "/case-studies" },
     ],
     meta: {
-      title: "DeFi Vault Launch on Arbitrum: $15M TVL in 90 Days",
+      title: "DeFi Vault on Arbitrum: Illustrative Case",
       description:
-        "How we built and launched an audited ERC-4626 yield vault on Arbitrum with Aave, Compound and Morpho strategies, and how it reached $15.2M TVL in 90 days.",
+        "Illustrative scenario: how we would build and launch an audited ERC-4626 yield vault on Arbitrum with Aave, Compound and Morpho strategies.",
     },
     imageDir: "case-studies",
     og: "og-case-study-defi-protocol-launch-arbitrum.webp",
     hero: {
       file: "case-study-defi-protocol-launch-arbitrum.webp",
-      alt: "ERC-4626 yield vault on Arbitrum with Aave, Compound and Morpho strategies, timelocked upgrades and a 3-of-5 multisig; $15.2M TVL and 862 depositors 90 days after launch",
+      alt: "ERC-4626 yield vault on Arbitrum with Aave, Compound and Morpho strategies, timelocked upgrades and a 3-of-5 multisig (illustrative scenario)",
     },
     images: [
       {
@@ -3223,17 +3158,12 @@ export const PAGES = [
         file: "arb-vault-morpho-circuit-breaker.webp",
         alt: "Morpho strategy circuit breaker: Aave and Compound markets can pause themselves, Morpho Blue markets cannot, so the strategy checks the Morpho market oracle on its own and, if the check fails, stops new allocation to Morpho while Aave and Compound keep earning",
       },
-      {
-        heading: "What Drove TVL Growth",
-        file: "arb-vault-tvl-growth-90-days.webp",
-        alt: "Vault TVL in the first 90 days: $2.1 million at day 30, $7.4 million at day 60 including $3.2 million from a yield aggregator listing in week 6, and $15.2 million at day 90, with depositors growing from 189 to 412 to 862",
-      },
     ],
   },
   {
     key: "case-study-defi-yield-aggregator",
     source: "case-study-defi-yield-aggregator-seo/11-page-content.md",
-    h1: "DeFi Yield Aggregator: $28.4M TVL, Zero Incidents, Critical Harvest Bug Fixed Before Launch",
+    h1: "DeFi Yield Aggregator: Illustrative Case of a Pre-Launch Harvest Bug",
     path: "/case-studies/case-study-defi-yield-aggregator",
     navLabel: "DeFi Yield Aggregator",
     kicker: "Case Study",
@@ -3242,15 +3172,15 @@ export const PAGES = [
       { name: "Case Studies", path: "/case-studies" },
     ],
     meta: {
-      title: "DeFi Yield Aggregator Case Study: $28M TVL",
+      title: "DeFi Yield Aggregator: Illustrative Case",
       description:
-        "How an audit caught a critical harvest race condition in a USDC yield aggregator on Arbitrum before launch, and how it reached $28.4M TVL with zero incidents.",
+        "Illustrative scenario: how a pre-launch audit can catch a harvest race condition in a USDC yield aggregator on Arbitrum, and how to fix it.",
     },
     imageDir: "case-studies",
     og: "og-case-study-defi-yield-aggregator.webp",
     hero: {
       file: "case-study-defi-yield-aggregator.webp",
-      alt: "USDC yield aggregator on Arbitrum with Aave, Compound, Curve and Convex strategies; critical harvest race condition fixed before launch; $28.4M TVL and zero security incidents at six months",
+      alt: "Illustrative USDC yield aggregator on Arbitrum with Aave, Compound, Curve and Convex strategies; a critical harvest race condition found by audit and fixed before launch",
     },
     images: [
       {
@@ -3273,7 +3203,7 @@ export const PAGES = [
   {
     key: "case-study-token-launch-dao-governance",
     source: "case-study-token-launch-dao-governance-seo/11-page-content.md",
-    h1: "Protocol Token Launch: 12,000-Address Airdrop, 3,400 Holders, DAO Governance Live in 90 Days",
+    h1: "Protocol Token Launch: Airdrop, Holder Distribution and DAO Governance",
     path: "/case-studies/case-study-token-launch-dao-governance",
     navLabel: "Token Launch and DAO Governance",
     kicker: "Case Study",
@@ -3282,15 +3212,15 @@ export const PAGES = [
       { name: "Case Studies", path: "/case-studies" },
     ],
     meta: {
-      title: "Token Launch and DAO Case Study: 3,400 Holders",
+      title: "Token Launch and DAO: Illustrative Case Study",
       description:
-        "How we designed a fixed-supply governance token, vesting, a 12,000-address airdrop and an on-chain DAO for a DeFi protocol, with governance live in 90 days.",
+        "Illustrative scenario: a fixed-supply governance token, vesting, a usage-weighted airdrop and an OpenZeppelin Governor DAO for a DeFi protocol.",
     },
     imageDir: "case-studies",
     og: "og-case-study-token-launch-dao-governance.webp",
     hero: {
       file: "case-study-token-launch-dao-governance.webp",
-      alt: "Governance token launch for a DeFi protocol: 100 million fixed supply, vesting, a usage-weighted airdrop to 12,000 addresses and OpenZeppelin Governor DAO; 3,400 holders at 90 days and 8 proposals in six months",
+      alt: "Governance token launch for a DeFi protocol: fixed supply, team and investor vesting, a usage-weighted airdrop and an OpenZeppelin Governor DAO with a timelock",
     },
     images: [
       {
@@ -3301,7 +3231,7 @@ export const PAGES = [
       {
         heading: "The Sell-Pressure Stress Test",
         file: "token-dao-unlock-stress-test.webp",
-        alt: "Sell-pressure stress test: at a 60% token price decline, early investor selling would exceed daily buy demand by about three times once investor tokens unlocked; mitigations were an extra 6-month lock-up on 50% of the investor allocation and a buy-back fund of 2% of treasury USDC that activates below 0.6 times the 30-day VWAP",
+        alt: "Sell-pressure stress test: at a 60% token price decline, early investor selling could outrun daily buy demand once investor tokens unlocked; mitigations are an extra 6-month lock-up on 50% of the investor allocation and a buy-back fund of 2% of treasury USDC that activates below 0.6 times the 30-day VWAP",
       },
       {
         heading: "Governance Contracts",
@@ -3313,7 +3243,7 @@ export const PAGES = [
   {
     key: "case-study-gamefi-tokenomics-bear-market",
     source: "case-study-gamefi-tokenomics-bear-market-seo/11-page-content.md",
-    h1: "GameFi Tokenomics: Game Token Up 34% at Six Months, With No Death Spiral",
+    h1: "GameFi Tokenomics: Illustrative Game Token Design for a Bear Market",
     path: "/case-studies/case-study-gamefi-tokenomics-bear-market",
     navLabel: "GameFi Tokenomics",
     kicker: "Case Study",
@@ -3322,15 +3252,15 @@ export const PAGES = [
       { name: "Case Studies", path: "/case-studies" },
     ],
     meta: {
-      title: "GameFi Tokenomics Case Study: +34% in a Bear Market",
+      title: "GameFi Tokenomics: Illustrative Case Study",
       description:
-        "How a dual-token model with compulsory sinks and activity-gated emission kept a mobile RPG's game token 34% above launch at six months, with no death spiral.",
+        "Illustrative scenario: a dual-token model with compulsory sinks and activity-gated emission, built to keep a mobile RPG's game token out of a death spiral.",
     },
     imageDir: "case-studies",
     og: "og-case-study-gamefi-tokenomics-bear-market.webp",
     hero: {
       file: "case-study-gamefi-tokenomics-bear-market.webp",
-      alt: "GameFi tokenomics for a mobile RPG: GUILD governance token and LOOT utility token with compulsory sinks and activity-gated emission; LOOT up 34% at six months and monthly players up from 50,000 to 61,200",
+      alt: "Illustrative GameFi tokenomics for a mobile RPG: GUILD governance token and LOOT utility token with compulsory sinks and activity-gated emission",
     },
     images: [
       {
@@ -3342,11 +3272,6 @@ export const PAGES = [
         heading: "The Tokenomics Design",
         file: "gamefi-loot-dual-token-sinks.webp",
         alt: "Dual-token GameFi model: GUILD is the governance token with a 100 million hard cap, earned through tournament achievements with no inflationary emission; LOOT is the utility token earned through daily play with activity-gated emission and spent on compulsory sinks of 30 LOOT for tournament entry, 15 LOOT for equipment repair and 25 LOOT for crafting",
-      },
-      {
-        heading: "The Bear-Market Stress Test",
-        file: "gamefi-loot-stress-test-70-percent.webp",
-        alt: "Bear-market stress test: LOOT price falls 70% from $0.05 to $0.015, weekly player earnings fall from $11.85 to $3.55, the model assumes 35% of players exit, activity-gated emission falls 35%, compulsory sinks remain, and the modeled price stabilizes at $0.018",
       },
     ],
   },
@@ -3814,7 +3739,7 @@ export const PAGES = [
     key: "blog-how-to-choose-a-blockchain-development-company",
     source:
       "blog-how-to-choose-a-blockchain-development-company-seo/11-page-content.md",
-    h1: "How to Choose a Blockchain Development Company: A Technical Buyer's Checklist",
+    h1: "How to Choose a Blockchain Development Company: A Buyer's Checklist",
     path: "/blogs/how-to-choose-a-blockchain-development-company",
     navLabel: "How to Choose a Blockchain Development Company",
     kicker: "Guide",
@@ -3850,7 +3775,7 @@ export const PAGES = [
     key: "blog-smart-contract-admin-keys-multisig-governance",
     source:
       "blog-smart-contract-admin-keys-multisig-governance-seo/11-page-content.md",
-    h1: "Smart Contract Admin Keys and Multisig Governance: A Practical Security Guide",
+    h1: "Smart Contract Admin Keys and Multisig Governance: A Security Guide",
     path: "/blogs/smart-contract-admin-keys-multisig-governance",
     navLabel: "Smart Contract Admin Keys and Multisig Governance",
     kicker: "Guide",
@@ -3961,7 +3886,7 @@ export const PAGES = [
   {
     key: "blog-gamefi-security",
     source: "blog-gamefi-security-seo/11-page-content.md",
-    h1: "GameFi Security: Common Risks, Real Exploits and How to Protect Blockchain Games",
+    h1: "GameFi Security: Common Risks, Real Exploits and How to Protect Games",
     path: "/blogs/gamefi-security",
     navLabel: "GameFi Security: Risks and Protection",
     kicker: "Guide",
@@ -4041,7 +3966,7 @@ export const PAGES = [
   {
     key: "blog-crypto-payment-reconciliation",
     source: "blog-crypto-payment-reconciliation-seo/11-page-content.md",
-    h1: "Crypto Payment Reconciliation: How to Match Blockchain Transactions to Orders and Accounting Records",
+    h1: "Crypto Payment Reconciliation: Matching Transactions to Orders",
     path: "/blogs/crypto-payment-reconciliation",
     navLabel: "Crypto Payment Reconciliation",
     kicker: "Guide",
@@ -4081,7 +4006,7 @@ export const PAGES = [
   {
     key: "blog-nonprofit-grant-cost-allocation",
     source: "blog-nonprofit-grant-cost-allocation-seo/11-page-content.md",
-    h1: "How Nonprofits Allocate Shared Costs Across Multiple Grants: Expense Reconciliation and Audit Trails",
+    h1: "How Nonprofits Allocate Shared Costs Across Multiple Grants",
     path: "/blogs/nonprofit-grant-cost-allocation",
     navLabel: "Nonprofit Grant Cost Allocation",
     kicker: "Guide",
@@ -4112,7 +4037,7 @@ export const PAGES = [
     key: "blog-concentrated-liquidity-strategy-backtesting",
     source:
       "blog-concentrated-liquidity-strategy-backtesting-seo/11-page-content.md",
-    h1: "How to Backtest Concentrated Liquidity Strategies: Fees, Impermanent Loss, LVR and Rebalancing Costs",
+    h1: "How to Backtest Concentrated Liquidity Strategies: Fees, IL and LVR",
     path: "/blogs/concentrated-liquidity-strategy-backtesting",
     navLabel: "Concentrated Liquidity Backtesting",
     kicker: "Guide",
@@ -4152,7 +4077,7 @@ export const PAGES = [
   {
     key: "blog-enterprise-blockchain-integration",
     source: "blog-enterprise-blockchain-integration-seo/11-page-content.md",
-    h1: "Enterprise Blockchain Integration: Connecting ERP, CRM and Legacy Systems",
+    h1: "Enterprise Blockchain Integration With ERP, CRM and Legacy Systems",
     path: "/blogs/enterprise-blockchain-integration",
     navLabel: "Enterprise Blockchain Integration",
     kicker: "Guide",
@@ -4182,7 +4107,7 @@ export const PAGES = [
   {
     key: "blog-ethereum-account-abstraction-erc-4337",
     source: "blog-ethereum-account-abstraction-erc-4337-seo/11-page-content.md",
-    h1: "Ethereum Account Abstraction: ERC-4337 Smart Accounts, Paymasters, and Bundlers",
+    h1: "Ethereum Account Abstraction: ERC-4337 Smart Accounts and Paymasters",
     path: "/blogs/ethereum-account-abstraction-erc-4337",
     navLabel: "Ethereum Account Abstraction (ERC-4337)",
     kicker: "Guide",
@@ -4210,10 +4135,46 @@ export const PAGES = [
     ],
   },
   {
+    key: "blog-hyperledger-fabric-endorsement-policy-design",
+    source:
+      "blog-hyperledger-fabric-endorsement-policy-design-seo/11-page-content.md",
+    h1: "Hyperledger Fabric Endorsement Policy Design for Multi-Org Networks",
+    path: "/blogs/hyperledger-fabric-endorsement-policy-design",
+    navLabel: "Hyperledger Fabric Endorsement Policies",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Hyperledger Fabric Endorsement Policy Design",
+      description:
+        "How to design Hyperledger Fabric endorsement policies: chaincode, collection and key-level rules, multi-org approval matrices, testing and fixes.",
+    },
+    imageDir: "blogs/hyperledger-fabric-endorsement-policy-design",
+    og: "og-hyperledger-fabric-endorsement-policy-design.webp",
+    hero: {
+      file: "hyperledger-fabric-endorsement-policy-design-hero.webp",
+      alt: "Hyperledger Fabric endorsement policies at three levels: a chaincode-level policy covers all writes, a collection-level policy overrides it for one private data collection, and a key-level policy overrides both for a single state key",
+    },
+    images: [
+      {
+        heading: "How Hyperledger Fabric Transaction Endorsement Works",
+        file: "hyperledger-fabric-endorsement-policy-design-transaction-flow.webp",
+        alt: "Hyperledger Fabric transaction flow with the Fabric Gateway: the client sends a signed proposal to the gateway peer, which simulates it and builds an endorsement plan from the chaincode, collection and key-level policies; endorsing peers of the required organizations simulate against their own world state and return signed read-write sets; the gateway checks the responses match, the client signs the transaction, and the gateway submits it to the ordering service; the orderer delivers a block to every peer, each peer validates endorsement policies and read versions, commits valid writes and marks failed transactions invalid, and the client receives the commit status. Simplified sequence",
+      },
+      {
+        heading: "Scenario A: Supply chain delivery confirmation",
+        file: "hyperledger-fabric-endorsement-policy-design-handover.webp",
+        alt: "Key-level endorsement handover for one shipment: the supplier creates the shipment, checked against the chaincode-level policy of any two of supplier, carrier and buyer; in state CREATED the key-level policy requires supplier and carrier peers, so the carrier confirms pickup; in state IN_TRANSIT it requires carrier and buyer peers, so the buyer confirms receipt; in state DELIVERED it requires supplier and buyer peers for corrections or disputes. Each transaction sets the policy for the next write. Illustrative example with invented organizations",
+      },
+    ],
+  },
+  {
     key: "blog-medical-device-traceability-data-validation",
     source:
       "blog-medical-device-traceability-data-validation-seo/11-page-content.md",
-    h1: "How to Validate Medical Device Traceability Data Before Blockchain Integration",
+    h1: "How to Validate Medical Device Traceability Data for Blockchain",
     path: "/blogs/medical-device-traceability-data-validation",
     navLabel: "Medical Device Traceability Data Validation",
     kicker: "Guide",
@@ -4243,7 +4204,7 @@ export const PAGES = [
   {
     key: "blog-walletconnect-deep-link-testing",
     source: "blog-walletconnect-deep-link-testing-seo/11-page-content.md",
-    h1: "How to Test WalletConnect Deep Links in Web3 Mobile Apps: iOS and Android Failure Scenarios",
+    h1: "How to Test WalletConnect Deep Links in Web3 Mobile Apps",
     path: "/blogs/walletconnect-deep-link-testing",
     navLabel: "WalletConnect Deep Link Testing",
     kicker: "Guide",
@@ -4273,7 +4234,7 @@ export const PAGES = [
   {
     key: "blog-ethereum-validator-disaster-recovery",
     source: "blog-ethereum-validator-disaster-recovery-seo/11-page-content.md",
-    h1: "Ethereum Validator Disaster Recovery: Safe Failover, Slashing Protection and Key Recovery",
+    h1: "Ethereum Validator Disaster Recovery: Safe Failover and Key Recovery",
     path: "/blogs/ethereum-validator-disaster-recovery",
     navLabel: "Ethereum Validator Disaster Recovery",
     kicker: "Guide",
@@ -4304,7 +4265,7 @@ export const PAGES = [
     key: "blog-cross-chain-crypto-transfer-reconciliation",
     source:
       "blog-cross-chain-crypto-transfer-reconciliation-seo/11-page-content.md",
-    h1: "How to Reconcile Cross-Chain Crypto Transfers for Tax Reporting: Bridge Matching, Fees and Cost Basis",
+    h1: "How to Reconcile Cross-Chain Crypto Transfers for Tax Reporting",
     path: "/blogs/cross-chain-crypto-transfer-reconciliation",
     navLabel: "Cross-Chain Transfer Reconciliation",
     kicker: "Guide",
@@ -4334,7 +4295,7 @@ export const PAGES = [
   {
     key: "blog-blockchain-indexer-testing",
     source: "blog-blockchain-indexer-testing-seo/11-page-content.md",
-    h1: "How to Test Blockchain Indexers: Reorgs, Event Replay and On-Chain Data Consistency",
+    h1: "How to Test Blockchain Indexers: Reorgs, Event Replay and Consistency",
     path: "/blogs/blockchain-indexer-testing",
     navLabel: "Blockchain Indexer Testing",
     kicker: "Guide",
@@ -4369,7 +4330,7 @@ export const PAGES = [
   {
     key: "blog-offline-blockchain-ticketing",
     source: "blog-offline-blockchain-ticketing-seo/11-page-content.md",
-    h1: "Offline Blockchain Sports Ticketing: How to Prevent Duplicate Entry and Synchronize Stadium Scanners",
+    h1: "Offline Blockchain Sports Ticketing: Preventing Duplicate Entry",
     path: "/blogs/offline-blockchain-ticketing",
     navLabel: "Offline Blockchain Ticketing",
     kicker: "Guide",
@@ -4405,7 +4366,7 @@ export const PAGES = [
   {
     key: "blog-loan-tape-data-validation",
     source: "blog-loan-tape-data-validation-seo/11-page-content.md",
-    h1: "Loan Tape Data Validation for Tokenized Private Credit: A Practical Guide",
+    h1: "Loan Tape Data Validation for Tokenized Private Credit",
     path: "/blogs/loan-tape-data-validation",
     navLabel: "Loan Tape Data Validation",
     kicker: "Guide",
@@ -4440,7 +4401,7 @@ export const PAGES = [
   {
     key: "blog-crypto-travel-rule-implementation",
     source: "blog-crypto-travel-rule-implementation-seo/11-page-content.md",
-    h1: "Crypto Travel Rule Implementation: How Exchanges Share Originator and Beneficiary Data",
+    h1: "Crypto Travel Rule Implementation: How Exchanges Share Transfer Data",
     path: "/blogs/crypto-travel-rule-implementation",
     navLabel: "Crypto Travel Rule Implementation",
     kicker: "Guide",
@@ -4513,7 +4474,7 @@ export const PAGES = [
     key: "blog-food-cold-chain-temperature-excursions",
     source:
       "blog-food-cold-chain-temperature-excursions-seo/11-page-content.md",
-    h1: "How to Handle Food Cold Chain Temperature Excursions: Monitoring, Investigation, and Corrective Actions",
+    h1: "How to Handle Food Cold Chain Temperature Excursions",
     path: "/blogs/food-cold-chain-temperature-excursions",
     navLabel: "Food Cold Chain Temperature Excursions",
     kicker: "Guide",
@@ -4553,7 +4514,7 @@ export const PAGES = [
   {
     key: "blog-ibc-relayer-troubleshooting",
     source: "blog-ibc-relayer-troubleshooting-seo/11-page-content.md",
-    h1: "IBC Relayer Troubleshooting: How to Diagnose Stuck Packets, Timeouts, and Client Errors on Cosmos Chains",
+    h1: "IBC Relayer Troubleshooting: Stuck Packets, Timeouts, Client Errors",
     path: "/blogs/ibc-relayer-troubleshooting",
     navLabel: "IBC Relayer Troubleshooting",
     kicker: "Guide",
@@ -4593,7 +4554,7 @@ export const PAGES = [
   {
     key: "blog-pharmaceutical-traceability-drill",
     source: "blog-pharmaceutical-traceability-drill-seo/11-page-content.md",
-    h1: "How to Run a Pharmaceutical Supply Chain Traceability Drill: A Practical Guide to Recall Readiness",
+    h1: "How to Run a Pharmaceutical Supply Chain Traceability Drill",
     path: "/blogs/pharmaceutical-traceability-drill",
     navLabel: "Pharmaceutical Traceability Drill",
     kicker: "Guide",
@@ -4633,7 +4594,7 @@ export const PAGES = [
   {
     key: "blog-blockchain-property-records",
     source: "blog-blockchain-property-records-seo/11-page-content.md",
-    h1: "Blockchain Property Records: What Real Estate Agents Can Verify and What Still Needs a Title Search",
+    h1: "Blockchain Property Records: What Real Estate Agents Can Verify",
     path: "/blogs/blockchain-property-records",
     navLabel: "Blockchain Property Records",
     kicker: "Guide",
@@ -4678,7 +4639,7 @@ export const PAGES = [
   {
     key: "blog-blockchain-consortium-governance-for-banks",
     source: "blog-blockchain-consortium-governance-for-banks-seo/11-page-content.md",
-    h1: "Blockchain Consortium Governance for Banks: Operating Models and Risk Controls",
+    h1: "Blockchain Consortium Governance for Banks: Operating Models",
     path: "/blogs/blockchain-consortium-governance-for-banks",
     navLabel: "Blockchain Consortium Governance for Banks",
     kicker: "Guide",
@@ -4861,7 +4822,7 @@ export const PAGES = [
   {
     key: "blog-patient-consent-management-blockchain",
     source: "blog-patient-consent-management-blockchain-seo/11-page-content.md",
-    h1: "Patient Consent Management on Blockchain: How a Shared Consent Registry Works",
+    h1: "Patient Consent Management on Blockchain: A Shared Consent Registry",
     path: "/blogs/patient-consent-management-blockchain",
     navLabel: "Patient Consent Management on Blockchain",
     kicker: "Guide",
@@ -4901,7 +4862,7 @@ export const PAGES = [
   {
     key: "blog-uniswap-v3-price-range",
     source: "blog-uniswap-v3-price-range-seo/11-page-content.md",
-    h1: "How to Choose a Uniswap v3 Price Range: Width, Volatility, Time in Range and Rebalancing Costs",
+    h1: "How to Choose a Uniswap v3 Price Range: Width, Volatility and Costs",
     path: "/blogs/uniswap-v3-price-range",
     navLabel: "Uniswap v3 Price Range",
     kicker: "Guide",
@@ -4941,7 +4902,7 @@ export const PAGES = [
   {
     key: "blog-tokenized-real-estate-liquidity",
     source: "blog-tokenized-real-estate-liquidity-seo/11-page-content.md",
-    h1: "Tokenized Real Estate Liquidity: Why Property Tokens Rarely Trade, and How to Design the Exits",
+    h1: "Tokenized Real Estate Liquidity: Why Property Tokens Rarely Trade",
     path: "/blogs/tokenized-real-estate-liquidity",
     navLabel: "Tokenized Real Estate Liquidity",
     kicker: "Guide",
@@ -4981,7 +4942,7 @@ export const PAGES = [
   {
     key: "blog-integrate-ledger-trezor-web3-app",
     source: "blog-integrate-ledger-trezor-web3-app-seo/11-page-content.md",
-    h1: "How to Integrate Ledger and Trezor Into a Web3 App: A 2026 Developer Guide",
+    h1: "How to Integrate Ledger and Trezor Into a Web3 App (2026 Guide)",
     path: "/blogs/integrate-ledger-trezor-web3-app",
     navLabel: "Integrate Ledger and Trezor",
     kicker: "Guide",
@@ -5021,7 +4982,7 @@ export const PAGES = [
   {
     key: "blog-crypto-aml-red-flags",
     source: "blog-crypto-aml-red-flags-seo/11-page-content.md",
-    h1: "Crypto AML Red Flags: How Exchanges Turn FATF and FinCEN Indicators Into Monitoring Rules",
+    h1: "Crypto AML Red Flags: Turning FATF and FinCEN Indicators Into Rules",
     path: "/blogs/crypto-aml-red-flags",
     navLabel: "Crypto AML Red Flags",
     kicker: "Guide",
@@ -5385,13 +5346,13 @@ export const PAGES = [
     og: "og-why-choose-clickmasters.webp",
     hero: {
       file: "why-choose-clickmasters-hub.webp",
-      alt: "Why choose ClickMasters: engineers who plan before they code, security built into every build with an independent audit, full ownership of code and keys, and one project lead from discovery to post-launch support, each with a way to check it",
+      alt: "Why choose ClickMasters: engineers who plan before they code, security built into every build with an independent audit recommended, full ownership of code and keys, and one project lead from discovery to post-launch support, each with a way to check it",
     },
     images: [
       {
         heading: "Seven Reasons Teams Choose ClickMasters",
         file: "seven-reasons-teams-choose-clickmasters.webp",
-        alt: "Seven reasons teams choose ClickMasters, each with a check: engineers and architects do the work; security in every build plus an independent audit; you own repositories, deployer wallets and multisig; one project lead from discovery to support; published price ranges; honest advice including don't build; sourced, dated information with illustrative examples labelled",
+        alt: "Seven reasons teams choose ClickMasters, each with a check: engineers and architects do the work; security in every build, with an independent audit recommended; you own repositories, deployer wallets and multisig; one project lead from discovery to support; published price ranges; honest advice including don't build; sourced, dated information with illustrative examples labelled",
       },
       {
         heading: "How ClickMasters Compares With Your Other Options",
@@ -5568,7 +5529,7 @@ export const PAGES = [
   {
     key: "crypto-exchange-aml-compliance",
     source: "crypto-exchange-aml-compliance-seo/11-page-content.md",
-    h1: "Crypto Exchange AML Compliance Systems: Monitoring, Screening and Travel Rule",
+    h1: "Crypto Exchange AML Compliance: Monitoring, Screening, Travel Rule",
     path: "/services/crypto-exchange-aml-compliance",
     navLabel: "Crypto Exchange AML Compliance",
     kicker: "Crypto Exchange Development",
@@ -5643,7 +5604,7 @@ export const PAGES = [
   {
     key: "hardware-wallet-integration",
     source: "hardware-wallet-integration-seo/11-page-content.md",
-    h1: "Hardware Wallet Integration: Ledger, Trezor and QR Signers, With Clear Signing",
+    h1: "Hardware Wallet Integration: Ledger, Trezor and QR Signers",
     path: "/services/hardware-wallet-integration",
     navLabel: "Hardware Wallet Integration",
     kicker: "Crypto Wallet Development",
@@ -5683,7 +5644,7 @@ export const PAGES = [
   {
     key: "real-estate-tokenization-platform",
     source: "real-estate-tokenization-platform-seo/11-page-content.md",
-    h1: "Real Estate Tokenization Platform Development: SPVs, Investors and Rent Payouts",
+    h1: "Real Estate Tokenization Platform Development: SPVs and Investors",
     path: "/services/real-estate-tokenization-platform",
     navLabel: "Real Estate Tokenization Platform",
     kicker: "Asset Tokenization",
@@ -5723,7 +5684,7 @@ export const PAGES = [
   {
     key: "concentrated-liquidity-market-making",
     source: "concentrated-liquidity-market-making-seo/11-page-content.md",
-    h1: "Concentrated Liquidity Market Making: Range Strategies, LP Vaults and v4 Hooks",
+    h1: "Concentrated Liquidity Market Making: Range Strategies and LP Vaults",
     path: "/services/concentrated-liquidity-market-making",
     navLabel: "Concentrated Liquidity Market Making",
     kicker: "DeFi Development",
@@ -5848,7 +5809,7 @@ export const PAGES = [
   {
     key: "gamefi-development-company",
     source: "gamefi-development-company-seo/11-page-content.md",
-    h1: "GameFi Development Company: Game Economies, Item Contracts and Player Wallets",
+    h1: "GameFi Development Company: Game Economies, Items and Player Wallets",
     path: "/services/gamefi-development-company",
     navLabel: "GameFi Development Company",
     kicker: "GameFi",
@@ -5888,7 +5849,7 @@ export const PAGES = [
   {
     key: "crypto-payment-gateway-development",
     source: "crypto-payment-gateway-development-seo/11-page-content.md",
-    h1: "Crypto Payment Gateway Development: Stablecoin Checkout, Settlement and Reconciliation",
+    h1: "Crypto Payment Gateway Development: Stablecoin Checkout, Settlement",
     path: "/services/crypto-payment-gateway-development",
     navLabel: "Crypto Payment Gateway Development",
     kicker: "Payments",
@@ -5928,7 +5889,7 @@ export const PAGES = [
   {
     key: "blockchain-consulting-banks",
     source: "blockchain-consulting-banks-seo/11-page-content.md",
-    h1: "Blockchain Consulting for Banks: Digital Asset Strategy, Permissions and Vendor Choice",
+    h1: "Blockchain Consulting for Banks: Digital Asset Strategy and Vendors",
     path: "/services/blockchain-consulting-banks",
     navLabel: "Blockchain Consulting for Banks",
     kicker: "Banking",
@@ -5968,7 +5929,7 @@ export const PAGES = [
   {
     key: "blockchain-development-real-estate-agents",
     source: "blockchain-development-real-estate-agents-seo/11-page-content.md",
-    h1: "Blockchain for Real Estate Agents and Brokerages: Earnest Money, Wire Safety and Deal Records",
+    h1: "Blockchain for Real Estate Agents: Earnest Money, Wires and Records",
     path: "/services/blockchain-development-real-estate-agents",
     navLabel: "Blockchain for Real Estate Agents",
     kicker: "Real Estate Brokerages",
@@ -6008,7 +5969,7 @@ export const PAGES = [
   {
     key: "blockchain-development-pharmaceutical",
     source: "blockchain-development-pharmaceutical-seo/11-page-content.md",
-    h1: "Pharmaceutical Blockchain Development: DSCSA Tracing, Product Verification and GMP Records",
+    h1: "Pharmaceutical Blockchain Development: DSCSA Tracing and GMP Records",
     path: "/services/blockchain-development-pharmaceutical",
     navLabel: "Pharmaceutical Blockchain",
     kicker: "Pharmaceutical Companies",
@@ -6048,7 +6009,7 @@ export const PAGES = [
   {
     key: "blockchain-development-food-safety",
     source: "blockchain-development-food-safety-seo/11-page-content.md",
-    h1: "Food Safety Blockchain Development: FSMA 204 Traceability Records for Food Companies",
+    h1: "Food Safety Blockchain Development: FSMA 204 Traceability Records",
     path: "/services/blockchain-development-food-safety",
     navLabel: "Food Safety Blockchain",
     kicker: "Food Companies",
@@ -6088,7 +6049,7 @@ export const PAGES = [
   {
     key: "biometric-wallet-authentication",
     source: "biometric-wallet-authentication-seo/11-page-content.md",
-    h1: "Biometric Wallet Authentication: Passkeys, Face ID and P-256 Smart Account Signers",
+    h1: "Biometric Wallet Authentication: Passkeys, Face ID and P-256 Signers",
     path: "/services/biometric-wallet-authentication",
     navLabel: "Biometric Wallet Authentication",
     kicker: "Wallet Security",
@@ -6208,7 +6169,7 @@ export const PAGES = [
   {
     key: "blockchain-development-sports",
     source: "blockchain-development-sports-seo/11-page-content.md",
-    h1: "Blockchain for Sports Teams and Leagues: Fan Tokens, Ticketing and Collectibles",
+    h1: "Blockchain for Sports Teams: Fan Tokens, Ticketing and Collectibles",
     path: "/services/blockchain-development-sports",
     navLabel: "Blockchain for Sports",
     kicker: "Industry Solutions",
@@ -6248,7 +6209,7 @@ export const PAGES = [
   {
     key: "crypto-tax-reporting-integration",
     source: "crypto-tax-reporting-integration-seo/11-page-content.md",
-    h1: "Crypto Tax Reporting Integration: Form 1099-DA, Cost Basis and Reconciliation",
+    h1: "Crypto Tax Reporting Integration: Form 1099-DA and Cost Basis",
     path: "/services/crypto-tax-reporting-integration",
     navLabel: "Crypto Tax Reporting Integration",
     kicker: "Crypto Exchange Development",
@@ -6288,7 +6249,7 @@ export const PAGES = [
   {
     key: "blockchain-disaster-recovery-planning",
     source: "blockchain-disaster-recovery-planning-seo/11-page-content.md",
-    h1: "Blockchain Disaster Recovery Planning: Keys, Nodes, Contracts and Drills",
+    h1: "Blockchain Disaster Recovery Planning: Keys, Nodes and Contracts",
     path: "/services/blockchain-disaster-recovery-planning",
     navLabel: "Blockchain Disaster Recovery Planning",
     kicker: "Advisory & Security",
@@ -6328,7 +6289,7 @@ export const PAGES = [
   {
     key: "blockchain-medical-device-manufacturer",
     source: "blockchain-medical-device-manufacturer-seo/11-page-content.md",
-    h1: "Blockchain for Medical Device Manufacturers: UDI, Quality Records and Recall Traceability",
+    h1: "Blockchain for Medical Device Manufacturers: UDI and Recall Tracing",
     path: "/services/blockchain-medical-device-manufacturer",
     navLabel: "Blockchain for Medical Device Manufacturers",
     kicker: "Medical Device Manufacturers",
@@ -6368,7 +6329,7 @@ export const PAGES = [
   {
     key: "blockchain-nonprofit-grant-management",
     source: "blockchain-nonprofit-grant-management-seo/11-page-content.md",
-    h1: "Blockchain for Nonprofit Grant Management: Tranches, Restricted Funds and Audit Trails",
+    h1: "Blockchain for Nonprofit Grant Management: Tranches and Audit Trails",
     path: "/services/blockchain-nonprofit-grant-management",
     navLabel: "Blockchain Grant Management",
     kicker: "Industry Solutions",
@@ -6408,7 +6369,7 @@ export const PAGES = [
   {
     key: "blockchain-political-campaign-finance",
     source: "blockchain-political-campaign-finance-seo/11-page-content.md",
-    h1: "Blockchain for Political Campaign Finance: Crypto Contributions, Limits and Reporting",
+    h1: "Blockchain for Political Campaign Finance: Contributions and Limits",
     path: "/services/blockchain-political-campaign-finance",
     navLabel: "Blockchain Campaign Finance",
     kicker: "Industry Solutions",
@@ -6448,7 +6409,7 @@ export const PAGES = [
   {
     key: "sustainable-play-to-earn-design",
     source: "sustainable-play-to-earn-design-seo/11-page-content.md",
-    h1: "Sustainable Play-to-Earn Game Design: Reward Budgets, Sinks and Tokenomics That Last",
+    h1: "Sustainable Play-to-Earn Game Design: Reward Budgets and Token Sinks",
     path: "/services/sustainable-play-to-earn-design",
     navLabel: "Sustainable Play-to-Earn Design",
     kicker: "GameFi",
@@ -6488,7 +6449,7 @@ export const PAGES = [
   {
     key: "smart-contract-design-patterns",
     source: "smart-contract-design-patterns-seo/11-page-content.md",
-    h1: "Smart Contract Design Patterns: Access Control, Reentrancy, Upgrades and Oracles",
+    h1: "Smart Contract Design Patterns: Access Control, Upgrades and Oracles",
     path: "/services/smart-contract-design-patterns",
     navLabel: "Smart Contract Design Patterns",
     kicker: "Smart Contract Development",
@@ -6505,7 +6466,7 @@ export const PAGES = [
     og: "og-smart-contract-design-patterns.webp",
     hero: {
       file: "smart-contract-design-patterns-overview.webp",
-      alt: "Smart contract design patterns for Solidity grouped by the question each answers: who may change the contract (Ownable2Step, roles, a timelocked admin), how it pays out safely (checks-effects-interactions, reentrancy guards, pull payments), how it is fixed or stopped (pause, UUPS, transparent and beacon proxies with ERC-7201 storage), how it reads prices (guarded oracle feeds, never a pool spot price) and how it deploys copies and handles tokens (ERC-1167 clones, ERC-4626 vaults, permit and Permit2); built with OpenZeppelin Contracts 5.x and independently audited before launch",
+      alt: "Smart contract design patterns for Solidity grouped by the question each answers: who may change the contract (Ownable2Step, roles, a timelocked admin), how it pays out safely (checks-effects-interactions, reentrancy guards, pull payments), how it is fixed or stopped (pause, UUPS, transparent and beacon proxies with ERC-7201 storage), how it reads prices (guarded oracle feeds, never a pool spot price) and how it deploys copies and handles tokens (ERC-1167 clones, ERC-4626 vaults, permit and Permit2); built with OpenZeppelin Contracts 5.x, with an independent audit recommended before launch",
     },
     images: [
       {
@@ -6568,7 +6529,7 @@ export const PAGES = [
   {
     key: "smart-contract-upgrade-patterns",
     source: "smart-contract-upgrade-patterns-seo/11-page-content.md",
-    h1: "Smart Contract Upgrade Patterns: UUPS, Transparent, Beacon and Diamond Proxies",
+    h1: "Smart Contract Upgrade Patterns: UUPS, Transparent, Beacon, Diamond",
     path: "/services/smart-contract-upgrade-patterns",
     navLabel: "Smart Contract Upgrade Patterns",
     kicker: "Smart Contract Development",
@@ -6608,7 +6569,7 @@ export const PAGES = [
   {
     key: "employee-stock-option-tokenization-esop",
     source: "employee-stock-option-tokenization-esop-seo/11-page-content.md",
-    h1: "Employee Stock Option Tokenization: On-Chain Equity Records, Vesting and Token Grants",
+    h1: "Employee Stock Option Tokenization: On-Chain Equity and Vesting",
     path: "/services/employee-stock-option-tokenization-esop",
     navLabel: "ESOP Tokenization",
     kicker: "Asset Tokenization",
@@ -6648,7 +6609,7 @@ export const PAGES = [
   {
     key: "blockchain-development-publishing-ebooks",
     source: "blockchain-development-publishing-ebooks-seo/11-page-content.md",
-    h1: "Blockchain Development for Book Publishing: eBook Licences, Author Royalties and Rights Records",
+    h1: "Blockchain Development for Book Publishing: Licences and Royalties",
     path: "/services/blockchain-development-publishing-ebooks",
     navLabel: "Blockchain for Book Publishing",
     kicker: "Industry Solutions",
@@ -6688,7 +6649,7 @@ export const PAGES = [
   {
     key: "blockchain-nonprofit-donor-engagement",
     source: "blockchain-nonprofit-donor-engagement-seo/11-page-content.md",
-    h1: "Blockchain for Nonprofit Donor Engagement: Crypto Donations, Receipts and Impact Updates",
+    h1: "Blockchain for Nonprofit Donor Engagement: Donations and Receipts",
     path: "/services/blockchain-nonprofit-donor-engagement",
     navLabel: "Blockchain Donor Engagement",
     kicker: "Industry Solutions",
@@ -6728,7 +6689,7 @@ export const PAGES = [
   {
     key: "blockchain-regenerative-agriculture",
     source: "blockchain-regenerative-agriculture-seo/11-page-content.md",
-    h1: "Blockchain for Regenerative Agriculture: Practice Verification, Soil Carbon MRV and Credits",
+    h1: "Blockchain for Regenerative Agriculture: Practice and Soil Carbon MRV",
     path: "/services/blockchain-regenerative-agriculture",
     navLabel: "Blockchain for Regenerative Agriculture",
     kicker: "Industry Solutions",
@@ -6768,7 +6729,7 @@ export const PAGES = [
   {
     key: "blockchain-p2p-lending-platform",
     source: "blockchain-p2p-lending-platform-seo/11-page-content.md",
-    h1: "Blockchain P2P Lending Platform Development: Matching, Loan Notes, Servicing and Collections",
+    h1: "Blockchain P2P Lending Platform Development: Loan Notes and Servicing",
     path: "/services/blockchain-p2p-lending-platform",
     navLabel: "P2P Lending Platform Development",
     kicker: "Industry Solutions",
@@ -6848,7 +6809,7 @@ export const PAGES = [
   {
     key: "nft-game-asset-royalties",
     source: "nft-game-asset-royalties-seo/11-page-content.md",
-    h1: "NFT Royalties for Game Assets: In-Game Markets, Creator Shares and ERC-2981",
+    h1: "NFT Royalties for Game Assets: In-Game Markets and ERC-2981",
     path: "/services/nft-game-asset-royalties",
     navLabel: "NFT Royalties for Game Assets",
     kicker: "GameFi",
@@ -6888,7 +6849,7 @@ export const PAGES = [
   {
     key: "defi-stablecoin-mechanisms",
     source: "defi-stablecoin-mechanisms-seo/11-page-content.md",
-    h1: "Stablecoin Mechanisms: How Each Design Holds Its Peg, and How We Build One",
+    h1: "Stablecoin Mechanisms: How Each Design Holds Its Peg",
     path: "/services/defi-stablecoin-mechanisms",
     navLabel: "Stablecoin Mechanisms",
     kicker: "DeFi Development",
@@ -6928,7 +6889,7 @@ export const PAGES = [
   {
     key: "social-recovery-wallet",
     source: "social-recovery-wallet-seo/11-page-content.md",
-    h1: "Social Recovery Wallet Development: Guardians, Recovery Delays and Smart Accounts",
+    h1: "Social Recovery Wallet Development: Guardians and Recovery Delays",
     path: "/services/social-recovery-wallet",
     navLabel: "Social Recovery Wallet",
     kicker: "Wallet Security",
@@ -6968,7 +6929,7 @@ export const PAGES = [
   {
     key: "crypto-wallet-push-notifications",
     source: "crypto-wallet-push-notifications-seo/11-page-content.md",
-    h1: "Crypto Wallet Push Notifications: Transaction Alerts, Security Alerts and Privacy",
+    h1: "Crypto Wallet Push Notifications: Transaction and Security Alerts",
     path: "/services/crypto-wallet-push-notifications",
     navLabel: "Crypto Wallet Push Notifications",
     kicker: "Wallet Infrastructure",
@@ -7008,7 +6969,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-fort-collins",
     source: "blockchain-development-company-fort-collins-seo/11-page-content.md",
-    h1: "Blockchain Development Company for Fort Collins: Research, Manufacturing and Agtech Records",
+    h1: "Blockchain Development Company for Fort Collins: Agtech Records",
     path: "/services/blockchain-development-company-fort-collins",
     navLabel: "Blockchain Development in Fort Collins",
     kicker: "Fort Collins, Colorado",
@@ -7047,7 +7008,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-huntsville",
     source: "blockchain-development-company-huntsville-seo/11-page-content.md",
-    h1: "Blockchain Development Company for Huntsville: Part Traceability, Test Records and Controlled-Data Design",
+    h1: "Blockchain Development Company for Huntsville: Parts Traceability",
     path: "/services/blockchain-development-company-huntsville",
     navLabel: "Blockchain Development in Huntsville",
     kicker: "Huntsville, Alabama",
@@ -7086,7 +7047,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-shreveport",
     source: "blockchain-development-company-shreveport-seo/11-page-content.md",
-    h1: "Blockchain Development Company for Shreveport-Bossier: Gas Royalty Records, Healthcare Credentials and Freight Custody",
+    h1: "Blockchain Development Company for Shreveport: Royalty Records",
     path: "/services/blockchain-development-company-shreveport",
     navLabel: "Blockchain Development in Shreveport",
     kicker: "Shreveport, Louisiana",
@@ -7125,7 +7086,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-laredo",
     source: "blockchain-development-company-laredo-seo/11-page-content.md",
-    h1: "Blockchain Development Company for Laredo: Cross-Border Shipment Records, USMCA Origin Files and Freight Settlement",
+    h1: "Blockchain Development Company for Laredo: Cross-Border Records",
     path: "/services/blockchain-development-company-laredo",
     navLabel: "Blockchain Development in Laredo",
     kicker: "Laredo, Texas",
@@ -7164,7 +7125,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-corpus-christi",
     source: "blockchain-development-company-corpus-christi-seo/11-page-content.md",
-    h1: "Blockchain Development Company for Corpus Christi: Export Cargo Records, Inspection Evidence and LNG Methane Data",
+    h1: "Blockchain Development Company for Corpus Christi: Export Records",
     path: "/services/blockchain-development-company-corpus-christi",
     navLabel: "Blockchain Development in Corpus Christi",
     kicker: "Corpus Christi, Texas",
@@ -7203,7 +7164,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-knoxville",
     source: "blockchain-development-company-knoxville-seo/11-page-content.md",
-    h1: "Blockchain Development Company for Knoxville: Nuclear Supplier Quality Records, Dedication Evidence and Defect Notice Trails",
+    h1: "Blockchain Development Company for Knoxville: Nuclear Supplier Records",
     path: "/services/blockchain-development-company-knoxville",
     navLabel: "Blockchain Development in Knoxville",
     kicker: "Knoxville, Tennessee",
@@ -7242,7 +7203,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-chattanooga",
     source: "blockchain-development-company-chattanooga-seo/11-page-content.md",
-    h1: "Blockchain Development Company for Chattanooga: Freight Claim Records, Delivery Exceptions and Salvage Trails",
+    h1: "Blockchain Development Company for Chattanooga: Freight Claim Records",
     path: "/services/blockchain-development-company-chattanooga",
     navLabel: "Blockchain Development in Chattanooga",
     kicker: "Chattanooga, Tennessee",
@@ -7281,7 +7242,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-tallahassee",
     source: "blockchain-development-company-tallahassee-seo/11-page-content.md",
-    h1: "Blockchain Development Company for Tallahassee: Contractor Public Records, Request Trails and End-of-Contract Transfers",
+    h1: "Blockchain Development Company for Tallahassee: Contractor Records",
     path: "/services/blockchain-development-company-tallahassee",
     navLabel: "Blockchain Development in Tallahassee",
     kicker: "Tallahassee, Florida",
@@ -7320,7 +7281,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-fort-lauderdale",
     source: "blockchain-development-company-fort-lauderdale-seo/11-page-content.md",
-    h1: "Blockchain Development Company for Fort Lauderdale: Vessel Records From Listing to Closing, With Liens, Surveys and Refits",
+    h1: "Blockchain Development Company for Fort Lauderdale: Vessel Records",
     path: "/services/blockchain-development-company-fort-lauderdale",
     navLabel: "Blockchain Development in Fort Lauderdale",
     kicker: "Fort Lauderdale, Florida",
@@ -7365,7 +7326,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-augusta",
     source: "blockchain-development-company-augusta-seo/11-page-content.md",
-    h1: "Blockchain Development Company for Augusta: Security Incident Records From First Alert to Breach Notice",
+    h1: "Blockchain Development Company for Augusta: Security Incident Records",
     path: "/services/blockchain-development-company-augusta",
     navLabel: "Blockchain Development in Augusta",
     kicker: "Augusta, Georgia",
@@ -7410,7 +7371,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-west-palm-beach",
     source: "blockchain-development-company-west-palm-beach-seo/11-page-content.md",
-    h1: "Blockchain Development Company for West Palm Beach: One Record per Fund Commitment, From Capital Call to Distribution",
+    h1: "Blockchain Development Company for West Palm Beach: Fund Records",
     path: "/services/blockchain-development-company-west-palm-beach",
     navLabel: "Blockchain Development in West Palm Beach",
     kicker: "West Palm Beach, Florida",
@@ -7455,7 +7416,7 @@ export const PAGES = [
   {
     key: "blockchain-private-equity-venture-capital",
     source: "blockchain-private-equity-venture-capital-seo/11-page-content.md",
-    h1: "Private Equity and Venture Capital Fund Tokenization: LP Interests, Feeder Vehicles and Transfer Rules",
+    h1: "Private Equity and Venture Capital Fund Tokenization: LP Interests",
     path: "/services/blockchain-private-equity-venture-capital",
     navLabel: "PE and VC Fund Tokenization",
     kicker: "Asset Tokenization",
@@ -7500,7 +7461,7 @@ export const PAGES = [
   {
     key: "blockchain-data-marketplace-platform",
     source: "blockchain-data-marketplace-platform-seo/11-page-content.md",
-    h1: "Blockchain Data Marketplace Development: Dataset Licences, Payments and Compute-to-Data",
+    h1: "Blockchain Data Marketplace Development: Licences and Compute-to-Data",
     path: "/services/blockchain-data-marketplace-platform",
     navLabel: "Blockchain Data Marketplace",
     kicker: "Enterprise Blockchain",
@@ -7545,7 +7506,7 @@ export const PAGES = [
   {
     key: "blockchain-real-estate-crowdfunding",
     source: "blockchain-real-estate-crowdfunding-seo/11-page-content.md",
-    h1: "Blockchain Real Estate Crowdfunding: Reg CF and Reg A+ Platforms With On-Chain Investor Records",
+    h1: "Blockchain Real Estate Crowdfunding: Reg CF and Reg A+ Platforms",
     path: "/services/blockchain-real-estate-crowdfunding",
     navLabel: "Real Estate Crowdfunding on Blockchain",
     kicker: "Asset Tokenization",
@@ -7590,7 +7551,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-greensboro",
     source: "blockchain-development-company-greensboro-seo/11-page-content.md",
-    "h1": "Blockchain Development Company for Greensboro: One Record per Fiber Claim, From Yarn Lot to Garment Label",
+    "h1": "Blockchain Development Company for Greensboro: Fiber Claim Records",
     path: "/services/blockchain-development-company-greensboro",
     navLabel: "Blockchain Development in Greensboro",
     kicker: "Greensboro, North Carolina",
@@ -7635,7 +7596,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-winston-salem",
     source: "blockchain-development-company-winston-salem-seo/11-page-content.md",
-    "h1": "Blockchain Development Company for Winston-Salem: One Record per Research Specimen, From Signed Consent to Last Aliquot",
+    "h1": "Blockchain Development Company for Winston-Salem: Specimen Records",
     path: "/services/blockchain-development-company-winston-salem",
     navLabel: "Blockchain Development in Winston-Salem",
     kicker: "Winston-Salem, North Carolina",
@@ -7680,7 +7641,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-columbia-sc",
     source: "blockchain-development-company-columbia-sc-seo/11-page-content.md",
-    "h1": "Blockchain Development Company for Columbia, SC: Third-Party Administrator Records, From Premium Received to Claim Paid",
+    "h1": "Blockchain Development Company for Columbia, SC: Insurance TPA Records",
     path: "/services/blockchain-development-company-columbia-sc",
     navLabel: "Blockchain Development in Columbia, SC",
     kicker: "Columbia, South Carolina",
@@ -7725,7 +7686,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-savannah",
     source: "blockchain-development-company-savannah-seo/11-page-content.md",
-    "h1": "Blockchain Development Company for Savannah: Container Demurrage and Detention Records, From Free Time to Invoice Dispute",
+    "h1": "Blockchain Development Company for Savannah: Demurrage Records",
     path: "/services/blockchain-development-company-savannah",
     navLabel: "Blockchain Development in Savannah",
     kicker: "Savannah, Georgia",
@@ -7770,7 +7731,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-brownsville",
     source: "blockchain-development-company-brownsville-seo/11-page-content.md",
-    "h1": "Blockchain Development Company for Brownsville: Ship Recycling Records, From Hazardous Materials to Scrap Steel Sale",
+    "h1": "Blockchain Development Company for Brownsville: Ship Recycling Records",
     path: "/services/blockchain-development-company-brownsville",
     navLabel: "Blockchain Development in Brownsville",
     kicker: "Brownsville, Texas",
@@ -7815,7 +7776,7 @@ export const PAGES = [
   {
     key: "blockchain-development-company-huntington-beach",
     source: "blockchain-development-company-huntington-beach-seo/11-page-content.md",
-    "h1": "Blockchain Development Company for Huntington Beach: Old Oil Well Records, From Plugging to Building Over the Site",
+    "h1": "Blockchain Development Company for Huntington Beach: Oil Well Records",
     path: "/services/blockchain-development-company-huntington-beach",
     navLabel: "Blockchain Development in Huntington Beach",
     kicker: "Huntington Beach, California",
@@ -7976,7 +7937,7 @@ export const PAGES = [
   {
     key: "comparison-hardhat-vs-foundry",
     source: "hardhat-vs-foundry-seo/11-page-content.md",
-    h1: "Hardhat vs Foundry: Which Solidity Development Framework Should You Choose?",
+    h1: "Hardhat vs Foundry: Which Solidity Framework Should You Choose?",
     path: "/comparison/hardhat-vs-foundry",
     navLabel: "Hardhat vs Foundry",
     kicker: "Comparison",
@@ -7989,7 +7950,7 @@ export const PAGES = [
       description:
         "Compare Hardhat 3 and Foundry for Solidity testing, fuzzing, deployment, debugging and team workflows, and find the right framework for your project.",
     },
-    dates: { published: "2025-06-23", modified: "2026-12-11" },
+    dates: { published: "2025-06-23", modified: "2026-12-18" },
     schema: "article",
     imageDir: "comparison/hardhat-vs-foundry",
     og: "og-hardhat-vs-foundry.webp",

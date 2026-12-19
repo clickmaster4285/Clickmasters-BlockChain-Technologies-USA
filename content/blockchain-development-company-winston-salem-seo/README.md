@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-development-company-winston-sal
 
 - **SEO title (59):** Winston-Salem Blockchain Development Company | Clickmasters (rule 10 primary form)
 - **Meta description (151):** Remote blockchain development for Winston-Salem hospitals, biobanks and labs: one shared record per research specimen, consent to use. No local office.
-- **H1:** Blockchain Development Company for Winston-Salem: One Record per Research Specimen, From Signed Consent to Last Aliquot
+- **H1:** Blockchain Development Company for Winston-Salem: Specimen Records
 
 ## Key decisions
 

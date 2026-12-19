@@ -59,9 +59,9 @@ export default function ComparisonFAQ({
 
               <div className="min-w-0 flex-1">
                 <div className="flex items-start justify-between gap-4">
-                  <h2 className="text-lg font-black leading-7 text-text-primary md:text-xl">
+                  <h3 className="text-lg font-black leading-7 text-text-primary md:text-xl">
                     {item.question}
-                  </h2>
+                  </h3>
 
                   <span className="hidden h-8 w-8 shrink-0 place-items-center rounded-full border border-white/10 text-amber-base transition-transform group-hover:rotate-45 md:grid">
                     <Plus className="h-4 w-4" />

@@ -1,4 +1,4 @@
-# Loan Tape Data Validation for Tokenized Private Credit: A Practical Guide
+# Loan Tape Data Validation for Tokenized Private Credit
 
 A tokenized private-credit structure can fail in three different places. The waterfall logic can be wrong. The distribution can be executed wrongly. Or the logic and the execution can both be right while the numbers going into them are wrong. Contract audits and model reviews catch the first two. This guide is about the third: checking the loan tape and servicing data before the waterfall model ever uses it.
 

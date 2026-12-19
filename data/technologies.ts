@@ -192,9 +192,16 @@ function makeWhyWeUseIt(entry: RawTechnology) {
   const credibility = entry.credibility ?? [];
 
   if (credibility.length > 0) {
-    return credibility.slice(0, 4).map((item) => ({
+    // One plain sentence per card, so the same line does not repeat four times.
+    const notes = [
+      `We confirm this applies to your project before we design anything on ${name}.`,
+      "We measure it on a test network with your expected transaction volume.",
+      "It shapes the security review and the launch checklist.",
+      `We check it again after launch, as ${name} changes and your usage grows.`,
+    ];
+    return credibility.slice(0, 4).map((item, i) => ({
       title: item,
-      description: `${name} is evaluated against this requirement before architecture, implementation, security testing, and production deployment.`,
+      description: notes[i],
     }));
   }
 
@@ -202,7 +209,7 @@ function makeWhyWeUseIt(entry: RawTechnology) {
     {
       title: "Production fit",
       description:
-        "We use this technology when its ecosystem, security model, and operational profile match the product requirements.",
+        "We use this technology when its ecosystem, security and running costs suit what the product needs.",
     },
   ];
 }
@@ -219,7 +226,7 @@ function makeUseCases(entry: RawTechnology) {
     title: item.split(":")[0].replace(/[.。]$/, ""),
     description: item.includes(":")
       ? item.split(":").slice(1).join(":").trim()
-      : `A practical ${getName(entry)} implementation area for secure, scalable blockchain products.`,
+      : `A common reason teams choose ${getName(entry)}.`,
   }));
 }
 
@@ -296,7 +303,7 @@ export const technologies: TechnologyDetail[] = (
             {
               title: `${name} applications`,
               description:
-                "Secure application design, development, integration, and production launch.",
+                "We design, build, connect and launch the application, with security checks at each step.",
             },
           ],
     strengths:
@@ -308,52 +315,52 @@ export const technologies: TechnologyDetail[] = (
             "Long-term maintainability",
           ],
     considerations: [
-      "Security model, audit scope, and operational monitoring must be planned before launch.",
-      "Infrastructure, wallet, indexer, and API dependencies should be tested under realistic production load.",
-      "Upgrade paths, governance, and maintenance ownership need clear documentation.",
+      "Plan the security model, the audit scope and the monitoring before launch.",
+      "Test nodes, wallets, indexers and outside APIs under the load you expect in production.",
+      "Write down how upgrades work, who approves them and who maintains the system.",
     ],
     process: [
       {
         title: "Discovery and fit",
         description:
-          "We validate requirements, user flows, transaction volume, security constraints, and integration needs.",
+          "We confirm what the product must do, how users move through it, how many transactions it will handle, its security limits and the systems it must connect to.",
       },
       {
         title: "Architecture",
         description:
-          "We define contracts, backend services, infrastructure, data flows, testing strategy, and deployment environments.",
+          "We plan the contracts, the backend, the infrastructure and how data moves between them, plus the test plan and the environments we deploy to.",
       },
       {
         title: "Implementation",
         description:
-          "Our engineers build, integrate, test, and document the production system.",
+          "Our engineers build the system, connect it to your tools, test it and document it.",
       },
       {
         title: "Launch and support",
         description:
-          "We deploy, monitor, optimize, and support the system after production release.",
+          "We deploy it, watch it, tune it and support it after release.",
       },
     ],
     security: [
       {
         title: "Threat modeling",
         description:
-          "Architecture is reviewed for asset custody, access control, external dependencies, and abuse cases.",
+          "We review the design for who holds the keys and funds, who can do what, which outside services it relies on, and how someone could misuse it.",
       },
       {
         title: "Testing",
         description:
-          "Implementation includes unit, integration, edge-case, and regression testing before release.",
+          "Before release we test each part alone, the parts together, unusual inputs, and that old bugs have not come back.",
       },
       {
         title: "Audit readiness",
         description:
-          "Smart contracts and critical infrastructure are prepared for independent security review where required.",
+          "We prepare smart contracts and critical infrastructure for an independent security audit where one is needed.",
       },
       {
         title: "Monitoring",
         description:
-          "Production systems include observability, alerts, incident response planning, and maintenance workflows.",
+          "Live systems get dashboards, alerts, an incident response plan and a routine for maintenance.",
       },
     ],
     faqs: entry.faqs ?? [],

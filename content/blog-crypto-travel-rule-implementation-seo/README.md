@@ -29,7 +29,7 @@
 - `data/content-pages/blog-crypto-travel-rule-implementation.json` (built by `node scripts/content-pages/build.mjs`) and `paths.json`
 - `data/content-pages/index.ts`: require line
 - `data/blogs.ts`: listing entry
-- `BlogUrls.md`: URL appended
+- `md/BlogUrls.md`: URL appended
 - Images: `scripts/content-images/pages/blog-crypto-travel-rule-implementation.mjs` → `public/images/blogs/crypto-travel-rule-implementation/`
 
 ## Note on git

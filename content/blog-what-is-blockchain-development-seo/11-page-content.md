@@ -237,7 +237,7 @@ When you are ready to build, the questions below separate teams that ship safe s
 - **What happens after launch?** Monitoring, upgrades and incident response need an owner and a price.
 - **Have they shipped on your chain and stack?** EVM, Solana, Cosmos and Fabric work need different skills.
 
-Clickmasters, founded in 2022, has delivered 1,000+ projects. To see how we scope, price and deliver this work, read our [blockchain development services](/services/blockchain-development-services) page, or start from the [blockchain engineering](/services/blockchain-engineering) overview if you are still deciding which kind of build you need.
+Clickmasters, founded in 2022, has delivered 1,000+ projects. To see how we scope, price and deliver this work, read our [blockchain development services](/services/blockchain-development-services) page, see [the evidence and testing layers we show buyers](/), or start from the [blockchain engineering](/services/blockchain-engineering) overview if you are still deciding which kind of build you need.
 
 ## Frequently Asked Questions
 

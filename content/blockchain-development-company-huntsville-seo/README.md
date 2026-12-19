@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-development-company-huntsville.
 
 - **SEO title (56):** Huntsville Blockchain Development Company | Clickmasters (was "Blockchain Development in Huntsville, AL | Clickmasters")
 - **Meta description (148):** Remote blockchain development for Huntsville aerospace, defense supplier and research teams: part traceability, CUI kept off-chain, no local office.
-- **H1:** Blockchain Development Company for Huntsville: Part Traceability, Test Records and Controlled-Data Design
+- **H1:** Blockchain Development Company for Huntsville: Parts Traceability
 
 ## Key decisions
 

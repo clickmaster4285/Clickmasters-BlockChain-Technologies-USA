@@ -16,13 +16,23 @@ export function absoluteUrl(pathOrUrl: string) {
   return `${siteConfig.url}${normalized === "/" ? "/" : normalized}`;
 }
 
-/** Strips markdown / HTML so schema text matches the visible copy. */
+/**
+ * Strips markdown / HTML so schema text matches the visible copy. Only real
+ * markup is removed (links, code spans, paired emphasis, heading and quote
+ * markers): a bare `*`, `_`, `#` or `>` inside text stays, so
+ * "_disableInitializers", "x*y=k" and "5 > 3" read as they do on the page
+ * (Dec 2026 audit BCT-11).
+ */
 export function toPlainText(value: unknown): string {
   if (typeof value !== "string") return "";
   return value
     .replace(/<[^>]+>/g, " ")
-    .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
-    .replace(/[*_`#>]+/g, "")
+    .replace(/!?\[([^\]]+)\]\([^)]*\)/g, "$1")
+    .replace(/`([^`]*)`/g, "$1")
+    .replace(/(\*\*|__)(?=\S)([\s\S]*?\S)\1/g, "$2")
+    .replace(/(^|[^\w*])\*(?=\S)([^*\n]*?\S)\*(?![\w*])/g, "$1$2")
+    .replace(/(^|[^\w_])_(?=\S)([^_\n]*?\S)_(?![\w_])/g, "$1$2")
+    .replace(/^\s{0,3}(#{1,6}|>)\s*/gm, "")
     .replace(/\s+/g, " ")
     .trim();
 }

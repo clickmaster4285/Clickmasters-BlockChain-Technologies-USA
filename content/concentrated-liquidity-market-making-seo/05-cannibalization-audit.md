@@ -52,4 +52,4 @@
 3. **`/calculators/defi-yield-calculator`:** "Yield Reference (as of Mid-2025)" tables for lending, AMM LP and staking yields are unsourced and now stale; they read as return expectations.
 4. **`/services/defi-mev-protection`:** H1 and meta description are the legacy long title; no 2025–2026 material.
 5. **`data/md-services.js`** still contains the legacy concentrated-liquidity text ("up to 4,000x", "earns fees on 10–100% of theoretical maximum"); it does not appear to be rendered by a route, but it should be removed or corrected if anything consumes it.
-6. **Style guide conflict (carried over):** `CLICKMASTERS_CONTENT_STYLE_GUIDE.md` still requires an NDA line; the owner rejected it. This page has none.
+6. **Style guide conflict (carried over):** `md/CLICKMASTERS_CONTENT_STYLE_GUIDE.md` still requires an NDA line; the owner rejected it. This page has none.

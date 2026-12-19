@@ -15,7 +15,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-ledger-delivery-method)
 
-- Building blockchain systems since 2022 [CONFIRM]
+- Founded in 2022 [CONFIRM]
 - Permissioned and public-chain delivery
 - US regulatory mapping in discovery
 - You own the code, keys and accounts
@@ -129,7 +129,7 @@ There is no default chain for finance. The choice follows from who the participa
 | Ethereum layer 2 networks (such as Arbitrum or Base) | Public rollups that settle to Ethereum | Lower-cost transfers for tokenized assets and payments | Sequencer and bridge risk. Check each network's upgrade controls |
 | GoQuorum and other legacy private EVM networks | Permissioned EVM | Existing deployments only | GoQuorum is no longer actively developed by Consensys. Plan a migration path, usually to Besu |
 
-Many institutions end up with a hybrid: private workflow on a permissioned ledger, with distribution or settlement on a public chain. Our [public vs private blockchain comparison for enterprises](/comparison/public-vs-private-blockchain-enterprise) sets out the trade-offs in more detail.
+Many institutions end up with a hybrid: private workflow on a permissioned ledger, with distribution or settlement on a public chain. Our [public vs private blockchain comparison for enterprises](/comparison/public-vs-private-blockchain) sets out the trade-offs in more detail.
 
 ## US Regulatory and Compliance Requirements
 
@@ -229,6 +229,7 @@ We recommend against a ledger in these situations, and we say so in the Fit Asse
 - [Blockchain consulting for banks](/services/blockchain-consulting-banks): digital asset strategy, use-case selection and board-level business cases.
 - [Enterprise blockchain for banking](/services/enterprise-blockchain-banking): permissioned network builds for interbank and internal workflows.
 - [Asset tokenization cost guide](/cost/asset-tokenization-cost): budget ranges for fund and security token platforms, including legal and audit lines.
+- [Private equity and VC fund tokenization](/services/blockchain-private-equity-venture-capital) for fund managers moving LP records and transfers on-chain.
 
 ---
 

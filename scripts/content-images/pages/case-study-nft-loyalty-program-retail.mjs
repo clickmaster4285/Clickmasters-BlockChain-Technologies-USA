@@ -48,7 +48,7 @@ export default {
         body += box(1080, 530, 440, 190, { title: "Discount at the till", sub: "Tier read from the token, applied by staff", titleSize: 24, subSize: 18, stroke: C.green });
         body += arrow(1300, 426, 1300, 522);
         body += arrow(1074, 625, 1026, 625, { both: true });
-        body += box(80, 530, 440, 190, { title: "78%", sub: "of new loyalty signups finished setup on the first visit", titleSize: 44, subSize: 18, stroke: C.green });
+        body += box(80, 530, 440, 190, { title: "No seed phrase", sub: "a Google or Apple login creates the wallet", titleSize: 34, subSize: 18, stroke: C.green });
         return frame({ kicker: K, title: "Onboarding without a seed phrase", body });
       },
     },

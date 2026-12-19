@@ -342,7 +342,7 @@ export default [
     ],
     links: [
       { label: "Enterprise blockchain vendor evaluation", href: "/resources/enterprise-blockchain-vendor-evaluation", note: "Guide" },
-      { label: "Public vs private blockchain for enterprise", href: "/comparison/public-vs-private-blockchain-enterprise", note: "Comparison" },
+      { label: "Public vs private blockchain for enterprise", href: "/comparison/public-vs-private-blockchain", note: "Comparison" },
       { label: "Enterprise blockchain proof of concept", href: "/blogs/enterprise-blockchain-proof-of-concept", note: "Article" },
     ],
     relatedSlugs: [

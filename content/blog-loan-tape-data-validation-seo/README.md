@@ -29,5 +29,5 @@
 - `data/content-pages/blog-loan-tape-data-validation.json`, built by `node scripts/content-pages/build.mjs`, plus `paths.json`
 - `data/content-pages/index.ts`: require line
 - `data/blogs.ts`: listing entry
-- `BlogUrls.md`: URL appended
+- `md/BlogUrls.md`: URL appended
 - Images: `scripts/content-images/pages/blog-loan-tape-data-validation.mjs` writes to `public/images/blogs/loan-tape-data-validation/`

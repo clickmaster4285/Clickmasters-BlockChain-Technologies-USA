@@ -4,10 +4,10 @@ SEO title: Ethereum Account Abstraction & ERC-4337 | Clickmasters
 Meta description: Ethereum account abstraction explained: how ERC-4337 smart accounts, UserOperations, bundlers and paymasters work, what fails, and how EIP-7702 differs.
 URL: /blogs/ethereum-account-abstraction-erc-4337
 Primary keyword: Ethereum account abstraction
-Research: 00-research-report.md (this folder); audit: ETHEREUM_ACCOUNT_ABSTRACTION_BLOG_SEO_AUDIT.md (repo root)
+Research: 00-research-report.md (this folder); audit: md/ETHEREUM_ACCOUNT_ABSTRACTION_BLOG_SEO_AUDIT.md (repo root)
 -->
 
-# Ethereum Account Abstraction: ERC-4337 Smart Accounts, Paymasters, and Bundlers
+# Ethereum Account Abstraction: ERC-4337 Smart Accounts and Paymasters
 
 Ethereum account abstraction lets a smart contract act as a user's account, so the rules for authorizing an action, executing it and paying its gas are written in code instead of being fixed by the protocol. For applications, this means users can approve several steps at once, recover access without a seed phrase or have their fees sponsored, depending on how the account is built.
 

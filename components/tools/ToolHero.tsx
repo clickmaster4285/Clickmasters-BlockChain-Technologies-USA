@@ -79,7 +79,7 @@ export default function ToolHero({
           <div className="mt-8 grid gap-4 sm:grid-cols-3">
             <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-4">
               <ShieldCheck className="h-6 w-6 text-amber-base" />
-              <h2 className="mt-3 font-black">Enterprise Ready</h2>
+              <p className="mt-3 font-black">Enterprise Ready</p>
               <p className="mt-2 text-sm text-silver">
                 Built for production environments.
               </p>
@@ -87,7 +87,7 @@ export default function ToolHero({
 
             <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-4">
               <Zap className="h-6 w-6 text-amber-base" />
-              <h2 className="mt-3 font-black">Fast Results</h2>
+              <p className="mt-3 font-black">Fast Results</p>
               <p className="mt-2 text-sm text-silver">
                 Save hours of manual planning.
               </p>
@@ -95,7 +95,7 @@ export default function ToolHero({
 
             <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-4">
               <Sparkles className="h-6 w-6 text-amber-base" />
-              <h2 className="mt-3 font-black">Professional</h2>
+              <p className="mt-3 font-black">Professional</p>
               <p className="mt-2 text-sm text-silver">
                 Written for founders and engineering teams.
               </p>
@@ -140,9 +140,9 @@ export default function ToolHero({
               <Wrench className="h-12 w-12 text-amber-base" />
             </div>
 
-            <h2 className="mt-8 text-center text-2xl font-black">
+            <p className="mt-8 text-center text-2xl font-black">
               Blockchain Tool
-            </h2>
+            </p>
 
             <p className="mt-4 text-center text-sm leading-7 text-silver">
               Planning guides and checklists for blockchain projects.

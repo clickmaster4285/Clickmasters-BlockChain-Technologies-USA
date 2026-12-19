@@ -12,7 +12,7 @@ Author: Clickmasters Blockchain Team · Published 12 December 2026
 Code: TypeScript decision function, type-checked with tsc --strict and 14 assertions passing on Node 24.21 (copies in code/). Company claims: "since 2022" only. No client, deployment, certification or compliance claims. Not legal advice.
 -->
 
-# Patient Consent Management on Blockchain: How a Shared Consent Registry Works
+# Patient Consent Management on Blockchain: A Shared Consent Registry
 
 **Blockchain-based patient consent management means several independent healthcare organizations record each patient's consent decision in one shared, append-only registry, and every member checks that registry before it releases data. The ledger holds the consent state (scope, purpose, permit or deny, expiry, version), keyed by a network pseudonym. It does not hold the signed form or any clinical record. The value is that a revocation made at one organization applies at every other member on its next check, with a history nobody can quietly rewrite. The hard parts are not the blockchain: they are the consent rules, emergency access, conflicts between members and the privacy of the registry itself.**
 

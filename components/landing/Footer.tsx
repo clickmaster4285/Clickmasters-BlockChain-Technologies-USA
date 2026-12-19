@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Mail, Phone } from "lucide-react";
 import { siteConfig } from "@/config/site";
+import { company } from "@/config/company";
 import { TrackedContactLink } from "@/components/landing/TrackedContactLink";
 import { CmsFooterLinks } from "@/components/cms/CmsNavigation";
 
@@ -33,6 +34,8 @@ const FOOTER_COLUMNS: {
       ["Blockchain Consulting", "/services/blockchain-consulting"],
       ["DeFi Development", "/services/defi-development-company"],
       ["Web3 Development", "/services/web3-development-company"],
+      ["Blockchain Engineering", "/services/blockchain-engineering"],
+      ["Advisory & Security", "/services/blockchain-advisory-security"],
     ],
   },
   {
@@ -43,7 +46,11 @@ const FOOTER_COLUMNS: {
       ["Crypto Exchange Development", "/services/crypto-exchange-development"],
       ["Asset Tokenization", "/services/asset-tokenization-platform"],
       ["GameFi Development", "/services/gamefi-development-company"],
-      ["Crypto Payment Gateway", "/services/crypto-payment-gateway-development"],
+      [
+        "Crypto Payment Gateway",
+        "/services/crypto-payment-gateway-development",
+      ],
+      ["Web3 & Digital Assets", "/services/web3-digital-assets"],
     ],
   },
   {
@@ -55,6 +62,8 @@ const FOOTER_COLUMNS: {
       ["Locations", "/locations"],
       ["Hire Developers", "/hire"],
       ["Partners", "/partners"],
+      ["By Business Type", "/services/blockchain-development-for-businesses"],
+      ["Project Planning", "/services/blockchain-project-planning"],
     ],
   },
   {
@@ -63,9 +72,12 @@ const FOOTER_COLUMNS: {
       ["How-To Guides", "/howto"],
       ["Comparisons", "/comparison"],
       ["Case Studies", "/case-studies"],
+      ["Portfolio", "/portfolio"],
       ["Cost Guides", "/cost"],
       ["Development Process", "/process"],
       ["Glossary", "/glossary"],
+      ["Insights", "/resources/blockchain-insights"],
+      ["Reference Library", "/resources/blockchain-reference-library"],
     ],
   },
   {
@@ -79,6 +91,7 @@ const FOOTER_COLUMNS: {
       ["Best-Of Lists", "/listicles"],
       ["FAQs", "/faqs"],
       ["News", "/news"],
+      ["Decision Toolkit", "/resources/blockchain-decision-toolkit"],
     ],
   },
   {
@@ -87,14 +100,18 @@ const FOOTER_COLUMNS: {
       ["Solution", "/solution"],
       ["About", "/about"],
       ["Contact", "/contact"],
+      ["Why ClickMasters", "/services/clickmasters-difference"],
+      ["Quality & Outcomes", "/services/blockchain-quality-outcomes"],
     ],
   },
 ];
 
 const EMAIL = siteConfig.email;
 
-const linkCls =
-  "text-[14px] text-slate-400 transition-colors hover:text-amber-300 focus-visible:text-amber-300 outline-none";
+// The header's mega-menu panels mount on hover (their markup would add about
+// 129 KB to every page), so the pillar hubs its headings point to are linked
+// here too, keeping the menu's structure in every page's HTML.
+const linkCls = "ft-link";
 const headingCls = "text-xs font-bold uppercase tracking-[0.16em] text-white";
 
 export function Footer() {
@@ -119,7 +136,7 @@ export function Footer() {
               className="inline-block"
             >
               <Image
-                src="/media/logo-white-orange.webp"
+                src="/media/logo-blockchain-white-orange.webp"
                 alt="ClickMasters"
                 width={170}
                 height={45}
@@ -196,8 +213,35 @@ export function Footer() {
 
         <CmsFooterLinks />
 
+        {/* Group context (owner-confirmed 19 Dec 2026): this site is the
+            blockchain practice of Clickmasters; the sister practices have
+            their own sites and services. */}
+        <p className="mt-12 max-w-3xl text-xs leading-6 text-slate-500">
+          ClickMasters Blockchain Technologies is the blockchain practice of{" "}
+          <a
+            href={company.parentOrganization.value.url}
+            className="text-slate-400 underline-offset-4 hover:text-white hover:underline"
+          >
+            Clickmasters
+          </a>
+          . Sister practices:{" "}
+          {company.sisterPractices.map((p, i) => (
+            <span key={p.url}>
+              {i > 0 ? "; " : ""}
+              <a
+                href={p.url}
+                className="text-slate-400 underline-offset-4 hover:text-white hover:underline"
+              >
+                {p.name}
+              </a>{" "}
+              ({p.focus})
+            </span>
+          ))}
+          .
+        </p>
+
         {/* Bottom bar */}
-        <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-white/[0.08] pt-7 text-xs text-slate-500 md:flex-row md:items-center">
+        <div className="mt-8 flex flex-col items-start justify-between gap-4 border-t border-white/[0.08] pt-7 text-xs text-slate-500 md:flex-row md:items-center">
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
             <p>
               © {new Date().getFullYear()} ClickMasters. All rights reserved.

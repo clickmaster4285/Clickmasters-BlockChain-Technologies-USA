@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-development-company-shreveport.
 
 - **SEO title (56):** Shreveport Blockchain Development Company | Clickmasters (was "Blockchain Development in Shreveport, LA | Clickmasters")
 - **Meta description (141):** Remote blockchain development for Shreveport-Bossier gas, healthcare and freight teams: royalty records, PHI kept off-chain, no local office.
-- **H1:** Blockchain Development Company for Shreveport-Bossier: Gas Royalty Records, Healthcare Credentials and Freight Custody
+- **H1:** Blockchain Development Company for Shreveport: Royalty Records
 
 ## Key decisions
 

@@ -20,7 +20,7 @@
 | 11-page-content.md | Live source of the page |
 | registration.json | Where the page is registered |
 
-**Implementation:** `scripts/content-pages/pages.mjs` (entry `blog-how-to-test-passkey-based-crypto-wallets`) → `data/content-pages/blog-how-to-test-passkey-based-crypto-wallets.json`, `paths.json`, `data/content-pages/index.ts`; listing entry in `data/blogs.ts`; URL in `BlogUrls.md`. Images: `scripts/content-images/pages/blog-how-to-test-passkey-based-crypto-wallets.mjs` → `public/images/blogs/how-to-test-passkey-based-crypto-wallets/`.
+**Implementation:** `scripts/content-pages/pages.mjs` (entry `blog-how-to-test-passkey-based-crypto-wallets`) → `data/content-pages/blog-how-to-test-passkey-based-crypto-wallets.json`, `paths.json`, `data/content-pages/index.ts`; listing entry in `data/blogs.ts`; URL in `md/BlogUrls.md`. Images: `scripts/content-images/pages/blog-how-to-test-passkey-based-crypto-wallets.mjs` → `public/images/blogs/how-to-test-passkey-based-crypto-wallets/`.
 
 **Repository state note (16 Dec 2026):** during this task the working tree was staged and committed by another actor as `9666c03`, which is level with `origin/updated-pages`. That commit holds an earlier copy of this post: its page JSON has the old long H1, and files 06, 07, 09, 10-quality-review and this README are missing. The current versions are uncommitted in the working tree. This task did not commit or push.
 

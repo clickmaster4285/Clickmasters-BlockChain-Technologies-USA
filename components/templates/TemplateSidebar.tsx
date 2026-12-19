@@ -44,9 +44,9 @@ export default function TemplateSidebar({
               Custom Template
             </div>
 
-            <h2 className="mt-4 text-2xl font-black leading-tight text-text-primary">
+            <p className="mt-4 text-2xl font-black leading-tight text-text-primary">
               Need this adapted to your project?
-            </h2>
+            </p>
 
             <p className="mt-3 text-sm leading-7 text-text-secondary">
               Get a professionally customized version for your blockchain
@@ -75,9 +75,9 @@ export default function TemplateSidebar({
                 Template Summary
               </p>
 
-              <h2 className="mt-1 text-lg font-black text-text-primary">
+              <p className="mt-1 text-lg font-black text-text-primary">
                 Quick details
-              </h2>
+              </p>
             </div>
           </div>
 

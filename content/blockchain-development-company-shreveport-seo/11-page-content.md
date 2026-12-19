@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "blockchain development for energy" (/industries
 Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Shreveport, Bossier City or Louisiana; no clearances or CMMC status; no defense work; every named organization is a public example with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, any "-compliant" claim. Not legal, tax or medical advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
-# Blockchain Development Company for Shreveport-Bossier: Gas Royalty Records, Healthcare Credentials and Freight Custody
+# Blockchain Development Company for Shreveport: Royalty Records
 
 **ClickMasters is a blockchain development company focused on the US market. We work with Shreveport and Bossier City organizations remotely. We have no office or staff in Shreveport-Bossier, and we do not hold security clearances or take on defense work. We design and build shared, tamper-evident records for the work the local economy runs on: natural gas measurement, allocation and royalty records that operators, purchasers and royalty owners can all check; healthcare credential and consent records that keep patient data off the ledger; and equipment and freight custody records for large builds and distribution. Personal and patient data stay in your systems; the ledger holds only fields your team approves.**
 

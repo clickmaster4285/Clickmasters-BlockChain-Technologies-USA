@@ -356,8 +356,8 @@ const resources = [
         text: "Compensation: $160,000–$220,000 base + token allocation",
       },
       {
-        type: "heading",
-        text: "Required:",
+        type: "subheading",
+        text: "Required skills",
       },
       {
         type: "list",
@@ -370,8 +370,8 @@ const resources = [
         ],
       },
       {
-        type: "heading",
-        text: "Strong plus:",
+        type: "subheading",
+        text: "Nice to have",
       },
       {
         type: "list",
@@ -407,8 +407,8 @@ const resources = [
         text: "Compensation: $140,000–$190,000",
       },
       {
-        type: "heading",
-        text: "Required:",
+        type: "subheading",
+        text: "Required skills",
       },
       {
         type: "list",
@@ -420,8 +420,8 @@ const resources = [
         ],
       },
       {
-        type: "heading",
-        text: "Strong plus:",
+        type: "subheading",
+        text: "Nice to have",
       },
       {
         type: "list",
@@ -445,8 +445,8 @@ const resources = [
         text: "Compensation: $150,000–$200,000",
       },
       {
-        type: "heading",
-        text: "Required:",
+        type: "subheading",
+        text: "Required skills",
       },
       {
         type: "list",
@@ -1105,11 +1105,11 @@ const resources = [
       },
       {
         type: "heading",
-        text: "Failure Mode 3: Smart Contract Exploit (10% of failed projects by count, highest by dollar loss)",
+        text: "Failure Mode 3: Smart Contract Exploit",
       },
       {
         type: "paragraph",
-        text: "Vulnerabilities in deployed code that were exploited. The majority were preventable with existing security practices. Documented: $6B+ in smart contract exploits since 2016. Reentrancy, oracle manipulation, access control — all well-understood attack classes that proper development and auditing would have caught. Prevention: Specification before code. 95%+ test coverage. Flash loan simulation. Independent external audit.",
+        text: "About 10% of failed projects by count, but the largest losses in dollars. Vulnerabilities in deployed code that were exploited. The majority were preventable with existing security practices. Documented: $6B+ in smart contract exploits since 2016. Reentrancy, oracle manipulation, access control — all well-understood attack classes that proper development and auditing would have caught. Prevention: Specification before code. 95%+ test coverage. Flash loan simulation. Independent external audit.",
       },
       {
         type: "heading",
@@ -1158,10 +1158,10 @@ const resources = [
       title:
         "Enterprise Blockchain Vendor Evaluation Framework — Scoring Matrix for IT Leaders",
       description:
-        "Evaluating blockchain vendors for enterprise projects requires different criteria than standard software vendor evaluation. Here is the weighted scoring matrix used by enterprise IT procurement teams.",
+        "Choosing a blockchain vendor for an enterprise project calls for different checks than choosing an ordinary software vendor. Below is the weighted scoring matrix used by enterprise IT procurement teams.",
     },
     credibility: [
-      "10-criterion matrix",
+      "9-criterion matrix",
       "Weighted scoring",
       "Disqualifying factors",
       "Evaluation timeline",
@@ -1169,11 +1169,11 @@ const resources = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Enterprise blockchain vendor evaluation requires 10 weighted criteria: Verifiable blockchain portfolio (20%), Industry-specific experience (15%), Security/audit track record (15%), US regulatory expertise (10%), Technical process maturity (10%), Enterprise integration experience (10%), Team qualifications (10%), Pricing model (5%), References quality (5%), Financial stability (0-5%). Non-negotiable disqualifiers: no verifiable on-chain portfolio, fake audits, anonymous team.",
+        text: "To evaluate an enterprise blockchain vendor, score it on 9 weighted criteria. The heaviest is a portfolio you can verify (20%). Next come experience in your industry (15%) and a security and audit track record (15%). Four criteria carry 10% each: knowledge of US regulation, a mature technical process, experience integrating with enterprise systems and the team's qualifications. Pricing model (5%) and quality of references (5%) make up the rest. Three findings rule a vendor out at once: no on-chain portfolio you can check, fake audit reports or a team that will not name itself.",
       },
       {
         type: "heading",
-        text: "The 10-Criterion Scoring Matrix",
+        text: "The 9-Criterion Scoring Matrix",
       },
       {
         type: "table",
@@ -1182,47 +1182,47 @@ const resources = [
           [
             "Verifiable blockchain portfolio",
             "20%",
-            "Check smart contract addresses on Etherscan; verify audit reports on audit firm websites",
+            "Look up their smart contract addresses on Etherscan, and find each audit report on the audit firm's own website",
           ],
           [
             "Industry-specific experience",
             "15%",
-            "Similar industry case studies; verify with direct client references",
+            "Case studies from your industry, confirmed by speaking with those clients directly",
           ],
           [
             "Security/audit track record",
             "15%",
-            "Published audit reports from recognized firms; no critical exploits on delivered code",
+            "Audit reports published by recognized firms, and no critical exploits in code they delivered",
           ],
           [
             "US regulatory expertise",
             "10%",
-            "Can accurately explain relevant regulations; works with qualified legal counsel",
+            "Can explain the rules that apply to you correctly, and works with qualified lawyers",
           ],
           [
             "Technical process maturity",
             "10%",
-            "Specification-first process; documented testing standards; deployment runbook",
+            "Writes the specification before the code, has written testing standards and a step-by-step deployment runbook",
           ],
           [
             "Enterprise integration experience",
             "10%",
-            "SAP/Oracle/Dynamics integration references; specific integration patterns",
+            "References for SAP, Oracle or Dynamics integrations, and can describe exactly how they connected them",
           ],
           [
             "Team qualifications",
             "10%",
-            "Named engineers with verifiable blockchain experience; not subcontracted",
+            "Named engineers whose blockchain work you can verify, who do the work themselves rather than subcontract it",
           ],
           [
             "Pricing model",
             "5%",
-            "Fixed-scope preferred; clear change order process",
+            "A defined scope is preferred, with a clear process for pricing changes",
           ],
           [
             "References quality",
             "5%",
-            "Direct client contacts; willing to speak to challenges as well as successes",
+            "Clients you can contact directly, who will talk about problems as well as successes",
           ],
         ],
       },
@@ -1233,12 +1233,12 @@ const resources = [
       {
         type: "list",
         items: [
-          "Cannot provide verifiable on-chain portfolio",
-          "Audit 'reports' not published on auditing firm's own website",
-          "Time-and-materials pricing with no cap",
-          "Anonymous team (no named, verifiable individuals)",
-          "Unable to name the regulatory framework applicable to your specific use case",
-          "References who cannot be contacted directly",
+          "Cannot show an on-chain portfolio you can verify",
+          "Audit 'reports' that do not appear on the audit firm's own website",
+          "Hourly (time-and-materials) pricing with no cap",
+          "Anonymous team (no named people whose background you can check)",
+          "Cannot name the regulations that apply to your use case",
+          "References you cannot contact directly",
         ],
       },
     ],
@@ -1247,7 +1247,7 @@ const resources = [
         question:
           "Should we require blockchain vendors to have E&O (Errors and Omissions) insurance?",
         answer:
-          "Yes for engagements over $500,000. E&O insurance provides recourse if the vendor's professional negligence causes financial harm. Standard E&O coverage for blockchain development firms: $1M–$5M per claim. Require certificates of insurance before contract execution.",
+          "Yes, for engagements over $500,000. E&O insurance gives you a way to recover losses if the vendor's professional negligence causes you financial harm. Blockchain development firms typically carry $1M–$5M of E&O cover per claim. Ask for certificates of insurance before you sign the contract.",
       },
     ],
     cta: {
@@ -1285,7 +1285,7 @@ const resources = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Essential Communities: ETH Global (hackathons, high-quality mentors), Secureum (smart contract security training), Developer DAO (project groups, mentorship), Ethereum Foundation Discord (protocol-level discussions). Key Technical Blogs: Paradigm Research (mechanism design), Trail of Bits Blog (security), Ethereum Magicians (EIP discussions), Week in Ethereum News (weekly ecosystem digest). Hands-On Practice: Damn Vulnerable DeFi, Ethernaut, Speedrun Ethereum.",
+        text: "The communities worth joining are ETH Global for hackathons with good mentors, Secureum for smart contract security training, Developer DAO for project groups and mentoring, and the Ethereum Foundation Discord for talk about the protocol itself. The blogs worth following are Paradigm Research on mechanism design, the Trail of Bits Blog on security, Ethereum Magicians for debate on proposed Ethereum changes (EIPs) and Week in Ethereum News for a weekly round-up. To practice hands-on, work through Damn Vulnerable DeFi, Ethernaut and Speedrun Ethereum.",
       },
       {
         type: "heading",
@@ -1294,10 +1294,10 @@ const resources = [
       {
         type: "list",
         items: [
-          "ETH Global (hackathons, high-quality mentors)",
+          "ETH Global (hackathons with experienced mentors)",
           "Secureum (smart contract security training)",
-          "Developer DAO (project groups, mentorship)",
-          "Ethereum Foundation Discord (protocol-level discussions)",
+          "Developer DAO (build projects in groups and find a mentor)",
+          "Ethereum Foundation Discord (talk about how the Ethereum protocol itself works and changes)",
         ],
       },
       {
@@ -1307,10 +1307,10 @@ const resources = [
       {
         type: "list",
         items: [
-          "Paradigm Research (mechanism design)",
+          "Paradigm Research (mechanism design: how a protocol's rules and incentives shape user behavior)",
           "Trail of Bits Blog (security)",
-          "Ethereum Magicians (EIP discussions)",
-          "Week in Ethereum News (weekly ecosystem digest)",
+          "Ethereum Magicians (forum for debating EIPs, the proposals that change Ethereum)",
+          "Week in Ethereum News (a weekly summary of what happened across Ethereum)",
         ],
       },
       {
@@ -1320,9 +1320,9 @@ const resources = [
       {
         type: "list",
         items: [
-          "Damn Vulnerable DeFi (CTF security challenges)",
-          "Ethernaut (OpenZeppelin CTF)",
-          "Speedrun Ethereum (building challenges with guided projects)",
+          "Damn Vulnerable DeFi (capture-the-flag challenges: break deliberately flawed DeFi contracts)",
+          "Ethernaut (OpenZeppelin's capture-the-flag game, one vulnerable contract per level)",
+          "Speedrun Ethereum (guided challenges, each one a small dapp you build and deploy)",
         ],
       },
     ],

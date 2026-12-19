@@ -110,17 +110,17 @@ function ArticleHeading({ block }: { block: ProcessHeadingBlock }) {
 
   if (level === 4) {
     return (
-      <h2 id={headingId} className={classes}>
+      <h4 id={headingId} className={classes}>
         {block.text}
-      </h2>
+      </h4>
     );
   }
 
   if (level === 3) {
     return (
-      <h2 id={headingId} className={classes}>
+      <h3 id={headingId} className={classes}>
         {block.text}
-      </h2>
+      </h3>
     );
   }
 

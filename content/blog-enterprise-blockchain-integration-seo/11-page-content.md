@@ -4,10 +4,10 @@ SEO title: Enterprise Blockchain Integration: ERP, CRM & Legacy | Clickmasters
 Meta description: How enterprise blockchain integration works: connecting ERP, CRM and legacy systems through APIs, middleware and events, with sync and reconciliation.
 URL: /blogs/enterprise-blockchain-integration
 Primary keyword: enterprise blockchain integration
-Research and audit: ENTERPRISE_BLOCKCHAIN_INTEGRATION_BLOG_SEO_AUDIT.md (repo root)
+Research and audit: md/ENTERPRISE_BLOCKCHAIN_INTEGRATION_BLOG_SEO_AUDIT.md (repo root)
 -->
 
-# Enterprise Blockchain Integration: Connecting ERP, CRM and Legacy Systems
+# Enterprise Blockchain Integration With ERP, CRM and Legacy Systems
 
 Enterprise blockchain integration connects a distributed ledger to the systems a company already runs (its ERP, CRM, finance, supply chain and document systems) so that selected business events are recorded on a shared ledger and ledger events flow back into everyday workflows. In most projects nothing is replaced. The ERP stays the system of record for the company's own operations; the ledger becomes a shared record that several independent organizations can check without trusting one another's databases.
 
@@ -338,7 +338,7 @@ When one organization controls the process, when a trusted operator is acceptabl
 - [Does your business need blockchain?](/blogs/does-my-business-need-blockchain): the feasibility decision before any integration.
 - [Enterprise blockchain proof of concept](/blogs/enterprise-blockchain-proof-of-concept): how to scope and judge a pilot.
 - [Blockchain consortium governance for banks](/blogs/blockchain-consortium-governance-for-banks): governance in a regulated consortium.
-- [Public vs private blockchain for enterprise](/comparison/public-vs-private-blockchain-enterprise): network trade-offs in more depth.
+- [Public vs private blockchain for enterprise](/comparison/public-vs-private-blockchain): network trade-offs in more depth.
 - [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup): standing up the permissioned network itself.
 - [Enterprise blockchain vendor evaluation](/resources/enterprise-blockchain-vendor-evaluation): questions to ask any integration partner.
 

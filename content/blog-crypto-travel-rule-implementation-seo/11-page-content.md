@@ -1,4 +1,4 @@
-# Crypto Travel Rule Implementation: How Exchanges Share Originator and Beneficiary Data
+# Crypto Travel Rule Implementation: How Exchanges Share Transfer Data
 
 Verifying who your customer is answers one question. When that customer withdraws crypto to an account at another exchange, a second question follows: what information about the sender and the recipient has to travel with that transfer, to whom, and how? That second question is the Travel Rule, and it is an engineering problem as much as a compliance one.
 

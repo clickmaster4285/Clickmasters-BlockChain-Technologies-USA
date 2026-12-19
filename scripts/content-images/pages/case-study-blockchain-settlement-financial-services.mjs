@@ -71,7 +71,7 @@ export default {
           { title: "Reconcile", sub: "Webhook updates the ERP automatically" },
         ];
         let body = timeline(steps, { y: 320, cardH: 160 });
-        body += box(80, 640, 700, 120, { title: "About 4 minutes end to end", sub: "Was 7–10 business days by correspondent wire", titleSize: 28, subSize: 19, accent: true, align: "left", pad: 28 });
+        body += box(80, 640, 700, 120, { title: "Settled on-chain, recorded on Fabric", sub: "Designed to replace multi-day correspondent wires", titleSize: 28, subSize: 19, accent: true, align: "left", pad: 28 });
         body += box(820, 640, 440, 120, { title: "$0.08", sub: "network fee per payment, was $45", titleSize: 30, subSize: 18, stroke: C.green });
         return frame({ kicker: K, title: "From payment instruction to reconciled entry", body });
       },

@@ -1,4 +1,4 @@
-# How to Test Blockchain Indexers: Reorgs, Event Replay and On-Chain Data Consistency
+# How to Test Blockchain Indexers: Reorgs, Event Replay and Consistency
 
 A wallet shows a deposit that never happened. A marketplace lists an NFT under an owner who sold it an hour ago. A rewards dashboard pays out twice for one stake. In each case the smart contract did exactly what it was written to do. The fault sits in the off-chain indexer that turns blockchain events into the rows an application actually reads.
 

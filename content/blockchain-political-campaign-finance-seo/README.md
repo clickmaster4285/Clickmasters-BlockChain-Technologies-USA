@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-political-campaign-finance.mjs`
 
 - **SEO title (50):** Blockchain Campaign Finance Systems | Clickmasters (was "Blockchain for Political Campaign Finance — Transparent Donor Tracking", 70 chars)
 - **Meta description (152):** Blockchain campaign finance systems for US campaigns, PACs and vendors: crypto contributions, contributor checks, limits, aggregation and FEC reporting.
-- **H1:** Blockchain for Political Campaign Finance: Crypto Contributions, Limits and Reporting
+- **H1:** Blockchain for Political Campaign Finance: Contributions and Limits
 
 ## Key decisions
 

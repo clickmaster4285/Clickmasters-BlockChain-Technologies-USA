@@ -21,7 +21,7 @@ export default {
         body += box(1080, 470, 440, 210, { title: "Not recognized", sub: "Warning to the buyer; report goes to the brand's team for review", titleSize: 30, subSize: 19, stroke: C.red });
         body += arrow(1026, 420, 1074, 330, { color: C.green });
         body += arrow(1026, 470, 1074, 570, { color: C.red });
-        body += text(1300, 740, "763 counterfeits confirmed in 12 months", { size: 22, weight: 700, fill: C.red, anchor: "middle" });
+        body += text(1300, 740, "Unrecognized chips are reported to the brand", { size: 22, weight: 700, fill: C.red, anchor: "middle" });
         body += text(80, 250, "31% of customers verified their product", { size: 22, weight: 700, fill: C.amber });
         body += text(80, 285, "14,200 products registered in the first year", { size: 19, fill: C.muted });
         return frame({ kicker: K, title: "What happens when a buyer taps the product", body });

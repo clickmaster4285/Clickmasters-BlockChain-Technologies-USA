@@ -102,6 +102,21 @@ export default function TemplatePreview({ item }: { item: TemplateItem }) {
               return sections;
             }
 
+            // An untitled list belongs to the heading above it, like an
+            // untitled paragraph; it used to show as "Section N".
+            const isUntitledList =
+              section.type === "list" && !section.title && !section.heading;
+
+            if (isUntitledList && sections.length > 0) {
+              const previous = sections[sections.length - 1];
+              previous.items = [
+                ...(previous.items || []),
+                ...(section.items || []),
+              ];
+
+              return sections;
+            }
+
             sections.push({
               title: title || `Section ${sections.length + 1}`,
               description: isParagraphOnly
@@ -227,9 +242,9 @@ export default function TemplatePreview({ item }: { item: TemplateItem }) {
                   Professional Template
                 </div>
 
-                <h2 className="mt-4 max-w-2xl text-2xl font-black leading-tight text-text-primary md:text-3xl">
+                <p className="mt-4 max-w-2xl text-2xl font-black leading-tight text-text-primary md:text-3xl">
                   {itemTitle}
-                </h2>
+                </p>
 
                 <p className="mt-3 max-w-2xl text-sm leading-7 text-text-secondary">
                   {itemDescription}
@@ -273,7 +288,9 @@ export default function TemplatePreview({ item }: { item: TemplateItem }) {
                 const title =
                   section.title || section.heading || `Section ${index + 1}`;
 
-                const description = section.description || section.text;
+                const itemCount = Array.isArray(section.items)
+                  ? section.items.length
+                  : 0;
 
                 return (
                   <section
@@ -290,51 +307,19 @@ export default function TemplatePreview({ item }: { item: TemplateItem }) {
                         </span>
 
                         <div className="min-w-0 flex-1">
-                          <h2 className="text-lg font-black text-text-primary transition-colors group-hover/section:text-amber-base">
+                          <p className="text-lg font-black text-text-primary transition-colors group-hover/section:text-amber-base">
                             {title}
-                          </h2>
+                          </p>
 
-                          {description && (
-                            <p className="mt-3 text-sm leading-7 text-text-secondary">
-                              {description}
+                          {/* Headings only: the full document is rendered below
+                              (TemplateContent) and "Copy Structure" copies every
+                              field, so repeating it here only doubled the page
+                              (Dec 2026, HTML size). */}
+                          {itemCount > 0 && (
+                            <p className="mt-1 text-xs text-text-muted">
+                              {itemCount} {itemCount === 1 ? "item" : "items"}
                             </p>
                           )}
-
-                          {Array.isArray(section.items) &&
-                            section.items.length > 0 && (
-                              <div className="mt-4 grid gap-3">
-                                {section.items.map((entry, itemIndex) => {
-                                  const itemTitle =
-                                    typeof entry === "string"
-                                      ? entry
-                                      : entry.title ||
-                                        entry.text ||
-                                        `Item ${itemIndex + 1}`;
-
-                                  const itemDescription =
-                                    typeof entry === "string"
-                                      ? null
-                                      : entry.description;
-
-                                  return (
-                                    <div
-                                      key={`${itemTitle}-${itemIndex}`}
-                                      className="rounded-xl border border-border-default bg-bg-surface p-4"
-                                    >
-                                      <p className="text-sm font-bold text-text-primary">
-                                        {itemTitle}
-                                      </p>
-
-                                      {itemDescription && (
-                                        <p className="mt-2 text-xs leading-6 text-text-secondary">
-                                          {itemDescription}
-                                        </p>
-                                      )}
-                                    </div>
-                                  );
-                                })}
-                              </div>
-                            )}
                         </div>
                       </div>
                     </div>

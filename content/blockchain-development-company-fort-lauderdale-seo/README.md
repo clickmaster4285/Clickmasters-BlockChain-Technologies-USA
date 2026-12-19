@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-development-company-fort-lauder
 
 - **SEO title (60):** Blockchain Development in Fort Lauderdale, FL | Clickmasters (unchanged; the "Fort Lauderdale Blockchain Development Company" form is 61 chars)
 - **Meta description (150):** Remote blockchain development for Fort Lauderdale yacht brokers, yards and lenders: one shared vessel record from listing to closing, no local office.
-- **H1:** Blockchain Development Company for Fort Lauderdale: Vessel Records From Listing to Closing, With Liens, Surveys and Refits
+- **H1:** Blockchain Development Company for Fort Lauderdale: Vessel Records
 
 ## Key decisions
 

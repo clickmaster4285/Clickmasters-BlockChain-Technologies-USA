@@ -78,9 +78,9 @@ export const blockchainServices: BlockchainService[] = [
     slug: "enterprise-blockchain-development",
     title: "Enterprise Blockchain Development",
     shortDescription:
-      "Permissioned networks, data integrity, and integrations.",
+      "Private and permissioned networks, data integrity, and integrations.",
     fullDescription:
-      "For organizations that need blockchain technology inside an existing operational or compliance framework, our enterprise blockchain development services focus on permissioned networks, data integrity, and integration with the systems your teams already use.",
+      "For organizations that need blockchain technology inside an existing operational or compliance framework, our enterprise blockchain development services focus on private and permissioned networks, data integrity, and integration with the systems your teams already use.",
     icon: Building2,
     technologies: ["Permissioned networks", "Data integrity", "Integrations"],
     benefits: ["Enterprise-ready", "Compliance fit", "System-friendly"],

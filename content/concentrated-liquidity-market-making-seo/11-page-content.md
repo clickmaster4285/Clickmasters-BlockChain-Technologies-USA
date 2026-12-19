@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "DeFi development company/services" (/services/d
 No [CONFIRM] items are in this file. Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; Trail of Bits, Certora, OpenZeppelin, Chainlink, Fireblocks, Alchemy and Cooley LLP partnerships (real, /partners). Not used: client names, prices, timelines, SLAs, 24/7, uptime, awards, NDA, fixed price, APY or return figures. Not legal, tax or investment advice; we are engineers, not a registered market maker, dealer, broker-dealer or investment adviser. External facts are dated and sourced (file 06).
 -->
 
-# Concentrated Liquidity Market Making: Range Strategies, LP Vaults and v4 Hooks
+# Concentrated Liquidity Market Making: Range Strategies and LP Vaults
 
 **Concentrated liquidity market making is the practice of supplying liquidity to an automated market maker inside chosen price ranges, as on Uniswap v3 and v4, and moving those ranges as the market moves. We build the systems that do it: the strategy engine, the vault or position-manager contracts, the rebalancing keepers, Uniswap v4 hooks and the monitoring that shows whether a position earns more in fees than it loses to arbitrage. We build them for token issuers, DeFi protocols, DEX teams and treasuries in the US. You run the strategy and keep the keys; we are engineers, not a market maker or investment adviser.**
 

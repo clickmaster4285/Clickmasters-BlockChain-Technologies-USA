@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): generic "NFT royalties" / "EIP-2981 explained" /
 Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No game clients or past projects claimed; every named marketplace, store and platform is a public example with no relationship. Price: labelled starting points copied from /cost/gamefi-development-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, "compliant". Not legal or tax advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
-# NFT Royalties for Game Assets: In-Game Markets, Creator Shares and ERC-2981
+# NFT Royalties for Game Assets: In-Game Markets and ERC-2981
 
 **NFT royalties for game assets are the share of each resale of an in-game item (a skin, weapon, card or player-made creation) that goes to the studio or the item's creator. A royalty is paid reliably only where the game controls the trade: its own market, or a contract that lets items move only through markets that pay. Outside marketplaces may pay or may ignore it. We design and build item contracts, in-game markets and creator revenue shares for US game studios and publishers, with the limits stated up front.**
 

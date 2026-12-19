@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-development-company-augusta.mjs
 
 - **SEO title (53):** Augusta Blockchain Development Company | Clickmasters (was "Blockchain Development Company in Augusta | Clickmasters")
 - **Meta description (140):** Remote blockchain development for Augusta hospitals, clinics and firms: shared security incident and breach notice records, no local office.
-- **H1:** Blockchain Development Company for Augusta: Security Incident Records From First Alert to Breach Notice
+- **H1:** Blockchain Development Company for Augusta: Security Incident Records
 
 ## Key decisions
 

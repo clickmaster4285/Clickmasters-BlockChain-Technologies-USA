@@ -14,7 +14,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/howto/how-to-tokenize-real-estate":
     "How to tokenize real estate legally in the US: SPV formation, Reg D, Reg A+ and Reg CF exemptions, KYC and AML, transfer restrictions, and lawful resale.",
   "/templates":
-    "Blockchain RFP template guidance, vendor email templates and project documents: what an RFP must include, how to score responses, which template to use.",
+    "Blockchain RFP template guidance, vendor email templates and project documents: what an RFP needs, how to score replies and which to use.",
   "/services/defi-liquidation-bot-architecture":
     "The best infrastructure for DeFi liquidation bots: dedicated nodes vs RPC, private bundles, flash loans, simulation, latency, monitoring and keys.",
   "/resources/top-blockchain-conferences":
@@ -46,7 +46,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/howto/how-to-launch-nft-collection":
     "How to launch an NFT collection in 2026: chain and mint model, custom contract vs platform, royalties, legal checks, budget tiers and a go/no-go list.",
   "/howto/how-to-create-dao":
-    "How to form a DAO in the right order: legal wrapper options (Wyoming, Marshall Islands, Cayman), Governor and Safe setup, Snapshot, timeline and mistakes.",
+    "How to form a DAO in the right order: legal wrappers (Wyoming, Marshall Islands, Cayman), Governor and Safe setup, Snapshot and the timeline.",
   "/howto/how-to-build-crypto-wallet":
     "A crypto wallet tutorial in TypeScript: BIP-39 keys, signing with viem or ethers, ERC-4337 smart accounts, secure storage and testnet testing.",
   "/hire/hire-hyperledger-fabric-developer":
@@ -66,7 +66,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/comparison/hyperledger-vs-corda":
     "Corda vs Hyperledger Fabric compared on data model, privacy, notaries vs ordering, licensing, Corda 5 status and which suits finance or supply chain.",
   "/comparison":
-    "Compare blockchain platforms, Layer 1 and Layer 2 networks, smart contract tools, wallets and enterprise ledgers, with guides to choose the right one.",
+    "Blockchain comparisons of platforms, Layer 1 and 2 networks, smart contract tools, wallets and enterprise ledgers, with guides to choose the right one.",
   "/comparison/ethereum-vs-solana":
     "A Solana vs. Ethereum blockchain comparison for 2026: architecture, scaling roadmap, token standards, wallets, MEV, development cost and how to choose.",
   "/comparison/ethereum-vs-hyperledger-fabric-enterprise":
@@ -121,7 +121,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/cost/smart-contract-development-cost":
     "Indicative smart contract development costs by contract type (tokens, NFTs, DeFi, chaincode), including security audit fees and what drives price.",
   "/cost/gamefi-development-cost":
-    "Indicative GameFi development costs for blockchain games, play-to-earn mechanics and NFT gaming platforms, with tokenomics design as the main cost driver.",
+    "GameFi development cost ranges for blockchain games, play-to-earn mechanics and NFT gaming platforms, with tokenomics as the main cost driver.",
   "/cost/blockchain-development-cost":
     "Indicative blockchain development costs by project type and phase, plus the audit, infrastructure and compliance costs that quotes often leave out.",
   "/cost/nft-development-cost":
@@ -177,7 +177,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/technologies/avalanche-blockchain-development":
     "Avalanche development: custom Avalanche L1s (formerly subnets) with their own gas tokens and rules, C-Chain smart contracts and enterprise networks.",
   "/technologies/base-blockchain-development":
-    "Base development: building consumer apps on Coinbase's Ethereum L2 — smart contracts, smart wallets, onchain payments and Coinbase ecosystem integrations.",
+    "Base development: consumer apps on Coinbase's Ethereum L2, with smart contracts, smart wallets, onchain payments and Coinbase integrations.",
   "/technologies/bnb-chain-development":
     "BNB Chain development: EVM smart contracts, DeFi and token projects on BNB Smart Chain, with deployment, audits and ecosystem integrations.",
   "/technologies/polygon-blockchain-development":
@@ -185,7 +185,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/technologies/arbitrum-development":
     "Arbitrum development: Solidity and Stylus contracts on Arbitrum One, Orbit chains for dedicated blockspace, and DeFi deployment on a leading Ethereum L2.",
   "/technologies/immutable-x-development":
-    "Immutable development for blockchain games: NFT minting and trading on Immutable X and Immutable zkEVM, Passport wallets and in-game asset economies.",
+    "Immutable X shut down in February 2026. We help game and NFT teams check migrated assets, replace Immutable X integrations and build on zkEVM.",
 
   /* Industries -------------------------------------------------------- */
   "/industries/blockchain-development-logistics":
@@ -201,9 +201,9 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/industries/blockchain-development-healthcare":
     "Blockchain development for healthcare: consent registries, access audit trails and clinical trial records, with PHI off-chain and HIPAA and Part 11 mapped.",
   "/industries/blockchain-development-insurance":
-    "Blockchain development for insurance: parametric products, claims data exchange, subrogation and reinsurance records, mapped to state, NAIC and OFAC rules.",
+    "Blockchain for insurance: parametric products, claims data exchange, subrogation and reinsurance records, mapped to state, NAIC and OFAC rules.",
   "/industries/blockchain-development-gaming":
-    "Blockchain development for gaming: NFT in-game assets, player-owned economies and reward systems, built around app store rules and SEC, FTC and COPPA law.",
+    "Blockchain development for gaming: NFT items, player-owned economies and rewards, designed around app store rules and SEC, FTC and COPPA law.",
   "/industries/blockchain-development-energy":
     "Blockchain development for energy: REC and carbon credit platforms, hourly certificates and P2P trading, built around registry, FERC and state rules.",
   "/industries/blockchain-development-real-estate":
@@ -213,7 +213,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/industries/blockchain-development-agriculture":
     "Blockchain development for agriculture: farm lot traceability, organic and EUDR origin records, grain trade documents and index-based crop insurance.",
   "/industries/blockchain-development-supply-chain":
-    "Blockchain development for supply chain traceability and provenance: shared FSMA 204, DSCSA and UFLPA records across suppliers, plants and brand owners.",
+    "Blockchain development for supply chain traceability: shared FSMA 204, DSCSA and UFLPA records across suppliers, plants and brand owners.",
   "/industries/blockchain-development-government":
     "Blockchain development for government: tamper-evident public records, procurement and benefits audit trails, mobile ID trust lists, election custody logs.",
   "/industries/blockchain-development-media":
@@ -251,7 +251,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/services/blockchain-quality-outcomes":
     "Blockchain development quality you can measure: quality gates from design to launch, outcome metrics to track, and what support looks like after go-live.",
   "/services/why-choose-clickmasters":
-    "Why choose ClickMasters for blockchain development: seven reasons you can check, how we compare with your other options, and when we're not the right fit.",
+    "Why choose ClickMasters for blockchain development: seven reasons you can check, how we compare with other options, and when we're not a fit.",
   "/services/blockchain-expertise":
     "Our blockchain expertise in planning, smart contracts, security and Web3 apps: the hard problems we solve, the sectors we know and where we stop.",
   "/services/blockchain-technology-stack":
@@ -287,7 +287,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/locations/blockchain-development-portland":
     "Blockchain development for Portland businesses in technology, apparel and sustainable goods: product authentication, supply chain provenance, tokenization.",
   "/locations/blockchain-development-phoenix":
-    "Blockchain development for Phoenix and Arizona businesses (payments, tokenization and records) with Arizona's fintech sandbox and blockchain laws in mind.",
+    "Blockchain development for Phoenix and Arizona businesses, covering payments, tokenization and records, with Arizona's fintech sandbox in mind.",
 
 
   /* Partners ----------------------------------------------------------- */
@@ -298,7 +298,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/partners/blockchain-partner-openzeppelin":
     "Building on OpenZeppelin Contracts: audited token, access control and upgradeable proxy libraries, and how they fit into a secure smart contract build.",
   "/partners/partners-aws-blockchain":
-    "Running blockchain workloads on AWS: node hosting, key management with KMS and CloudHSM, and network architecture for Hyperledger and Ethereum systems.",
+    "Running blockchain on AWS: node hosting, key management with KMS and CloudHSM, and network design for Hyperledger and Ethereum systems.",
   "/partners/partners-certora":
     "Certora formal verification explained: how the Certora Prover checks smart contract properties and when to use it alongside a manual security audit.",
   "/partners/partners-trail-of-bits":
@@ -316,9 +316,9 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/process/enterprise-blockchain-governance":
     "Consortium blockchain governance design: membership, voting, onboarding, upgrades and dispute rules that keep multi-organization networks working.",
   "/services/healthcare-data-exchange-blockchain":
-    "Healthcare data exchange blockchain development: consent registries, record locators and tamper-evident audit logs beside FHIR and TEFCA. No PHI on-chain.",
+    "Healthcare data exchange on blockchain: consent registries, record locators and tamper-evident audit logs beside FHIR and TEFCA. No PHI on-chain.",
   "/services/gamefi-development-company":
-    "GameFi development company building game economies, NFT item and token contracts, embedded player wallets and store-ready builds, audited before launch.",
+    "GameFi development company: game economies, NFT item and token contracts, embedded player wallets and store-ready builds, ready for audit.",
   "/services/crypto-payment-gateway-development":
     "Crypto payment gateway development for US merchants and platforms: stablecoin checkout, confirmation rules, refunds, fiat settlement and reconciliation.",
   "/services/blockchain-consulting-banks":
@@ -366,7 +366,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/services/smart-contract-design-patterns":
     "Smart contract design patterns for Solidity: access control, checks-effects-interactions, pull payments, proxies, clones, oracle guards and anti-patterns.",
   "/services/smart-contract-upgrade-patterns":
-    "Smart contract upgrade patterns compared: UUPS, transparent, beacon and diamond proxies, immutable contracts, ERC-7201 storage and timelocked upgrades.",
+    "Smart contract upgrade patterns compared: UUPS, transparent, beacon and diamond proxies, ERC-7201 storage and timelocked upgrades.",
   "/services/nft-art-platform-development":
     "NFT art platform development for artists, galleries and museums: curated drops, generative art, certificates for physical works and artist royalties.",
   "/services/nft-game-asset-royalties":
@@ -429,6 +429,8 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "A CFO-ready enterprise blockchain business case template: problem definition, cost model, benefit assumptions and risk sections that hold up in review.",
   "/templates/blockchain-scope-document-template":
     "Blockchain project scope document template: overview, in-scope and out-of-scope items, deliverables, acceptance criteria, change orders and payments.",
+  "/templates/blockchain-case-study-template":
+    "Blockchain case study template: problem, solution and tech stack, quantified results, ROI, lessons learned and an evidence checklist before you publish.",
   "/templates/technical-scope-document-template":
     "Scope document template for blockchain builds: system overview, smart contract, front-end and integration scope, exclusions and acceptance criteria.",
   "/calculators/defi-yield-calculator":
@@ -440,7 +442,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/templates/blockchain-project-checklist":
     "A blockchain project launch checklist covering security, audit, testing, deployment and go-live readiness, balancing exploit risk against time to market.",
   "/templates/smart-contract-templates":
-    "Production-tested Solidity starting points — a standard ERC-20 token and an ERC-721A NFT minting contract — to adapt before custom development and audit.",
+    "Solidity starting points, a standard ERC-20 token and an ERC-721A NFT minting contract, to adapt before custom development and audit.",
   "/templates/blockchain-audit-partners":
     "How we work with independent smart contract audit firms: matching protocol type and budget to auditors, scoping the audit and handling findings.",
   "/templates/blockchain-legal-glossary":
@@ -497,7 +499,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/listicles/best-blockchain-use-cases-real-estate":
     "Blockchain real estate use cases: tokenization, title records, escrow, rent, REIT and lending workflows, what is live vs pilot, and US legal limits.",
   "/listicles/best-blockchain-development-companies":
-    "How to compare blockchain engineering firms for custom DeFi protocol development: a weighted scorecard covering audits, invariant tests, economics and MEV.",
+    "How to compare blockchain engineering firms for custom DeFi development: a weighted scorecard for audits, invariant tests, economics and MEV.",
   "/listicles/best-blockchain-developer-resources":
     "The best blockchain resources for developers in 2026: Solidity courses, Ethereum docs, security practice, and the libraries production teams use.",
   "/listicles/us-blockchain-regulations-complete":
@@ -525,13 +527,13 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/news/eigenlayer-restaking-analysis":
     "EigenLayer restaking explained: how validators restake ETH to secure other services, the risks of shared security, and what it means for protocol builders.",
   "/news/blackrock-buidl-fund-analysis":
-    "What BlackRock's BUIDL tokenized money market fund is, how its Ethereum-based structure and compliance model work, and lessons for tokenization builders.",
+    "What BlackRock's BUIDL tokenized money market fund is, how its Ethereum structure and compliance model work, and lessons for tokenization teams.",
   "/news/mica-regulation-vs-us-policy":
     "MiCA versus US crypto policy: how Europe's crypto-asset framework compares with the US approach, and what US builders serving EU users need to know.",
   "/news/enterprise-blockchain-faq-it-operations":
     "20 answers for enterprise IT and operations teams on blockchain: infrastructure, uptime, backups, monitoring, certificates, throughput and integration.",
   "/news/web3-login-integration-case-study":
-    "How a consumer dApp replaced a MetaMask-first signup with social login and embedded wallets to reduce onboarding abandonment, and the results it reported.",
+    "Illustrative example: replacing a MetaMask-first signup with social login and an embedded wallet, the steps it removes and the metrics to measure.",
   "/news/defi-insurance-2025":
     "DeFi insurance in 2025: how cover for smart contract risk works, the main providers, what claims history shows and when protocols should consider cover.",
   "/news/hyperledger-fabric-3-2025":
@@ -565,7 +567,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/faqs/blockchain-deployment-automation":
     "Blockchain deployment automation FAQ: reproducible deployment scripts instead of manual deploys, Foundry scripts, multi-chain releases and verification.",
   "/glossary/advanced-blockchain-glossary":
-    "Advanced blockchain glossary: 50 developer terms used in production DeFi, zero-knowledge systems, Ethereum, Cosmos and enterprise blockchain.",
+    "Advanced blockchain glossary: 36 developer terms used in production DeFi, zero-knowledge systems, Ethereum, Cosmos and enterprise blockchain.",
   "/howto/how-to-build-blockchain-loyalty-program":
     "How to build a blockchain loyalty program: program design, token selection, smart contract development and point-of-sale integration, step by step.",
   "/howto/how-to-implement-multichain-nft":
@@ -581,5 +583,20 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/technologies/hyperledger-development":
     "Hyperledger Fabric development: permissioned, private networks with channel-based data separation, designed for multi-organization business processes.",
   "/technologies/cosmos-blockchain-development":
-    "Cosmos SDK development: custom application-specific blockchains connected through the Inter-Blockchain Communication (IBC) protocol.",
+    "Cosmos blockchain development with the Cosmos SDK: application-specific chains, IBC interoperability, CosmWasm contracts and validator operations.",
+  // Shortened Dec 2026 so each fits Google's ~985px description width.
+  "/services/cosmos-sdk-appchain-development":
+    "Cosmos SDK appchain development: custom Go modules, CometBFT consensus, IBC connections, tokenomics and a secure mainnet launch.",
+  "/news/us-stablecoin-legislation":
+    "The GENIUS Act became law in July 2025. What the US stablecoin framework requires (licensing, 1:1 reserves, disclosures) and what to do next.",
+  "/blogs/patient-consent-management-blockchain":
+    "Patient consent management on blockchain: consent records, revocation, emergency access, FHIR Consent mapping and when not to use a ledger.",
+  "/comparison/zksync-vs-polygon-zkevm-vs-scroll":
+    "Polygon zkEVM shut down in 2026, so new deployments now choose between zkSync Era and Scroll. How the two ZK-EVMs compare and what changed.",
+  "/howto/how-to-launch-defi-protocol":
+    "A week-by-week guide to launching a DeFi protocol, from architecture and specification through development, audit and mainnet deployment.",
+  "/blogs/ethereum-account-abstraction-erc-4337":
+    "Ethereum account abstraction explained: how ERC-4337 smart accounts, UserOperations, bundlers and paymasters work, and how EIP-7702 differs.",
+  "/services/blockchain-development-company-fremont":
+    "Blockchain development for Fremont manufacturers and battery makers: EU battery passport data, material provenance and production traceability.",
 };

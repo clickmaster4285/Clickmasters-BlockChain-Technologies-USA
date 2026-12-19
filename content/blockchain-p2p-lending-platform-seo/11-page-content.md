@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "DeFi lending protocol development" / "DeFi lend
 Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No lending clients, banks or platforms claimed; Prosper, LendingClub and WebBank are public examples with no relationship stated. No price: no /cost page covers P2P lending platforms. Not used: client names, NDA, fixed price, 24/7, uptime, awards, "compliant". Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
-# Blockchain P2P Lending Platform Development: Matching, Loan Notes, Servicing and Collections
+# Blockchain P2P Lending Platform Development: Loan Notes and Servicing
 
 **A peer-to-peer (P2P) lending platform, also called a marketplace lending platform, matches people or businesses who want to borrow with individuals and institutions who want to lend, gets each loan made (in the US usually by a partner bank), and pays lenders back as borrowers repay. We build those platforms for US lenders, fintechs and loan marketplaces: the application and matching engine, loan notes or whole-loan sales, servicing, payments and collections, with a shared, tamper-evident loan and payment record where blockchain helps. Money still moves through bank accounts, and nothing on this page is legal advice.**
 

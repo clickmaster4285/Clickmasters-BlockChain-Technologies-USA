@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-medical-device-manufacturer.mjs
 
 - **SEO title (58):** Blockchain for Medical Device Manufacturers | Clickmasters (was "Blockchain for Medical Device Manufacturers — FDA UDI, DSCSA, and Quality Systems", 82 chars)
 - **Meta description (154):** Blockchain for medical device manufacturers: UDI and lot records shared with partners, recall and complaint tracing, supplier provenance and SBOM records.
-- **H1:** Blockchain for Medical Device Manufacturers: UDI, Quality Records and Recall Traceability
+- **H1:** Blockchain for Medical Device Manufacturers: UDI and Recall Tracing
 
 ## Key decisions
 

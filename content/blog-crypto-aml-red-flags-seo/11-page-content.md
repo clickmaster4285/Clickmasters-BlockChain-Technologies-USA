@@ -12,7 +12,7 @@ Author: Clickmasters Blockchain Team · Published 11 December 2026
 No [CONFIRM] items are in this file. Company claims are limited to the approved "since 2022" and "1,000+ projects". No thresholds are invented: rule parameters are shown as settings the compliance officer chooses. ClickMasters is an engineering firm, not a law firm or compliance provider.
 -->
 
-# Crypto AML Red Flags: How Exchanges Turn FATF and FinCEN Indicators Into Monitoring Rules
+# Crypto AML Red Flags: Turning FATF and FinCEN Indicators Into Rules
 
 **Crypto AML red flags are signs that a customer, wallet or transaction may be linked to money laundering, sanctions evasion, fraud or other crime: a deposit withdrawn minutes later with no trading, funds that passed through a mixer, accounts sharing one device, or transfers to an exchange in a high-risk jurisdiction. A single red flag is a reason to look, not proof. An exchange's job is to detect each flag reliably, review it, and decide whether the facts add up to a suspicious activity report.**
 

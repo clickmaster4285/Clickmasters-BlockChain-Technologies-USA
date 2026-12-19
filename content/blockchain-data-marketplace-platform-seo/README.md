@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/blockchain-data-marketplace-platform.mjs` 
 
 - **SEO title (54):** Blockchain Data Marketplace Development | Clickmasters (existing override, unchanged)
 - **Meta description (149):** Blockchain data marketplace development: dataset licences and stablecoin payments on-chain, compute-to-data access, personal data kept off the chain.
-- **H1:** Blockchain Data Marketplace Development: Dataset Licences, Payments and Compute-to-Data
+- **H1:** Blockchain Data Marketplace Development: Licences and Compute-to-Data
 
 ## Key decisions
 

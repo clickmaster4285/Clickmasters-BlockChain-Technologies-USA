@@ -1,49 +1,49 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
-SEO title: Luxury Goods Authentication Case Study: NFC + NFT | Clickmasters
-Meta description: How a US leather brand added NFC chips and Ethereum NFT passports to 14,200 products: 763 counterfeits found, 31% scan rate, warranty signups 12% to 67%.
+SEO title: Luxury Goods Authentication Case Study: Illustrative NFC + NFT | Clickmasters
+Meta description: Illustrative scenario: how a leather goods brand could add NFC chips and Ethereum NFT passports to fight counterfeits and link warranty registration to the scan.
 URL: /case-studies/case-study-luxury-goods-authentication-blockchain
 Breadcrumb: Home › Case Studies › Luxury Goods Authentication
 Primary keyword: luxury goods authentication case study
 Items marked [CONFIRM] are stripped from the published page by scripts/content-pages/build.mjs; resolve them before relying on the claim.
 -->
 
-# Luxury Goods Authentication: NFC Chips and NFT Passports for 14,200 Leather Products
+# Luxury Goods Authentication: Illustrative NFC and NFT Passport Build
 
-**A US premium leather goods brand estimated that counterfeits on Amazon and eBay equaled about 15% of its own sales volume, and its wholesale accounts were asking for proof of authenticity. We gave each product an NFC chip linked to an ERC-721 digital passport on Ethereum, so a buyer can tap the product with a phone and see whether it is genuine.** In the first 12 months, 14,200 products were registered, 763 counterfeits were confirmed, and 12 new wholesale accounts signed on that required authentication. Warranty registration rose from 12% to 67% because the authenticity scan doubles as registration.
+**This is an illustrative scenario, not a past client project. It shows how we would help a premium leather goods brand fight counterfeits by giving each product an NFC chip linked to an ERC-721 digital passport on Ethereum, so a buyer can tap the product with a phone and see whether it is genuine.** The scan also registers the warranty, which is designed to give customers a reason to tap and give the brand owner data it has never had.
 
-**[Book a Free Strategy Call](/contact)** · [See the results](#results-at-12-months)
+**[Book a Free Strategy Call](/contact)** · [See what to measure](#what-to-measure)
 
 - NFC chip in every product, each linked to its own ERC-721 passport on Ethereum mainnet
-- 18-week build, $78,000 investment
-- 31% of customers verified their product; the scenario models an 8% average price premium
+- Wallet-free verification page with warranty registration in the same tap
+- Cost and timeline depend on product volume and scope ([our cost guides](/cost))
 
-> - **What it is:** a case study of a physical-to-digital authentication system for a mid-market leather goods brand, from chip and token design to the customer scan, counterfeit reporting and 12 months of results.
+> - **What it is:** an illustrative walkthrough of a physical-to-digital authentication system for a mid-market leather goods brand, from chip and token design to the customer scan and counterfeit reporting.
 > - **Who it is for:** fashion, leather goods, watch and accessories brands facing counterfeits or wholesale demands for authentication, and teams preparing for digital product passports.
-> - **Key lesson:** the scan had to give the customer something beyond a yes or no. Turning it into warranty registration is what made people tap, and that produced the data the brand had never had.
+> - **Key lesson:** the scan has to give the customer something beyond a yes or no. Turning it into warranty registration is what gives people a reason to tap, and that produces the ownership data a brand usually lacks.
 
 ---
 
-## The Client and the Problem
+## The Scenario and the Problem
 
-The client is a US premium leather goods brand with about $25 million in annual revenue. It faced three linked problems:
+In this scenario, a US premium leather goods brand with about $25 million in annual revenue faces three linked problems:
 
-1. **Counterfeits at scale.** Fake versions of its products on Amazon and eBay amounted to roughly 15% of its own sales volume, by the brand's estimate.
-2. **Customer confusion.** Buyers on secondary channels could not tell a real product from a fake, and complaints about fakes damaged the brand.
-3. **Wholesale pressure.** Retail partners were starting to ask for a way to prove authenticity before they would stock the line.
+1. **Counterfeits at scale.** By the brand's own estimate, fake versions of its products on Amazon and eBay amount to roughly 15% of its own sales volume.
+2. **Customer confusion.** Buyers on secondary channels cannot tell a real product from a fake, and complaints about fakes damage the brand.
+3. **Wholesale pressure.** Retail partners are starting to ask for a way to prove authenticity before they will stock the line.
 
-The brand also had almost no post-sale relationship with its customers. Only 12% registered a warranty.
+The brand also has almost no post-sale relationship with its customers. Few buyers register a warranty.
 
 The problem is not unique to this brand. The OECD and the EU Intellectual Property Office estimate that counterfeit goods made up $467 billion of global trade in 2021 ([Global Finance summary of the OECD–EUIPO report](https://gfmag.com/economics-policy-regulation/fake-goods-trade-reaches-467-billion/)).
 
-## What We Built
+## What We Would Build
 
 ### Chip and passport
 
 Every product carries an NFC chip. During production, each chip is paired with an [ERC-721](https://eips.ethereum.org/EIPS/eip-721) token, a unique NFT that serves as the product's digital passport. The passport records the product's model, materials and production batch.
 
-The brand chose Ethereum mainnet rather than a cheaper network on purpose. For a premium brand, the passport's home is part of the message, and Ethereum is the network buyers and resellers recognize.
+The design uses Ethereum mainnet rather than a cheaper network on purpose. For a premium brand, the passport's home is part of the message, and Ethereum is the network buyers and resellers recognize.
 
 ### The customer scan
 
@@ -56,7 +56,7 @@ No app or crypto wallet is needed to check a product.
 
 ### Counterfeit reporting
 
-Failed scans and customer reports go to the brand's team, which reviews them and confirms counterfeits. Over 12 months, 763 counterfeits were confirmed this way. Each confirmed case tells the brand which seller and channel the fake came from.
+Failed scans and customer reports go to the brand's team, which reviews them and confirms counterfeits. Each confirmed case is designed to tell the brand which seller and channel the fake came from, which supports takedown requests.
 
 ## Industry Context: Digital Product Passports
 
@@ -64,27 +64,24 @@ Large luxury groups are moving in the same direction. The Aura Blockchain Consor
 
 Regulation is following. The EU's Ecodesign for Sustainable Products Regulation introduces digital product passports, and the European Commission plans to adopt the delegated act for textiles in Q4 2027 ([European Commission](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en)). The regulation does not require a blockchain, but a brand that already gives each product a digital identity has the foundation to carry the required data.
 
-## Results at 12 Months
+## What to Measure
 
-| Metric | Value |
-|---|---|
-| Products authenticated | 14,200 |
-| Confirmed counterfeits detected | 763 |
-| Customer verification rate | 31% |
-| Warranty registration | 12% → 67% |
-| New wholesale accounts requiring authentication | 12 |
-| Premium pricing achieved | +8% average |
-| Estimated counterfeit market reduction | ~35% |
+No live results are claimed for this illustrative scenario. These are the metrics we would track after launch.
 
-Modeled figures for this illustrative scenario, 12 months after launch. The counterfeit reduction is an assumed estimate, not a measured result.
+| Metric | How to measure it | Why it matters |
+|---|---|---|
+| Products registered | Passports minted and paired with chips | Shows rollout coverage across the range |
+| Customer verification rate | Unique products scanned at least once divided by products sold | Tells you whether buyers actually use the tap |
+| Warranty registration rate | Registrations divided by products sold, before and after rollout | Tests the main reason customers are expected to tap |
+| Confirmed counterfeits | Failed scans and reports confirmed by the brand team, with seller and channel | Feeds takedown requests and shows where fakes come from |
+| Wholesale accounts requiring authentication | Partners whose terms require passport-backed products | Measures whether the system answers wholesale pressure |
+| Price and resale signals | Average selling price and secondary-market listings for authenticated items | Shows whether verified authenticity supports price |
 
-**Development cost:** $78,000. **Timeline:** 18 weeks.
-
-The largest surprise was the warranty number. Before, registration meant filling in a form; now it happens in the same tap that confirms the product is real. For the first time, the brand knows who owns most of its products, which it can use for service, repairs and new launches.
+Cost and timeline depend on product volume, chip choice and integration scope. See [our cost guides](/cost) and [example engagements](/example-engagements).
 
 ## What Other Brands Can Take From This
 
-1. **Give the scan a second job.** Authentication alone gets a one-time check. Warranty registration gets most owners to tap.
+1. **Give the scan a second job.** Authentication alone gets a one-time check. Warranty registration gives owners a reason to tap.
 2. **Use secure NFC chips.** A basic tag that only stores an ID can be copied. Choose chips that prove they are genuine on each tap.
 3. **Let customers check without a wallet.** A web page that opens on tap reaches every buyer, not only crypto users.
 4. **Route failed scans to people.** Confirmed counterfeits, with the seller and channel attached, are what support takedown requests.
@@ -112,19 +109,19 @@ No. The tap opens a web page that shows the result. A wallet is not needed to ve
 
 ### Why Ethereum mainnet instead of a cheaper network?
 
-The brand chose Ethereum for recognition. For a premium product, a passport on the network that buyers and resellers know best supports the brand's message. Cheaper networks work technically, and the choice depends on volume and budget.
+For recognition. For a premium product, a passport on the network that buyers and resellers know best supports the brand's message. Cheaper networks work technically, and the choice depends on volume and budget.
 
-### How were 763 counterfeits detected?
+### How are counterfeits detected?
 
-Failed scans and customer reports were sent to the brand's team, which reviewed each case and confirmed 763 counterfeits in the first 12 months, along with the seller and channel each came from.
+Failed scans and customer reports go to the brand's team, which reviews each case and confirms counterfeits, recording the seller and channel each came from.
 
-### Why did warranty registration rise from 12% to 67%?
+### Why link warranty registration to the authenticity scan?
 
-The authenticity scan also registers the warranty. Customers who tap to check their product can register it in the same step instead of filling in a separate form.
+Customers who tap to check their product can register it in the same step instead of filling in a separate form. The aim is to raise registration and give the brand a direct relationship with owners for service, repairs and new launches.
 
-### What did the system cost and how long did it take?
+### What does a system like this cost?
 
-$78,000 over 18 weeks. See [example engagements](/example-engagements) for other budgets.
+It depends on product volume, chip type and integration scope. See [our cost guides](/cost) and [example engagements](/example-engagements) for typical budgets.
 
 ### Is a digital product passport required by law?
 

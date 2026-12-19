@@ -12,7 +12,7 @@ Files 01-11 as in other blog packages plus registration.json.
 - `data/content-pages/blog-medical-device-traceability-data-validation.json`, `paths.json`
 - `data/content-pages/index.ts`: require line
 - `data/blogs.ts`: listing entry
-- `BlogUrls.md`: URL appended
+- `md/BlogUrls.md`: URL appended
 - Images: `scripts/content-images/pages/blog-medical-device-traceability-data-validation.mjs` -> `public/images/blogs/medical-device-traceability-data-validation/`
 
 ## Owner decisions

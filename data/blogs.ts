@@ -1122,6 +1122,32 @@ export const blogs: BlogMeta[] = [
       },
     ],
   },
+  {
+    slug: "hyperledger-fabric-endorsement-policy-design",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-18",
+    readMinutes: 24,
+    excerpt:
+      "How to turn multi-organization approval requirements into Fabric endorsement policies at chaincode, collection and key level, with an approval matrix and tests.",
+    services: [
+      {
+        label: "Hyperledger Fabric Network Setup",
+        href: "/services/hyperledger-fabric-network-setup",
+        desc: "MSPs, channels, peers and policy deployment.",
+      },
+      {
+        label: "Smart Contract Development",
+        href: "/services/smart-contract-development",
+        desc: "Go chaincode, state-based endorsement and tests.",
+      },
+      {
+        label: "Enterprise Blockchain Governance",
+        href: "/services/enterprise-blockchain-governance",
+        desc: "Decision rights, membership and policy changes.",
+      },
+    ],
+  },
 ];
 
 export const getBlogBySlug = (slug: string) =>

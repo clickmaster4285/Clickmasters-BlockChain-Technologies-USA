@@ -353,7 +353,7 @@ export const templates = [
       title:
         "Smart Contract Template Library — Production-Tested Solidity Patterns",
       description:
-        "These templates represent the baseline architecture we start every project from. They are not copy-paste ready — every production contract requires specification, testing, and independent audit. But they show the correct patterns.",
+        "We start every project from these templates. They are not ready to copy and paste: every contract that goes live still needs a written specification, full testing and an independent audit. What they do show is the right way to structure the code.",
     },
 
     credibility: [
@@ -374,7 +374,7 @@ export const templates = [
       },
       {
         type: "paragraph",
-        text: "Use for: Protocol governance tokens, utility tokens with on-chain voting. Required audit scope: Supply cap enforcement, vote checkpoint correctness, permit signature security.",
+        text: "Use for: governance tokens for a protocol, or utility tokens whose holders vote on-chain. What the audit must check: that minting can never pass the supply cap, that vote checkpoints (the saved record of each holder's voting power at each block) are correct, and that permit signatures (gasless approvals under ERC-2612) cannot be reused or forged.",
       },
       {
         type: "heading",
@@ -390,7 +390,7 @@ export const templates = [
       {
         question: "Can I use these templates directly in production?",
         answer:
-          "No. These templates demonstrate correct patterns but require customization to your specific requirements, comprehensive testing for your specific use case, and independent audit before any production deployment. They are starting points for professional development, not production-ready deployments.",
+          "No. The templates show the right patterns, but you still need to adapt them to your requirements and test them fully for your use case. An independent audit should also review the final code before anything goes live. Treat them as a starting point for professional development work, not as contracts you can deploy as they are.",
       },
     ],
 
@@ -1039,7 +1039,7 @@ export const templates = [
       badge: "TEMPLATE",
       title: "Smart Contract Specification Template — Define Before You Code",
       description:
-        "A smart contract specification document defines every function, state variable, access control rule, and event before development begins. This prevents scope creep, reduces audit findings, and gives auditors a verification baseline.",
+        "A smart contract specification lists every function, state variable, access rule and event before anyone writes code. Writing it first keeps the scope from growing during the build and leads to fewer audit findings. It also gives auditors a clear statement of what the code is supposed to do, so they can check it against that.",
     },
 
     credibility: [
@@ -1253,7 +1253,7 @@ export const templates = [
       badge: "TEMPLATE",
       title: "DeFi Protocol One-Pager Template — Investor-Ready Summary",
       description:
-        "A one-pager is a single page that captures your protocol's entire investment case. Used for: initial investor outreach, conference introductions, ecosystem grant applications.",
+        "A one-pager sums up your protocol's whole investment case on a single page. Teams use it when they first contact investors, when they meet people at conferences and when they apply for ecosystem grants. Fill in each bracketed field below with specific facts about your protocol.",
     },
 
     credibility: [
@@ -2215,7 +2215,7 @@ ORDER BY day DESC`,
     title:
       "Blockchain Project Scope Document Template — Define Before You Build",
     excerpt:
-      "A scope document defines exactly what will be built, preventing scope creep and misaligned expectations. This template is used in every Clickmasters Blockchain Technologies engagement.",
+      "A scope document defines exactly what will be built, preventing scope creep and misaligned expectations. Replace the bracketed fields and the example milestones with your own project's details.",
     category: "Consulting",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -2227,7 +2227,7 @@ ORDER BY day DESC`,
       title:
         "Blockchain Project Scope Document Template — Define Before You Build",
       description:
-        "A scope document defines exactly what will be built, preventing scope creep and misaligned expectations. This template is used in every Clickmasters Blockchain Technologies engagement.",
+        "A scope document defines exactly what will be built, preventing scope creep and misaligned expectations. Replace the bracketed fields and the example milestones with your own project's details.",
     },
 
     credibility: [
@@ -2240,11 +2240,15 @@ ORDER BY day DESC`,
     content: [
       {
         type: "featuredAnswer",
-        text: "A blockchain project scope document template with 6 sections: Project Overview (problem statement, solution summary, success metric, stakeholders), In Scope (smart contracts, frontend/portal, integrations, blockchain network), Out of Scope (explicit exclusions), Deliverables and Acceptance Criteria (TSD approval, testnet deployment, audit, production deployment), Change Order Process (any feature not in scope requires signed change order), Payment Schedule (25% at signing, 25% at TSD approval, 25% at testnet deployment, 25% at production deployment).",
+        text: "A blockchain project scope document template with 6 sections: Project Overview (problem statement, solution summary, success metric, stakeholders), In Scope (smart contracts, frontend/portal, integrations, blockchain network), Out of Scope (explicit exclusions), Deliverables and Acceptance Criteria (TSD approval, testnet deployment, audit, production deployment), Change Order Process (any feature not in scope requires signed change order), Payment Schedule (milestone-based; the template shows an example four-way split to replace with your contract's terms).",
       },
       {
         type: "heading",
         text: "BLOCKCHAIN PROJECT SCOPE DOCUMENT",
+      },
+      {
+        type: "paragraph",
+        text: "How to use this template: replace every field in [square brackets], and change the example weeks, coverage targets and payment split to match your own plan. Both parties should sign the finished document before development starts.",
       },
       {
         type: "paragraph",
@@ -2410,6 +2414,10 @@ ORDER BY day DESC`,
         text: "SECTION 6: PAYMENT SCHEDULE",
       },
       {
+        type: "paragraph",
+        text: "Example only: the split below shows one common milestone structure. Replace the amounts and timing with the terms agreed in your contract.",
+      },
+      {
         type: "table",
         columns: ["Milestone", "Amount", "Due"],
         rows: [
@@ -2435,7 +2443,7 @@ ORDER BY day DESC`,
     id: 32,
     slug: "technical-scope-document-template",
     title:
-      "Blockchain Project Scope Document Template — Define What You Are Building Before You Build It",
+      "Technical Scope Document Template — Contracts, Front End and Integrations",
     excerpt:
       "A scope document answers one question: what specifically are we building, and what are we not building? It prevents the most expensive blockchain project mistake: building the wrong thing.",
     category: "Development",
@@ -2446,7 +2454,7 @@ ORDER BY day DESC`,
     hero: {
       badge: "TEMPLATE",
       title:
-        "Blockchain Project Scope Document Template — Define What You Are Building Before You Build It",
+        "Technical Scope Document Template — Contracts, Front End and Integrations",
       description:
         "A scope document answers one question: what specifically are we building, and what are we not building? It prevents the most expensive blockchain project mistake: building the wrong thing.",
     },
@@ -2835,6 +2843,10 @@ ORDER BY day DESC`,
       },
       {
         type: "paragraph",
+        text: "How to use this template: replace every field in [square brackets] with figures from your own records. Publish only numbers you can source (dashboards, finance reports, audit reports), and get written approval from every organization you name before publication. Delete any row you cannot support rather than estimating it.",
+      },
+      {
+        type: "paragraph",
         text: "Organization: [Company Name] | Industry: [Industry]",
       },
       {
@@ -2872,6 +2884,21 @@ ORDER BY day DESC`,
       },
       {
         type: "heading",
+        text: "SOLUTION AND TECHNOLOGY STACK",
+      },
+      {
+        type: "list",
+        items: [
+          "Network: [chain name; public, permissioned or hybrid; why it was chosen]",
+          "Smart contracts and standards: [e.g. ERC-20, ERC-3643, Fabric chaincode]",
+          "Off-chain components: [backend, indexer, oracle, wallet or custody provider]",
+          "Integrations: [ERP, payment, identity or reporting systems]",
+          "Security: [internal review, test coverage, external audit firm and public report link if any]",
+          "Delivery team: [in-house or vendor, named only with permission]",
+        ],
+      },
+      {
+        type: "heading",
         text: "RESULTS (QUANTIFIED)",
       },
       {
@@ -2897,6 +2924,31 @@ ORDER BY day DESC`,
           "Net annual benefit: $[Z - Y]",
           "Payback period: [months]",
           "3-year NPV: $[calculated]",
+        ],
+      },
+      {
+        type: "heading",
+        text: "LESSONS LEARNED",
+      },
+      {
+        type: "list",
+        items: [
+          "What worked: [decision or practice worth repeating]",
+          "What we would do differently: [specific change]",
+          "Unexpected costs or risks: [what appeared and how it was handled]",
+          "Advice for similar organizations: [one or two concrete recommendations]",
+        ],
+      },
+      {
+        type: "heading",
+        text: "EVIDENCE AND APPROVALS",
+      },
+      {
+        type: "list",
+        items: [
+          "Source for each metric: [system or report, owner, date measured]",
+          "Approval to publish: [name, title, organization, date]",
+          "Public proof, if any: [contract address, announcement, audit report link]",
         ],
       },
     ],

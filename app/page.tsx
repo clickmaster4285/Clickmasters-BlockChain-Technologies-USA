@@ -1,5 +1,4 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
-import { CinematicEntry } from "@/components/landing/CinematicEntry";
 import { Navbar } from "@/components/landing/Navbar";
 import { ScrollProgress } from "@/components/landing/ScrollProgress";
 import { CursorGlow } from "@/components/landing/CursorGlow";
@@ -14,6 +13,10 @@ import { Portfolio } from "@/components/landing/Portfolio";
 import { Process } from "@/components/landing/Process";
 import { Comparison } from "@/components/landing/Comparison";
 import { Testimonials } from "@/components/landing/Testimonials";
+import { SecurityTesting } from "@/components/landing/SecurityTesting";
+import { Evidence } from "@/components/landing/Evidence";
+import { NetworkChoice } from "@/components/landing/NetworkChoice";
+import { Figure } from "@/components/content-page/Blocks";
 import { TechStack } from "@/components/landing/TechStack";
 import { Audience } from "@/components/landing/Audience";
 import { FAQ } from "@/components/landing/FAQ";
@@ -30,7 +33,7 @@ export const generateMetadata = () =>
   createPageMetadata({
     title: "Blockchain Development Company | Clickmasters",
     description:
-      "Explore blockchain development services for smart contracts, decentralized applications, and Web3 products.",
+      "Blockchain development company building custom smart contracts, dApps, wallets and private enterprise networks, from architecture to launch and support.",
     path: "/",
     image: heroSide,
   });
@@ -38,50 +41,82 @@ export const generateMetadata = () =>
 export default function Index() {
   return (
     <div className="min-h-screen bg-background text-foreground">
-      <CinematicEntry />
       <ScrollProgress />
       <CursorGlow />
       <Navbar />
       <main>
         <Hero />
         <TrustedMarquee />
-        <Reveal>
+        <Reveal className="cv-auto">
           <ProductionIntro />
         </Reveal>
-        <Reveal>
+        <Reveal className="cv-auto">
           <Services />
         </Reveal>
-        <Reveal>
+        <Reveal className="cv-auto">
           <Dominate />
         </Reveal>
-        <Reveal>
+        <Reveal className="cv-auto">
           <Benefits />
         </Reveal>
-        <Reveal>
+        <Reveal className="cv-auto">
           <WhyChooseAgency />
         </Reveal>
-        <Reveal>
+        <Reveal className="cv-auto">
           <Audience />
         </Reveal>
-        <Reveal>
+        <Reveal className="cv-auto">
           <Portfolio />
-        </Reveal>  
-        <Reveal>
+        </Reveal>
+        <Reveal className="cv-auto">
           <Comparison />
         </Reveal>
-         <Reveal>
+        <Reveal className="cv-auto">
           <Process />
         </Reveal>
-        <Reveal>
+        <Reveal className="cv-auto">
+          <SecurityTesting
+            figure={
+              <Figure
+                block={{
+                  t: "img",
+                  src: "/images/blockchain-development-services/smart-contract-security-layers.webp",
+                  alt: "Smart contract security layers: secure design, coding, testing, audit and monitoring",
+                  w: 1600,
+                  h: 900,
+                }}
+              />
+            }
+          />
+        </Reveal>
+        <Reveal className="cv-auto">
           <Testimonials />
         </Reveal>
-        <Reveal>
+        <Reveal className="cv-auto">
+          <Evidence />
+        </Reveal>
+        <Reveal className="cv-auto">
           <TechStack />
         </Reveal>
-        <Reveal>
+        <Reveal className="cv-auto">
+          <NetworkChoice
+            figure={
+              <Figure
+                block={{
+                  t: "img",
+                  src: "/images/blockchain-development-services/blockchain-network-comparison.webp",
+                  alt: "Comparison of public, Layer 2 and permissioned blockchain networks by openness and privacy",
+                  w: 1600,
+                  h: 900,
+                }}
+              />
+            }
+          />
+        </Reveal>
+        <Reveal className="cv-auto">
           <FAQ />
         </Reveal>
-        <Reveal>
+        <Reveal className="cv-auto">
           <FinalCTA />
         </Reveal>
       </main>

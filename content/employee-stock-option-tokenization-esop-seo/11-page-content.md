@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "asset tokenization platform" / "asset tokenizat
 Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No clients, cap table providers or transfer agents claimed. Price: labelled starting points copied from /cost/asset-tokenization-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, "compliant". Not legal, tax or securities advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
-# Employee Stock Option Tokenization: On-Chain Equity Records, Vesting and Token Grants
+# Employee Stock Option Tokenization: On-Chain Equity and Vesting
 
 **ESOP tokenization means keeping a company's employee equity records on a blockchain: the stock ledger, option and RSU grants, vesting schedules, exercises and the transfer rules that apply to each share, and, for crypto-native teams, grants of the network's own tokens. We build those systems for US companies so the on-chain record stays in step with the board approvals, the plan documents and the tax and securities rules behind them. A token does not change what an option or a share is in law, and nothing on this page is legal, tax or securities advice.**
 

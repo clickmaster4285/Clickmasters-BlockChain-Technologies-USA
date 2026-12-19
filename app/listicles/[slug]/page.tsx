@@ -26,10 +26,11 @@ import ContentPage from "@/components/content-page/ContentPage";
 import { getContentPage } from "@/data/content-pages";
 
 // Every slug comes from the data file and is pre-rendered at build time;
-// unknown slugs 404 without rendering. Pages refresh in the background every
-// 5 minutes (matches the ERP/CMS overlay cache), never per request.
+// unknown slugs 404 without rendering. Pages refresh in the background once a
+// day (matches CMS_REVALIDATE_SECONDS, the ERP/CMS overlay cache; segment
+// config must be a literal), never per request. ERP edits revalidate by tag.
 export const dynamicParams = false;
-export const revalidate = 300;
+export const revalidate = 86400;
 
 export async function generateStaticParams() {
   return getAllListicles().map((item) => ({

@@ -1,6 +1,5 @@
-import Image from "next/image";
 import { getContentPage } from "@/data/content-pages";
-import { caseStudyImageProps } from "@/lib/case-study-image";
+import CaseStudyCover from "@/components/case-studies/CaseStudyCover";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
@@ -72,7 +71,7 @@ export default function CaseStudyLibrary() {
     <div className="mt-6">
       <p className="text-sm text-slate-500">
         {total} illustrative case studies in {groups.length} industries. Each is
-        a worked scenario with modeled figures, not a verified client result.
+        a worked design scenario, not a verified client result.
       </p>
 
       {groups.map((group) => (
@@ -89,11 +88,9 @@ export default function CaseStudyLibrary() {
                 >
                   {item.image && (
                     <div className="relative aspect-[16/8] overflow-hidden bg-slate-100">
-                      <Image
-                        {...caseStudyImageProps(item.image, "card")}
+                      <CaseStudyCover
+                        src={item.image}
                         alt={titleAlt(item.title, "cover image")}
-                        width={1600}
-                        height={900}
                         sizes="(max-width: 640px) 100vw, 40vw"
                         className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                       />

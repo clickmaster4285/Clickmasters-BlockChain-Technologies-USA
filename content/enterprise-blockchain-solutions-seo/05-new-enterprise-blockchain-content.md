@@ -2,7 +2,7 @@
 
 **URL (unchanged):** https://clickmastersblockchaintechnologies.com/services/enterprise-blockchain-solutions
 **SEO title:** Enterprise Blockchain Solutions & Development | ClickMasters
-**Meta description:** Enterprise blockchain solutions for multi-party processes: consulting, Hyperledger Fabric and Besu networks, ERP integration, security and operations. Talk to our team.
+**Meta description:** Enterprise blockchain solutions: permissioned Fabric and Besu networks, identity and access, ERP integration, security, scaling and operations.
 
 > **Editor notes**
 > - Text in `[CONFIRM: …]` brackets is an internal note for the ClickMasters team. Resolve or delete every one before publishing. None of them should appear on the live page.
@@ -15,9 +15,9 @@
 
 # Enterprise Blockchain Solutions for Processes That Cross Company Lines
 
-When your organization, its suppliers, banks, insurers or regulators each keep their own version of the same transaction, someone pays for the gap. That cost shows up as reconciliation teams, disputed invoices, slow audits and paperwork that nobody fully trusts.
+When your organization, its suppliers, banks, insurers or regulators each keep their own version of the same transaction, someone pays for the gap in reconciliation teams, disputed invoices and slow audits. As an enterprise blockchain development company, we replace those parallel records with one shared ledger that every party can check.
 
-ClickMasters designs, builds and integrates permissioned blockchain networks that give every authorized participant one shared, tamper-evident record, while each party still controls what it shares. We work on Hyperledger Fabric, Hyperledger Besu and other proven enterprise ledgers, connect them to the ERP, finance and operations systems your teams already use, and hand them over with the runbooks needed to operate them in production.
+We design, build and integrate private, permissioned blockchain networks that give every authorized participant one shared, tamper-evident record, while each party still controls what it shares. We work on Hyperledger Fabric, Hyperledger Besu and other proven enterprise ledgers, connect them to the ERP, finance and operations systems your teams already use, and hand them over with the runbooks needed to operate them in production.
 
 **[Book a discovery call](/contact)**  ·  [See if blockchain fits your use case](#is-blockchain-right)
 
@@ -97,7 +97,7 @@ Before any code, we map the business process end to end. We identify which parti
 
 ### Blockchain Architecture and Platform Selection
 
-We define the network topology, node ownership, consensus model, identity scheme, data placement (on-chain vs off-chain) and integration points. Then we choose the platform that fits those requirements, not the one we happen to prefer. The deliverable is an architecture document your security, infrastructure and compliance teams can review before you commit to a build.
+Enterprise blockchain architecture comes before platform choice. We define the network topology, node ownership, consensus model, identity scheme, data placement (on-chain vs off-chain) and integration points. Then we choose the platform that fits those requirements, not the one we happen to prefer. The deliverable is an architecture document your security, infrastructure and compliance teams can review before you commit to a build.
 
 ### Permissioned and Private Blockchain Development
 
@@ -199,6 +199,16 @@ A pilot can run on a few containers. A production network shared by several comp
 - **Observability:** metrics, logs and alerts for block production, endorsement failures, peer health and certificate expiry. An expired certificate is one of the most common causes of enterprise network outages.
 - **Incident response:** agreed procedures, across member organizations, for node failure, key or certificate compromise, and a disputed transaction.
 
+### Planning for Scale and Performance
+
+Throughput on a permissioned network depends on design choices more than on the platform's headline benchmark, so we measure it for your workload instead of quoting a vendor figure.
+
+- **Endorsement and consensus:** in Fabric, every extra organization required to endorse a transaction adds work and latency. In Besu with QBFT, block time and the number of validators set the pace, and BFT message traffic grows as validators are added.
+- **Contract and state design:** small, focused transactions and keys that don't collide scale better than large shared records that every transaction updates. In Fabric, CouchDB supports rich queries but is slower than LevelDB, so the choice is made per network.
+- **Reads off the ledger:** dashboards, reports and search run against an off-chain query database kept in sync from ledger events, not against the peers that process transactions.
+- **Load testing before commitments:** we test with representative transactions, using tools such as Hyperledger Caliper, before agreeing service levels with members, and repeat the test after major upgrades.
+- **Growth in members:** onboarding a new organization means new nodes, certificates and policy updates, so the runbook and governance rules cover it from the first release.
+
 ---
 
 <a id="integration"></a>
@@ -225,6 +235,7 @@ Integration is usually where enterprise blockchain projects spend the most effor
 A blockchain is tamper-evident, not invulnerable. Most real-world incidents come from weak key management, faulty contract logic, misconfigured access or poorly run infrastructure, not from the cryptography itself. Our security approach covers each of those layers.
 
 - **Identity management:** every user, application and node is tied to a certificate issued under the member organization's control, so every transaction is attributable.
+- **Staff sign-in and single sign-on:** employees log in to the application through your existing identity provider, such as Microsoft Entra ID or Okta, over OpenID Connect or SAML. The application then acts on the ledger in one of two ways. Each user can have their own ledger certificate, issued by your organization's certificate authority: attribution is strongest, but you manage many more certificates. Or the application can sign with its own service identity and record the user's ID and role in each transaction: this is simpler, but attribution then depends on the application's logs. We choose with your auditors, based on how individual actions must be proven.
 - **Access control and network permissions:** node-level and account-level permissioning decide who can join, transact or read. In Fabric, endorsement policies and certificate attributes enforce role-based rules inside contracts.
 - **Data privacy by design:** sensitive and personal data stays off-chain, with only hashes or references on the ledger. Fabric's private data collections or network segmentation restrict visibility further. This matters for erasure rights under laws such as GDPR, because data written to a ledger cannot simply be deleted.
 - **Smart contract and chaincode testing:** unit and integration tests, static analysis, peer review and tests for non-deterministic behavior. For high-value logic, we recommend an independent third-party audit.

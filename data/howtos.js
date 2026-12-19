@@ -170,7 +170,7 @@ export const howTos = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Setting up Hyperledger Fabric requires: prerequisites (Docker, Docker Compose, Fabric binaries), defining network structure, generating crypto material, creating channel artifacts, starting the network, creating and joining channels, and deploying chaincode. The most common deployment mistake is not testing certificate expiry rotation before going to production — certificates expire after 1 year and rotation requires careful coordination.",
+        text: "To set up Hyperledger Fabric, first install Docker, Docker Compose and the Fabric binaries. Then plan which organizations and channels the network will have. Generate the certificates and keys each node needs (the crypto material), create the channel's first block, start the containers, join the peers to the channel and deploy your chaincode (Fabric's name for smart contracts). The most common mistake is going live without testing how certificates are renewed. Certificates expire after 1 year, and replacing them on a running network takes careful coordination.",
       },
       {
         type: "heading",
@@ -198,13 +198,13 @@ export PATH=$PATH:$(pwd)/fabric-samples/bin`,
       },
       {
         type: "paragraph",
-        text: "Before running any commands, document your network:",
+        text: "Before you run any commands, write down how the network will be laid out:",
       },
       {
         type: "list",
         items: [
           "How many organizations?",
-          "What is each org's MSP ID?",
+          "What is each org's MSP ID (the name Fabric uses to identify its members)?",
           "Which org runs the ordering service?",
           "What channels will exist?",
           "What chaincode will run on each channel?",
@@ -253,7 +253,8 @@ cryptogen generate --config=./crypto-config.yaml`,
         type: "codeBlock",
         language: "bash",
         code: `# configtx.yaml: defines organizations, policies and the application channel profile
-# Fabric 3.x has no system channel (it is deprecated in 2.5), so there is no
+# Fabric 2.5 uses channel participation (the system channel is deprecated in 2.5
+# and removed in 3.x), so there is no
 # orderer system genesis block. Create the application channel's genesis block:
 configtxgen -profile TwoOrgsApplicationGenesis -outputBlock ./channel-artifacts/mychannel.block -channelID mychannel`,
       },
@@ -364,7 +365,7 @@ peer chaincode query \
       {
         question: "What is the most common Fabric deployment mistake?",
         answer:
-          "Not testing certificate expiry rotation before going to production. Fabric certificates expire (default: 1 year for enrollment certs). Certificate rotation in production requires careful coordination across all peers and orderers. Test your certificate rotation procedure in staging before your first production cert expires.",
+          "Going to production without testing how expired certificates are replaced. Fabric certificates expire, and enrollment certificates last 1 year by default. Replacing them on a live network means coordinating every peer and orderer, or nodes stop trusting each other. Rehearse the full renewal steps in a staging network before your first production certificate expires.",
       },
     ],
 
@@ -6380,7 +6381,7 @@ contract TokenLock is ReentrancyGuard, Ownable {
     content: [
       {
         type: "featuredAnswer",
-        text: "Blockchain monitoring requires 3 layers: Tenderly Alerts (transaction-level — webhook alerts for large withdrawals, $99/month), The Graph (historical query monitoring — detect anomalies like large withdrawals and rapid repayments, $0–$49/month), and On-Chain Circuit Breakers (automated pause on threshold exceedance). Total monitoring cost: ~$200–$350/month. With Tenderly webhooks, exploits can be detected in 1-3 minutes; with automated circuit breakers, in milliseconds.",
+        text: "Blockchain monitoring works best in 3 layers. Tenderly Alerts watch single transactions and send a webhook when, for example, a large withdrawal happens ($99/month). The Graph lets you query past activity to spot unusual patterns, such as large withdrawals or rapid repayments ($0–$49/month). An on-chain circuit breaker pauses the contract on its own when activity passes a limit you set. The full stack costs about $200–$350/month. Tenderly webhooks can flag an exploit in 1-3 minutes; an automated circuit breaker reacts in milliseconds.",
       },
       {
         type: "heading",
@@ -6388,7 +6389,7 @@ contract TokenLock is ReentrancyGuard, Ownable {
       },
       {
         type: "paragraph",
-        text: "Tenderly provides real-time transaction simulation, alerting, and debugging for EVM contracts.",
+        text: "Tenderly lets you simulate transactions, receive alerts as they happen and debug EVM contracts. The example below sends an alert whenever someone withdraws more than $100,000 in USDC.",
       },
       {
         type: "codeBlock",
@@ -6522,27 +6523,27 @@ contract CircuitBreaker is Ownable {
           [
             "Tenderly (Team plan)",
             "$99/month",
-            "Transaction alerts, simulation, debugging",
+            "Alerts on single transactions, simulation and debugging",
           ],
           [
             "Forta (self-hosted)",
             "Free (pay per detection agent)",
-            "Automated threat detection",
+            "Bots that scan transactions for known threats",
           ],
           [
             "The Graph (Subgraph Studio on the decentralized network; the hosted service closed in June 2024)",
             "$0–$49/month (first 100K queries a month free, then $2 per 100K, Dec 2026)",
-            "Historical query anomaly detection",
+            "Queries over past activity to find unusual patterns",
           ],
           [
             "PagerDuty",
             "$21/user/month",
-            "On-call rotation for security alerts",
+            "Routes security alerts to whoever is on call",
           ],
           [
             "Uptime monitoring",
             "$20–$50/month",
-            "RPC endpoint, front-end availability",
+            "Checks that your RPC endpoint and front end are up",
           ],
           ["Total monthly", "~$200–$350", "Full monitoring stack"],
         ],
@@ -6554,7 +6555,7 @@ contract CircuitBreaker is Ownable {
         question:
           "How quickly can an exploit be detected with proper monitoring?",
         answer:
-          "With Tenderly webhook alerts: typically 1–3 minutes from the first suspicious transaction (webhook latency + manual review). With automated circuit breakers: milliseconds (the protocol pauses itself before the next block). The difference: automated circuit breakers are faster but require defining the anomaly threshold correctly in advance; Tenderly alerts require human decision-making but can catch more novel patterns.",
+          "With Tenderly webhook alerts, it typically takes 1–3 minutes from the first suspicious transaction. That time covers the webhook delay plus a person reviewing the alert. With an automated circuit breaker, it takes milliseconds, because the protocol pauses itself before the next block. The trade-off: a circuit breaker is faster, but you must set the right limit in advance. Tenderly alerts need a person to decide what to do, but that person can spot new attack patterns a fixed limit would miss.",
       },
     ],
 

@@ -938,9 +938,9 @@ function InvalidResult() {
         !
       </span>
 
-      <h2 className="mt-5 text-xl font-semibold text-white">
+      <p className="mt-5 text-xl font-semibold text-white">
         Enter valid exchange data
-      </h2>
+      </p>
 
       <p className="mt-3 text-sm leading-7 text-white/50">
         Trades per day and average trade size must be greater than zero. Fee,

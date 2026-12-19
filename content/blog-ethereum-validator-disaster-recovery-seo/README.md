@@ -29,7 +29,7 @@
 - `data/content-pages/blog-ethereum-validator-disaster-recovery.json` and `paths.json`
 - `data/content-pages/index.ts`: require line
 - `data/blogs.ts`: listing entry
-- `BlogUrls.md`: URL appended
+- `md/BlogUrls.md`: URL appended
 - Images: `scripts/content-images/pages/blog-ethereum-validator-disaster-recovery.mjs` writes to `public/images/blogs/ethereum-validator-disaster-recovery/`
 
 ## Owner decisions

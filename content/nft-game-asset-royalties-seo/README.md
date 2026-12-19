@@ -28,7 +28,7 @@ Images: `scripts/content-images/pages/nft-game-asset-royalties.mjs` → `public/
 
 - **SEO title (57):** NFT Royalties for Game Assets and Creators | Clickmasters (was "NFT Royalties for Game Assets | Clickmasters" with the H1 as description)
 - **Meta description (153):** NFT royalties for game assets: ERC-2981 item royalties, in-game markets that enforce them, UGC creator shares, and what outside marketplaces pay in 2026.
-- **H1:** NFT Royalties for Game Assets: In-Game Markets, Creator Shares and ERC-2981
+- **H1:** NFT Royalties for Game Assets: In-Game Markets and ERC-2981
 
 ## Key decisions
 

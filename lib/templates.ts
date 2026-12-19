@@ -100,6 +100,10 @@ export function estimateTemplateReadTime(item: TemplateItem) {
 }
 
 export function getTemplateCTA(item: TemplateItem) {
+  // No template has a downloadable file, so "Download …" buttons used to send
+  // readers to the /templates index. Point them at the on-page template (with
+  // its working "Copy Structure" button) and say what actually happens.
+  const isDownload = /^download\b/i.test(item?.cta?.secondaryText ?? "");
   return {
     title: item?.cta?.title || "Need a custom version of this template?",
 
@@ -109,11 +113,14 @@ export function getTemplateCTA(item: TemplateItem) {
 
     primaryText: item?.cta?.primaryText || "Use This Template",
 
-    secondaryText: item?.cta?.secondaryText || "Explore More Templates",
+    secondaryText: isDownload
+      ? "View and copy the full template"
+      : item?.cta?.secondaryText || "Explore More Templates",
 
     href: item?.cta?.primaryHref || item?.cta?.href || "/contact",
 
-    secondaryHref: item?.cta?.secondaryHref || "/templates",
+    secondaryHref:
+      item?.cta?.secondaryHref || (isDownload ? "#template" : "/templates"),
   };
 }
 

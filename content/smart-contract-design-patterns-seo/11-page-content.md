@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "smart contract upgrade patterns" / UUPS vs tran
 Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No clients or past projects claimed. Named products (Uniswap Permit2, Harvest, Parity) are public examples only; OpenZeppelin and Chainlink are listed partners (/partners). Price: labelled starting points copied from /cost/smart-contract-development-cost. Code samples compiled with solc 0.8.28 and OpenZeppelin Contracts 5.4.0; labelled illustrative, not tested or audited. External facts are dated and sourced (file 06).
 -->
 
-# Smart Contract Design Patterns: Access Control, Reentrancy, Upgrades and Oracles
+# Smart Contract Design Patterns: Access Control, Upgrades and Oracles
 
 **Smart contract design patterns are reusable answers to problems every contract that holds value runs into: who may change it, how it pays out without being re-entered, how it is fixed or stopped, how it reads prices it cannot trust, and how it deploys many copies cheaply. This page sets out the patterns we use in Solidity with OpenZeppelin Contracts 5.x, when each one fits, the anti-patterns we remove, and short code sketches that compile. A pattern is not a substitute for an independent audit.**
 

@@ -144,7 +144,7 @@ export default function ListicleContent({
                             <div className="grid h-10 w-10 place-items-center rounded-full bg-amber-base font-bold text-bg-base">
                               {i + 1}
                             </div>
-                            <h2 className="text-lg font-black">{step.title}</h2>
+                            <h3 className="text-lg font-black">{step.title}</h3>
                           </div>
 
                           <p className="leading-7 text-silver">

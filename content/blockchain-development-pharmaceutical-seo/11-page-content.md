@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "blockchain development for supply chain" / "sup
 Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; partners Trail of Bits, Certora, AWS, Cooley LLP (real, /partners). Owner to confirm: DSCSA and pharmaceutical engagements as an offered service, EPCIS / serialization-system and VRS integration experience, GMP computerized-system validation support (file 10 §5). Not used: client names, prices beyond the published cost guide, team size, NDA or fixed-price promises. We are engineers, not a regulatory consultancy, a VRS or EPCIS provider, a 3PL or a law firm. Not legal or regulatory advice. External facts are dated and sourced (file 06).
 -->
 
-# Pharmaceutical Blockchain Development: DSCSA Tracing, Product Verification and GMP Records
+# Pharmaceutical Blockchain Development: DSCSA Tracing and GMP Records
 
 **Pharmaceutical blockchain is a shared, permissioned record that lets manufacturers, repackagers, wholesale distributors and dispensers agree on what happened to a drug package without handing their data to one company's system: who verified a product identifier and what the answer was, how a saleable return was matched to its transaction data, which steps a suspect product investigation took, and whether a batch record has changed since release. We build these records for US pharmaceutical companies and the software firms that serve them, on top of the GS1 EPCIS exchange the Drug Supply Chain Security Act (DSCSA) already expects, and we tell you when that exchange is enough on its own.**
 

@@ -2215,3 +2215,158 @@
   .cms-pad { padding-top: var(--cms-pt); padding-bottom: var(--cms-pb); }
 }
 .cms-surface-primary .cms-btn-primary { color: #92400e; }
+
+
+/*
+ * Content-page block styles (components/content-page/Blocks.tsx). Each rule
+ * @applies exactly the utilities the elements carried inline. A long article
+ * repeats these hundreds of times, and every class string is sent twice
+ * (HTML + RSC payload), so short names cut 15-20% of the page weight
+ * (Dec 2026 audit PF-05). Parent [&_p]:… overrides still win: they are
+ * utilities, a later layer.
+ */
+@layer components {
+  .cp-p {
+    @apply my-4 text-[1.02rem] leading-8 text-text-secondary;
+  }
+  .cp-b {
+    @apply font-semibold text-text-primary;
+  }
+  .cp-a {
+    @apply font-medium text-amber-700 underline decoration-amber-base/30 underline-offset-[3px] transition-colors hover:text-amber-900 hover:decoration-amber-base;
+  }
+  .cp-code {
+    @apply rounded-md border border-amber-base/15 bg-amber-base/[0.07] px-1.5 py-0.5 font-mono text-[0.86em] text-amber-800;
+  }
+  /* List markers are ::before boxes placed where the old flex layout put
+     its marker element (number: 28px badge, 2px down, 16px gap; dot: 6px,
+     11px down, 12px gap), so list items need no wrapper elements. */
+  .cp-oli {
+    @apply relative min-h-[30px] pl-11 leading-7 text-text-secondary;
+  }
+  .cp-oli::before {
+    content: attr(data-n);
+    @apply absolute top-0.5 left-0 flex h-7 w-7 items-center justify-center rounded-full bg-amber-base/10 text-xs font-bold text-amber-700 ring-1 ring-amber-base/25;
+  }
+  .cp-uli {
+    @apply relative pl-[18px] leading-7 text-text-secondary;
+  }
+  .cp-uli::before {
+    content: "";
+    @apply absolute top-[11px] left-0 h-1.5 w-1.5 rounded-full bg-amber-base;
+  }
+  .cp-uli-n::before {
+    @apply bg-silver-mid;
+  }
+  .cp-tr {
+    @apply border-t border-slate-200 odd:bg-white even:bg-slate-50/70;
+  }
+  .cp-rh {
+    @apply px-4 py-3.5 align-top font-semibold text-text-primary;
+  }
+  .cp-td {
+    @apply px-4 py-3.5 align-top leading-6 text-text-secondary;
+  }
+  /* Table, figure and footer-link classes repeated many times per page
+     (Blocks.tsx, Footer.tsx); moved here for the same HTML/RSC-payload
+     weight reason as the other cp-* classes (Dec 2026, HTML size). */
+  .cp-th {
+    @apply px-4 py-3.5 font-semibold;
+  }
+  .cp-tbl {
+    @apply my-8 overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm;
+  }
+  .cp-fig {
+    @apply my-8 overflow-hidden rounded-2xl border border-slate-200 bg-[#0a1020] shadow-[0_20px_50px_-24px_rgba(15,23,42,0.45)];
+  }
+  .ft-link {
+    @apply text-[14px] text-slate-400 transition-colors outline-none hover:text-amber-300 focus-visible:text-amber-300;
+  }
+  /* Section cards, headings, FAQ items and related links (ContentPage.tsx,
+     Blocks.tsx): same utilities as before, moved here for the same reason
+     (Dec 2026 remediation, T7 HTML weight). `group` stays on the element. */
+  .cp-sec {
+    @apply relative scroll-mt-28 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-[border-color,box-shadow] duration-300 hover:border-amber-base/35 hover:shadow-md md:p-8;
+  }
+  .cp-num {
+    @apply inline-flex h-8 min-w-8 items-center justify-center rounded-full bg-amber-50 px-2 font-mono text-xs font-bold text-amber-700 ring-1 ring-amber-base/15;
+  }
+  .cp-h2 {
+    @apply mt-4 text-2xl font-extrabold leading-tight tracking-tight text-text-primary md:text-3xl;
+  }
+  .cp-h3 {
+    @apply mt-10 scroll-mt-28 text-xl font-bold tracking-tight text-text-primary md:text-[1.35rem];
+  }
+  .cp-h4 {
+    @apply mt-7 scroll-mt-28 text-lg font-bold tracking-tight text-text-primary;
+  }
+  .cp-faq {
+    @apply rounded-2xl border border-slate-200 bg-white shadow-sm transition-colors open:border-amber-base/40;
+  }
+  .cp-faq-s {
+    @apply flex cursor-pointer list-none items-center justify-between gap-4 p-5;
+  }
+  .cp-faq-s::-webkit-details-marker {
+    display: none;
+  }
+  .cp-faq-q {
+    @apply text-base font-semibold leading-6 text-text-primary md:text-lg;
+  }
+  .cp-faq-i {
+    @apply h-5 w-5 shrink-0 text-amber-600 transition-transform group-open:rotate-180;
+  }
+  .cp-faq-a {
+    @apply border-t border-slate-100 px-5 pb-2;
+  }
+  .cp-faq-a > :first-child {
+    @apply mt-4;
+  }
+  .cp-rel {
+    @apply flex h-full items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4 text-sm font-semibold text-text-primary shadow-sm transition-colors hover:border-amber-base/50 hover:text-amber-800;
+  }
+  .cp-rel-i {
+    @apply h-4 w-4 shrink-0 text-silver-base group-hover:text-amber-600;
+  }
+}
+
+/*
+ * /services hub cards (components/service/ServiceCard.tsx): the same
+ * utilities the card carried inline, moved here because the hub renders
+ * 100+ cards (Dec 2026 audit PF-05). The arrow is lucide's arrow-right drawn
+ * as a CSS mask, so it no longer ships as a client icon per card.
+ */
+@layer components {
+  .svc-link {
+    @apply block h-full rounded-2xl focus:outline-none focus-visible:ring focus-visible:ring-amber-base;
+  }
+  .svc-card {
+    @apply flex h-full flex-col rounded-2xl border border-border bg-surface p-6;
+  }
+  .svc-eyebrow {
+    @apply font-mono text-xs text-primary;
+  }
+  .svc-title {
+    @apply mt-3 text-xl font-semibold;
+  }
+  .svc-short {
+    @apply mt-3 text-sm text-muted-foreground;
+  }
+  .svc-more {
+    @apply mt-auto inline-flex items-center gap-2 pt-4 text-sm font-semibold text-amber-base;
+  }
+  .svc-more::after {
+    content: "";
+    @apply h-4 w-4 shrink-0 bg-current;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14'/%3E%3Cpath d='m12 5 7 7-7 7'/%3E%3C/svg%3E")
+      center / contain no-repeat;
+  }
+}
+
+/* Dec 2026 remediation, C6 homepage TBT: below-the-fold homepage sections skip
+   style/layout/paint until they near the viewport. The first full-page layout
+   was a single ~1.6 s long task on throttled mobile. `auto` remembers each
+   section's real height once rendered, so the scrollbar stays stable. */
+.cv-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 900px;
+}

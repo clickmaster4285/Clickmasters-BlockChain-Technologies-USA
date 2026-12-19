@@ -148,12 +148,12 @@ export default function TemplateContent({ item }: { item: TemplateItem }) {
 
               case "subheading":
                 return (
-                  <h2
+                  <h3
                     key={index}
                     className="text-xl font-black leading-tight text-text-primary sm:text-2xl"
                   >
                     {block.text}
-                  </h2>
+                  </h3>
                 );
 
               case "paragraph":
@@ -247,9 +247,9 @@ export default function TemplateContent({ item }: { item: TemplateItem }) {
 
                                 <div className="min-w-0 flex-1">
                                   {title && (
-                                    <h2 className="font-black text-text-primary transition-colors group-hover:text-amber-base">
+                                    <h3 className="font-black text-text-primary transition-colors group-hover:text-amber-base">
                                       {title}
-                                    </h2>
+                                    </h3>
                                   )}
 
                                   <p
@@ -305,9 +305,9 @@ export default function TemplateContent({ item }: { item: TemplateItem }) {
                               </span>
 
                               <div>
-                                <h2 className="text-lg font-black text-text-primary transition-colors group-hover:text-amber-base">
+                                <h3 className="text-lg font-black text-text-primary transition-colors group-hover:text-amber-base">
                                   {step.title || `Step ${stepIndex + 1}`}
-                                </h2>
+                                </h3>
 
                                 <p className="mt-3 text-sm leading-7 text-text-secondary md:text-base">
                                   {step.description || step.text}
