@@ -138,6 +138,16 @@ export default function CalculatorHero({
                   icon={CalendarDays}
                 />
               )}
+
+              {calculator.dateModified &&
+                calculator.dateModified.slice(0, 10) >
+                  (calculator.date ?? "").slice(0, 10) && (
+                  <MetaItem
+                    label="Updated"
+                    value={formatDate(calculator.dateModified)}
+                    icon={CalendarDays}
+                  />
+                )}
             </div>
           </div>
 
@@ -176,7 +186,7 @@ function Breadcrumb({ title }: { title: string }) {
       aria-label="Breadcrumb"
       className="mb-6 flex min-w-0 flex-wrap items-center gap-2 text-sm text-silver"
     >
-      <Link href="/" className="transition-colors hover:text-amber-base">
+      <Link href="/" prefetch={false} className="transition-colors hover:text-amber-base">
         Home
       </Link>
 

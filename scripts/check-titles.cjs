@@ -6,7 +6,7 @@
  *   - titles longer than 60 characters               → exit code 1
  *   - titles wider than 561px (Arial 20px estimate)  → exit code 1
  *     (what SEO crawlers report as "title too long")
- *   - titles without the " | Clickmasters" brand     → exit code 1
+ *   - titles without the " | ClickMasters" brand     → exit code 1
  *   - titles cut with an ellipsis                    → warning
  *
  * Usage: npm run build && npm run check:titles
@@ -21,7 +21,7 @@ const APP_DIR = path.join(__dirname, "..", ".next", "server", "app");
 const MAX_LENGTH = 60;
 /** Search results truncate titles wider than ~561px (Arial 20px). */
 const MAX_PIXELS = 561;
-const BRAND = /\| Clickmasters$/;
+const BRAND = /\| ClickMasters$/;
 
 // Arial glyph widths (1/1000 em) used to estimate rendered title width.
 const GLYPH = {

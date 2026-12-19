@@ -2,13 +2,13 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: inner page of the "Why ClickMasters › Our Difference" pillar (/services/clickmasters-difference)
-SEO title: Why Choose ClickMasters: Reasons to Verify | Clickmasters
+SEO title: Why Choose ClickMasters: Reasons to Verify | ClickMasters
 Meta description: Why choose ClickMasters for blockchain development: seven reasons you can check, how we compare with your other options, and when we're not the right fit.
 URL: /services/why-choose-clickmasters
 Breadcrumb: Home › Services › Why Choose ClickMasters
 Primary keyword: why choose ClickMasters
 Not targeted (owned elsewhere): "blockchain development partner" (pillar), "blockchain development company" (homepage), "hire blockchain developers" (/hire), "questions to ask before hiring a blockchain firm" (listicle).
-No [CONFIRM] items are in this file. Company claims: approved "since 2022" and "1,000+ projects"; delivery commitments published on the homepage; site policies published on the engineering pillar (client owns repositories, deployer wallets and multisig; independent audit of a frozen commit; four ways to work; not-the-right-fit list). NOT used: NDA before the first meeting (rejected 5 Dec 2026), "fixed price after discovery"/"fixed-price scoping" (unconfirmed), "independent-style", awards, client names, ratings, reviews, team size, location. No Clickmasters prices are quoted.
+No [CONFIRM] items are in this file. Company claims: approved "since 2022" and "1,000+ projects"; delivery commitments published on the homepage; site policies published on the engineering pillar (client owns repositories, deployer wallets and multisig; independent audit of a frozen commit; four ways to work; not-the-right-fit list). NOT used: NDA before the first meeting (rejected 5 Dec 2026), "fixed price after discovery"/"fixed-price scoping" (unconfirmed), "independent-style", awards, client names, ratings, reviews, team size, location. No ClickMasters prices are quoted.
 -->
 
 # Why Choose ClickMasters for Blockchain Development

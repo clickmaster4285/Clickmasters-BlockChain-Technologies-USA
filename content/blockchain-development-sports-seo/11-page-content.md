@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page (no nav item). Sector page for sports organizations; sits beside /industries/blockchain-development-media (music, film, live events) and /industries/blockchain-development-gaming (games), and links down to the NFT build page for contract work.
-SEO title: Blockchain for Sports: Fan Tokens, Ticketing | Clickmasters
+SEO title: Blockchain for Sports: Fan Tokens, Ticketing | ClickMasters
 Meta description: Blockchain for sports teams and leagues: fan tokens, digital tickets, collectibles and memorabilia records, built around 2026 SEC, FTC and ticketing rules.
 URL: /services/blockchain-development-sports
 Breadcrumb: Home › Services › Blockchain for Sports

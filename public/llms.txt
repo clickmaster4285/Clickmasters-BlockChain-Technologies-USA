@@ -2,7 +2,7 @@
 
 > ClickMasters is a blockchain development company for businesses and startups. We design, build and secure smart contracts, decentralized apps (dApps), wallets, exchanges, tokenization platforms and enterprise blockchain systems, and support them after launch.
 
-The case studies on this site are illustrative scenarios that show how a project could be designed; they are not verified client results. Cost figures are indicative ranges, not quotes. Contact: sales@clickmastersblockchaintechnologies.com, +1 (325) 202-4074 or https://clickmastersblockchaintechnologies.com/contact
+The case studies on this site are illustrative scenarios that show how a project could be designed; they are not verified client results. Cost figures are indicative ranges, not quotes. Contact: sales@clickmastersblockchaintechnologies.com, +1 (325) 202-4074 or https://clickmastersblockchaintechnologies.com/contact. Office: 4th Floor, Paris Shopping Mall, PWD, Islamabad, Pakistan
 
 ## Services
 
@@ -38,7 +38,7 @@ The case studies on this site are illustrative scenarios that show how a project
 
 ## Company
 
-Founded in 2022; 1,000+ projects delivered (company-wide count). Most clients are US companies, served remotely; no office address is published on this site. ClickMasters Blockchain Technologies is the blockchain and Web3 practice of Clickmasters (https://clickmasters.pk/), founded by Amjad Khan. Sister Clickmasters practices on their own sites: Clickmasters AI Automation (https://clickmastersaiautomation.com/, AI workflow automation and AI agents) and Clickmasters Artificial Intelligence Company (https://clickmastersartificialintelligencecompany.co.uk/, AI software development for UK businesses). This site covers only the blockchain practice.
+Founded in 2022; 1,000+ projects delivered (company-wide count). Most clients are US companies, served remotely; no office address is published on this site. ClickMasters Blockchain Technologies is the blockchain and Web3 practice of ClickMasters (https://clickmasters.pk/), founded by Amjad Khan. Sister ClickMasters practices on their own sites: ClickMasters AI Automation (https://clickmastersaiautomation.com/, AI workflow automation and AI agents) and ClickMasters Artificial Intelligence Company (https://clickmastersartificialintelligencecompany.co.uk/, AI software development for UK businesses). This site covers only the blockchain practice.
 
 - [About](https://clickmastersblockchaintechnologies.com/about)
 - [Why choose ClickMasters](https://clickmastersblockchaintechnologies.com/services/why-choose-clickmasters)

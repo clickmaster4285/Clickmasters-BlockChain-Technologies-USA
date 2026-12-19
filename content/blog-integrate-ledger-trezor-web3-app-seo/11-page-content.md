@@ -2,13 +2,13 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in docs/hardware-wallet-blog-keyword-research-2026-12-11.md and files 01–07; fact-check in 06)
 Page type: blog post (developer tutorial), category Guides
-SEO title: How to Integrate Ledger and Trezor in a Web3 App | Clickmasters
+SEO title: How to Integrate Ledger and Trezor in a Web3 App | ClickMasters
 Meta description: Integrate Ledger and Trezor into a Web3 app in 2026: Ledger DMK and Wallet Provider, Trezor Connect 10, EIP-6963, typed data, errors and tests, with code.
 URL: /blogs/integrate-ledger-trezor-web3-app
 Breadcrumb: Home › Blog › Integrate Ledger and Trezor
 Primary keyword: how to integrate Ledger and Trezor (into a Web3 app); secondary: Ledger Device Management Kit tutorial, Trezor Connect 10 integration, connect a hardware wallet to a dApp, hw-app-eth migration, Ledger Wallet Provider, hardware wallet transaction signing
 Supports: /services/hardware-wallet-integration (keeps "hardware wallet integration" and "hardware wallet integration for dApps").
-Author: Clickmasters Blockchain Team · Published 11 December 2026
+Author: ClickMasters Blockchain Team · Published 11 December 2026
 Code: type-checked on 11 December 2026 against @ledgerhq/device-management-kit 1.14.0, @ledgerhq/ledger-wallet-provider 2.0.4 (+ -evm 1.0.4), @ledgerhq/device-signer-kit-ethereum 1.20.0, @ledgerhq/device-transport-kit-web-hid 1.2.5, @trezor/connect-web 10.0.1 and viem 2.x. Not run against physical devices for this article; the testing section says so.
 Company claims limited to "since 2022" and "1,000+ projects". No invented features, statistics or case studies.
 -->
@@ -447,4 +447,4 @@ Tell us which devices your users hold, which browsers and platforms you support 
 
 **[Book a Free Strategy Call](/contact)** · [See our hardware wallet integration services](/services/hardware-wallet-integration)
 
-*This guide is general technical information, current to 11 December 2026. SDKs change often; check the vendors' documentation before shipping. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*
+*This guide is general technical information, current to 11 December 2026. SDKs change often; check the vendors' documentation before shipping. ClickMasters Blockchain Technologies, building blockchain systems since 2022.*

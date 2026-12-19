@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service depth page under /services/asset-tokenization-platform (no nav item). Owns real estate crowdfunding on blockchain: Regulation Crowdfunding and Regulation A+ property offerings to the public, the funding portal or broker-dealer that runs them, investment limits, the Rule 501 one-year resale restriction in the token, the qualified third party that holds funds, and investor records after the raise (Form C annual reports, registered transfer agent, Rule 12g-6). Property tokenization in general stays on /services/real-estate-tokenization-platform; REIT shares (including Regulation A REITs) stay on /services/blockchain-reit-tokenization.
-SEO title: Blockchain Real Estate Crowdfunding Platform | Clickmasters
+SEO title: Blockchain Real Estate Crowdfunding Platform | ClickMasters
 Meta description: Blockchain real estate crowdfunding for Reg CF and Reg A+ raises: investment limits, a one-year resale lock in the token and on-chain investor records.
 URL: /services/blockchain-real-estate-crowdfunding
 Breadcrumb: Home › Services › Real Estate Crowdfunding on Blockchain

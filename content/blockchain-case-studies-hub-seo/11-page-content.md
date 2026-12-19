@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research, sources and fact-check in 01–07, 06)
-SEO title: Blockchain Case Studies and Examples | Clickmasters
+SEO title: Blockchain Case Studies and Examples | ClickMasters
 Meta description: Blockchain case studies: 20 illustrative scenarios in 11 industries, sourced public deployments, failed projects, and how to check vendor results.
 URL: /case-studies (unchanged)
 Breadcrumb: Home › Case Studies
@@ -68,7 +68,7 @@ If a scenario is close to your project, a solution architect can walk through ho
 
 ## What Public Blockchain Deployments Show
 
-Our case studies are illustrative. The deployments below are public, so you can check every figure against the company's own announcement. Clickmasters was not involved in any of them.
+Our case studies are illustrative. The deployments below are public, so you can check every figure against the company's own announcement. ClickMasters was not involved in any of them.
 
 | Deployment | What it does | Figure (as of) | Source |
 |---|---|---|---|

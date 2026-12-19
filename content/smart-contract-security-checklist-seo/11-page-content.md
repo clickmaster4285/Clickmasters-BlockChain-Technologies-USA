@@ -2,13 +2,13 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: tool page and inner page of the "Why ClickMasters › Quality & Outcomes" pillar (/services/blockchain-quality-outcomes), nav label "Security & Quality Standards"
-SEO title: Smart Contract Security Checklist: 60 Checks | Clickmasters
+SEO title: Smart Contract Security Checklist: 60 Checks | ClickMasters
 Meta description: A 60-point smart contract security checklist for audit readiness: access control, logic, oracles, signatures, upgrades and testing, mapped to OWASP 2026.
 URL: /tools/smart-contract-security-checklist
 Breadcrumb: Home › Tools › Smart Contract Security Checklist
 Primary keyword: smart contract security checklist (secondary: smart contract audit checklist, pre-audit checklist)
 Not targeted (owned elsewhere): "smart contract audit process" (/process/smart-contract-audit-process), "blockchain testing services" (/services/blockchain-qa-testing-strategy), "DeFi protocol security" (/process/defi-protocol-security), "blockchain development quality" (pillar), "blockchain maintenance and support" (/services/blockchain-post-launch-support).
-No [CONFIRM] items are in this file. Company claims: approved "since 2022" and "1,000+ projects"; site policy that an independent firm audits code for launch. External facts are dated and sourced (file 06). No Clickmasters prices are quoted.
+No [CONFIRM] items are in this file. Company claims: approved "since 2022" and "1,000+ projects"; site policy that an independent firm audits code for launch. External facts are dated and sourced (file 06). No ClickMasters prices are quoted.
 -->
 
 # Smart Contract Security Checklist: 60 Checks Before Your Audit

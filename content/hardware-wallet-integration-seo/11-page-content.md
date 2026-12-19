@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service depth page under /services/crypto-wallet-development (no nav item; not a pillar child)
-SEO title: Hardware Wallet Integration: Ledger, Trezor | Clickmasters
+SEO title: Hardware Wallet Integration: Ledger, Trezor | ClickMasters
 Meta description: Hardware wallet integration for wallets, exchanges and dApps: Ledger DMK, Trezor Connect 10, QR signers, PSBT and ERC-7730 clear signing.
 URL: /services/hardware-wallet-integration
 Breadcrumb: Home › Services › Hardware Wallet Integration

@@ -4,6 +4,7 @@
 // table, numbered chapters, and a sticky spec sheet.
 
 import { faqPageSchema } from "@/lib/schema-primitives";
+import { articleSchema } from "@/lib/structured-data";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { createPageMetadata } from "@/lib/cms/page-metadata";
 import Link from "next/link";
@@ -26,7 +27,7 @@ import {
 } from "@/data/content-pages";
 import type { CSSProperties, ReactNode } from "react";
 import { titleAlt } from "@/lib/alt-text";
-import { contentLastmod } from "@/lib/sitemap";
+import { contentLastmod } from "@/lib/content-lastmod";
 
 type CaseStudyPageProps = {
   params: Promise<{ slug: string }>;
@@ -675,7 +676,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
               aria-label="Breadcrumb"
               className="flex flex-wrap items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-slate-400"
             >
-              <Link href="/" className="hover:text-[var(--cs-accent)]">
+              <Link href="/" prefetch={false} className="hover:text-[var(--cs-accent)]">
                 Home
               </Link>
               <ChevronRight className="h-3 w-3" />
@@ -1053,9 +1054,21 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
       </main>
 
       <JsonLd
-        data={faqPageSchema(
-          faqs.map((f) => ({ question: f.question, answer: f.text })),
-        )}
+        data={[
+          // Matches the visible page: H1 as headline, the page's own cover
+          // image, and the git-derived "Updated" date (no publish date is
+          // recorded, so none is claimed).
+          articleSchema({
+            headline: heading,
+            description: contentPage?.meta.description ?? caseStudy.excerpt,
+            path: contentPathFor(caseStudy.slug),
+            image: contentPage?.ogImage?.src ?? caseStudy.image,
+            dateModified: updated,
+          }),
+          faqPageSchema(
+            faqs.map((f) => ({ question: f.question, answer: f.text })),
+          ),
+        ]}
       />
 
       <Footer />

@@ -1,6 +1,6 @@
 <!--
 PAGE METADATA (for implementation, not visible copy)
-SEO title: Enterprise Blockchain Integration: ERP, CRM & Legacy | Clickmasters
+SEO title: Enterprise Blockchain Integration: ERP, CRM & Legacy | ClickMasters
 Meta description: How enterprise blockchain integration works: connecting ERP, CRM and legacy systems through APIs, middleware and events, with sync and reconciliation.
 URL: /blogs/enterprise-blockchain-integration
 Primary keyword: enterprise blockchain integration

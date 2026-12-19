@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
-SEO title: Luxury Goods Authentication Case Study: Illustrative NFC + NFT | Clickmasters
+SEO title: Luxury Goods Authentication Case Study: Illustrative NFC + NFT | ClickMasters
 Meta description: Illustrative scenario: how a leather goods brand could add NFC chips and Ethereum NFT passports to fight counterfeits and link warranty registration to the scan.
 URL: /case-studies/case-study-luxury-goods-authentication-blockchain
 Breadcrumb: Home › Case Studies › Luxury Goods Authentication

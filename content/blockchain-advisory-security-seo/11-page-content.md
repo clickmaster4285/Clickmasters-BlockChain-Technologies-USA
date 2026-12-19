@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and sources in 01–07; fact-check in 06)
-SEO title: Blockchain Advisory and Security Services | Clickmasters
+SEO title: Blockchain Advisory and Security Services | ClickMasters
 Meta description: Blockchain advisory and security services: feasibility, architecture review, audit readiness, key management and incident response, with costs.
 URL: /services/blockchain-advisory-security (new pillar; the "Advisory & Security" heading in the What We Do menu links here)
 Breadcrumb: Home › Services › Advisory & Security
@@ -36,7 +36,7 @@ Most teams come to this page with one of three questions. Should we build this o
 | Independent audit | Does this exact code, at this commit, contain flaws an expert can find? | A separate firm that did not write the code |
 | Incident response | What do we do in the first hour of an attack? | Your team, following a runbook written and rehearsed in advance |
 
-Clickmasters is a [blockchain development company](https://clickmastersblockchaintechnologies.com/). We were founded in 2022 and have delivered 1,000+ projects. We do the advisory and security engineering work, and we prepare code for its audit. We do not audit our own code for launch: when your contracts need an audit, an independent firm does it, and we get the code ready, answer the auditors' questions, fix what they find and check the deployment.
+ClickMasters is a [blockchain development company](https://clickmastersblockchaintechnologies.com/). We were founded in 2022 and have delivered 1,000+ projects. We do the advisory and security engineering work, and we prepare code for its audit. We do not audit our own code for launch: when your contracts need an audit, an independent firm does it, and we get the code ready, answer the auditors' questions, fix what they find and check the deployment.
 
 This page is about deciding, reviewing and protecting. For the build itself, see our [blockchain engineering services](/services/blockchain-engineering); for tokens, wallets, exchanges and tokenized assets, see [Web3 and digital asset development](/services/web3-digital-assets).
 
@@ -267,9 +267,9 @@ Costs rise with the value at risk, the number of chains and integrations, custod
 - **You need someone to hold your keys or your users' funds.** We design custody; we do not act as a custodian.
 - **You are under attack right now.** Contact SEAL 911 first, then us.
 
-## Clickmasters Compared With a Typical Blockchain Vendor
+## ClickMasters Compared With a Typical Blockchain Vendor
 
-| Question | Typical vendor | Clickmasters |
+| Question | Typical vendor | ClickMasters |
 |---|---|---|
 | What "security" means | An audit, sometimes by the team that wrote the code | Design review, tests, keys, monitoring and response, plus an audit by a separate firm |
 | Admin keys | Held by the agency or one founder | Multisig and timelock in your name; keys and repositories owned by you |
@@ -299,7 +299,7 @@ Costs rise with the value at risk, the number of chains and integrations, custod
 
 They cover the decisions and controls around a blockchain product: whether to use a blockchain, how to design it, how to test it and get it audited, how to protect admin keys and user funds, how to watch for attacks and respond, and how to show regulators and partners that those controls exist.
 
-### Is Clickmasters an independent smart contract audit firm?
+### Is ClickMasters an independent smart contract audit firm?
 
 No. We are a development company, and we do not audit our own code for launch. We prepare code for audit, help you choose and brief an independent firm, fix what it finds and check the deployment. An audit is only independent when the reviewers did not build the code.
 

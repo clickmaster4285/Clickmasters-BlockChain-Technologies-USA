@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research, sources and fact-check in 01–07, 06)
-SEO title: Blockchain Development for Legal Services | Clickmasters
+SEO title: Blockchain Development for Legal Services | ClickMasters
 Meta description: Blockchain development for legal services: document attestation, evidence records, escrow logic with licensed holders and DAO legal wrappers.
 URL: /industries/blockchain-development-legal (unchanged)
 Breadcrumb: Home › Industries › Legal
@@ -34,7 +34,7 @@ This page covers three uses: smart contract escrow, digital signatures with on-c
 
 Courts, clerks and public records are covered on our page on [blockchain development for government](/industries/blockchain-development-government), and deed recording and real estate closings on our page on [blockchain development for real estate](/industries/blockchain-development-real-estate). Contract engineering is covered on our [smart contract development](/services/smart-contract-development) page page. This page covers the legal use: what to build, for whom, under which rules.
 
-Clickmasters, founded in 2022, has delivered 1,000+ projects. On a legal project the first deliverable is not a smart contract. It is a matter and rules map: which documents, parties and funds are involved, who holds keys and money, what must stay confidential, which evidence and ethics rules apply, and which outside counsel signs off. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named legal client appears on the site]
+ClickMasters, founded in 2022, has delivered 1,000+ projects. On a legal project the first deliverable is not a smart contract. It is a matter and rules map: which documents, parties and funds are involved, who holds keys and money, what must stay confidential, which evidence and ethics rules apply, and which outside counsel signs off. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named legal client appears on the site]
 
 ## The Legal Problems Blockchain Can Help With
 
@@ -230,9 +230,9 @@ Running costs are separate: ledger fees, node hosting, key management, security 
 - DAOs without counsel or a chosen legal entity.
 - Teams without a plan for key custody and recovery.
 
-## Clickmasters Compared With a Typical Legal Blockchain Vendor
+## ClickMasters Compared With a Typical Legal Blockchain Vendor
 
-| Question | Typical vendor | Clickmasters |
+| Question | Typical vendor | ClickMasters |
 |---|---|---|
 | Where the project starts | A platform demo | A matter and rules map, with a no-build option [CONFIRM] |
 | Claims about records | "Tamper-proof", "unhackable" | What a hash proves and what it does not, stated plainly |

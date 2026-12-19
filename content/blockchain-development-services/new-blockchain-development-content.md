@@ -1,6 +1,6 @@
 <!--
 PAGE: https://clickmastersblockchaintechnologies.com/services/blockchain-development-services
-SEO TITLE: Blockchain Development Services | Clickmasters
+SEO TITLE: Blockchain Development Services | ClickMasters
 META DESCRIPTION: Blockchain development services: smart contracts, dApps, enterprise networks, backend integrations and secure infrastructure, from architecture to launch.
 REVISED: 12 December 2026 (SEO audit; see content/blockchain-development-services/12-dec-2026-audit.md); 17 December 2026 (accuracy and audit-positioning pass; see README section in 12-dec-2026-audit.md)
 Notes for the web team:

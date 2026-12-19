@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research, sources and fact-check in 01–07, 06)
-SEO title: Blockchain Testing Services and QA | Clickmasters
+SEO title: Blockchain Testing Services and QA | ClickMasters
 Meta description: Blockchain testing services for smart contracts and dApps: invariant and fuzz testing, mutation scores, fork and testnet rehearsals, and wallet E2E tests.
 URL: /services/blockchain-qa-testing-strategy (unchanged)
 Breadcrumb: Home › Services › QA and Testing
@@ -43,7 +43,7 @@ We test Solidity and Vyper on Ethereum and its layer 2 networks, and Rust progra
 
 Two common assumptions in testing plans are out of date. No standard sets 95% line coverage as an "industry standard minimum". And OpenZeppelin Defender, still named in some plans, shut down on 1 July 2026 ([OpenZeppelin](https://www.openzeppelin.com/news/doubling-down-on-open-source-and-phasing-out-defender)).
 
-Clickmasters, founded in 2022, has delivered 1,000+ projects. On a testing engagement, the first thing you receive is a written list of the properties your system must keep and how each one will be tested. [CONFIRM: since 2022 and 1,000+ projects are approved positioning]
+ClickMasters, founded in 2022, has delivered 1,000+ projects. On a testing engagement, the first thing you receive is a written list of the properties your system must keep and how each one will be tested. [CONFIRM: since 2022 and 1,000+ projects are approved positioning]
 
 ## Why Testing Still Matters When Most Losses Are Not Code Bugs
 
@@ -206,9 +206,9 @@ Costs grow with the amount of value-moving code, the number of chains and integr
 - Your main risk sits in keys and signing, not code: start with [crypto wallet key management](/process/crypto-wallet-key-management) and [blockchain architecture design](/process/blockchain-architecture-design).
 - You need load testing of enterprise node networks only; we cover that only as part of a wider build.
 
-## Clickmasters Compared With a Typical Blockchain QA Vendor
+## ClickMasters Compared With a Typical Blockchain QA Vendor
 
-| Question | Typical QA vendor | Clickmasters |
+| Question | Typical QA vendor | ClickMasters |
 |---|---|---|
 | What is tested | Functions and screens | System invariants, integrations, upgrades, wallets |
 | Quality measure | Line coverage | Branch coverage, mutation score and invariant campaigns |
@@ -227,6 +227,8 @@ Costs grow with the amount of value-moving code, the number of chains and integr
 - [Blockchain oracle integration](/process/blockchain-oracle-integration) and [cross-chain bridge architecture](/process/cross-chain-bridge-architecture) for integration risks.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks that need test evidence for risk reviews.
 - [Hardhat vs Foundry](/comparison/hardhat-vs-foundry) for choosing a test framework.
+- [Grant milestone verification](/blogs/blockchain-grant-milestone-verification) for a worked example of testing approval, dispute and release logic.
+- [P2P lending servicer migration](/blogs/p2p-lending-backup-servicer-migration) for reconciliation and cutover tests when a loan portfolio changes servicers.
 - [Blockchain monitoring setup](/howto/how-to-set-up-blockchain-monitoring) for after launch.
 
 ## Frequently Asked Questions

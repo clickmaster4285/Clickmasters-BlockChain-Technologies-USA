@@ -2,12 +2,12 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: blog post (editorial guide), category Guides
-SEO title: What Is Blockchain Development? Complete Guide | Clickmasters
+SEO title: What Is Blockchain Development? Complete Guide | ClickMasters
 Meta description: Blockchain development explained: how it works, the main types, the tech stack, the six-phase process, team roles, costs and how to pick a partner.
 URL: /blogs/what-is-blockchain-development
 Breadcrumb: Home › Blog › What Is Blockchain Development
 Primary keyword: what is blockchain development
-Author: Clickmasters Blockchain Team · Published 5 December 2026
+Author: ClickMasters Blockchain Team · Published 5 December 2026
 No [CONFIRM] items are in this file. Company claims are limited to the approved "since 2022" and "1,000+ projects". Every price is copied from a live site page (file 05 §4).
 -->
 
@@ -237,7 +237,7 @@ When you are ready to build, the questions below separate teams that ship safe s
 - **What happens after launch?** Monitoring, upgrades and incident response need an owner and a price.
 - **Have they shipped on your chain and stack?** EVM, Solana, Cosmos and Fabric work need different skills.
 
-Clickmasters, founded in 2022, has delivered 1,000+ projects. To see how we scope, price and deliver this work, read our [blockchain development services](/services/blockchain-development-services) page, see [the evidence and testing layers we show buyers](/), or start from the [blockchain engineering](/services/blockchain-engineering) overview if you are still deciding which kind of build you need.
+ClickMasters, founded in 2022, has delivered 1,000+ projects. To see how we scope, price and deliver this work, read our [blockchain development services](/services/blockchain-development-services) page, see [the evidence and testing layers we show buyers](/), or start from the [blockchain engineering](/services/blockchain-engineering) overview if you are still deciding which kind of build you need.
 
 ## Frequently Asked Questions
 
@@ -307,4 +307,4 @@ Book a 30-minute call with a solution architect. We will look at what you want t
 
 **[Book a Free Strategy Call](/contact)** · [See how our process works](/process)
 
-*This guide is general information, current to 5 December 2026. It is not legal, tax or investment advice. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*
+*This guide is general information, current to 5 December 2026. It is not legal, tax or investment advice. ClickMasters Blockchain Technologies, building blockchain systems since 2022.*

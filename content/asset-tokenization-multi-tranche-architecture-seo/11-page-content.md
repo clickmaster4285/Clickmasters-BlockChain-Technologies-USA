@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service depth page under /services/asset-tokenization-platform (no nav item; not a pillar child). The pillar covers tranches in one bullet and links here "for tranche contract design"; this page owns the tranche and waterfall mechanics and how they map to contracts, across asset classes.
-SEO title: Multi-Tranche Tokenization and Waterfalls | Clickmasters
+SEO title: Multi-Tranche Tokenization and Waterfalls | ClickMasters
 Meta description: Multi-tranche tokenization built as contracts: senior and junior tranche tokens, waterfalls, arrears, bottom-up losses, OC/IC triggers and pull payouts.
 URL: /services/asset-tokenization-multi-tranche-architecture
 Breadcrumb: Home › Services › Multi-Tranche Tokenization

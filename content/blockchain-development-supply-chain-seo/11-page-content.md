@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research, sources and fact-check in 01–07, 06)
-SEO title: Blockchain Development for Supply Chain | Clickmasters
+SEO title: Blockchain Development for Supply Chain | ClickMasters
 Meta description: Blockchain development for supply chain traceability and provenance: shared FSMA 204, DSCSA and UFLPA records across suppliers, plants and brand owners.
 URL: /industries/blockchain-development-supply-chain (unchanged)
 Breadcrumb: Home › Industries › Supply Chain
@@ -32,7 +32,7 @@ This page is for companies that need several independent organizations to agree 
 
 Shipment tracking, freight documents and carrier compliance are covered on our page on [blockchain development for logistics](/industries/blockchain-development-logistics). Farm records and crop programs sit under [blockchain development for agriculture](/industries/blockchain-development-agriculture), and consumer loyalty and payments under [blockchain development for retail](/industries/blockchain-development-retail). This page covers the multi-party traceability and provenance layer that runs across all three.
 
-Clickmasters has built blockchain systems since 2022. On a supply chain project the main deliverable is less a smart contract than a data agreement: which events each partner records, in which standard format, who can see them, and how the shared record answers a regulator's request on time. [CONFIRM: since 2022 is the approved positioning but is not stated on the homepage or About page]
+ClickMasters has built blockchain systems since 2022. On a supply chain project the main deliverable is less a smart contract than a data agreement: which events each partner records, in which standard format, who can see them, and how the shared record answers a regulator's request on time. [CONFIRM: since 2022 is the approved positioning but is not stated on the homepage or About page]
 
 The pressure to prove provenance is commercial as well as regulatory. The OECD and EUIPO estimate that counterfeit and pirated goods made up as much as 2.3% of world trade in 2021, about $467 billion ([OECD, May 2025](https://www.oecd.org/en/about/news/press-releases/2025/05/global-trade-in-fake-goods-reached-USD-467-billion-posing-risks-to-consumer-safety-and-compromising-intellectual-property.html)). US rules now ask for records that cross company boundaries: lot-level food traceability, package-level drug tracing, and evidence that inputs were not made with forced labor. A shared ledger is one way to hold those records. It is not the only way, and the fit section below says when another approach is better.
 
@@ -224,9 +224,9 @@ We recommend against a ledger in these situations, and we say so in the Fit Asse
 - Records must be erasable on request and cannot be kept off-chain.
 - Volume and risk are too low to cover integration, onboarding and node costs.
 
-## Clickmasters Compared With a Typical Blockchain Vendor
+## ClickMasters Compared With a Typical Blockchain Vendor
 
-| Area | Clickmasters | Typical blockchain vendor |
+| Area | ClickMasters | Typical blockchain vendor |
 |---|---|---|
 | Regulatory mapping | First stage. Output is a Partner and Obligation Register reviewed with your counsel | Sometimes. Often left to the client |
 | Fit assessment | Written no-go option, including keeping your existing EPCIS exchange | Rarely. Scope usually starts at the build |

@@ -2,14 +2,14 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: research in 02-competitor-research.md and 03-keyword-research.md; fact-check in 06-fact-check-and-evidence.md
 Page type: blog post (buyer's guide for founders, CTOs, product managers and business owners), category Guides
-SEO title: How to Choose a Blockchain Development Company | Clickmasters
+SEO title: How to Choose a Blockchain Development Company | ClickMasters
 Meta description: How to choose a blockchain development company: evidence to ask for, questions to ask, red flags, code and key ownership, and a weighted scorecard.
 URL: /blogs/how-to-choose-a-blockchain-development-company
 Breadcrumb: Home › Blog › How to Choose a Blockchain Development Company
 Primary keyword: how to choose a blockchain development company; secondary: questions to ask a blockchain development company, hiring a blockchain development company, blockchain development company checklist, evaluate blockchain development vendor, blockchain development partner, red flags blockchain developers
 Supports: /services/blockchain-development-services (keeps "blockchain development services" and "blockchain development company" commercial intent). Not targeted: best blockchain development companies (/listicles/best-blockchain-development-companies), choosing a blockchain network (/blogs/how-to-choose-the-right-blockchain), hire blockchain developer (/hire/hire-blockchain-developer), blockchain development cost (/cost/blockchain-development-cost).
-Author: Clickmasters Blockchain Team · Published 12 December 2026
-Company claims: none beyond "since 2022". The scorecard is vendor-neutral and applies to Clickmasters too. No statistics, rankings, rates or client claims. Not legal advice.
+Author: ClickMasters Blockchain Team · Published 12 December 2026
+Company claims: none beyond "since 2022". The scorecard is vendor-neutral and applies to ClickMasters too. No statistics, rankings, rates or client claims. Not legal advice.
 -->
 
 # How to Choose a Blockchain Development Company: A Buyer's Checklist
@@ -281,7 +281,7 @@ For most projects, a few weeks: one to two weeks to prepare the brief and shortl
 ## Related Guides and Services
 
 - [Blockchain development services](/services/blockchain-development-services): what we build, how we work and what you receive at handover
-- [Clickmasters home](/): what we build, how we test it and the evidence you can check before hiring us
+- [ClickMasters home](/): what we build, how we test it and the evidence you can check before hiring us
 - [Blockchain consulting](/services/blockchain-consulting): feasibility and architecture as a standalone engagement
 - [Smart contract development](/services/smart-contract-development): contracts, testing and audit preparation
 - [How to choose the right blockchain](/blogs/how-to-choose-the-right-blockchain): choosing the network itself
@@ -294,4 +294,4 @@ Use this checklist on every vendor you speak to, including us. If you would like
 
 **[Book a Scoping Call](/contact)** · [See our blockchain development services](/services/blockchain-development-services)
 
-*This guide is general information, current to 12 December 2026. It is not legal advice. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*
+*This guide is general information, current to 12 December 2026. It is not legal advice. ClickMasters Blockchain Technologies, building blockchain systems since 2022.*

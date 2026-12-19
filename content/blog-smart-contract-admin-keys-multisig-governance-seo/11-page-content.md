@@ -2,13 +2,13 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: research in 02-competitor-research.md and 03-keyword-research.md; fact-check in 06-fact-check-and-evidence.md
 Page type: blog post (practical security guide for founders, CTOs, protocol and product teams), category Guides
-SEO title: Smart Contract Admin Keys and Multisig Governance | Clickmasters
+SEO title: Smart Contract Admin Keys and Multisig Governance | ClickMasters
 Meta description: Who should hold smart contract admin keys: privileged roles, multisig thresholds, timelocks, pause guardians, upgrade authority and safe handover.
 URL: /blogs/smart-contract-admin-keys-multisig-governance
 Breadcrumb: Home › Blog › Smart Contract Admin Keys and Multisig Governance
 Primary keyword: smart contract admin keys; secondary: multisig governance smart contracts, smart contract multisig, admin key management smart contract, timelock smart contract, smart contract access control, multisig threshold, proxy admin key, pause guardian
 Supports: /services/smart-contract-development (keeps "smart contract development services" commercial intent). Not targeted: multisig vs hardware vs MPC custody (/comparison/multisig-vs-hardware-vs-mpc-wallet), exchange key management (/process/crypto-wallet-key-management), upgrade patterns (/services/smart-contract-upgrade-patterns), DAO governance (/process/dao-governance-design).
-Author: Clickmasters Blockchain Team · Published 12 December 2026
+Author: ClickMasters Blockchain Team · Published 12 December 2026
 Company claims: none. No unsourced statistics. Example configurations are labelled as starting points, not recommendations for every project. Not legal or security advice for a specific system.
 -->
 

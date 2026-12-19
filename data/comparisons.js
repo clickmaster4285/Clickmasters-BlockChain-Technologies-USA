@@ -543,7 +543,7 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "Our government experience: Clickmasters has delivered blockchain engagements for government contractors that work under DFARS 252.204-7012 and ITAR requirements. We understand the extra compliance work that government projects bring.",
+        text: "Our government experience: ClickMasters has delivered blockchain engagements for government contractors that work under DFARS 252.204-7012 and ITAR requirements. We understand the extra compliance work that government projects bring.",
       },
     ],
 
@@ -5466,7 +5466,7 @@ export const comparisons = [
     slug: "solidity-vs-vyper",
     title: "Solidity vs Vyper — Which Language for Your Smart Contract?",
     excerpt:
-      "Ethereum smart contracts can be written in Solidity (dominant) or Vyper (simpler, Python-like). Here is the complete comparison for 2025.",
+      "Ethereum smart contracts can be written in Solidity (dominant) or Vyper (simpler, Python-like). Here is how the two compare.",
     category: "Blockchain Comparison",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -5477,7 +5477,7 @@ export const comparisons = [
       badge: "COMPARISON",
       title: "Solidity vs Vyper — Which Language for Your Smart Contract?",
       description:
-        "Ethereum smart contracts can be written in Solidity (dominant) or Vyper (simpler, Python-like). Here is the complete comparison for 2025.",
+        "Ethereum smart contracts can be written in Solidity (dominant) or Vyper (simpler, Python-like). Here is how the two compare.",
     },
 
     credibility: [
@@ -5686,7 +5686,7 @@ export const comparisons = [
     slug: "ethereum-vs-bitcoin",
     title: "Ethereum vs Bitcoin — What Are the Differences?",
     excerpt:
-      "Bitcoin and Ethereum are both blockchains, but they serve fundamentally different purposes. Here is the complete comparison for 2025.",
+      "Bitcoin and Ethereum are both blockchains, but they serve fundamentally different purposes. Here is how the two compare.",
     category: "Blockchain Comparison",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -5697,7 +5697,7 @@ export const comparisons = [
       badge: "COMPARISON",
       title: "Ethereum vs Bitcoin — What Are the Differences?",
       description:
-        "Bitcoin and Ethereum are both blockchains, but they serve fundamentally different purposes. Here is the complete comparison for 2025.",
+        "Bitcoin and Ethereum are both blockchains, but they serve fundamentally different purposes. Here is how the two compare.",
     },
 
     credibility: [

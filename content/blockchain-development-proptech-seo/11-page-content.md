@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research, sources and fact-check in 01–07, 06)
-SEO title: Blockchain Development for PropTech | Clickmasters
+SEO title: Blockchain Development for PropTech | ClickMasters
 Meta description: Blockchain development for proptech: lease and rent records within state law, tenant-consented rental history, property and building energy data.
 URL: /industries/blockchain-development-proptech (unchanged)
 Breadcrumb: Home › Industries › PropTech
@@ -34,7 +34,7 @@ This page covers three uses: smart lease agreements, a property data network and
 
 Buying, selling, tokenizing and recording property, including deeds, title and closing escrow, is covered on our page on [blockchain development for real estate](/industries/blockchain-development-real-estate). Grid, renewable energy certificate and energy trading systems are covered on [blockchain development for energy](/industries/blockchain-development-energy). This page covers operating the building: leases, tenants, money, data and performance.
 
-Clickmasters, founded in 2022, has delivered 1,000+ projects. On a proptech project the first deliverable is not a smart contract. It is a property data and obligations map: which properties, units and parties are in scope, which records each party creates and relies on, which payments flow and when, and which landlord-tenant, consumer reporting, fair housing, payment, building performance and privacy rules apply in each state and city. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named proptech client appears on the site]
+ClickMasters, founded in 2022, has delivered 1,000+ projects. On a proptech project the first deliverable is not a smart contract. It is a property data and obligations map: which properties, units and parties are in scope, which records each party creates and relies on, which payments flow and when, and which landlord-tenant, consumer reporting, fair housing, payment, building performance and privacy rules apply in each state and city. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named proptech client appears on the site]
 
 ## The Property Problems a Shared Ledger Can Help With
 
@@ -236,9 +236,9 @@ Running costs are separate: hosting, node operation, payment and screening provi
 - Smart home features where device security cannot be assured.
 - Programs that need tokens to attract investors: that is a securities offering, covered on our real estate page.
 
-## Clickmasters Compared With a Typical PropTech Blockchain Vendor
+## ClickMasters Compared With a Typical PropTech Blockchain Vendor
 
-| Question | Typical vendor | Clickmasters |
+| Question | Typical vendor | ClickMasters |
 |---|---|---|
 | Where the project starts | A smart lease or token | A property data and obligations map, with a no-build option [CONFIRM] |
 | Late fees and deposits | "Fully automated" | Encoded per state and city, with staff override |

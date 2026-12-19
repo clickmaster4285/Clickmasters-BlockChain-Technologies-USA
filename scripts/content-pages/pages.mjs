@@ -256,7 +256,7 @@ export const PAGES = [
       "enterprise-blockchain-solutions-seo/05-new-enterprise-blockchain-content.md",
     h1: "Enterprise Blockchain Solutions",
     path: "/services/enterprise-blockchain-solutions",
-    navLabel: "Enterprise Blockchain Development",
+    navLabel: "Enterprise Blockchain Solutions",
     kicker: "Enterprise Blockchain Development",
     breadcrumb: [
       { name: "Home", path: "/" },
@@ -265,7 +265,7 @@ export const PAGES = [
     meta: {
       title: "Enterprise Blockchain Solutions & Development",
       description:
-        "Enterprise blockchain solutions: permissioned Fabric and Besu networks, identity and access, ERP integration, security, scaling and operations.",
+        "Enterprise blockchain solutions for multi-company processes: Fabric and Besu networks, governance, ERP integration, security, delivery and costs.",
     },
     imageDir: "enterprise-blockchain-solutions",
     og: "enterprise-blockchain-solutions-og.webp",
@@ -2528,7 +2528,7 @@ export const PAGES = [
     og: "og-blockchain-portfolio.webp",
     hero: {
       file: "blockchain-development-portfolio-product-types.webp",
-      alt: "Eight blockchain product types in the Clickmasters portfolio: DeFi protocols, NFT platforms, wallets, DAO and governance tooling, tokenization platforms, payment rails, enterprise ledgers and game economies",
+      alt: "Eight blockchain product types in the ClickMasters portfolio: DeFi protocols, NFT platforms, wallets, DAO and governance tooling, tokenization platforms, payment rails, enterprise ledgers and game economies",
     },
     images: [
       {
@@ -3656,7 +3656,7 @@ export const PAGES = [
       {
         heading: "The Factors That Move the Price",
         file: "blockchain-development-cost-factors.webp",
-        alt: "Blockchain development cost factors with example add-ons from Clickmasters cost guides: on-chain logic from an ERC-20 with vesting at $20,000 to $40,000 to a lending protocol at $120,000 to $260,000; each extra chain $10,000 to $25,000; audit from $5,000 to $12,000 for a simple contract to $80,000 to $150,000 or more for a large protocol; SAP integration $40,000 to $100,000; mobile apps $60,000 to $140,000; social login $8,000 to $20,000; KYC compliance $20,000 to $50,000",
+        alt: "Blockchain development cost factors with example add-ons from ClickMasters cost guides: on-chain logic from an ERC-20 with vesting at $20,000 to $40,000 to a lending protocol at $120,000 to $260,000; each extra chain $10,000 to $25,000; audit from $5,000 to $12,000 for a simple contract to $80,000 to $150,000 or more for a large protocol; SAP integration $40,000 to $100,000; mobile apps $60,000 to $140,000; social login $8,000 to $20,000; KYC compliance $20,000 to $50,000",
       },
       {
         heading: "Pricing Models: Fixed Price, Time and Materials, Milestones or a Dedicated Team",
@@ -4167,6 +4167,82 @@ export const PAGES = [
         heading: "Scenario A: Supply chain delivery confirmation",
         file: "hyperledger-fabric-endorsement-policy-design-handover.webp",
         alt: "Key-level endorsement handover for one shipment: the supplier creates the shipment, checked against the chaincode-level policy of any two of supplier, carrier and buyer; in state CREATED the key-level policy requires supplier and carrier peers, so the carrier confirms pickup; in state IN_TRANSIT it requires carrier and buyer peers, so the buyer confirms receipt; in state DELIVERED it requires supplier and buyer peers for corrections or disputes. Each transaction sets the policy for the next write. Illustrative example with invented organizations",
+      },
+    ],
+  },
+  {
+    key: "blog-blockchain-grant-milestone-verification",
+    source:
+      "blog-blockchain-grant-milestone-verification-seo/11-page-content.md",
+    h1: "Blockchain Grant Milestone Verification",
+    path: "/blogs/blockchain-grant-milestone-verification",
+    navLabel: "Grant Milestone Verification",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Blockchain Grant Milestone Verification Guide",
+      description:
+        "How to verify grant milestones on a blockchain: evidence hashes, reviewer quorums, dispute windows, partial releases, contract states and test checklists.",
+    },
+    imageDir: "blogs/blockchain-grant-milestone-verification",
+    og: "og-blockchain-grant-milestone-verification.webp",
+    hero: {
+      file: "blockchain-grant-milestone-verification-hero.webp",
+      alt: "Blockchain grant milestone verification: a grantee submits a versioned evidence bundle, two of three reviewers approve it off-chain, a dispute window passes and only then does the payment contract release the milestone",
+    },
+    images: [
+      {
+        heading: "Designing the Evidence Package",
+        file: "grant-milestone-evidence-architecture.webp",
+        alt: "Grant milestone evidence architecture: reports, enrolment records, site visit notes, photos and expense summaries stay in an access-controlled document store; a salted manifest lists each file and its hash; only the manifest hash, its version and reviewer decisions are recorded on the ledger, and personal data never goes on-chain",
+      },
+      {
+        heading: "The Milestone Lifecycle, From Award to Closeout",
+        file: "grant-milestone-verification-lifecycle.webp",
+        alt: "Grant milestone lifecycle: award, evidence submission, automated checks, reviewer approval or rejection, resubmission of a new evidence version after rejection, dispute window after approval, dispute resolution with full, partial or no approval, release by finance, and closeout or cancellation with a refund to the funder; suspension can pause any stage",
+      },
+      {
+        heading: "Smart Contract Architecture: A Milestone State Machine",
+        file: "grant-milestone-state-machine.webp",
+        alt: "Milestone contract state machine: Pending to Submitted when the grantee submits evidence; Submitted to Approved when reviewer quorum is reached or to Rejected on rejection; Rejected back to Submitted on resubmission; Approved or Rejected to Disputed when challenged; Disputed to Approved or Rejected by the resolver; Approved to Released by the finance role after the dispute window; any state except Released to Cancelled by the program admin",
+      },
+    ],
+  },
+  {
+    key: "blog-p2p-lending-backup-servicer-migration",
+    source: "blog-p2p-lending-backup-servicer-migration-seo/11-page-content.md",
+    h1: "P2P Lending Platform Migration",
+    path: "/blogs/p2p-lending-backup-servicer-migration",
+    navLabel: "P2P Lending Servicer Migration",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "P2P Lending Platform Migration Guide",
+      description:
+        "How to move active P2P loans to a backup or new servicer: data mapping, loan-level reconciliation, payments in flight, cutover, rollback and audit trails.",
+    },
+    imageDir: "blogs/p2p-lending-backup-servicer-migration",
+    og: "og-p2p-lending-backup-servicer-migration.webp",
+    hero: {
+      file: "p2p-lending-backup-servicer-migration-hero.webp",
+      alt: "P2P lending platform migration: the old servicer freezes at the cutoff and hands over a hashed loan snapshot, the snapshot is reconciled against the new servicer and the bank, payments still in flight are forwarded, and only then does the new servicer activate the loans",
+    },
+    images: [
+      {
+        heading: "Designing a Reliable Loan Portfolio Migration",
+        file: "p2p-servicer-migration-architecture.webp",
+        alt: "Loan portfolio migration architecture: the source servicer's loans, payment history, notes and documents are extracted as of a fixed cutoff, mapped to a versioned data dictionary in staging and validated, loaded into the target servicer, then reconciled against the source and the bank statements; differences go to an exception queue, and only hashes, reports and signed approvals are recorded on a permissioned ledger while borrower data stays off-chain",
+      },
+      {
+        heading: "Cutover, Rollback and Acceptance Testing",
+        file: "p2p-servicer-cutover-workflow.webp",
+        alt: "Servicing cutover workflow: plan and sign the transition agreement, rehearse the migration at least twice, freeze changes, freeze servicing at the cutoff, take and hash the final snapshot, load the delta, reconcile before activation, sign and activate, then forward payments and returns and monitor until final acceptance; rollback is possible until the new servicer sends its first debit or statement",
       },
     ],
   },
@@ -5227,7 +5303,7 @@ export const PAGES = [
       {
         heading: "How Long Planning Takes and What It Costs",
         file: "blockchain-planning-cost-and-timeline.webp",
-        alt: "Blockchain planning cost and time, December 2026: idea validation package $6,000 in 1 week, MVP discovery with architecture document $15,000 in 2 weeks and go-to-market product discovery $20,000 in 4 weeks on one Clutch listing; Clickmasters enterprise use-case assessment $15,000 to $30,000 in 2 to 4 weeks",
+        alt: "Blockchain planning cost and time, December 2026: idea validation package $6,000 in 1 week, MVP discovery with architecture document $15,000 in 2 weeks and go-to-market product discovery $20,000 in 4 weeks on one Clutch listing; ClickMasters enterprise use-case assessment $15,000 to $30,000 in 2 to 4 weeks",
       },
       {
         heading: "Where Blockchain Plans Go Wrong",

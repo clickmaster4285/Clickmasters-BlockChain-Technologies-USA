@@ -2,7 +2,7 @@
 export const homeFaqs = [
   {
     q: "What does a blockchain development company actually do?",
-    a: "A blockchain development company designs, builds, and secures software that runs on a blockchain — including smart contracts, decentralized applications, wallets, and the systems that connect them to a business's existing tools. At Clickmasters, that also includes the planning and security work that happens before and after the build.",
+    a: "A blockchain development company designs, builds, and secures software that runs on a blockchain — including smart contracts, decentralized applications, wallets, and the systems that connect them to a business's existing tools. At ClickMasters, that also includes the planning and security work that happens before and after the build.",
   },
   {
     q: "How much do blockchain development services cost?",

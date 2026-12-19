@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
-SEO title: Example Blockchain Engagements: Scope and Cost | Clickmasters
+SEO title: Example Blockchain Engagements: Scope and Cost | ClickMasters
 Meta description: Six example blockchain engagements with scope, team, timeline, deliverables and budget ranges: DeFi, tokenization, supply chain, NFT gaming, logistics and wallets.
 URL: /example-engagements (new)
 Breadcrumb: Home › Example Engagements

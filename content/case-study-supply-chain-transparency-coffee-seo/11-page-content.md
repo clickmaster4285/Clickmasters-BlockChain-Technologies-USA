@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
-SEO title: Coffee Traceability Case Study (Illustrative) | Clickmasters
+SEO title: Coffee Traceability Case Study (Illustrative) | ClickMasters
 Meta description: Illustrative scenario: a specialty coffee roaster puts farm-to-roast origin records on Polygon PoS, with a QR code on each bag that opens the lot record.
 URL: /case-studies/case-study-supply-chain-transparency-coffee
 Breadcrumb: Home › Case Studies › Specialty Coffee Traceability

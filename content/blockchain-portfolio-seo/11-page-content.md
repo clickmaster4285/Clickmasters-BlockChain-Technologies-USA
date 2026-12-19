@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
-SEO title: Blockchain Development Portfolio | Clickmasters
+SEO title: Blockchain Development Portfolio | ClickMasters
 Meta description: Blockchain development portfolio: DeFi protocols, NFT marketplaces, wallets, DAO tooling, tokenization and enterprise ledgers, with illustrative case studies.
 URL: /portfolio (new)
 Breadcrumb: Home › Portfolio

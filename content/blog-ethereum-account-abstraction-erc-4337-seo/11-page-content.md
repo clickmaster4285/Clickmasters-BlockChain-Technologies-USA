@@ -1,6 +1,6 @@
 <!--
 PAGE METADATA (for implementation, not visible copy)
-SEO title: Ethereum Account Abstraction & ERC-4337 | Clickmasters
+SEO title: Ethereum Account Abstraction & ERC-4337 | ClickMasters
 Meta description: Ethereum account abstraction explained: how ERC-4337 smart accounts, UserOperations, bundlers and paymasters work, what fails, and how EIP-7702 differs.
 URL: /blogs/ethereum-account-abstraction-erc-4337
 Primary keyword: Ethereum account abstraction
@@ -338,7 +338,7 @@ A practical decision path:
 
 ## How ClickMasters Can Help
 
-Clickmasters, founded in 2022, has delivered 1,000+ projects. On account abstraction work, depending on the project, our teams cover:
+ClickMasters, founded in 2022, has delivered 1,000+ projects. On account abstraction work, depending on the project, our teams cover:
 - account and paymaster architecture
 - validation and execution logic
 - wallet signing and recovery flows

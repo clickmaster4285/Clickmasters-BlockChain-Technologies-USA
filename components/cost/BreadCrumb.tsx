@@ -38,6 +38,7 @@ export default function Breadcrumb({ title }: { title: string }) {
         <li className="flex items-center gap-2">
           <Link
             href="/"
+            prefetch={false}
             className="group flex items-center gap-1.5 text-[var(--text-muted)] transition-all duration-300 hover:text-[var(--amber-base)]"
           >
             <svg

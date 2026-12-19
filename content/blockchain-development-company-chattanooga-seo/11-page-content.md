@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page, city page (no nav item). Seventh city page in the queue and the second in Tennessee (after Knoxville); follows the "City page pattern" in content/blockchain-development-company-fort-collins-seo/10-quality-review.md §8 plus the Huntsville, Shreveport, Laredo, Corpus Christi and Knoxville additions (rules 11–24, §8 of those packages). Remote, US-wide engineering firm serving the Chattanooga economy: freight carriers, third-party logistics providers, distribution centers, manufacturers including automotive, and the cargo insurers behind them. No office, local staff, local clients, local projects or address; no LocalBusiness schema. Not a motor carrier, freight broker, freight forwarder, claims adjuster or insurance producer; no operating authority or insurance license; decides, pays or declines no claim. No relationship with Volkswagen, EPB, the City of Chattanooga, the Chattanooga Chamber, any carrier, 3PL or insurer is claimed or implied. Not legal or insurance advice.
-SEO title: Chattanooga Blockchain Development Company | Clickmasters
+SEO title: Chattanooga Blockchain Development Company | ClickMasters
 Meta description: Remote blockchain development for Chattanooga carriers, shippers and cargo insurers: shared freight claim records, salvage trails, no local office.
 URL: /services/blockchain-development-company-chattanooga (no /faqs redirect exists for this slug)
 Breadcrumb: Home › Services › Blockchain Development in Chattanooga

@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research, sources and fact-check in 01–07, 06)
-SEO title: Blockchain Development for Insurance | Clickmasters
+SEO title: Blockchain Development for Insurance | ClickMasters
 Meta description: Blockchain development for insurance: parametric products, claims data exchange, subrogation and reinsurance records, mapped to state law, NAIC and OFAC rules.
 URL: /industries/blockchain-development-insurance (unchanged)
 Breadcrumb: Home › Industries › Insurance
@@ -30,7 +30,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 This page is for insurance companies that exchange policy, claim or settlement data with other companies they do not control: property and casualty and specialty carriers, managing general agents and program administrators, reinsurers and retrocession buyers, brokers, third-party claims administrators, insurance-linked securities (ILS) fund managers and parametric product providers. Inside one company, a policy administration and claims system with an audit log is usually enough. The problem a ledger can address is narrower: several companies need the same answer to questions such as whether a trigger event happened and what the contract owes, whether a claim has already been reported to another carrier, what was ceded under a treaty this quarter and what has been paid, and whether a certificate of insurance is still current.
 
-Clickmasters, founded in 2022, has delivered 1,000+ projects. On an insurance project the first deliverable is not a smart contract. It is a coverage and obligations map: which product is in scope, which state's law and which filed policy form govern it, which personal data stays in your systems, and which small set of facts the participants will share. The code then executes the terms of the filed policy. It does not replace them. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no insurance client or project is named on the site]
+ClickMasters, founded in 2022, has delivered 1,000+ projects. On an insurance project the first deliverable is not a smart contract. It is a coverage and obligations map: which product is in scope, which state's law and which filed policy form govern it, which personal data stays in your systems, and which small set of facts the participants will share. The code then executes the terms of the filed policy. It does not replace them. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no insurance client or project is named on the site]
 
 The cost pressure behind these projects is measurable. In 2025, US property and casualty insurers incurred $86.0 billion in loss adjustment expenses on $958.7 billion of net earned premium, about 9 cents per premium dollar, according to the [NAIC's 2025 full-year industry report](https://content.naic.org/sites/default/files/2025-annual-property-and-casualty-and-title-insurance-industries-analysis-report.pdf). A 2022 study for the Coalition Against Insurance Fraud estimated that fraud costs $308.6 billion a year across all lines, including $68.7 billion in Medicare and Medicaid and $74.7 billion in life insurance, with $45 billion in property and casualty ([Coalition Against Insurance Fraud, August 2022](https://insurancefraud.org/wp-content/uploads/The-Impact-of-Insurance-Fraud-on-the-U.S.-Economy-Report-2022-8.26.2022.pdf)). Researchers at Rutgers have questioned the study's method, so treat the total as an estimate. A ledger addresses a slice of both costs: re-keying between companies, duplicate claims across participating carriers, and payout speed for parametric triggers. It does not detect a staged accident or an inflated repair estimate.
 
@@ -225,9 +225,9 @@ We recommend against a ledger in these situations, and we say so in the Fit Asse
 - The real problem is claims data quality or a slow core system. A ledger records the errors faithfully; fix the data first.
 - Premium volume and claim counts are too low to cover integration, review and running costs.
 
-## Clickmasters Compared With a Typical Blockchain Vendor
+## ClickMasters Compared With a Typical Blockchain Vendor
 
-| Area | Clickmasters | Typical blockchain vendor |
+| Area | ClickMasters | Typical blockchain vendor |
 |---|---|---|
 | Regulatory starting point | First stage. Coverage and Obligations Register reviewed with your compliance team before design | Often starts with the smart contract; state rules raised later |
 | Fit assessment | Written no-go option, including using an existing industry network | Rarely. Scope usually starts at the build |

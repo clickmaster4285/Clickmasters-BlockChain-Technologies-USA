@@ -720,6 +720,7 @@ export function Navbar() {
       >
         <Link
           href="/"
+          prefetch={false}
           aria-label="ClickMasters home"
           className="flex shrink-0 items-center rounded-full pl-2 outline-none focus-visible:ring-2 focus-visible:ring-amber-base/60"
         >

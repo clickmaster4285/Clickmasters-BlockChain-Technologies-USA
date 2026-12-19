@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page (no nav item). Donor engagement page for US nonprofits and the agencies and platforms that serve them: accepting crypto donations, receipts and IRS paperwork (Form 8283, qualified appraisals, Form 8282), donor-facing impact updates, giving badges and donor privacy. Sits beside /services/blockchain-nonprofit-grant-management (grantmaking, tranches, restricted funds, audit trails) and /comparison/blockchain-nonprofit-solutions (nonprofit overview, donation transparency), and links down to payment, wallet and NFT pages.
-SEO title: Blockchain for Nonprofit Donor Engagement | Clickmasters
+SEO title: Blockchain for Nonprofit Donor Engagement | ClickMasters
 Meta description: Blockchain for nonprofit donor engagement: crypto donations with correct IRS paperwork, impact updates donors can check, giving badges and donor privacy.
 URL: /services/blockchain-nonprofit-donor-engagement
 Breadcrumb: Home › Services › Blockchain Donor Engagement
@@ -293,6 +293,7 @@ You get a written scope and estimate after a first call.
 ## Related
 
 - [Blockchain grant management](/services/blockchain-nonprofit-grant-management) for tranches, restricted funds and grant audit trails.
+- [Grant milestone verification](/blogs/blockchain-grant-milestone-verification) for how milestones shown to donors are reviewed and approved.
 - [Blockchain for nonprofits](/comparison/blockchain-nonprofit-solutions) for an overview of donation transparency and impact verification.
 - [Crypto payment gateway development](/services/crypto-payment-gateway-development) for the payment components behind a giving page.
 - [How to accept crypto payments](/howto/how-to-accept-crypto-payments) for crypto as payment for goods and services.

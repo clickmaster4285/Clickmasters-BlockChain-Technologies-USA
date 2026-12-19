@@ -5,11 +5,33 @@ import { TITLE_OVERRIDES } from "@/config/title-overrides";
 import { TITLE_OVERRIDES_2026 } from "@/config/title-overrides-2026";
 import { buildKeywords } from "@/config/keywords";
 import { resolveSiteImage } from "@/lib/site-image";
+import OG_CARDS from "@/data/og-cards.generated.json";
 import { DESCRIPTION_OVERRIDES_2026 } from "@/config/description-overrides";
 import { INDEXABLE_LISTING_CATEGORIES } from "@/config/listing-categories";
 import { DESCRIPTION_MAX, fitDescription } from "@/lib/meta-description";
 
 type MetadataType = "website" | "article";
+
+/**
+ * Site-wide images that many pages fall back to. A page whose share image is
+ * one of these gets its own title card instead (scripts/og-cards/generate.mjs),
+ * so share previews differ per page. Keep in step with GENERIC in that script.
+ */
+const GENERIC_SHARE_IMAGES = [
+  /\/media\/hero\.(webp|jpe?g|png)$/,
+  /\/media\/cta-bg\./,
+  /\/media\/services-bg\./,
+];
+const OG_CARD_BY_PATH = OG_CARDS as Record<string, string>;
+
+function resolveShareImage(image: string | undefined, path: string) {
+  const resolved = resolveSiteImage(image);
+  const card = OG_CARD_BY_PATH[normalizePath(path)];
+  if (card && GENERIC_SHARE_IMAGES.some((re) => re.test(resolved.path))) {
+    return { path: card, width: 1200, height: 630, isFallback: false };
+  }
+  return resolved;
+}
 
 type CreateMetadataOptions = {
   title: string;
@@ -31,7 +53,7 @@ const DESCRIPTION_EXTENSION =
  * Page titles
  * ----------------------------------------------------------------------- */
 
-const TITLE_BRAND = " | Clickmasters";
+const TITLE_BRAND = " | ClickMasters";
 /**
  * ~600px — roughly what Google shows before truncating a title. A hard limit:
  * a title that only fits by running over it gets a TITLE_OVERRIDES entry.
@@ -110,7 +132,7 @@ function titlePrefixes(topic: string, breakpoint: RegExp) {
  *
  * Long titles are shortened at natural breakpoints ("Ethereum Gas Cost
  * Calculator — Estimate Transaction Fees…" → "Ethereum Gas Cost Calculator"),
- * never mid-word and never with an ellipsis. The " | Clickmasters" suffix is
+ * never mid-word and never with an ellipsis. The " | ClickMasters" suffix is
  * kept when it costs little of the title; otherwise the title text wins.
  * Pagination context (" | Page 2 of 6") is always preserved. Pages whose
  * automatic title would collide with another page's use TITLE_OVERRIDES.
@@ -239,7 +261,7 @@ export function createMetadata({
     DESCRIPTION_OVERRIDES_2026[normalizePath(path)] ??
     normalizeDescription(description);
   const canonicalUrl = absoluteUrl(path);
-  const resolvedImage = resolveSiteImage(image);
+  const resolvedImage = resolveShareImage(image, path);
   const imageUrl = absoluteUrl(resolvedImage.path);
   const index =
     !noIndex && (!isListingFilterPath(path) || isIndexableListingPath(path));

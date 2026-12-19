@@ -33,6 +33,7 @@ export type ToolCardData = {
 };
 
 export type ToolData = UnknownRecord & {
+  dateModified?: string;
   id?: string | number;
   slug: string;
   title?: string;

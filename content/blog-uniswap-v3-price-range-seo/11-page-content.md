@@ -2,13 +2,13 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in docs/concentrated-liquidity-blog-keyword-research-2026-12-11.md and files 01–07; fact-check in 06)
 Page type: blog post (guide for LPs, DeFi teams and liquidity managers), category Guides
-SEO title: How to Choose a Uniswap v3 Price Range | Clickmasters
+SEO title: How to Choose a Uniswap v3 Price Range | ClickMasters
 Meta description: How to choose a Uniswap v3 price range: capital efficiency, time in range from volatility, fees vs LVR, rebalancing costs and ticks, with worked numbers.
 URL: /blogs/uniswap-v3-price-range
 Breadcrumb: Home › Blog › Uniswap v3 Price Range
 Primary keyword: uniswap v3 price range; secondary: how to choose a uniswap v3 range, uniswap v3 range strategy, concentrated liquidity range width, uniswap v3 out of range, liquidity range optimization, uniswap v3 rebalancing cost
 Supports: /services/concentrated-liquidity-market-making (keeps "concentrated liquidity market making", "concentrated liquidity management", "LP vault development"). Not targeted: impermanent loss (/services/defi-impermanent-loss-deep-dive), MEV protection (/services/defi-mev-protection), DeFi yield (/calculators/defi-yield-calculator), token launch liquidity (/howto/how-to-launch-a-token), crypto market making services (not offered).
-Author: Clickmasters Blockchain Team · Published 11 December 2026
+Author: ClickMasters Blockchain Team · Published 11 December 2026
 Numbers: computed 11 December 2026 (scratch Python; time-in-range formula checked by Monte Carlo); all volatility, fee and cost inputs are illustrative, not market data or forecasts. Code runs on Node 24 (type stripping). Company claim: "since 2022". No APY, return or performance claims. Not investment advice.
 -->
 
@@ -278,4 +278,4 @@ Tell us your pairs, venues and how the liquidity is meant to behave. We will bac
 
 **[Book a Free Strategy Call](/contact)** · [See our concentrated liquidity market making services](/services/concentrated-liquidity-market-making)
 
-*This guide is general technical information, current to 11 December 2026. It is not investment advice. The numbers are illustrative outputs of simple models. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*
+*This guide is general technical information, current to 11 December 2026. It is not investment advice. The numbers are illustrative outputs of simple models. ClickMasters Blockchain Technologies, building blockchain systems since 2022.*

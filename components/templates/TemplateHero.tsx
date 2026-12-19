@@ -128,6 +128,15 @@ export default function TemplateHero({
                 {item.date || item.published}
               </span>
             )}
+          {item?.dateModified &&
+            item.dateModified.slice(0, 10) >
+              (item.date || item.published || "").slice(0, 10) && (
+              <span className="inline-flex items-center gap-2 rounded-full border border-neutral-800 bg-neutral-900/60 px-4 py-2 text-xs font-semibold text-neutral-400">
+                <CalendarDays className="h-4 w-4 text-amber-500" />
+                Updated{" "}
+                <time dateTime={item.dateModified}>{item.dateModified}</time>
+              </span>
+            )}
           </motion.div>
 
           {/* Heading */}

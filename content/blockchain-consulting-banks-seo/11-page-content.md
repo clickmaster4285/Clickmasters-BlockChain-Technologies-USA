@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page (consulting cluster, banking). The finance industry page (/industries/blockchain-development-finance) is the hub for building financial-services systems and links here twice for bank strategy work; /services/blockchain-consulting (general consulting) and /solution also link here.
-SEO title: Blockchain Consulting for Banks | Clickmasters
+SEO title: Blockchain Consulting for Banks | ClickMasters
 Meta description: Blockchain consulting for banks and credit unions: digital asset strategy, OCC and GENIUS Act readiness, custody, tokenized deposits and vendor diligence.
 URL: /services/blockchain-consulting-banks
 Breadcrumb: Home › Services › Blockchain Consulting for Banks

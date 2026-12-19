@@ -341,6 +341,7 @@ export default function LocationDetailPage({
             <div className="flex min-w-0 items-center gap-2 overflow-hidden text-xs font-semibold text-text-secondary sm:text-sm">
               <Link
                 href="/"
+                prefetch={false}
                 className="inline-flex shrink-0 items-center gap-2 transition-colors duration-300 hover:text-amber-base"
               >
                 <Home className="h-4 w-4" />
@@ -444,6 +445,18 @@ export default function LocationDetailPage({
                         {location.date}
                       </span>
                     )}
+
+                    {location.dateModified &&
+                      location.dateModified.slice(0, 10) >
+                        (location.date ?? "").slice(0, 10) && (
+                        <span className="inline-flex items-center gap-2">
+                          <FileText className="h-4 w-4 text-amber-base" />
+                          Updated{" "}
+                          <time dateTime={location.dateModified}>
+                            {location.dateModified}
+                          </time>
+                        </span>
+                      )}
 
                     {location.author && (
                       <span className="inline-flex items-center gap-2">

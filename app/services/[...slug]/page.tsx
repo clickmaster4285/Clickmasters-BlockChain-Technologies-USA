@@ -96,7 +96,7 @@ function ContentLibraryPage({ title }: { title: string }) {
             className="mb-8 flex flex-wrap items-center gap-2 text-sm text-slate-600"
             aria-label="Breadcrumb"
           >
-            <Link href="/" className="hover:text-amber-800">
+            <Link href="/" prefetch={false} className="hover:text-amber-800">
               Home
             </Link>
             <span aria-hidden="true">/</span>
@@ -109,7 +109,7 @@ function ContentLibraryPage({ title }: { title: string }) {
 
           <header className="overflow-hidden rounded-3xl border border-slate-200 bg-white p-8 shadow-sm md:p-14">
             <p className="text-sm font-bold uppercase tracking-[0.2em] text-amber-800">
-              Clickmasters resource library
+              ClickMasters resource library
             </p>
             <h1 className="mt-4 max-w-4xl text-4xl font-extrabold leading-tight tracking-tight text-slate-950 md:text-6xl">
               Blockchain Content Library
@@ -281,7 +281,7 @@ function ContentLibraryPage({ title }: { title: string }) {
                 Planning a blockchain project?
               </h2>
               <p className="mt-4 leading-7 text-slate-200">
-                Talk with Clickmasters about your goals, technical requirements,
+                Talk with ClickMasters about your goals, technical requirements,
                 and next steps. We can help turn early research into a practical
                 project plan.
               </p>
@@ -342,7 +342,7 @@ export async function generateMetadata({
       title: consultingService.metaTitle,
       description: consultingService.metaDescription,
       path: `/services/${slug}`,
-      type: "article",
+      type: "website",
     });
   }
 
@@ -353,7 +353,7 @@ export async function generateMetadata({
         ? "Browse blockchain development resources covering services, industry applications, technical guides, compliance, and practical tools."
         : (svc.description ?? svc.hero.blurb),
     path: `/services/${slug}`,
-    type: "article",
+    type: "website",
   });
 }
 
@@ -452,7 +452,7 @@ export default async function ServicePage({
             className="mb-6 flex items-center gap-2 text-sm text-silver-mid"
             aria-label="Breadcrumb"
           >
-            <Link href="/" className="hover:text-amber-base transition-colors">
+            <Link href="/" prefetch={false} className="hover:text-amber-base transition-colors">
               Home
             </Link>
             <span aria-hidden="true">/</span>

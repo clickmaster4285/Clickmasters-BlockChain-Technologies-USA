@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: research in 02-competitor-research.md and 03-keyword-research.md; fact-check in 06-fact-check-and-evidence.md
 Page type: blog post (technical troubleshooting guide for Cosmos chain engineers, relayer operators and protocol teams), category Guides
-SEO title: IBC Relayer Troubleshooting: Stuck Packets & Clients | Clickmasters
+SEO title: IBC Relayer Troubleshooting: Stuck Packets & Clients | ClickMasters
 Meta description: Learn how to diagnose stuck IBC packets, relayer backlogs, timeouts, and expired clients on Cosmos chains with practical Hermes troubleshooting steps.
 URL: /blogs/ibc-relayer-troubleshooting
 Breadcrumb: Home › Blog › IBC Relayer Troubleshooting
@@ -10,7 +10,7 @@ Primary keyword: IBC relayer troubleshooting; secondary: IBC stuck packets, Herm
 Supports: /services/cosmos-sdk-appchain-development (keeps "Cosmos SDK appchain development", "IBC integration", "Cosmos appchain"). Not targeted: Cosmos SDK tutorial, IBC explainer, cross-chain bridge architecture (/process/cross-chain-bridge-architecture), EVM monitoring (/howto/how-to-set-up-blockchain-monitoring)
 Versions: Hermes v1.13.x (commands verified against hermes.informal.systems), ibc-go v10–v11 (IBC classic). IBC v2 differences flagged, not mixed.
 Placeholders only: <CHAIN_ID>, <PORT_ID>, <CHANNEL_ID>, <CLIENT_ID>, <CONNECTION_ID>. No real chain IDs, no invented output.
-Author: Clickmasters Blockchain Team · Published 16 December 2026
+Author: ClickMasters Blockchain Team · Published 16 December 2026
 -->
 
 # IBC Relayer Troubleshooting: Stuck Packets, Timeouts, Client Errors

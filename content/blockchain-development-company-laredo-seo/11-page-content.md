@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page, city page (no nav item). Fourth city page in the queue; follows the "City page pattern" in content/blockchain-development-company-fort-collins-seo/10-quality-review.md §8 plus the Huntsville and Shreveport additions (§8 of those packages). Remote, US-wide engineering firm serving the Laredo economy: US-Mexico trade through the largest inland port, truck and rail crossings, freight forwarding, brokerage and warehousing. No office, local staff, local clients, local projects or address; no LocalBusiness schema. No customs broker license, no relationship with CBP, SAT, any customs broker, the City of Laredo or any bridge operator is claimed or implied. Not legal, tax or customs advice.
-SEO title: Laredo Blockchain Development Company | Clickmasters
+SEO title: Laredo Blockchain Development Company | ClickMasters
 Meta description: Remote blockchain development for Laredo importers, carriers and forwarders: shared cross-border shipment records, USMCA origin files, no local office.
 URL: /services/blockchain-development-company-laredo (no /faqs redirect exists for this slug)
 Breadcrumb: Home › Services › Blockchain Development in Laredo

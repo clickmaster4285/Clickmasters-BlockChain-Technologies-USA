@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service depth page under /services/asset-tokenization-platform (no nav item). Owns tokenized shares of REITs (private, Regulation A and non-traded): REIT ownership tests in the token, transfer agent records, NAV, distributions and redemptions. Property-level tokenization stays on /services/real-estate-tokenization-platform.
-SEO title: REIT Tokenization: Tokenized REIT Shares | Clickmasters
+SEO title: REIT Tokenization: Tokenized REIT Shares | ClickMasters
 Meta description: REIT tokenization for private and non-traded REITs: share tokens with transfer agent records, 5/50 and 100-holder checks, NAV, distributions, redemptions.
 URL: /services/blockchain-reit-tokenization
 Breadcrumb: Home › Services › REIT Tokenization

@@ -2,13 +2,13 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: research in 02-competitor-research.md and 03-keyword-research.md; fact-check in 06-fact-check-and-evidence.md
 Page type: blog post (decision guide for business owners, CTOs, CIOs, founders and product leaders), category Guides
-SEO title: Does Your Business Need Blockchain? | Clickmasters
+SEO title: Does Your Business Need Blockchain? | ClickMasters
 Meta description: Does your business need blockchain? A practical feasibility checklist: when blockchain fits, when a database is better, costs, governance and a no-go test.
 URL: /blogs/does-my-business-need-blockchain
 Breadcrumb: Home › Blog › Does Your Business Need Blockchain?
 Primary keyword: does my business need blockchain (variants: does your business need blockchain, do I need a blockchain); secondary: blockchain decision framework, when to use blockchain vs database, blockchain feasibility assessment, blockchain readiness assessment, blockchain business case, blockchain implementation strategy (pilot)
 Supports: /services/blockchain-consulting (keeps "blockchain consulting services"). Not targeted as primary: blockchain vs database (comparison page), vendor comparison (tool), consulting for banks, blockchain development services
-Author: Clickmasters Blockchain Team · Published 15 December 2026
+Author: ClickMasters Blockchain Team · Published 15 December 2026
 Company claims: only those already on the service page (an assessment can end in a no-go; independent of vendors). No ROI figures, prices, client results or statistics.
 -->
 

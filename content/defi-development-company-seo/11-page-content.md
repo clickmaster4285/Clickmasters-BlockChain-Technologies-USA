@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research, sources and fact-check in 01–07, 06)
-SEO title: DeFi Development Company | Clickmasters
+SEO title: DeFi Development Company | ClickMasters
 Meta description: DeFi development company building DEXs, lending markets, ERC-4626 vaults and perps, with risk modeling, audit-ready code, launch caps and monitoring.
 URL: /services/defi-development-company (unchanged)
 Breadcrumb: Home › Services › DeFi Development Company
@@ -294,7 +294,7 @@ Stage lengths overlap in practice, and small protocols compress them, which is w
 
 ## What You Receive and What You Own {#what-you-receive}
 
-**From Clickmasters (development deliverables):**
+**From ClickMasters (development deliverables):**
 
 | Deliverable | What it contains |
 |---|---|
@@ -347,9 +347,9 @@ Figures are from our [DeFi development cost guide](/cost/defi-development-cost),
 - You want us to audit a protocol we built ourselves: that review should come from a separate firm. We do audit contracts written by other teams; see our [smart contract audit process](/process/smart-contract-audit-process).
 - You want staff rather than a delivery team: see [hiring a DeFi developer](/hire/hire-defi-developer).
 
-## Clickmasters Compared With a Typical DeFi Vendor
+## ClickMasters Compared With a Typical DeFi Vendor
 
-| Question | Typical vendor | Clickmasters |
+| Question | Typical vendor | ClickMasters |
 |---|---|---|
 | Where the project starts | A clone and a feature list | A mechanism specification and license check |
 | Economics | Parameters copied from another protocol | Parameters simulated under stress, with caps and change triggers |

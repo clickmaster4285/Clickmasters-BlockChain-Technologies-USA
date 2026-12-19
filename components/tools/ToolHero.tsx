@@ -64,6 +64,15 @@ export default function ToolHero({
                 {item.date || item.published}
               </span>
             )}
+          {item?.dateModified &&
+            item.dateModified.slice(0, 10) >
+              (item.date || item.published || "").slice(0, 10) && (
+              <span className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-4 py-2 text-xs font-semibold text-silver">
+                <CalendarDays className="h-4 w-4 text-amber-base" />
+                Updated{" "}
+                <time dateTime={item.dateModified}>{item.dateModified}</time>
+              </span>
+            )}
           </div>
 
           <h1 className="mt-8 max-w-5xl font-display text-4xl font-black leading-tight tracking-tight text-text-primary md:text-6xl">

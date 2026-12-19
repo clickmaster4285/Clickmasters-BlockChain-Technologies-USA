@@ -1,4 +1,5 @@
 import { withEditedPageSeo } from "@/lib/cms/erp-edits";
+import { withReviewedDate } from "@/lib/reviewed-date";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
@@ -47,7 +48,7 @@ export async function generateMetadata({
 }: CalculatorPageProps): Promise<Metadata> {
   const { slug } = await params;
 
-  const calculator = getCalculatorBySlug(slug);
+  const calculator = withReviewedDate(getCalculatorBySlug(slug), `/calculators/${slug}`);
 
   if (!calculator) {
     return {
@@ -73,7 +74,7 @@ export async function generateMetadata({
 export default async function CalculatorPage({ params }: CalculatorPageProps) {
   const { slug } = await params;
 
-  const calculator = getCalculatorBySlug(slug);
+  const calculator = withReviewedDate(getCalculatorBySlug(slug), `/calculators/${slug}`);
 
   if (!calculator) {
     notFound();

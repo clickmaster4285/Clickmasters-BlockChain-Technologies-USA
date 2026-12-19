@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
-SEO title: US–Philippines USDC Payment Rail: Illustrative Case | Clickmasters
+SEO title: US–Philippines USDC Payment Rail: Illustrative Case | ClickMasters
 Meta description: Illustrative scenario: a US staffing company paying Philippine contractors in USDC on Polygon, with peso cash-out through a licensed local exchange.
 URL: /case-studies/case-study-cross-border-payment-blockchain
 Breadcrumb: Home › Case Studies › US–Philippines Payment Rail

@@ -1,0 +1,232 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.24;
+
+// Illustrative example for a blog article. Not audited. Do not deploy as-is.
+// It records evidence hashes, reviewer decisions, disputes and releases.
+// It cannot tell whether the evidence behind a hash is true: people do that.
+
+import {AccessControl} from "@openzeppelin/contracts/access/AccessControl.sol";
+import {Pausable} from "@openzeppelin/contracts/utils/Pausable.sol";
+import {IERC20} from "@openzeppelin/contracts/token/ERC20/IERC20.sol";
+import {SafeERC20} from "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol";
+
+contract GrantMilestoneVerifier is AccessControl, Pausable {
+    using SafeERC20 for IERC20;
+
+    bytes32 public constant PROGRAM_ADMIN_ROLE = keccak256("PROGRAM_ADMIN_ROLE");
+    bytes32 public constant REVIEWER_ROLE = keccak256("REVIEWER_ROLE");
+    bytes32 public constant RELEASER_ROLE = keccak256("RELEASER_ROLE");
+    bytes32 public constant RESOLVER_ROLE = keccak256("RESOLVER_ROLE");
+
+    enum Status { Pending, Submitted, Rejected, Approved, Disputed, Released, Cancelled }
+
+    struct Milestone {
+        uint256 amount;          // maximum payable for this milestone
+        uint256 approvedAmount;  // what may be paid (can be lower after a dispute)
+        bytes32 evidenceHash;    // hash of the evidence bundle, version `version`
+        uint32 version;          // increments on each submission
+        uint8 approvals;         // approvals for the current version
+        uint64 approvedAt;       // start of the dispute window
+        bool finalised;          // true once a dispute has been resolved
+        Status status;
+    }
+
+    IERC20 public immutable token;
+    address public immutable grantee;
+    address public immutable refundTo;
+    uint8 public immutable quorum;
+    uint64 public immutable disputeWindow;
+    bool public cancelled;
+
+    Milestone[] private _milestones;
+    // milestoneId => evidence version => reviewer => approved
+    mapping(uint256 => mapping(uint32 => mapping(address => bool))) public approvedBy;
+
+    event MilestoneAdded(uint256 indexed id, uint256 amount);
+    event EvidenceSubmitted(uint256 indexed id, uint32 version, bytes32 evidenceHash);
+    event MilestoneApproved(uint256 indexed id, uint32 version, address indexed reviewer, uint8 approvals);
+    event MilestoneRejected(uint256 indexed id, uint32 version, address indexed reviewer, bytes32 reasonHash);
+    event QuorumReached(uint256 indexed id, uint32 version, uint64 disputeEndsAt);
+    event DisputeRaised(uint256 indexed id, address indexed by, bytes32 reasonHash);
+    event DisputeResolved(uint256 indexed id, bool approved, uint256 approvedAmount, bytes32 decisionHash);
+    event FundsReleased(uint256 indexed id, uint256 amount);
+    event GrantCancelled(uint256 refunded, bytes32 reasonHash);
+
+    error WrongStatus(uint256 id, Status status);
+    error NotGrantee();
+    error StaleVersion(uint32 expected, uint32 given);
+    error AlreadyApproved();
+    error DisputeWindowOpen(uint64 endsAt);
+    error DisputeWindowClosed();
+    error NotAllowedToDispute();
+    error ConflictingRole(address account);
+    error InvalidAmount();
+    error InvalidConfig();
+    error GrantClosed();
+
+    constructor(
+        IERC20 token_,
+        address grantee_,
+        address refundTo_,
+        address admin,
+        uint8 quorum_,
+        uint64 disputeWindow_
+    ) {
+        if (grantee_ == address(0) || refundTo_ == address(0) || admin == address(0) || quorum_ == 0) {
+            revert InvalidConfig();
+        }
+        if (admin == grantee_) revert ConflictingRole(admin);
+        token = token_;
+        grantee = grantee_;
+        refundTo = refundTo_;
+        quorum = quorum_;
+        disputeWindow = disputeWindow_;
+        // In production the admin should be a multisig, ideally behind a timelock.
+        _grantRole(DEFAULT_ADMIN_ROLE, admin);
+        _grantRole(PROGRAM_ADMIN_ROLE, admin);
+    }
+
+    // ---- separation of duties --------------------------------------------
+
+    // Nobody may hold two operational roles, and the grantee may hold none.
+    function _grantRole(bytes32 role, address account) internal override returns (bool) {
+        if (account == grantee) revert ConflictingRole(account);
+        if (role == REVIEWER_ROLE || role == RELEASER_ROLE || role == RESOLVER_ROLE) {
+            bytes32[3] memory ops = [REVIEWER_ROLE, RELEASER_ROLE, RESOLVER_ROLE];
+            for (uint256 i; i < 3; ++i) {
+                if (ops[i] != role && hasRole(ops[i], account)) revert ConflictingRole(account);
+            }
+        }
+        return super._grantRole(role, account);
+    }
+
+    // ---- setup -------------------------------------------------------------
+
+    function addMilestone(uint256 amount) external onlyRole(PROGRAM_ADMIN_ROLE) returns (uint256 id) {
+        if (cancelled) revert GrantClosed();
+        if (amount == 0) revert InvalidAmount();
+        id = _milestones.length;
+        _milestones.push();
+        _milestones[id].amount = amount;
+        emit MilestoneAdded(id, amount);
+    }
+
+    // ---- grantee -----------------------------------------------------------
+
+    function submitEvidence(uint256 id, bytes32 evidenceHash) external whenNotPaused {
+        if (msg.sender != grantee) revert NotGrantee();
+        Milestone storage m = _milestones[id];
+        if (m.status != Status.Pending && m.status != Status.Rejected) revert WrongStatus(id, m.status);
+        m.version += 1;            // old approvals are keyed to the old version and no longer count
+        m.evidenceHash = evidenceHash;
+        m.approvals = 0;
+        m.status = Status.Submitted;
+        emit EvidenceSubmitted(id, m.version, evidenceHash);
+    }
+
+    // ---- reviewers ---------------------------------------------------------
+
+    // The reviewer names the version they reviewed, so a late approval cannot
+    // land on evidence that changed after they read it.
+    function approve(uint256 id, uint32 version) external onlyRole(REVIEWER_ROLE) whenNotPaused {
+        Milestone storage m = _milestones[id];
+        if (m.status != Status.Submitted) revert WrongStatus(id, m.status);
+        if (version != m.version) revert StaleVersion(m.version, version);
+        if (approvedBy[id][version][msg.sender]) revert AlreadyApproved();
+        approvedBy[id][version][msg.sender] = true;
+        m.approvals += 1;
+        emit MilestoneApproved(id, version, msg.sender, m.approvals);
+        if (m.approvals >= quorum) {
+            m.status = Status.Approved;
+            m.approvedAmount = m.amount;
+            m.approvedAt = uint64(block.timestamp);
+            emit QuorumReached(id, version, m.approvedAt + disputeWindow);
+        }
+    }
+
+    function reject(uint256 id, uint32 version, bytes32 reasonHash) external onlyRole(REVIEWER_ROLE) whenNotPaused {
+        Milestone storage m = _milestones[id];
+        if (m.status != Status.Submitted) revert WrongStatus(id, m.status);
+        if (version != m.version) revert StaleVersion(m.version, version);
+        m.status = Status.Rejected;
+        emit MilestoneRejected(id, version, msg.sender, reasonHash);
+    }
+
+    // ---- disputes ----------------------------------------------------------
+
+    // A reviewer or the program admin can challenge an approval inside the window.
+    // The grantee can challenge a rejection.
+    function raiseDispute(uint256 id, bytes32 reasonHash) external whenNotPaused {
+        Milestone storage m = _milestones[id];
+        if (m.status == Status.Approved) {
+            if (!hasRole(REVIEWER_ROLE, msg.sender) && !hasRole(PROGRAM_ADMIN_ROLE, msg.sender)) {
+                revert NotAllowedToDispute();
+            }
+            if (m.finalised || block.timestamp >= m.approvedAt + disputeWindow) revert DisputeWindowClosed();
+        } else if (m.status == Status.Rejected) {
+            if (msg.sender != grantee) revert NotAllowedToDispute();
+        } else {
+            revert WrongStatus(id, m.status);
+        }
+        m.status = Status.Disputed;
+        emit DisputeRaised(id, msg.sender, reasonHash);
+    }
+
+    // The resolver records the outcome of an off-chain process. A partial
+    // amount is allowed; the rest of the milestone stays in the contract.
+    function resolveDispute(uint256 id, bool approved, uint256 approvedAmount, bytes32 decisionHash)
+        external
+        onlyRole(RESOLVER_ROLE)
+    {
+        Milestone storage m = _milestones[id];
+        if (m.status != Status.Disputed) revert WrongStatus(id, m.status);
+        if (approved) {
+            if (approvedAmount == 0 || approvedAmount > m.amount) revert InvalidAmount();
+            m.status = Status.Approved;
+            m.approvedAmount = approvedAmount;
+            m.finalised = true;
+        } else {
+            m.status = Status.Rejected; // grantee may resubmit with new evidence
+            m.approvedAmount = 0;
+        }
+        emit DisputeResolved(id, approved, approvedAmount, decisionHash);
+    }
+
+    // ---- finance -----------------------------------------------------------
+
+    function release(uint256 id) external onlyRole(RELEASER_ROLE) whenNotPaused {
+        Milestone storage m = _milestones[id];
+        if (m.status != Status.Approved) revert WrongStatus(id, m.status);
+        if (!m.finalised) {
+            uint64 endsAt = m.approvedAt + disputeWindow;
+            if (block.timestamp < endsAt) revert DisputeWindowOpen(endsAt);
+        }
+        uint256 amount = m.approvedAmount;
+        m.status = Status.Released; // state first, transfer last
+        emit FundsReleased(id, amount);
+        token.safeTransfer(grantee, amount);
+    }
+
+    // ---- program admin -----------------------------------------------------
+
+    function pause() external onlyRole(PROGRAM_ADMIN_ROLE) { _pause(); }
+    function unpause() external onlyRole(PROGRAM_ADMIN_ROLE) { _unpause(); }
+
+    // Ends the grant: unreleased milestones are cancelled and the balance goes
+    // back to the funder. Works while paused, so a suspended grant can be closed.
+    function cancelGrant(bytes32 reasonHash) external onlyRole(PROGRAM_ADMIN_ROLE) {
+        if (cancelled) revert GrantClosed();
+        cancelled = true;
+        for (uint256 i; i < _milestones.length; ++i) {
+            if (_milestones[i].status != Status.Released) _milestones[i].status = Status.Cancelled;
+        }
+        uint256 balance = token.balanceOf(address(this));
+        emit GrantCancelled(balance, reasonHash);
+        if (balance > 0) token.safeTransfer(refundTo, balance);
+    }
+
+    // ---- views -------------------------------------------------------------
+
+    function milestone(uint256 id) external view returns (Milestone memory) { return _milestones[id]; }
+    function milestoneCount() external view returns (uint256) { return _milestones.length; }
+}

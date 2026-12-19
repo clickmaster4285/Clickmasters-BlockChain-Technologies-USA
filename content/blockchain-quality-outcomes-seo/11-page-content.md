@@ -2,13 +2,13 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: pillar hub for the "Why ClickMasters › Quality & Outcomes" nav heading
-SEO title: Blockchain Development Quality and Outcomes | Clickmasters
+SEO title: Blockchain Development Quality and Outcomes | ClickMasters
 Meta description: Blockchain development quality you can measure: quality gates from design to launch, the outcome metrics to track, and what support looks like after go-live.
 URL: /services/blockchain-quality-outcomes
 Breadcrumb: Home › Services › Blockchain Quality and Outcomes
 Primary keyword: blockchain development quality
 Reserved for the inner pages (not targeted here): "smart contract security checklist" / "pre-audit checklist" (Security & Quality Standards, /tools/smart-contract-security-checklist), "benefits of blockchain development" (Client Benefits), "blockchain maintenance and support" / "post-launch blockchain support" (Post-Launch Support). See file 05.
-No [CONFIRM] items are in this file. Company claims: approved "since 2022" and "1,000+ projects"; the homepage's published testing and post-launch support lists; the site policy that an independent firm audits code for launch. Not used: "fixed-price scoping", "independent-style", response-time SLAs, uptime guarantees. No Clickmasters prices are quoted.
+No [CONFIRM] items are in this file. Company claims: approved "since 2022" and "1,000+ projects"; the homepage's published testing and post-launch support lists; the site policy that an independent firm audits code for launch. Not used: "fixed-price scoping", "independent-style", response-time SLAs, uptime guarantees. No ClickMasters prices are quoted.
 -->
 
 # Blockchain Development Quality and Outcomes: How to Measure Them

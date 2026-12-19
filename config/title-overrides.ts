@@ -19,20 +19,20 @@
 export const TITLE_OVERRIDES: Record<string, string> = {
   // Nonprofits: comparison article vs service page.
   "/services/blockchain-nonprofit-donor-engagement":
-    "Blockchain for Nonprofits — Donor Engagement | Clickmasters",
+    "Blockchain for Nonprofits — Donor Engagement | ClickMasters",
 
   // Glossaries (the /glossary hub keeps "Blockchain Glossary").
   "/glossary/blockchain-glossary-essential":
-    "Blockchain Glossary — 100 Essential Terms | Clickmasters",
+    "Blockchain Glossary — 100 Essential Terms | ClickMasters",
   "/glossary/defi-protocol-terms-glossary":
-    "DeFi Protocol Terms Glossary | Clickmasters",
+    "DeFi Protocol Terms Glossary | ClickMasters",
 
   // Crypto exchange hiring: individual developer vs engineering team.
   "/hire/hire-crypto-exchange-engineering-team":
-    "Hire a Crypto Exchange Engineering Team | Clickmasters",
+    "Hire a Crypto Exchange Engineering Team | ClickMasters",
 
   // Over 60 characters as written, shortened by hand so the title keeps its
   // keyword and the detail that sets the page apart (a plain cut lost it).
   "/news/solana-mobile-chapter2-2025":
-    "Solana Mobile Chapter 2 and Mobile-First Web3 | Clickmasters",
+    "Solana Mobile Chapter 2 and Mobile-First Web3 | ClickMasters",
 };

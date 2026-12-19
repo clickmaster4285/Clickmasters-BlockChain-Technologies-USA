@@ -2,13 +2,13 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: pillar hub for the "Why ClickMasters › Our Difference" nav heading
-SEO title: Blockchain Development Partner: How We Differ | Clickmasters
+SEO title: Blockchain Development Partner: How We Differ | ClickMasters
 Meta description: What sets a blockchain development partner apart: engineers who write the code, security in every step, tools picked per project and one accountable team.
 URL: /services/clickmasters-difference
 Breadcrumb: Home › Services › The ClickMasters Difference
 Primary keyword: blockchain development partner
 Reserved for the inner pages (not targeted here): "why choose ClickMasters" (Why Choose ClickMasters), "blockchain development expertise" (Our Expertise), "blockchain technology stack" (Technology Advantage). See file 05.
-No [CONFIRM] items are in this file. Company claims are limited to the approved "since 2022" and "1,000+ projects" plus the homepage's published delivery commitments. "Fixed-price scoping" is NOT used (unconfirmed; file 10 §3). No Clickmasters prices are quoted.
+No [CONFIRM] items are in this file. Company claims are limited to the approved "since 2022" and "1,000+ projects" plus the homepage's published delivery commitments. "Fixed-price scoping" is NOT used (unconfirmed; file 10 §3). No ClickMasters prices are quoted.
 -->
 
 # The ClickMasters Difference: What to Expect From a Blockchain Partner

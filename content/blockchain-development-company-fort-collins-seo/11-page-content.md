@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page, city page (no nav item). First city page in the queue; sets the "City page pattern" recorded in 10-quality-review.md. Remote, US-wide engineering firm serving the Fort Collins economy: CSU research, advanced manufacturing and industrial controls, biosciences, agriculture and food, clean energy and software. No office, local staff, local clients, local projects or address; no LocalBusiness schema.
-SEO title: Fort Collins Blockchain Development Company | Clickmasters
+SEO title: Fort Collins Blockchain Development Company | ClickMasters
 Meta description: Remote blockchain development for Fort Collins research, manufacturing, agtech and clean energy teams: shared records, Colorado rules, no local office.
 URL: /services/blockchain-development-company-fort-collins (/faqs/blockchain-development-company-fort-collins 301s here; kept)
 Breadcrumb: Home › Services › Blockchain Development in Fort Collins

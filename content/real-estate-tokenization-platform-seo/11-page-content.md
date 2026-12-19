@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service depth page under /services/asset-tokenization-platform (no nav item; not a pillar child)
-SEO title: Real Estate Tokenization Platform Development | Clickmasters
+SEO title: Real Estate Tokenization Platform Development | ClickMasters
 Meta description: Real estate tokenization platform development: property SPV tokens, ERC-3643 transfer rules, investor onboarding, rent payouts, registers and exits.
 URL: /services/real-estate-tokenization-platform
 Breadcrumb: Home › Services › Real Estate Tokenization Platform

@@ -1,4 +1,5 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
+import { withReviewedDate } from "@/lib/reviewed-date";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Navbar } from "@/components/landing/Navbar";
@@ -47,7 +48,7 @@ export async function generateMetadata({
       type: "article",
     });
   }
-  const item = getHowToBySlug(slug);
+  const item = withReviewedDate(getHowToBySlug(slug), `/howto/${slug}`);
 
   if (!item) return {};
 
@@ -73,7 +74,7 @@ export default async function SingleHowToPage({
     );
   }
 
-  const item = getHowToBySlug(slug);
+  const item = withReviewedDate(getHowToBySlug(slug), `/howto/${slug}`);
 
   if (!item) return notFound();
 
@@ -105,7 +106,7 @@ export default async function SingleHowToPage({
 
         <section className="site-container relative px-4 sm:px-6 lg:px-8">
           <nav className="mb-6 flex flex-wrap items-center gap-2 text-sm text-silver">
-            <Link href="/" className="hover:text-amber-base">
+            <Link href="/" prefetch={false} className="hover:text-amber-base">
               Home
             </Link>
             <span>/</span>

@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
-SEO title: GameFi Tokenomics Case Study: Illustrative Bear-Market Design | Clickmasters
+SEO title: GameFi Tokenomics Case Study: Illustrative Bear-Market Design | ClickMasters
 Meta description: Illustrative scenario: a dual-token model with compulsory sinks and activity-gated emission, designed to keep a mobile RPG's game token out of a death spiral.
 URL: /case-studies/case-study-gamefi-tokenomics-bear-market
 Breadcrumb: Home › Case Studies › GameFi Tokenomics

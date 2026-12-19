@@ -357,6 +357,7 @@ export default function PartnerDetailPage({
             <div className="flex min-w-0 items-center gap-2 overflow-hidden text-xs font-semibold text-text-secondary sm:text-sm">
               <Link
                 href="/"
+                prefetch={false}
                 className="inline-flex shrink-0 items-center gap-2 transition-colors duration-300 hover:text-amber-base"
               >
                 <Home className="h-4 w-4" />
@@ -463,6 +464,18 @@ export default function PartnerDetailPage({
                         {partner.date}
                       </span>
                     )}
+
+                    {partner.dateModified &&
+                      partner.dateModified.slice(0, 10) >
+                        (partner.date ?? "").slice(0, 10) && (
+                        <span className="inline-flex items-center gap-2">
+                          <FileText className="h-4 w-4 text-amber-base" />
+                          Updated{" "}
+                          <time dateTime={partner.dateModified}>
+                            {partner.dateModified}
+                          </time>
+                        </span>
+                      )}
 
                     {partner.author && (
                       <span className="inline-flex items-center gap-2">

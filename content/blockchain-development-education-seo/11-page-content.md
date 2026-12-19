@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research, sources and fact-check in 01–07, 06)
-SEO title: Blockchain Development for Education | Clickmasters
+SEO title: Blockchain Development for Education | ClickMasters
 Meta description: Blockchain development for education: verifiable diplomas, transcripts and badges on W3C and Open Badges 3.0 standards, with FERPA-aware design.
 URL: /industries/blockchain-development-education (unchanged)
 Breadcrumb: Home › Industries › Education
@@ -34,7 +34,7 @@ This page covers three uses: digital credential issuance, continuing education c
 
 Employer-side checks, such as background screening and applicant consent, are covered on our page on [blockchain development for HR](/industries/blockchain-development-hr). Government-issued credentials such as licences and IDs are covered on [blockchain development for government](/industries/blockchain-development-government), and general self-sovereign identity on our [blockchain customer identity management](/comparison/blockchain-customer-identity-management) comparison. This page covers the issuer: what an institution signs, how it is checked and how it is withdrawn.
 
-Clickmasters, founded in 2022, has delivered 1,000+ projects. On an education project the first deliverable is not a smart contract. It is a credential and obligations map: which credentials are in scope, who signs each one and with which key, which systems hold the source record, who will verify them and how, and which student privacy, accessibility and regulator rules apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named education client appears on the site]
+ClickMasters, founded in 2022, has delivered 1,000+ projects. On an education project the first deliverable is not a smart contract. It is a credential and obligations map: which credentials are in scope, who signs each one and with which key, which systems hold the source record, who will verify them and how, and which student privacy, accessibility and regulator rules apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named education client appears on the site]
 
 ## The Credential Problems a Shared Ledger Can Help With
 
@@ -224,9 +224,9 @@ Running costs are separate: hosting and monitoring, key management services, any
 - Continuing education credits where the board only accepts its own reporting system: report there first.
 - Research priority claims: file the patent or publish; a timestamp is supporting evidence at most.
 
-## Clickmasters Compared With a Typical Education Blockchain Vendor
+## ClickMasters Compared With a Typical Education Blockchain Vendor
 
-| Question | Typical vendor | Clickmasters |
+| Question | Typical vendor | ClickMasters |
 |---|---|---|
 | Where the project starts | A credential portal or token | A credential and obligations map, with a no-build option [CONFIRM] |
 | Credential format | Sometimes a proprietary format or NFT | W3C VC 2.0, Open Badges 3.0, CLR 2.0 or Blockcerts, exportable |

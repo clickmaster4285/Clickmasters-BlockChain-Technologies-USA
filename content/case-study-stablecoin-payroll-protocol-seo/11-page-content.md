@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
-SEO title: Stablecoin Payroll Case Study (Illustrative) | Clickmasters
+SEO title: Stablecoin Payroll Case Study (Illustrative) | ClickMasters
 Meta description: Illustrative scenario: USDC contractor payroll on Polygon PoS, with email-login wallet onboarding and one batch transaction per pay run.
 URL: /case-studies/case-study-stablecoin-payroll-protocol
 Breadcrumb: Home › Case Studies › Stablecoin Payroll (USDC)

@@ -78,6 +78,7 @@ export type CalculatorHero = {
 };
 
 export type CalculatorData = {
+  dateModified?: string;
   id: number;
   slug: string;
   title: string;
@@ -630,6 +631,7 @@ export function getCalculatorSchemas(calculator: CalculatorData) {
       path: getCalculatorHref(slug),
       image: calculator.image,
       datePublished: calculator.date || undefined,
+      dateModified: calculator.dateModified,
       author: calculator.author,
     }),
     faqSchema: faqPageSchema(calculator.faqs),

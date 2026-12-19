@@ -37,9 +37,10 @@ const CONFIRMED_2026_12_15 =
 export const company = {
   /** Brand name used in the header, schema and titles. */
   brandName: "ClickMasters",
-  /** Full trading name used in the brand guide. Legal entity name not supplied. */
-  tradingName: "Clickmasters Blockchain Technologies",
-  legalName: null,
+  /** Full trading name used in the brand guide. */
+  tradingName: "ClickMasters Blockchain Technologies",
+  /** Owner-confirmed 19 Dec 2026. */
+  legalName: "ClickMasters",
 
   foundingYear: {
     value: 2022,
@@ -68,7 +69,7 @@ export const company = {
   } as CompanyFact<string>,
 
   /**
-   * Parent business. This site is the blockchain practice of Clickmasters
+   * Parent business. This site is the blockchain practice of ClickMasters
    * (clickmasters.pk). Owner-confirmed 19 Dec 2026: the AI Automation and UK
    * AI sites are sister practices of the same parent, founded by Amjad Khan.
    * The 1,000+ project count is the group-wide figure.
@@ -83,7 +84,7 @@ export const company = {
   parentOrganization: {
     value: {
       id: "https://clickmasters.pk#Organization",
-      name: "Clickmasters",
+      name: "ClickMasters",
       url: "https://clickmasters.pk/",
       founder: "Amjad Khan",
       sameAs: [
@@ -119,13 +120,13 @@ export const company = {
    */
   sisterPractices: [
     {
-      name: "Clickmasters AI Automation",
+      name: "ClickMasters AI Automation",
       url: "https://clickmastersaiautomation.com/",
       id: "https://clickmastersaiautomation.com/#organization",
       focus: "AI workflow automation and AI agents for business",
     },
     {
-      name: "Clickmasters Artificial Intelligence Company",
+      name: "ClickMasters Artificial Intelligence Company",
       url: "https://clickmastersartificialintelligencecompany.co.uk/",
       id: "https://clickmastersartificialintelligencecompany.co.uk/#organization",
       focus: "AI software development for UK businesses",
@@ -137,7 +138,31 @@ export const company = {
   countriesServed: null,
   teamSize: null,
   minimumEngineerExperienceYears: null,
-  officeAddress: null,
+  /**
+   * Office address, owner-confirmed 19 Dec 2026 ("PWD Paris Shopping Mall,
+   * 4th floor"). Used in the Organization schema, the footer and /contact.
+   * Locality, region and postal code are the PWD Housing Society area of
+   * Islamabad, the same as the parent's published address. Not a US office.
+   */
+  officeAddress: {
+    value: {
+      streetAddress: "4th Floor, Paris Shopping Mall, PWD Housing Society",
+      addressLocality: "Islamabad",
+      addressRegion: "Islamabad Capital Territory",
+      postalCode: "45710",
+      addressCountry: "PK",
+      display: "4th Floor, Paris Shopping Mall, PWD, Islamabad, Pakistan",
+    },
+    status: "verified",
+    source: "Owner confirmation, 19 Dec 2026",
+  } as CompanyFact<{
+    streetAddress: string;
+    addressLocality: string;
+    addressRegion: string;
+    postalCode: string;
+    addressCountry: string;
+    display: string;
+  }>,
   awards: [] as string[],
   certifications: [] as string[],
   /** Named clients with permission to be listed. None supplied. */

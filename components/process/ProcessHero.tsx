@@ -158,6 +158,7 @@ export default function ProcessHero({
         >
           <Link
             href="/"
+            prefetch={false}
             className="transition-colors duration-300 hover:text-amber-base"
           >
             Home
@@ -237,6 +238,15 @@ export default function ProcessHero({
                   {formattedDate}
                 </span>
               )}
+
+              {process.dateModified &&
+                process.dateModified.slice(0, 10) >
+                  (process.date ?? "").slice(0, 10) && (
+                  <span className="inline-flex items-center gap-2">
+                    <CalendarDays className="h-4 w-4 text-amber-base" />
+                    Updated {formatProcessDate(process.dateModified)}
+                  </span>
+                )}
 
               {process.readTime && (
                 <span className="inline-flex items-center gap-2">

@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service depth page for token contracts and tokenomics (no nav item; nav "Token Development" points to /howto/how-to-launch-a-token, which links here)
-SEO title: Token Burn Mechanisms: Design and Contracts | Clickmasters
+SEO title: Token Burn Mechanisms: Design and Contracts | ClickMasters
 Meta description: Token burn mechanisms designed and built: fee burns, buyback-and-burn, redemption burns and ERC-20 burn contracts, with supply models and audits.
 URL: /services/token-burn-mechanisms
 Breadcrumb: Home › Services › Token Burn Mechanisms

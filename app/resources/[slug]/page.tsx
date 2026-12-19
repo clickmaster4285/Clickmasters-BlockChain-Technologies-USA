@@ -1,4 +1,5 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
+import { withReviewedDate } from "@/lib/reviewed-date";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -301,7 +302,7 @@ export async function generateMetadata({
   params,
 }: ResourcePageProps): Promise<Metadata> {
   const { slug } = await params;
-  const item = getResourceBySlug(slug);
+  const item = withReviewedDate(getResourceBySlug(slug), `/resources/${slug}`);
 
   if (!item) return {};
 
@@ -333,7 +334,7 @@ export default async function SingleResourcePage({
   params,
 }: ResourcePageProps) {
   const { slug } = await params;
-  const item = getResourceBySlug(slug);
+  const item = withReviewedDate(getResourceBySlug(slug), `/resources/${slug}`);
 
   if (!item) return notFound();
 
@@ -382,7 +383,7 @@ export default async function SingleResourcePage({
 
         <section className="container relative mx-auto max-w-7xl px-4 sm:px-6">
           <nav className="mb-6 flex flex-wrap items-center gap-2 text-sm text-silver">
-            <Link href="/" className="hover:text-amber-base">
+            <Link href="/" prefetch={false} className="hover:text-amber-base">
               Home
             </Link>
             <span>/</span>

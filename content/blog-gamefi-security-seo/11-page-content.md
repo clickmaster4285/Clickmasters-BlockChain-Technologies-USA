@@ -2,14 +2,14 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: research in 02-competitor-research.md and 03-keyword-research.md; fact-check in 06-fact-check-and-evidence.md
 Page type: blog post (security guide for game studios, blockchain gaming startups and publishers), category Guides
-SEO title: GameFi Security: Risks and Best Practices | Clickmasters
+SEO title: GameFi Security: Risks and Best Practices | ClickMasters
 Meta description: GameFi security risks across contracts, game servers, keys, wallets, bridges and bots, with verified incident lessons and a pre-launch security checklist.
 URL: /blogs/gamefi-security
 Breadcrumb: Home › Blog › GameFi Security
 Primary keyword: gamefi security; secondary: gamefi security risks, blockchain game security, gamefi smart contract vulnerabilities, gamefi security best practices, secure gamefi development, blockchain game security audit
 Supports: /services/gamefi-development-company (keeps "gamefi development company / services"). Not targeted: cost, gamefi vs traditional gaming, play-to-earn tokenomics, gaming industry overview, smart contract suite, generic smart contract checklist (/tools/smart-contract-security-checklist)
 Incidents: only verified facts (see 06). Unconfirmed causes are labelled as reported or alleged.
-Author: Clickmasters Blockchain Team · Published 15 December 2026
+Author: ClickMasters Blockchain Team · Published 15 December 2026
 Company claims: none beyond those already on the service page (independent audit before launch, multisig/timelock admin). No client results, prices or statistics.
 -->
 

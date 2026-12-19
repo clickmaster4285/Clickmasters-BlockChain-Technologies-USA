@@ -2,7 +2,7 @@
 
 **Target URL:** https://clickmastersblockchaintechnologies.com/services/web3-mobile-app-development (unchanged)
 **Primary keyword:** web3 mobile app development
-**SEO title (50 chars):** Web3 Mobile App Development Company | Clickmasters
+**SEO title (50 chars):** Web3 Mobile App Development Company | ClickMasters
 **Meta description (154 chars):** Web3 mobile app development for iOS and Android: wallet integration, smart contracts, multi-chain support and clear transaction signing. Book a free call.
 **Technical facts and store policies re-checked:** 17 December 2026.
 

@@ -17,7 +17,7 @@ const items = [
   {
     label: "Company record",
     title: `${FOUNDED_LABEL}, ${PROJECTS_LABEL}`,
-    text: "The project count covers all Clickmasters practices, not blockchain work alone. Most of our clients are US companies, and most ask not to be named, so we don't publish a client logo wall.",
+    text: "The project count covers all ClickMasters practices, not blockchain work alone. Most of our clients are US companies, and most ask not to be named, so we don't publish a client logo wall.",
     href: "/about#check-us",
     cta: "How to check what we say",
   },

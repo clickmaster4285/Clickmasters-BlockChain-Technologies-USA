@@ -1,4 +1,5 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
+import { withReviewedDate } from "@/lib/reviewed-date";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Navbar } from "@/components/landing/Navbar";
@@ -37,7 +38,7 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const item = getGlossaryTermBySlug(slug);
+  const item = withReviewedDate(getGlossaryTermBySlug(slug), `/glossary/${slug}`);
 
   if (!item) return {};
 
@@ -67,7 +68,7 @@ export default async function SingleGlossaryPage({
 }) {
   const { slug } = await params;
 
-  const item = getGlossaryTermBySlug(slug);
+  const item = withReviewedDate(getGlossaryTermBySlug(slug), `/glossary/${slug}`);
 
   if (!item) return notFound();
 
@@ -91,7 +92,7 @@ export default async function SingleGlossaryPage({
             className="mb-6 flex flex-wrap items-center gap-2 text-sm text-silver"
             aria-label="Breadcrumb"
           >
-            <Link href="/" className="transition-colors hover:text-amber-base">
+            <Link href="/" prefetch={false} className="transition-colors hover:text-amber-base">
               Home
             </Link>
 

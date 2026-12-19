@@ -2,14 +2,14 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: research in 02-competitor-research.md and 03-keyword-research.md; fact-check in 06-fact-check-and-evidence.md
 Page type: blog post (operations guide for merchants, SaaS companies, payment platforms and finance teams), category Guides
-SEO title: Crypto Payment Reconciliation Guide | Clickmasters
+SEO title: Crypto Payment Reconciliation Guide | ClickMasters
 Meta description: Crypto payment reconciliation explained: match on-chain payments to orders, verify webhooks, handle payment exceptions and keep audit-ready records.
 URL: /blogs/crypto-payment-reconciliation
 Breadcrumb: Home › Blog › Crypto Payment Reconciliation
 Primary keyword: crypto payment reconciliation; secondary: cryptocurrency payment reconciliation, automated crypto payment reconciliation, stablecoin payment reconciliation, crypto invoice reconciliation, crypto payment tracking, crypto payment accounting integration
 Supports: /services/crypto-payment-gateway-development (keeps "crypto payment gateway development"). Not targeted: accept crypto payments (howto), best gateways (listicle), cost, per-chain confirmation rules and refund policy (service page)
 Example: illustrative only, not a client project. No accounting or tax conclusions; treatment depends on jurisdiction and policy.
-Author: Clickmasters Blockchain Team · Published 15 December 2026
+Author: ClickMasters Blockchain Team · Published 15 December 2026
 -->
 
 # Crypto Payment Reconciliation: Matching Transactions to Orders

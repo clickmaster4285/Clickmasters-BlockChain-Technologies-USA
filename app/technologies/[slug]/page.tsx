@@ -112,6 +112,7 @@ export default async function TechnologyDetailPage({
             >
               <Link
                 href="/"
+                prefetch={false}
                 className="transition-colors duration-300 hover:text-amber-base"
               >
                 Home

@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
-SEO title: DeFi Lending Protocol Case Study: Illustrative Stress-Test Scenario | Clickmasters
+SEO title: DeFi Lending Protocol Case Study: Illustrative Stress-Test Scenario | ClickMasters
 Meta description: Illustrative scenario: how pre-launch economic stress testing can expose bad-debt risk in a DeFi lending protocol on Arbitrum, and the parameter fix.
 URL: /case-studies/case-study-defi-lending-protocol
 Breadcrumb: Home › Case Studies › DeFi Lending Protocol

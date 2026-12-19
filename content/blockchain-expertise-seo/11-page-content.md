@@ -2,13 +2,13 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: inner page of the "Why ClickMasters › Our Difference" pillar (/services/clickmasters-difference)
-SEO title: Blockchain Development Expertise | Clickmasters
+SEO title: Blockchain Development Expertise | ClickMasters
 Meta description: Our blockchain development expertise in planning, smart contracts, security and Web3 apps: the hard problems we solve, the sectors we know and where we stop.
 URL: /services/blockchain-expertise
 Breadcrumb: Home › Services › Blockchain Development Expertise
 Primary keyword: blockchain development expertise
 Not targeted (owned elsewhere): "blockchain engineering services" (/services/blockchain-engineering), "blockchain technology stack" (Technology Advantage, planned /services/blockchain-technology-stack), "blockchain development partner" (pillar), "why choose ClickMasters".
-No [CONFIRM] items are in this file. Company claims: approved "since 2022" and "1,000+ projects"; homepage capability copy (Dominate.tsx, Benefits.tsx, Audience.tsx); engineering pillar policies. External facts are dated and sourced (file 06). No Clickmasters prices are quoted.
+No [CONFIRM] items are in this file. Company claims: approved "since 2022" and "1,000+ projects"; homepage capability copy (Dominate.tsx, Benefits.tsx, Audience.tsx); engineering pillar policies. External facts are dated and sourced (file 06). No ClickMasters prices are quoted.
 -->
 
 # Our Blockchain Development Expertise: Hard Problems We Solve

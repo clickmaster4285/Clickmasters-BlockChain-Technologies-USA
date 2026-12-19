@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page, city page (no nav item). Sixth city page in the queue and the first in Tennessee (Chattanooga is next); follows the "City page pattern" in content/blockchain-development-company-fort-collins-seo/10-quality-review.md §8 plus the Huntsville, Shreveport, Laredo and Corpus Christi additions (rules 11–21, §8 of those packages). Remote, US-wide engineering firm serving the Knoxville economy: commercial nuclear construction around Oak Ridge and the suppliers behind it, manufacturers and their customers. No office, local staff, local clients, local projects or address; no LocalBusiness schema. Not a nuclear quality assurance supplier or dedicating entity; no Appendix B or NQA-1 program of our own; nothing we build is safety-related. No DOE, NNSA or national-security work, no security clearances; no relationship with Oak Ridge National Laboratory, the Y-12 National Security Complex, the University of Tennessee, TVA, Kairos Power or any agency is claimed or implied. Not legal, regulatory or export-control advice.
-SEO title: Knoxville Blockchain Development Company | Clickmasters
+SEO title: Knoxville Blockchain Development Company | ClickMasters
 Meta description: Remote blockchain development for Knoxville nuclear suppliers and manufacturers: shared quality records, dedication evidence, no local office.
 URL: /services/blockchain-development-company-knoxville (no /faqs redirect exists for this slug)
 Breadcrumb: Home › Services › Blockchain Development in Knoxville

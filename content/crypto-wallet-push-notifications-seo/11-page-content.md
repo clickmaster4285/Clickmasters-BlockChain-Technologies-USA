@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service depth page under /services/crypto-wallet-development (no nav item; not a pillar child). The wallet hub links here twice ("push notifications via APNs and FCM", "push notifications") and its linking plan (crypto-wallet-development-seo/08 ~23) names this URL the "Satellite feature page"; /services/web3-mobile-app-development links here from its backend section ("push notifications for crypto wallets"); /services/biometric-wallet-authentication and /services/social-recovery-wallet link here for alerts.
-SEO title: Crypto Wallet Push Notifications | Clickmasters
+SEO title: Crypto Wallet Push Notifications | ClickMasters
 Meta description: Crypto wallet push notifications: on-chain event monitoring, APNs and FCM delivery, reorg-safe transaction alerts, security alerts and private payloads.
 URL: /services/crypto-wallet-push-notifications
 Breadcrumb: Home › Services › Crypto Wallet Push Notifications

@@ -35,7 +35,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. For a financial client the deliverable is rarely a single smart contract. It is a ledger design, the controls around it, and the integrations that let treasury, operations and compliance teams use it without changing how they report.",
+        text: "ClickMasters, founded in 2022, has delivered 1,000+ projects. For a financial client the deliverable is rarely a single smart contract. It is a ledger design, the controls around it, and the integrations that let treasury, operations and compliance teams use it without changing how they report.",
       },
       {
         type: "paragraph",
@@ -507,13 +507,13 @@ const industries = [
       },
       {
         type: "heading",
-        text: "Clickmasters Compared With a Typical Blockchain Vendor",
+        text: "ClickMasters Compared With a Typical Blockchain Vendor",
       },
       {
         type: "table",
         headers: [
           "Area",
-          "Clickmasters",
+          "ClickMasters",
           "Typical blockchain vendor",
         ],
         rows: [
@@ -679,7 +679,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2022. On a supply chain project the main deliverable is less a smart contract than a data agreement: which events each partner records, in which standard format, who can see them, and how the shared record answers a regulator's request on time.",
+        text: "ClickMasters has built blockchain systems since 2022. On a supply chain project the main deliverable is less a smart contract than a data agreement: which events each partner records, in which standard format, who can see them, and how the shared record answers a regulator's request on time.",
       },
       {
         type: "paragraph",
@@ -1141,11 +1141,11 @@ const industries = [
       },
       {
         type: "heading",
-        text: "Clickmasters Compared With a Typical Blockchain Vendor",
+        text: "ClickMasters Compared With a Typical Blockchain Vendor",
       },
       {
         type: "table",
-        headers: ["Area", "Clickmasters", "Typical blockchain vendor"],
+        headers: ["Area", "ClickMasters", "Typical blockchain vendor"],
         rows: [
           [
             "Regulatory mapping",
@@ -1304,7 +1304,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On a healthcare project the first deliverable is a data boundary, not a smart contract: a written map of which data is protected health information (PHI), which systems hold it, and which small set of non-identifying facts the participants will share on a ledger. Everything else on this page follows from that boundary.",
+        text: "ClickMasters, founded in 2022, has delivered 1,000+ projects. On a healthcare project the first deliverable is a data boundary, not a smart contract: a written map of which data is protected health information (PHI), which systems hold it, and which small set of non-identifying facts the participants will share on a ledger. Everything else on this page follows from that boundary.",
       },
       {
         type: "paragraph",
@@ -1785,11 +1785,11 @@ const industries = [
       },
       {
         type: "heading",
-        text: "Clickmasters Compared With a Typical Blockchain Vendor",
+        text: "ClickMasters Compared With a Typical Blockchain Vendor",
       },
       {
         type: "table",
-        headers: ["Area", "Clickmasters", "Typical blockchain vendor"],
+        headers: ["Area", "ClickMasters", "Typical blockchain vendor"],
         rows: [
           [
             "PHI boundary",
@@ -1949,7 +1949,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On an insurance project the first deliverable is not a smart contract. It is a coverage and obligations map: which product is in scope, which state's law and which filed policy form govern it, which personal data stays in your systems, and which small set of facts the participants will share. The code then executes the terms of the filed policy. It does not replace them."
+        text: "ClickMasters, founded in 2022, has delivered 1,000+ projects. On an insurance project the first deliverable is not a smart contract. It is a coverage and obligations map: which product is in scope, which state's law and which filed policy form govern it, which personal data stays in your systems, and which small set of facts the participants will share. The code then executes the terms of the filed policy. It does not replace them."
       },
       {
         type: "paragraph",
@@ -2450,13 +2450,13 @@ const industries = [
       },
       {
         type: "heading",
-        text: "Clickmasters Compared With a Typical Blockchain Vendor"
+        text: "ClickMasters Compared With a Typical Blockchain Vendor"
       },
       {
         type: "table",
         headers: [
           "Area",
-          "Clickmasters",
+          "ClickMasters",
           "Typical blockchain vendor"
         ],
         rows: [
@@ -2625,7 +2625,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On a game project the first deliverable is not a token contract. It is a loop, platform and regulatory map: which part of the game loop the chain touches, which stores the game ships on and what they allow, whether any token can be exchanged for money, and whether children play the game."
+        text: "ClickMasters, founded in 2022, has delivered 1,000+ projects. On a game project the first deliverable is not a token contract. It is a loop, platform and regulatory map: which part of the game loop the chain touches, which stores the game ships on and what they allow, whether any token can be exchanged for money, and whether children play the game."
       },
       {
         type: "paragraph",
@@ -3229,13 +3229,13 @@ const industries = [
       },
       {
         type: "heading",
-        text: "Clickmasters Compared With a Typical Blockchain Game Vendor"
+        text: "ClickMasters Compared With a Typical Blockchain Game Vendor"
       },
       {
         type: "table",
         headers: [
           "Area",
-          "Clickmasters",
+          "ClickMasters",
           "Typical blockchain game vendor"
         ],
         rows: [
@@ -3405,7 +3405,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On an energy project the first deliverable is not a token contract. It is a market and obligations map: which registry issues the attribute, what its terms allow, who must be able to verify each transfer, which meters and data sources feed the record, and which federal and state rules apply to the transaction."
+        text: "ClickMasters, founded in 2022, has delivered 1,000+ projects. On an energy project the first deliverable is not a token contract. It is a market and obligations map: which registry issues the attribute, what its terms allow, who must be able to verify each transfer, which meters and data sources feed the record, and which federal and state rules apply to the transaction."
       },
       {
         type: "heading",
@@ -3958,13 +3958,13 @@ const industries = [
       },
       {
         type: "heading",
-        text: "Clickmasters Compared With a Typical Energy Blockchain Vendor"
+        text: "ClickMasters Compared With a Typical Energy Blockchain Vendor"
       },
       {
         type: "table",
         headers: [
           "Area",
-          "Clickmasters",
+          "ClickMasters",
           "Typical energy blockchain vendor"
         ],
         rows: [
@@ -4132,7 +4132,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On a real estate project the first deliverable is not a token contract. It is a transaction and obligations map: which entity holds title, which county records it, which securities exemption the offering will use, who acts as transfer agent and escrow holder, which payment rails move the money, and which reporting duties apply."
+        text: "ClickMasters, founded in 2022, has delivered 1,000+ projects. On a real estate project the first deliverable is not a token contract. It is a transaction and obligations map: which entity holds title, which county records it, which securities exemption the offering will use, who acts as transfer agent and escrow holder, which payment rails move the money, and which reporting duties apply."
       },
       {
         type: "heading",
@@ -4719,14 +4719,14 @@ const industries = [
       },
       {
         type: "heading",
-        text: "Clickmasters Compared With a Typical Real Estate Blockchain Vendor"
+        text: "ClickMasters Compared With a Typical Real Estate Blockchain Vendor"
       },
       {
         type: "table",
         headers: [
           "Question",
           "Typical vendor",
-          "Clickmasters"
+          "ClickMasters"
         ],
         rows: [
           [
@@ -4881,7 +4881,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On a retail project the first deliverable is not a token contract. It is a program and obligations map: which items and channels are in scope, which tag or code each item carries, which systems hold customer, inventory and payment data, which processors and marketplaces are involved, and which consumer protection, payment and data rules apply.",
+        text: "ClickMasters, founded in 2022, has delivered 1,000+ projects. On a retail project the first deliverable is not a token contract. It is a program and obligations map: which items and channels are in scope, which tag or code each item carries, which systems hold customer, inventory and payment data, which processors and marketplaces are involved, and which consumer protection, payment and data rules apply.",
       },
       {
         type: "heading",
@@ -5365,11 +5365,11 @@ const industries = [
       },
       {
         type: "heading",
-        text: "Clickmasters Compared With a Typical Retail Blockchain Vendor",
+        text: "ClickMasters Compared With a Typical Retail Blockchain Vendor",
       },
       {
         type: "table",
-        headers: ["Question", "Typical vendor", "Clickmasters"],
+        headers: ["Question", "Typical vendor", "ClickMasters"],
         rows: [
           [
             "Where the project starts",
@@ -5531,7 +5531,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On an agriculture project the first deliverable is not a smart contract. It is a farm-to-buyer data map: which lots, fields and animals are in scope, who records each event and on what device, which certificates and contracts each record depends on, and which food safety, organic, export, insurance and payment rules apply."
+        text: "ClickMasters, founded in 2022, has delivered 1,000+ projects. On an agriculture project the first deliverable is not a smart contract. It is a farm-to-buyer data map: which lots, fields and animals are in scope, who records each event and on what device, which certificates and contracts each record depends on, and which food safety, organic, export, insurance and payment rules apply."
       },
       {
         type: "heading",
@@ -6049,14 +6049,14 @@ const industries = [
       },
       {
         type: "heading",
-        text: "Clickmasters Compared With a Typical Agriculture Blockchain Vendor"
+        text: "ClickMasters Compared With a Typical Agriculture Blockchain Vendor"
       },
       {
         type: "table",
         headers: [
           "Question",
           "Typical vendor",
-          "Clickmasters"
+          "ClickMasters"
         ],
         rows: [
           [
@@ -6220,7 +6220,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On an education project the first deliverable is not a smart contract. It is a credential and obligations map: which credentials are in scope, who signs each one and with which key, which systems hold the source record, who will verify them and how, and which student privacy, accessibility and regulator rules apply."
+        text: "ClickMasters, founded in 2022, has delivered 1,000+ projects. On an education project the first deliverable is not a smart contract. It is a credential and obligations map: which credentials are in scope, who signs each one and with which key, which systems hold the source record, who will verify them and how, and which student privacy, accessibility and regulator rules apply."
       },
       {
         type: "heading",
@@ -6560,11 +6560,11 @@ const industries = [
       },
       {
         type: "heading",
-        text: "Clickmasters Compared With a Typical Education Blockchain Vendor"
+        text: "ClickMasters Compared With a Typical Education Blockchain Vendor"
       },
       {
         type: "table",
-        headers: ["Question","Typical vendor","Clickmasters"],
+        headers: ["Question","Typical vendor","ClickMasters"],
         rows: [
           ["Where the project starts","A credential portal or token","A credential and obligations map, with a no-build option"],
           ["Credential format","Sometimes a proprietary format or NFT","W3C VC 2.0, Open Badges 3.0, CLR 2.0 or Blockcerts, exportable"],
@@ -6695,7 +6695,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On a media project the first deliverable is not a smart contract. It is a rights and revenue map: which works, recordings and titles are in scope, which identifiers and agreements define who owns what, where revenue arrives and on what schedule, who must be paid and reported to, and which copyright, securities, ticketing, payment and tax rules apply."
+        text: "ClickMasters, founded in 2022, has delivered 1,000+ projects. On a media project the first deliverable is not a smart contract. It is a rights and revenue map: which works, recordings and titles are in scope, which identifiers and agreements define who owns what, where revenue arrives and on what schedule, who must be paid and reported to, and which copyright, securities, ticketing, payment and tax rules apply."
       },
       {
         type: "heading",
@@ -7045,11 +7045,11 @@ const industries = [
       },
       {
         type: "heading",
-        text: "Clickmasters Compared With a Typical Media Blockchain Vendor"
+        text: "ClickMasters Compared With a Typical Media Blockchain Vendor"
       },
       {
         type: "table",
-        headers: ["Question","Typical vendor","Clickmasters"],
+        headers: ["Question","Typical vendor","ClickMasters"],
         rows: [
           ["Where the project starts","An NFT drop or token","A rights and revenue map, with a no-build option"],
           ["Rights data","Assumed correct","Built from ISRC, ISWC and IPI, signed by each rights holder, with dispute holds"],
@@ -7180,7 +7180,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On a logistics project the first deliverable is not a smart contract. It is a lane and document map: which lanes, modes and partners are in scope, which documents and data each handover produces, who must trust them, where money changes hands, and which transport, customs, ocean shipping and payment rules apply."
+        text: "ClickMasters, founded in 2022, has delivered 1,000+ projects. On a logistics project the first deliverable is not a smart contract. It is a lane and document map: which lanes, modes and partners are in scope, which documents and data each handover produces, who must trust them, where money changes hands, and which transport, customs, ocean shipping and payment rules apply."
       },
       {
         type: "heading",
@@ -7528,11 +7528,11 @@ const industries = [
       },
       {
         type: "heading",
-        text: "Clickmasters Compared With a Typical Logistics Blockchain Vendor"
+        text: "ClickMasters Compared With a Typical Logistics Blockchain Vendor"
       },
       {
         type: "table",
-        headers: ["Question","Typical vendor","Clickmasters"],
+        headers: ["Question","Typical vendor","ClickMasters"],
         rows: [
           ["Where the project starts","A tracking platform or token","A lane and document map, with a no-build option"],
           ["Electronic bills of lading","\"Bills of lading as tokens\"","Approved platforms, DCSA standard and rulebooks; ledger for control records only where it helps"],
@@ -7662,7 +7662,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On a government project the first deliverable is not a smart contract. It is a records and obligations map: which records and decisions are in scope, who creates and signs each one, which must stay confidential and for how long, who needs to verify them, and which security, records, procurement, privacy, accessibility and election rules apply."
+        text: "ClickMasters, founded in 2022, has delivered 1,000+ projects. On a government project the first deliverable is not a smart contract. It is a records and obligations map: which records and decisions are in scope, who creates and signs each one, which must stay confidential and for how long, who needs to verify them, and which security, records, procurement, privacy, accessibility and election rules apply."
       },
       {
         type: "heading",
@@ -8018,11 +8018,11 @@ const industries = [
       },
       {
         type: "heading",
-        text: "Clickmasters Compared With a Typical Government Blockchain Vendor"
+        text: "ClickMasters Compared With a Typical Government Blockchain Vendor"
       },
       {
         type: "table",
-        headers: ["Question","Typical vendor","Clickmasters"],
+        headers: ["Question","Typical vendor","ClickMasters"],
         rows: [
           ["Where the project starts","A platform demo","A records and obligations map, with a no-build option"],
           ["Confidential data","\"Fully transparent and public\"","Fingerprints only; records released as law allows"],
@@ -8153,7 +8153,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On an HR project the first deliverable is not a smart contract. It is a hiring and payment map: which checks are made, by whom and with what consent, which records come from which issuers, how workers are classified and paid in each country, and which background-check, anti-discrimination, immigration, wage, tax, privacy and sanctions rules apply."
+        text: "ClickMasters, founded in 2022, has delivered 1,000+ projects. On an HR project the first deliverable is not a smart contract. It is a hiring and payment map: which checks are made, by whom and with what consent, which records come from which issuers, how workers are classified and paid in each country, and which background-check, anti-discrimination, immigration, wage, tax, privacy and sanctions rules apply."
       },
       {
         type: "heading",
@@ -8502,11 +8502,11 @@ const industries = [
       },
       {
         type: "heading",
-        text: "Clickmasters Compared With a Typical HR Blockchain Vendor"
+        text: "ClickMasters Compared With a Typical HR Blockchain Vendor"
       },
       {
         type: "table",
-        headers: ["Question","Typical vendor","Clickmasters"],
+        headers: ["Question","Typical vendor","ClickMasters"],
         rows: [
           ["Where the project starts","A credential wallet or token","A hiring and payment map, with a no-build option"],
           ["Fraud claims","\"Credentials cannot be faked\"","Issuer checks plus identity proofing, with limits explained"],
@@ -8636,7 +8636,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On a proptech project the first deliverable is not a smart contract. It is a property data and obligations map: which properties, units and parties are in scope, which records each party creates and relies on, which payments flow and when, and which landlord-tenant, consumer reporting, fair housing, payment, building performance and privacy rules apply in each state and city."
+        text: "ClickMasters, founded in 2022, has delivered 1,000+ projects. On a proptech project the first deliverable is not a smart contract. It is a property data and obligations map: which properties, units and parties are in scope, which records each party creates and relies on, which payments flow and when, and which landlord-tenant, consumer reporting, fair housing, payment, building performance and privacy rules apply in each state and city."
       },
       {
         type: "heading",
@@ -9000,11 +9000,11 @@ const industries = [
       },
       {
         type: "heading",
-        text: "Clickmasters Compared With a Typical PropTech Blockchain Vendor"
+        text: "ClickMasters Compared With a Typical PropTech Blockchain Vendor"
       },
       {
         type: "table",
-        headers: ["Question","Typical vendor","Clickmasters"],
+        headers: ["Question","Typical vendor","ClickMasters"],
         rows: [
           ["Where the project starts","A smart lease or token","A property data and obligations map, with a no-build option"],
           ["Late fees and deposits","\"Fully automated\"","Encoded per state and city, with staff override"],
@@ -9133,7 +9133,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On a fintech project the first deliverable is not a smart contract. It is a money flow and licence map: where customer funds sit at each step, which entity holds which licence, which partner bank, stablecoin issuer and on- and off-ramp providers are involved, and which state, federal and card-network rules apply."
+        text: "ClickMasters, founded in 2022, has delivered 1,000+ projects. On a fintech project the first deliverable is not a smart contract. It is a money flow and licence map: where customer funds sit at each step, which entity holds which licence, which partner bank, stablecoin issuer and on- and off-ramp providers are involved, and which state, federal and card-network rules apply."
       },
       {
         type: "heading",
@@ -9483,11 +9483,11 @@ const industries = [
       },
       {
         type: "heading",
-        text: "Clickmasters Compared With a Typical FinTech Blockchain Vendor"
+        text: "ClickMasters Compared With a Typical FinTech Blockchain Vendor"
       },
       {
         type: "table",
-        headers: ["Question","Typical vendor","Clickmasters"],
+        headers: ["Question","Typical vendor","ClickMasters"],
         rows: [
           ["Where the project starts","A token or wallet build","A money flow and licence map, with a no-build option"],
           ["Savings claims","Headline percentages","Corridor-by-corridor cost models including ramps, FX and compliance"],
@@ -9618,7 +9618,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On a legal project the first deliverable is not a smart contract. It is a matter and rules map: which documents, parties and funds are involved, who holds keys and money, what must stay confidential, which evidence and ethics rules apply, and which outside counsel signs off."
+        text: "ClickMasters, founded in 2022, has delivered 1,000+ projects. On a legal project the first deliverable is not a smart contract. It is a matter and rules map: which documents, parties and funds are involved, who holds keys and money, what must stay confidential, which evidence and ethics rules apply, and which outside counsel signs off."
       },
       {
         type: "heading",
@@ -9968,11 +9968,11 @@ const industries = [
       },
       {
         type: "heading",
-        text: "Clickmasters Compared With a Typical Legal Blockchain Vendor"
+        text: "ClickMasters Compared With a Typical Legal Blockchain Vendor"
       },
       {
         type: "table",
-        headers: ["Question","Typical vendor","Clickmasters"],
+        headers: ["Question","Typical vendor","ClickMasters"],
         rows: [
           ["Where the project starts","A platform demo","A matter and rules map, with a no-build option"],
           ["Claims about records","\"Tamper-proof\", \"unhackable\"","What a hash proves and what it does not, stated plainly"],
@@ -10103,7 +10103,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On a small business project the first deliverable is not a smart contract. It is a short fit and cost review: which customers or partners actually want to pay or be paid this way, which processor already offers it, what it costs per month, and the one or two places a small build might pay for itself."
+        text: "ClickMasters, founded in 2022, has delivered 1,000+ projects. On a small business project the first deliverable is not a smart contract. It is a short fit and cost review: which customers or partners actually want to pay or be paid this way, which processor already offers it, what it costs per month, and the one or two places a small build might pay for itself."
       },
       {
         type: "heading",
@@ -10452,11 +10452,11 @@ const industries = [
       },
       {
         type: "heading",
-        text: "Clickmasters Compared With a Typical Blockchain Vendor"
+        text: "ClickMasters Compared With a Typical Blockchain Vendor"
       },
       {
         type: "table",
-        headers: ["Question","Typical vendor","Clickmasters"],
+        headers: ["Question","Typical vendor","ClickMasters"],
         rows: [
           ["Where the project starts","A custom build quote","A fit and cost review that often ends with a processor setting"],
           ["Fees","\"Under 0.5%\" or \"no fees\"","Dated processor rates compared with your card costs"],

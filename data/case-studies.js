@@ -16,7 +16,7 @@ export const comparisons = [
       title:
         "Blockchain Development Company in Chicago — DeFi and Enterprise Blockchain Services",
       description:
-        "Chicago is a major financial technology hub — home to CME Group, CBOE, Morningstar, and hundreds of fintech companies exploring blockchain for derivatives, commodity trading, and financial settlement. Clickmasters serves Chicago-area enterprises and startups.",
+        "Chicago is a major financial technology hub — home to CME Group, CBOE, Morningstar, and hundreds of fintech companies exploring blockchain for derivatives, commodity trading, and financial settlement. ClickMasters serves Chicago-area enterprises and startups.",
     },
     credibility: [
       "Derivatives and commodities expertise",
@@ -2567,7 +2567,7 @@ export const comparisons = [
 function cleanTitle(title) {
   return title
     .replace(/^Case Study\s*[—:-]\s*/i, "")
-    .replace(/\s*\|\s*Clickmasters$/i, "");
+    .replace(/\s*\|\s*ClickMasters$/i, "");
 }
 
 function normalizeValue(value) {

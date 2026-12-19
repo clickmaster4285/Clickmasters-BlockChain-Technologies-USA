@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service depth page under /services/crypto-exchange-development (no nav item; not a pillar child). Sibling of /services/crypto-exchange-aml-compliance: this page owns onboarding (identity verification, CIP-style checks, KYB and beneficial owners, risk tiers, deepfake and document-fraud controls, biometric data handling, evidence retention); the AML page owns everything after the customer is verified (transaction monitoring, address and counterparty screening, Travel Rule, SAR case management).
-SEO title: Crypto Exchange KYC and Identity Verification | Clickmasters
+SEO title: Crypto Exchange KYC and Identity Verification | ClickMasters
 Meta description: Crypto exchange KYC built into onboarding: ID and liveness checks, deepfake defenses, KYB beneficial owners and risk tiers your compliance team sets.
 URL: /services/crypto-exchange-kyc-aml
 Breadcrumb: Home › Services › Crypto Exchange KYC

@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service depth page under /services/crypto-wallet-development (no nav item; not a pillar child). The wallet hub's "Smart accounts" list says "Passkey sign-in … See biometric wallet authentication" and its Why ClickMasters list links "biometric and passkey authentication" here; its linking plan (08 ~18) names this URL the "Passkey and P-256 satellite". /services/web3-mobile-app-development hands depth here from its H3 "Biometric Authentication That Actually Protects Assets" and its keyword map (02 ~165) assigns "biometric wallet / passkey authentication (deep)" to this URL.
-SEO title: Biometric Wallet Authentication and Passkeys | Clickmasters
+SEO title: Biometric Wallet Authentication and Passkeys | ClickMasters
 Meta description: Biometric wallet authentication with passkeys: Face ID unlock, P-256 smart account signers, RIP-7212 and EIP-7951 by chain, and lost-phone recovery.
 URL: /services/biometric-wallet-authentication
 Breadcrumb: Home › Services › Biometric Wallet Authentication

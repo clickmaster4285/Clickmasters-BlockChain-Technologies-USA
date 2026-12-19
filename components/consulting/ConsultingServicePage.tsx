@@ -76,7 +76,7 @@ export default function ConsultingServicePage({ image }: { image?: string }) {
               aria-label="Breadcrumb"
               className="mb-6 flex flex-wrap items-center gap-2 text-sm text-text-secondary"
             >
-              <Link href="/" className="hover:text-amber-base">
+              <Link href="/" prefetch={false} className="hover:text-amber-base">
                 Home
               </Link>
               <ChevronRight

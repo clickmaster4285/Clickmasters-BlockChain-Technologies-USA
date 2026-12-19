@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page (no nav item). Grant management page for grantmakers (private and community foundations, intermediaries, federal pass-through entities) and grantees (nonprofits receiving restricted and conditional grants): tranche and milestone releases against evidence, restricted funds tracking, reports to funders and an audit trail. Sits beside /comparison/blockchain-nonprofit-solutions (nonprofit overview, donation transparency) and /services/blockchain-nonprofit-donor-engagement (fundraising, donor-facing transparency, crypto donations), and links down to smart contract and audit pages.
-SEO title: Blockchain Grant Management for Nonprofits | Clickmasters
+SEO title: Blockchain Grant Management for Nonprofits | ClickMasters
 Meta description: Blockchain grant management for foundations and nonprofits: tranche releases against evidence, restricted fund tracking, funder reports and an audit trail.
 URL: /services/blockchain-nonprofit-grant-management
 Breadcrumb: Home › Services › Blockchain Grant Management
@@ -291,6 +291,7 @@ You get a written scope and estimate after a first call.
 - [Wallet key management](/process/crypto-wallet-key-management) for multisig and recovery design.
 - [Enterprise blockchain governance](/services/enterprise-blockchain-governance) for ledgers shared by several funders.
 - [Nonprofit grant cost allocation](/blogs/nonprofit-grant-cost-allocation) for splitting shared costs across grants and reconciling them.
+- [Grant milestone verification](/blogs/blockchain-grant-milestone-verification) for evidence, reviewer quorums and disputes before a tranche is released.
 - [Blockchain grant funding guide](/resources/blockchain-grant-funding) if you are seeking grants for a Web3 project.
 
 ## FAQ

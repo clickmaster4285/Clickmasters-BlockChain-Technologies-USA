@@ -2,13 +2,13 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: research in 02-competitor-research.md and 03-keyword-research.md; fact-check in 06-fact-check-and-evidence.md
 Page type: blog post (technical explainer for founders, CTOs and product teams planning a marketplace), category Guides
-SEO title: NFT Marketplace Architecture Explained | Clickmasters
+SEO title: NFT Marketplace Architecture Explained | ClickMasters
 Meta description: How NFT marketplace architecture works: smart contracts, off-chain signed orders, on-chain settlement, indexers, reorgs, metadata caching and royalties.
 URL: /blogs/nft-marketplace-architecture
 Breadcrumb: Home › Blog › NFT Marketplace Architecture
 Primary keyword: NFT marketplace architecture; secondary: NFT marketplace indexer, off-chain orders NFT, NFT order settlement, Seaport signed orders, NFT marketplace components, how NFT marketplaces work
 Supports: /services/nft-development-company. Not targeted: NFT marketplace smart contract code (/services/nft-marketplace-smart-contract), royalty mechanics (/process/nft-royalty-mechanics), NFT development cost (/cost/nft-development-cost).
-Author: Clickmasters Blockchain Team · Published 12 December 2026
+Author: ClickMasters Blockchain Team · Published 12 December 2026
 Company claims: none. No benchmarks, volumes or client results.
 -->
 

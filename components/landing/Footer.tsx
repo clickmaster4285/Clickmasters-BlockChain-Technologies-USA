@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Mail, Phone } from "lucide-react";
+import { ArrowRight, Mail, MapPin, Phone } from "lucide-react";
 import { siteConfig } from "@/config/site";
 import { company } from "@/config/company";
 import { TrackedContactLink } from "@/components/landing/TrackedContactLink";
@@ -132,6 +132,7 @@ export function Footer() {
           <div className="max-w-md">
             <Link
               href="/"
+              prefetch={false}
               aria-label="ClickMasters home"
               className="inline-block"
             >
@@ -174,6 +175,14 @@ export function Footer() {
                 clickmastersblockchaintechnologies.com
               </span>
             </TrackedContactLink>
+            <address className="mt-3 flex items-start gap-2.5 text-sm font-medium not-italic text-slate-300">
+              <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-white/[0.06] text-amber-400 ring-1 ring-white/[0.1]">
+                <MapPin className="h-4 w-4" aria-hidden="true" />
+              </span>
+              <span className="pt-1.5 text-[13px] leading-5 sm:text-sm">
+                {company.officeAddress.value.display}
+              </span>
+            </address>
           </div>
 
           <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
@@ -214,7 +223,7 @@ export function Footer() {
         <CmsFooterLinks />
 
         {/* Group context (owner-confirmed 19 Dec 2026): this site is the
-            blockchain practice of Clickmasters; the sister practices have
+            blockchain practice of ClickMasters; the sister practices have
             their own sites and services. */}
         <p className="mt-12 max-w-3xl text-xs leading-6 text-slate-500">
           ClickMasters Blockchain Technologies is the blockchain practice of{" "}
@@ -222,7 +231,7 @@ export function Footer() {
             href={company.parentOrganization.value.url}
             className="text-slate-400 underline-offset-4 hover:text-white hover:underline"
           >
-            Clickmasters
+            ClickMasters
           </a>
           . Sister practices:{" "}
           {company.sisterPractices.map((p, i) => (

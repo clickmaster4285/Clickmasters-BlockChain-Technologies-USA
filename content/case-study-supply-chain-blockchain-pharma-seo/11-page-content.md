@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
-SEO title: DSCSA Blockchain Case Study (Illustrative) | Clickmasters
+SEO title: DSCSA Blockchain Case Study (Illustrative) | ClickMasters
 Meta description: Illustrative scenario: a DSCSA lot-tracing ledger on Hyperledger Fabric shared by a drug distributor, its suppliers and pharmacy chains.
 URL: /case-studies/case-study-supply-chain-blockchain-pharma
 Breadcrumb: Home › Case Studies › Pharma DSCSA Traceability

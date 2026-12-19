@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: inner page of the "Why ClickMasters › Quality & Outcomes" pillar (/services/blockchain-quality-outcomes); also the "How We Work › Maintenance & Support" nav item (one page, two nav entries)
-SEO title: Blockchain Maintenance and Support | Clickmasters
+SEO title: Blockchain Maintenance and Support | ClickMasters
 Meta description: Blockchain maintenance and support after launch: smart contract and node monitoring, incident response, upgrades and migrations, and new features.
 URL: /services/blockchain-post-launch-support
 Breadcrumb: Home › Services › Blockchain Maintenance and Support

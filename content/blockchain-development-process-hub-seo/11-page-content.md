@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research, sources and fact-check in 01–07, 06)
-SEO title: Blockchain Development Process: 6 Phases | Clickmasters
+SEO title: Blockchain Development Process: 6 Phases | ClickMasters
 Meta description: The blockchain development process in six phases, from discovery to mainnet: deliverables, exit gates, timelines and cost for each phase, plus 12 guides.
 URL: /process (unchanged)
 Breadcrumb: Home › Development Process

@@ -1,7 +1,7 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
-SEO title: NFT Loyalty Program for Restaurants: Illustrative Case | Clickmasters
+SEO title: NFT Loyalty Program for Restaurants: Illustrative Case | ClickMasters
 Meta description: Illustrative scenario: a multi-location restaurant group swaps a points platform for giftable ERC-1155 loyalty tiers on Polygon with social login.
 URL: /case-studies/case-study-nft-loyalty-program-retail
 Breadcrumb: Home › Case Studies › NFT Loyalty Program

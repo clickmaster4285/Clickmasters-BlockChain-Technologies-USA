@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service depth page under /services/asset-tokenization-platform (no nav item). Owns fund-side tokenization for private equity and venture capital managers: tokenized LP interests and feeder vehicles, transfer rules (eligibility, Investment Company Act holder counts, partnership tax trading limits, ERISA), LP onboarding and the fund register, custody and keys. Generic asset tokenization stays on the pillar; investor-side commitment records stay on the West Palm Beach page.
-SEO title: Private Equity and VC Fund Tokenization | Clickmasters
+SEO title: Private Equity and VC Fund Tokenization | ClickMasters
 Meta description: Private equity fund tokenization for PE and VC managers: feeder-fund tokens, an LP register your administrator keeps, holder caps and transfer rules.
 URL: /services/blockchain-private-equity-venture-capital
 Breadcrumb: Home › Services › PE and VC Fund Tokenization
