@@ -6,6 +6,7 @@ import Link from "next/link";
 import {
   ArrowRight,
   Mail,
+  MapPin,
   Phone,
   Send,
   LoaderCircle,
@@ -20,6 +21,7 @@ import { sendContactMail } from "@/app/actions/sendMail";
 import { FormConsentNote } from "@/components/legal/FormConsentNote";
 import { currentSourcePage, trackEvent } from "@/lib/analytics";
 import { siteConfig } from "@/config/site";
+import { company } from "@/config/company";
 import { TrackedContactLink } from "@/components/landing/TrackedContactLink";
 
 import { Input } from "@/components/ui/input";
@@ -421,6 +423,14 @@ export default function ContactPage() {
                     {siteConfig.phone.display}
                   </span>
                 </TrackedContactLink>
+                <address className="mt-3 flex items-center gap-3 rounded-xl border border-white/[0.12] bg-white/[0.05] p-4 not-italic">
+                  <span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-amber-base text-[#0a1020]">
+                    <MapPin className="h-5 w-5" aria-hidden="true" />
+                  </span>
+                  <span className="text-sm font-semibold text-amber-light">
+                    {company.officeAddress.value.display}
+                  </span>
+                </address>
               </div>
 
               <div className="rounded-2xl border border-amber-base/30 bg-amber-50 p-5">

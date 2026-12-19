@@ -25,7 +25,7 @@ import path from "node:path";
 
 import { siteConfig } from "@/config/site";
 import contentRedirects from "@/config/content-redirects.json";
-import { contentDates, contentLastmod } from "@/lib/content-lastmod";
+import { contentDates } from "@/lib/content-lastmod";
 
 import * as calculatorPage from "@/app/calculators/[slug]/page";
 import * as caseStudyPage from "@/app/case-studies/[slug]/page";

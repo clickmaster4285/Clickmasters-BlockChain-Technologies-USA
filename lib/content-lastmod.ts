@@ -37,4 +37,3 @@ export function contentLastmod(pathname: string): string | undefined {
     ? date
     : undefined;
 }
-

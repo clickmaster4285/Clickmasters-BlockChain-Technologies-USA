@@ -109,3 +109,18 @@ The enterprise service page now quotes the cost guide's ranges, but starts at th
 ## 12. Enterprise service page: proof (19 Dec 2026)
 
 The page has no named or anonymized enterprise case study, named architects or certifications, because none exist in the repository. It uses only approved facts (founded 2022, 1,000+ projects, most clients unnamed, one project lead, client owns code and keys). **To add when available:** an anonymized enterprise project with client permission, and a named technical reviewer.
+
+## 13. Company identity details (19 Dec 2026, stabilization brief)
+
+- **Resolved 19 Dec 2026:** the owner confirmed the legal name "ClickMasters" and the office address "4th Floor, Paris Shopping Mall, PWD, Islamabad, Pakistan". Both are set in `config/company.ts`. They are emitted in the Organization schema (`legalName`, `address`) and the address is shown in the footer on every page, on /contact and in `llms.txt`. The postal code (45710) and region are those of the PWD area, matching the parent's published address; correct them in `config/company.ts` if they differ.
+- **Founding year:** no "2014" company claim remains in any rendered page. Two "2014" strings are not company claims: an industry sentence in `data/listicles.js` ("tooling has matured since 2014") and IRS Notice 2014-21 in `data/md-services.js`.
+- **Binance / OpenSea / Chainlink:** on the homepage these appear only in the logo strip labelled "networks and protocols we build on", not as partners. Chainlink is one of the 9 owner-confirmed partners on /partners; Binance (shown as "BNB Chain") and OpenSea are not partners and are not described as partners. **Confirm** you are comfortable showing the OpenSea and BNB Chain logos in that strip (they are trademarks used to name platforms, sourced from Simple Icons).
+
+## 14. Brand spelling: "ClickMasters" (19 Dec 2026)
+
+Every rendered "Clickmasters" was changed to "ClickMasters" (1,061 replacements in 243 files, including page titles, schema names and `config/company.ts` names for the parent and sister practices). **Confirm** the parent company and the sister sites also use "ClickMasters", because the Organization schema now names them that way. One exception remains on purpose: the 410 "Page removed" page title in `middleware.ts` still says "Clickmasters", because the brief forbids touching the URL migration logic. It is a noindex page; change it whenever middleware edits are allowed.
+
+## 15. Share images and unused originals (19 Dec 2026)
+
+- 340 pages that used the generic site image now have their own 1200×630 title card in `public/og/` (12 MB, 35–48 KB each). They are generated from each page's H1 by `scripts/og-cards/generate.mjs`. Rerun it after adding pages (see the report). **Optional:** replace cards with real artwork for priority pages; a page's own image always wins over its card.
+- `public/media` holds about 7.4 MB of original images that no page references (from the 18 Dec image work). **Decide** whether to delete them; they were left in place.

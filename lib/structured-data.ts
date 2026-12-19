@@ -48,8 +48,9 @@ const organizationReference = { "@id": ORGANIZATION_ID };
  * Organization facts.
  *
  * The telephone is the sales line shared with the ClickMasters sister sites.
- * Address, founder and official profile URLs (`siteConfig.sameAs`) are not
- * in the repo yet; add them only once the business confirms them.
+ * Legal name and office address are owner-confirmed (config/company.ts).
+ * Official profile URLs (`siteConfig.sameAs`) are not in the repo yet; add
+ * them only once the business confirms them.
  * Company facts come from config/company.ts and are emitted only once their
  * status is "verified" (the founding year is owner-stated, not verified).
  */
@@ -59,8 +60,21 @@ export function organizationSchema(): JsonLdObject {
     "@type": "Organization",
     "@id": ORGANIZATION_ID,
     name: siteConfig.name,
-    // The site's own name (domain and copy); not a legal-name claim.
+    // The site's own name (domain and copy).
     alternateName: "ClickMasters Blockchain Technologies",
+    ...(company.legalName ? { legalName: company.legalName } : {}),
+    ...(company.officeAddress.status === "verified"
+      ? {
+          address: {
+            "@type": "PostalAddress",
+            streetAddress: company.officeAddress.value.streetAddress,
+            addressLocality: company.officeAddress.value.addressLocality,
+            addressRegion: company.officeAddress.value.addressRegion,
+            postalCode: company.officeAddress.value.postalCode,
+            addressCountry: company.officeAddress.value.addressCountry,
+          },
+        }
+      : {}),
     url: `${siteConfig.url}/`,
     logo: organizationLogo,
     image: absoluteUrl(siteConfig.shareImage.path),
