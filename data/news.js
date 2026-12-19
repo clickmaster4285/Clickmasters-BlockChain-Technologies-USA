@@ -579,9 +579,9 @@ export const news = [
     id: 6,
     slug: "web3-login-integration-case-study",
     title:
-      "Case Study — Web3 Login Integration: 84% Reduction in Onboarding Abandonment",
+      "Illustrative Example: Social Login to Reduce Web3 Onboarding Drop-Off",
     excerpt:
-      "Illustrative example: a consumer dApp had 89% onboarding abandonment — users quitting when asked to install MetaMask. After implementing Magic Link social login, abandonment dropped to 14%. Here is exactly what changed.",
+      "Illustrative example, not a client project: how replacing an 'install MetaMask first' signup with social login and an embedded wallet removes the steps where new users usually quit, and what to measure before and after the change.",
     category: "Case Study",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -591,22 +591,22 @@ export const news = [
     hero: {
       badge: "CASE STUDY",
       title:
-        "Case Study — Web3 Login Integration: 84% Reduction in Onboarding Abandonment",
+        "Illustrative Example: Social Login to Reduce Web3 Onboarding Drop-Off",
       description:
-        "Illustrative example: a consumer dApp had 89% onboarding abandonment — users quitting when asked to install MetaMask. After implementing Magic Link social login, abandonment dropped to 14%. Here is exactly what changed.",
+        "Illustrative example, not a client project: how replacing an 'install MetaMask first' signup with social login and an embedded wallet removes the steps where new users usually quit, and what to measure before and after the change.",
     },
 
     credibility: [
       "Illustrative example",
       "Before/after flow",
-      "Development cost included",
-      "Revenue impact calculated",
+      "What to measure",
+      "Security trade-offs explained",
     ],
 
     content: [
       {
         type: "featuredAnswer",
-        text: "A Web3 music NFT platform reduced onboarding abandonment from 89% to 14% by implementing Magic Link social login. Original flow: 89% abandoned when asked to install MetaMask. New flow: Google OAuth login → wallet created silently → user sees 'Your account is ready.' Results at 90 days: abandonment 14% (down 84%), first purchase time 47 min to 3.2 min, monthly active users +443%, monthly NFT purchases +750%, customer support tickets 280 to 18. Development cost: $18,000. Revenue impact (year 1): $847,000 additional NFT sales.",
+        text: "In this illustrative example, a consumer music NFT platform asks first-time buyers to install MetaMask, back up a seed phrase and fund the wallet with ETH before they can buy. In flows like this, most drop-off happens at the wallet-install step. Replacing it with social login and an embedded wallet created at sign-in (for example with Magic) removes four steps from the first purchase. This is a scenario, not a report of a real deployment: the table below lists what to measure, not results.",
       },
       {
         type: "heading",
@@ -629,7 +629,7 @@ export const news = [
       },
       {
         type: "paragraph",
-        text: "Result: 89% of users who clicked 'Buy' abandoned before completing the purchase. The majority of abandonment occurred at step 2 — when users saw they needed to install MetaMask.",
+        text: "In a flow like this, the wallet-install step is where most first-time buyers are likely to quit. Before changing anything, measure where users actually drop off with funnel analytics, so the redesign can be judged against a real baseline.",
       },
       {
         type: "heading",
@@ -655,31 +655,42 @@ export const news = [
       },
       {
         type: "heading",
-        text: "Results at 90 Days",
+        text: "What to Measure Before and After",
       },
       {
         type: "table",
-        columns: ["Metric", "Before", "After"],
+        columns: ["Metric", "How to measure it", "Why it matters"],
         rows: [
-          ["Onboarding abandonment rate", "89%", "14%"],
           [
-            "Time from landing page to first purchase",
-            "47 minutes avg",
-            "3.2 minutes avg",
+            "Onboarding completion rate",
+            "Share of users who click Buy and finish a first purchase",
+            "The main test of whether removing the wallet-install step works",
           ],
-          ["Returning user login time", "N/A", "8 seconds (Google 1-click)"],
-          ["Monthly active users", "2,100", "11,400 (+443%)"],
-          ["Monthly NFT purchases", "340", "2,890 (+750%)"],
-          ["Customer support tickets (wallet issues)", "280/month", "18/month"],
+          [
+            "Time to first purchase",
+            "Median time from landing page to confirmed purchase",
+            "Shows how much friction is left in the flow",
+          ],
+          [
+            "Drop-off by step",
+            "Funnel events for login, wallet creation, payment and confirmation",
+            "Finds the step that still loses users",
+          ],
+          [
+            "Wallet-related support tickets",
+            "Tickets tagged wallet, seed phrase or funding per month",
+            "Signals whether users understand the new account model",
+          ],
+          [
+            "Returning-user sign-in success",
+            "Share of returning sign-ins that succeed on the first attempt",
+            "Embedded wallets depend on reliable account recovery",
+          ],
         ],
       },
       {
         type: "paragraph",
-        text: "Development cost: $18,000 (Magic Link integration + payment gateway + UI redesign).",
-      },
-      {
-        type: "paragraph",
-        text: "Revenue impact (year 1): $847,000 additional NFT sales from the expanded user base.",
+        text: "Cost and timeline depend on the login provider, the payment on-ramp and how much of the interface changes. We give a written estimate after discovery rather than a fixed figure for a scenario like this.",
       },
       {
         type: "heading",
@@ -687,24 +698,24 @@ export const news = [
       },
       {
         type: "paragraph",
-        text: "Magic Link creates a non-custodial wallet using WebAuthn and hardware security keys built into user devices (Touch ID, Face ID, Windows Hello). The user's private key is protected by their device's secure hardware — not by Magic Link's servers. Magic Link is a delegated key management service, not a custodian.",
+        text: "Magic creates an embedded wallet when the user signs in with an email address or a social account, so there is no browser extension to install and no seed phrase to write down. Keys are handled through the provider's delegated key management rather than a key the user stores themselves. That is a different trust model from MetaMask, so review the provider's current security documentation and account-recovery options with your security team before launch.",
       },
       {
         type: "paragraph",
-        text: "For developers: Magic Link provides a simple SDK. `await magic.auth.loginWithSocialOAuth({ provider: 'google' })` returns a wallet address. From that point, the wallet behaves identically to a MetaMask wallet for signing transactions and sending assets.",
+        text: "For developers, the provider's SDK returns a wallet address after sign-in. From then on, the app requests signatures through the SDK much as it would through an injected wallet, so most contract-interaction code stays the same.",
       },
     ],
 
     faqs: [
       {
-        question: "Is Magic Link's wallet as secure as MetaMask?",
+        question: "Is an embedded social-login wallet as secure as MetaMask?",
         answer:
-          "Different security model, not weaker. MetaMask stores keys in browser storage (encrypted with password). Magic Link stores keys in device secure hardware (Touch ID / Face ID protected). For most consumer users, the secure hardware model provides better security than a software-encrypted browser extension — users who use weak passwords or share computers are better protected by biometric hardware keys.",
+          "It is a different security model rather than a simple better or worse. MetaMask keeps an encrypted key in the user's browser extension, protected by the user's password and their seed phrase backup. An embedded wallet such as Magic relies on key management run by the provider, so users have no seed phrase to lose, but you depend on the provider's security, availability and recovery process. Which fits depends on your users and the value they hold; review the provider's current documentation with your security team.",
       },
     ],
 
     cta: {
-      title: "Ready to Reduce Onboarding Abandonment?",
+      title: "Planning Wallet Onboarding for Your Web3 App?",
       description:
         "Get expert guidance on implementing social login for your Web3 application.",
       primaryText: "Book a Free Strategy Call",

@@ -469,7 +469,7 @@ export function BlogCard({
       }`}
     >
       <div className={`bg-[#0a1020] ${featured ? "lg:w-[55%]" : ""}`}>
-        {/* Hero diagrams ship as -1280/-1920 AVIF and -1920 WebP. A card is
+        {/* Hero diagrams ship as -1280/-1920 AVIF and -1280/-1920 WebP. A card is
             at most about 700px wide, so it no longer downloads the 1920px
             WebP (about 5 MB on /blogs before, Dec 2026 audit PF-06). */}
         <picture>
@@ -484,7 +484,13 @@ export function BlogCard({
           />
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={image.replace(/\.webp$/, "-1920.webp")}
+            src={image.replace(/\.webp$/, "-1280.webp")}
+            srcSet={`${image.replace(/\.webp$/, "-1280.webp")} 1280w, ${image.replace(/\.webp$/, "-1920.webp")} 1920w`}
+            sizes={
+              featured
+                ? "(min-width: 1024px) 55vw, 100vw"
+                : "(min-width: 1280px) 400px, (min-width: 768px) 50vw, 100vw"
+            }
             alt={titleAlt(title, "cover image")}
             width={1920}
             height={1080}

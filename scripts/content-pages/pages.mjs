@@ -5346,13 +5346,13 @@ export const PAGES = [
     og: "og-why-choose-clickmasters.webp",
     hero: {
       file: "why-choose-clickmasters-hub.webp",
-      alt: "Why choose ClickMasters: engineers who plan before they code, security built into every build with an independent audit, full ownership of code and keys, and one project lead from discovery to post-launch support, each with a way to check it",
+      alt: "Why choose ClickMasters: engineers who plan before they code, security built into every build with an independent audit recommended, full ownership of code and keys, and one project lead from discovery to post-launch support, each with a way to check it",
     },
     images: [
       {
         heading: "Seven Reasons Teams Choose ClickMasters",
         file: "seven-reasons-teams-choose-clickmasters.webp",
-        alt: "Seven reasons teams choose ClickMasters, each with a check: engineers and architects do the work; security in every build plus an independent audit; you own repositories, deployer wallets and multisig; one project lead from discovery to support; published price ranges; honest advice including don't build; sourced, dated information with illustrative examples labelled",
+        alt: "Seven reasons teams choose ClickMasters, each with a check: engineers and architects do the work; security in every build, with an independent audit recommended; you own repositories, deployer wallets and multisig; one project lead from discovery to support; published price ranges; honest advice including don't build; sourced, dated information with illustrative examples labelled",
       },
       {
         heading: "How ClickMasters Compares With Your Other Options",
@@ -6466,7 +6466,7 @@ export const PAGES = [
     og: "og-smart-contract-design-patterns.webp",
     hero: {
       file: "smart-contract-design-patterns-overview.webp",
-      alt: "Smart contract design patterns for Solidity grouped by the question each answers: who may change the contract (Ownable2Step, roles, a timelocked admin), how it pays out safely (checks-effects-interactions, reentrancy guards, pull payments), how it is fixed or stopped (pause, UUPS, transparent and beacon proxies with ERC-7201 storage), how it reads prices (guarded oracle feeds, never a pool spot price) and how it deploys copies and handles tokens (ERC-1167 clones, ERC-4626 vaults, permit and Permit2); built with OpenZeppelin Contracts 5.x and independently audited before launch",
+      alt: "Smart contract design patterns for Solidity grouped by the question each answers: who may change the contract (Ownable2Step, roles, a timelocked admin), how it pays out safely (checks-effects-interactions, reentrancy guards, pull payments), how it is fixed or stopped (pause, UUPS, transparent and beacon proxies with ERC-7201 storage), how it reads prices (guarded oracle feeds, never a pool spot price) and how it deploys copies and handles tokens (ERC-1167 clones, ERC-4626 vaults, permit and Permit2); built with OpenZeppelin Contracts 5.x, with an independent audit recommended before launch",
     },
     images: [
       {

@@ -17,6 +17,10 @@ export const homeFaqs = [
     a: "We primarily work with Ethereum and EVM-compatible networks such as Polygon, Arbitrum, and Base, along with Solana and enterprise ledger frameworks for permissioned use cases. Chain selection is part of our consulting process.",
   },
   {
+    q: "Is ClickMasters a blockchain development company in the USA?",
+    a: "We serve the US market: most of our clients are US companies, including banks and credit unions. If you searched for a blockchain development company in USA, this is how working with us looks: we deliver remotely, with one accountable project lead, a written scope and regular progress updates, and we raise US questions such as securities, money transmission and sanctions screening during discovery so your counsel can answer them early. We do not list a US office address on this site.",
+  },
+  {
     q: "Do you offer custom blockchain development, or only pre-built templates?",
     a: "Both, depending on what fits the project. Many products can launch faster on proven, audited standards, but when a business model needs something a template can't support, our custom blockchain development team builds it from the ground up.",
   },

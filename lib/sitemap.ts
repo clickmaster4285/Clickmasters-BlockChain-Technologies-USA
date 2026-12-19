@@ -237,6 +237,15 @@ function contentDates(): Record<string, string> {
   return cachedContentDates;
 }
 
+/** The page's last verified content change (same source as <lastmod>), or
+ * undefined. Never the build date. Used for visible "Updated" lines. */
+export function contentLastmod(pathname: string): string | undefined {
+  const date = contentDates()[pathname];
+  return typeof date === "string" && /^\d{4}-\d{2}-\d{2}$/.test(date)
+    ? date
+    : undefined;
+}
+
 function lastmodFor(pathname: string, item?: Item): string | undefined {
   const date = contentDates()[pathname];
   if (typeof date === "string" && /^\d{4}-\d{2}-\d{2}$/.test(date)) return date;

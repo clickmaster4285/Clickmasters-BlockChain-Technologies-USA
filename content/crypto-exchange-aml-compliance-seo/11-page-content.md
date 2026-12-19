@@ -180,6 +180,7 @@ You own the code, the infrastructure accounts, the keys and the provider contrac
 - [How to start a crypto exchange](/howto/how-to-start-crypto-exchange) for the launch sequence.
 - [GENIUS Act explained](/news/us-stablecoin-legislation) for the US stablecoin law.
 - [Blockchain regulatory glossary](/glossary/regulatory-glossary) for terms such as MSB, SAR and VASP.
+- [How the Travel Rule works in practice](/blogs/crypto-travel-rule-implementation): messaging protocols, counterparty VASP checks and unhosted wallet transfers.
 
 ## FAQ
 

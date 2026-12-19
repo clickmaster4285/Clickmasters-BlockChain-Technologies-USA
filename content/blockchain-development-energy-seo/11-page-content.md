@@ -15,7 +15,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-meter-delivery-method)
 
-- Building blockchain systems since 2022 [CONFIRM]
+- Founded in 2022 [CONFIRM]
 - Registry stays the source of truth
 - FERC and state rules mapped first
 - You own the code, keys and accounts

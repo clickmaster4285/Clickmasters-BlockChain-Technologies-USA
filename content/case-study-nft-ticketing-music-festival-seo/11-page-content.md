@@ -100,6 +100,8 @@ You would expect counterfeit disputes to fall and royalty income to appear if mo
 - [NFT loyalty program case study](/case-studies/case-study-nft-loyalty-program-retail): ERC-1155 tiers for a restaurant group.
 - [Luxury goods authentication](/case-studies/case-study-luxury-goods-authentication-blockchain): NFC chips and NFT passports.
 - [All case studies](/case-studies)
+- [Blockchain for sports teams and leagues](/services/blockchain-development-sports): ticketing, fan tokens and collectibles for clubs and venues.
+- [Offline blockchain ticketing](/blogs/offline-blockchain-ticketing): keeping gate scanners in sync when the network is down.
 
 ## Frequently Asked Questions
 

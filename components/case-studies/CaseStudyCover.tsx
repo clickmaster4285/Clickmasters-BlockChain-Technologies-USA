@@ -17,7 +17,9 @@ type Props = {
  * optimizer, which would re-encode them lossy and blur the text, so this
  * serves the prepared files responsively: a 96px thumbnail or a phone no
  * longer downloads the 1920px or 3840px WebP (Dec 2026 audit PF-06).
- * Any other image falls back to next/image.
+ * Any other image falls back to next/image. The default WebP is the
+ * near-lossless -1280 copy (under 100 KB; written by case-studies.mjs and
+ * avif-backfill.mjs), not the lossless -1920 one (Dec 2026 remediation T11).
  */
 export default function CaseStudyCover({
   src,
@@ -50,8 +52,8 @@ export default function CaseStudyCover({
       />
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        src={`${base}-1920.webp`}
-        srcSet={`${base}-1920.webp 1920w, ${src} 3840w`}
+        src={`${base}-1280.webp`}
+        srcSet={`${base}-1280.webp 1280w, ${base}-1920.webp 1920w, ${src} 3840w`}
         sizes={sizes}
         alt={alt}
         width={1600}

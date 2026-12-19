@@ -380,6 +380,8 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Enterprise Blockchain FAQ for IT Teams | Clickmasters",
   "/news/tokenized-treasuries-2025":
     "Tokenized US Treasuries & Money Funds | Clickmasters",
+  "/news/web3-login-integration-case-study":
+    "Social Login for Web3 Onboarding: An Example | Clickmasters",
   "/news/us-stablecoin-legislation":
     "GENIUS Act: US Stablecoin Law Explained | Clickmasters",
   "/process/enterprise-blockchain-governance":

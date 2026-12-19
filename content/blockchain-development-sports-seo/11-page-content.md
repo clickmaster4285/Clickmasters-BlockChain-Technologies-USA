@@ -236,6 +236,7 @@ Our [NFT development cost guide](/cost/nft-development-cost) lists a single audi
 - [NFT royalty mechanics](/process/nft-royalty-mechanics) for how resale fees are enforced or ignored.
 - [How to build a blockchain loyalty program](/howto/how-to-build-blockchain-loyalty-program) for points and rewards.
 - [Asset tokenization platform](/services/asset-tokenization-platform) for regulated team equity or revenue tokens.
+- [Offline blockchain ticketing for stadiums](/blogs/offline-blockchain-ticketing) for how scanners keep working, and stop duplicate entry, when the venue network drops.
 
 ## FAQ
 

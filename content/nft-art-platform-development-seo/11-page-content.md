@@ -17,7 +17,7 @@ Company claims: approved "since 2022", "1,000+ projects", one project lead, clie
 
 **[Book a Free Strategy Call](/contact)** · [See what has happened to NFT art platforms](#what-has-happened-to-nft-art-platforms)
 
-- Building blockchain systems since 2022
+- Founded in 2022
 - 1,000+ projects delivered
 - You own the code, contracts, keys and collector data
 
@@ -265,6 +265,7 @@ Our [NFT development cost guide](/cost/nft-development-cost) lists a single audi
 - [Best blockchains for NFTs](/listicles/best-blockchain-for-nfts) for chain options.
 - [Blockchain for media and entertainment](/industries/blockchain-development-media) for music, film and rights.
 - [NFT development FAQ](/faqs/nft-development-faq) for general NFT questions.
+- [Blockchain for book publishing](/services/blockchain-development-publishing-ebooks) for author royalties and licence records on written works.
 
 ## FAQ
 

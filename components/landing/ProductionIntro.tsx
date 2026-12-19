@@ -68,7 +68,7 @@ export function ProductionIntro() {
         <div className="lg:sticky lg:top-28 lg:self-start">
           <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-amber-700">
             <span className="h-px w-8 bg-amber-500" aria-hidden="true" />
-            Blockchain development company · USA market
+            Blockchain development company USA · Remote delivery
           </p>
           <h2
             id="about-intro-title"
@@ -110,11 +110,11 @@ export function ProductionIntro() {
               demos.
             </p>
             <p>
-              If you are comparing top blockchain development companies, look
+              If you are looking for a top blockchain development company, look
               past the logo wall: ask who writes the contracts, how they are
-              tested, and who supports them after launch. That is how we work as
-              a blockchain development company in the USA market, and it is what
-              we put in writing before a project starts.
+              tested, and who supports them after launch. That is how we work
+              with clients across the USA, remotely and with one accountable
+              lead, and it is what we put in writing before a project starts.
             </p>
           </div>
 

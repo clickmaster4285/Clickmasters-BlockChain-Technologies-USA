@@ -17,7 +17,7 @@ Company claims: approved "since 2022", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See the REIT rules the token has to respect](#reit-rules-the-token-has-to-respect)
 
-- Building blockchain systems since 2022
+- Founded in 2022
 - 1,000+ projects delivered
 - You own the code, contracts, keys and investor data
 
@@ -287,6 +287,7 @@ Our [asset tokenization cost guide](/cost/asset-tokenization-cost) lists a singl
 - [How to tokenize real estate](/howto/how-to-tokenize-real-estate) for the step-by-step guide.
 - [Asset tokenization legal structure](/process/asset-tokenization-legal-structure) for how the entity and the token fit together.
 - [Hire a security token developer](/hire/hire-security-token-developer) if you need engineers on your own team.
+- [Private equity and venture capital fund tokenization](/services/blockchain-private-equity-venture-capital) for LP interests, feeder vehicles and transfer rules in closed-end funds.
 
 ## FAQ
 

@@ -15,7 +15,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-cover-delivery-method)
 
-- Building blockchain systems since 2022 [CONFIRM]
+- Founded in 2022 [CONFIRM]
 - Policyholder data kept off-chain
 - State law, NAIC and OFAC rules mapped
 - You own the code, keys and accounts

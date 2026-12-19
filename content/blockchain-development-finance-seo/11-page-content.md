@@ -15,7 +15,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-ledger-delivery-method)
 
-- Building blockchain systems since 2022 [CONFIRM]
+- Founded in 2022 [CONFIRM]
 - Permissioned and public-chain delivery
 - US regulatory mapping in discovery
 - You own the code, keys and accounts
@@ -229,6 +229,7 @@ We recommend against a ledger in these situations, and we say so in the Fit Asse
 - [Blockchain consulting for banks](/services/blockchain-consulting-banks): digital asset strategy, use-case selection and board-level business cases.
 - [Enterprise blockchain for banking](/services/enterprise-blockchain-banking): permissioned network builds for interbank and internal workflows.
 - [Asset tokenization cost guide](/cost/asset-tokenization-cost): budget ranges for fund and security token platforms, including legal and audit lines.
+- [Private equity and VC fund tokenization](/services/blockchain-private-equity-venture-capital) for fund managers moving LP records and transfers on-chain.
 
 ---
 

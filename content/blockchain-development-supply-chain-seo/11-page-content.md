@@ -15,7 +15,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-trace-delivery-method)
 
-- Building blockchain systems since 2022 [CONFIRM]
+- Founded in 2022 [CONFIRM]
 - GS1 EPCIS-based event design [CONFIRM]
 - FSMA 204, DSCSA and UFLPA mapped
 - You own the code, keys and accounts
@@ -243,6 +243,7 @@ We recommend against a ledger in these situations, and we say so in the Fit Asse
 
 - [Blockchain consulting](/services/blockchain-consulting): use-case selection, business cases and partner workshops before any build.
 - [Enterprise blockchain vendor evaluation](/resources/enterprise-blockchain-vendor-evaluation): questions to ask any traceability vendor, including us.
+- [Food cold chain temperature excursions](/blogs/food-cold-chain-temperature-excursions) for a step-by-step guide to excursion records in food logistics.
 
 ## Frequently Asked Questions
 

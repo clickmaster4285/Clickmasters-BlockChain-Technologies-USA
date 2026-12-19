@@ -15,7 +15,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 **[Book a Free Strategy Call](/contact)** · [See the engineering lifecycle](#the-blockchain-engineering-lifecycle)
 
-- Building blockchain systems since 2022
+- Founded in 2022
 - Six engineering tracks, one accountable team
 - Code, repositories and admin keys owned by you
 

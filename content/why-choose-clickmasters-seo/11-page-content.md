@@ -17,7 +17,7 @@ No [CONFIRM] items are in this file. Company claims: approved "since 2022" and "
 
 **[Book a Free Strategy Call](/contact)** · [See the seven reasons](#seven-reasons-teams-choose-clickmasters)
 
-- Building blockchain systems since 2022
+- Founded in 2022
 - 1,000+ projects delivered
 - You own the code, keys and documents
 

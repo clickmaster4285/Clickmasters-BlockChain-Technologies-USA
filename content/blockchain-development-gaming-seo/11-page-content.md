@@ -15,7 +15,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-level-delivery-method)
 
-- Building blockchain systems since 2022 [CONFIRM]
+- Founded in 2022 [CONFIRM]
 - Economy stress-tested before code
 - App store rules checked in discovery
 - You own the code, keys and accounts
@@ -294,6 +294,7 @@ Good blockchain game development includes saying no. We recommend against on-cha
 - [GameFi development FAQ](/faqs/gamefi-development-faq): short answers on death spirals, scholarships and chains.
 - [Hire GameFi developers](/hire/hire-gamefi-developer): team extension for studios with their own engineers.
 - [Blockchain development for media and entertainment](/industries/blockchain-development-media): rights, royalties and fan products for studios and labels.
+- [GameFi security risks and best practices](/blogs/gamefi-security) for past game exploits and how to design against them.
 
 ## Frequently Asked Questions
 

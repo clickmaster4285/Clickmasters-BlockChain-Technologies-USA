@@ -543,6 +543,8 @@ Running costs are separate from build costs. They include RPC and indexing servi
 
 Timelines vary widely with scope. Adding wallet login or token payments to an existing app is a much smaller project than launching a new DeFi protocol with custom economics. Independent audits also add time, both for the review itself and for scheduling with the audit firm. We give you a timeline after discovery, based on your actual requirements.
 
+For typical durations by project type, see [how long it takes to build a Web3 app](/blogs/web3-app-development-timeline).
+
 ### Which blockchain is best for Web3 development?
 
 There's no universal best. Ethereum has the most established security record and the largest ecosystem, at higher fees. Layer 2 networks such as Arbitrum, OP Mainnet and Base keep Ethereum compatibility at lower cost. Solana suits very high-throughput applications but uses a different, non-EVM toolset. We choose based on your users, fee tolerance, required integrations and long-term plans.

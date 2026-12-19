@@ -17,7 +17,7 @@ No [CONFIRM] items are in this file. Company claims are limited to the approved 
 
 **[Book a Free Strategy Call](/contact)** · [See what sets partners apart](#what-separates-blockchain-development-partners)
 
-- Building blockchain systems since 2022
+- Founded in 2022
 - 1,000+ projects delivered
 - One project lead from discovery to post-launch support
 

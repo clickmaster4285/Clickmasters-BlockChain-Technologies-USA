@@ -7,6 +7,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { C, frame, box, text, pill, arrow } from "./lib.mjs";
+import { writeAvifVariants, writeWebpFallback } from "./avif.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const outDir = path.join(root, "public", "images", "case-studies");
@@ -85,6 +86,9 @@ for (const [i, s] of studies.entries()) {
       .webp({ lossless: true, effort: 6 })
       .toFile(path.join(outDir, `${s[0]}${suffix}.webp`));
   }
+  // AVIF copies and the near-lossless -1280 WebP the cover component serves.
+  await writeAvifVariants(path.join(outDir, `${s[0]}.webp`), { force: true });
+  await writeWebpFallback(path.join(outDir, `${s[0]}.webp`), { force: true });
   // Social share image (1200x630): headline and the first two figures.
   const [, tag, headline, , metrics] = s;
   let og = pill(80, 150, tag.toUpperCase(), { size: 14, w: 460, ls: 2 });

@@ -26,6 +26,7 @@ import {
 } from "@/data/content-pages";
 import type { CSSProperties, ReactNode } from "react";
 import { titleAlt } from "@/lib/alt-text";
+import { contentLastmod } from "@/lib/sitemap";
 
 type CaseStudyPageProps = {
   params: Promise<{ slug: string }>;
@@ -628,6 +629,9 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
     relatedReading,
   } = view;
   const facts = getProjectFacts(view.text);
+  // Last verified content change (git-derived, as in the sitemap). No
+  // "published" date is shown: the original publication date is not recorded.
+  const updated = contentLastmod(contentPathFor(caseStudy.slug));
 
   const spec = [
     ["Client", caseStudy.client],
@@ -767,7 +771,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
                       src={caseStudy.image}
                       alt={titleAlt(
                         heading,
-                        "system flow and headline results",
+                        "system flow",
                       )}
                       priority
                       className="absolute inset-0 h-full w-full object-cover"
@@ -777,7 +781,23 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
                 </div>
                 <figcaption className="mt-5 flex items-center justify-between font-mono text-[11px] uppercase tracking-[0.18em] text-slate-500">
                   <span>Fig. 01 · System flow</span>
-                  <span>{caseStudy.readTime}</span>
+                  <span>
+                    {updated && (
+                      <>
+                        Updated{" "}
+                        <time dateTime={updated}>
+                          {new Intl.DateTimeFormat("en-US", {
+                            year: "numeric",
+                            month: "short",
+                            day: "numeric",
+                            timeZone: "UTC",
+                          }).format(new Date(updated))}
+                        </time>
+                        {" · "}
+                      </>
+                    )}
+                    {caseStudy.readTime}
+                  </span>
                 </figcaption>
               </figure>
             </div>

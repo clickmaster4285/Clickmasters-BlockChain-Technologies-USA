@@ -1336,7 +1336,7 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "Is independent audit included in their standard scope — or is it optional? Any firm that offers audit as an optional add-on is optimizing for project win rate, not your security outcome.",
+        text: "Does their plan name an independent audit firm for contracts that will hold value, and leave time to fix and re-check its findings? Whether the audit is in their quote or priced separately by the audit firm matters less than whether it happens before launch. Be wary of a team that offers to audit its own code.",
       },
       {
         type: "paragraph",
@@ -3259,13 +3259,13 @@ export const listicles = [
       "5-step framework",
       "CFO-verifiable metrics",
       "3-scenario modeling",
-      "Documented benchmarks included",
+      "Benchmark ranges to test",
     ],
 
     content: [
       {
         type: "featuredAnswer",
-        text: "Enterprise blockchain ROI evaluation uses a 5-step framework: Baseline Cost Quantification (annual process cost — time, errors, compliance, opportunity cost), Benchmark Against Comparable Deployments (supply chain: 75-90% FTE reduction, audit: 80-95% time reduction), Scope and Cost Implementation (fixed-price quote with milestone payments), Model Three Scenarios (conservative: 40% savings, base: 65%, optimistic: 85%), and Non-Financial Benefits Inventory. Decision rule: if conservative scenario shows payback within 24 months: proceed. CFOs prioritize payback period, NPV, and IRR.",
+        text: "Enterprise blockchain ROI evaluation uses a 5-step framework: Baseline Cost Quantification (annual process cost — time, errors, compliance, opportunity cost), Benchmark Against Comparable Deployments (published results from similar processes, discounted for your context), Scope and Cost Implementation (a written estimate with milestone-based payments), Model Three Scenarios (conservative: 40% savings, base: 65%, optimistic: 85%), and Non-Financial Benefits Inventory. Decision rule: if conservative scenario shows payback within 24 months: proceed. CFOs prioritize payback period, NPV, and IRR.",
       },
       {
         type: "heading",
@@ -3299,7 +3299,7 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "Documented benchmarks:",
+        text: "Ranges commonly claimed for these processes. They are not independently verified, so check each against a published deployment in your industry before using it:",
       },
       {
         type: "list",
@@ -3317,7 +3317,7 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "Obtain a fixed-price quote with milestone-based payment. Include all costs:",
+        text: "Obtain a written estimate after discovery, with milestone-based payment. Include all costs:",
       },
       {
         type: "list",

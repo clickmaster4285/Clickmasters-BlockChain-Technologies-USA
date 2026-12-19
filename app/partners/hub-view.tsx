@@ -183,7 +183,7 @@ const faqs = [
   },
   {
     q: "Why do you use an independent firm to audit smart contracts?",
-    a: "A team reviewing its own code tends to miss the same mistakes it made while writing it. An outside audit firm has no stake in the contract passing and brings a different set of attack patterns. Every contract we deliver is reviewed by an independent auditor before it handles real funds.",
+    a: "A team reviewing its own code tends to miss the same mistakes it made while writing it. An outside audit firm has no stake in the contract passing and brings a different set of attack patterns. We recommend that every contract we deliver be reviewed by an independent auditor before it handles real funds; the audit firm quotes that review separately.",
   },
   {
     q: "Who owns the accounts and keys for these services?",

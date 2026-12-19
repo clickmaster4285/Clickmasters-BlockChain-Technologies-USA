@@ -229,19 +229,14 @@ function FaqSection({
         {page.faq.map((f, i) => (
           <details
             key={f.q}
-            className="group rounded-2xl border border-slate-200 bg-white shadow-sm transition-colors open:border-amber-base/40"
+            className="group cp-faq"
             {...(i === 0 ? { open: true } : {})}
           >
-            <summary className="flex cursor-pointer list-none items-center justify-between gap-4 p-5 [&::-webkit-details-marker]:hidden">
-              <h3 className="text-base font-semibold leading-6 text-text-primary md:text-lg">
-                {f.q}
-              </h3>
-              <ChevronDown
-                className="h-5 w-5 shrink-0 text-amber-600 transition-transform group-open:rotate-180"
-                aria-hidden="true"
-              />
+            <summary className="cp-faq-s">
+              <h3 className="cp-faq-q">{f.q}</h3>
+              <ChevronDown className="cp-faq-i" aria-hidden="true" />
             </summary>
-            <div className="border-t border-slate-100 px-5 pb-2 [&>*:first-child]:mt-4">
+            <div className="cp-faq-a">
               <Blocks blocks={f.a} />
             </div>
           </details>
@@ -280,15 +275,9 @@ function RelatedSection({ id, blocks }: { id: string; blocks: Block[] }) {
           <ul className="mt-5 grid gap-3 sm:grid-cols-2">
             {g.links.map((l) => (
               <li key={l.href}>
-                <Link
-                  href={l.href}
-                  className="group flex h-full items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4 text-sm font-semibold text-text-primary shadow-sm transition-colors hover:border-amber-base/50 hover:text-amber-800"
-                >
+                <Link href={l.href} className="group cp-rel">
                   {l.label}
-                  <ArrowUpRight
-                    className="h-4 w-4 shrink-0 text-silver-base group-hover:text-amber-600"
-                    aria-hidden="true"
-                  />
+                  <ArrowUpRight className="cp-rel-i" aria-hidden="true" />
                 </Link>
               </li>
             ))}
@@ -475,15 +464,9 @@ export default function ContentPage({
 
               <article className="space-y-6">
                 {main.map((s, i) => (
-                  <ScrollReveal
-                    key={s.id}
-                    id={s.id}
-                    className="relative scroll-mt-28 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-[border-color,box-shadow] duration-300 hover:border-amber-base/35 hover:shadow-md md:p-8"
-                  >
-                    <p className="inline-flex h-8 min-w-8 items-center justify-center rounded-full bg-amber-50 px-2 font-mono text-xs font-bold text-amber-700 ring-1 ring-amber-base/15">
-                      {String(i + 1).padStart(2, "0")}
-                    </p>
-                    <h2 className="mt-4 text-2xl font-extrabold leading-tight tracking-tight text-text-primary md:text-3xl">
+                  <ScrollReveal key={s.id} id={s.id} className="cp-sec">
+                    <p className="cp-num">{String(i + 1).padStart(2, "0")}</p>
+                    <h2 className="cp-h2">
                       <Inlines nodes={s.title} />
                     </h2>
                     <div className="[&>*:first-child]:mt-4">

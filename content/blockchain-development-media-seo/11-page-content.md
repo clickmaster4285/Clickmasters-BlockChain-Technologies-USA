@@ -15,7 +15,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-score-delivery-method)
 
-- Building blockchain systems since 2022 [CONFIRM]
+- Founded in 2022 [CONFIRM]
 - DDEX, ISRC and ISWC data first
 - Securities and ticketing rules mapped
 - You own the code, keys and accounts
@@ -253,6 +253,8 @@ Running costs are separate: hosting and monitoring, network fees, media storage,
 - [Blockchain development for gaming](/industries/blockchain-development-gaming) for in-game assets.
 - [Blockchain for media rights and royalties](/comparison/blockchain-media-entertainment) for a short comparison of music and film use cases.
 - [All industries we serve](/industries).
+- [Blockchain for book publishing](/services/blockchain-development-publishing-ebooks) for eBook licences, author royalty statements and rights records.
+- [Blockchain for sports teams and leagues](/services/blockchain-development-sports) for fan tokens, match tickets and collectibles.
 
 ## Frequently Asked Questions
 

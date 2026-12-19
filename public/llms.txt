@@ -38,6 +38,8 @@ The case studies on this site are illustrative scenarios that show how a project
 
 ## Company
 
+Founded in 2022; 1,000+ projects delivered (company-wide count). Most clients are US companies, served remotely; no office address is published on this site.
+
 - [About](https://clickmastersblockchaintechnologies.com/about)
 - [Why choose ClickMasters](https://clickmastersblockchaintechnologies.com/services/why-choose-clickmasters)
 - [Case studies](https://clickmastersblockchaintechnologies.com/case-studies): illustrative project scenarios (not verified client work)

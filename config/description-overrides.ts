@@ -531,7 +531,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/news/enterprise-blockchain-faq-it-operations":
     "20 answers for enterprise IT and operations teams on blockchain: infrastructure, uptime, backups, monitoring, certificates, throughput and integration.",
   "/news/web3-login-integration-case-study":
-    "How a consumer dApp replaced a MetaMask-first signup with social login and embedded wallets to reduce onboarding abandonment, and the results it reported.",
+    "Illustrative example: replacing a MetaMask-first signup with social login and an embedded wallet, the steps it removes and the metrics to measure.",
   "/news/defi-insurance-2025":
     "DeFi insurance in 2025: how cover for smart contract risk works, the main providers, what claims history shows and when protocols should consider cover.",
   "/news/hyperledger-fabric-3-2025":

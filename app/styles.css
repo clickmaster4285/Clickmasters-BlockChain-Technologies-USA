@@ -2267,6 +2267,51 @@
   .cp-td {
     @apply px-4 py-3.5 align-top leading-6 text-text-secondary;
   }
+  /* Section cards, headings, FAQ items and related links (ContentPage.tsx,
+     Blocks.tsx): same utilities as before, moved here for the same reason
+     (Dec 2026 remediation, T7 HTML weight). `group` stays on the element. */
+  .cp-sec {
+    @apply relative scroll-mt-28 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-[border-color,box-shadow] duration-300 hover:border-amber-base/35 hover:shadow-md md:p-8;
+  }
+  .cp-num {
+    @apply inline-flex h-8 min-w-8 items-center justify-center rounded-full bg-amber-50 px-2 font-mono text-xs font-bold text-amber-700 ring-1 ring-amber-base/15;
+  }
+  .cp-h2 {
+    @apply mt-4 text-2xl font-extrabold leading-tight tracking-tight text-text-primary md:text-3xl;
+  }
+  .cp-h3 {
+    @apply mt-10 scroll-mt-28 text-xl font-bold tracking-tight text-text-primary md:text-[1.35rem];
+  }
+  .cp-h4 {
+    @apply mt-7 scroll-mt-28 text-lg font-bold tracking-tight text-text-primary;
+  }
+  .cp-faq {
+    @apply rounded-2xl border border-slate-200 bg-white shadow-sm transition-colors open:border-amber-base/40;
+  }
+  .cp-faq-s {
+    @apply flex cursor-pointer list-none items-center justify-between gap-4 p-5;
+  }
+  .cp-faq-s::-webkit-details-marker {
+    display: none;
+  }
+  .cp-faq-q {
+    @apply text-base font-semibold leading-6 text-text-primary md:text-lg;
+  }
+  .cp-faq-i {
+    @apply h-5 w-5 shrink-0 text-amber-600 transition-transform group-open:rotate-180;
+  }
+  .cp-faq-a {
+    @apply border-t border-slate-100 px-5 pb-2;
+  }
+  .cp-faq-a > :first-child {
+    @apply mt-4;
+  }
+  .cp-rel {
+    @apply flex h-full items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4 text-sm font-semibold text-text-primary shadow-sm transition-colors hover:border-amber-base/50 hover:text-amber-800;
+  }
+  .cp-rel-i {
+    @apply h-4 w-4 shrink-0 text-silver-base group-hover:text-amber-600;
+  }
 }
 
 /*

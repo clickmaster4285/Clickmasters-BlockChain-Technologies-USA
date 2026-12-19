@@ -84,7 +84,7 @@ export const costs = [
       {
         heading: "SECTION 5: CASE STUDY",
         content:
-          "### H2: Illustrative Example — Commercial Real Estate Tokenization Platform: $12M in Assets, 470 Investors, 20 Weeks\n\n**The challenge:*\n**What the build includes:*\n**Cost breakdown:*\n**Timeline:*\n**Illustrative results at 6 months:*\n---",
+          "### H2: Illustrative Example — Commercial Real Estate Tokenization Platform: Cost of a Three-Property Reg D Build\n\n**The challenge:*\n**What the build includes:*\n**Cost breakdown:*\n**Timeline:*\n**What to measure after launch:*\n---",
         bullets: [
           "Illustrative example: a composite scenario built from typical scoping figures, not a named client engagement or a verified result. A US commercial real estate investment firm wanted to open their institutional-grade property portfolio to accredited retail investors. Their minimum ticket size of $250,000 excluded the majority of accredited investors. They needed a platform designed to support a Regulation D offering that would allow fractional investment at $5,000 minimum, with automated quarterly distributions and a secondary trading mechanism.",
           "A tokenization platform designed for a Reg D offering: Delaware LLC SPV structure for each property; ERC-20 property share tokens with transfer restrictions enforced by smart contract whitelist (transfers only between verified accredited investors); third-party accredited investor verification; e-signature subscription agreement integration; USDC quarterly distribution contract; secondary transfers routed through a partner alternative trading system; admin dashboard for the asset management team.",
@@ -95,13 +95,11 @@ export const costs = [
           "Investor platform: $48,000",
           "Admin dashboard: $22,000",
           "**Total: $246,000**",
-          "20 weeks from engagement start to first property listed.",
-          "- Properties listed: 3 (total asset value: $12M)",
-          "Total investors: 470",
-          "Capital raised: $12M (all three properties fully subscribed)",
-          "Average investment size: $25,500 (vs. $250,000 old minimum)",
-          "Quarterly distribution (most recent): $312,000 distributed to 470 investors in 6 minutes",
-          "Secondary transfers: 83 trades through the partner venue, $1.8M volume",
+          "Planned timeline: 20 weeks from engagement start to first property listed.",
+          "- How much of each offering is subscribed, and how long it takes",
+          "Number of verified investors and the average investment size against the old $250,000 minimum",
+          "Time to run a quarterly distribution from approval to payment",
+          "Secondary transfers completed through the partner venue, and any blocked by the transfer rules",
         ],
       },
     ],
@@ -269,12 +267,12 @@ export const costs = [
       {
         heading: "SECTION 6: CASE STUDY",
         content:
-          "### H2: Illustrative Example — How a US Fintech Firm Reduced Its Blockchain Project Cost by 34% Through Proper Scoping\n\n**The challenge:*\n**What we found:*\n**What we built:*\n**The result:*\n**The lesson:*\n---",
+          "### H2: Illustrative Example — Why Two Quotes for the Same Fintech Blockchain Project Differed\n\n**The challenge:*\n**What we found:*\n**What we built:*\n**The result:*\n**The lesson:*\n---",
         bullets: [
           "Illustrative example: a composite scenario built from typical scoping figures, not a named client engagement or a verified result. A US-based fintech business approached us with a project that had already been quoted by two vendors — one at $85,000, one at $310,000, for what appeared to be the same project. They needed help understanding the discrepancy before committing.",
           "The $85,000 quote excluded the security audit entirely, used a shared-custody wallet architecture with known key management vulnerabilities, and assumed FinCEN AML requirements would be met by a third-party integration that did not, in fact, satisfy Bank Secrecy Act requirements. The $310,000 quote included a correctly scoped audit and compliance architecture — but over-engineered the front-end for a B2B product that would have 40 users.",
-          "A correctly scoped system at $204,000 — including a full independent audit, FinCEN-aligned AML architecture, and a functional but appropriately simple B2B interface. Delivered in 19 weeks.",
-          "The client saved $106,000 against the over-engineered quote, avoided the regulatory exposure of the under-scoped quote, and launched on time. The audit produced zero critical findings — which the client used as evidence of technical diligence with their institutional banking partners.",
+          "A correctly scoped estimate of $204,000, including an independent audit, an AML architecture reviewed against Bank Secrecy Act requirements, and a functional but appropriately simple B2B interface, with a 19-week plan.",
+          "In this scenario the scoped estimate sits between the two quotes: it keeps the audit and compliance work the low quote left out and drops the interface work the high quote added. Where a real project lands depends on its own requirements, which is why the estimate comes after discovery.",
           "The cheapest blockchain quote is almost never the cheapest blockchain project. The variables that produce the low quote — missing audit, under-scoped compliance, incorrect architecture — produce costs that far exceed the savings.",
         ],
       },
@@ -457,7 +455,7 @@ export const costs = [
       {
         heading: "SECTION 5: CASE STUDY",
         content:
-          "### H2: Illustrative Example — US-Facing Fintech Exchange — Platform Built for FinCEN MSB Obligations, Delivered in 28 Weeks\n\n**The challenge:*\n**What we built:*\n**Cost breakdown:*\n**Timeline:*\n**Audit results:*\n---",
+          "### H2: Illustrative Example — US-Facing Fintech Exchange — Cost of a Platform Built for FinCEN MSB Obligations\n\n**The challenge:*\n**What we built:*\n**Cost breakdown:*\n**Timeline:*\n**Audit planning:*\n---",
         bullets: [
           "Illustrative example: a composite scenario built from typical scoping figures, not a named client engagement or a verified result. A US fintech business wanted to launch a spot trading platform for 8 cryptocurrency pairs, targeting retail US investors. Requirements: FinCEN MSB registration compliance, state money transmitter license-ready architecture, ACH fiat deposits and withdrawals, and mobile apps for iOS and Android.",
           "A custom spot CEX with: a matching engine handling 1,200 TPS with sub-8ms latency, multi-signature hot and cold wallet infrastructure (HSM-backed), Jumio KYC integration with tiered verification levels, Chainalysis transaction monitoring with automated SAR flag generation, ACH on-ramp via a partner bank integration, web trading interface with TradingView charting, iOS and Android apps, and an operations dashboard for compliance staff.",
@@ -472,8 +470,8 @@ export const costs = [
           "Security audit (all surfaces): $74,000",
           "Deployment and launch support: $14,000",
           "**Total: $452,000**",
-          "28 weeks from contract signing to public launch.",
-          "1 high severity finding in the wallet withdrawal flow (remediated before launch), 3 medium severity findings (all remediated), 0 critical. Trading volume at 30 days post-launch: $6.2M.",
+          "Planned timeline: 28 weeks from contract signing to public launch.",
+          "Audit findings cannot be predicted in advance. Plan time after the audit to fix high and medium findings and have the auditor re-check the fixes before launch, especially in the wallet withdrawal flow.",
         ],
       },
     ],
@@ -797,13 +795,13 @@ export const costs = [
       {
         heading: "SECTION 5: CASE STUDY",
         content:
-          "### H2: Illustrative Example — Institutional Lending Protocol — Economic Model That Prevented a $3.2M Loss\n\n**The challenge:*\n**What we found in the economic modeling phase:*\n**What we changed:*\n**The result:*\n**The cost of skipping the economic modeling:*\n---",
+          "### H2: Illustrative Example — Institutional Lending Protocol — How Economic Modeling Exposes Liquidation Risk\n\n**The challenge:*\n**What we found in the economic modeling phase:*\n**What we changed:*\n**The result:*\n**The cost of skipping the economic modeling:*\n---",
         bullets: [
           "Illustrative example: a composite scenario built from typical scoping figures, not a named client engagement or a verified result. An institutional asset manager building a permissioned DeFi lending protocol wanted to go directly to development after completing an architecture specification. The tokenomics and economic parameters had been set by the founding team without external review.",
           "The proposed liquidation threshold (125% collateralization ratio minimum) was too aggressive for the protocol's collateral asset volatility profile. Under a simulation of the March 2020 crypto market conditions (60% price drop in 72 hours), the protocol's liquidation engine would have been unable to process liquidations fast enough to prevent bad debt accumulation — leaving the protocol insolvent with approximately $3.2M in unrecoverable bad debt at the protocol's planned initial TVL cap.",
           "Increased the minimum collateralization ratio to 150%, introduced a tiered liquidation bonus structure to incentivize faster liquidation at large discount levels, and added a circuit breaker that halted new borrowing when the oracle's 1-hour price change exceeded 15%. These three changes added 3 weeks to the economic modeling phase and $18,000 to the project cost.",
-          "The economic model passed stress testing under all historical market conditions. The protocol launched 6 weeks later than originally planned. At 6-month post-launch review: $14M TVL, 0 liquidation failures, 0 bad debt events — including through a 28% collateral asset price drop in month 4.",
-          "$18,000 added. Potential bad debt prevented: $3.2M. ROI: 177:1.",
+          "The revised model passed the historical stress scenarios that were tested, at the cost of a launch about six weeks later than planned. How a real protocol performs after launch depends on market conditions, so liquidations and bad debt should be monitored, not assumed.",
+          "The modeling phase added about $18,000 in this scenario. Skipping it would have left the modeled liquidation shortfall undiscovered until a real market crash tested it.",
         ],
       },
       {
@@ -1148,7 +1146,7 @@ export const costs = [
       {
         heading: "SECTION 5: CASE STUDY",
         content:
-          "### H2: Illustrative Example — Mobile Strategy Game — Tokenomics That Survived the Bear Market\n\n**The challenge:*\n**What we built:*\nPhase 2 — Smart contracts and audit ($96,000, 14 weeks): reward distribution, tournament entry and prize contracts, governance token with staking, NFT item contracts (ERC-1155, dynamic attributes), in-game marketplace with 3% trading fee.\n\n**Cost breakdown:*\n**Results at 6 months post-launch:*\n**What the $28,000 tokenomics phase produced:*\n---",
+          "### H2: Illustrative Example — Mobile Strategy Game — Tokenomics Stress-Tested for a Bear Market\n\n**The challenge:*\n**What we built:*\nPhase 2 — Smart contracts and audit ($96,000, 14 weeks): reward distribution, tournament entry and prize contracts, governance token with staking, NFT item contracts (ERC-1155, dynamic attributes), in-game marketplace with 3% trading fee.\n\n**Cost breakdown:*\n**What to track after launch:*\n**What the $28,000 tokenomics phase is for:*\n---",
         bullets: [
           "Illustrative example: a composite scenario built from typical scoping figures, not a named client engagement or a verified result. A mobile strategy game studio with 180,000 MAU wanted to add P2E mechanics. First attempt at tokenomics design (done internally) produced a model that stress-tested against market data and showed a death spiral at month 3 under bear market conditions. The studio needed a viable economic model before they would commit the development budget.",
           "Phase 1 — Tokenomics design ($28,000, 5 weeks): new token model with activity-capped emission (daily emission tied to active player count, not fixed), competitive tournament burn mechanic, governance token separate from reward token. Stress-tested against 2022 market conditions: model held within 15% of baseline under 70% token price drop scenario.",
@@ -1157,12 +1155,12 @@ export const costs = [
           "Smart contract audit (incl. economic attack modeling): $34,000",
           "Blockchain integration with existing Unity client: $28,000",
           "**Total: $152,000**",
-          "- Token price: +34% vs. launch (vs. -70% to -99% median for comparable launches in same period)",
-          "MAU: 340,000 (vs. 180,000 pre-launch)",
-          "Tournament participation rate: 42% of MAU per season",
-          "Token emission vs. model projection: within 8%",
-          "Audit findings: 0 critical, 1 medium (remediated before launch)",
-          "The emission cap mechanism and competitive burn — both identified in the modeling phase — were the two design features that prevented the death spiral the previous internal model had projected. Without them, the model predicted 91% token price decline at 6 months. With them: +34%.",
+          "- Token emissions against the model's projection, every week",
+          "Monthly active players before and after the token launch",
+          "Tournament participation and the amount of tokens burned per season",
+          "Sell pressure: rewards claimed against rewards sold",
+          "Audit findings and their fixes before launch",
+          "The emission cap and the competitive burn, both identified in the modeling phase, are the two design features that removed the death spiral from the stress test. Token price and player numbers after a real launch depend on the market, so they are tracked rather than promised.",
         ],
       },
     ],
@@ -1518,7 +1516,7 @@ export const costs = [
       {
         heading: "SECTION 6: CASE STUDY",
         content:
-          "### H2: Illustrative Example — Conditional Payment Escrow Contract — From Specification to Audited Deployment in 11 Weeks\n\n**The challenge:*\n**What we built:*\n**Cost breakdown:*\n**Timeline:*\n**Audit findings:*\n**Business outcome:*\n---",
+          "### H2: Illustrative Example — Conditional Payment Escrow Contract — Cost From Specification to Audited Deployment\n\n**The challenge:*\n**What we built:*\n**Cost breakdown:*\n**Timeline:*\n**Audit planning:*\n**Business outcome:*\n---",
         bullets: [
           "Illustrative example: a composite scenario built from typical scoping figures, not a named client engagement or a verified result. A US commercial real estate technology business needed a smart contract that would hold buyer funds and release them automatically when four verified conditions were met: title search complete, environmental inspection clear, financing confirmed, and completion date reached. The contract needed to handle partial condition satisfaction, disputed conditions, and a 72-hour window for either party to raise a formal dispute before automated release.",
           "A Solidity escrow contract on Ethereum mainnet (later bridged to Polygon for gas efficiency) with a multi-condition release mechanism, a two-party dispute window, and a three-of-five multisig arbitration panel for disputed releases. Oracle integration for the financing confirmation condition — pulling from an on-chain registry maintained by a regulated title company.",
@@ -1530,8 +1528,8 @@ export const costs = [
           "Testnet deployment and UAT: $4,500",
           "Mainnet deployment and documentation: $3,500",
           "**Total: $68,000**",
-          "11 weeks from contract signing to mainnet deployment.",
-          "1 medium severity (dispute window timing calculation — fixed before deployment), 0 critical or high. The medium finding was identified in the external audit; the fix took 4 hours to implement and re-test.",
+          "Planned timeline: 11 weeks from contract signing to mainnet deployment.",
+          "Audit findings cannot be known in advance. Leave time in the plan to fix whatever the external audit finds, such as timing logic in the dispute window, and have the fixes re-checked before deployment.",
           "In this modeled scenario, automated release would remove an estimated 8–12 days of settlement delay per transaction and $1,200–$2,800 in escrow agent fees per transaction across the portfolio.",
         ],
       },
@@ -1706,7 +1704,7 @@ export const costs = [
       {
         heading: "SECTION 5: CASE STUDY",
         content:
-          "### H2: Illustrative Example — Web3 Creator Platform — From Concept to 12,000 Active Users in 20 Weeks\n\n**The challenge:*\n**What we built:*\n**Cost breakdown:*\n**Timeline:*\n**Results at 90 days post-launch:*\n**What drove the 78% wallet onboarding rate:*\n---",
+          "### H2: Illustrative Example — Web3 Creator Platform — Cost and Timeline of a 20-Week Build\n\n**The challenge:*\n**What we built:*\n**Cost breakdown:*\n**Timeline:*\n**What to measure after launch:*\n**Why social login matters for onboarding:*\n---",
         bullets: [
           "Illustrative example: a composite scenario built from typical scoping figures, not a named client engagement or a verified result. A US media company wanted to launch a platform allowing independent journalists to publish and monetize subscriber-supported content through blockchain-based access control. Subscribers would purchase access tokens (ERC-20) and hold them in a wallet to unlock premium content. Publishers would receive streaming revenue proportional to reader engagement.",
           "A full-stack Web3 creator platform: ERC-20 access token per publication (minted by subscribers, burned on cancellation), time-weighted revenue distribution to publishers (smart contract distributing collected subscription tokens proportionally based on monthly reader engagement score tracked off-chain and committed on-chain via Merkle root), Magic Link social login wallet (Google and email login — no seed phrase for readers), content gateway middleware checking token balance for content access, and a publisher dashboard for analytics and revenue tracking.",
@@ -1718,14 +1716,12 @@ export const costs = [
           "Publisher dashboard: $28,000",
           "Social login wallet integration (Magic Link): $12,000",
           "**Total: $184,000**",
-          "20 weeks.",
-          "- Active readers: 12,000",
-          "Active publications: 84",
-          "Token-gated articles published: 1,240",
-          "Average wallet onboarding completion rate: 78% (vs. industry standard 30–40% for MetaMask-first flows)",
-          "Monthly revenue distributed to publishers: $48,000",
-          "Platform fee revenue: $7,200/month",
-          "The Magic Link integration — where readers log in with Google and receive a wallet automatically — removed the seed phrase barrier entirely. The 78% completion rate would have been 30–40% with MetaMask-only onboarding.",
+          "Planned timeline: 20 weeks.",
+          "- Active readers and active publications per month",
+          "Wallet onboarding completion rate, measured against your own baseline",
+          "Revenue distributed to publishers each month",
+          "Platform fee revenue against running costs",
+          "Social login with an embedded wallet (here, Magic) lets readers sign in with Google and receive a wallet automatically, removing the seed-phrase step where MetaMask-first flows tend to lose new users. Measure the completion rate against your own baseline rather than assuming an industry figure.",
         ],
       },
     ],

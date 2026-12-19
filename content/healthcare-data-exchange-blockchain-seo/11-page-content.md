@@ -19,7 +19,7 @@ We build for health information exchanges, hospital and health system networks, 
 
 **[Book a Free Strategy Call](/contact)** · [See how a request flows](#how-a-healthcare-data-exchange-blockchain-works)
 
-- Building blockchain systems since 2022
+- Founded in 2022
 - 1,000+ projects delivered
 - You own the code, keys and vendor accounts
 

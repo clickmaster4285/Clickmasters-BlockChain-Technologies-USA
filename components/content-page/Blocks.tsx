@@ -256,11 +256,7 @@ export function Blocks({
               <Tag
                 key={i}
                 id={b.id}
-                className={`scroll-mt-28 font-bold tracking-tight text-text-primary ${
-                  b.level <= 3
-                    ? "mt-10 text-xl md:text-[1.35rem]"
-                    : "mt-7 text-lg"
-                }`}
+                className={b.level <= 3 ? "cp-h3" : "cp-h4"}
               >
                 <Inlines nodes={b.c} />
               </Tag>

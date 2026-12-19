@@ -200,7 +200,7 @@ Tell us the problem, the people and organizations involved, and any constraints 
 
 *Please don't share private keys, seed phrases or confidential documents in an initial enquiry.*
 
-Looking for something specific? [Browse all services](https://clickmastersblockchaintechnologies.com/service) or see the [technologies we work with](https://clickmastersblockchaintechnologies.com/technologies).
+Looking for something specific? [Browse all services](https://clickmastersblockchaintechnologies.com/services) or see the [technologies we work with](https://clickmastersblockchaintechnologies.com/technologies).
 
 ---
 

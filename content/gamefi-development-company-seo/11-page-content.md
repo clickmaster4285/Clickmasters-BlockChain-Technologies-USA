@@ -292,6 +292,7 @@ Ask these of every vendor, including us.
 - [Hire a GameFi developer](/hire/hire-gamefi-developer) if you want engineers inside your own team.
 - [GameFi vs traditional gaming](/comparison/gamefi-vs-traditional-gaming) for the economic model comparison.
 - [GameFi development FAQ](/faqs/gamefi-development-faq) for short definitions.
+- [GameFi security](/blogs/gamefi-security) for the exploits that have hit blockchain games and the controls that prevent them.
 
 ## FAQ
 
@@ -333,7 +334,7 @@ Yes. We integrate through the wallet provider's or chain's Unity or Unreal SDK, 
 
 ### How do you protect a GameFi game from bots and key theft?
 
-By limiting what any key or account can do. Reward contracts enforce per-epoch mint budgets and single-use, expiring vouchers; admin keys sit in a multisig behind a timelock; signing keys live in HSMs or MPC custody; sponsored gas is capped per player; and drops use verifiable randomness. Every contract is independently audited on a frozen commit before launch, and monitoring alerts on unusual minting or outflows.
+By limiting what any key or account can do. Reward contracts enforce per-epoch mint budgets and single-use, expiring vouchers; admin keys sit in a multisig behind a timelock; signing keys live in HSMs or MPC custody; sponsored gas is capped per player; and drops use verifiable randomness. We recommend an independent audit of a frozen commit before launch, quoted by the audit firm, and monitoring alerts on unusual minting or outflows.
 
 ### Who owns the code, contracts and keys?
 

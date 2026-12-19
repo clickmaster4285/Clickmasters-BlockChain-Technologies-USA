@@ -17,7 +17,7 @@ No [CONFIRM] items are in this file. Company claims: approved "since 2022" and "
 
 **[Book a Free Strategy Call](/contact)** · [See the quality gates](#quality-gates-from-design-to-launch)
 
-- Building blockchain systems since 2022
+- Founded in 2022
 - 1,000+ projects delivered
 - Independent audit before launch, not self-review
 

@@ -36,7 +36,9 @@ const set = new Set(files);
 const masters = files.filter(
   (f) =>
     f.endsWith(".webp") &&
-    !/-\d+\.webp$/.test(f) &&
+    // Only the generated widths are variants: masters can end in a year
+    // ("...-rules-2026.webp"), which the old /-\d+\.webp$/ test skipped.
+    !/-(1280|1920)\.webp$/.test(f) &&
     set.has(f.replace(/\.webp$/, "-1920.webp")),
 );
 

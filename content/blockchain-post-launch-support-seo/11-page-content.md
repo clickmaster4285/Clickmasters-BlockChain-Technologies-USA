@@ -17,7 +17,7 @@ No [CONFIRM] items are in this file. Company claims: approved "since 2022" and "
 
 **[Book a Free Strategy Call](/contact)** · [See what support covers](#what-post-launch-support-covers)
 
-- Building blockchain systems since 2022
+- Founded in 2022
 - 1,000+ projects delivered
 - Same project lead from build to support
 

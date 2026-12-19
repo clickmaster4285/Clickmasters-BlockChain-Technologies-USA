@@ -210,6 +210,7 @@ What moves the cost: the number of suppliers and customers and how they send dat
 - [Pharmaceutical blockchain](/services/blockchain-development-pharmaceutical) for DSCSA tracing and verification records.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks in other sectors.
 - [Smart contract audit process](/process/smart-contract-audit-process) for how contracts and chaincode are reviewed before launch.
+- [Handling food cold chain temperature excursions](/blogs/food-cold-chain-temperature-excursions): monitoring, investigation and corrective-action records.
 
 ## FAQ
 
