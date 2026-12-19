@@ -1,4 +1,4 @@
-import { contentLastmod } from "@/lib/sitemap";
+import { contentLastmod } from "@/lib/content-lastmod";
 
 /**
  * Adds the page's last content change (Git-derived, the same date the sitemap

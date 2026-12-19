@@ -25,6 +25,7 @@ import path from "node:path";
 
 import { siteConfig } from "@/config/site";
 import contentRedirects from "@/config/content-redirects.json";
+import { contentDates, contentLastmod } from "@/lib/content-lastmod";
 
 import * as calculatorPage from "@/app/calculators/[slug]/page";
 import * as caseStudyPage from "@/app/case-studies/[slug]/page";
@@ -214,36 +215,6 @@ function lastModified(item: Item): string | undefined {
     if (!Number.isNaN(date.getTime())) return date.toISOString().slice(0, 10);
   }
   return undefined;
-}
-
-/** Per-URL content dates ("/path" → "YYYY-MM-DD"); empty if not generated. */
-let cachedContentDates: Record<string, string> | null = null;
-function contentDates(): Record<string, string> {
-  if (cachedContentDates) return cachedContentDates;
-  try {
-    const file = path.join(
-      process.cwd(),
-      "data",
-      "sitemap-lastmod.generated.json",
-    );
-    const parsed: unknown = JSON.parse(fs.readFileSync(file, "utf8"));
-    cachedContentDates =
-      parsed && typeof parsed === "object"
-        ? (parsed as Record<string, string>)
-        : {};
-  } catch {
-    cachedContentDates = {};
-  }
-  return cachedContentDates;
-}
-
-/** The page's last verified content change (same source as <lastmod>), or
- * undefined. Never the build date. Used for visible "Updated" lines. */
-export function contentLastmod(pathname: string): string | undefined {
-  const date = contentDates()[pathname];
-  return typeof date === "string" && /^\d{4}-\d{2}-\d{2}$/.test(date)
-    ? date
-    : undefined;
 }
 
 function lastmodFor(pathname: string, item?: Item): string | undefined {

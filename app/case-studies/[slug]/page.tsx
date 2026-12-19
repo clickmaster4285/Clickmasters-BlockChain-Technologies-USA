@@ -27,7 +27,7 @@ import {
 } from "@/data/content-pages";
 import type { CSSProperties, ReactNode } from "react";
 import { titleAlt } from "@/lib/alt-text";
-import { contentLastmod } from "@/lib/sitemap";
+import { contentLastmod } from "@/lib/content-lastmod";
 
 type CaseStudyPageProps = {
   params: Promise<{ slug: string }>;
