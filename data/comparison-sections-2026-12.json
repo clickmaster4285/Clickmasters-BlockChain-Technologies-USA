@@ -159,7 +159,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Some institutional problems are not best solved by public DeFi or by unchanged legacy infrastructure. If the pain point is settlement speed between known banks, faster payment rails or tokenized deposits may close the gap without smart-contract exposure. If the workflow is internal, a shared ledger inside the group can remove reconciliation without adding public-chain risk. The answer depends on which step is actually slow or costly."
+        "text": "Some institutional problems are best solved by neither public DeFi nor unchanged legacy systems. If the problem is slow settlement between known banks, faster payment rails or tokenized deposits may close the gap without any smart-contract risk. If the process is internal, a ledger shared inside the group can end reconciliation work without adding public-chain risk. The answer depends on which step is actually slow or costly."
       },
       {
         "type": "list",
@@ -1745,7 +1745,7 @@
       },
       {
         "type": "paragraph",
-        "text": "All three are public networks built for high throughput. If your application depends on deep EVM DeFi liquidity, the widest auditor and tooling base, or settlement on Ethereum, an Ethereum L2 is often a closer fit. If records must stay confidential among known counterparties, a permissioned platform is more suitable. And if decentralized governance is a hard requirement, review each network's validator and governance model before committing."
+        "text": "All three are public networks built for high throughput. An Ethereum L2 is often a closer fit if your application needs deep EVM DeFi liquidity, the widest choice of auditors and tools, or settlement on Ethereum. If records must stay confidential among known counterparties, a permissioned platform suits better. And if decentralized governance is a must, review each network's validators and governance model before you commit."
       },
       {
         "type": "list",

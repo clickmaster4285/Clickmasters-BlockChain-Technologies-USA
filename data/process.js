@@ -797,7 +797,7 @@ const processData = [
     content: [
       {
         type: "featuredAnswer",
-        text: "A consortium blockchain that includes competing organizations has a structural tension: each participant wants the network to succeed and wants to maximize their individual advantage. Governance design must create rules acceptable to all participants at inception and stable as the network evolves. Key components: membership and participation (admission criteria, exit conditions), decision-making process (routine, majority, unanimous, emergency), data access and privacy (channels and private data collections), upgrade process, and governance legal entity (nonprofit, joint venture LLC, or Delaware LLC). Governance design takes 4–8 weeks and is the critical path activity.",
+        text: "When competitors share a consortium blockchain, there is a built-in tension. Each member wants the network to succeed, but each also wants the most advantage for itself. Enterprise blockchain governance sets rules that every member accepts at launch and that still hold as the network grows. It covers five areas. Membership: who can join and how they leave. Decisions: which are routine, which need a majority, which need everyone, and how emergencies work. Data access and privacy: in Hyperledger Fabric, this means channels and private data collections. Upgrades: how the software changes. The legal entity: a nonprofit, a joint venture LLC or a Delaware LLC. Designing governance takes 4–8 weeks, and it sets the timeline for the whole project.",
       },
       {
         type: "heading",
@@ -805,7 +805,7 @@ const processData = [
       },
       {
         type: "paragraph",
-        text: "A consortium blockchain that includes competing organizations has a structural tension: each participant wants the network to succeed (shared benefit) and wants to maximize their individual advantage within it (competitive incentive). Governance design must create rules that are acceptable to all participants at inception and that remain stable as the network evolves. The most common failure mode: governance disputes that cannot be resolved by the technical framework — because the governance framework was not designed before the technical implementation began.",
+        text: "When competing companies share a consortium blockchain, there is a built-in tension. Each member wants the network to succeed, because all of them benefit. Each also wants the biggest advantage for itself inside the network. Good governance sets rules that every member accepts at launch and that stay stable as the network changes. Projects most often fail in one way. Members get into a dispute that the technology cannot settle, because nobody agreed the governance rules before the build started.",
       },
       {
         type: "heading",
@@ -818,10 +818,10 @@ const processData = [
       {
         type: "list",
         items: [
-          "Admission criteria: Industry membership, revenue threshold, geographic location, regulatory licensing.",
-          "Admission process: Open (any qualifying organization can join) or by invitation (existing members vote on new applications).",
-          "Exit conditions: Can a member leave voluntarily? Under what conditions can a member be removed?",
-          "Liability: If the network's records are incorrect and a downstream decision causes loss, which member is liable?",
+          "Admission criteria: Who qualifies to join, for example by industry, minimum revenue, location or the licenses a member holds.",
+          "Admission process: Either open, so any organization that qualifies can join, or by invitation, where current members vote on each application.",
+          "Exit conditions: Can a member leave when it wants to? In what situations can the others remove a member?",
+          "Liability: Suppose the network's records are wrong, and a company loses money by acting on them. Which member pays?",
         ],
       },
       {
@@ -831,10 +831,10 @@ const processData = [
       {
         type: "list",
         items: [
-          "Routine decisions (no vote required): System configuration changes within pre-approved parameters, software updates to patch-level versions.",
-          "Majority vote decisions (simple majority or supermajority): Minor protocol upgrades, fee structure changes, new data type additions, membership applications.",
-          "Unanimous consent decisions: Major protocol upgrades that change fundamental rules, governance framework amendments, network dissolution.",
-          "Emergency decisions: A defined procedure for emergency protocol pauses that can be executed by a defined subset of members without full voting quorum — with mandatory retrospective ratification.",
+          "Routine decisions (no vote needed): Changing settings within limits the members have already approved, and installing small patch updates to the software.",
+          "Majority vote decisions (simple majority or supermajority): Small protocol upgrades, changes to fees, adding new types of data, and voting on new members.",
+          "Decisions that need every member to agree: Major upgrades that change the network's basic rules, changes to the governance framework itself, and shutting the network down.",
+          "Emergency decisions: A set procedure that lets a named group of members pause the network in an emergency, without waiting for a full vote. All members must then vote to confirm the decision afterwards.",
         ],
       },
       {
@@ -844,9 +844,9 @@ const processData = [
       {
         type: "list",
         items: [
-          "Nonprofit association: Appropriate for industry utility networks where the network's value is shared across participants.",
-          "Joint venture LLC: Appropriate for commercial networks where the network generates fee revenue that is distributed to members.",
-          "Delaware LLC with member operating agreement: Most common for US commercial consortium networks. Members hold LLC interests proportional to their stake. Operating agreement governs all decision-making rules.",
+          "Nonprofit association: Suits a shared industry network, where the value is spread across all members rather than earned as profit.",
+          "Joint venture LLC: Suits a commercial network that earns fees and pays that revenue out to members.",
+          "Delaware LLC with a member operating agreement: The most common choice for US commercial consortium networks. Each member owns a share of the LLC in line with its stake. The operating agreement sets every rule for how decisions are made.",
         ],
       },
     ],
@@ -855,12 +855,12 @@ const processData = [
         question:
           "How many participating organizations can a Hyperledger Fabric network support?",
         answer:
-          "Technically: hundreds. Practically: most production consortium networks operate with 5–20 active participants. Above 20 participants, governance coordination cost rises faster than technical scaling allows. Very large industry consortium networks (above 50 participants) typically use a tiered governance model with a steering committee.",
+          "In theory, hundreds. In practice, most live consortium networks have 5–20 active members. Above 20, the effort of getting members to agree grows faster than the technology can scale. Very large industry networks, with more than 50 members, usually add layers of governance led by a steering committee.",
       },
       {
         question: "How long does consortium network governance design take?",
         answer:
-          "4–8 weeks for a governance framework design engagement, including facilitated sessions with all prospective member organizations. This is the critical path activity — technical development can begin in parallel with governance negotiation, but the network cannot go live until the governance framework is agreed by all members.",
+          "Designing the governance framework takes 4–8 weeks, including guided workshops with every organization that plans to join. This step sets the project timeline. Technical work can start while members negotiate, but the network cannot go live until every member has agreed the governance framework.",
       },
     ],
     cta: {
@@ -1339,7 +1339,7 @@ const processData = [
       },
       {
         type: "heading",
-        text: "Byzantine Fault Tolerant (BFT) Consensus (Hyperledger Fabric, Tendermint)",
+        text: "Byzantine Fault Tolerance (BFT): Hyperledger Fabric and Tendermint",
       },
       {
         type: "paragraph",

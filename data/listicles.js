@@ -424,7 +424,7 @@ export const listicles = [
       },
       {
         type: "heading",
-        text: "#7 — Smart Contract Security Field Guide (SCSFG) — Best Security Reference",
+        text: "#7 — Smart Contract Security Field Guide: Best Security Reference",
       },
       {
         type: "paragraph",
@@ -432,7 +432,7 @@ export const listicles = [
       },
       {
         type: "heading",
-        text: "#8 — Ethereum Smart Contract Best Practices (ConsenSys) — Classic Reference",
+        text: "#8 — ConsenSys Smart Contract Best Practices: Classic Reference",
       },
       {
         type: "paragraph",
@@ -448,7 +448,7 @@ export const listicles = [
       },
       {
         type: "heading",
-        text: "#10 — DeFi Pulse Education / DeFi MOOC (Berkeley) — Best DeFi Protocol Understanding",
+        text: "#10 — DeFi MOOC (Berkeley): Best for Understanding DeFi Protocols",
       },
       {
         type: "paragraph",
@@ -464,7 +464,7 @@ export const listicles = [
       },
       {
         type: "heading",
-        text: "#12 — Competitive Audit Contests (Sherlock, Cantina) — Practice Through Participation",
+        text: "#12 — Audit Contests (Sherlock, Cantina): Learn by Competing",
       },
       {
         type: "paragraph",
@@ -543,11 +543,11 @@ export const listicles = [
       },
       {
         type: "heading",
-        text: "Question 2: 'What audit firm audited your most recent client project? Can I see the published report?'",
+        text: "Question 2: 'Which firm audited your latest client project?'",
       },
       {
         type: "paragraph",
-        text: "What you're checking: they manage real external audits with recognizable firms.",
+        text: "Follow up with: 'Can I see the published report?' What you're checking: they manage real external audits with recognizable firms.",
       },
       {
         type: "paragraph",
@@ -555,11 +555,11 @@ export const listicles = [
       },
       {
         type: "heading",
-        text: "Question 3: 'Walk me through your discovery and specification process. What document does it produce?'",
+        text: "Question 3: 'What does your discovery process produce?'",
       },
       {
         type: "paragraph",
-        text: "What you're checking: do they write a formal specification before development?",
+        text: "Ask them to walk you through discovery and specification, and to name the document it produces. What you're checking: do they write a formal specification before development?",
       },
       {
         type: "paragraph",
@@ -571,7 +571,7 @@ export const listicles = [
       },
       {
         type: "heading",
-        text: "Question 4: 'How do you handle US regulatory requirements for our project type?'",
+        text: "Question 4: 'How do you handle US regulation for our project?'",
       },
       {
         type: "paragraph",
@@ -587,7 +587,7 @@ export const listicles = [
       },
       {
         type: "heading",
-        text: "Question 5: 'What oracle design do you use for price data in DeFi protocols?'",
+        text: "Question 5: 'Which oracle design do you use for DeFi prices?'",
       },
       {
         type: "paragraph",
@@ -603,7 +603,7 @@ export const listicles = [
       },
       {
         type: "heading",
-        text: "Question 6: 'What is your pricing model and how do you handle scope changes?'",
+        text: "Question 6: 'How do you price work and handle scope changes?'",
       },
       {
         type: "paragraph",
@@ -619,11 +619,11 @@ export const listicles = [
       },
       {
         type: "heading",
-        text: "Question 7: 'Who specifically will work on our project? Can I see their LinkedIn profiles or GitHub?'",
+        text: "Question 7: 'Who exactly will work on our project?'",
       },
       {
         type: "paragraph",
-        text: "What you're checking: are the people they're describing real and qualified?",
+        text: "Follow up with: 'Can I see their LinkedIn profiles or GitHub?' What you're checking: are the people they're describing real and qualified?",
       },
       {
         type: "paragraph",
@@ -635,7 +635,7 @@ export const listicles = [
       },
       {
         type: "heading",
-        text: "Question 8: 'What is your process for testing? What coverage percentage do you target?'",
+        text: "Question 8: 'How do you test, and what coverage do you target?'",
       },
       {
         type: "paragraph",
@@ -651,11 +651,11 @@ export const listicles = [
       },
       {
         type: "heading",
-        text: "Question 9: 'Can you provide two direct client references with email or phone?'",
+        text: "Question 9: 'Can we speak to two of your client references?'",
       },
       {
         type: "paragraph",
-        text: "What you're checking: do real clients vouch for them?",
+        text: "Ask for direct contact details, by email or phone. What you're checking: do real clients vouch for them?",
       },
       {
         type: "paragraph",
@@ -667,11 +667,11 @@ export const listicles = [
       },
       {
         type: "heading",
-        text: "Question 10: 'What percentage of your projects delivered on time and on budget in the last 12 months?'",
+        text: "Question 10: 'How many projects shipped on time and on budget?'",
       },
       {
         type: "paragraph",
-        text: "What you're checking: do they have delivery discipline?",
+        text: "Ask about the last 12 months. What you're checking: do they have delivery discipline?",
       },
       {
         type: "paragraph",
@@ -961,7 +961,7 @@ export const listicles = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Here is where US government blockchain work stood in 2025. Live: Wyoming's DAO LLC law, used by hundreds of DAOs. Live: Arizona's Electronic Transactions Amendment, which makes blockchain records legally valid. Live: FedNow, an instant payment system that is not blockchain but solves a similar problem. GSA has explored digital asset contracts to make auctions more transparent. Pima County completed a land records pilot. The Fed studied a wholesale CBDC (a digital dollar for banks), with no decision on a retail one. CBP is piloting blockchain cargo manifests, and the VA has explored portable veteran identity and records. The overall picture is 'cautious progress': not hostile, but not enthusiastic either.",
+        text: "Here is where US government blockchain work stood in 2025. Live: Wyoming's DAO LLC law, used by hundreds of DAOs. Live: Arizona's Electronic Transactions Amendment, which makes blockchain records legally valid. Live: FedNow, an instant payment system that is not blockchain but solves a similar problem. GSA has explored digital asset contracts to make auctions more transparent. The Fed studied a wholesale CBDC (a digital dollar for banks), with no decision on a retail one. CBP is piloting blockchain cargo manifests, and the VA has explored portable veteran identity and records. The overall picture is 'cautious progress': not hostile, but not enthusiastic either.",
       },
       {
         type: "heading",
@@ -1079,7 +1079,7 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "Key requirement: Register as an MSB. Registration is free at fincen.gov and must be renewed each year.",
+        text: "Key requirement: Register as an MSB. Registration is free at fincen.gov and must be renewed every two years.",
       },
       {
         type: "paragraph",
@@ -1107,7 +1107,7 @@ export const listicles = [
           "KYC (know your customer) checks on every customer",
           "Transaction monitoring",
           "Suspicious Activity Reports (SARs), filed within 30 days of spotting suspicious activity",
-          "Currency Transaction Reports (CTRs) for transactions of $10,000 or more within one business day",
+          "Currency Transaction Reports (CTRs) for cash transactions over $10,000, filed within 15 days",
           "Independent audit (annual)",
           "Record retention (5 years)",
         ],
@@ -1160,7 +1160,7 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "Jurisdiction: Commodity derivatives, meaning contracts whose value comes from a commodity. Courts have ruled that Bitcoin and ETH are commodities.",
+        text: "Jurisdiction: Commodity derivatives, meaning contracts whose value comes from a commodity. The CFTC treats Bitcoin and Ether as commodities, and federal courts have upheld its view that virtual currencies can be commodities.",
       },
       {
         type: "paragraph",
@@ -2808,7 +2808,7 @@ export const listicles = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Here are the best blockchain use cases for supply chain, ranked. 1. Product authentication against fakes: the Aura Blockchain Consortium covers 80M+ products from 50+ brands. 2. Drug track-and-trace under the DSCSA. 3. Food safety tracing: IBM Food Trust cut a 7-day trace to 2.2 seconds. 4. Supplier compliance records, shared through a consortium. 5. Payment automation, where smart contracts settle the same day. Walmart, LVMH and Boeing run systems in production.",
+        text: "Here are the best blockchain use cases for supply chain, ranked. 1. Product authentication against fakes: the Aura Blockchain Consortium covers 80M+ products from 50+ brands. 2. Drug track-and-trace under the DSCSA. 3. Food safety tracing: Walmart reported that a 2018 pilot on IBM Food Trust cut a mango trace from about 7 days to 2.2 seconds. 4. Supplier compliance records, shared through a consortium. 5. Payment automation, where smart contracts settle the same day. Walmart, LVMH and Boeing run systems in production.",
       },
       {
         type: "heading",
@@ -2872,7 +2872,7 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "Documented ROI: In a Walmart pilot on IBM Food Trust, tracing a batch of mangoes fell from 7 days to 2.2 seconds. That cuts the cost of responding to a contamination event significantly.",
+        text: "Documented ROI: Walmart reported that in a 2018 pilot on IBM Food Trust, tracing mangoes fell from about 7 days to 2.2 seconds. That cuts the cost of responding to a contamination event significantly.",
       },
       {
         type: "paragraph",
@@ -3146,7 +3146,7 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "Public examples: With Walmart Food Trust, tracing mangoes fell from 7 days to 2.2 seconds. The Aura Blockchain Consortium covers 80M+ products from 50+ brands. Our example estimate: luxury and drug makers could see 15–35% fewer returns of fake goods.",
+        text: "Public examples: Walmart reported that in a 2018 pilot on IBM Food Trust, tracing mangoes fell from about 7 days to 2.2 seconds. The Aura Blockchain Consortium covers 80M+ products from 50+ brands. Our example estimate: luxury and drug makers could see 15–35% fewer returns of fake goods.",
       },
       {
         type: "paragraph",

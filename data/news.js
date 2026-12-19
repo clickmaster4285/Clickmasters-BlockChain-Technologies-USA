@@ -1754,7 +1754,7 @@ export const news = [
       },
       {
         type: "paragraph",
-        text: "The Commodity Exchange Act (CEA) gives the CFTC jurisdiction over commodity derivatives. Bitcoin and Ether have been designated as commodities by multiple federal courts. Therefore: Bitcoin and Ether derivatives (perpetuals, futures, options) are CFTC-regulated.",
+        text: "The Commodity Exchange Act (CEA) gives the CFTC jurisdiction over commodity derivatives. The CFTC treats Bitcoin and Ether as commodities, and federal courts have upheld its view that virtual currencies can be commodities. Therefore: Bitcoin and Ether derivatives (perpetuals, futures, options) are CFTC-regulated.",
       },
       {
         type: "paragraph",
@@ -3235,9 +3235,9 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
   {
     id: 29,
     slug: "blockchain-glossary-protocol-level",
-    title: "Blockchain Technical Glossary — 50 Protocol-Level Terms",
+    title: "Blockchain Technical Glossary — 19 Protocol-Level Terms",
     excerpt:
-      "A comprehensive glossary of 50 protocol-level blockchain terms for developers and technical readers.",
+      "A comprehensive glossary of 19 protocol-level blockchain terms for developers and technical readers.",
     category: "Glossary",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -3246,13 +3246,13 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
 
     hero: {
       badge: "GLOSSARY",
-      title: "Blockchain Technical Glossary — 50 Protocol-Level Terms",
+      title: "Blockchain Technical Glossary — 19 Protocol-Level Terms",
       description:
-        "A comprehensive glossary of 50 protocol-level blockchain terms for developers and technical readers.",
+        "A comprehensive glossary of 19 protocol-level blockchain terms for developers and technical readers.",
     },
 
     credibility: [
-      "50 technical terms",
+      "19 technical terms",
       "Protocol-level definitions",
       "Developer-focused",
       "Comprehensive coverage",
@@ -3261,7 +3261,7 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
     content: [
       {
         type: "featuredAnswer",
-        text: "A comprehensive blockchain glossary covering 50 protocol-level terms including: Abstract Account, Archive Node, BFT consensus, Blob (EIP-4844), Bytecode, Canonical Chain, Circuit Breaker, Client Diversity, Cold Start, Commitment Scheme, Consensus Client, Execution Client, EIP, Finality, Fork Choice Rule, Gas Refund, Genesis Block, Hard Fork, Hot Path, Instruction Set, MEV, and many more. Essential reference for blockchain developers and technical readers.",
+        text: "A comprehensive blockchain glossary covering 19 protocol-level terms including: Abstract Account, Archive Node, Blob (EIP-4844), Bytecode, Canonical Chain, Circuit Breaker, Client Diversity, Cold Start, Commitment Scheme, Consensus Client, Execution Client, EIP, Finality, Fork Choice Rule, Gas Refund, Genesis Block, Hard Fork and Instruction Set. Essential reference for blockchain developers and technical readers.",
       },
       {
         type: "heading",

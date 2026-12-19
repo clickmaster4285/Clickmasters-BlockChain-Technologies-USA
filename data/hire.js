@@ -314,7 +314,7 @@ export const resources = [
         items: [
           "File FinCEN MSB Registration (Form 107) — free, online, takes 1 hour",
           "Registration takes effect immediately upon filing",
-          "Annual renewal required",
+          "Renewal required every two years",
         ],
       },
       {
@@ -1641,7 +1641,7 @@ export const resources = [
       },
       {
         type: "paragraph",
-        text: "Immutable property title records on blockchain eliminate title fraud and streamline search. Pima County, Arizona completed a blockchain land title pilot in 2020.",
+        text: "Immutable property title records on blockchain eliminate title fraud and streamline search.",
       },
       {
         type: "heading",

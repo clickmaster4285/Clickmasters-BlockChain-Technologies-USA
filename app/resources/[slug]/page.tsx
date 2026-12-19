@@ -128,6 +128,16 @@ function ResourceContent({
                   </h2>
                 );
 
+              case "subheading":
+                return (
+                  <h3
+                    key={index}
+                    className="text-xl font-black leading-tight text-text-primary"
+                  >
+                    {block.text}
+                  </h3>
+                );
+
               case "paragraph":
                 return (
                   <p
@@ -504,9 +514,9 @@ export default async function SingleResourcePage({
                         key={faq.question}
                         className="rounded-2xl border border-white/10 bg-bg-base/40 p-4"
                       >
-                        <h2 className="text-sm font-black text-text-primary">
+                        <h3 className="text-sm font-black text-text-primary">
                           {faq.question}
-                        </h2>
+                        </h3>
                         <p className="mt-2 text-sm leading-6 text-silver">
                           {faq.answer}
                         </p>

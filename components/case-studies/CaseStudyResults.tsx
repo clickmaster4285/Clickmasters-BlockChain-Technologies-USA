@@ -154,9 +154,9 @@ export default function CaseStudyResults({
                     {result.value}
                   </p>
 
-                  <h2 className="mt-4 text-base font-black text-white">
+                  <p className="mt-4 text-base font-black text-white">
                     {result.label}
-                  </h2>
+                  </p>
 
                   <p className="mt-3 text-sm font-medium leading-6 text-[#8492a6]">
                     {result.description}
@@ -225,9 +225,9 @@ export default function CaseStudyResults({
                       <Icon className="h-4 w-4" />
                     </span>
 
-                    <h2 className="mt-4 text-sm font-black text-white">
+                    <h3 className="mt-4 text-sm font-black text-white">
                       {item.title}
-                    </h2>
+                    </h3>
 
                     <p className="mt-2 text-xs font-medium leading-5 text-[#748196]">
                       {item.description}

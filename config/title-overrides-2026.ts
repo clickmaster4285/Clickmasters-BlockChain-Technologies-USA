@@ -222,15 +222,15 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/faqs/enterprise-blockchain-faq": "Enterprise Blockchain FAQ | Clickmasters",
   "/faqs/gamefi-development-faq": "GameFi Development FAQ | Clickmasters",
   "/glossary/advanced-blockchain-glossary":
-    "Advanced Blockchain Glossary: 50 Terms | Clickmasters",
+    "Advanced Blockchain Glossary: 36 Terms | Clickmasters",
   "/glossary/cryptography-fundamentals-glossary":
     "Cryptography & Security Glossary | Clickmasters",
   "/glossary/ecosystem-glossary":
-    "Blockchain Ecosystem Glossary: 40 Terms | Clickmasters",
+    "Blockchain Ecosystem Glossary: 27 Terms | Clickmasters",
   "/glossary/enterprise-regulatory-glossary":
     "Enterprise Blockchain Regulatory Terms | Clickmasters",
   "/glossary/regulatory-glossary":
-    "Blockchain Regulatory Glossary: 30 Terms | Clickmasters",
+    "Blockchain Regulatory Glossary: 18 Terms | Clickmasters",
   "/glossary/security-incident-response-glossary":
     "Smart Contract Attack & Incident Terms | Clickmasters",
   "/glossary/solidity-language-glossary":
@@ -367,7 +367,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/locations/blockchain-development-seattle":
     "Blockchain Development Company in Seattle | Clickmasters",
   "/news/blockchain-glossary-protocol-level":
-    "Blockchain Protocol Glossary: 50 Terms | Clickmasters",
+    "Blockchain Protocol Glossary: 19 Terms | Clickmasters",
   "/news/cftc-digital-asset-rules-2025":
     "CFTC Digital Asset Rules: 2025 and 2026 | Clickmasters",
   "/news/enterprise-blockchain-faq-it-operations":

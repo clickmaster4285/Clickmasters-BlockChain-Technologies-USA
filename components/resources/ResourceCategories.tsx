@@ -310,11 +310,11 @@ export default function ResourceCategories({
                       <Sparkles className="h-3 w-3 text-amber-base/70" />
                     </div>
 
-                    <h2
+                    <h3
                       className={`text-xl font-black tracking-[-0.025em] text-white transition-colors duration-300 ${colors.text}`}
                     >
                       {category}
-                    </h2>
+                    </h3>
 
                     <p className="mt-3 line-clamp-3 text-sm font-medium leading-6 text-[#8391a6]">
                       {visual.description}

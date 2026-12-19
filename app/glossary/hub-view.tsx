@@ -366,7 +366,7 @@ export default async function GlossaryPage({
                   href="/news/blockchain-glossary-protocol-level"
                   className="font-semibold text-amber-700 underline-offset-4 hover:underline"
                 >
-                  technical glossary of 50 protocol-level terms
+                  technical glossary of 19 protocol-level terms
                 </Link>
                 .
               </p>

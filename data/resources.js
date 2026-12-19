@@ -356,8 +356,8 @@ const resources = [
         text: "Compensation: $160,000–$220,000 base + token allocation",
       },
       {
-        type: "heading",
-        text: "Required:",
+        type: "subheading",
+        text: "Required skills",
       },
       {
         type: "list",
@@ -370,8 +370,8 @@ const resources = [
         ],
       },
       {
-        type: "heading",
-        text: "Strong plus:",
+        type: "subheading",
+        text: "Nice to have",
       },
       {
         type: "list",
@@ -407,8 +407,8 @@ const resources = [
         text: "Compensation: $140,000–$190,000",
       },
       {
-        type: "heading",
-        text: "Required:",
+        type: "subheading",
+        text: "Required skills",
       },
       {
         type: "list",
@@ -420,8 +420,8 @@ const resources = [
         ],
       },
       {
-        type: "heading",
-        text: "Strong plus:",
+        type: "subheading",
+        text: "Nice to have",
       },
       {
         type: "list",
@@ -445,8 +445,8 @@ const resources = [
         text: "Compensation: $150,000–$200,000",
       },
       {
-        type: "heading",
-        text: "Required:",
+        type: "subheading",
+        text: "Required skills",
       },
       {
         type: "list",
@@ -1105,11 +1105,11 @@ const resources = [
       },
       {
         type: "heading",
-        text: "Failure Mode 3: Smart Contract Exploit (10% of failed projects by count, highest by dollar loss)",
+        text: "Failure Mode 3: Smart Contract Exploit",
       },
       {
         type: "paragraph",
-        text: "Vulnerabilities in deployed code that were exploited. The majority were preventable with existing security practices. Documented: $6B+ in smart contract exploits since 2016. Reentrancy, oracle manipulation, access control — all well-understood attack classes that proper development and auditing would have caught. Prevention: Specification before code. 95%+ test coverage. Flash loan simulation. Independent external audit.",
+        text: "About 10% of failed projects by count, but the largest losses in dollars. Vulnerabilities in deployed code that were exploited. The majority were preventable with existing security practices. Documented: $6B+ in smart contract exploits since 2016. Reentrancy, oracle manipulation, access control — all well-understood attack classes that proper development and auditing would have caught. Prevention: Specification before code. 95%+ test coverage. Flash loan simulation. Independent external audit.",
       },
       {
         type: "heading",
@@ -1161,7 +1161,7 @@ const resources = [
         "Choosing a blockchain vendor for an enterprise project calls for different checks than choosing an ordinary software vendor. Below is the weighted scoring matrix used by enterprise IT procurement teams.",
     },
     credibility: [
-      "10-criterion matrix",
+      "9-criterion matrix",
       "Weighted scoring",
       "Disqualifying factors",
       "Evaluation timeline",
@@ -1169,11 +1169,11 @@ const resources = [
     content: [
       {
         type: "featuredAnswer",
-        text: "To evaluate an enterprise blockchain vendor, score it on 10 weighted criteria. The heaviest is a portfolio you can verify (20%). Next come experience in your industry (15%) and a security and audit track record (15%). Four criteria carry 10% each: knowledge of US regulation, a mature technical process, experience integrating with enterprise systems and the team's qualifications. Pricing model (5%), quality of references (5%) and financial stability (0-5%) make up the rest. Three findings rule a vendor out at once: no on-chain portfolio you can check, fake audit reports or a team that will not name itself.",
+        text: "To evaluate an enterprise blockchain vendor, score it on 9 weighted criteria. The heaviest is a portfolio you can verify (20%). Next come experience in your industry (15%) and a security and audit track record (15%). Four criteria carry 10% each: knowledge of US regulation, a mature technical process, experience integrating with enterprise systems and the team's qualifications. Pricing model (5%) and quality of references (5%) make up the rest. Three findings rule a vendor out at once: no on-chain portfolio you can check, fake audit reports or a team that will not name itself.",
       },
       {
         type: "heading",
-        text: "The 10-Criterion Scoring Matrix",
+        text: "The 9-Criterion Scoring Matrix",
       },
       {
         type: "table",

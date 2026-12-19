@@ -588,7 +588,7 @@ export const tools = [
     },
 
     credibility: [
-      "12 industries covered",
+      "8 industries covered",
       "Primary applications listed",
       "Key regulations identified",
       "Use case patterns mapped",
@@ -597,7 +597,7 @@ export const tools = [
     content: [
       {
         type: "featuredAnswer",
-        text: "This index covers blockchain development for 12 industries. What a blockchain does for each one is different. Financial services use it for cross-border settlement, asset tokenization and DeFi. Real estate uses it to tokenize property, hold escrow in a smart contract and keep title records that cannot be edited. Healthcare uses it for DSCSA drug tracing, clinical trial records and checking credentials. Supply chains use it to trace goods across many companies, record each change of custody and meet FSMA rules. Insurance uses it for parametric cover, fraud checks and reinsurance. Energy uses it for RECs, carbon credits and peer-to-peer trading. Government uses it for open procurement, land registries and identity. Legal teams use it for smart contract agreements and DAO structures. HR uses it for payroll and credential checks. Gaming uses it for play-to-earn, NFT items and tournament contracts. Media uses it for NFT rights and royalty payments. Luxury goods brands use it to prove a product is authentic and show where it came from.",
+        text: "This index covers blockchain development for 8 industries in depth; this summary also notes insurance, energy, legal and HR uses. What a blockchain does for each one is different. Financial services use it for cross-border settlement, asset tokenization and DeFi. Real estate uses it to tokenize property, hold escrow in a smart contract and keep title records that cannot be edited. Healthcare uses it for DSCSA drug tracing, clinical trial records and checking credentials. Supply chains use it to trace goods across many companies, record each change of custody and meet FSMA rules. Insurance uses it for parametric cover, fraud checks and reinsurance. Energy uses it for RECs, carbon credits and peer-to-peer trading. Government uses it for open procurement, land registries and identity. Legal teams use it for smart contract agreements and DAO structures. HR uses it for payroll and credential checks. Gaming uses it for play-to-earn, NFT items and tournament contracts. Media uses it for NFT rights and royalty payments. Luxury goods brands use it to prove a product is authentic and show where it came from.",
       },
       {
         type: "heading",

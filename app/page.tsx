@@ -13,6 +13,10 @@ import { Portfolio } from "@/components/landing/Portfolio";
 import { Process } from "@/components/landing/Process";
 import { Comparison } from "@/components/landing/Comparison";
 import { Testimonials } from "@/components/landing/Testimonials";
+import { SecurityTesting } from "@/components/landing/SecurityTesting";
+import { Evidence } from "@/components/landing/Evidence";
+import { NetworkChoice } from "@/components/landing/NetworkChoice";
+import { Figure } from "@/components/content-page/Blocks";
 import { TechStack } from "@/components/landing/TechStack";
 import { Audience } from "@/components/landing/Audience";
 import { FAQ } from "@/components/landing/FAQ";
@@ -71,10 +75,43 @@ export default function Index() {
           <Process />
         </Reveal>
         <Reveal className="cv-auto">
+          <SecurityTesting
+            figure={
+              <Figure
+                block={{
+                  t: "img",
+                  src: "/images/blockchain-development-services/smart-contract-security-layers.webp",
+                  alt: "Smart contract security layers: secure design, coding, testing, audit and monitoring",
+                  w: 1600,
+                  h: 900,
+                }}
+              />
+            }
+          />
+        </Reveal>
+        <Reveal className="cv-auto">
           <Testimonials />
         </Reveal>
         <Reveal className="cv-auto">
+          <Evidence />
+        </Reveal>
+        <Reveal className="cv-auto">
           <TechStack />
+        </Reveal>
+        <Reveal className="cv-auto">
+          <NetworkChoice
+            figure={
+              <Figure
+                block={{
+                  t: "img",
+                  src: "/images/blockchain-development-services/blockchain-network-comparison.webp",
+                  alt: "Comparison of public, Layer 2 and permissioned blockchain networks by openness and privacy",
+                  w: 1600,
+                  h: 900,
+                }}
+              />
+            }
+          />
         </Reveal>
         <Reveal className="cv-auto">
           <FAQ />

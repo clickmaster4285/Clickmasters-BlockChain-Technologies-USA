@@ -674,9 +674,9 @@ function IndustryValueStrip() {
                   <Icon className="h-5 w-5" />
                 </span>
 
-                <h2 className="mt-5 text-base font-black text-text-primary">
+                <h3 className="mt-5 text-base font-black text-text-primary">
                   {item.title}
-                </h2>
+                </h3>
 
                 <p className="mt-2 text-xs leading-6 text-silver">
                   {item.text}
@@ -1394,9 +1394,9 @@ function RelatedIndustries({ industries }: { industries: IndustryData[] }) {
               </div>
 
               <div className="flex flex-1 flex-col p-6">
-                <h2 className="text-xl font-black leading-snug text-text-primary transition-colors group-hover:text-amber-base">
+                <h3 className="text-xl font-black leading-snug text-text-primary transition-colors group-hover:text-amber-base">
                   {industry.title}
-                </h2>
+                </h3>
 
                 <p className="mt-3 line-clamp-3 text-sm leading-7 text-silver">
                   {industry.excerpt}

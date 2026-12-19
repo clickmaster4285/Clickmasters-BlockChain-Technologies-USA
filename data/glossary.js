@@ -9,9 +9,9 @@ export const glossary = [
     id: 1,
     slug: "advanced-blockchain-glossary",
     title:
-      "Blockchain Glossary — 50 Advanced Terms for Developers",
+      "Blockchain Glossary — 36 Advanced Terms for Developers",
     excerpt:
-      "Use this blockchain glossary to understand 50 advanced developer terms used in production DeFi, zero-knowledge systems, Ethereum, Cosmos, enterprise blockchain, and smart contract development.",
+      "Use this blockchain glossary to understand 36 advanced developer terms used in production DeFi, zero-knowledge systems, Ethereum, Cosmos, enterprise blockchain, and smart contract development.",
     category: "Glossary",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -20,13 +20,13 @@ export const glossary = [
 
     hero: {
       badge: "GLOSSARY",
-      title: "Advanced Blockchain Glossary — 50 Technical Terms for Developers",
+      title: "Advanced Blockchain Glossary — 36 Technical Terms for Developers",
       description:
         "Use this blockchain glossary for developer-level definitions of terms used in production DeFi, Ethereum, zero-knowledge systems, Cosmos, enterprise blockchain, and smart contract development.",
     },
 
     credibility: [
-      "50 technical terms",
+      "36 technical terms",
       "Developer-focused definitions",
       "Production DeFi coverage",
       "Comprehensive reference",
@@ -35,7 +35,7 @@ export const glossary = [
     content: [
       {
         type: "featuredAnswer",
-        text: "This blockchain glossary provides a developer-focused reference for 50 advanced terms used in production DeFi, Ethereum, Cosmos, zero-knowledge rollups, and enterprise systems. It includes ABI, account abstraction, attestations, bundlers, Cairo, calldata, CCIP, ZK circuits, CometBFT, delegatecall, EIP standards, Foundry, invariants, IPNS, isolated margin, keystore files, and other implementation concepts.",
+        text: "This blockchain glossary provides a developer-focused reference for 36 advanced terms used in production DeFi, Ethereum, Cosmos, zero-knowledge rollups, and enterprise systems. It includes ABI, account abstraction, attestations, bundlers, Cairo, calldata, CCIP, ZK circuits, CometBFT, delegatecall, EIP standards, Foundry, invariants, IPNS, isolated margin, keystore files, and other implementation concepts.",
       },
       {
         type: "heading",
@@ -365,7 +365,7 @@ export const glossary = [
     id: 2,
     slug: "enterprise-regulatory-glossary",
     title:
-      "Blockchain Glossary — 50 Enterprise and Regulatory Terms",
+      "Blockchain Glossary — 25 Enterprise and Regulatory Terms",
     excerpt:
       "A comprehensive glossary of enterprise and regulatory blockchain terms for business leaders and compliance professionals.",
     category: "Glossary",
@@ -376,13 +376,13 @@ export const glossary = [
 
     hero: {
       badge: "GLOSSARY",
-      title: "Blockchain Glossary — 50 Enterprise and Regulatory Terms",
+      title: "Blockchain Glossary — 25 Enterprise and Regulatory Terms",
       description:
         "A comprehensive glossary of enterprise and regulatory blockchain terms for business leaders and compliance professionals.",
     },
 
     credibility: [
-      "50 enterprise terms",
+      "25 enterprise terms",
       "Regulatory coverage",
       "Compliance-focused definitions",
       "Business reference",
@@ -391,7 +391,7 @@ export const glossary = [
     content: [
       {
         type: "featuredAnswer",
-        text: "A comprehensive glossary of 50 enterprise and regulatory blockchain terms including: AML, Attestation Service, ATS, BEP-20, BitLicense, Block Explorer, Blockchain Trilemma, BRC-20, BSA, CBDC, Certificate Authority, Chaincode, Channel (Fabric), Compliance Oracle, Confidential Computing, Consortium Blockchain, COSO Framework, Cross-Chain Atomic Swap, CSD, CTR, Custodian, Data Availability, DFARS, Digital Signature, DLT Settlement Finality, and more. Essential reference for enterprise blockchain deployments and regulatory compliance.",
+        text: "A glossary of 25 enterprise and regulatory blockchain terms for business and compliance teams, including: AML, ATS, BitLicense, Blockchain Trilemma, BRC-20, BSA, CBDC, Certificate Authority, Chaincode, Channel (Fabric), Consortium Blockchain, Custodian, Data Availability, DFARS, Digital Signature and DLT Settlement Finality. Use it as a reference for enterprise blockchain deployments and regulatory compliance.",
       },
       {
         type: "heading",
@@ -399,7 +399,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A set of laws, regulations, and procedures designed to prevent criminals from disguising illegally obtained funds as legitimate income. FinCEN administers AML requirements for US crypto businesses. Key AML requirements: customer due diligence, transaction monitoring, SAR filing, and record retention.",
+        text: "A set of laws, regulations and procedures that stop criminals from passing off illegally obtained money as legitimate income. FinCEN administers AML requirements for US crypto businesses. The key requirements are customer due diligence, transaction monitoring, filing Suspicious Activity Reports (SARs) and keeping records.",
       },
       {
         type: "heading",
@@ -407,7 +407,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "An SEC-registered trading platform for securities that is not a national securities exchange. Security tokens must trade on an ATS — not on a DEX — in the US. Examples: tZERO, INX, Fusang.",
+        text: "An SEC-registered platform for trading securities that is not a national securities exchange. In the US, security tokens must trade on an ATS, not on a DEX (decentralized exchange). Examples: tZERO, INX, Fusang.",
       },
       {
         type: "heading",
@@ -415,7 +415,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "New York State's cryptocurrency business license, administered by the New York Department of Financial Services (NYDFS). Required for entities engaging in 'Virtual Currency Business Activity' with New York residents. One of the most stringent crypto licenses in the US.",
+        text: "New York State's license for cryptocurrency businesses, issued by the New York Department of Financial Services (NYDFS). Any firm doing 'Virtual Currency Business Activity' with New York residents needs one. It is one of the strictest crypto licenses in the US.",
       },
       {
         type: "heading",
@@ -423,7 +423,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "The observation that a blockchain system can optimize for only two of three properties simultaneously: Security, Scalability, and Decentralization. Layer 2 solutions attempt to inherit Layer 1 security while adding scalability.",
+        text: "The idea that a blockchain can fully achieve only two of three properties at once: security, scalability and decentralization. Layer 2 solutions try to keep Layer 1 security while adding scalability.",
       },
       {
         type: "heading",
@@ -431,7 +431,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "An experimental token standard on Bitcoin using Ordinals inscriptions. Unlike ERC-20, BRC-20 has no smart contract execution — balance state is maintained by off-chain indexers. Suitable for fungible token creation on Bitcoin; not DeFi-composable.",
+        text: "An experimental token standard on Bitcoin built on Ordinals inscriptions (data written onto individual satoshis). Unlike ERC-20, it runs no smart contract code; off-chain indexers track balances instead. It works for creating fungible tokens on Bitcoin, but those tokens cannot plug into DeFi protocols.",
       },
       {
         type: "heading",
@@ -439,7 +439,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "The 1970 US federal law requiring financial institutions (including crypto MSBs) to maintain records and file reports with FinCEN to help detect and prevent money laundering. The primary US AML statute.",
+        text: "A 1970 US federal law that requires financial institutions, including crypto money services businesses (MSBs), to keep records and file reports with FinCEN. These records help detect and prevent money laundering. It is the main US AML law.",
       },
       {
         type: "heading",
@@ -447,7 +447,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A digital form of fiat currency issued directly by a central bank. The Federal Reserve is researching (not yet issuing) a digital dollar. Different from stablecoins: CBDCs are direct central bank liabilities.",
+        text: "A digital form of fiat currency issued directly by a central bank. The Federal Reserve is researching a digital dollar but is not yet issuing one. CBDCs differ from stablecoins because they are a direct liability of the central bank.",
       },
       {
         type: "heading",
@@ -455,7 +455,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "In Hyperledger Fabric, the CA issues X.509 digital certificates to network participants (organizations, peers, orderers). Certificate-based identity is the foundation of Fabric's permissioned access model.",
+        text: "In Hyperledger Fabric, the service that issues X.509 digital certificates to network participants: organizations, peers and orderers. These certificates give each participant its identity, which is the basis of Fabric's permissioned access model.",
       },
       {
         type: "heading",
@@ -463,7 +463,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "Hyperledger Fabric's equivalent of a smart contract. Written in Go, Node.js, or Java. Runs in Docker containers on peer nodes. Defines the business logic of the blockchain application.",
+        text: "Hyperledger Fabric's version of a smart contract. It holds the business logic of the blockchain application. Developers write it in Go, Node.js or Java, and it runs in Docker containers on peer nodes.",
       },
       {
         type: "heading",
@@ -471,7 +471,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A private sub-network within a Hyperledger Fabric network. Organizations within a channel share a private ledger and chaincode. Organizations in different channels cannot see each other's transactions — the primary privacy mechanism in enterprise blockchain.",
+        text: "A private sub-network inside a Hyperledger Fabric network. Organizations on the same channel share a private ledger and chaincode. Organizations on different channels cannot see each other's transactions. Channels are the main privacy tool in enterprise blockchain.",
       },
       {
         type: "heading",
@@ -479,7 +479,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A blockchain network governed by a defined group of organizations, rather than public (permissionless) or private (single organization). Most enterprise blockchains are consortiums. Examples: Hyperledger Fabric networks, R3 Corda networks.",
+        text: "A blockchain network run by a defined group of organizations. It sits between a public (permissionless) chain and a private chain run by one organization. Most enterprise blockchains are consortiums. Examples: Hyperledger Fabric networks, R3 Corda networks.",
       },
       {
         type: "heading",
@@ -487,7 +487,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "An institution responsible for safekeeping financial assets on behalf of clients. In crypto: institutional custodians include Coinbase Custody, Fidelity Digital Assets, and BitGo. Required for institutional investors who cannot hold private keys directly.",
+        text: "An institution that holds and safeguards financial assets for its clients. Institutional crypto custodians include Coinbase Custody, Fidelity Digital Assets and BitGo. Institutional investors who cannot hold private keys directly need one.",
       },
       {
         type: "heading",
@@ -495,7 +495,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "Whether historical blockchain data (old blocks, transaction details) remains accessible. Ethereum's data availability challenge: nodes prune old state to save storage, making historical state queries difficult. Solutions: Ethereum Archive Nodes, The Graph, Etherscan API.",
+        text: "Whether historical blockchain data, such as old blocks and transaction details, can still be accessed. On Ethereum, nodes prune old state to save storage, which makes historical state queries difficult. Solutions: Ethereum archive nodes, The Graph, the Etherscan API.",
       },
       {
         type: "heading",
@@ -503,7 +503,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "US Department of Defense contracting regulations. DFARS 252.204-7012 requires DOD contractors to implement NIST SP 800-171 security standards — relevant for enterprise blockchain deployments serving government contractors.",
+        text: "The US Department of Defense's supplement to federal contracting rules. DFARS 252.204-7012 requires DOD contractors to implement the NIST SP 800-171 security standards. That matters for enterprise blockchain deployments that serve government contractors.",
       },
       {
         type: "heading",
@@ -511,7 +511,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A mathematical scheme proving the authenticity and integrity of a digital message. In blockchain: ECDSA (Ethereum) or EdDSA (Solana) signatures prove that the holder of a specific private key authorized a transaction.",
+        text: "A mathematical method that proves a digital message is authentic and has not been altered. In blockchain, ECDSA (Ethereum) or EdDSA (Solana) signatures prove that the holder of a specific private key approved a transaction.",
       },
       {
         type: "heading",
@@ -519,7 +519,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "The point at which a transaction becomes irreversible. Ethereum PoS: economic finality after 2 epochs (~12 minutes). Hyperledger Fabric: immediate finality — transactions are final when committed to a block. Traditional finance: T+2 (2 business days).",
+        text: "The point at which a transaction can no longer be reversed. Ethereum PoS: economic finality after 2 epochs (~12 minutes). Hyperledger Fabric: immediate finality, since a transaction is final once it is committed to a block. Traditional finance: T+1 for US securities since May 2024 (1 business day).",
       },
       {
         type: "heading",
@@ -527,7 +527,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A security token standard for Ethereum implementing: transfer restrictions (KYC/AML compliance), forced transfers (regulatory requirement), issuance and redemption, and document management. A widely used standard for security token issuance on Ethereum, designed to support securities-law transfer restrictions.",
+        text: "A security token standard for Ethereum. It covers transfer restrictions (for KYC/AML compliance), forced transfers (when regulation requires them), issuance and redemption, and document management. It is widely used for issuing security tokens on Ethereum and is designed to support securities-law transfer restrictions.",
       },
       {
         type: "heading",
@@ -535,7 +535,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "The intergovernmental body that sets international AML/CFT standards. FATF Recommendation 16 (the 'Travel Rule') requires virtual asset service providers (VASPs) to share originator and beneficiary information for virtual asset transfers; countries may apply a de minimis threshold of USD/EUR 1,000 (the US Travel Rule threshold is $3,000).",
+        text: "The intergovernmental body that sets international standards against money laundering and terrorist financing (AML/CFT). FATF Recommendation 16, the 'Travel Rule', requires virtual asset service providers (VASPs) to share originator (sender) and beneficiary (recipient) information on virtual asset transfers. Countries may apply a de minimis threshold of USD/EUR 1,000; the US Travel Rule threshold is $3,000.",
       },
       {
         type: "heading",
@@ -543,7 +543,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "Mathematical proof that a smart contract satisfies specified properties for all possible inputs and states. Stronger guarantee than testing. Tools: Certora Prover, K Framework, Act. Used by highest-TVL DeFi protocols.",
+        text: "A mathematical proof that a smart contract meets specified properties for every possible input and state. It gives a stronger guarantee than testing. Tools: Certora Prover, K Framework, Act. The DeFi protocols with the highest TVL (total value locked) use it.",
       },
       {
         type: "heading",
@@ -551,7 +551,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "The design principle of reducing the number of governance decisions a protocol requires — minimizing human intervention and attack surface. Immutable protocols (e.g., Uniswap V2's core contracts) achieve the highest governance minimization.",
+        text: "The design principle of keeping the number of governance decisions a protocol needs as low as possible. Fewer decisions mean less human intervention and a smaller attack surface. Immutable protocols, such as Uniswap V2's core contracts, take this furthest.",
       },
       {
         type: "heading",
@@ -559,7 +559,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A physical device that stores cryptographic keys in tamper-resistant hardware. HSMs validated to FIPS 140-3 Level 3 (or a FIPS 140-2 Level 3 module still within its validation) are the usual baseline for institutional-grade key management. AWS CloudHSM and Thales Luna HSMs are common in enterprise blockchain deployments.",
+        text: "A physical device that stores cryptographic keys in tamper-resistant hardware. The usual baseline for institutional-grade key management is an HSM validated to FIPS 140-3 Level 3, or a FIPS 140-2 Level 3 module whose validation is still current. AWS CloudHSM and Thales Luna HSMs are common in enterprise blockchain deployments.",
       },
       {
         type: "heading",
@@ -567,7 +567,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "The Cosmos ecosystem's cross-chain messaging protocol. Enables trustless asset and data transfer between any IBC-compatible blockchains. Analogous to TCP/IP for blockchain interoperability.",
+        text: "The Cosmos ecosystem's protocol for sending messages between blockchains. It moves assets and data between any IBC-compatible chains without a trusted middleman. Think of it as TCP/IP for blockchain interoperability.",
       },
       {
         type: "heading",
@@ -575,7 +575,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "The property that once data is recorded on a blockchain, it cannot be altered or deleted. This is the foundational trust guarantee of blockchain — combined with consensus, it ensures that historical records are tamper-evident.",
+        text: "The property that data, once recorded on a blockchain, cannot be changed or deleted. It is blockchain's core trust guarantee: combined with consensus, it makes historical records tamper-evident.",
       },
       {
         type: "heading",
@@ -583,7 +583,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "The international body of securities regulators. IOSCO guidance on crypto asset regulation influences how SEC and CFTC develop their frameworks. Published DeFi guidance in 2023 recommending regulation of DeFi governance token holders.",
+        text: "The international body that brings together securities regulators. Its guidance on crypto asset regulation influences how the SEC and CFTC shape their own frameworks. In 2023 it published DeFi guidance recommending regulation of DeFi governance token holders.",
       },
       {
         type: "heading",
@@ -591,7 +591,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A distributed content-addressed file storage system. Files are identified by their content hash (CID — Content Identifier), not their location. Used for NFT metadata and images because content addressing provides immutability guarantees.",
+        text: "A distributed file storage system that finds files by their content rather than their location. Each file is identified by a hash of its content, called a CID (Content Identifier). It is used for NFT metadata and images because content addressing provides immutability guarantees.",
       },
     ],
 
@@ -609,7 +609,7 @@ export const glossary = [
     id: 3,
     slug: "defi-security-glossary",
     title:
-      "Blockchain DeFi Security Glossary — 40 Security Terms Every Developer Must Know",
+      "Blockchain DeFi Security Glossary — 33 Security Terms Every Developer Must Know",
     excerpt:
       "A comprehensive glossary of DeFi security terms for developers — access control, attack vectors, exploit patterns, and prevention strategies.",
     category: "Glossary",
@@ -621,13 +621,13 @@ export const glossary = [
     hero: {
       badge: "GLOSSARY",
       title:
-        "Blockchain DeFi Security Glossary — 40 Security Terms Every Developer Must Know",
+        "Blockchain DeFi Security Glossary — 33 Security Terms Every Developer Must Know",
       description:
         "A comprehensive glossary of DeFi security terms for developers — access control, attack vectors, exploit patterns, and prevention strategies.",
     },
 
     credibility: [
-      "40 security terms",
+      "33 security terms",
       "Attack vector coverage",
       "Prevention strategies",
       "Developer-focused definitions",
@@ -636,7 +636,7 @@ export const glossary = [
     content: [
       {
         type: "featuredAnswer",
-        text: "A comprehensive DeFi security glossary covering 40 terms including: Access Control Vulnerability, Approval Phishing, Arbitrary External Call, Assumption Violation, Attack Surface, Bad Debt, Block Stuffing, Broken Access Control, Centralization Risk, Code Reuse Risk, Composite Attack, Constructor Attack, DELEGATECALL Risk, Denial of Service (Gas), Dirty Read, Double Spend, Dust Attack, Emergency Contact, Epoch Boundary Attack, ETH Transfer Failure, Event Spoofing, Exchange Rate Manipulation, Fake Token Attack, Flash Mint, Force ETH, Front-Running, Governance Attack, Hard-Coded Addresses, Improper Input Validation, Incentive Misalignment, Inflation Attack, Integer Underflow, Invariant Break, Key Compromise, Liquidity Risk, Logic Error, Low-Level Calls, Manipulable Randomness, and MEV Extraction.",
+        text: "A comprehensive DeFi security glossary covering 33 terms including: Access Control Vulnerability, Approval Phishing, Arbitrary External Call, Assumption Violation, Attack Surface, Bad Debt, Block Stuffing, Broken Access Control, Centralization Risk, Code Reuse Risk, Composite Attack, DELEGATECALL Risk, Denial of Service (Gas), Double Spend, Emergency Contact, ETH Transfer Failure, Exchange Rate Manipulation, Flash Mint, Force ETH, Front-Running, Governance Attack, Hard-Coded Addresses, Improper Input Validation, Incentive Misalignment, Inflation Attack, Integer Underflow, Invariant Break, Key Compromise, Liquidity Risk, Logic Error, Low-Level Calls, Manipulable Randomness and MEV Extraction.",
       },
       {
         type: "heading",
@@ -944,7 +944,7 @@ export const glossary = [
     content: [
       {
         type: "featuredAnswer",
-        text: "A comprehensive blockchain glossary covering 100 essential terms including: Account Abstraction, Address, AML, AMM, Arbitrage, Audit, Blockchain, Block, Block Explorer, Bridge, BIP-39, BIP-44, Burn, Bytecode, Calldata, CEX, Chainlink, Channel, Chaincode, Cold Wallet, Composability, Consensus Mechanism, DAO, dApp, DeFi, DEX, DID, EIP, ERC-20, ERC-721, ERC-1155, ERC-2981, ERC-4337, EVM, Epoch, EOA, Fiat On-Ramp, FinCEN, Finality, Flash Loan, Flywheel, Fork, Foundry, Gas, Gas Limit, Gas Price, Governance Token, Gwei, Hard Cap, Hash, HD Wallet, Health Factor, Howey Test, HSM, Impermanent Loss, IPFS, KYC, L1, L2, Liquidity Mining, Liquidity Pool, Mainnet, MPC, MEV, Mempool, Merkle Tree, Metadata, Mint, MSB, MSP, Multi-Sig, Non-Custodial, NFT, Node, On-Chain, OpenZeppelin, Oracle, Order Book, Paymaster, Private Key, Proof of Stake, Proof of Work, Proxy Contract, Public Key, Reentrancy, Regulation A+, Regulation D, Rollup, RPC, SAR, Seed Phrase, Slashing, Slippage, Smart Contract, Solidity, Stablecoin, Staking, Subgraph, TWAP, Testnet, TimelockController, Token, Tokenomics, TVL, USDC, Validator, Verifiable Credential, VRF, Wallet, WalletConnect, Web3, Whitelist, Yield Aggregator, and ZK Proof.",
+        text: "A comprehensive blockchain glossary covering 100 essential terms including: Account Abstraction, Address, AML, AMM, Audit, Blockchain, Block, Bridge, CEX, Chainlink, DAO, dApp, DeFi, DEX, EIP, ERC-20, ERC-721, ERC-1155, EVM, FinCEN, Flash Loan, Foundry, Gas, Howey Test, HSM, Impermanent Loss, IPFS, L1, L2, Liquidity Mining, MEV, Merkle Tree, Multi-Sig, Non-Custodial, NFT, Oracle, Proof of Stake, Proof of Work, Reentrancy, Regulation A+, Regulation D, Rollup, Seed Phrase, Smart Contract, Solidity, Stablecoin, Token, Tokenomics, TVL, USDC, Validator, Wallet, WalletConnect, Web3 and ZK Proof.",
       },
       {
         type: "heading",
@@ -1386,7 +1386,7 @@ export const glossary = [
     id: 5,
     slug: "ecosystem-glossary",
     title:
-      "Blockchain Ecosystem Glossary — 40 Protocol and Network Terms",
+      "Blockchain Ecosystem Glossary — 27 Protocol and Network Terms",
     excerpt:
       "A comprehensive glossary of blockchain ecosystem terms covering protocols, networks, and industry culture.",
     category: "Glossary",
@@ -1397,13 +1397,13 @@ export const glossary = [
 
     hero: {
       badge: "GLOSSARY",
-      title: "Blockchain Ecosystem Glossary — 40 Protocol and Network Terms",
+      title: "Blockchain Ecosystem Glossary — 27 Protocol and Network Terms",
       description:
         "A comprehensive glossary of blockchain ecosystem terms covering protocols, networks, and industry culture.",
     },
 
     credibility: [
-      "40 ecosystem terms",
+      "27 ecosystem terms",
       "Protocol coverage",
       "Network terminology",
       "Industry culture terms",
@@ -1412,7 +1412,7 @@ export const glossary = [
     content: [
       {
         type: "featuredAnswer",
-        text: "A comprehensive glossary of 40 blockchain ecosystem terms including: Airdrop, Altcoin, AMM, Beacon Chain, Block Explorer, Bridge, Bull Market / Bear Market, CBDC, CEX, Cold Wallet / Cold Storage, Coin vs Token, DAO, Dead Coin, DeFi, Degen, Diamond Hands, Discord, DYOR, Epoch, Exploit, Flash Loan, Floor Price, FOMO, Fork, FUD, Gas Limit, Genesis Block, GMI, Halving, Hodl, Honeypot, Hot Wallet, ICO, IDO, Immutable, Interoperability, KYC, Layer 0, Layer 1, Layer 2, and Liquidity.",
+        text: "A comprehensive glossary of 27 blockchain ecosystem terms including: Airdrop, Altcoin, Beacon Chain, Bull Market / Bear Market, CEX, DAO, Degen, Diamond Hands, DYOR, Exploit, Flash Loan, Floor Price, FOMO, Fork, FUD, Genesis Block, GMI, Halving, Hodl, Honeypot, Hot Wallet, ICO, IDO, Immutable, Interoperability, Layer 0 and Liquidity.",
       },
       {
         type: "heading",
@@ -1646,7 +1646,7 @@ export const glossary = [
     id: 6,
     slug: "regulatory-glossary",
     title:
-      "Blockchain Regulatory Glossary — 30 Legal and Compliance Terms",
+      "Blockchain Regulatory Glossary — 18 Legal and Compliance Terms",
     excerpt:
       "A comprehensive glossary of blockchain regulatory and compliance terms for legal professionals and business leaders.",
     category: "Glossary",
@@ -1657,13 +1657,13 @@ export const glossary = [
 
     hero: {
       badge: "GLOSSARY",
-      title: "Blockchain Regulatory Glossary — 30 Legal and Compliance Terms",
+      title: "Blockchain Regulatory Glossary — 18 Legal and Compliance Terms",
       description:
         "A comprehensive glossary of blockchain regulatory and compliance terms for legal professionals and business leaders.",
     },
 
     credibility: [
-      "30 regulatory terms",
+      "18 regulatory terms",
       "Compliance focus",
       "Agency coverage",
       "Legal reference",
@@ -1672,7 +1672,7 @@ export const glossary = [
     content: [
       {
         type: "featuredAnswer",
-        text: "A comprehensive glossary of 30 blockchain regulatory and compliance terms including: AML, BSA, CFTC, DSCSA, FinCEN, FSMA, FCA, GDPR, HIPAA, Howey Test, ITAR, MTL, MSB, NDA, OCC, OFAC, Reg A+, Reg D, Reg S, SAR, SEC, STO, UCC, and UDI.",
+        text: "A comprehensive glossary of 18 blockchain regulatory and compliance terms including: AML, BSA, CFTC, DSCSA, FinCEN, FSMA, GDPR, HIPAA, Howey Test, ITAR, MTL, MSB, OCC, OFAC, Reg A+, Reg D 506(c), SEC and STO.",
       },
       {
         type: "heading",
@@ -1833,7 +1833,7 @@ export const glossary = [
     id: 7,
     slug: "layer2-scaling-glossary",
     title:
-      "Layer 2 and Scaling Glossary — 30 Technical Terms for Rollup Developers",
+      "Layer 2 and Scaling Glossary — 19 Technical Terms for Rollup Developers",
     excerpt:
       "A comprehensive glossary of Layer 2 and scaling terminology for rollup developers and blockchain infrastructure engineers.",
     category: "Glossary",
@@ -1845,13 +1845,13 @@ export const glossary = [
     hero: {
       badge: "GLOSSARY",
       title:
-        "Layer 2 and Scaling Glossary — 30 Technical Terms for Rollup Developers",
+        "Layer 2 and Scaling Glossary — 19 Technical Terms for Rollup Developers",
       description:
         "A comprehensive glossary of Layer 2 and scaling terminology for rollup developers and blockchain infrastructure engineers.",
     },
 
     credibility: [
-      "30 scaling terms",
+      "19 scaling terms",
       "Rollup developer focus",
       "Technical definitions",
       "Infrastructure coverage",
@@ -1860,7 +1860,7 @@ export const glossary = [
     content: [
       {
         type: "featuredAnswer",
-        text: "A comprehensive glossary of 30 Layer 2 and scaling terms including: Anytrust, Batch, Blob (EIP-4844), Calldata, Challenge Period, Data Availability (DA), Data Availability Layer, Decentralized Sequencer, Fault Proof, Finality (L2), Force Inclusion, Fraud Proof, L1, L2, Modular Blockchain, Native Bridge, Optimistic Rollup, Prover, Rollup, Sequencer, Settlement Layer, Shared Sequencer, Sovereign Rollup, State Diff, Superchain, Type 1/2/3/4 ZK-EVM, Validity Proof, Validium, Verifier, Withdrawal Delay, and ZK-Rollup.",
+        text: "A plain-language glossary of 19 Layer 2 and scaling terms for rollup developers, including: Anytrust, Batch, Blob (EIP-4844), Challenge Period, Data Availability (DA), Data Availability Layer, Decentralized Sequencer, Fraud Proof, L1, L2, Modular Blockchain, Native Bridge, Optimistic Rollup, Rollup, Sequencer, Superchain, Validity Proof, Validium and ZK-Rollup.",
       },
       {
         type: "heading",
@@ -1868,7 +1868,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "Arbitrum's data availability mode where a committee attests to data availability rather than posting all data to Ethereum L1, trading some decentralization for lower costs.",
+        text: "Arbitrum's lower-cost data availability mode. Rather than posting all data to Ethereum L1, it has a committee confirm that the data is available. This trades some decentralization for lower costs.",
       },
       {
         type: "heading",
@@ -1876,7 +1876,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A collection of L2 transactions compressed and posted together to L1 as a single data submission, amortizing the L1 posting cost across many transactions.",
+        text: "A group of L2 transactions compressed and posted to L1 as one data submission. The L1 posting fee is split across every transaction in the batch.",
       },
       {
         type: "heading",
@@ -1884,7 +1884,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A data structure introduced for L2 batch posting, providing dramatically cheaper data availability than calldata after the Dencun upgrade.",
+        text: "A data type added for rollups to post their batches. Since the Dencun upgrade, blobs make data availability far cheaper than calldata.",
       },
       {
         type: "heading",
@@ -1892,7 +1892,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "The time window (typically 7 days for optimistic rollups) during which a posted L2 state can be disputed via fraud proof before becoming final.",
+        text: "The window, typically 7 days on optimistic rollups, in which anyone can dispute a posted L2 state with a fraud proof. After that, the state is final.",
       },
       {
         type: "heading",
@@ -1900,7 +1900,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "The guarantee that transaction data is published and retrievable, enabling anyone to reconstruct and verify L2 state independently.",
+        text: "The guarantee that transaction data is published and can be downloaded. Anyone can then rebuild and verify the L2 state on their own.",
       },
       {
         type: "heading",
@@ -1908,7 +1908,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A specialized blockchain (Celestia, EigenDA) dedicated to providing cheap, scalable data availability for rollups, separate from execution.",
+        text: "A specialized blockchain, such as Celestia or EigenDA, that publishes rollup data cheaply and at scale. Execution happens on a separate layer.",
       },
       {
         type: "heading",
@@ -1916,7 +1916,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A goal/roadmap item for most major L2s — distributing transaction ordering authority across multiple parties rather than a single centralized operator.",
+        text: "A sequencer run by several independent parties instead of one operator. Most major L2s list it as a roadmap goal, not a live feature.",
       },
       {
         type: "heading",
@@ -1924,7 +1924,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A cryptographic proof submitted to L1 demonstrating that a specific L2 state transition was invalid, used in optimistic rollups to enable dispute resolution.",
+        text: "A proof submitted to L1 showing that a specific L2 state transition was invalid. Optimistic rollups use fraud proofs to settle disputes: if the proof holds, the invalid state is rejected.",
       },
       {
         type: "heading",
@@ -1932,7 +1932,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "The base blockchain — Ethereum mainnet, Bitcoin, Solana — providing the foundational security and settlement layer.",
+        text: "The base blockchain, such as Ethereum mainnet, Bitcoin or Solana. It provides the core security and final settlement that other layers build on.",
       },
       {
         type: "heading",
@@ -1940,7 +1940,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A scaling solution built on top of an L1, processing transactions with greater throughput while inheriting L1 security guarantees.",
+        text: "A network built on top of an L1 to handle more transactions per second. It still relies on the L1 for its security guarantees.",
       },
       {
         type: "heading",
@@ -1948,7 +1948,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "Architecture separating consensus, execution, settlement, and data availability into specialized layers, as opposed to monolithic chains that handle all functions in one layer.",
+        text: "A design that splits a blockchain's four core jobs into separate, specialized layers: consensus, execution, settlement and data availability. A monolithic chain, by contrast, handles all four in one layer.",
       },
       {
         type: "heading",
@@ -1956,7 +1956,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "The official, protocol-level bridge connecting an L2 to its parent L1, typically the most trust-minimized (but slowest) way to move assets between layers.",
+        text: "The official bridge built into an L2's protocol for moving assets to and from its parent L1. It usually requires the least trust of any bridge, but it is often the slowest.",
       },
       {
         type: "heading",
@@ -1964,7 +1964,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A scaling solution that assumes transaction batches are valid by default, allowing a challenge period for fraud proofs rather than requiring upfront validity proofs.",
+        text: "A rollup that treats each transaction batch as valid unless someone proves otherwise. Instead of proving every batch upfront, it allows a challenge period in which anyone can submit a fraud proof.",
       },
       {
         type: "heading",
@@ -1972,7 +1972,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A general term for scaling solutions that execute transactions off-chain and post compressed data plus proof of validity (optimistic or ZK) to L1.",
+        text: "A scaling approach that runs transactions off the main chain, then posts compressed data and a proof of correctness to L1. The proof is either optimistic (fraud proofs) or zero-knowledge (validity proofs).",
       },
       {
         type: "heading",
@@ -1980,7 +1980,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "The entity responsible for ordering and batching transactions on an L2 before they're posted to L1, currently centralized for most major rollups.",
+        text: "The operator that puts L2 transactions in order and groups them into batches before they are posted to L1. On most major rollups today, a single central operator runs it.",
       },
       {
         type: "heading",
@@ -1988,7 +1988,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "Optimism's vision/architecture for multiple OP Stack-based L2s sharing common infrastructure, security properties, and potential for native interoperability.",
+        text: "Optimism's plan for many OP Stack L2s that share infrastructure and security properties, with the potential for native interoperability (moving messages and assets directly between chains).",
       },
       {
         type: "heading",
@@ -1996,7 +1996,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A cryptographic proof (used by ZK-rollups) that mathematically demonstrates a batch of transactions was executed correctly, verified on L1 without needing a challenge period.",
+        text: "A cryptographic proof that a batch of transactions was executed correctly. ZK-rollups post it to L1, where it is verified on-chain. Because correctness is proven upfront, no challenge period is needed.",
       },
       {
         type: "heading",
@@ -2004,7 +2004,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A scaling solution using validity proofs (like ZK-rollups) but storing data off-chain rather than posting to L1, trading some data availability guarantees for lower costs.",
+        text: "A scaling design that uses validity proofs, like a ZK-rollup, but keeps transaction data off-chain instead of posting it to L1. It costs less, but its data availability guarantees are weaker.",
       },
       {
         type: "heading",
@@ -2012,7 +2012,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A scaling solution using zero-knowledge proofs to validate transaction batches, achieving faster finality than optimistic rollups by proving correctness upfront rather than allowing a dispute period.",
+        text: "A rollup that uses zero-knowledge proofs to show each transaction batch is valid. It proves correctness upfront instead of waiting out a dispute period, so it reaches finality faster than an optimistic rollup.",
       },
     ],
 
@@ -2029,7 +2029,7 @@ export const glossary = [
     id: 8,
     slug: "cryptography-fundamentals-glossary",
     title:
-      "Cryptography and Security Fundamentals Glossary — 30 Core Terms",
+      "Cryptography and Security Fundamentals Glossary — 19 Core Terms",
     excerpt:
       "A comprehensive glossary of cryptography and security fundamentals for blockchain developers and security professionals.",
     category: "Glossary",
@@ -2040,13 +2040,13 @@ export const glossary = [
 
     hero: {
       badge: "GLOSSARY",
-      title: "Cryptography and Security Fundamentals Glossary — 30 Core Terms",
+      title: "Cryptography and Security Fundamentals Glossary — 19 Core Terms",
       description:
         "A comprehensive glossary of cryptography and security fundamentals for blockchain developers and security professionals.",
     },
 
     credibility: [
-      "30 cryptography terms",
+      "19 cryptography terms",
       "Security fundamentals",
       "Developer focus",
       "Core concepts coverage",
@@ -2055,7 +2055,7 @@ export const glossary = [
     content: [
       {
         type: "featuredAnswer",
-        text: "A comprehensive glossary of 30 cryptography and security fundamentals terms including: Asymmetric Cryptography, Block Cipher, Checksum, Collision Resistance, Deterministic Wallet, Digital Signature, ECDSA, Ed25519, Elliptic Curve Cryptography, Hash Function, HD Wallet, HMAC, Keccak-256, Key Derivation Function, Merkle Proof, Merkle Tree, Nonce, Pedersen Commitment, Pre-image Resistance, Private Key, Public Key, RSA, SafeMath, Salt, Schnorr Signature, SHA-256, Threshold Signature Scheme, Trapdoor Function, Zero-Knowledge Proof, ZK-SNARK, and ZK-STARK.",
+        text: "Short, plain definitions of 19 cryptography and security fundamentals terms, including: Asymmetric Cryptography, Collision Resistance, Deterministic Wallet, ECDSA, Elliptic Curve Cryptography, Hash Function, HD Wallet, Keccak-256, Merkle Proof, Merkle Tree, Pre-image Resistance, Private Key, Public Key, SHA-256, Threshold Signature Scheme, Trapdoor Function, Zero-Knowledge Proof, ZK-SNARK and ZK-STARK.",
       },
       {
         type: "heading",
@@ -2063,7 +2063,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A cryptographic system using paired keys — a public key (shareable) and private key (secret) — where data encrypted with one can only be decrypted with the other. The foundation of blockchain wallet security.",
+        text: "A form of cryptography that uses a pair of keys: a public key you can share and a private key you keep secret. Data encrypted with one key can only be decrypted with the other. This key pair is the basis of blockchain wallet security.",
       },
       {
         type: "heading",
@@ -2071,7 +2071,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A property of cryptographic hash functions where it should be computationally infeasible to find two different inputs producing the same hash output.",
+        text: "A property of cryptographic hash functions: it should be practically impossible (computationally infeasible) to find two different inputs that produce the same hash.",
       },
       {
         type: "heading",
@@ -2079,7 +2079,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A wallet where all key pairs are derived from a single seed using a deterministic algorithm (BIP-32), allowing the entire wallet to be backed up with just the seed phrase.",
+        text: "A wallet that derives all of its key pairs from one seed using a fixed algorithm (BIP-32). Every key can be regenerated from that seed, so backing up the seed phrase backs up the whole wallet.",
       },
       {
         type: "heading",
@@ -2087,7 +2087,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "The signature algorithm used by Bitcoin and Ethereum, based on elliptic curve cryptography, providing strong security with relatively short keys.",
+        text: "The digital signature algorithm that Bitcoin and Ethereum use. It is built on elliptic curve cryptography, so it gives strong security with fairly short keys.",
       },
       {
         type: "heading",
@@ -2095,7 +2095,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A class of public-key cryptography based on the mathematics of elliptic curves over finite fields, providing equivalent security to RSA with much smaller key sizes.",
+        text: "A family of public-key cryptography built on the math of elliptic curves over finite fields. It offers the same level of security as RSA with much smaller keys.",
       },
       {
         type: "heading",
@@ -2103,7 +2103,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A function that converts input data of any size into a fixed-size output (hash), with properties including determinism (same input always produces same output), pre-image resistance (can't reverse-engineer input from output), and collision resistance.",
+        text: "A function that turns input of any size into a fixed-size output, called a hash. A good hash function is deterministic: the same input always gives the same hash. It also has pre-image resistance (you can't work back from a hash to the input) and collision resistance.",
       },
       {
         type: "heading",
@@ -2111,7 +2111,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A wallet structure (BIP-32) where a single master seed generates a tree of key pairs, allowing organized derivation of unlimited addresses from one backup.",
+        text: "A wallet structure (BIP-32) in which one master seed generates a tree of key pairs. You can derive an unlimited number of organized addresses, and a single backup covers all of them.",
       },
       {
         type: "heading",
@@ -2119,7 +2119,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "The specific hash function used by Ethereum (often confused with but technically different from the standardized SHA-3, which uses slightly different padding).",
+        text: "The hash function Ethereum uses. It is often confused with the standardized SHA-3, but the two are technically different: SHA-3 uses slightly different padding.",
       },
       {
         type: "heading",
@@ -2127,7 +2127,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A compact cryptographic proof demonstrating that a specific piece of data is included in a Merkle tree, without needing to reveal the entire tree's contents.",
+        text: "A short proof that a specific piece of data is included in a Merkle tree. Checking it does not require seeing the entire tree's contents.",
       },
       {
         type: "heading",
@@ -2135,7 +2135,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A tree data structure where every leaf node is labeled with a data hash, and every non-leaf node is labeled with the hash of its children, enabling efficient and secure verification of large data structures.",
+        text: "A tree of hashes. Each leaf holds the hash of a piece of data, and each node above holds the hash of its children. This structure makes it fast and secure to verify large data sets.",
       },
       {
         type: "heading",
@@ -2143,7 +2143,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A property of hash functions ensuring it's computationally infeasible to find an input that produces a specific given hash output.",
+        text: "A property of hash functions: given a hash output, it should be practically impossible to find an input that produces it.",
       },
       {
         type: "heading",
@@ -2151,7 +2151,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "The secret cryptographic key that proves ownership and control over a blockchain address, enabling transaction signing. Must never be shared.",
+        text: "The secret key that proves you own and control a blockchain address. You use it to sign transactions, so it must never be shared.",
       },
       {
         type: "heading",
@@ -2159,7 +2159,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "The cryptographic key derived from (but not revealing) a private key, used to verify signatures and, after hashing, generate the public blockchain address.",
+        text: "The key derived from a private key without revealing it. It is used to verify signatures, and hashing it produces the public blockchain address.",
       },
       {
         type: "heading",
@@ -2167,7 +2167,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A widely used cryptographic hash function producing 256-bit outputs, used by Bitcoin for proof-of-work mining and various other security applications.",
+        text: "A widely used cryptographic hash function that produces a 256-bit output. Bitcoin uses it for proof-of-work mining, and many other security systems rely on it too.",
       },
       {
         type: "heading",
@@ -2175,7 +2175,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A cryptographic protocol allowing a group of parties to collectively produce a single signature, with the property that the signature is indistinguishable from one produced by a single key, even though the underlying key was never reconstructed in one place.",
+        text: "A protocol that lets a group of parties jointly produce a single signature. The result looks the same as a signature from one ordinary key. Yet the full private key is never assembled in one place.",
       },
       {
         type: "heading",
@@ -2183,7 +2183,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A mathematical function that's easy to compute in one direction but difficult to reverse without special knowledge (the 'trapdoor'), foundational to public-key cryptography.",
+        text: "A mathematical function that is easy to compute in one direction but hard to reverse without a secret piece of information (the 'trapdoor'). Public-key cryptography is built on functions like this.",
       },
       {
         type: "heading",
@@ -2191,7 +2191,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A cryptographic method allowing one party to prove they know a value or that a statement is true, without revealing the value or any additional information beyond the statement's truth.",
+        text: "A method that lets one party prove a statement is true, or that they know a value, without revealing the value. The verifier learns nothing beyond the fact that the statement is true.",
       },
       {
         type: "heading",
@@ -2199,7 +2199,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "Zero-Knowledge Succinct Non-Interactive Argument of Knowledge — a specific zero-knowledge proof construction providing very small proof sizes and fast verification, widely used in privacy-focused blockchain applications.",
+        text: "Short for Zero-Knowledge Succinct Non-Interactive Argument of Knowledge. It is a type of zero-knowledge proof with very small proofs and fast verification. Privacy-focused blockchain applications use it widely.",
       },
       {
         type: "heading",
@@ -2207,7 +2207,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "An alternative to ZK-SNARKs that doesn't require a trusted setup ceremony and offers better resistance to quantum computing attacks, though with larger proof sizes.",
+        text: "A type of zero-knowledge proof that, unlike a ZK-SNARK, needs no trusted setup ceremony. STARKs also resist quantum computing attacks better, but their proofs are larger.",
       },
     ],
 
@@ -2251,7 +2251,7 @@ export const glossary = [
     content: [
       {
         type: "featuredAnswer",
-        text: "A comprehensive glossary of Solidity language terms including: ABI, Assembly (Inline), Bytecode, Calldata, Constructor, Custom Error, Delegatecall, EVM, Event, Fallback Function, Gas, Immutable, Library, Mapping, Memory, Modifier, Opcode, Payable, Receive Function, Require, Revert, Selfdestruct, Solidity, Storage, Struct, Unchecked Block, View Function, and Yul.",
+        text: "A glossary of Solidity language terms for smart contract developers, including: ABI, Assembly (Inline), Bytecode, Calldata, Constructor, Custom Error, Delegatecall, Event, Fallback Function, Gas, Immutable, Library, Mapping, Memory, Modifier, Opcode, Payable, Receive Function, Require, Revert, Solidity, Storage, Struct and View Function.",
       },
       {
         type: "heading",
@@ -2259,7 +2259,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A standardized JSON description of a smart contract's functions, parameters, and return types, enabling external applications to correctly format calls to the contract.",
+        text: "A standard JSON description of a smart contract's functions, parameters and return types. External applications, such as a web frontend, use it to format calls to the contract correctly.",
       },
       {
         type: "heading",
@@ -2267,7 +2267,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "Solidity code written directly in Yul (a low-level intermediate language), used for gas optimization or operations not directly expressible in standard Solidity syntax.",
+        text: "Low-level code written inside a Solidity contract in Yul, an intermediate language close to the EVM. Developers use it to save gas or to do things that standard Solidity syntax can't express.",
       },
       {
         type: "heading",
@@ -2275,7 +2275,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "The compiled, low-level instructions that actually execute on the Ethereum Virtual Machine, produced by compiling Solidity (or other EVM-targeting languages) source code.",
+        text: "The compiled, low-level instructions that the Ethereum Virtual Machine actually runs. The compiler produces it from Solidity source code, or from another language that targets the EVM.",
       },
       {
         type: "heading",
@@ -2283,7 +2283,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A read-only, non-persistent data location for function parameters, more gas-efficient than memory for external function arguments since it avoids unnecessary copying.",
+        text: "A read-only data location for function inputs that lasts only for the call. For external function arguments it uses less gas than memory, because the data is not copied.",
       },
       {
         type: "heading",
@@ -2291,7 +2291,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A special function that executes exactly once, at contract deployment, typically used to set initial state variables.",
+        text: "A special function that runs exactly once, when the contract is deployed. It usually sets the starting values of state variables.",
       },
       {
         type: "heading",
@@ -2299,7 +2299,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A gas-efficient alternative to require/revert string messages (introduced in Solidity 0.8.4), defined with the `error` keyword and significantly cheaper than string-based revert messages.",
+        text: "A cheaper way to report a failure than a require/revert string message. Added in Solidity 0.8.4, custom errors are declared with the `error` keyword and cost much less gas than string-based revert messages.",
       },
       {
         type: "heading",
@@ -2307,7 +2307,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A low-level function call that executes the called contract's code in the context (storage, msg.sender, msg.value) of the calling contract — the mechanism underlying most proxy patterns.",
+        text: "A low-level call that runs another contract's code inside the calling contract's context: its storage, msg.sender and msg.value. Most proxy patterns are built on this mechanism.",
       },
       {
         type: "heading",
@@ -2315,7 +2315,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A mechanism for smart contracts to log data to the blockchain in a way that's efficiently searchable off-chain but not directly readable by other contracts, commonly used for off-chain indexing and frontend updates.",
+        text: "A way for a smart contract to write log data to the blockchain. Off-chain tools can search these logs efficiently, but other contracts cannot read them. Events are commonly used for off-chain indexing and frontend updates.",
       },
       {
         type: "heading",
@@ -2323,7 +2323,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A special function executed when a contract receives a call that doesn't match any other function signature, or when receiving plain Ether without data (if no receive function exists).",
+        text: "A special function that runs when a contract receives a call that matches none of its function signatures. It also runs when the contract receives plain Ether with no data and has no receive function.",
       },
       {
         type: "heading",
@@ -2331,7 +2331,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "The unit measuring computational effort required to execute operations on Ethereum, with each opcode having a defined gas cost, paid in ETH (or the native gas token on EVM-compatible chains).",
+        text: "The unit that measures the computing work needed to run operations on Ethereum. Each opcode has a set gas cost, paid in ETH or in the native gas token of an EVM-compatible chain.",
       },
       {
         type: "heading",
@@ -2339,7 +2339,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A variable type that can be set once during construction but is then baked directly into the contract bytecode (rather than stored in mutable storage), saving gas on subsequent reads.",
+        text: "A variable that is set once during construction and then written directly into the contract's bytecode instead of mutable storage. This saves gas every time it is read later.",
       },
       {
         type: "heading",
@@ -2347,7 +2347,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A reusable code module that can be linked to other contracts, either via internal functions (compiled directly into the calling contract) or external calls (separate deployed contract).",
+        text: "A reusable code module that other contracts can link to. Internal library functions are compiled into the calling contract. External ones are called on a separately deployed library contract.",
       },
       {
         type: "heading",
@@ -2355,7 +2355,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "Solidity's hash table data structure, mapping keys to values, commonly used for tracking balances, ownership, and other key-value relationships.",
+        text: "Solidity's hash table type, which links keys to values. Contracts commonly use mappings to track balances, ownership and other key-value relationships.",
       },
       {
         type: "heading",
@@ -2363,7 +2363,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A temporary, mutable data location that exists only during function execution and is cleared between external function calls — more expensive than calldata but cheaper than persistent storage.",
+        text: "A temporary, writable data location that exists only while a function runs and is cleared between external function calls. It costs more than calldata but less than persistent storage.",
       },
       {
         type: "heading",
@@ -2371,7 +2371,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A reusable code block that can be attached to function definitions to add precondition checks or wrap function execution with additional logic.",
+        text: "A reusable code block you attach to a function to add checks that must pass before it runs, or to wrap the function with extra logic.",
       },
       {
         type: "heading",
@@ -2379,7 +2379,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A single EVM instruction (like ADD, SSTORE, CALL), each with a specific gas cost, representing the lowest-level operations that smart contract bytecode is composed of.",
+        text: "A single EVM instruction, such as ADD, SSTORE or CALL. Each opcode has a set gas cost, and contract bytecode is built entirely from these lowest-level operations.",
       },
       {
         type: "heading",
@@ -2387,7 +2387,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A function modifier indicating the function can receive Ether along with its call, without which any attempt to send ETH to the function will revert.",
+        text: "A function modifier that lets a function accept Ether sent along with a call. Without it, any attempt to send ETH to the function will revert.",
       },
       {
         type: "heading",
@@ -2395,7 +2395,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A special function (introduced in Solidity 0.6.0) specifically for receiving plain Ether transfers without accompanying calldata.",
+        text: "A special function, introduced in Solidity 0.6.0, that handles plain Ether transfers sent with no calldata.",
       },
       {
         type: "heading",
@@ -2403,7 +2403,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A statement used for input validation and precondition checking, reverting the transaction (and refunding remaining gas) if the condition is false.",
+        text: "A statement that checks inputs and preconditions. If the condition is false, it reverts the transaction and refunds the remaining gas.",
       },
       {
         type: "heading",
@@ -2411,7 +2411,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "The mechanism by which a transaction is rolled back entirely, undoing all state changes within that transaction (and any nested calls), typically triggered by require/assert failures or explicit revert statements.",
+        text: "The way a transaction is rolled back in full. It undoes every state change in the transaction, including any nested calls. A revert is usually triggered by a failed require or assert, or by an explicit revert statement.",
       },
       {
         type: "heading",
@@ -2419,7 +2419,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "The dominant high-level programming language for writing Ethereum smart contracts, compiled down to EVM bytecode.",
+        text: "The leading high-level programming language for writing Ethereum smart contracts. It compiles down to EVM bytecode.",
       },
       {
         type: "heading",
@@ -2427,7 +2427,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "The persistent data location where contract state variables are permanently stored on the blockchain, the most expensive data location for both reads and writes.",
+        text: "The permanent data location where a contract's state variables are stored on the blockchain. It is the most expensive data location, for both reads and writes.",
       },
       {
         type: "heading",
@@ -2435,7 +2435,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A function modifier indicating the function reads but doesn't modify contract state, allowing it to be called without a transaction (no gas cost) when queried directly.",
+        text: "A function modifier that marks a function as read-only: it reads contract state but doesn't change it. Called directly rather than in a transaction, it costs no gas.",
       },
     ],
 
@@ -2480,7 +2480,7 @@ export const glossary = [
     content: [
       {
         type: "featuredAnswer",
-        text: "A comprehensive glossary of security incident response and smart contract attack terms including: Access Control Vulnerability, Attack Vector, Audit Trail, Backdoor, Bug Bounty Triage, Business Logic Vulnerability, Circuit Breaker, Dependency Risk, Draining Attack, Emergency Response Team, Exploit, Flash Loan Attack, Front-End Hijacking, Gas Griefing, Governance Attack, Hot Patch, Incident Report, Logic Bomb, Minimum Viable Pause, Post-Mortem, Price Oracle Manipulation, Protocol Pause, Re-entrancy Guard, Responsible Disclosure, Sandwich Attack, Slippage Attack, Upgrade Key Compromise, Vulnerability Disclosure Window, War Room, and White Hat.",
+        text: "Definitions of the security incident response and smart contract attack terms teams need during an incident, including: Access Control Vulnerability, Attack Vector, Audit Trail, Circuit Breaker, Emergency Response Team, Exploit, Flash Loan Attack, Governance Attack, Incident Report, Post-Mortem, Price Oracle Manipulation, Protocol Pause, Re-entrancy Guard, Responsible Disclosure, Sandwich Attack, Slippage Attack, War Room and White Hat.",
       },
       {
         type: "heading",
@@ -2488,7 +2488,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A security flaw where privileged functions (admin, mint, pause) lack proper access checks, allowing unauthorized callers to execute them.",
+        text: "A security flaw in which privileged functions, such as admin, mint or pause, lack proper access checks. Unauthorized callers can then run them.",
       },
       {
         type: "heading",
@@ -2496,7 +2496,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "The specific path or method an attacker uses to exploit a vulnerability — e.g., 'reentrancy via fallback function' or 'flash loan price manipulation of oracle.'",
+        text: "The specific path or method an attacker uses to exploit a vulnerability. Examples: 'reentrancy via fallback function' or 'flash loan price manipulation of oracle.'",
       },
       {
         type: "heading",
@@ -2504,7 +2504,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "An immutable, chronological record of all actions and state changes, used for forensic investigation after an incident.",
+        text: "A permanent, time-ordered record of every action and state change. Investigators use it to reconstruct what happened after an incident.",
       },
       {
         type: "heading",
@@ -2512,7 +2512,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "An emergency pause mechanism that halts contract functionality when triggered, providing time to assess and respond to an attack.",
+        text: "An emergency pause switch that stops contract functions when triggered. It gives the team time to assess an attack and respond.",
       },
       {
         type: "heading",
@@ -2520,7 +2520,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A pre-designated group with clear authority and process to respond to smart contract incidents — defined before any incident, not assembled ad hoc during one.",
+        text: "A group named in advance, with clear authority and a set process, that responds to smart contract incidents. It is defined before any incident, not pulled together on the spot during one.",
       },
       {
         type: "heading",
@@ -2528,7 +2528,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A specific technique leveraging a vulnerability to extract value or cause unauthorized state changes. Note: in security, 'exploit' refers to the method, not just the vulnerability.",
+        text: "A specific technique that uses a vulnerability to extract value or force unauthorized state changes. In security, 'exploit' means the method of attack, not just the weakness itself.",
       },
       {
         type: "heading",
@@ -2536,7 +2536,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "An attack using uncollateralized borrowing (available within a single transaction) to amplify the attacker's effective capital for market manipulation or protocol exploitation.",
+        text: "An attack funded by a flash loan: an uncollateralized loan that is borrowed and repaid within a single transaction. The loan multiplies the attacker's working capital, which they use to manipulate markets or exploit a protocol.",
       },
       {
         type: "heading",
@@ -2544,7 +2544,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "An attack exploiting a protocol's governance mechanism to pass malicious proposals — typically using borrowed voting power (flash loan governance attack) or accumulating tokens for this purpose.",
+        text: "An attack that abuses a protocol's governance process to pass a malicious proposal. Attackers typically borrow voting power (a flash loan governance attack) or buy up enough tokens to win the vote.",
       },
       {
         type: "heading",
@@ -2552,7 +2552,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A structured post-mortem document (often public for transparent DeFi protocols) detailing what happened, root cause analysis, affected amounts, and remediation steps taken.",
+        text: "A structured post-mortem document covering what happened, the root cause, the amounts affected and the fixes made. Transparent DeFi protocols often publish theirs.",
       },
       {
         type: "heading",
@@ -2560,7 +2560,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A detailed analysis conducted after an incident, focused on understanding root cause and systemic improvements rather than assigning blame.",
+        text: "A detailed review held after an incident. It focuses on finding the root cause and improving systems, not on assigning blame.",
       },
       {
         type: "heading",
@@ -2568,7 +2568,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "Temporarily distorting an asset's reported price (via flash loans, sandwich attacks, etc.) to exploit protocols that rely on that price for collateral, liquidation, or settlement calculations.",
+        text: "Briefly distorting an asset's reported price, for example with flash loans or sandwich attacks. The attacker then exploits protocols that rely on that price for collateral, liquidation or settlement calculations.",
       },
       {
         type: "heading",
@@ -2576,7 +2576,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "Halting specific or all protocol functions via an authorized pause mechanism, typically activated by a multi-sig guardian role in response to an attack or critical vulnerability.",
+        text: "Stopping some or all of a protocol's functions through an authorized pause mechanism. A multi-sig guardian role usually triggers it in response to an attack or critical vulnerability.",
       },
       {
         type: "heading",
@@ -2584,7 +2584,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A defense mechanism preventing re-entrancy attacks, implemented via OpenZeppelin's ReentrancyGuard contract or manually via a locked state variable.",
+        text: "A defense against re-entrancy attacks, in which a contract is called back before its first call finishes. It is implemented with OpenZeppelin's ReentrancyGuard contract or by hand with a lock state variable.",
       },
       {
         type: "heading",
@@ -2592,7 +2592,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "The practice of privately reporting a discovered vulnerability to the affected protocol before public disclosure, allowing time for patching — the ethical standard in security research.",
+        text: "Reporting a newly found vulnerability privately to the affected protocol before making it public, so the team has time to patch it. It is the ethical standard in security research.",
       },
       {
         type: "heading",
@@ -2600,7 +2600,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A form of market manipulation where an attacker front-runs a large trade (buying before it) and back-runs it (selling after) to extract value from the manipulated price movement.",
+        text: "Market manipulation in which an attacker buys just before a large trade (front-running) and sells just after it (back-running). The attacker profits from the price movement the victim's trade causes.",
       },
       {
         type: "heading",
@@ -2608,7 +2608,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "Exploiting a user's set slippage tolerance to extract maximum value, often combined with sandwich attacks.",
+        text: "An attack that exploits the slippage tolerance a user sets (the largest price change they will accept on a trade) to extract as much value as possible. It is often combined with a sandwich attack.",
       },
       {
         type: "heading",
@@ -2616,7 +2616,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "The emergency coordination space (typically a private Discord or Telegram channel) where the incident response team assembles during an active attack to coordinate response actions.",
+        text: "The emergency coordination channel, typically a private Discord or Telegram group, where the incident response team gathers during an active attack to coordinate its response.",
       },
       {
         type: "heading",
@@ -2624,7 +2624,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A security researcher who discovers and responsibly discloses vulnerabilities for bug bounties or to protect protocols, as opposed to black hats who exploit vulnerabilities for profit.",
+        text: "A security researcher who finds vulnerabilities and discloses them responsibly, for bug bounties or to protect protocols. Black hats, by contrast, exploit vulnerabilities for profit.",
       },
     ],
 
@@ -2669,7 +2669,7 @@ export const glossary = [
     content: [
       {
         type: "featuredAnswer",
-        text: "A comprehensive glossary of DeFi protocol terms including: Basis Trade, Bribing (Gauge Bribing), Carry Trade, Delta Neutral, Dynamic Fees, Fee Switch, Funding Rate, Gauge (Curve/Balancer), Haircut, Health Factor, Impermanent Loss, Interest Rate Model, LMSR, Maturity Mismatch, MEV Arbitrage, Peg Stability Module, Pool 2, Price Impact, Real Yield, Rebalancing Bot, Reserve Factor, Slippage Tolerance, Soft Liquidation, Staking Derivative, TWAP, TVL, Utilization Rate, Vampire Attack, and veToken.",
+        text: "A comprehensive glossary of DeFi protocol terms including: Basis Trade, Bribing (Gauge Bribing), Carry Trade, Delta Neutral, Fee Switch, Funding Rate, Gauge (Curve/Balancer), Health Factor, Impermanent Loss, Interest Rate Model, Peg Stability Module, Price Impact, Real Yield, Reserve Factor, Slippage Tolerance, Soft Liquidation, Vampire Attack and veToken.",
       },
       {
         type: "heading",

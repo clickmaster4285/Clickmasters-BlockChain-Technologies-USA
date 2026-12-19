@@ -1,514 +1,420 @@
-# Final remediation report: clickmastersblockchaintechnologies.com
+# Final remediation report: content and on-page SEO
+**Site:** clickmastersblockchaintechnologies.com · **Repository:** `D:\blockchain tech` (branch `updated-pages`) · **Date:** 19 December 2026
 
-- **Date:** 19 December 2026
-- **Scope:** the Blockchain Technologies site only (repository `D:\blockchain tech`, Next.js 16 App Router).
-- **Baseline:** the crawl audit of 16 December 2026, quoted in the brief. That crawl covered 217 pages. The site now has 557 sitemap URLs.
-- **Companion file:** `reports/owner-and-marketing-pack-blockchain.md` (directory research, case-study briefs, author request, outreach list).
+The previous report (technical pass: HTML weight, ERP cache tags, duplicate comparison merges) is archived unchanged at [reports/archive/final-remediation-audit-blockchain-2026-12-19-technical-pass.md](archive/final-remediation-audit-blockchain-2026-12-19-technical-pass.md).
 
 ## How to read this report
 
-**Measurements.** All "after" figures come from a local production build (`npm run build`, then `next start -p 3110`), crawled through all 557 sitemap URLs. "Before (local)" is the same crawl on the build just before this pass. The brief's 16 December figures come from the live site, which runs an **older build** than this repository.
-
-**What was not done:**
-
-- Nothing was deployed. The live site changes only after the owner deploys this code.
-- No Git operations, apart from one accidental read-only `git diff --stat` in the previous pass.
-- No server, DNS, SSL, PM2 or caching changes.
-- No directory submissions or outreach.
-
-**Earlier passes on the same baseline (16–19 Dec).** Three earlier passes in this repository fixed:
-
-- the H1s;
-- most of the image weight;
-- the external links;
-- the comparison hub;
-- the Organization entity;
-- the GTM and framer-motion JavaScript.
-
-They are summarised where they answer this brief, and are marked "earlier pass".
-
----
+- **Code-level validation only.** Every "after" number comes from a local production build (`npm run build`, build #15) served with `next start` on port 3110. Nothing was deployed. No production crawl has been run against these changes, and none is claimed to pass.
+- **No crawler export was available**, in the repository or elsewhere on the machine. So I did not use the brief's URL counts as a list of URLs. Instead I re-implemented each check (readability, H1/H2 length and duplication, alt text, image size attributes, image bytes, outlinks, description and title pixel widths) and ran it against the local build and the live site (read-only GET requests). Where my reproduced count differs from the brief's count, both are shown.
+- **The live site is an older deployment.** Its HTML still has the long H1s, 5 titles over 561 px, 25 descriptions over 985 px and full-size images, all of which are already fixed in source. Most of the crawl findings describe production, not the current code (see H).
+- Thresholds used: Flesch Reading Ease (FRE) < 30 = "very difficult", 30–49 = "difficult" (scored on prose only: paragraphs, list items, table cells and captions inside `<main>`, excluding code blocks); low content < 200 words; title limit 561 px (Arial 20 px); description limit 985 px (Arial 14 px), both measured in Chrome canvas.
 
 ## A. Executive summary
 
-### Fixed and verified on the local build
-
-| Area | Result |
-|---|---|
-| Titles and descriptions | All 16 listed titles are now specific and at most 60 characters (earlier pass). Site-wide: 0 missing, 0 duplicate, 0 over 60 characters or 561 px. One new meta description was added for the case-study template. |
-| H1 headings | 0 of 557 pages have an H1 over 70 characters; every page has exactly one H1 (earlier pass, reverified). |
-| HTML size | Pages over 300 KB: **39 → 30** this pass; 54 in the 16 Dec live crawl. Max **409.9 → 395.0 KB** (784.7 KB live). Median **190.7 → 181.7 KB**. Mean saving this pass: **9.5 KB per page**. No content, links or structured data were removed. |
-| Templates with placeholder text | No lorem ipsum existed. The bracketed fields are genuine fill-in fields. Both templates now explain how to fill them in. The case-study template gained the missing "Technology stack", "Lessons learned" and "Evidence and approvals" sections that its page promised. An unverified business claim and a payment split presented as fact were corrected. |
-| Broken "Download" buttons | 19 templates showed a "Download …" button that led to the /templates index, and no download exists. The button now goes to the on-page template, which has a working copy button, and says so. |
-| Internal links | /tools/category/checklist: **2 → 6** unique inlinks. /blogs/how-to-evaluate-rwa-tokenization-platform-provider: **3 → 4**. Content pages with fewer than 3 inlinks: 0. |
-| Images | 18 of 927 image sources are over 100 KB, and next/image resizes all 18 to 97 KB or less on delivery (earlier pass, reverified). |
-| External links | All 1,915 unique external URLs rechecked. 3 genuinely broken links were replaced. The other failures were bot protection, rate limits or timeouts, and were kept (earlier pass). |
-| Organization entity | Parent (Clickmasters), founder, parent sameAs and address, and the sister practices are in the schema and visible on the site, using owner-confirmed facts only (earlier pass). |
-| Mobile JavaScript | Lighthouse unused JavaScript is **45 KB** (151 KB on the same local method before GTM was deferred and framer-motion removed from the homepage). |
-
-### Still unresolved
-
-| Item | Status |
-|---|---|
-| Server response times (42 URLs over 1 s live) | **Not reproducible in the application.** Every listed route renders in 0.030–0.067 s locally. This is a server, hosting or caching issue: owner and server access needed (E1). |
-| Redirect time (about 630 ms) | The https apex has no redirect, and internal links never trigger one. The remaining cost is server-level: http→https, www and trailing slash (E2). |
-| 30 pages still over 300 KB | They are 6,000–8,700-word pages. About 57% of each page is the React Server Components (RSC) payload, which carries the page's own text a second time (E3). |
-| Owner-dependent business information | Address and social profiles for the blockchain practice, authors, case-study evidence, directory profiles, backlinks (section D). |
-
----
-
-## B. Implementation log
-
-### B1. HTML document size
-
-**Affected:** all 557 pages, and most heavily the 16 pages the brief lists.
-
-**Root cause (traced in the rendered HTML).** I decoded the RSC payload of the heaviest page, /services/asset-tokenization-platform (409.9 KB):
-
-| Component | Size |
-|---|---|
-| The payload (`self.__next_f`) | 215.8 KB, 51% of the document |
-| Text outside scripts (the server-rendered HTML) | 162 KB |
-| JSON-LD | 10 KB in the HTML plus 12 KB repeated in the payload |
-| Footer | 13.9 KB of HTML |
-| Header | 8.5 KB of HTML |
-| `className` strings in the payload | 26.4 KB |
-
-The payload is the App Router's serialized copy of every server-rendered element, so page weight grows with content length. The avoidable part was the long utility-class strings repeated many times per page:
-
-| String | Repeats per page | Length | Appears in |
-|---|---|---|---|
-| Footer link class | 46 | 107 characters | HTML and payload, every page |
-| Table header cell class | 44 | 25 characters | — |
-| Table wrapper class | 14 | 75 characters | — |
-| Diagram figure class | 9 | 122 characters | — |
-
-**Files modified:**
-
-- `app/styles.css`: new component classes `cp-th`, `cp-tbl`, `cp-fig` and `ft-link`, in the existing `@layer components` block. They apply exactly the same utilities as before.
-- `components/content-page/Blocks.tsx`: the table, header-cell and figure elements use those classes. `group` stays on the figure.
-- `components/landing/Footer.tsx`: the link class constant is now `ft-link`. Prettier also wrapped one existing long line.
-
-**Why this approach:** it is the same pattern the earlier pass used for the `cp-*` section classes. It needs no new dependency and removes no content.
-
-**Validation:**
-
-- Full crawl before and after; see section C.
-- The compiled CSS contains the new classes.
-- At 390 px and 1280 px, the footer and content tables render as before, with no horizontal page overflow.
-
-**Tried and reverted.** For template pages, I tried two things:
-
-1. passing slimmed objects to the client components (TemplateHero, TemplatePreview);
-2. rendering the preview on the server.
-
-Neither helped:
-
-- Rendering the preview on the server **grew** the template pages by about 35–40 KB, because its heavily styled markup then appeared in the payload too.
-- Slimmed props made no measurable difference, because the RSC payload already serializes an object shared by several client components only once.
-
-Both changes were fully reverted, so the template renderer files are back to their original code.
-
-### B2. Template pages with placeholder content
-
-**Affected:**
-
-- /templates/blockchain-scope-document-template
-- /templates/blockchain-case-study-template
-
-**Root cause:**
-
-- No lorem ipsum exists. The "placeholder" findings are the bracketed fill-in fields (for example `[Company Name]`, `$[X]`), which are the purpose of a template, but the pages never told readers to replace them.
-- The case-study template's page advertised "Technology stack" and "Lessons learned", and neither section existed.
-- The scope template stated that it "is used in every Clickmasters Blockchain Technologies engagement". That is unverified.
-- Its 25% × 4 payment schedule was presented as the template's fixed terms.
-
-**Files modified:**
-
-- `data/templates.js`.
-  - **Scope template:**
-    - The unverified claim was replaced with "Replace the bracketed fields and the example milestones with your own project's details" in the excerpt and the hero.
-    - A "How to use this template" paragraph was added.
-    - The payment schedule is labelled as an example.
-    - The featured answer no longer states the split as fixed.
-  - **Case-study template:**
-    - A "How to use this template" paragraph was added. It says to use only sourceable figures, to get written approval, and to delete unsupported rows.
-    - New sections: "Solution and technology stack", "Lessons learned" and "Evidence and approvals". All of them are fill-in fields; no business facts were invented.
-- `config/description-overrides.ts`: a specific meta description for the case-study template (152 characters). It replaced the generic excerpt.
-
-**Validation:**
-
-- The rendered pages show the new sections.
-- The descriptions are unique and at most 155 characters (`check:titles` and the crawl).
-- `npm run test:seo` passes.
-
-**Not changed:** /templates/technical-scope-document-template is a second scope-document template with a similar title. Merging it would mean a URL change, so it is listed in E5.
-
-### B3. "Download" buttons that downloaded nothing
-
-**Affected:** the 19 templates whose CTA said "Download the … Template".
-
-**Root cause:** `getTemplateCTA()` in `lib/templates.ts` sent every secondary CTA to `/templates`. No template has a downloadable file.
-
-**Files modified:** `lib/templates.ts`. When the CTA text starts with "Download", the button now:
-
-- reads "View and copy the full template";
-- links to `#template`, the on-page preview with its working "Copy Structure" button.
-
-An explicit `secondaryHref` in the data still takes precedence.
-
-**Why:** the button promised a file that does not exist, which is a broken user journey. This fixes it in the one shared function instead of in 19 data entries.
-
-**Validation:** in a headless browser, the button reads "View and copy the full template" and links to "#template" on all 3 template pages tested.
-
-### B4. Internal links for weakly connected pages
-
-| URL | Root cause | Change | Inlinks before → after |
-|---|---|---|---|
-| /tools/category/checklist | The 5 checklists never linked to their own category page; only /tools and /tools/page/2 did. | `components/tools/ToolSidebar.tsx`: the sidebar's "Category" value links to `/tools/category/<slug>`, but only when that category is in `INDEXABLE_LISTING_CATEGORIES`. Other category URLs 301 to /tools, so the link never points at a redirect. | 2 → **6** (from the 4 legacy checklist pages) |
-| /blogs/how-to-evaluate-rwa-tokenization-platform-provider | Only the guides hub, the blog index and one service page linked to it. | `content/real-estate-tokenization-platform-seo/11-page-content.md` and `data/content-pages/real-estate-tokenization-platform.json`: one sentence after "You own the code…", pointing readers who are comparing white-label platforms or build partners to the evaluation guide. Descriptive anchor. | 3 → **4** |
-| /resources/blockchain-guides | Linked from 4 hubs (Insights, Research Reports, /resources, /blogs) and from the main menu, whose panels render on hover. | **No change.** It is not a menu heading, so a sitewide footer link would be artificial. 4 contextual hub links are appropriate. | 4 → 4 |
-| /tools/page/2 | A legitimate pagination page (tools 7–10), with a self canonical, indexable and linked from /tools. | **No change.** No filler added, as the brief requires. Its 139 words of main content are the tool cards themselves. | 1 → 1 |
-
-**Validation:** full crawl inlink counts (section C), and 0 orphans.
-
-### B5. Titles and meta descriptions (earlier pass, reverified)
-
-All 16 URLs listed in the brief now live under `/services/`. (`/service/*` 301s to `/services/*` in middleware, a redirect made earlier at the owner's request.)
-
-Their titles are specific, lead with the topic, and are at most 60 characters. For example:
-
-- "Crypto Payment Gateway Development | Clickmasters" (49 characters)
-- "How to Integrate Ledger & Trezor in Web3 Apps | Clickmasters" (60 characters)
-
-Site-wide: 0 missing, 0 duplicate, 0 over 60 characters or 561 px, and every description is unique and at most 155 characters.
-
-No titles were changed in this pass. None had a clear problem left.
-
-### B6. H1 hierarchy (earlier pass, reverified)
-
-- 0 pages have an H1 over 70 characters.
-- Every page has exactly one H1.
-- The 16 listed pages have H1s of 58–68 characters, each naming the page topic.
-
-### B7. Images (earlier pass, reverified)
-
-Earlier work:
-
-- `<picture>` sources default to a 1280 px WebP, with a 1280/1920/3840 srcset and AVIF sources.
-- 32 AVIF and 12 WebP fallbacks were generated.
-- Case-study covers are written as AVIF and WebP.
-
-Current state:
-
-- 18 of 927 unique image sources are over 100 KB, and all 18 are served through next/image. Their delivered bytes were measured at 97 KB or less.
-- No image paths changed.
-
-### B8. External links (earlier pass)
-
-All 1,915 unique external URLs were rechecked, first with Node, then with curl using a browser user agent, then with a separate web fetcher.
-
-| Classification | Count | Action |
-|---|---|---|
-| Redirect with a working final page | 450 | Kept |
-| Bot-blocked (Cloudflare or Akamai 403) | 94 | Kept; several confirmed to load |
-| Bot-gated redirect (ecfr.gov, federalregister.gov) | — | Kept |
-| Rate-limited (coindesk.com, 429) | 4 | Kept |
-| Timeout or geo-restricted (state legislature sites, gaslimit.pics, FIFA Collect blog) | 10 | Kept; recheck in January |
-| Genuinely broken (soft 404) | 3 | Replaced (below) |
-
-The 3 replacements:
-
-- **mrets.org/hourlydata → cleancounts.org/granular.html.** The energy page's text was corrected to match the new source.
-- **sherlock.xyz/solutions/sherlock-shield → sherlock.xyz.** The text now advises confirming current Sherlock coverage before relying on it.
-- **docs.safe.global/home/what-is-safe → docs.safe.global/advanced/smart-account-overview.**
-
-### B9. Organization entity (earlier pass)
-
-Files: `config/company.ts`, `lib/structured-data.ts`, `app/about/page.tsx`, `components/landing/Footer.tsx`, `public/llms.txt`.
-
-What is emitted:
-
-- `parentOrganization`: Clickmasters, @id `https://clickmasters.pk#Organization`, with `founder` Amjad Khan.
-- The parent's own published sameAs (Facebook, LinkedIn, YouTube, Pinterest) and its Islamabad PostalAddress, attached to the parent node.
-- `subOrganization`: the two AI practices, using the @ids their own sites publish.
-
-Every fact is owner-confirmed (19 Dec 2026).
-
-Deliberately left empty:
-
-- The blockchain Organization's own `sameAs` stays empty, because it has no confirmed profiles of its own.
-- It has no address, because none is published for this practice.
-
-### B10. Mobile JavaScript and comparison tables (earlier pass)
-
-- `app/layout.tsx`: the GTM library loads on first interaction or 4 s after load. Same container; dataLayer events still push.
-- `components/landing/Reveal.tsx`: CSS transitions instead of framer-motion.
-- `app/comparison/hub-view.tsx`: unique guide labels.
-- `components/content-page/Blocks.tsx`: tables with 5 or more columns get more width below `md`. On mobile, the median row height of the hub table fell from 269 to 197 px.
-
-### B11. Server response times: investigation only
-
-These are the routes the brief prioritised, measured on the local production server with the same crawler:
-
-| Route | Local TTFB |
-|---|---|
-| /services/crypto-payment-gateway-development | 0.030 s |
-| /howto/how-to-integrate-chainlink-vrf | 0.049 s |
-| /industries/blockchain-development-media | 0.032 s |
-| /blogs/how-to-evaluate-rwa-tokenization-platform-provider | 0.061 s |
-| /howto/how-to-launch-a-token | 0.067 s |
-| /blogs/integrate-ledger-trezor-web3-app | 0.045 s |
-| /services/blockchain-development-services | 0.047 s |
-
-Across all 557 pages: median 0.042 s, max 0.118 s, 0 over 1 s.
-
-What the code shows:
-
-- These pages are statically generated (589 static pages at build).
-- There is no database. The only external data is the ERP/CMS API, which is cached (below).
-- Middleware only issues 301 redirects and rewrites listing-filter URLs. It makes no network calls.
-
-There is one request-time data path, and it was traced:
-
-- Every page's metadata reads published ERP edits (`createPageMetadata` → `withEditedPageSeo` in `lib/cms/erp-edits.ts`).
-- These reads are cached for 86,400 s under **one shared tag**, `erp-edited-pages`.
-- `/api/cms-live` is polled by every open visitor tab (`components/cms/ErpPageEdits.tsx`). When the fresh ERP data for the polled path differs from the cached copy, it calls `revalidateTag("erp-edited-pages", { expire: 0 })`.
-- So a single ERP publish on any one page expires that tag on every page. Each page is then rendered from scratch on its next request, including an ERP call with a 4-second timeout.
-
-Local test:
-
-1. Pages warm: 15–43 ms.
-2. Called `/api/cms-live` for two paths with no ERP edits. It returned `edits: null`, no purge happened, and pages stayed at 7–24 ms.
-
-A real publish could not be triggered locally, so whether this caused the live 1-second responses is **unproven**.
-
-The other likely causes are in the hosting layer: building in place while serving (see E1), cold ISR revalidation, or server resources.
-
-**No application change was made**, because none is supported by measured behaviour. The per-path tag recommendation is in E1.
-
----
-
-## C. Before-and-after evidence
-
-### C1. HTML size, pages listed in the brief (KB)
-
-| URL | Before (local) | After (local) | Words |
-|---|---|---|---|
-| /services | 280.0 | 271.0 | 4,002 |
-| /services/crypto-wallet-development | 404.2 | 390.1 | 8,472 |
-| /services/asset-tokenization-platform | 409.9 | 395.0 | 8,703 |
-| /howto/how-to-launch-a-token | 374.1 | 358.7 | 7,688 |
-| /services/cosmos-sdk-appchain-development | 388.0 | 374.3 | 8,255 |
-| /services/crypto-exchange-development | 336.6 | 324.1 | 6,886 |
-| /comparison/hardhat-vs-foundry | 337.8 | 325.1 | 6,548 |
-| /services/defi-development-company | 357.5 | 343.5 | 7,657 |
-| /process/smart-contract-audit-process | 331.1 | 316.9 | 6,663 |
-| /services/nft-development-company | 318.8 | 306.3 | 6,710 |
-| /services/blockchain-development-services | 341.0 | 329.0 | 8,289 |
-| /services/smart-contract-development | 338.9 | 325.6 | 7,500 |
-| /services/dapp-development | 312.0 | **299.1** | 6,068 |
-| /services/enterprise-blockchain-solutions | 305.6 | **293.9** | 6,914 |
-| /resources/top-blockchain-conferences | 285.6 | 274.6 | 5,111 |
-| /industries/blockchain-development-gaming | 310.3 | **297.9** | 7,245 |
-| /templates/blockchain-case-study-template | 227.7 | 265.7 | 1,416 (+3 new sections) |
-
-Notes on the table:
-
-- **Bold** marks pages that dropped below 300 KB.
-- The case-study template grew because about 580 words were added. The template renderer shows the content twice by design (document plus "Live Preview"), and each copy is also in the payload.
-- The 16 Dec live crawl measured /service/* URLs with up to 784.7 KB. Those pages were already 280–410 KB in this repository before this pass, after the earlier `cp-*` class work.
-
-### C2. Site-wide (557 URLs)
-
-| Metric | 16 Dec live baseline | Before this pass (local) | After (local) |
-|---|---|---|---|
-| Pages over 300 KB | 54 (of 217) | 39 | **30** |
-| Median / max HTML | 207.6 / 784.7 KB | 190.7 / 409.9 KB | **181.7 / 395.0 KB** |
-| Response over 1 s | 42 | 0 (max 0.112 s) | 0 (max 0.118 s) |
-| H1 over 70 characters | 16 | 0 | 0 |
-| Title over 60 characters / duplicate / missing | "several long" | 0 / 0 / 0 | 0 / 0 / 0 |
-| Pages under 200 words | 1 | 0 | 0 (minimum 445) |
-| Content pages with fewer than 3 inlinks | 3+ | 1 (/tools/category/checklist) | **0** (8 pagination pages remain, by design) |
-| Images over 100 KB | 77 | 18/927 (all resized by next/image) | 18/927 |
-| Orphans / non-200 / non-self canonicals | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
-| Noindex URLs in sitemap | 0 | 0 | 0 |
-
-### C3. Lighthouse 13.9.1 mobile, homepage, local build, 3 runs
-
-| Metric | Brief baseline (PageSpeed, live) | After (local Lighthouse) |
-|---|---|---|
-| FCP | 1.7 s | 1.77–1.81 s |
-| LCP | 1.7 s | 1.77–1.81 s |
-| CLS | 0.002 | 0.000 |
-| Speed Index | 3.4 s | 3.30–3.55 s |
-| TTI | 4.7 s | 4.20–4.26 s |
-| TBT | 57 ms | 1,111–1,572 ms (simulated) |
-| Unused JavaScript | about 76 KB | **45 KB** |
-| Redirect time | about 630 ms | 0 (no redirect on the apex) |
-
-These are **not comparable lab conditions**: local Lighthouse on this machine versus PageSpeed Insights on the live site. Local TBT under simulated throttling has been 1.1–2.7 s on every build, including before any change. It reflects this machine's simulation, not a regression. The unused-JavaScript and redirect figures are directly attributable to the code. Score: 71–74.
-
-**Independent PageSpeed verification on the live site is still needed after deployment.**
-
-### C4. Structured data
-
-| Check | Result |
-|---|---|
-| JSON-LD parse errors | 0 of 557 pages |
-| `npm run test:seo` | 1,197 checks passed, 0 failed, 0 warnings |
-| FAQPage | 311 pages; 0 schema questions or answers missing from the visible text |
-| Article | 211 pages, all with datePublished |
-| BreadcrumbList | Every inner page |
-| Organization | Includes parentOrganization with @id, founder, sameAs, address and subOrganization |
-
-### C5. Build and test results (this pass)
-
-| Command | Result |
-|---|---|
-| `npx tsc --noEmit` | Exit 0 |
-| `npm run build` (#8–#11) | Exit 0. Compiled successfully; 589 static pages. |
-| `npm run test:seo` | 1,197 passed, 0 failed, 0 warnings |
-| `npm run check:titles` | 557 pages: 0 duplicates, missing, over 60 characters, over 561 px or without the brand |
-| `npx eslint` on the changed files | No errors on changed lines. Pre-existing: Prettier at `config/description-overrides.ts` lines 147, 148 and 290; the missing `@next/next/no-img-element` rule definition (Blocks.tsx:216); react-refresh warnings. |
-| Full crawl (557 URLs) | As in C2 |
-| Headless browser, 390 px and 1280 px | No horizontal page overflow. Tables scroll inside their cards. Footer renders. |
-| Headless browser, template pages | New sections and CTA verified. The "Copy Structure" clipboard read-back is empty in headless Chrome both before and after (no clipboard access there). The button code is unchanged. |
-
----
-
-## D. Remaining owner-dependent work
-
-| Item | What is needed | Who |
-|---|---|---|
-| Verified address | Whether any address should be published for the blockchain practice. Today: none on the site; the parent's Islamabad address sits on the parent node only. Note that directories show conflicting locations: Austin (GoodFirms), Rawalpindi (Clutch) and Islamabad (Crunchbase). | Owner |
-| Founder and parent company | **Confirmed by the owner on 19 Dec 2026** (Clickmasters; founder Amjad Khan). Already implemented. Nothing further needed unless it changes. | — |
-| Official social profiles | Profiles belonging to the blockchain practice, for its `sameAs`. Only the parent's profiles are used today. | Owner |
-| Directory profiles | Clutch, GoodFirms, Crunchbase, DesignRush and Cryptwerk. Decide between separate profiles and the parent's; resolve the founding year (2015/2016 shown versus 2022 confirmed); claim the unclaimed Clutch UK profile; set rates and team size; confirm crypto acceptance. The profile copy is ready in the owner pack. | Owner, then Marketing |
-| Case-study evidence | The 20 case studies are labelled illustrative. Three briefs and an evidence checklist are in the owner pack. | Owner |
-| Named authors | All 211 articles use the Organization as author. The author request is in the owner pack. | Owner |
-| Outreach and backlinks | DA 2; 6 backlinks. 28 researched prospects in the owner pack. A backlink export is needed to classify the existing links. | Marketing |
-| Analytics | GTM container GTM-M72R29ZN has no tags, so no data is collected. | Owner or Marketing |
-
----
-
-## E. Outstanding issues
-
-| # | Issue | Why not fixed | Needs | Exact next action |
+| Finding (brief) | Brief count | Reproduced before (local) | After (local build #15) | Status |
 |---|---|---|---|---|
-| E1 | 42 URLs over 1 s (live). **Code part done (section F1).** | Locally the application renders every route in 0.118 s or less. One code path can make every page render from scratch on the live site: the site-wide ERP-edits purge (B11). It could not be proven without a real ERP publish. | Server access (logs), then developer | 1. Check the server logs: do the slow responses follow ERP publishes or `/api/cms-live` calls, or a build running in place while serving? 2. If they follow ERP activity, give each path its own cache tag (for example `erp-edits:<path>`), so one edit expires only its own page. 3. Check server CPU and memory, and add a CDN or HTTP cache for static HTML. 4. Re-crawl afterwards. |
-| E2 | About 630 ms redirect, and the www certificate | The http→https, trailing-slash and www redirects are nginx-level. www serves another site's certificate. | Server access | Install a certificate covering www. 301 www and http to the https apex in a single hop. Add HSTS. |
-| E3 | 30 pages still over 300 KB | The remaining weight is the page text, carried in both the HTML and the RSC payload. Cutting it means removing content (not allowed) or a larger refactor. | Developer time | Convert the long static sections of the content-page template to a rendering path that does not duplicate them in the payload (server-only static HTML), and test the hydration impact. Of the 30, 11 are services and 11 are blogs, at 6,000–8,700 words each. |
-| E4 | Template pages show their content twice | **Done (section F2).** | — | — |
-| E5 | Two scope-document templates | **Resolved without a merge (section F3).** They are complementary, so they were differentiated instead. | — | — |
-| E6 | Overlapping comparison guides | **Done (section F3).** 3 guides consolidated with 301s; 1 pair kept and differentiated. | — | — |
-| E7 | Live site runs an older build | Deployment is out of scope. | Server access | Deploy this build, then re-run the crawl and PageSpeed on the live site to verify sections C2 and C3 independently. |
-| E8 | 10 external links timing out (geo or TLS) | Not proven dead. | Time | Recheck in January and replace any confirmed dead. |
-| E9 | Lighthouse TBT under simulation | Hydration cost of the homepage's client sections. | Developer time | Convert Services, Dominate, Comparison, Process and FAQ to server components with small client islands. |
+| Low content | 1 | 3 paginated listings (/locations/page/3, /faqs/page/2, /tools/page/2) | Same 3 | Intentional: pagination pages with card grids. Not padded. |
+| Readability, very difficult | 10 URLs | 123 pages < 30 (bottom 10 targeted as "very difficult") | 67 pages < 30; targeted 10: mean FRE 8.8 → 36.3 | Rewritten (see B) |
+| Readability, difficult | 46 URLs | 288 pages 30–49 (next 46 lowest targeted) | Targeted 46: mean FRE 18.7 → 38.2 (all 56: 17.0 → 37.8) | Rewritten (see B) |
+| H1 duplicate | 4 | 0 locally | 0 | Fixed in an earlier pass; live still differs (82 live pages have an H1 > 70) |
+| H1 > 70 | 16 URLs | 0 locally | 0 | Fixed in source earlier; needs deployment |
+| H2 duplicate | 135 URLs | 140 pages with an H2 repeated within the page | 0 pages | Fixed in shared components |
+| H2 multiple | 217 URLs | 9,084 H2s | 6,846 H2s | Not a defect. Reduced only where H2 was the wrong level (FAQ items, cards, steps, promo boxes) |
+| H2 > 70 | 13 | 205 H2s on 122 pages | 35 H2s on 30 pages | Shortened where clarity allowed; the 35 left are deliberate (C3) |
+| Alt > 100 | 41 | 0 | 0 | Fixed in an earlier pass (`lib/alt-text.ts`); live server HTML also clean |
+| Missing alt | 15 | 0 | 0 | Clean locally and live (rendered DOM, 552 live pages) |
+| Missing size attributes | 27 | 0 | 0 | Clean locally and live |
+| Images > 100 kB | 77 URLs | 0 transferred locally | 0 | Live: 40 pages still load full-size WebP (older deployment). Needs deployment |
+| High external outlinks | 38 URLs | Top page 80 links (39 unique) | Unchanged | Reviewed; links kept (E3) |
+| Meta description > 155 chars | 39 | 0 | 0 | Already fixed in source |
+| Meta description > 985 px | 9 URLs | 24 pages | 0 pages | Rewritten (F) |
+| Title < 30 | 1 | 0 | 0 | Already fixed |
+| Title > 561 px | 1 URL | 0 locally (5 live) | 0 | Fixed in source; needs deployment |
+| Title same as H1 | 1 | 0 | 0 | Already fixed |
+| External 4xx | 12 | 1,916 unique external URLs checked | 0 returned 404 or 410 | 176 × 403 bot protection, 16 × 429 rate limit; links kept (E) |
 
----
+Validation summary (detail in G): `tsc` clean; `npm run build` exit 0; `npm run test:seo` 1,211/1,211; HTTP SEO validation 2,734/2,734 on the local build (after correcting one stale check); `npm run check:titles` 0 issues on 553 pages; 2,346 JSON-LD blocks all parse; 0 FAQ schema/visible-text mismatches; 553/553 canonicals self-referencing; sitemap and crawl match 553 = 553.
 
-## Files changed in this pass
+## B. Content remediation
 
-| File | Change |
+### B1. Method
+
+1. I scored every one of the 553 indexable pages and took the 56 lowest-scoring pages as targets: the bottom 10 as "very difficult" and the next 46 as "difficult", matching the brief's counts. The list was fixed before editing (`read-targets.json`) and was not changed afterwards to improve the results.
+2. Each target was traced to its source file. Editors worked to one shared brief:
+   - shorter sentences;
+   - explain a term (TVL, L2, slashing, MSP, chaincode, sequencer, coretime and so on) the first time it appears;
+   - active voice;
+   - break list items that stack several clauses.
+3. Technical accuracy, every figure, every source link and every claim were kept unless a claim was wrong or unsupported; those cases are listed for the owner in H4 rather than silently changed.
+4. No statistics, clients, outcomes or certifications were added. No keywords were inserted.
+
+What changed in numbers: average syllables per word fell from 2.11 to 1.86, while average words per sentence stayed at about 11. The gain comes from plainer wording and definitions, not from chopping sentences to game the formula.
+
+### B2. Why some pages still score below 30
+
+FRE penalises long words. Pages about consensus, tokenization, interoperability and regulation use unavoidable multi-syllable terms ("blockchain", "tokenization", "decentralized", "validator"). Where a page stays below 30 after the rewrite, the remaining difficulty is the subject's vocabulary, not sentence structure. I did not replace precise terms with vague ones to move the score.
+
+- `/services` (16.8) is a hub of service cards (names plus one-line summaries). I left it unchanged on purpose: rewriting card labels would not help readers.
+- `/services/hyperledger-fabric-network-setup` (18.5) and `/faqs/blockchain-deployment-automation` (21.6) improved less than the others. Their text is mostly product and component names (Fabric CA, Raft orderer, chaincode lifecycle, Helm, Terraform), which cannot be simplified without losing meaning.
+
+### B3. Per-URL results (56 pages)
+
+"Words" is visible `<main>` text before and after. "Expanded" means the page grew by more than 15%, almost always through added definitions or a short explanation of a step. Several thin comparison pages grew 25–54%. The additions are definitions and explanation of points the page already made; editors were told not to introduce new facts or figures.
+
+| URL | Original category | FRE before → after | Main problem | Source file | Words | Action |
+|---|---|---|---|---|---|---|
+| /comparison/blockchain-development-manufacturing | Very difficult | 1.7 → 23.3 | very dense terminology | data/comparisons.js | 217 → 257 | Expanded + rewritten |
+| /technologies/avalanche-blockchain-development | Very difficult | 7.5 → 41.1 | very dense terminology | data/technologies.ts | 492 → 522 | Rewritten |
+| /technologies/hyperledger-development | Very difficult | 7.6 → 43.9 | very dense terminology | data/technology.js | 533 → 595 | Rewritten |
+| /tools/blockchain-development-by-industry | Very difficult | 8.3 → 38 | very dense terminology | data/tools.js | 589 → 878 | Expanded + rewritten |
+| /services/hyperledger-fabric-network-setup | Very difficult | 8.6 → 18.5 | very dense terminology | data/services.ts | 389 → 427 | Rewritten |
+| /comparison/hire-tokenomics-designer | Very difficult | 10 → 40.9 | very dense terminology | data/comparisons.js | 341 → 462 | Expanded + rewritten |
+| /listicles/blockchain-news-government-2025 | Very difficult | 10.2 → 38.6 | very dense terminology | data/listicles.js | 540 → 662 | Expanded + rewritten |
+| /comparison/blockchain-government-solutions | Very difficult | 11.1 → 31.9 | very dense terminology | data/comparisons.js | 378 → 444 | Expanded + rewritten |
+| /technologies/polkadot-development | Very difficult | 11.2 → 48.9 | very dense terminology | data/technologies.ts | 429 → 505 | Expanded + rewritten |
+| /glossary/layer2-scaling-glossary | Very difficult | 11.7 → 38 | dense terminology, long sentences | data/glossary.js | 723 → 864 | Expanded + rewritten |
+| /technologies/ethereum-blockchain-development | Difficult | 13.5 → 46.8 | very dense terminology | data/technologies.ts | 471 → 535 | Rewritten |
+| /faqs/blockchain-deployment-automation | Difficult | 13.8 → 21.6 | very dense terminology | data/faqs.js | 254 → 270 | Rewritten |
+| /glossary/security-incident-response-glossary | Difficult | 14 → 33.1 | dense terminology, long sentences | data/glossary.js | 776 → 886 | Rewritten |
+| /comparison/best-blockchain-certifications | Difficult | 14.2 → 40.9 | very dense terminology | data/comparisons.js | 402 → 534 | Expanded + rewritten |
+| /technologies/arbitrum-development | Difficult | 14.4 → 47.9 | very dense terminology | data/technology.js | 470 → 542 | Expanded + rewritten |
+| /services/cross-chain-yield-aggregation | Difficult | 14.7 → 33.5 | very dense terminology | data/services.ts | 311 → 332 | Rewritten |
+| /comparison/defi-vs-traditional-finance | Difficult | 14.9 → 31.8 | dense terminology | data/comparisons.js | 742 → 808 | Rewritten |
+| /process/enterprise-blockchain-governance | Difficult | 14.9 → 42 | dense terminology | data/process.js | 687 → 795 | Expanded + rewritten |
+| /glossary/enterprise-regulatory-glossary | Difficult | 15.3 → 29.1 | dense terminology | data/glossary.js | 1144 → 1302 | Rewritten |
+| /services/defi-yield-strategy-optimization | Difficult | 15.6 → 27.7 | dense terminology | data/services.ts | 340 → 374 | Rewritten |
+| /news/cross-chain-2025 | Difficult | 15.6 → 42.3 | dense terminology | data/news.js | 480 → 609 | Expanded + rewritten |
+| /comparison/defi-vs-traditional-finance-institutional | Difficult | 16.5 → 31.7 | dense terminology | data/comparisons.js | 2494 → 2665 | Rewritten |
+| /services | Difficult | 16.8 → 16.8 | dense terminology, card listing | data/services.ts | 2129 → 2129 | Preserved |
+| /comparison/blockchain-media-entertainment | Difficult | 17.2 → 32.2 | dense terminology | data/comparisons.js | 319 → 401 | Expanded + rewritten |
+| /faqs/enterprise-blockchain-faq | Difficult | 17.4 → 32.4 | dense terminology | data/faqs.js | 419 → 482 | Expanded + rewritten |
+| /services/defi-protocol-upgradeability | Difficult | 17.6 → 31.2 | dense terminology | data/services.ts | 387 → 431 | Rewritten |
+| /services/enterprise-blockchain-governance | Difficult | 18 → 33.3 | dense terminology | data/services.ts | 394 → 433 | Rewritten |
+| /howto/how-to-set-up-hyperledger-fabric | Difficult | 18.1 → 40.5 | dense terminology | data/howtos.js | 244 → 308 | Expanded + rewritten |
+| /listicles/us-blockchain-regulations-complete | Difficult | 18.5 → 44.3 | dense terminology | data/listicles.js | 675 → 911 | Expanded + rewritten |
+| /templates/smart-contract-specification-template | Difficult | 18.6 → 25.9 | dense terminology | data/templates.js | 397 → 443 | Rewritten |
+| /listicles/best-blockchain-use-cases-enterprise | Difficult | 18.8 → 35.9 | dense terminology | data/listicles.js | 507 → 603 | Expanded + rewritten |
+| /comparison/blockchain-customer-identity-management | Difficult | 18.9 → 31.7 | dense terminology | data/comparisons.js | 235 → 274 | Expanded + rewritten |
+| /technologies/base-blockchain-development | Difficult | 19.1 → 55.4 | dense terminology | data/technologies.ts | 375 → 437 | Expanded + rewritten |
+| /technologies/cosmos-blockchain-development | Difficult | 19.2 → 51.2 | dense terminology | data/technology.js | 592 → 641 | Rewritten |
+| /technologies/polygon-blockchain-development | Difficult | 19.3 → 52.1 | dense terminology | data/technology.js | 550 → 612 | Rewritten |
+| /listicles/best-defi-protocols-study | Difficult | 19.4 → 56.1 | long sentences | data/listicles.js | 826 → 1032 | Expanded + rewritten |
+| /services/defi-mev-protection | Difficult | 19.8 → 27.7 | dense terminology | data/services.ts | 415 → 436 | Rewritten |
+| /services/private-credit-tokenization | Difficult | 20.1 → 35.4 | dense terminology | data/services.ts | 325 → 353 | Rewritten |
+| /faqs/blockchain-glossary-defi-protocol-architecture | Difficult | 20.6 → 41.5 | long sentences | data/faqs.js | 337 → 434 | Expanded + rewritten |
+| /howto/how-to-set-up-blockchain-monitoring | Difficult | 20.8 → 49 | dense terminology | data/howtos.js | 274 → 373 | Expanded + rewritten |
+| /resources/enterprise-blockchain-vendor-evaluation | Difficult | 20.9 → 48.8 | dense terminology | data/resources.js | 416 → 539 | Expanded + rewritten |
+| /comparison/hedera-vs-solana-vs-avalanche | Difficult | 21.1 → 39.1 | undefined terms | data/comparisons.js | 619 → 708 | Rewritten |
+| /comparison/blockchain-telecom-5g-networks | Difficult | 21.1 → 36.5 | dense terminology | data/comparisons.js | 245 → 288 | Expanded + rewritten |
+| /glossary/cryptography-fundamentals-glossary | Difficult | 21.1 → 42.9 | long sentences | data/glossary.js | 818 → 912 | Rewritten |
+| /listicles/best-blockchain-use-cases-supply-chain | Difficult | 21.1 → 48.8 | dense terminology | data/listicles.js | 669 → 831 | Expanded + rewritten |
+| /templates/defi-protocol-one-pager | Difficult | 21.1 → 25.8 | dense terminology | data/templates.js | 359 → 394 | Rewritten |
+| /services/commodity-tokenization | Difficult | 21.4 → 28 | dense terminology | data/services.ts | 438 → 465 | Rewritten |
+| /services/nft-royalty-enforcement-architecture | Difficult | 21.5 → 28.9 | dense terminology | data/services.ts | 388 → 406 | Rewritten |
+| /technologies/what-is-blockchain | Difficult | 21.6 → 42.9 | dense terminology | data/technologies.ts | 632 → 672 | Rewritten |
+| /templates/smart-contract-templates | Difficult | 21.8 → 40.6 | dense terminology | data/templates.js | 338 → 426 | Expanded + rewritten |
+| /news/crypto-mergers-acquisitions-2025 | Difficult | 21.9 → 43 | dense terminology | data/news.js | 481 → 568 | Expanded + rewritten |
+| /resources/blockchain-developer-communities | Difficult | 22 → 34.9 | dense terminology | data/resources.js | 274 → 358 | Expanded + rewritten |
+| /glossary/solidity-language-glossary | Difficult | 22.1 → 43.8 | long sentences | data/glossary.js | 853 → 953 | Rewritten |
+| /services/gamefi-smart-contract-suite | Difficult | 22.2 → 36.3 | dense terminology | data/services.ts | 321 → 373 | Expanded + rewritten |
+| /faqs/defi-development-faq | Difficult | 22.4 → 43.5 | undefined terms | data/faqs.js | 591 → 746 | Expanded + rewritten |
+| /news/eigenlayer-restaking-analysis | Difficult | 22.7 → 50.8 | undefined terms | data/news.js | 446 → 549 | Expanded + rewritten |
+### B4. Shared text fixed once, at the root
+
+- **`data/technologies.ts`:**
+  - `makeWhyWeUseIt` repeated one sentence 4 times on every technology page; it now uses 4 distinct `notes` sentences.
+  - The fallback texts, considerations, process steps and security items that all 12 technology pages share were rewritten in plain language.
+- **`data/technology.js`:** 32 prose rewrites across the what-is-blockchain, Ethereum, Hyperledger, Polygon, Arbitrum, Base, Avalanche, Cosmos and Polkadot entries.
+- **`data/resources.js`** (hiring guide): repeated "Required:" / "Strong plus:" pseudo-headings became two subheadings, "Required skills" and "Nice to have". These render as `<h3>` through a new `subheading` block type in `app/resources/[slug]/page.tsx`.
+
+## C. Heading remediation
+
+### C1. Principle
+
+There is one H1 per page, and H2s mark real sections. Multiple H2s are normal and were not reduced for their own sake. What changed is H2s that were the **wrong level**:
+
+- FAQ question items, card titles, step titles and list item titles were H2 siblings of the section that contains them. They became H3.
+- Promo boxes, sidebar call-outs, form labels, hero feature tiles and calculator error messages were not section headings at all. They became `<p>` with the same styling, so the page looks the same.
+- Compact top-of-page CTAs repeated the closing CTA's H2 word for word, which caused most within-page duplicates. The compact CTA now renders its own short title as `<p>`; the closing CTA keeps the H2.
+- Related-links block: one visible H2 "Related pages", with its 5 groups as H3 (cluster, related services, related guides, specialised solutions, also on this topic).
+
+### C2. Shared components changed
+
+| Area | Files | Change |
+|---|---|---|
+| How-to | `components/howto/HowToCTA.tsx`, `HowToSidebar.tsx`, `HowToFAQ.tsx`, `HowToContent.tsx` | Compact CTA → `<p>` with its own title; sidebar promo → `<p>`; FAQ items and step titles → H3 |
+| News, listicles, tools, templates, glossary | `NewsCTA`, `ListicleCTA`, `ToolCTA`, `TemplateCTA`, `GlossaryCTA` | Same compact-CTA pattern |
+| Sidebars | `GlossarySidebar`, `NewsSidebar`, `ListicleSidebar`, `ToolSidebar`, `TemplateSidebar` | Promo and "Quick details" headings → `<p>` |
+| FAQ items | `NewsFAQ`, `ListicleFAQ`, `GlossaryFAQ`, `ToolFAQ`, `TemplateFAQ`, `CalculatorFaq`, `ComparisonFAQ`, `ComparisonArticle`, `app/faqs/[slug]/page.tsx`, `app/resources/[slug]/page.tsx` | Question items → H3 |
+| Comparison | `ComparisonCTA`, `ComparisonSidebar` | Compact CTA and promo → `<p>` |
+| Calculators | `app/calculators/[slug]/page.tsx`, `CalculatorHero`, `CalculatorRelated`, `CalculatorContent`, `CalculatorEngineRenderer.tsx`, 7 engine components | FAQ title shortened to "<name> FAQs"; feature tiles → `<p>`; related cards and level-3 headings → H3; panel title uses the short calculator name; "Enter valid values" error states → `<p>` |
+| Technologies | `app/technologies/[slug]/page.tsx` | "Technology profile" → `<p>`; benefit, process and security item titles → H3 |
+| Tools, templates | `ToolHero`, `ToolContent`, `TemplateHero`, `TemplatePreview`, `TemplateContent` | Tiles → `<p>`; preview repeated the template title as H2 → `<p>`; sub-items → H3 |
+| Glossary | `GlossaryContent` | Subheadings, list and step titles → H3 (each glossary term stays H2, because it is a section) |
+| Process | `app/process/[slug]/page.tsx`, `ProcessArticleContent`, `ProcessDetailPage` | Sidebar repeat of the H1 → `<p>`; level 3/4 content headings now render H3/H4 |
+| Cost | `components/cost/sections/CaseStudy`, `CheckList`, `Comparison`, `FeatureGrid`, `PricingTable`, `CTABand` | Item labels → H3; "Key Insights" → `<p>` |
+| Services | `components/content-page/ServiceEnquiryForm.tsx`, `components/service/CaseStudyCarousel.tsx` | Hero form label → `<p>`; carousel slide titles → H3 (source of the long H2s on `/services`) |
+| Shared | `components/RelatedLinks.tsx` | One H2 plus H3 groups, `aria-labelledby` |
+| Resources, case studies, industries | `ResourceCategories`, `ResourceCollections`, `CaseStudyResults`, `IndustryDetailPage` | Card and stat titles → H3 or `<p>` |
+
+### C3. Results (local build)
+
+| Measure | Before | After |
+|---|---|---|
+| Pages with more than one H1 | 0 | 0 |
+| H1 > 70 characters | 0 | 0 |
+| Duplicate H1 across pages | 0 | 0 |
+| H2 total | 9,084 | 6,846 |
+| H2 > 70 characters | 205 on 122 pages | 35 on 30 pages |
+| Pages with an H2 repeated within the page | 140 | 0 |
+| H2 texts shared across pages | 324 | 254 |
+
+**Long H2s shortened in data** (all now ≤ 70 characters):
+- 22 in `data/costs.ts`;
+- 9 question headings and 4 resource-list headings in `data/listicles.js`; any detail dropped from a heading moved into the first line of its body;
+- 1 in `data/process.js`;
+- 1 in `data/resources.js`;
+- 2 in the smart-contract-development content page (JSON and md source);
+- 1 in the Columbia, SC content page (JSON and md source).
+
+**The 35 long H2s left in place** are 71–88 characters. Each is a descriptive section heading where shortening would make it vague: blog and service content-page sections, comparison FAQ questions, and keyword-supplement H2s on `/`, `/resources`, `/listicles/best-blockchain-for-finance`, `/howto/how-to-launch-nft-collection` and `/listicles/best-blockchain-development-companies`. They are search-intent headings derived from Search Console queries and were kept on purpose. Length over 70 is a crawler convention, not a Google limit.
+
+**H2 texts shared across pages** are mostly shared-module headings: "Related pages" (351 pages), "Frequently asked questions" (142), "Related services and guides" (132), "At a glance" (120). Using the same label for the same module on every page is correct and was not changed.
+
+## D. Image remediation
+
+No image code changed in this pass. The fixes were made and verified in earlier passes:
+- `lib/alt-text.ts` `splitAlt` keeps alt text ≤ 100 characters and moves any longer description into a visually hidden `<figcaption>`.
+- Content figures render `<picture>` with AVIF and responsive WebP sources plus explicit `width`/`height`.
+
+Re-verified in this pass with a headless Chrome render (rendered DOM, not only server HTML):
+
+| Check | Local build (553 pages) | Live site (552 pages) |
+|---|---|---|
+| Alt > 100 characters | 0 | 0 |
+| Missing `alt` attribute | 0 | 0 |
+| Missing width/height | 0 | 0 |
+| Pages transferring an image > 100 kB | 0 | 40 |
+
+**Why live still has large images.** Production runs an older deployment. For example, `/case-studies/case-study-defi-lending-protocol` live loads `case-study-defi-lending-protocol.webp` (178 kB) through a plain `<img>`. The local build serves a `<picture>` with `-1280.avif`/`-1920.avif` and `-1280.webp` for the same image. The same applies to blog hero images (18 pages load 120–127 kB `-1920.webp` heroes live). This clears on deployment; no source change is needed.
+
+The brief's counts (41 alt > 100, 15 missing alt, 27 missing size) could not be reproduced on either the local build or the live site. They most likely come from an earlier production crawl, before the alt-text and `<picture>` fixes were deployed.
+
+**One optional item.** Clients that send `Accept: */*` (some crawlers) receive JPEG fallbacks for 4 decorative full-width backgrounds at w=1920, sized 103–117 kB: services-bg, testimonials-bg, hero, portfolio-bg. Browsers get AVIF/WebP under 100 kB. I left them unchanged: they are decorative, and lowering JPEG quality is a design decision.
+
+## E. Link remediation
+
+### E1. External link check
+
+All 1,916 unique external URLs on the local build were requested with GET, a current Chrome user agent and browser Accept headers, following redirects (`ext-after.json`).
+
+| Result | Count | Meaning |
+|---|---|---|
+| 2xx/3xx | 1,707 | Working |
+| 403 | 176 | Bot protection, not broken. Cloudflare on 168; the rest are Akamai, Sucuri and similar. Mostly theblock.co (51), fatf-gafi.org (7), medium.com (6), dfpi.ca.gov (5), defillama.com (5), codes.findlaw.com (5), coinbase.com (8), w3.org (4), businesswire.com (4). All are major publishers, regulators or standards bodies that open normally in a browser. |
+| 429 | 16 | Rate limiting by Vercel-hosted sites (solana.com, coindesk.com, dlapiper.com). Not broken. |
+| 404 / 410 | **0** | No genuinely missing pages found |
+| 406 | 1 | euronews.com refuses non-browser Accept negotiation. Not broken. |
+| 502 / 503 | 3 | worldbank `funds_chain.html`, pria.us, collect.fifa.com blog. Server errors at the time of the check; recheck before acting. |
+| No response | 13 | Connection timeouts from this network to US state legislature sites (app.leg.wa.gov ×5, ilga.gov, statutes.capitol.texas.gov, scstatehouse.gov), a TLS chain the remote server sends incompletely (stabletoken.wyo.gov), and resets (ncdoj.gov, pjm.com, maersk.com, eblockchainconvention.com, gaslimit.pics). |
+
+The brief's "12 external 4xx" are consistent with the 403/429 bot-protection responses above. Because no crawl export listing the 12 URLs was available, I cannot say which 12 they were. **No external link was removed or replaced.** Removing citations because a site blocks crawlers would weaken the pages, and the brief forbids inventing replacement URLs.
+
+### E2. Links for a manual browser check (owner)
+
+These are the only destinations where the failure may be real rather than bot blocking:
+- `https://gaslimit.pics/`
+- `https://eblockchainconvention.com/european-blockchain-convention-13/` (may be a past-edition page)
+- `https://ebizprd.worldbank.org/wfa/funds_chain.html`
+- `https://www.pria.us/`
+- `https://collect.fifa.com/blog/how-fifa-collect-redefined-world-cup-access-via-right-to-buy/`
+
+They appear in:
+- `data/industries.js`
+- `data/content-pages/resource-top-blockchain-conferences.json`
+- `blockchain-development-real-estate.json`
+- `blockchain-development-sports.json`
+- `blockchain-nonprofit-grant-management.json`
+- `blog-blockchain-vs-traditional-software-development.json`
+
+If one is confirmed dead in a browser, replace it with the publisher's own current URL or remove the citation along with the sentence that depends on it.
+
+### E3. High external outlink pages
+
+| Page | External links (unique) | Assessment |
+|---|---|---|
+| /resources/top-blockchain-conferences | 80 (39) | A conference directory; each event links its name and its website. Kept. |
+| /comparison/hardhat-vs-foundry | 57 (35) | Documentation and release-note citations for both toolchains. Kept. |
+| /services/hardware-wallet-integration | 46 (44) | SDK, package and vendor documentation references (Ledger, Trezor, WebHID). Kept. |
+| /industries/blockchain-development-gaming | 44 (44) | Source citations for incidents, market figures and regulation. Kept. |
+
+These are reference and citation links that support the content, and Google sets no outlink limit. Cutting them would remove sourcing that the earlier passes added on purpose. No change.
+
+## F. Metadata remediation
+
+`config/metadata.ts` `createMetadata` resolves descriptions as `DESCRIPTION_OVERRIDES[path] ?? DESCRIPTION_OVERRIDES_2026[path] ?? normalizeDescription(description)`. So all fixes went into `config/description-overrides.ts`: 17 existing entries updated and 7 added. No route code changed.
+
+| URL | Width before → after (px) | Length before → after (chars) |
+|---|---|---|
+| /services/healthcare-data-exchange-blockchain | 997 → 932 | 154 → 145 |
+| /services/gamefi-development-company | 1000 → 907 | 152 → 138 |
+| /services/cosmos-sdk-appchain-development | 1042 → 883 | 155 → 128 |
+| /services/blockchain-development-company-fremont | 987 → 913 | 155 → 143 |
+| /services/smart-contract-upgrade-patterns | 1001 → 868 | 151 → 130 |
+| /services/why-choose-clickmasters | 988 → 914 | 154 → 141 |
+| /cost/gamefi-development-cost | 993 → 924 | 154 → 142 |
+| /industries/blockchain-development-supply-chain | 1001 → 897 | 152 → 137 |
+| /industries/blockchain-development-insurance | 1004 → 920 | 155 → 143 |
+| /industries/blockchain-development-gaming | 1028 → 949 | 154 → 141 |
+| /locations/blockchain-development-phoenix | 987 → 913 | 154 → 143 |
+| /comparison/zksync-vs-polygon-zkevm-vs-scroll | 991 → 957 | 149 → 139 |
+| /howto/how-to-launch-defi-protocol | 991 → 875 | 153 → 137 |
+| /howto/how-to-create-dao | 986 → 904 | 154 → 141 |
+| /listicles/best-blockchain-development-companies | 996 → 905 | 155 → 141 |
+| /news/blackrock-buidl-fund-analysis | 992 → 938 | 153 → 144 |
+| /news/us-stablecoin-legislation | 1001 → 901 | 153 → 141 |
+| /partners/partners-aws-blockchain | 1021 → 922 | 151 → 135 |
+| /templates | 990 → 892 | 152 → 137 |
+| /templates/smart-contract-templates | 995 → 854 | 153 → 133 |
+| /blogs/ethereum-account-abstraction-erc-4337 | 990 → 924 | 152 → 140 |
+| /blogs/patient-consent-management-blockchain | 992 → 918 | 153 → 139 |
+| /technologies/base-blockchain-development | 1017 → 909 | 154 → 139 |
+| /technologies/immutable-x-development | 994 → 942 | 149 → 142 |
+
+All 24 now measure 854–957 px (128–145 characters). Each rewrite keeps the page's primary topic and value, with no keyword stuffing. Two content corrections were made along the way:
+- The Immutable X description now reflects the February 2026 shutdown.
+- The GameFi description says "ready for audit" instead of "audited before launch", in line with the audit positioning (audits are recommended and priced by the audit firm).
+
+| Metadata check (local, 553 pages) | Result |
 |---|---|
-| `app/styles.css` | Added `cp-th`, `cp-tbl`, `cp-fig` and `ft-link` component classes |
-| `components/content-page/Blocks.tsx` | Uses the new classes (Prettier-formatted) |
-| `components/landing/Footer.tsx` | `ft-link` (Prettier-formatted) |
-| `components/tools/ToolSidebar.tsx` | Category value links to the indexable category page |
-| `lib/templates.ts` | "Download" CTA → on-page template |
-| `data/templates.js` | Scope and case-study template fixes (B2) |
-| `config/description-overrides.ts` | Case-study template description |
-| `content/real-estate-tokenization-platform-seo/11-page-content.md`, `data/content-pages/real-estate-tokenization-platform.json` | One contextual link |
-| `reports/final-remediation-audit-blockchain.md` | This report |
+| Titles > 561 px | 0 (live: 5 location pages at 562–583 px; local versions are 492–536 px, e.g. "Blockchain Development in Winston-Salem \| Clickmasters", 513 px) |
+| Titles < 30 characters | 0 |
+| Title same as H1 | 0 |
+| Duplicate / missing titles | 0 / 0 (`npm run check:titles`) |
+| Descriptions > 155 characters | 0 |
+| Descriptions > 985 px | 0 (was 24 locally, 25 live) |
+| Descriptions 140–155 characters | 491 of 553 |
 
-Unchanged after the reverted experiment (B1): `components/templates/TemplateContent.tsx`, `components/templates/TemplatePreview.tsx`, `components/templates/TemplateCTA.tsx` and `app/templates/[slug]/page.tsx`. TemplatePreview.tsx and TemplateCTA.tsx were run through Prettier once during the experiment.
+## G. Validation results
 
-For the files changed in earlier passes, see the owner pack and the earlier sections summarised above.
+All results are from the local production build. None are from production.
 
----
-
-## F. Follow-up approved by the owner (19 December 2026)
-
-The owner approved E1 (code part), E4, E5 and E6 ("All four").
-
-### F1. Per-page ERP cache tags (E1, code part)
-
-**Problem.** Every cached ERP-edits entry shared one tag. One ERP publish on any page made `/api/cms-live` expire that tag immediately, so every page re-rendered from scratch on its next request.
-
-**Change in `lib/cms/erp-edits.ts`:**
-
-- Each edited page's cache entry now carries its own tag, `erp-edited-page:<path>`.
-- The list of edited paths has its own tag, `erp-edited-paths`.
-- The shared `erp-edited-pages` tag stays on every entry, for a deliberate full flush.
-
-**Change in `app/api/cms-live/route.ts`:**
-
-- When one page's edits change, only that page's tag is expired.
-- When a page joins or leaves the edited list, the list tag is marked stale-while-revalidate (`"max"`), not expired. Other pages keep being served from cache and refresh in the background.
-
-**Verified:**
-
-- Build, `tsc` and lint pass.
-- `/api/cms-live` returns 200.
-- Pages render with ERP SEO overlays unchanged.
-
-**Still to do (server access):** check the live logs to see whether slow responses followed ERP publishes or builds that ran while serving. A real publish could not be tested locally.
-
-**Known side effect:** a page newly added to the ERP edit list shows its edits after the list's background refresh, usually on the next poll or visit, instead of on the very first refresh.
-
-### F2. Lighter template preview (E4)
-
-`components/templates/TemplatePreview.tsx`: the "Live Preview" now lists only section headings, each with its item count. The full document still renders below it, and "Copy Structure" still copies every field.
-
-Untitled lists now fold into the heading above them. Previously they appeared as bare "Section N" labels.
-
-| Template | Before | After |
+| Check | Command / method | Result |
 |---|---|---|
-| Case-study template | 265.7 KB | 256.1 KB |
-| Scope template | 285.2 KB | 273.4 KB |
-| Project checklist | 313.4 KB | **298.3 KB** |
+| Type check | `npx tsc --noEmit -p .` | Pass, 0 errors |
+| Production build | `npm run build` (build #15) | Exit 0, 553 indexable pages prerendered |
+| Lint (code rules) | `npm run lint:code` | 3 errors, 161 warnings, none from this pass. The 3 errors are in files this pass did not touch (`BlogPost.tsx`, `CaseStudyCover.tsx`, `content-page/Blocks.tsx`): `eslint-disable` comments name `@next/next/no-img-element`, a rule the ESLint config does not load. The warnings are `react-refresh/only-export-components` notices on route files. |
+| Lint (full) | `npm run lint` | ~11,000 `prettier/prettier` errors, almost all CRLF line endings across the repo. Existing configuration issue; not reformatted, because mass Prettier rewrites have broken `app/styles.css` and `scripts/content-pages/pages.mjs` before. |
+| Static SEO rules | `npm run test:seo` | 1,211 passed, 0 failed |
+| HTTP SEO rules | `node scripts/seo-validate.cjs --base http://localhost:3110` | 2,734 passed, 0 failed. The first run had 8 failures: an old audit list still checks `/service/<slug>`, and the validator did not know that `middleware.ts` 301-redirects those to `/services/<slug>`. Fixed in `scripts/seo-validate.cjs`, which now expects that 301 and checks its target. |
+| Titles | `npm run check:titles` | 553 pages: 0 duplicate, 0 missing, 0 over 60 characters, 0 over 561 px, 0 without the brand |
+| Rendered metadata | Crawl of all 553 URLs (`sf-after2.json`) and Chrome canvas widths | See F: all within limits |
+| H1/H2 hierarchy | Same crawl | 1 H1 per page; 0 within-page duplicate H2s; see C3 |
+| Images | Headless Chrome rendered DOM, all pages, local and live | See D: clean locally |
+| External links | GET of 1,916 unique URLs | 0 × 404/410; see E |
+| Structured data | Parsed every `application/ld+json` block on 553 pages | 2,346 blocks, 0 parse errors. Types: Organization, WebSite, BreadcrumbList (552), Service (164), FAQPage (308), Article (134), BlogPosting (41), NewsArticle (33), WebPage (208), CollectionPage/ItemList (7). No page has two FAQPage blocks. |
+| FAQ schema vs visible text | Every FAQPage question matched against the page's visible text | 0 mismatches. FAQ items moving from H2 to H3 did not affect schema. |
+| Canonicals | Canonical link of every page compared with its own URL | 553/553 self-referencing, 0 noindex |
+| Sitemap | `/sitemap.xml` and child sitemaps vs crawl | 553 URLs in the sitemap, 553 crawled, 0 in only one of the two; no `/service/` URLs |
+| Status codes | Crawl | 553/553 return 200 |
 
-The saving (3.6–5%) is smaller than the 30% estimated in E4. The preview's data is still serialized for the copy button; only the duplicated rendered markup was removed.
+## H. Remaining issues
 
-### F3. Duplicate pages (E5, E6)
+### H1. Fixed in source (verified locally)
 
-Each group was compared section by section before any redirect. The rule: merge only when the redirected page holds no unique, sound content that would be lost.
+- Readability rewrites on 56 pages (B).
+- Heading-level corrections in about 60 shared components (C).
+- 40 long H2s shortened in data and content files, plus the calculator panel titles.
+- 24 descriptions over 985 px rewritten (F).
+- HTTP validator expects the `/service/` → `/services/` 301 (G).
 
-| Group | Decision | Why |
-|---|---|---|
-| /comparison/public-vs-private-blockchain-enterprise | **301 → /comparison/public-vs-private-blockchain** | A 965-word subset of the 3,762-word guide. Its one unique FAQ, "Can competitors see our data on a public blockchain?", moved to the kept guide. |
-| /comparison/proof-of-work-vs-proof-of-stake-enterprise | **301 → /comparison/proof-of-work-vs-proof-of-stake-business** | Same business intent as the kept page. Its unique FAQ about staking rewards moved over. Its energy, security and finality paragraphs were already covered by the business and technical guides. |
-| /comparison/blockchain-vs-traditional-database-comprehensive | **301 → /comparison/blockchain-vs-traditional-database** | A shorter duplicate. Not carried over: the cost table with unsourced ranges ("3–10× higher" development cost) and an unsourced "30–40% of projects" FAQ. The hybrid FAQ is covered by the kept page's hybrid section. |
-| /comparison/ethereum-vs-solana-dapp | **Kept and differentiated** | Six unique node-operations sections (node requirements, validator vs RPC, client diversity, self-hosted vs provider, operations checklist). A redirect would delete them. New H1: "Ethereum vs Solana for dApps — Chain Choice, Nodes and Operations". New listing title: "…for dApps — Nodes, Operations and Migration". |
-| /comparison/proof-of-work-vs-proof-of-stake-detailed | **Kept** | Technical intent (finality, attack costs, validator economics), distinct from the business guide. |
-| Both scope templates | **Kept and differentiated** | One is a project and commercial scope (deliverables, change orders, payments). The other is a technical scope (contracts, front end, integrations). The technical template's title and H1 are now "Technical Scope Document Template — Contracts, Front End and Integrations". |
+### H2. Requires deployment
 
-How the consolidation was implemented:
+Production is behind the source. Until a new build is deployed, a crawl of production will keep reporting:
+- 82 H1s over 70 characters;
+- 5 titles over 561 px;
+- 25 descriptions over 985 px;
+- full-size images over 100 kB on 40 pages;
+- the duplicate H2s and the readability scores from before this pass. Live has 261 pages scoring below 30, against 67 on the current build.
 
-- **Redirects:** `config/content-redirects.json` has 4 new 301s. That includes **/comparison/page/3 → /comparison/page/2**, because the hub now fits on two pages and page 3 would otherwise have returned 404.
-- **Listing:** `lib/comparison.tsx` now drops any guide whose URL has a content redirect, instead of one hardcoded slug. Redirected guides are therefore not listed, not prerendered and not in the sitemap.
-- **Internal links:** repointed in 36 rendered source files: 14 industry pages (JSON and markdown), `data/industries.js`, `data/hire.js` with `content/hire-seo/pages-3.mjs`, `data/keyword-supplements.json`, the enterprise platforms listicle and the enterprise integration blog.
-- **Not changed:** historical audit and planning notes under `content/`.
-- **Removed:** the redirected URLs' entries in `config/title-overrides-2026.ts`, `config/topic-clusters.ts`, `lib/comparison-topics.ts` and `data/comparison-sections-2026-12.json`. The last file was reformatted with Prettier.
-- **Hub:** the counter and ItemList now say **46** guides. The hub links 59 guide URLs.
+Deployment is an owner action. Per the earlier finding, build on a separate directory or host and switch over afterwards, because building in place while serving has caused 502s.
 
-Validation:
+### H3. Requires a fresh external crawl
 
-- `npm run test:seo` passes 1,204 of 1,204 checks, including checks for redirect chains, links to redirected URLs and redirects in the sitemap.
-- `check:titles` is clean.
-- Full crawl: 553 sitemap URLs, all 200, 0 orphans, 0 non-self canonicals, 0 internal links to redirected URLs, 0 H1s over 70 characters, 0 duplicate titles or descriptions, 0 JSON-LD errors.
-- Pages over 300 KB: **29**. Max 395.1 KB.
-- All 4 old URLs return a single 301 to their target.
+After deployment, re-run the same crawler that produced the brief's table. Then compare its readability, heading, image, metadata and outlink counts with sections A–F. The crawler's readability scores will not match mine exactly, because it scores the full page text and its own sentence detection; the direction of change should agree. **No production crawl has been run for this pass, and none is claimed to pass.**
 
-Pre-existing, not introduced here:
+### H4. Requires owner approval or fact-checking
 
-- A trailing-slash, mixed-case variant takes two hops. Next.js removes the trailing slash (308) before middleware lowercases the path (301), and that applies to every URL.
-- ESLint's Prettier rule reports formatting errors across `data/comparisons.js` that the Prettier CLI accepts (a configuration mismatch).
+**Claims in the content that the editors could not support or found outdated.** These were left as they are, with no wording invented to replace them.
 
-**Owner follow-up:**
+- **Possible own-capability claims needing evidence:**
+  - comparison/blockchain-government-solutions: "delivered blockchain engagements for government contractors operating under DFARS 252.204-7012 and ITAR", and the "FedRAMP-ready" and "DFARS and ITAR compliant" labels;
+  - comparison/defi-vs-traditional-finance: "We have built permissioned DeFi lending protocols…";
+  - the tokenomics comparison: "Proven track record".
+- **Unsourced figures:**
+  - "47 states";
+  - Fabric "40–50%";
+  - MEV "$500M+";
+  - private credit "$1.7T";
+  - PAXG "$1.2B 2024";
+  - media market sizes;
+  - Tenderly and PagerDuty prices;
+  - E&O insurance figures;
+  - the one-pager's "$40B" example;
+  - EigenLayer "largest staking protocol".
+- **Arbitrum value locked:** different pages give $10B+, $15B+, $18B+ and $20B+. None is sourced, and they likely measure different things (DeFi TVL versus total value secured). With one sourced figure, it can be applied everywhere.
+- **Code to check:**
+  - the ERC-20 template's `Nonces` override may not compile;
+  - the NFT royalty FAQ contradicts its code (`approvedMarketplace` is immutable).
+- **Outdated or inconsistent:**
+  - Kinexys timing;
+  - Hedera council and Boeing membership;
+  - the certifications page's "previously known as Patrick Collins' FreeCodeCamp course";
+  - the M&A news editorial note.
+- **Other wording to review:** IOSCO wording, the Fed CBDC line, and the ROI "1 vs 6" example.
 
-- After deploying, submit the updated sitemap in Search Console.
-- Watch the three retired URLs drop out of the index over the following weeks.
+**Other owner decisions:**
+- 5 external links to check in a browser (E2).
+- Optionally, lower the quality of the 4 decorative background JPEG fallbacks (D).
+- Whether the 35 remaining long H2s (C3) should be shortened further; I recommend no.
 
-**Files changed in F:** `lib/cms/erp-edits.ts`, `app/api/cms-live/route.ts`, `components/templates/TemplatePreview.tsx`, `lib/comparison.tsx`, `lib/comparison-topics.ts`, `config/content-redirects.json`, `config/title-overrides-2026.ts`, `config/topic-clusters.ts`, `data/comparison-sections-2026-12.json`, `data/comparisons.js`, `data/templates.js`, `data/industries.js`, `data/hire.js`, `content/hire-seo/pages-3.mjs`, `data/keyword-supplements.json`, 16 `data/content-pages/*.json` files and their 16 `content/*-seo/11-page-content.md` sources.
+### H4a. Consistency corrections applied (follow-up, 19 December)
+
+Each fact below was corrected in every source file that repeats it, so every page now says the same thing. Where the site already had a page with a cited source for the fact, the other pages were aligned to that page. `data/md-services.js` (unused) and the `content/*-seo` audit notes were not edited.
+
+| Fact | Was | Now | Files |
+|---|---|---|---|
+| Glossary term counts | Advanced 50, Enterprise 50, DeFi security 40, Ecosystem 40, Regulatory 30, Layer 2 30, Cryptography 30, Protocol-level 50 | Actual counts: 36, 25, 33, 27, 18, 19, 19, 19. Changed in titles, summaries, hero chips, title overrides, the description override and the glossary hub text | `data/glossary.js`, `data/news.js`, `config/title-overrides-2026.ts`, `config/description-overrides.ts`, `app/glossary/hub-view.tsx` |
+| Glossary "including:" lists | 10 summaries named terms the page does not define (e.g. FCA, NDA, Reg S, SAR, UCC, UDI on the regulatory glossary) | Each list names only terms the page defines | `data/glossary.js`, `data/news.js` |
+| US settlement | T+2 | T+1 for US securities since May 2024 | `data/glossary.js`, `data/services.ts` |
+| MSB registration | Renewed every year | Renewed every two years (31 CFR 1022.380; matches the AML compliance page) | `data/listicles.js`, `data/hire.js` |
+| CTRs | Any transaction ≥ $10,000, filed within 1 business day | Cash over $10,000, filed within 15 days (matches the AML compliance page) | `data/listicles.js`, `data/services.ts` |
+| MediLedger | "Governed by Prescient Designs" | Started by Chronicled; NABP acquired its DSCSA tool in June 2023 (matches the supply chain and healthcare pages) | `data/services.ts` |
+| Bitcoin/Ether commodity status | "Courts ruled ETH a commodity" / "designated by multiple federal courts" / "universally recognized" | One wording: the CFTC treats them as commodities, and federal courts have upheld that virtual currencies can be commodities | `data/listicles.js`, `data/news.js`, `data/comparisons.js` |
+| Pima County land records pilot | Stated as completed | Removed (unverified, as noted in the government page audit) | `data/listicles.js`, `data/hire.js` |
+| Walmart/IBM Food Trust | Presented as a current result | "Walmart reported that in a 2018 pilot…" (matches the supply chain page) | `data/listicles.js` (3 places) |
+| Industry index | "12 industries" | 8 industries in depth (the page has 8 sections) | `data/tools.js` |
+| Vendor evaluation matrix | "10 criteria", including "financial stability (0–5%)" | 9 criteria, matching the table, whose weights total 100% | `data/resources.js` |
+| Fabric how-to comment | "Fabric 3.x has no system channel" while installing 2.5.16 | Says 2.5 uses channel participation and 3.x removes the system channel | `data/howtos.js` |
+
+Checked after the change: `tsc` clean; `npm run build` exit 0; `test:seo` 1,211/1,211; HTTP SEO 2,734/2,734; `check:titles` 0 issues. The rendered pages show the new counts and wording, and none of the old text remains. Not deployed.
+
+### H5. Git and process disclosures
+
+- In line with the standing no-Git instruction, I ran no commits, pushes, branch operations or deployments.
+- Read-only exceptions: an earlier pass ran `git diff --stat`, and one helper agent in this pass ran `git status`.
+- Commit `e6b7918e` (19 December, 12:28) appeared on HEAD while this pass was in progress. It was not made in this session, and it already includes some of this pass's edits (in `data/tools.js`, `data/howtos.js`, `data/templates.js` and `data/comparisons.js`).
+- Files were also being staged outside this session (`listicles.js`, `news.js`, `comparisons.js`, `resources.js`, `services.ts`). Review the working-tree diff as a whole before committing.
+
+### Files changed in this pass
+
+**Data and content:**
+- `data/technology.js`, `data/technologies.ts`, `data/costs.ts`, `data/comparisons.js`, `data/comparison-sections-2026-12.json`, `data/services.ts`
+- `data/glossary.js`, `data/faqs.js`, `data/listicles.js`, `data/news.js`, `data/process.js`, `data/howtos.js`, `data/templates.js`, `data/resources.js`, `data/tools.js`
+- `data/content-pages/smart-contract-development.json` and `content/smart-contract-development-seo/05-new-smart-contract-development-content.md`
+- `data/content-pages/blockchain-development-company-columbia-sc.json` and `content/blockchain-development-company-columbia-sc-seo/11-page-content.md`
+
+**Config and scripts:** `config/description-overrides.ts`, `scripts/seo-validate.cjs`.
+
+**Components and routes:** the files listed in C2.

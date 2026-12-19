@@ -36,7 +36,7 @@ export const technologies = [
       },
       {
         type: "paragraph",
-        text: "A conventional database is stored on servers owned and controlled by one entity. That entity can alter, delete, or falsify records. Blockchain copies the entire database across hundreds or thousands of computers (nodes). Altering a record on one node produces a version that all other nodes reject as invalid. There is no central point of failure, no single point of corruption, and no single custodian whose failure or dishonesty can compromise the record.",
+        text: "A conventional database sits on servers that one organization owns and controls, and that organization can change, delete or fake records. A blockchain keeps a full copy of the database on hundreds or thousands of computers, called nodes. If someone changes a record on one node, every other node rejects that copy as invalid. No single server can fail and take the record with it, and no single owner can quietly rewrite it.",
       },
       {
         type: "heading",
@@ -44,7 +44,7 @@ export const technologies = [
       },
       {
         type: "paragraph",
-        text: "Each block of transactions is stamped with a cryptographic hash — a unique fingerprint generated from the data in the block and from the fingerprint of the block before it. Change a single character in a historical transaction, and every subsequent fingerprint in the chain becomes invalid. The network detects the discrepancy immediately and rejects the altered version.",
+        text: "Each block of transactions gets a cryptographic hash: a short fingerprint calculated from the block's data and from the fingerprint of the block before it. Change one character in an old transaction and every fingerprint after it stops matching. The network spots the mismatch at once and rejects the changed copy.",
       },
       {
         type: "heading",
@@ -52,7 +52,7 @@ export const technologies = [
       },
       {
         type: "paragraph",
-        text: "Before a new transaction is added to the chain, the network must reach consensus that the transaction is valid. Different blockchains use different consensus mechanisms — Proof of Work, Proof of Stake, and others — but they all solve the same problem: how to get a distributed network of participants who do not trust each other to agree on the true state of the ledger.",
+        text: "Before a new transaction joins the chain, the network has to agree that it is valid. This agreement step is called consensus. Blockchains reach it in different ways, such as Proof of Work or Proof of Stake, but each method solves the same problem: getting many participants who do not trust each other to agree on one version of the ledger.",
       },
       {
         type: "heading",
@@ -60,7 +60,7 @@ export const technologies = [
       },
       {
         type: "paragraph",
-        text: "A smart contract is a programme stored on the blockchain that executes automatically when predefined conditions are met. When the conditions are satisfied, the contract executes — releasing payment, transferring ownership, minting a token, updating a record — without requiring either party to take action, and without requiring any intermediary to verify that the conditions were met.",
+        text: "A smart contract is a program stored on the blockchain that runs by itself when agreed conditions are met. It might release a payment, transfer ownership, create a token or update a record. Neither party has to act, and no middleman has to confirm that the conditions were met.",
       },
       {
         type: "heading",
@@ -156,7 +156,7 @@ export const technologies = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Ethereum is the correct chain for most DeFi, NFT, and tokenization applications. Its security record, liquidity depth, and composability with the existing DeFi ecosystem make it the default choice for financial applications. The primary constraint is gas cost — which is why most high-frequency applications now deploy on Ethereum L2 (Arbitrum, Optimism, Base, Polygon) rather than mainnet.",
+        text: "Ethereum is the right chain for most DeFi, NFT and tokenization applications. It has a long security record, deep liquidity, and contracts that plug into the DeFi protocols already running there, which makes it the default for financial products. The main drawback is gas, the fee paid for each transaction. That is why most applications with frequent transactions now deploy on an Ethereum layer 2 (L2) network such as Arbitrum, Optimism, Base or Polygon, rather than on mainnet.",
       },
       {
         type: "heading",
@@ -168,7 +168,7 @@ export const technologies = [
       },
       {
         type: "paragraph",
-        text: "Ethereum's PoS consensus is secured by $60B+ in staked ETH. A 33% attack would require acquiring ~$20B of ETH and risking slashing. For applications securing significant user assets, Ethereum's security guarantees are unmatched in the smart contract ecosystem.",
+        text: "Ethereum uses Proof of Stake: validators lock up ETH as a deposit, and more than $60B of ETH is staked. To attack the network with a third of that stake, an attacker would need to buy about $20B of ETH and would risk losing it to slashing, the penalty for misbehaving validators. For applications that hold large amounts of user funds, no other smart contract chain offers this level of security.",
       },
       {
         type: "heading",
@@ -176,7 +176,7 @@ export const technologies = [
       },
       {
         type: "paragraph",
-        text: "Ethereum's DeFi ecosystem is deeply composable — your protocol can integrate with Uniswap liquidity, Aave lending, Chainlink price feeds, and Compound yields from a single smart contract call. No other chain offers this depth of integrable financial primitives.",
+        text: "Ethereum's DeFi protocols are composable, which means one contract can call another directly. Your protocol can use Uniswap liquidity, Aave lending, Chainlink price feeds and Compound yields from a single smart contract call. No other chain has as many financial building blocks to connect to.",
       },
       {
         type: "heading",
@@ -249,7 +249,7 @@ export const technologies = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Hyperledger Fabric is not a public blockchain. It is an enterprise-grade framework for deploying permissioned blockchain networks where membership is controlled, transactions are private, and governance is shared across known organizations. It is the correct choice when your use case requires multi-party coordination, transaction privacy between participants, and compliance with regulated industry data requirements.",
+        text: "Hyperledger Fabric is not a public blockchain. It is a framework for running a permissioned network: only approved organizations can join, transactions stay private, and the members govern the network together. Choose it when several organizations need to work from one shared record, keep some transactions private from each other, and meet the data rules of a regulated industry.",
       },
       {
         type: "heading",
@@ -258,11 +258,11 @@ export const technologies = [
       {
         type: "list",
         items: [
-          "Your use case involves multiple organizations that need to share data without trusting each other",
-          "Transaction privacy between participants is a requirement",
-          "Participant identity must be managed through a formal Membership Service Provider",
-          "Regulatory data residency requirements apply to transaction data",
-          "Your use case is in financial services, healthcare, supply chain, or another regulated industry",
+          "Several organizations must share data but do not fully trust each other",
+          "Some transactions must stay private between certain participants",
+          "Every participant needs a verified identity, issued by a Membership Service Provider (MSP)",
+          "Data residency rules say where transaction data may be stored",
+          "You work in a regulated industry such as financial services, healthcare or supply chain",
         ],
       },
       {
@@ -272,12 +272,12 @@ export const technologies = [
       {
         type: "list",
         items: [
-          "Peer nodes: Transaction endorsement and ledger storage on AWS, Azure, or GCP",
-          "Ordering service: Raft-based ordering services for production networks",
-          "Certificate Authority (CA): Identity and membership management",
-          "Chaincode (smart contracts): Business logic in Go, JavaScript, or Java",
-          "Channel architecture: Design before any development begins",
-          "SDK integration: Connect Fabric to your existing enterprise applications",
+          "Peer nodes: servers that approve transactions and store the ledger, hosted on AWS, Azure or GCP",
+          "Ordering service: puts approved transactions in order, using Raft for production networks",
+          "Certificate Authority (CA): issues the digital identities that let members join",
+          "Chaincode: Fabric's smart contracts, holding your business rules in Go, JavaScript or Java",
+          "Channel architecture: decides which members see which data, designed before development starts",
+          "SDK integration: connects Fabric to the enterprise applications you already run",
         ],
       },
       {
@@ -299,7 +299,7 @@ export const technologies = [
         question:
           "How does Hyperledger Fabric handle data privacy between participants?",
         answer:
-          "Via channels (separate ledgers visible only to channel members) and private data collections (data shared between a subset of channel members, with only the hash committed to the main channel ledger). This is Fabric's primary architectural advantage over Ethereum-based solutions for multi-organization privacy requirements.",
+          "Fabric uses two tools. A channel is a separate ledger that only its members can see. A private data collection shares data with only some members of a channel, while the channel ledger stores just a hash (fingerprint) of it. For networks where several organizations need privacy from each other, this is Fabric's main advantage over Ethereum-based options.",
       },
     ],
     cta: {
@@ -412,7 +412,7 @@ export const technologies = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Polygon PoS is EVM-compatible: Solidity contracts, Ethereum tooling (Hardhat, Foundry), and Ethereum wallets (MetaMask, WalletConnect) all work without modification. For developers with Ethereum experience, deploying to Polygon requires changing the RPC endpoint — not rewriting the code. For users, gas costs drop from $2–$50 on Ethereum mainnet to $0.001–$0.10.",
+        text: "Polygon PoS runs the same virtual machine as Ethereum (it is EVM-compatible), so Solidity contracts, Ethereum tools such as Hardhat and Foundry, and wallets such as MetaMask and WalletConnect work unchanged. A developer who knows Ethereum deploys to Polygon by pointing the tools at a different network address (the RPC endpoint), not by rewriting code. Users pay $0.001–$0.10 in gas instead of $2–$50 on Ethereum mainnet.",
       },
       {
         type: "heading",
@@ -421,11 +421,11 @@ export const technologies = [
       {
         type: "list",
         items: [
-          "Ethereum-compatible smart contracts with gas costs under $0.10 per transaction",
-          "NFT platforms requiring low-cost minting (10,000+ item collections)",
-          "Gaming applications with frequent on-chain interactions",
-          "Consumer applications where high gas costs would be a user adoption barrier",
-          "DeFi applications targeting cost-sensitive users or high-frequency trading",
+          "You want Ethereum-style contracts but gas under $0.10 per transaction",
+          "Your NFT platform mints large collections (10,000+ items) and needs cheap minting",
+          "Your game records many player actions on-chain",
+          "High gas fees would stop ordinary users from using your app",
+          "Your DeFi product serves users who trade often or care about every cent of fees",
         ],
       },
       {
@@ -447,7 +447,7 @@ export const technologies = [
       {
         question: "Is Polygon as secure as Ethereum?",
         answer:
-          "Polygon PoS is a sidechain — it checkpoints to Ethereum but is not secured by Ethereum's consensus in the same way a rollup is. It has its own validator set (105 validators as of 2025). For most consumer applications, this security model is adequate. For applications securing very high asset values, consider a rollup-based L2 (Arbitrum, Optimism). Polygon zkEVM is no longer an option: its Mainnet Beta was shut down in July 2026.",
+          "Not in the same way. Polygon PoS is a sidechain: it regularly records checkpoints on Ethereum, but its own validators secure it (105 validators as of 2025), whereas a rollup relies on Ethereum itself. That is enough for most consumer applications. If your application holds very large asset values, consider a rollup-based L2 such as Arbitrum or Optimism. Polygon zkEVM is no longer an option: its Mainnet Beta was shut down in July 2026.",
       },
       {
         question: "What does it cost to build an NFT marketplace on Polygon?",
@@ -489,7 +489,7 @@ export const technologies = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Arbitrum One processes transactions off-chain and posts compressed batches to Ethereum mainnet — inheriting Ethereum's security while reducing gas costs from $2–$50 on mainnet to $0.02–$0.50 on Arbitrum. The DeFi ecosystem on Arbitrum includes GMX, Camelot, Radiant Capital, and Uniswap V3 — making Arbitrum the most composable L2 for DeFi applications.",
+        text: "Arbitrum One runs transactions away from Ethereum mainnet, then posts them to mainnet in compressed batches. Because the batches settle on Ethereum, Arbitrum relies on Ethereum's security, while gas falls from $2–$50 on mainnet to $0.02–$0.50. GMX, Camelot, Radiant Capital and Uniswap V3 all run on Arbitrum, so a new DeFi protocol there has more existing protocols to connect to than on any other L2.",
       },
       {
         type: "heading",
@@ -498,9 +498,9 @@ export const technologies = [
       {
         type: "list",
         items: [
-          "DeFi applications requiring Ethereum security guarantees with lower gas costs",
-          "Applications targeting the highest-TVL L2 ecosystem for liquidity integration",
-          "Any Ethereum application where mainnet gas costs create a UX barrier",
+          "Your DeFi product needs Ethereum's security but cheaper transactions",
+          "You want access to the L2 with the most value locked (TVL) and the deepest liquidity",
+          "Mainnet gas fees make your Ethereum application too expensive for users",
         ],
       },
       {
@@ -528,7 +528,7 @@ export const technologies = [
       {
         question: "Is Arbitrum as secure as Ethereum mainnet?",
         answer:
-          "Arbitrum inherits Ethereum's security with one additional assumption: the sequencer is trusted for ordering (though users can bypass the sequencer if it goes offline). In practice: Arbitrum's security model is considered very secure. Withdrawals through the canonical bridge to Ethereum L1 wait for a challenge period of about 6.4 days (a window the Arbitrum DAO can change).",
+          "Almost. Arbitrum relies on Ethereum's security with one extra assumption: you trust the sequencer, the operator that puts transactions in order. If the sequencer goes offline, users can still submit transactions directly. In practice Arbitrum's security model is considered very strong. Withdrawals through the official bridge to Ethereum wait for a challenge period of about 6.4 days, a window the Arbitrum DAO can change.",
       },
     ],
     cta: {
@@ -565,7 +565,7 @@ export const technologies = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Base's connection to Coinbase creates a direct onboarding funnel: Coinbase's 100M+ registered users can move to Base through the Coinbase mobile app with minimal friction. This makes Base uniquely positioned for consumer-facing applications — the largest potential user base of any L2, through the Coinbase app.",
+        text: "Base is linked to Coinbase, which gives consumer apps an easy way to reach new users: Coinbase's 100M+ registered users can move funds to Base from the Coinbase mobile app in a few taps. No other L2 has a potential user base that large, which is why Base suits apps for everyday consumers.",
       },
       {
         type: "heading",
@@ -585,14 +585,14 @@ export const technologies = [
       },
       {
         type: "paragraph",
-        text: "Coinbase's account abstraction wallet (ERC-4337) is Base-native. This enables gasless transactions sponsored by dApps, social recovery (no seed phrase required), and familiar Web2 login patterns. For consumer apps that need to onboard non-crypto users: Base + Coinbase Smart Wallet is the most frictionless path.",
+        text: "Coinbase Smart Wallet is a smart contract wallet built on the ERC-4337 account abstraction standard, and Base supports it natively. Apps can pay gas for their users, users can recover an account without a seed phrase, and sign-in feels like a normal web app. For a consumer app whose users have never held crypto, Base with Coinbase Smart Wallet is the easiest starting point.",
       },
     ],
     faqs: [
       {
         question: "Is Base truly decentralized?",
         answer:
-          "Base is currently operated by Coinbase as the sequencer — meaning Coinbase controls transaction ordering. This is a centralization trade-off for the sake of development speed and user experience. The Base roadmap includes progressive decentralization. For applications where Coinbase sequencer trust is acceptable: Base is an excellent choice.",
+          "Not fully. Coinbase runs Base's sequencer, so Coinbase decides the order of transactions. Base accepts this central point in exchange for speed and a smoother user experience, and its roadmap plans to decentralize step by step. If your application can accept trusting Coinbase for ordering, Base is an excellent choice.",
       },
     ],
     cta: {
@@ -694,7 +694,7 @@ export const technologies = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Avalanche's most distinctive feature for enterprise and protocol builders is the Avalanche L1 (formerly called a subnet): a custom blockchain network that runs Avalanche's consensus software with its own validator set, configurable gas tokens, transaction rules, and optionally permissioned validators. Each Avalanche L1 is secured by its own validators and does not inherit the Primary Network's security. For gaming studios that want a custom gas token, for enterprises that need a permissioned network on Avalanche's technology, or for DeFi protocols that need guaranteed throughput — Avalanche L1s are the value proposition.",
+        text: "Avalanche's most distinctive feature is the Avalanche L1, formerly called a subnet. An Avalanche L1 is your own blockchain running Avalanche's consensus software. You choose its validators, its gas token and its transaction rules, and you can limit validators to approved operators. Its own validators secure it: it does not borrow security from Avalanche's Primary Network. Avalanche L1s suit gaming studios that want their own gas token, enterprises that want a permissioned network, and DeFi protocols that need guaranteed capacity.",
       },
       {
         type: "heading",
@@ -706,7 +706,7 @@ export const technologies = [
       },
       {
         type: "paragraph",
-        text: "EVM-compatible. Solidity contracts, MetaMask, Hardhat. This is where most Avalanche DeFi (LFJ, formerly Trader Joe; Benqi; Aave v3) operates.",
+        text: "The C-Chain runs the Ethereum Virtual Machine, so Solidity contracts, MetaMask and Hardhat work as they do on Ethereum. Most Avalanche DeFi runs here, including LFJ (formerly Trader Joe), Benqi and Aave v3.",
       },
       {
         type: "heading",
@@ -714,7 +714,7 @@ export const technologies = [
       },
       {
         type: "paragraph",
-        text: "Custom blockchains that operate as independent networks with their own validators, rules, and gas tokens. They run Avalanche's consensus protocol but are secured by their own validator set, not the Primary Network, and can bridge assets to the C-Chain.",
+        text: "Custom blockchains that run as independent networks, each with its own validators, rules and gas token. They use Avalanche's consensus protocol, but their own validators secure them, not the Primary Network. Assets can be bridged between an L1 and the C-Chain.",
       },
       {
         type: "heading",
@@ -735,7 +735,7 @@ export const technologies = [
         question:
           "What is the difference between an Avalanche L1 (formerly a subnet) and a private Ethereum network?",
         answer:
-          "Both allow deploying a custom EVM-compatible blockchain. Avalanche L1s (formerly subnets) use Avalanche's consensus mechanism, run by each L1's own validators. Private Ethereum networks use permissioned consensus protocols supported by Ethereum clients such as Hyperledger Besu (QBFT, IBFT 2.0). Avalanche L1s have the advantage of native interoperability with the Avalanche ecosystem; private Ethereum networks have the advantage of the larger Ethereum tooling ecosystem.",
+          "Both give you your own EVM-compatible blockchain. An Avalanche L1 (formerly a subnet) uses Avalanche's consensus, run by the L1's own validators. A private Ethereum network uses a permissioned consensus protocol, such as QBFT or IBFT 2.0 in Hyperledger Besu. An Avalanche L1 connects natively to the rest of Avalanche; a private Ethereum network gives you the larger Ethereum toolset.",
       },
     ],
     cta: {
@@ -772,7 +772,7 @@ export const technologies = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Cosmos is not a single blockchain — it is a framework for building interconnected blockchains. Each appchain (like Osmosis, dYdX, or Celestia) is a sovereign blockchain built with the Cosmos SDK, connected to others via IBC. For applications that need full control over their blockchain's parameters — validator set, gas token, governance, and transaction rules — while remaining interoperable with the broader Cosmos ecosystem, the Cosmos SDK is the framework.",
+        text: "Cosmos is not a single blockchain. It is a framework for building blockchains that can talk to each other. Each appchain, such as Osmosis, dYdX or Celestia, is an independent blockchain built with the Cosmos SDK and connected to the others through IBC. Use the Cosmos SDK when your application needs to control its own validators, gas token, governance and transaction rules, and still exchange assets and messages with other Cosmos chains.",
       },
       {
         type: "paragraph",
@@ -785,10 +785,10 @@ export const technologies = [
       {
         type: "list",
         items: [
-          "Your application requires application-specific blockchain parameters",
-          "You need IBC interoperability with other Cosmos ecosystem chains",
-          "You want sovereignty over your blockchain's upgrade path and governance",
-          "You are building in the Cosmos DeFi ecosystem (Osmosis, Astroport)",
+          "Your application needs chain settings that a shared chain cannot offer",
+          "You need to move assets or messages to other Cosmos chains over IBC",
+          "You want to decide your chain's upgrades and governance yourself",
+          "You are building for Cosmos DeFi users, for example on Osmosis or Astroport",
         ],
       },
       {
@@ -811,7 +811,7 @@ export const technologies = [
         question:
           "What is the difference between a Cosmos appchain and an Ethereum L2?",
         answer:
-          "An Ethereum L2 inherits Ethereum's security by posting state to Ethereum L1. A Cosmos appchain is sovereign — it handles its own security through its own validator set. The trade-off: appchains have full sovereignty but must bootstrap their own validator security; L2s inherit security from a larger chain.",
+          "An Ethereum L2 relies on Ethereum's security because it posts its state to Ethereum. A Cosmos appchain is independent and has its own validators to secure it. So an appchain gets full control but must attract enough validators on its own, while an L2 borrows security from a larger chain.",
       },
       {
         question: "What does a Cosmos appchain build cost?",
@@ -931,7 +931,7 @@ export const technologies = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Polkadot's model for adding chains and its cross-chain message format (XCM) have changed significantly since 2022. Parachain slot auctions ended in September 2024, when Agile Coretime replaced them: teams now buy blockspace as coretime (bulk or on-demand) instead of locking DOT in auctions, which reduces the capital needed to build on Polkadot. XCM v3 added conditional execution, asset fees in non-native tokens, error handling, and bridging to external chains, and later XCM versions have extended it further.",
+        text: "Two things about Polkadot have changed a lot since 2022: how a new chain joins, and XCM, its format for messages between chains. Parachain slot auctions ended in September 2024 and Agile Coretime replaced them. Teams now rent block space, called coretime, in bulk or on demand, instead of locking up DOT in an auction, so building on Polkadot needs less upfront capital. XCM v3 added conditional execution, paying fees in other tokens, error handling and bridges to outside chains, and later versions have extended it further.",
       },
       {
         type: "heading",
@@ -943,7 +943,7 @@ export const technologies = [
       },
       {
         type: "paragraph",
-        text: "Polkadot's main chain — provides shared security to all connected parachains. Validators secure the relay chain; parachains inherit this security.",
+        text: "Polkadot's main chain. Its validators secure the relay chain, and every connected parachain shares that security.",
       },
       {
         type: "heading",
@@ -951,7 +951,7 @@ export const technologies = [
       },
       {
         type: "paragraph",
-        text: "Application-specific blockchains that connect to the relay chain. Each parachain gets dedicated block space on the relay chain. Cross-chain communication via XCMP (Cross-Chain Message Passing).",
+        text: "Blockchains built for one application that connect to the relay chain. Each parachain gets its own block space on the relay chain, and parachains send each other messages through XCMP (Cross-Chain Message Passing).",
       },
       {
         type: "heading",
@@ -959,14 +959,14 @@ export const technologies = [
       },
       {
         type: "paragraph",
-        text: "Rust-based blockchain development framework. Used to build any Substrate-compatible chain (Polkadot parachains, independent Substrate chains).",
+        text: "A Rust framework for building blockchains. Teams use it to build Polkadot parachains and also independent chains that never join Polkadot.",
       },
     ],
     faqs: [
       {
         question: "How is Polkadot different from Cosmos?",
         answer:
-          "Both enable app-specific blockchains with interoperability. Key differences: Polkadot provides shared security (parachains inherit relay chain security — they do not need their own validators). Cosmos chains have their own validator sets (more sovereign, more setup required). Polkadot's cross-chain messaging (XCM) is more tightly integrated than Cosmos IBC; Cosmos IBC is more permissionless.",
+          "Both let you build a blockchain for one application that can talk to other chains. The main difference is security. Polkadot parachains share the relay chain's security, so they do not need their own validators. Cosmos chains each run their own validators, which gives more independence but more setup. Polkadot's messaging (XCM) is more tightly built into the network, while Cosmos IBC lets more chains connect without permission.",
       },
     ],
     cta: {

@@ -281,6 +281,7 @@ For most projects, a few weeks: one to two weeks to prepare the brief and shortl
 ## Related Guides and Services
 
 - [Blockchain development services](/services/blockchain-development-services): what we build, how we work and what you receive at handover
+- [Clickmasters home](/): what we build, how we test it and the evidence you can check before hiring us
 - [Blockchain consulting](/services/blockchain-consulting): feasibility and architecture as a standalone engagement
 - [Smart contract development](/services/smart-contract-development): contracts, testing and audit preparation
 - [How to choose the right blockchain](/blogs/how-to-choose-the-right-blockchain): choosing the network itself

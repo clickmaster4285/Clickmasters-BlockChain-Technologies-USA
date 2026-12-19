@@ -14,7 +14,7 @@
 
 # Smart Contract Development Company: Secure Contracts for Real Value
 
-A smart contract development company designs, writes, tests and deploys the on-chain code that holds assets and enforces business rules. ClickMasters builds smart contract development solutions in Solidity, Vyper, Rust and Go, sets the permissions and upgrade path before coding, and delivers audit-ready contracts with specifications, tests and deployment records.
+A smart contract development company designs, writes, tests and deploys the on-chain code that holds assets and enforces business rules. As a smart contract development service provider, ClickMasters builds smart contract development solutions in Solidity, Vyper, Rust and Go, sets the permissions and upgrade path before coding, and delivers audit-ready contracts with specifications, tests and deployment records.
 
 Once a smart contract is deployed, it does exactly what its code says. It does this for every user and every attacker, often with no way to stop it. Our smart contract development services are built around that fact. We turn your business rules into on-chain logic, design the permissions and upgrade path before any code is written, and test the system against the ways it can fail. We deliver contracts in a state an independent auditor can review efficiently, with the specification, tests and deployment records your team needs to run them. Building contracts and auditing them are separate jobs: we recommend an independent audit firm for code we write, and we audit contracts written by other teams. [See exactly what you receive](#what-you-receive).
 
@@ -358,7 +358,7 @@ A deployed contract still needs operating.
 
 ---
 
-## What You Receive: Development Deliverables and Independent Audit Deliverables {#what-you-receive}
+## What You Receive: Build and Independent Audit Deliverables {#what-you-receive}
 
 Two different teams produce two different sets of documents. We produce the development deliverables. An independent audit firm, contracted for your project, produces the audit deliverables. We never present our own review as an audit.
 
@@ -438,7 +438,7 @@ For a full vendor evaluation method, including the questions to ask and a weight
 
 ---
 
-## Why Teams Choose ClickMasters as Their Smart Contract Development Service Provider
+## Why Teams Choose ClickMasters for Smart Contract Development
 
 - **We start with security.** Threat models, invariants and admin-powers documentation are standard deliverables, not paid extras.
 - **We use established foundations.** OpenZeppelin Contracts, Foundry and Hardhat, which are widely reviewed and familiar to auditors, instead of in-house code where a proven implementation exists.

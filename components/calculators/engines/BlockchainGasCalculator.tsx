@@ -594,9 +594,9 @@ function InvalidResult() {
         !
       </span>
 
-      <h2 className="mt-5 text-xl font-semibold text-white">
+      <p className="mt-5 text-xl font-semibold text-white">
         Enter valid values
-      </h2>
+      </p>
 
       <p className="mt-3 text-sm leading-7 text-white/50">
         Gas limit and transaction count must be greater than zero. Prices cannot

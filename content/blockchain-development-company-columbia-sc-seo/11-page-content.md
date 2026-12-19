@@ -75,7 +75,7 @@ How a shared administrator record works:
 
 The value is in steps 4 to 6: when the administrator signs each movement and the insurer or plan signs each authorization, a withdrawal for the wrong purpose or a batch paid without approval shows the day it happens, not at month-end. A ledger does not decide whether a payment was proper; your agreement, your auditors and your counsel decide that.
 
-## Fiduciary Accounts, Insurer Authority and Plan Sponsor Access: What the Record Checks
+## Fiduciary, Insurer and Plan Sponsor Access: What the Record Checks
 
 Most of the work in an administrator record is not the ledger. It is agreeing which events count, which purposes they map to, and who signs each one.
 

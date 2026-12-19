@@ -263,9 +263,9 @@ export const PAGES = [
       { name: "Services", path: "/services" },
     ],
     meta: {
-      title: "Enterprise Blockchain Development Company",
+      title: "Enterprise Blockchain Solutions & Development",
       description:
-        "Enterprise blockchain development company building private, permissioned Hyperledger Fabric and Besu networks, ERP integrations, security and operations.",
+        "Enterprise blockchain solutions: permissioned Fabric and Besu networks, identity and access, ERP integration, security, scaling and operations.",
     },
     imageDir: "enterprise-blockchain-solutions",
     og: "enterprise-blockchain-solutions-og.webp",

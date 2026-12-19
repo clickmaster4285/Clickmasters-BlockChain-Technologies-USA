@@ -253,7 +253,8 @@ cryptogen generate --config=./crypto-config.yaml`,
         type: "codeBlock",
         language: "bash",
         code: `# configtx.yaml: defines organizations, policies and the application channel profile
-# Fabric 3.x has no system channel (it is deprecated in 2.5), so there is no
+# Fabric 2.5 uses channel participation (the system channel is deprecated in 2.5
+# and removed in 3.x), so there is no
 # orderer system genesis block. Create the application channel's genesis block:
 configtxgen -profile TwoOrgsApplicationGenesis -outputBlock ./channel-artifacts/mychannel.block -channelID mychannel`,
       },
