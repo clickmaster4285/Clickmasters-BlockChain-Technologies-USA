@@ -7807,7 +7807,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Private Credit Tokenization vs Equity Tokenization",
         content:
-          "Private credit is the fastest-growing segment of alternative assets ($1.7T AUM). Tokenization enables fractionalization, automated interest distribution, and secondary market liquidity for private loans and credit funds. Here is the technical architecture.\n\n**Equity tokenization:** Token represents perpetual ownership interest. Distributions are discretionary (board declares dividend). Value tied to underlying asset appreciation.\n\n**Credit tokenization:** Token represents a debt instrument with defined terms — interest rate, maturity, amortization schedule. Payments are contractually required (not discretionary). Value is par value + accrued interest (for performing loans).\n\nThe credit structure creates predictable payment schedules that smart contracts can automate more precisely than equity distributions.",
+          "Private credit, meaning loans made outside banks and public bond markets, is the fastest-growing part of alternative assets ($1.7T AUM). Private credit tokenization splits loans and credit funds into small units, pays interest automatically, and lets holders sell their position on a secondary market. Here is the technical architecture.\n\n**Equity tokenization:** The token is an ownership stake with no end date. Payouts are optional: the board decides whether to declare a dividend. The token's value rises or falls with the underlying asset.\n\n**Credit tokenization:** The token is a debt instrument with fixed terms: an interest rate, a maturity date, and a repayment schedule. The borrower is legally bound to make the payments. For a loan that is being repaid on time, the token is worth its face value plus the interest earned so far.\n\nBecause credit payments follow a fixed schedule, smart contracts can automate them more precisely than equity payouts.",
       },
       {
         type: "code",
@@ -7820,14 +7820,14 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Credit Fund Tokenization",
         content:
-          "For tokenized credit funds (multiple loans in one vehicle):\n\n**Fund token:** Represents proportional interest in the fund's NAV. NAV = sum of all performing loan values + accrued interest - expenses.\n\n**NAV calculation on-chain:**\n\n```solidity\nfunction calculateNAV() public view returns (uint256 nav) {\n    for (uint256 i = 0; i < loans.length; i++) {\n        if (!loans[i].isDefaulted) {\n            nav += loans[i].outstandingPrincipal;\n            nav += calculateAccruedInterest(loans[i]);\n        }\n    }\n    nav -= managementFeeAccrued;\n}\n\nfunction getTokenPrice() public view returns (uint256) {\n    return (calculateNAV() * 1e18) / totalSupply();\n}\n```",
+          "A tokenized credit fund holds many loans in one vehicle. It works like this:\n\n**Fund token:** Each token is a share of the fund's NAV (net asset value). NAV is the value of every loan still being repaid, plus the interest earned so far, minus expenses.\n\n**NAV calculation on-chain:**\n\n```solidity\nfunction calculateNAV() public view returns (uint256 nav) {\n    for (uint256 i = 0; i < loans.length; i++) {\n        if (!loans[i].isDefaulted) {\n            nav += loans[i].outstandingPrincipal;\n            nav += calculateAccruedInterest(loans[i]);\n        }\n    }\n    nav -= managementFeeAccrued;\n}\n\nfunction getTokenPrice() public view returns (uint256) {\n    return (calculateNAV() * 1e18) / totalSupply();\n}\n```",
       },
     ],
     faqs: [
       {
         question: "Are private credit tokens securities?",
         answer:
-          "Yes — debt instruments are securities. Private credit tokenization must use a valid SEC exemption (typically Regulation D for accredited investors). The token represents a note or participation interest in a loan — a classic security instrument.",
+          "Yes. Debt instruments are securities, so private credit tokenization must use a valid SEC exemption. The usual one is Regulation D, for sales to accredited investors. The token stands for a note, or a share in a loan, and both are classic securities.",
       },
     ],
     cta: {
@@ -7854,7 +7854,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "What Makes a Commodity Token Real",
         content:
-          "Physical commodities (gold, silver, oil) and environmental credits (carbon, RECs) are being tokenized at scale. Here is the technical architecture that distinguishes real commodity tokens from marketing claims, and the standard our commodity tokenization services are built to.\n\nA genuine commodity token must satisfy: (1) the underlying commodity actually exists and is held by a trusted custodian, (2) each token maps 1:1 to a specific quantity of the commodity, (3) the token holder can redeem for the physical commodity (or its cash equivalent), and (4) the custodian's holdings are independently audited.\n\n**PAXG (Pax Gold) — the model:** Each PAXG token represents one fine troy ounce of gold held in LBMA vaults. Monthly attestation by Withum (accounting firm). Token holders can redeem for gold bars or cash. $1.2B in gold backed as of 2024.",
+          "Physical commodities (gold, silver, oil) and environmental credits (carbon credits and RECs, or renewable energy certificates) are now tokenized at scale. Below is the technical architecture that separates a real commodity token from a marketing claim. It is also the standard our commodity tokenization services are built to.\n\nA genuine commodity token must pass four tests: (1) the commodity really exists and a trusted custodian holds it, (2) each token matches a set quantity of the commodity, one to one, (3) the holder can redeem the token for the physical commodity or its cash value, and (4) an independent firm audits what the custodian holds.\n\n**PAXG (Pax Gold) — the model:** Each PAXG token stands for one fine troy ounce of gold held in LBMA vaults. Withum, an accounting firm, checks and reports on the reserves every month. Holders can redeem tokens for gold bars or cash. As of 2024, PAXG was backed by $1.2B in gold.",
       },
       {
         type: "code",
@@ -7874,19 +7874,19 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Our Commodity Tokenization Services",
         content:
-          "Our commodity tokenization services cover the full system around the token, not just the contract:\n\n- **Token design:** fungible tokens for metals and other bulk commodities, and non-fungible tokens for unique credits such as RECs and carbon credits.\n- **Custodian integration:** mint and burn controlled by the vault operator or registry, so supply always matches holdings.\n- **Proof of reserves:** published attestations and on-chain reserve data that holders can check.\n- **Redemption:** flows for physical delivery or cash settlement, with minimums and fees enforced in the contract.\n- **Compliance hooks:** KYC and transfer rules where your offering or jurisdiction requires them.\n\nCommodity tokenization services only work when the custodian, auditor and legal structure are in place. We build the software and integrations; licensed custodians and your counsel handle their own roles.",
+          "Our commodity tokenization services cover the full system around the token, not just the contract:\n\n- **Token design:** fungible tokens for metals and other bulk commodities, and non-fungible tokens for unique credits such as RECs and carbon credits.\n- **Custodian integration:** only the vault operator or registry can create (mint) or destroy (burn) tokens, so the token supply always matches what is held.\n- **Proof of reserves:** published attestations and on-chain reserve data that holders can check for themselves.\n- **Redemption:** steps for physical delivery or cash settlement, with minimums and fees enforced in the contract.\n- **Compliance hooks:** KYC and transfer rules where your offering or jurisdiction requires them.\n\nCommodity tokenization services only work when the custodian, auditor and legal structure are in place. We build the software and integrations. Licensed custodians and your lawyers handle their own roles.",
       },
     ],
     faqs: [
       {
         question: "What do your commodity tokenization services include?",
         answer:
-          "Our commodity tokenization services include token contract design, custodian and registry integration, proof-of-reserve reporting, redemption flows, compliance controls and the issuer and holder dashboards around them.",
+          "Our commodity tokenization services include token contract design, links to your custodian and registry, proof-of-reserve reporting, redemption steps, and compliance controls. We also build the dashboards that issuers and holders use around them.",
       },
       {
         question: "What is the difference between a carbon credit and a REC?",
         answer:
-          "A carbon credit represents 1 metric ton of CO2 equivalent avoided or removed (e.g., a forest conservation project). A REC represents 1 MWh of renewable electricity generation. Both are environmental commodities, but they address different sustainability claims: carbon credits offset direct emissions; RECs support claims of renewable electricity use.",
+          "A carbon credit stands for 1 metric ton of CO2 equivalent that was kept out of the air or removed from it, for example by a forest conservation project. A REC stands for 1 MWh of electricity made from renewable sources. Both are environmental commodities, but they back different claims. Carbon credits offset a company's direct emissions. RECs back a claim that it uses renewable electricity.",
       },
     ],
     cta: {
@@ -8455,7 +8455,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Understanding MEV Attack Vectors",
         content:
-          "MEV (Maximal Extractable Value) extraction costs DeFi users $500M+ annually through sandwich attacks, front-running, and arbitrage. Here is the complete architecture for protecting your protocol and its users.\n\n**Sandwich Attack (most common for AMM users):**\n\n1. User broadcasts swap: sell 10 ETH for USDC at expected price $3,000\n2. MEV bot sees the pending transaction in the mempool\n3. Bot front-runs: buys ETH before user's transaction (pushes price up)\n4. User's transaction executes at worse price ($3,050)\n5. Bot back-runs: sells ETH immediately after (captures the difference)\nBot profit: ~$500 per $30,000 trade at typical market depths\n\n**Front-running (liquidations):**\n\n1. Lending protocol position becomes unhealthy (HF < 1.0)\n2. Multiple liquidation bots see the opportunity\n3. Bots bid higher gas prices to be first to execute liquidation\n4. Winner captures liquidation bonus\nResult: Healthy competition for liquidation (good for protocol)\n         BUT: validators can extract value by including their own transactions\n\n**JIT Liquidity (Uniswap V3 specific):**\n\n1. Large swap pending in mempool\n2. MEV bot adds concentrated liquidity at exact price range\n3. Bot collects all fees from the large swap\n4. Bot removes liquidity immediately after\nResult: Legitimate LPs earn fewer fees; MEV actor captures most",
+          "MEV (Maximal Extractable Value) is the profit a bot or block builder can take by reordering, inserting or copying transactions. It costs DeFi users $500M+ a year through sandwich attacks, front-running and arbitrage. Here is the full architecture for protecting your protocol and its users.\n\n**Sandwich Attack (most common for AMM users):**\n\n1. A user sends a swap: sell 10 ETH for USDC at an expected price of $3,000\n2. An MEV bot spots the pending transaction in the mempool (the public queue of unconfirmed transactions)\n3. The bot front-runs it, buying ETH first and pushing the price up\n4. The user's swap goes through at a worse price ($3,050)\n5. The bot back-runs it, selling ETH right after and keeping the difference\nBot profit: ~$500 per $30,000 trade at typical market depths\n\n**Front-running (liquidations):**\n\n1. A lending position becomes unsafe (its health factor, HF, drops below 1.0)\n2. Several liquidation bots see the chance\n3. They bid up gas prices to be first to liquidate\n4. The winner takes the liquidation bonus\nResult: The race is healthy competition, which is good for the protocol\n         BUT: validators can take value by putting their own transactions first\n\n**JIT Liquidity (Uniswap V3 specific):**\n\n1. A large swap is waiting in the mempool\n2. An MEV bot adds liquidity in the exact price range the swap will hit (just-in-time, or JIT)\n3. The bot collects nearly all the fees from that swap\n4. It pulls the liquidity out straight after\nResult: Regular LPs earn fewer fees, and the MEV bot takes most of them",
       },
       {
         type: "code",
@@ -8489,7 +8489,7 @@ const rawServices: RawService[] = [
       {
         question: "Can MEV be eliminated entirely from DeFi?",
         answer:
-          "No — MEV is inherent to any system where transaction ordering can be exploited. The goal is mitigation and redistribution, not elimination. Flashbots MEV-Share redistributes some MEV back to the users whose transactions generate it. Private order flow (Flashbots Protect, CoW Protocol) reduces MEV captured at users' expense. MEV cannot be eliminated in a competitive block production environment.",
+          "No. MEV exists in any system where someone can profit from the order of transactions. The aim is to reduce it and share it back, not to remove it. Flashbots MEV-Share returns part of the MEV to the users whose transactions created it. Private order flow (Flashbots Protect, CoW Protocol) keeps trades out of public view, so less MEV is taken from users. As long as block producers compete, MEV cannot be removed entirely.",
       },
     ],
     cta: {
@@ -8513,7 +8513,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "The Cross-Chain Yield Problem",
         content:
-          "The highest yield opportunities exist across multiple chains simultaneously. A cross-chain yield aggregator routes capital to the best risk-adjusted opportunity regardless of chain. Here is the architecture.\n\n```\nCurrent yields (illustrative, verify in real time):\n  Aave USDC on Ethereum:    4.2% APY\n  Aave USDC on Arbitrum:    5.8% APY  ← 38% higher\n  Compound USDC on Polygon: 5.1% APY\n  Morpho USDC on Ethereum:  6.2% APY  ← Highest, but Ethereum gas is $10/deposit\n  \nCross-chain capital allocation challenge:\n  Bridge USDC from Ethereum to Arbitrum: $3-10 cost, 10-20 min delay\n  Bridge back when Ethereum becomes better: another $3-10, 10-20 min\n  \nBreak-even calculation:\n  At 1.6% APY advantage: break-even bridge cost recovery time\n    = $7 bridge cost / ($10,000 * 1.6% / 365 days)\n    = $7 / $0.44 per day\n    = 16 days to recover bridge cost\n    Only worth it for large positions held long-term\n```",
+          "The best yields are spread across many chains at the same time. A cross-chain yield aggregator moves funds to whichever chain offers the best return for the risk, wherever that is. The catch is that every move costs bridge fees and time, so the aggregator must check that a higher rate pays for the trip. Here is the architecture.\n\n```\nCurrent yields (illustrative, verify in real time):\n  Aave USDC on Ethereum:    4.2% APY\n  Aave USDC on Arbitrum:    5.8% APY  ← 38% higher\n  Compound USDC on Polygon: 5.1% APY\n  Morpho USDC on Ethereum:  6.2% APY  ← Highest, but Ethereum gas is $10/deposit\n  \nCross-chain capital allocation challenge:\n  Bridge USDC from Ethereum to Arbitrum: $3-10 cost, 10-20 min delay\n  Bridge back when Ethereum becomes better: another $3-10, 10-20 min\n  \nBreak-even calculation:\n  At 1.6% APY advantage: break-even bridge cost recovery time\n    = $7 bridge cost / ($10,000 * 1.6% / 365 days)\n    = $7 / $0.44 per day\n    = 16 days to recover bridge cost\n    Only worth it for large positions held long-term\n```",
       },
       {
         type: "code",
@@ -8535,7 +8535,7 @@ const rawServices: RawService[] = [
         question:
           "Is cross-chain yield aggregation worth the additional complexity?",
         answer:
-          "For large capital pools (>$1M): yes — even a 1% APY improvement on $1M is $10,000/year, easily exceeding bridge costs and development overhead. For retail users (under $50,000): transaction costs often exceed yield benefits. The economically sensible minimum for active cross-chain rebalancing is approximately $100,000 per rebalancing operation.",
+          "For large pools of capital (>$1M), yes. Even a 1% APY gain on $1M is $10,000 a year, well above the bridge fees and the cost of building it. For retail users (under $50,000), transaction costs often eat the extra yield. In practice, active cross-chain rebalancing makes sense from about $100,000 per rebalance.",
       },
     ],
     cta: {
@@ -8838,7 +8838,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Architecture 2: Operator Filter (Deprecated but Instructive)",
         content:
-          "OpenSea introduced the Operator Filter: contracts could blacklist marketplaces that don't pay royalties. The Operator Filter Registry blocked transfers on zero-royalty platforms.\n\n**Why it failed:** Blur and other platforms deployed wrapper contracts that bypassed the filter. OpenSea eventually dropped their filter enforcement. The technical mechanism worked; the economic incentives didn't.\n\n**Current status:** Not recommended for new projects.",
+          "OpenSea introduced the Operator Filter. It let an NFT contract block marketplaces that don't pay royalties. Through the shared Operator Filter Registry, the contract refused transfers made by those zero-royalty platforms.\n\n**Why it failed:** Blur and other platforms deployed wrapper contracts (contracts that hold the NFT and trade a stand-in for it) to get around the filter. OpenSea later stopped enforcing its own filter. The code worked; the business incentives did not.\n\n**Current status:** Not recommended for new projects.",
       },
       {
         type: "code",
@@ -8851,7 +8851,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "When to Use Each Approach",
         content:
-          "**General-purpose PFP collection:** ERC-2981 for marketplace compatibility. Accept that royalties are voluntary. Build community value that makes buyers want to support the creator.\n\n**Gaming NFTs (items, characters):** Closed marketplace architecture. In-game items naturally should trade within the game's economy. Royalties fund ongoing game development. Restricted transfer is natural for game assets.\n\n**High-value 1/1 art:** Semi-closed: list only on platforms that enforce royalties (Zora, Sound.xyz, Foundation). These platforms have chosen to honor creator terms. Accept reduced liquidity in exchange for royalty enforcement.",
+          "**General-purpose PFP collection:** Use ERC-2981 so the collection works on every marketplace. Accept that royalties are voluntary. Then give holders reasons to want to support the creator.\n\n**Gaming NFTs (items, characters):** Use the closed marketplace design. In-game items belong in the game's own economy anyway, and the royalties pay for ongoing development. Players already expect game assets to have trading limits.\n\n**High-value 1/1 art:** Go semi-closed. List only on platforms that enforce royalties (Zora, Sound.xyz, Foundation), which have chosen to honor creator terms. You give up some liquidity, meaning fewer places to sell, in return for royalties that are paid.",
       },
     ],
     faqs: [
@@ -8859,7 +8859,7 @@ const rawServices: RawService[] = [
         question:
           "Can we start with ERC-2981 and switch to closed marketplace later?",
         answer:
-          "Not without a contract upgrade. The transfer restriction must be built into the original contract. If you want the option to enforce royalties later: build the marketplace restriction from the start but deploy with the `approvedMarketplace` set to address(0) (no restriction). Later, via governance vote, set the approved marketplace address — enabling enforcement.",
+          "Not without a contract upgrade, because the transfer restriction has to be in the original contract. If you want the option to enforce royalties later, build the marketplace restriction in from the start. Deploy it with `approvedMarketplace` set to address(0), which means no restriction. Later, a governance vote can set the approved marketplace address and switch enforcement on.",
       },
     ],
     cta: {

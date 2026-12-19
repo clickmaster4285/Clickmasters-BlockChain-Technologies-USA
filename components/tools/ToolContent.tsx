@@ -120,12 +120,12 @@ export default function ToolContent({
 
               case "subheading":
                 return (
-                  <h2
+                  <h3
                     key={index}
                     className="text-xl font-black leading-tight text-text-primary sm:text-2xl"
                   >
                     {block.text}
-                  </h2>
+                  </h3>
                 );
 
               case "paragraph":
@@ -220,9 +220,9 @@ export default function ToolContent({
 
                                   <div className="min-w-0 flex-1">
                                     {itemTitle && (
-                                      <h2 className="checklist-card__title">
+                                      <h3 className="checklist-card__title">
                                         {itemTitle}
-                                      </h2>
+                                      </h3>
                                     )}
 
                                     <p

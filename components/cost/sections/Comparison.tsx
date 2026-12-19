@@ -172,11 +172,11 @@ export default function ComparisonSection({
                         </div>
 
                         {/* Title */}
-                        <h2
+                        <h3
                           className={`font-display text-xl font-bold text-slate-800`}
                         >
                           {cleanInlineMarks(cleanLabel)}
-                        </h2>
+                        </h3>
 
                         {/* Description with bullet points */}
                         <div className="mt-3">

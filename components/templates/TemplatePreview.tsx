@@ -242,9 +242,9 @@ export default function TemplatePreview({ item }: { item: TemplateItem }) {
                   Professional Template
                 </div>
 
-                <h2 className="mt-4 max-w-2xl text-2xl font-black leading-tight text-text-primary md:text-3xl">
+                <p className="mt-4 max-w-2xl text-2xl font-black leading-tight text-text-primary md:text-3xl">
                   {itemTitle}
-                </h2>
+                </p>
 
                 <p className="mt-3 max-w-2xl text-sm leading-7 text-text-secondary">
                   {itemDescription}
@@ -307,9 +307,9 @@ export default function TemplatePreview({ item }: { item: TemplateItem }) {
                         </span>
 
                         <div className="min-w-0 flex-1">
-                          <h2 className="text-lg font-black text-text-primary transition-colors group-hover/section:text-amber-base">
+                          <p className="text-lg font-black text-text-primary transition-colors group-hover/section:text-amber-base">
                             {title}
-                          </h2>
+                          </p>
 
                           {/* Headings only: the full document is rendered below
                               (TemplateContent) and "Copy Structure" copies every

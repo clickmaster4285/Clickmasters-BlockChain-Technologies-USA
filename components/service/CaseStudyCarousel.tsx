@@ -88,7 +88,7 @@ export default function CaseStudyCarousel({ slides }: { slides: Slide[] }) {
                     />
                   </div>
                 )}
-                <h2 className="font-semibold mt-3">{s.title}</h2>
+                <h3 className="font-semibold mt-3">{s.title}</h3>
                 <p className="mt-2 text-sm text-muted-foreground">{s.blurb}</p>
                 <div className="mt-4">
                   <Link

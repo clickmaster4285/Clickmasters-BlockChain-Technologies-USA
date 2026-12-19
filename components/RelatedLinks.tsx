@@ -68,21 +68,28 @@ export default function RelatedLinks({
 
   return (
     <section
-      aria-label="Related content"
+      aria-labelledby={`related-${slug}`}
       className={`site-container relative px-6 py-16 ${className}`}
     >
+      {/* One H2 for the whole block; each group below is an H3 under it. */}
+      <h2
+        id={`related-${slug}`}
+        className="mb-6 font-mono text-[11px] uppercase tracking-widest text-silver-base"
+      >
+        Related pages
+      </h2>
       {clusters.map((cluster) => (
         <nav
           key={cluster.id}
           aria-labelledby={`cluster-${cluster.id}-${slug}`}
           className="mb-6 rounded-2xl border border-amber-base/30 bg-surface p-6"
         >
-          <h2
+          <h3
             id={`cluster-${cluster.id}-${slug}`}
             className="text-xl font-bold tracking-tight"
           >
             {cluster.title}: pages on this topic
-          </h2>
+          </h3>
           <ul className="mt-5 grid gap-3 sm:grid-cols-2">
             {cluster.pages
               .filter((page) => page.href !== currentHref)
@@ -111,12 +118,12 @@ export default function RelatedLinks({
             aria-labelledby={`related-services-${slug}`}
             className="rounded-2xl border border-border bg-surface p-6"
           >
-            <h2
+            <h3
               id={`related-services-${slug}`}
               className="text-xl font-bold tracking-tight"
             >
               Related services
-            </h2>
+            </h3>
             <LinkList items={services} />
           </nav>
         )}
@@ -126,12 +133,12 @@ export default function RelatedLinks({
             aria-labelledby={`related-guides-${slug}`}
             className="rounded-2xl border border-border bg-surface p-6"
           >
-            <h2
+            <h3
               id={`related-guides-${slug}`}
               className="text-xl font-bold tracking-tight"
             >
               Related guides
-            </h2>
+            </h3>
             <LinkList items={guides} />
           </nav>
         )}
@@ -142,12 +149,12 @@ export default function RelatedLinks({
           aria-labelledby={`specialised-${slug}`}
           className="mt-6 rounded-2xl border border-border bg-surface p-6"
         >
-          <h2
+          <h3
             id={`specialised-${slug}`}
             className="text-xl font-bold tracking-tight"
           >
             Specialised solutions
-          </h2>
+          </h3>
           <p className="mt-2 text-sm text-silver-base">
             Industry, location, and use-case pages built on this service.
           </p>
@@ -172,12 +179,12 @@ export default function RelatedLinks({
           aria-labelledby={`also-${slug}`}
           className="mt-6 flex flex-wrap items-baseline gap-x-5 gap-y-2"
         >
-          <h2
+          <h3
             id={`also-${slug}`}
             className="font-mono text-[11px] uppercase tracking-widest text-silver-base"
           >
             Also on this topic
-          </h2>
+          </h3>
           {extra.map((item) => (
             <Link
               key={item.href}

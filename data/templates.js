@@ -1039,7 +1039,7 @@ export const templates = [
       badge: "TEMPLATE",
       title: "Smart Contract Specification Template — Define Before You Code",
       description:
-        "A smart contract specification document defines every function, state variable, access control rule, and event before development begins. This prevents scope creep, reduces audit findings, and gives auditors a verification baseline.",
+        "A smart contract specification lists every function, state variable, access rule and event before anyone writes code. Writing it first keeps the scope from growing during the build and leads to fewer audit findings. It also gives auditors a clear statement of what the code is supposed to do, so they can check it against that.",
     },
 
     credibility: [
@@ -1253,7 +1253,7 @@ export const templates = [
       badge: "TEMPLATE",
       title: "DeFi Protocol One-Pager Template — Investor-Ready Summary",
       description:
-        "A one-pager is a single page that captures your protocol's entire investment case. Used for: initial investor outreach, conference introductions, ecosystem grant applications.",
+        "A one-pager sums up your protocol's whole investment case on a single page. Teams use it when they first contact investors, when they meet people at conferences and when they apply for ecosystem grants. Fill in each bracketed field below with specific facts about your protocol.",
     },
 
     credibility: [

@@ -188,9 +188,9 @@ export default async function TechnologyDetailPage({
                     </span>
                   </div>
 
-                  <h2 className="mt-8 text-2xl font-black tracking-[-0.025em] text-text-primary">
+                  <p className="mt-8 text-2xl font-black tracking-[-0.025em] text-text-primary">
                     Technology profile
-                  </h2>
+                  </p>
 
                   <div className="mt-6 space-y-3">
                     {technology.capabilities.slice(0, 4).map((item) => (
@@ -263,9 +263,9 @@ export default async function TechnologyDetailPage({
                     key={item.title}
                     className="rounded-[1.5rem] border border-white/[0.08] bg-surface p-6"
                   >
-                    <h2 className="text-xl font-black tracking-[-0.02em] text-text-primary">
+                    <h3 className="text-xl font-black tracking-[-0.02em] text-text-primary">
                       {item.title}
-                    </h2>
+                    </h3>
 
                     <p className="mt-4 text-sm leading-7 text-silver">
                       {item.description}
@@ -291,9 +291,9 @@ export default async function TechnologyDetailPage({
                     </span>
 
                     <div>
-                      <h2 className="text-lg font-black text-text-primary">
+                      <h3 className="text-lg font-black text-text-primary">
                         {item.title}
-                      </h2>
+                      </h3>
 
                       <p className="mt-3 text-sm leading-7 text-silver">
                         {item.description}
@@ -315,10 +315,10 @@ export default async function TechnologyDetailPage({
                     key={item.title}
                     className="rounded-[1.5rem] border border-white/[0.08] bg-surface p-6"
                   >
-                    <h2 className="flex items-center gap-3 text-lg font-black text-text-primary">
+                    <h3 className="flex items-center gap-3 text-lg font-black text-text-primary">
                       <ShieldCheck className="h-5 w-5 text-amber-base" />
                       {item.title}
-                    </h2>
+                    </h3>
 
                     <p className="mt-3 text-sm leading-7 text-silver">
                       {item.description}
@@ -337,9 +337,9 @@ export default async function TechnologyDetailPage({
                 <div className="mt-5 space-y-4">
                   {technology.whyWeUseIt.map((item) => (
                     <div key={item.title}>
-                      <h2 className="text-sm font-black text-text-primary">
+                      <p className="text-sm font-black text-text-primary">
                         {item.title}
-                      </h2>
+                      </p>
 
                       <p className="mt-2 text-sm leading-7 text-silver">
                         {item.description}
