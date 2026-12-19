@@ -262,6 +262,7 @@ None of our published cost guides covers a P2P lending platform, so we do not qu
 - [Private credit tokenization](/services/private-credit-tokenization) for tokenized private credit funds and debt.
 - [Multi-tranche tokenization architecture](/services/asset-tokenization-multi-tranche-architecture) for loan pools sold in classes with a payment waterfall.
 - [Smart contract audit process](/process/smart-contract-audit-process) for how contracts are checked before launch.
+- [P2P lending servicer migration](/blogs/p2p-lending-backup-servicer-migration) for moving active loans to a backup or new servicer without losing payment history.
 
 ## FAQ
 

@@ -4212,6 +4212,42 @@ export const PAGES = [
     ],
   },
   {
+    key: "blog-p2p-lending-backup-servicer-migration",
+    source:
+      "blog-p2p-lending-backup-servicer-migration-seo/11-page-content.md",
+    h1: "P2P Lending Platform Migration",
+    path: "/blogs/p2p-lending-backup-servicer-migration",
+    navLabel: "P2P Lending Servicer Migration",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "P2P Lending Platform Migration Guide",
+      description:
+        "How to move active P2P loans to a backup or new servicer: data mapping, loan-level reconciliation, payments in flight, cutover, rollback and audit trails.",
+    },
+    imageDir: "blogs/p2p-lending-backup-servicer-migration",
+    og: "og-p2p-lending-backup-servicer-migration.webp",
+    hero: {
+      file: "p2p-lending-backup-servicer-migration-hero.webp",
+      alt: "P2P lending platform migration: the old servicer freezes at the cutoff and hands over a hashed loan snapshot, the snapshot is reconciled against the new servicer and the bank, payments still in flight are forwarded, and only then does the new servicer activate the loans",
+    },
+    images: [
+      {
+        heading: "Designing a Reliable Loan Portfolio Migration",
+        file: "p2p-servicer-migration-architecture.webp",
+        alt: "Loan portfolio migration architecture: the source servicer's loans, payment history, notes and documents are extracted as of a fixed cutoff, mapped to a versioned data dictionary in staging and validated, loaded into the target servicer, then reconciled against the source and the bank statements; differences go to an exception queue, and only hashes, reports and signed approvals are recorded on a permissioned ledger while borrower data stays off-chain",
+      },
+      {
+        heading: "Cutover, Rollback and Acceptance Testing",
+        file: "p2p-servicer-cutover-workflow.webp",
+        alt: "Servicing cutover workflow: plan and sign the transition agreement, rehearse the migration at least twice, freeze changes, freeze servicing at the cutoff, take and hash the final snapshot, load the delta, reconcile before activation, sign and activate, then forward payments and returns and monitor until final acceptance; rollback is possible until the new servicer sends its first debit or statement",
+      },
+    ],
+  },
+  {
     key: "blog-medical-device-traceability-data-validation",
     source:
       "blog-medical-device-traceability-data-validation-seo/11-page-content.md",

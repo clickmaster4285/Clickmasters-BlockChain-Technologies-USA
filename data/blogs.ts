@@ -1174,6 +1174,32 @@ export const blogs: BlogMeta[] = [
       },
     ],
   },
+  {
+    slug: "p2p-lending-backup-servicer-migration",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-19",
+    readMinutes: 30,
+    excerpt:
+      "How to move an active P2P loan portfolio to a backup or new servicer without losing payment history, misallocating repayments or breaking investor balances.",
+    services: [
+      {
+        label: "Blockchain P2P Lending Platform",
+        href: "/services/blockchain-p2p-lending-platform",
+        desc: "Loan notes, servicing, payment allocation and a shared loan record.",
+      },
+      {
+        label: "Blockchain Disaster Recovery Planning",
+        href: "/services/blockchain-disaster-recovery-planning",
+        desc: "Recovery objectives, restore drills and continuity plans.",
+      },
+      {
+        label: "Blockchain QA and Testing Strategy",
+        href: "/services/blockchain-qa-testing-strategy",
+        desc: "Test plans for reconciliation logic and failure cases.",
+      },
+    ],
+  },
 ];
 
 export const getBlogBySlug = (slug: string) =>

@@ -54,3 +54,4 @@ https://clickmastersblockchaintechnologies.com/blogs/enterprise-blockchain-integ
 https://clickmastersblockchaintechnologies.com/blogs/ethereum-account-abstraction-erc-4337
 https://clickmastersblockchaintechnologies.com/blogs/hyperledger-fabric-endorsement-policy-design
 https://clickmastersblockchaintechnologies.com/blogs/blockchain-grant-milestone-verification
+https://clickmastersblockchaintechnologies.com/blogs/p2p-lending-backup-servicer-migration

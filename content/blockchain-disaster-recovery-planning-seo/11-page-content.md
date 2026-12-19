@@ -303,6 +303,7 @@ None of our cost guides publishes a figure for disaster recovery planning on its
 - [Smart contract audit process](/process/smart-contract-audit-process) for how changed contract code is reviewed.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned and consortium networks.
 - [Ethereum validator disaster recovery](/blogs/ethereum-validator-disaster-recovery) for safe failover, slashing protection and key recovery.
+- [P2P lending servicer migration](/blogs/p2p-lending-backup-servicer-migration) for cutover, rollback and continuity when a loan portfolio moves to a backup servicer.
 
 ## FAQ
 
