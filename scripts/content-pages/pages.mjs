@@ -4213,8 +4213,7 @@ export const PAGES = [
   },
   {
     key: "blog-p2p-lending-backup-servicer-migration",
-    source:
-      "blog-p2p-lending-backup-servicer-migration-seo/11-page-content.md",
+    source: "blog-p2p-lending-backup-servicer-migration-seo/11-page-content.md",
     h1: "P2P Lending Platform Migration",
     path: "/blogs/p2p-lending-backup-servicer-migration",
     navLabel: "P2P Lending Servicer Migration",

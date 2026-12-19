@@ -22,10 +22,15 @@ export default {
           weight: 700,
           fill: C.amber,
         });
-        body += text(80, 322, "Handoff, reconciliation and payment continuity", {
-          size: 23,
-          fill: C.muted,
-        });
+        body += text(
+          80,
+          322,
+          "Handoff, reconciliation and payment continuity",
+          {
+            size: 23,
+            fill: C.muted,
+          },
+        );
         [
           "Cutoff snapshot",
           "Loan-level reconciliation",
@@ -37,12 +42,10 @@ export default {
             w: 310,
           });
         });
-        body += text(
-          80,
-          560,
-          "A copied record is not a reconciled record.",
-          { size: 19, fill: C.muted },
-        );
+        body += text(80, 560, "A copied record is not a reconciled record.", {
+          size: 19,
+          fill: C.muted,
+        });
         body += box(820, 160, 300, 110, {
           title: "Old servicer",
           sub: "Frozen at cutoff · read-only",
