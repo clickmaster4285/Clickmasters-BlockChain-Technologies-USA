@@ -6,6 +6,12 @@
 // add a link here until its page exists: items without a page are listed in
 // PLANNED_NAV_PAGES instead, so they can be switched on once built.
 //
+// Each dropdown holds one kind of page (Dec 2026, owner request): Services =
+// /services, Solutions = /industries + the /solution hub, Technologies =
+// /technologies + /hire, Process = /process, Our Work = case studies, Why Us =
+// company pages, Resources = guides and tools, Company = about and contact.
+// Don't add a link to a dropdown that holds a different page type.
+//
 // Portfolio and case-study content on this site is illustrative (see
 // components/landing/Portfolio.tsx and app/case-studies/[slug]/page.tsx), so
 // everything under "Our Work" carries the "Illustrative" badge and must not be
@@ -97,7 +103,7 @@ const ILLUSTRATIVE = "Illustrative";
 export const primaryNav: MenuSection[] = [
   {
     id: "what-we-do",
-    label: "What We Do",
+    label: "Services",
     summary:
       "Blockchain engineering from first smart contract to enterprise-grade networks, built security-first.",
     overview: { label: "View all services", href: "/services" },
@@ -136,12 +142,6 @@ export const primaryNav: MenuSection[] = [
             desc: "Hyperledger Fabric, private Ethereum and consortiums.",
             icon: Building2,
           },
-          {
-            label: "Blockchain Integration",
-            href: "/process/blockchain-oracle-integration",
-            desc: "Connect contracts to oracles, APIs and existing systems.",
-            icon: PlugZap,
-          },
         ],
       },
       {
@@ -173,12 +173,6 @@ export const primaryNav: MenuSection[] = [
             icon: WalletCards,
           },
           {
-            label: "Token Development",
-            href: "/howto/how-to-launch-a-token",
-            desc: "Token contracts, tokenomics, vesting and launch.",
-            icon: Coins,
-          },
-          {
             label: "Crypto Exchange Development",
             href: "/services/crypto-exchange-development",
             desc: "CEX and DEX matching engines and infrastructure.",
@@ -197,60 +191,47 @@ export const primaryNav: MenuSection[] = [
         href: "/services/blockchain-advisory-security",
         links: [
           {
-            label: "Blockchain Security Audits",
-            href: "/process/smart-contract-audit-process",
-            desc: "Audit process, risk review and launch readiness.",
-            icon: LockKeyhole,
-          },
-          {
             label: "Blockchain Consulting",
             href: "/services/blockchain-consulting",
             desc: "Technical strategy for launches and enterprise adoption.",
             icon: BriefcaseBusiness,
           },
           {
-            label: "Blockchain Solutions",
-            href: "/solution",
-            desc: "Solutions organized by business use case.",
-            icon: Sparkles,
+            label: "Project Planning",
+            href: "/services/blockchain-project-planning",
+            desc: "Goals, requirements, chain selection and scope.",
+            icon: Compass,
           },
           {
-            label: "Technologies We Work With",
-            href: "/technologies",
-            desc: "Chains, frameworks and tooling in our stack.",
-            icon: Cpu,
+            label: "Testing & Security Review",
+            href: "/services/blockchain-qa-testing-strategy",
+            desc: "Test strategy and staged security review.",
+            icon: ClipboardCheck,
           },
           {
-            label: "Hire Blockchain Developers",
-            href: "/hire",
-            desc: "Dedicated Solidity, Rust and Web3 engineers.",
-            icon: UserSearch,
+            label: "Maintenance & Support",
+            href: "/services/blockchain-post-launch-support",
+            desc: "Monitoring, incident response and upgrades after launch.",
+            icon: LifeBuoy,
           },
         ],
       },
       {
-        heading: "Platforms",
+        heading: "By Business Type",
+        href: "/services/blockchain-development-for-businesses",
         compact: true,
         links: [
           {
-            label: "Ethereum",
-            href: "/technologies/ethereum-blockchain-development",
+            label: "All Business Types",
+            href: "/services/blockchain-development-for-businesses",
           },
-          { label: "Solana", href: "/technologies/solana-development" },
           {
-            label: "Polygon",
-            href: "/technologies/polygon-blockchain-development",
+            label: "Startups & Entrepreneurs",
+            href: "/services/blockchain-development-startups",
           },
-          { label: "BNB Chain", href: "/technologies/bnb-chain-development" },
-          { label: "Arbitrum", href: "/technologies/arbitrum-development" },
           {
-            label: "Avalanche",
-            href: "/technologies/avalanche-blockchain-development",
-          },
-          { label: "Base", href: "/technologies/base-blockchain-development" },
-          {
-            label: "Hyperledger",
-            href: "/technologies/hyperledger-development",
+            label: "DeFi & Web3 Startups",
+            href: "/services/defi-development-company",
           },
         ],
       },
@@ -258,57 +239,27 @@ export const primaryNav: MenuSection[] = [
   },
   {
     id: "who-we-serve",
-    label: "Who We Serve",
+    label: "Solutions",
     summary:
-      "Blockchain products shaped around the regulatory, operational and growth needs of your sector.",
-    overview: { label: "Explore all industries", href: "/industries" },
+      "Blockchain solutions shaped around the regulatory, operational and growth needs of your sector.",
+    overview: { label: "Open the solutions hub", href: "/solution" },
     groups: [
       {
-        heading: "By Business Type",
-        href: "/services/blockchain-development-for-businesses",
+        heading: "By Industry",
+        href: "/industries",
         links: [
           {
-            label: "Startups & Entrepreneurs",
-            href: "/services/blockchain-development-startups",
-            desc: "From MVP to a Series A-ready protocol.",
-            icon: Rocket,
-          },
-          {
-            label: "Enterprise Businesses",
-            href: "/services/enterprise-blockchain-solutions",
-            desc: "Permissioned networks and consortium systems.",
-            icon: Building2,
-          },
-          {
-            label: "Financial Institutions",
+            label: "Financial Services",
             href: "/industries/blockchain-development-finance",
             desc: "Settlement, compliance and capital-markets rails.",
             icon: Landmark,
           },
           {
-            label: "FinTech Companies",
+            label: "FinTech",
             href: "/industries/blockchain-development-fintech",
-            desc: "Payments, custody and financial infrastructure.",
+            desc: "Stablecoin payments, custody and compliance.",
             icon: Banknote,
           },
-          {
-            label: "DeFi & Web3 Startups",
-            href: "/services/defi-development-company",
-            desc: "AMMs, lending, yield and perpetuals protocols.",
-            icon: Coins,
-          },
-          {
-            label: "Small Businesses",
-            href: "/industries/blockchain-for-small-business",
-            desc: "Crypto payments, loyalty and invoice automation.",
-            icon: Store,
-          },
-        ],
-      },
-      {
-        heading: "By Industry",
-        href: "/industries",
-        links: [
           {
             label: "Real Estate",
             href: "/industries/blockchain-development-real-estate",
@@ -333,6 +284,11 @@ export const primaryNav: MenuSection[] = [
             desc: "Traceability, provenance and multi-party workflows.",
             icon: Truck,
           },
+        ],
+      },
+      {
+        heading: "More Industries",
+        links: [
           {
             label: "Insurance",
             href: "/industries/blockchain-development-insurance",
@@ -345,87 +301,252 @@ export const primaryNav: MenuSection[] = [
             desc: "Loyalty, payments and product authentication.",
             icon: ShoppingBag,
           },
-        ],
-      },
-      {
-        heading: "More Sectors",
-        compact: true,
-        links: [
           {
             label: "Energy & Utilities",
             href: "/industries/blockchain-development-energy",
+            desc: "Renewable certificates, carbon credits and P2P trading.",
+            icon: Zap,
           },
           {
             label: "Government",
             href: "/industries/blockchain-development-government",
+            desc: "Records, credentials and auditable processes.",
+            icon: Landmark,
           },
+          {
+            label: "Logistics",
+            href: "/industries/blockchain-development-logistics",
+            desc: "Freight documents and payments.",
+            icon: Truck,
+          },
+          {
+            label: "Small Business",
+            href: "/industries/blockchain-for-small-business",
+            desc: "Crypto payments, loyalty and invoice automation.",
+            icon: Store,
+          },
+        ],
+      },
+      {
+        heading: "Other Sectors",
+        compact: true,
+        links: [
           {
             label: "Education",
             href: "/industries/blockchain-development-education",
           },
           {
-            label: "Logistics",
-            href: "/industries/blockchain-development-logistics",
+            label: "Agriculture",
+            href: "/industries/blockchain-development-agriculture",
           },
           {
-            label: "Manufacturing",
-            href: "/comparison/blockchain-development-manufacturing",
+            label: "Media & Entertainment",
+            href: "/industries/blockchain-development-media",
           },
-          { label: "U.S. Locations", href: "/locations" },
+          { label: "Legal", href: "/industries/blockchain-development-legal" },
+          { label: "HR", href: "/industries/blockchain-development-hr" },
+          {
+            label: "PropTech",
+            href: "/industries/blockchain-development-proptech",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: "technologies",
+    label: "Technologies",
+    summary:
+      "The public chains, enterprise ledgers and frameworks we build on, and the engineers who know them.",
+    overview: { label: "Compare all platforms", href: "/technologies" },
+    groups: [
+      {
+        heading: "Public Chains",
+        links: [
+          {
+            label: "Ethereum",
+            href: "/technologies/ethereum-blockchain-development",
+            desc: "Smart contracts and DeFi on Ethereum mainnet.",
+            icon: Hexagon,
+          },
+          {
+            label: "Solana",
+            href: "/technologies/solana-development",
+            desc: "High-throughput programs in Rust and Anchor.",
+            icon: Zap,
+          },
+          {
+            label: "Polygon",
+            href: "/technologies/polygon-blockchain-development",
+            desc: "Low-fee EVM apps on Polygon.",
+            icon: Layers,
+          },
+          {
+            label: "Arbitrum",
+            href: "/technologies/arbitrum-development",
+            desc: "Ethereum Layer 2 rollup development.",
+            icon: Network,
+          },
+          {
+            label: "Base",
+            href: "/technologies/base-blockchain-development",
+            desc: "Consumer apps on Coinbase's Layer 2.",
+            icon: Globe2,
+          },
+          {
+            label: "BNB Chain",
+            href: "/technologies/bnb-chain-development",
+            desc: "EVM apps on BNB Smart Chain.",
+            icon: Coins,
+          },
+          {
+            label: "Avalanche",
+            href: "/technologies/avalanche-blockchain-development",
+            desc: "Avalanche C-Chain and custom L1s.",
+            icon: Sparkles,
+          },
+        ],
+      },
+      {
+        heading: "Enterprise & Appchains",
+        links: [
+          {
+            label: "Hyperledger Fabric",
+            href: "/technologies/hyperledger-development",
+            desc: "Permissioned networks for business consortiums.",
+            icon: Building2,
+          },
+          {
+            label: "Cosmos SDK",
+            href: "/technologies/cosmos-blockchain-development",
+            desc: "Sovereign appchains with IBC.",
+            icon: Boxes,
+          },
+          {
+            label: "Polkadot & Substrate",
+            href: "/technologies/polkadot-development",
+            desc: "Substrate runtimes and parachains.",
+            icon: Workflow,
+          },
+          {
+            label: "Immutable zkEVM",
+            href: "/technologies/immutable-x-development",
+            desc: "Gaming assets and Immutable X migration.",
+            icon: Gamepad2,
+          },
+          {
+            label: "What Is Blockchain?",
+            href: "/technologies/what-is-blockchain",
+            desc: "A plain-English guide for business leaders.",
+            icon: BookOpen,
+          },
+        ],
+      },
+      {
+        heading: "Hire Developers",
+        href: "/hire",
+        links: [
+          {
+            label: "Blockchain Developers",
+            href: "/hire/hire-blockchain-developer",
+            desc: "Match the role to your project.",
+            icon: UserSearch,
+          },
+          {
+            label: "Smart Contract Developers",
+            href: "/hire/hire-smart-contract-developer",
+            desc: "Choose the chain, then the developer.",
+            icon: Code2,
+          },
+          {
+            label: "Solidity Developers",
+            href: "/hire/hire-solidity-developer",
+            desc: "EVM skills and how to test them.",
+            icon: Cpu,
+          },
+          {
+            label: "Solana Developers",
+            href: "/hire/hire-solana-developer",
+            desc: "Rust, Anchor and the account model.",
+            icon: Zap,
+          },
+          {
+            label: "Web3 Developers",
+            href: "/hire/hire-web3-developer",
+            desc: "Full-stack dApp engineers.",
+            icon: Globe2,
+          },
         ],
       },
     ],
   },
   {
     id: "how-we-work",
-    label: "How We Work",
+    label: "Process",
     summary:
-      "A staged delivery process with security review built in, so you see progress at every step.",
-    overview: { label: "See our delivery process", href: "/#process" },
+      "How we plan, build and secure blockchain systems, written up stage by stage.",
+    overview: { label: "See all process guides", href: "/process" },
     groups: [
       {
-        heading: "Plan",
-        href: "/services/blockchain-project-planning",
+        heading: "Plan & Architect",
         links: [
           {
-            label: "Discovery & Consultation",
-            href: "/services/blockchain-consulting",
-            desc: "Goals, requirements, chain selection and scope.",
-            icon: Compass,
-          },
-          {
-            label: "Architecture & Planning",
+            label: "Architecture Design",
             href: "/process/blockchain-architecture-design",
             desc: "System design, data flow and contract structure.",
             icon: Network,
           },
+          {
+            label: "Consensus Mechanisms",
+            href: "/process/blockchain-consensus-mechanisms",
+            desc: "Choosing how the network agrees on state.",
+            icon: Cpu,
+          },
+          {
+            label: "Enterprise Governance",
+            href: "/process/enterprise-blockchain-governance",
+            desc: "Who runs, changes and joins a business network.",
+            icon: Landmark,
+          },
+          {
+            label: "Tokenization Legal Structure",
+            href: "/process/asset-tokenization-legal-structure",
+            desc: "Legal wrappers behind tokenized assets.",
+            icon: FileText,
+          },
         ],
       },
       {
-        heading: "Build, Verify & Support",
+        heading: "Build & Integrate",
         links: [
           {
-            label: "Development & Engineering",
-            href: "/services/blockchain-development-services",
-            desc: "Contracts and application built in parallel.",
-            icon: Code2,
+            label: "Oracle Integration",
+            href: "/process/blockchain-oracle-integration",
+            desc: "Connect contracts to oracles, APIs and existing systems.",
+            icon: PlugZap,
           },
           {
-            label: "Testing & Security Review",
-            href: "/services/blockchain-qa-testing-strategy",
-            desc: "Test strategy and staged security review.",
-            icon: ClipboardCheck,
+            label: "Cross-Chain Bridges",
+            href: "/process/cross-chain-bridge-architecture",
+            desc: "Moving assets and messages between chains.",
+            icon: Workflow,
           },
           {
-            label: "Maintenance & Support",
-            href: "/services/blockchain-post-launch-support",
-            desc: "Monitoring, incident response and upgrades after launch.",
-            icon: LifeBuoy,
+            label: "Exchange Matching Engine",
+            href: "/process/crypto-exchange-matching-engine",
+            desc: "Order books, matching and settlement.",
+            icon: Banknote,
+          },
+          {
+            label: "Wallet Key Management",
+            href: "/process/crypto-wallet-key-management",
+            desc: "Custody, signing and key recovery.",
+            icon: WalletCards,
           },
         ],
       },
       {
-        heading: "Process Deep Dives",
+        heading: "Secure & Govern",
         links: [
           {
             label: "Smart Contract Audit Process",
@@ -434,10 +555,22 @@ export const primaryNav: MenuSection[] = [
             icon: LockKeyhole,
           },
           {
-            label: "All Technical Process Guides",
-            href: "/process",
-            desc: "Governance, bridges, oracles, key management and more.",
-            icon: Workflow,
+            label: "DeFi Protocol Security",
+            href: "/process/defi-protocol-security",
+            desc: "Defending pooled funds and protocol economics.",
+            icon: ShieldCheck,
+          },
+          {
+            label: "DAO Governance Design",
+            href: "/process/dao-governance-design",
+            desc: "Voting models, timelocks and treasury controls.",
+            icon: Handshake,
+          },
+          {
+            label: "NFT Royalty Mechanics",
+            href: "/process/nft-royalty-mechanics",
+            desc: "How creator royalties are set and enforced.",
+            icon: BadgeCheck,
           },
         ],
       },
@@ -507,7 +640,7 @@ export const primaryNav: MenuSection[] = [
   },
   {
     id: "why-clickmasters",
-    label: "Why ClickMasters",
+    label: "Why Us",
     summary:
       "Engineering-first delivery, security as a process and one accountable team from scope to launch.",
     overview: { label: "Why teams choose us", href: "/#why-choose-us" },
@@ -541,12 +674,6 @@ export const primaryNav: MenuSection[] = [
         href: "/services/blockchain-quality-outcomes",
         links: [
           {
-            label: "Security & Quality Standards",
-            href: "/tools/smart-contract-security-checklist",
-            desc: "Our 60-point pre-audit security checklist.",
-            icon: ShieldCheck,
-          },
-          {
             label: "Client Benefits",
             href: "/services/blockchain-development-benefits",
             desc: "Faster production, built-in security, lower long-term cost.",
@@ -564,7 +691,7 @@ export const primaryNav: MenuSection[] = [
   },
   {
     id: "insights",
-    label: "Insights",
+    label: "Resources",
     summary:
       "Guides, comparisons, cost breakdowns and tools to help you plan a blockchain project with confidence.",
     overview: { label: "Open the resource hub", href: "/resources" },
@@ -675,7 +802,7 @@ export const primaryNav: MenuSection[] = [
   },
   {
     id: "who-we-are",
-    label: "Who We Are",
+    label: "Company",
     summary:
       "A blockchain and Web3 engineering team focused on secure, production-ready software.",
     overview: { label: "About ClickMasters", href: "/about" },
@@ -724,13 +851,13 @@ export const primaryNav: MenuSection[] = [
  * entry into primaryNav.
  */
 export const PLANNED_NAV_PAGES = [
-  { section: "How We Work", label: "Business Analysis" },
-  { section: "How We Work", label: "UI/UX Design" },
-  { section: "How We Work", label: "Deployment" },
+  { section: "Process", label: "Business Analysis" },
+  { section: "Process", label: "UI/UX Design" },
+  { section: "Process", label: "Deployment" },
   { section: "Our Work", label: "Crypto Wallet Projects" },
   { section: "Our Work", label: "Technical Demonstrations" },
-  { section: "Why ClickMasters", label: "Development Philosophy" },
-  { section: "Who We Are", label: "Our Team" },
-  { section: "Who We Are", label: "Mission & Vision" },
-  { section: "Who We Are", label: "Careers" },
+  { section: "Why Us", label: "Development Philosophy" },
+  { section: "Company", label: "Our Team" },
+  { section: "Company", label: "Mission & Vision" },
+  { section: "Company", label: "Careers" },
 ] as const;

@@ -7,11 +7,14 @@ export const LISTING_PAGE_SIZE = {
   comparison: 24,
   locations: 9,
   listicles: 18,
-  faqs: 12,
+  // 13 FAQ hubs: 7 + 6, so page 2 is not a one-card thin page (Dec 2026
+  // audit S5). Same URLs as before (/faqs, /faqs/page/2).
+  faqs: 7,
   glossary: 9,
   hire: 12,
   howto: 24,
   industries: 6,
   templates: 18,
-  tools: 9,
+  // 10 tools: 5 + 5, for the same reason (/tools, /tools/page/2).
+  tools: 5,
 } as const;

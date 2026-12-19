@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, CheckCircle2 } from "lucide-react";
+import { ArrowRight, ArrowUpRight, CheckCircle2, Coins } from "lucide-react";
 
 import { primaryNav, type MenuLink } from "./nav-config";
 
@@ -17,7 +17,9 @@ import { primaryNav, type MenuLink } from "./nav-config";
  */
 
 // Picker options: short label → the full menu label in nav-config (so each
-// option always links to the same page as the "What We Do" menu).
+// option always links to the same page as the "Services" menu). Token launch
+// has no service page, so it carries its own link (the how-to guide), which
+// is kept out of the Services menu.
 const PICKS: { short: string; menu: string }[] = [
   { short: "Smart contracts", menu: "Smart Contract Development" },
   { short: "DApp", menu: "DApp Development" },
@@ -36,9 +38,18 @@ const menuLinks = new Map<string, MenuLink>(
     .map((l) => [l.label, l]),
 );
 
+const EXTRA_LINKS: Record<string, MenuLink> = {
+  "Token Development": {
+    label: "Token Development",
+    href: "/howto/how-to-launch-a-token",
+    desc: "Token contracts, tokenomics, vesting and launch.",
+    icon: Coins,
+  },
+};
+
 const OPTIONS = PICKS.map((p) => ({
   ...p,
-  link: menuLinks.get(p.menu),
+  link: menuLinks.get(p.menu) ?? EXTRA_LINKS[p.menu],
 })).filter((o): o is typeof o & { link: MenuLink } => !!o.link);
 
 const TRUST = [
