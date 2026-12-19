@@ -50,11 +50,11 @@ export default function CaseStudyCover({
         srcSet={`${base}-1280.avif 1280w, ${base}-1920.avif 1920w`}
         sizes={sizes}
       />
+      {/* Browsers without AVIF get the 1280px WebP only: the 1920px WebP and
+          3840px master are over 100 KB (Dec 2026 audit BCT-03). */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src={`${base}-1280.webp`}
-        srcSet={`${base}-1280.webp 1280w, ${base}-1920.webp 1920w, ${src} 3840w`}
-        sizes={sizes}
         alt={alt}
         width={1600}
         height={900}

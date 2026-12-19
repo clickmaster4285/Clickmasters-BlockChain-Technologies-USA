@@ -201,9 +201,10 @@ export function Figure({
       {/* Diagrams are served directly, not through next/image, whose lossy
           4:2:0 re-encode blurs fine colored text. Browsers with AVIF support
           get 4:4:4 AVIF copies at 1280/1920px (about a third of the bytes,
-          same sharpness); others get WebP: a 1280px near-lossless copy for most
-          screens, then the lossless 1920px copy and 3840px master for large
-          high-DPI displays. No hover
+          same sharpness); others get the 1280px near-lossless WebP. The
+          lossless 1920px WebP and 3840px master (often over 100 KB) are only
+          offered when no AVIF/1280px copies exist, so every file a page
+          references stays under 100 KB (Dec 2026 audit, BCT-03). No hover
           zoom either: scaling resamples the image and softens text. */}
       <picture>
         {hasAvif(block.src) && (
@@ -220,8 +221,14 @@ export function Figure({
               ? `${base}-1280.webp`
               : `${base}-1920.webp`
           }
-          srcSet={`${hasWebpFallback(block.src) ? `${base}-1280.webp 1280w, ` : ""}${base}-1920.webp 1920w, ${block.src} 3840w`}
-          sizes={sizes}
+          srcSet={
+            hasAvif(block.src) && hasWebpFallback(block.src)
+              ? undefined
+              : `${hasWebpFallback(block.src) ? `${base}-1280.webp 1280w, ` : ""}${base}-1920.webp 1920w, ${block.src} 3840w`
+          }
+          sizes={
+            hasAvif(block.src) && hasWebpFallback(block.src) ? undefined : sizes
+          }
           alt={alt}
           width={block.w}
           height={block.h}
