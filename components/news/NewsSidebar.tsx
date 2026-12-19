@@ -27,9 +27,9 @@ export default function NewsSidebar({
             Strategic Analysis
           </p>
 
-          <h2 className="mt-3 text-2xl font-black leading-tight">
+          <p className="mt-3 text-2xl font-black leading-tight">
             Need help acting on this update?
-          </h2>
+          </p>
 
           <p className="mt-3 text-sm leading-6 text-silver">
             Understand what this news means for your product, roadmap,

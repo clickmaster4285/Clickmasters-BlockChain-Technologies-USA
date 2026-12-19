@@ -16,6 +16,8 @@ export default function ComparisonCTA({
   };
   compact?: boolean;
 }) {
+  // The compact variant is an in-article promo, not a section heading.
+  const Heading = compact ? "p" : "h2";
   return (
     <div
       className={`relative overflow-hidden rounded-[2rem] border border-amber-base/20 bg-gradient-to-r from-amber-base via-amber-light to-surface text-bg-base ${
@@ -26,13 +28,13 @@ export default function ComparisonCTA({
       <div className="absolute -bottom-20 -left-20 h-44 w-44 rounded-full bg-bg-base/15 blur-3xl" />
 
       <div className="relative">
-        <h2
+        <Heading
           className={`font-black leading-tight ${
             compact ? "text-2xl md:text-3xl" : "text-3xl md:text-5xl"
           }`}
         >
           {title}
-        </h2>
+        </Heading>
 
         <p
           className={`mt-4 max-w-2xl text-bg-base/80 ${

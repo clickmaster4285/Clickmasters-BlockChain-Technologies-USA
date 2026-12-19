@@ -396,12 +396,12 @@ These are **not comparable lab conditions**: local Lighthouse on this machine ve
 
 | # | Issue | Why not fixed | Needs | Exact next action |
 |---|---|---|---|---|
-| E1 | 42 URLs over 1 s (live) | Locally the application renders every route in 0.118 s or less. One code path can make every page render from scratch on the live site: the site-wide ERP-edits purge (B11). It could not be proven without a real ERP publish. | Server access (logs), then developer | 1. Check the server logs: do the slow responses follow ERP publishes or `/api/cms-live` calls, or a build running in place while serving? 2. If they follow ERP activity, give each path its own cache tag (for example `erp-edits:<path>`), so one edit expires only its own page. 3. Check server CPU and memory, and add a CDN or HTTP cache for static HTML. 4. Re-crawl afterwards. |
+| E1 | 42 URLs over 1 s (live). **Code part done (section F1).** | Locally the application renders every route in 0.118 s or less. One code path can make every page render from scratch on the live site: the site-wide ERP-edits purge (B11). It could not be proven without a real ERP publish. | Server access (logs), then developer | 1. Check the server logs: do the slow responses follow ERP publishes or `/api/cms-live` calls, or a build running in place while serving? 2. If they follow ERP activity, give each path its own cache tag (for example `erp-edits:<path>`), so one edit expires only its own page. 3. Check server CPU and memory, and add a CDN or HTTP cache for static HTML. 4. Re-crawl afterwards. |
 | E2 | About 630 ms redirect, and the www certificate | The http→https, trailing-slash and www redirects are nginx-level. www serves another site's certificate. | Server access | Install a certificate covering www. 301 www and http to the https apex in a single hop. Add HSTS. |
 | E3 | 30 pages still over 300 KB | The remaining weight is the page text, carried in both the HTML and the RSC payload. Cutting it means removing content (not allowed) or a larger refactor. | Developer time | Convert the long static sections of the content-page template to a rendering path that does not duplicate them in the payload (server-only static HTML), and test the hydration impact. Of the 30, 11 are services and 11 are blogs, at 6,000–8,700 words each. |
-| E4 | Template pages show their content twice | The "Live Preview" repeats the document by design, and removing it would change the UX. | Owner decision | Decide whether the preview should show only section headings, which would cut about 30% from each template page. |
-| E5 | Two scope-document templates (/templates/blockchain-scope-document-template and /templates/technical-scope-document-template) | Merging needs a URL change and a 301. | Owner approval | Approve a merge into one URL with a 301. |
-| E6 | Overlapping comparison guides (4 groups; see the owner pack) | Consolidation needs 301s. | Owner approval | Approve the merge list. |
+| E4 | Template pages show their content twice | **Done (section F2).** | — | — |
+| E5 | Two scope-document templates | **Resolved without a merge (section F3).** They are complementary, so they were differentiated instead. | — | — |
+| E6 | Overlapping comparison guides | **Done (section F3).** 3 guides consolidated with 301s; 1 pair kept and differentiated. | — | — |
 | E7 | Live site runs an older build | Deployment is out of scope. | Server access | Deploy this build, then re-run the crawl and PageSpeed on the live site to verify sections C2 and C3 independently. |
 | E8 | 10 external links timing out (geo or TLS) | Not proven dead. | Time | Recheck in January and replace any confirmed dead. |
 | E9 | Lighthouse TBT under simulation | Hydration cost of the homepage's client sections. | Developer time | Convert Services, Dominate, Comparison, Process and FAQ to server components with small client islands. |
@@ -425,3 +425,90 @@ These are **not comparable lab conditions**: local Lighthouse on this machine ve
 Unchanged after the reverted experiment (B1): `components/templates/TemplateContent.tsx`, `components/templates/TemplatePreview.tsx`, `components/templates/TemplateCTA.tsx` and `app/templates/[slug]/page.tsx`. TemplatePreview.tsx and TemplateCTA.tsx were run through Prettier once during the experiment.
 
 For the files changed in earlier passes, see the owner pack and the earlier sections summarised above.
+
+---
+
+## F. Follow-up approved by the owner (19 December 2026)
+
+The owner approved E1 (code part), E4, E5 and E6 ("All four").
+
+### F1. Per-page ERP cache tags (E1, code part)
+
+**Problem.** Every cached ERP-edits entry shared one tag. One ERP publish on any page made `/api/cms-live` expire that tag immediately, so every page re-rendered from scratch on its next request.
+
+**Change in `lib/cms/erp-edits.ts`:**
+
+- Each edited page's cache entry now carries its own tag, `erp-edited-page:<path>`.
+- The list of edited paths has its own tag, `erp-edited-paths`.
+- The shared `erp-edited-pages` tag stays on every entry, for a deliberate full flush.
+
+**Change in `app/api/cms-live/route.ts`:**
+
+- When one page's edits change, only that page's tag is expired.
+- When a page joins or leaves the edited list, the list tag is marked stale-while-revalidate (`"max"`), not expired. Other pages keep being served from cache and refresh in the background.
+
+**Verified:**
+
+- Build, `tsc` and lint pass.
+- `/api/cms-live` returns 200.
+- Pages render with ERP SEO overlays unchanged.
+
+**Still to do (server access):** check the live logs to see whether slow responses followed ERP publishes or builds that ran while serving. A real publish could not be tested locally.
+
+**Known side effect:** a page newly added to the ERP edit list shows its edits after the list's background refresh, usually on the next poll or visit, instead of on the very first refresh.
+
+### F2. Lighter template preview (E4)
+
+`components/templates/TemplatePreview.tsx`: the "Live Preview" now lists only section headings, each with its item count. The full document still renders below it, and "Copy Structure" still copies every field.
+
+Untitled lists now fold into the heading above them. Previously they appeared as bare "Section N" labels.
+
+| Template | Before | After |
+|---|---|---|
+| Case-study template | 265.7 KB | 256.1 KB |
+| Scope template | 285.2 KB | 273.4 KB |
+| Project checklist | 313.4 KB | **298.3 KB** |
+
+The saving (3.6–5%) is smaller than the 30% estimated in E4. The preview's data is still serialized for the copy button; only the duplicated rendered markup was removed.
+
+### F3. Duplicate pages (E5, E6)
+
+Each group was compared section by section before any redirect. The rule: merge only when the redirected page holds no unique, sound content that would be lost.
+
+| Group | Decision | Why |
+|---|---|---|
+| /comparison/public-vs-private-blockchain-enterprise | **301 → /comparison/public-vs-private-blockchain** | A 965-word subset of the 3,762-word guide. Its one unique FAQ, "Can competitors see our data on a public blockchain?", moved to the kept guide. |
+| /comparison/proof-of-work-vs-proof-of-stake-enterprise | **301 → /comparison/proof-of-work-vs-proof-of-stake-business** | Same business intent as the kept page. Its unique FAQ about staking rewards moved over. Its energy, security and finality paragraphs were already covered by the business and technical guides. |
+| /comparison/blockchain-vs-traditional-database-comprehensive | **301 → /comparison/blockchain-vs-traditional-database** | A shorter duplicate. Not carried over: the cost table with unsourced ranges ("3–10× higher" development cost) and an unsourced "30–40% of projects" FAQ. The hybrid FAQ is covered by the kept page's hybrid section. |
+| /comparison/ethereum-vs-solana-dapp | **Kept and differentiated** | Six unique node-operations sections (node requirements, validator vs RPC, client diversity, self-hosted vs provider, operations checklist). A redirect would delete them. New H1: "Ethereum vs Solana for dApps — Chain Choice, Nodes and Operations". New listing title: "…for dApps — Nodes, Operations and Migration". |
+| /comparison/proof-of-work-vs-proof-of-stake-detailed | **Kept** | Technical intent (finality, attack costs, validator economics), distinct from the business guide. |
+| Both scope templates | **Kept and differentiated** | One is a project and commercial scope (deliverables, change orders, payments). The other is a technical scope (contracts, front end, integrations). The technical template's title and H1 are now "Technical Scope Document Template — Contracts, Front End and Integrations". |
+
+How the consolidation was implemented:
+
+- **Redirects:** `config/content-redirects.json` has 4 new 301s. That includes **/comparison/page/3 → /comparison/page/2**, because the hub now fits on two pages and page 3 would otherwise have returned 404.
+- **Listing:** `lib/comparison.tsx` now drops any guide whose URL has a content redirect, instead of one hardcoded slug. Redirected guides are therefore not listed, not prerendered and not in the sitemap.
+- **Internal links:** repointed in 36 rendered source files: 14 industry pages (JSON and markdown), `data/industries.js`, `data/hire.js` with `content/hire-seo/pages-3.mjs`, `data/keyword-supplements.json`, the enterprise platforms listicle and the enterprise integration blog.
+- **Not changed:** historical audit and planning notes under `content/`.
+- **Removed:** the redirected URLs' entries in `config/title-overrides-2026.ts`, `config/topic-clusters.ts`, `lib/comparison-topics.ts` and `data/comparison-sections-2026-12.json`. The last file was reformatted with Prettier.
+- **Hub:** the counter and ItemList now say **46** guides. The hub links 59 guide URLs.
+
+Validation:
+
+- `npm run test:seo` passes 1,204 of 1,204 checks, including checks for redirect chains, links to redirected URLs and redirects in the sitemap.
+- `check:titles` is clean.
+- Full crawl: 553 sitemap URLs, all 200, 0 orphans, 0 non-self canonicals, 0 internal links to redirected URLs, 0 H1s over 70 characters, 0 duplicate titles or descriptions, 0 JSON-LD errors.
+- Pages over 300 KB: **29**. Max 395.1 KB.
+- All 4 old URLs return a single 301 to their target.
+
+Pre-existing, not introduced here:
+
+- A trailing-slash, mixed-case variant takes two hops. Next.js removes the trailing slash (308) before middleware lowercases the path (301), and that applies to every URL.
+- ESLint's Prettier rule reports formatting errors across `data/comparisons.js` that the Prettier CLI accepts (a configuration mismatch).
+
+**Owner follow-up:**
+
+- After deploying, submit the updated sitemap in Search Console.
+- Watch the three retired URLs drop out of the index over the following weeks.
+
+**Files changed in F:** `lib/cms/erp-edits.ts`, `app/api/cms-live/route.ts`, `components/templates/TemplatePreview.tsx`, `lib/comparison.tsx`, `lib/comparison-topics.ts`, `config/content-redirects.json`, `config/title-overrides-2026.ts`, `config/topic-clusters.ts`, `data/comparison-sections-2026-12.json`, `data/comparisons.js`, `data/templates.js`, `data/industries.js`, `data/hire.js`, `content/hire-seo/pages-3.mjs`, `data/keyword-supplements.json`, 16 `data/content-pages/*.json` files and their 16 `content/*-seo/11-page-content.md` sources.

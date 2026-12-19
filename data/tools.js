@@ -597,7 +597,7 @@ export const tools = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Blockchain development for 12 industries: Financial Services (cross-border settlement, asset tokenization, DeFi), Real Estate (property tokenization, smart contract escrow, title immutability), Healthcare (DSCSA compliance, clinical trial integrity, credential verification), Supply Chain (multi-party traceability, custody records, FSMA compliance), Insurance (parametric insurance, fraud reduction, reinsurance), Energy (RECs, carbon credits, peer-to-peer trading), Government (procurement transparency, land registry, identity), Legal (smart contract agreements, DAO structure), HR (payroll, credential verification), Gaming (play-to-earn, NFT items, tournament contracts), Media (NFT rights, royalty distribution), and Luxury Goods (product authentication, provenance).",
+        text: "This index covers blockchain development for 12 industries. What a blockchain does for each one is different. Financial services use it for cross-border settlement, asset tokenization and DeFi. Real estate uses it to tokenize property, hold escrow in a smart contract and keep title records that cannot be edited. Healthcare uses it for DSCSA drug tracing, clinical trial records and checking credentials. Supply chains use it to trace goods across many companies, record each change of custody and meet FSMA rules. Insurance uses it for parametric cover, fraud checks and reinsurance. Energy uses it for RECs, carbon credits and peer-to-peer trading. Government uses it for open procurement, land registries and identity. Legal teams use it for smart contract agreements and DAO structures. HR uses it for payroll and credential checks. Gaming uses it for play-to-earn, NFT items and tournament contracts. Media uses it for NFT rights and royalty payments. Luxury goods brands use it to prove a product is authentic and show where it came from.",
       },
       {
         type: "heading",
@@ -605,11 +605,11 @@ export const tools = [
       },
       {
         type: "paragraph",
-        text: "Primary applications: Cross-border settlement, asset tokenization, DeFi protocol infrastructure, crypto exchange, payment rails.",
+        text: "Primary applications: settling payments across borders, tokenizing assets (turning them into tradable digital tokens), building the core of DeFi protocols, running crypto exchanges and moving money over new payment rails.",
       },
       {
         type: "paragraph",
-        text: "Key regulations: FinCEN BSA/AML, SEC securities law, CFTC commodity derivatives, OCC banking guidance.",
+        text: "Key regulations: FinCEN rules under the Bank Secrecy Act (BSA) and anti-money-laundering (AML) law, SEC securities law, CFTC rules for commodity derivatives and OCC guidance for banks.",
       },
       {
         type: "heading",
@@ -617,11 +617,11 @@ export const tools = [
       },
       {
         type: "paragraph",
-        text: "Primary applications: Property tokenization (Reg D), smart contract escrow, title immutability, rental income distribution.",
+        text: "Primary applications: selling shares of a property as tokens (usually under Reg D), holding escrow funds in a smart contract, keeping title records that no one can quietly change and paying out rental income to token holders.",
       },
       {
         type: "paragraph",
-        text: "Key regulations: SEC Regulation D/A+, state real estate licensing, FIRPTA for foreign investors.",
+        text: "Key regulations: SEC Regulation D and Regulation A+ for the offering, state real estate licensing and FIRPTA, the federal tax rule for foreign investors who sell US property.",
       },
       {
         type: "heading",
@@ -629,11 +629,11 @@ export const tools = [
       },
       {
         type: "paragraph",
-        text: "Primary applications: Pharmaceutical supply chain (DSCSA), clinical trial data integrity, medical credential verification, claims adjudication.",
+        text: "Primary applications: tracing drugs through the supply chain under DSCSA, proving clinical trial data has not been altered, checking medical credentials and deciding insurance claims.",
       },
       {
         type: "paragraph",
-        text: "Key regulations: FDA DSCSA, HIPAA, DEA controlled substance tracking.",
+        text: "Key regulations: the FDA's Drug Supply Chain Security Act (DSCSA), HIPAA for patient data and DEA rules for tracking controlled substances.",
       },
       {
         type: "heading",
@@ -641,11 +641,11 @@ export const tools = [
       },
       {
         type: "paragraph",
-        text: "Primary applications: Multi-party traceability, custody transfer records, DSCSA compliance, FDA FSMA Section 204.",
+        text: "Primary applications: tracing goods across many companies, recording each time custody changes hands, meeting DSCSA rules for drugs and meeting FDA FSMA Section 204 rules for food traceability records.",
       },
       {
         type: "paragraph",
-        text: "Key regulations: FDA FSMA, DSCSA, CBP trade compliance.",
+        text: "Key regulations: the FDA Food Safety Modernization Act (FSMA), DSCSA and US Customs and Border Protection (CBP) trade rules.",
       },
       {
         type: "heading",
@@ -653,11 +653,11 @@ export const tools = [
       },
       {
         type: "paragraph",
-        text: "Primary applications: Play-to-earn token systems, NFT item ownership, tournament contracts, in-game economy management.",
+        text: "Primary applications: play-to-earn token systems, in-game items that players own as NFTs, smart contracts that run tournaments and pay prizes, and tools to manage the in-game economy.",
       },
       {
         type: "paragraph",
-        text: "Key regulations: State gaming commission (for games of chance), SEC (for token issuance).",
+        text: "Key regulations: state gaming commissions, if the game involves chance, and the SEC, if the game issues tokens.",
       },
       {
         type: "heading",
@@ -665,11 +665,11 @@ export const tools = [
       },
       {
         type: "paragraph",
-        text: "Primary applications: Procurement transparency, land title registry, identity management, benefits distribution.",
+        text: "Primary applications: making public procurement open to review, keeping land title registries, managing digital identity and paying out benefits.",
       },
       {
         type: "paragraph",
-        text: "Key regulations: FedRAMP (cloud security), NIST SP 800-53, state-specific legislation.",
+        text: "Key regulations: FedRAMP for cloud security, the NIST SP 800-53 security controls and laws that vary by state.",
       },
       {
         type: "heading",
@@ -677,11 +677,11 @@ export const tools = [
       },
       {
         type: "paragraph",
-        text: "Primary applications: Product authenticity verification, supply chain provenance, resale market authentication.",
+        text: "Primary applications: proving a product is genuine, showing where it was made and how it moved, and confirming it is authentic when it is resold.",
       },
       {
         type: "paragraph",
-        text: "Key regulations: FTC deceptive practices, CITES (for goods using protected materials).",
+        text: "Key regulations: FTC rules against deceptive practices and CITES, the treaty on trade in protected species, for goods made with protected materials.",
       },
       {
         type: "heading",
@@ -689,11 +689,11 @@ export const tools = [
       },
       {
         type: "paragraph",
-        text: "Primary applications: NFT-based content rights, royalty distribution via smart contract, fan engagement tokens.",
+        text: "Primary applications: content rights held as NFTs, royalties paid out automatically by smart contract and tokens that reward fan engagement.",
       },
       {
         type: "paragraph",
-        text: "Key regulations: Copyright law, SEC (for fan tokens that may be securities).",
+        text: "Key regulations: copyright law and the SEC, because some fan tokens may count as securities.",
       },
     ],
 

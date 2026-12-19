@@ -353,7 +353,7 @@ export const templates = [
       title:
         "Smart Contract Template Library — Production-Tested Solidity Patterns",
       description:
-        "These templates represent the baseline architecture we start every project from. They are not copy-paste ready — every production contract requires specification, testing, and independent audit. But they show the correct patterns.",
+        "We start every project from these templates. They are not ready to copy and paste: every contract that goes live still needs a written specification, full testing and an independent audit. What they do show is the right way to structure the code.",
     },
 
     credibility: [
@@ -374,7 +374,7 @@ export const templates = [
       },
       {
         type: "paragraph",
-        text: "Use for: Protocol governance tokens, utility tokens with on-chain voting. Required audit scope: Supply cap enforcement, vote checkpoint correctness, permit signature security.",
+        text: "Use for: governance tokens for a protocol, or utility tokens whose holders vote on-chain. What the audit must check: that minting can never pass the supply cap, that vote checkpoints (the saved record of each holder's voting power at each block) are correct, and that permit signatures (gasless approvals under ERC-2612) cannot be reused or forged.",
       },
       {
         type: "heading",
@@ -390,7 +390,7 @@ export const templates = [
       {
         question: "Can I use these templates directly in production?",
         answer:
-          "No. These templates demonstrate correct patterns but require customization to your specific requirements, comprehensive testing for your specific use case, and independent audit before any production deployment. They are starting points for professional development, not production-ready deployments.",
+          "No. The templates show the right patterns, but you still need to adapt them to your requirements and test them fully for your use case. An independent audit should also review the final code before anything goes live. Treat them as a starting point for professional development work, not as contracts you can deploy as they are.",
       },
     ],
 
@@ -2443,7 +2443,7 @@ ORDER BY day DESC`,
     id: 32,
     slug: "technical-scope-document-template",
     title:
-      "Blockchain Project Scope Document Template — Define What You Are Building Before You Build It",
+      "Technical Scope Document Template — Contracts, Front End and Integrations",
     excerpt:
       "A scope document answers one question: what specifically are we building, and what are we not building? It prevents the most expensive blockchain project mistake: building the wrong thing.",
     category: "Development",
@@ -2454,7 +2454,7 @@ ORDER BY day DESC`,
     hero: {
       badge: "TEMPLATE",
       title:
-        "Blockchain Project Scope Document Template — Define What You Are Building Before You Build It",
+        "Technical Scope Document Template — Contracts, Front End and Integrations",
       description:
         "A scope document answers one question: what specifically are we building, and what are we not building? It prevents the most expensive blockchain project mistake: building the wrong thing.",
     },

@@ -7198,7 +7198,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "The Core Trade-off",
         content:
-          "Choosing whether and how to make your DeFi protocol upgradeable is one of the most consequential architectural decisions. Upgradeable contracts fix bugs but introduce governance attack surface.\n\n**Immutable:** Users trust what they audited. No upgrade mechanism means no upgrade mechanism attack surface. Bugs cannot be patched.\n\n**Upgradeable:** Bugs can be patched. Features can be added. The upgrade mechanism itself must be secured — because whoever controls upgrades controls the protocol.\n\n**The governing principle:** During early protocol life (bugs more likely, community less formed), upgradeable with strong multi-sig + timelock is safer than immutable. As protocol matures (less likely to need bug fixes, governance decentralized), transition toward immutability or minimal upgrade paths.",
+          "Whether to make your DeFi protocol upgradeable, and how, is one of the biggest design choices you will make. Upgradeable contracts let you fix bugs, but they give attackers a new target: the upgrade controls.\n\n**Immutable:** Users get exactly the code they audited. With no way to upgrade, there is no upgrade path to attack. The catch is that bugs can never be patched.\n\n**Upgradeable:** You can patch bugs and add features. But you must secure the upgrade process itself, because whoever controls upgrades controls the protocol.\n\n**The governing principle:** Early on, bugs are more likely and the community is still forming. At that stage, an upgradeable design guarded by a strong multi-sig and a timelock (a forced wait before changes take effect) is safer than an immutable one. As the protocol matures, it needs fewer fixes and governance spreads out. Then move toward immutability, or keep only a narrow upgrade path.",
       },
       {
         type: "code",
@@ -7211,13 +7211,13 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Governance-Controlled Upgrade Process",
         content:
-          "1. Developer proposes upgrade (new implementation contract deployed)\n2. On-chain governance proposal submitted: 'Upgrade proxy 0x... to implementation 0xNew...'\n3. Community votes (3-day voting period)\n4. If quorum (4% of supply) and majority: proposal passes\n5. TimelockController enforces 48-hour delay\n6. After 48 hours: anyone can execute the upgrade\n7. Guardian (multi-sig) can cancel during the 48-hour window if the proposal is identified as malicious\n\n**Emergency upgrade path (for critical security vulnerabilities):**\nA Guardian multi-sig can bypass normal governance to pause the protocol immediately. Upgrade itself still requires governance vote — but pause capability is immediate (no timelock).",
+          "1. A developer proposes the upgrade by deploying the new implementation contract\n2. Someone submits an on-chain governance proposal: 'Upgrade proxy 0x... to implementation 0xNew...'\n3. The community votes over a 3-day period\n4. The proposal passes if it reaches quorum (4% of supply votes) and wins a majority\n5. The TimelockController then holds it for 48 hours\n6. After 48 hours, anyone can execute the upgrade\n7. During that 48-hour window, a Guardian multi-sig can cancel the proposal if it turns out to be malicious\n\n**Emergency upgrade path (for critical security vulnerabilities):**\nThe Guardian multi-sig can skip normal governance and pause the protocol at once. The upgrade itself still needs a governance vote. Only the pause is immediate, with no timelock.",
       },
       {
         type: "text",
         heading: "Storage Layout Management",
         content:
-          "The most common upgrade bug: storage collision. When V2 introduces a new variable at an existing slot, it overwrites existing data.",
+          "The most common upgrade bug is a storage collision. A proxy keeps its data in numbered storage slots. If V2 places a new variable in a slot V1 already uses, the new variable overwrites the old data.",
       },
       {
         type: "code",
@@ -7231,7 +7231,7 @@ const rawServices: RawService[] = [
       {
         question: "Does an upgrade require user consent?",
         answer:
-          "No — proxy upgrades change the implementation for all users simultaneously without their individual consent. This is why: (1) the upgrade governance process must be transparent and well-documented, (2) the timelock allows users to exit if they disagree with an upgrade, (3) some protocols provide 'emergency exit' functions that allow users to withdraw assets even if the protocol is paused.",
+          "No. A proxy upgrade switches the code for every user at once, and no user is asked individually. That is why three safeguards matter: (1) the upgrade governance process must be open and well documented, (2) the timelock gives users time to exit if they disagree with an upgrade, and (3) some protocols add 'emergency exit' functions so users can withdraw assets even while the protocol is paused.",
       },
     ],
     cta: {
@@ -7255,7 +7255,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "The Optimization Problem",
         content:
-          "A yield optimizer routes capital between DeFi protocols to maximize return. The routing algorithm, rebalancing trigger, and emergency withdrawal path are the three components that determine performance and safety.\n\nAt any point in time, USDC might earn (illustrative rates, not current quotes):\n- Aave V3 (Arbitrum): 4.2% APY\n- Compound V3 (Arbitrum): 4.8% APY\n- Radiant Capital (Arbitrum): 5.1% APY\n- GMX GLP (Arbitrum): 12.4% APY (higher yield, higher risk; GLP minting was disabled after the July 2025 GMX V1 exploit)\n\nA naive optimizer routes 100% to the highest yield. A production optimizer: weights by risk-adjusted yield, sets maximum position limits per protocol, and monitors for yield changes and protocol health.",
+          "A yield optimizer moves deposits between DeFi protocols to earn the best return. Three parts decide how well it performs and how safe it is: the routing algorithm (where funds go), the rebalancing trigger (when they move), and the emergency withdrawal path (how they get out fast).\n\nOn a given day, USDC might earn these rates (examples only, not current quotes):\n- Aave V3 (Arbitrum): 4.2% APY\n- Compound V3 (Arbitrum): 4.8% APY\n- Radiant Capital (Arbitrum): 5.1% APY\n- GMX GLP (Arbitrum): 12.4% APY (higher yield, higher risk; GLP minting was disabled after the July 2025 GMX V1 exploit)\n\nA naive optimizer sends 100% of funds to the highest rate. A production optimizer does three things instead. It weighs each yield against the risk of the protocol paying it. It caps how much can sit in any one protocol. And it keeps watching for rate changes and signs that a protocol is in trouble.",
       },
       {
         type: "code",
@@ -7276,14 +7276,14 @@ const rawServices: RawService[] = [
       {
         question: "How often should a yield aggregator rebalance?",
         answer:
-          "Rebalancing costs gas + potential slippage on position changes. For most strategies: rebalance when yield differential exceeds 1% APY AND the gas cost of rebalancing is less than 1 week of yield improvement. In practice: weekly rebalancing on L1, daily on L2 (lower gas).",
+          "Each rebalance costs gas, and moving a position can also cost slippage (a worse price than quoted). For most strategies, rebalance only when two things are true: the yield gap is more than 1% APY, and the gas cost is less than one week of the extra yield. In practice that means weekly rebalancing on L1 and daily on L2, where gas is cheaper.",
       },
     ],
     relatedGuides: [
       {
         label: "How to backtest concentrated liquidity strategies",
         href: "/blogs/concentrated-liquidity-strategy-backtesting",
-        desc: "How to compare LP strategies before allocating capital: fees after protocol fees, IL vs LVR, rebalancing costs and overfitting.",
+        desc: "How to compare liquidity-provider strategies before you commit funds: fees left after protocol fees, IL vs LVR, rebalancing costs and overfitting.",
       },
     ],
     cta: {
@@ -7582,25 +7582,25 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Why Governance Is the Critical Success Factor",
         content:
-          "Technical blockchain networks are relatively straightforward to build. Getting 10 competing organizations to trust the same network, share data according to agreed rules, and maintain the network together — that is the hard problem.\n\n**The TradeLens lesson:** IBM and Maersk built an excellent supply chain blockchain technically. But Maersk is the world's largest container shipping company — their competitors (MSC, CMA CGM, Evergreen) correctly assessed that giving Maersk control of the industry's data infrastructure was a competitive threat. The solution requires a governance structure where no single participant has unilateral control.",
+          "The blockchain network itself is fairly easy to build. The hard part is getting 10 competing companies to trust the same network, share data by agreed rules, and run it together. That is what enterprise blockchain governance has to solve.\n\n**The TradeLens lesson:** IBM and Maersk built a technically excellent supply chain blockchain. But Maersk is the world's largest container shipping company. Its competitors (MSC, CMA CGM, Evergreen) saw, correctly, that handing Maersk control of the industry's shared data was a threat to their business. The fix is a governance structure in which no single member can act alone.",
       },
       {
         type: "text",
         heading: "Governance Structure Options",
         content:
-          "### Option 1: Industry Association as Neutral Governor\n\nAn existing industry association (trade group) hosts the network governing body. The association is member-owned, pre-existing, and trusted by all participants.\n\n**Advantages:** Pre-existing trust, member ownership, legal entity exists, regulatory relationships exist.\n**Disadvantages:** Association bureaucracy slows decision-making, technology governance expertise limited, may not be agile enough for blockchain-specific decisions.\n\n**Examples:** MediLedger (drug supply chain, governed by Prescient Designs), GS1 (global supply chain standards governing several blockchain networks), MOBI (automotive blockchain consortium).\n\n---\n\n### Option 2: Purpose-Built Consortium Legal Entity\n\nA new LLC or nonprofit is formed specifically to govern the blockchain network. Founding members are shareholders/members; governance board is elected.\n\n**Structure:**\n\nConsortium LLC\n├── Governing Board (representatives from each member organization)\n│   ├── Executive Director (hired professional)\n│   ├── Technical Committee (evaluates code changes, security)\n│   ├── Policy Committee (data governance, admission standards)\n│   └── Dispute Resolution Committee\n├── Founding Members (full governance rights, higher fees)\n└── Participating Members (network access, limited governance)\n\n**Advantages:** Purpose-built for blockchain governance, neutral from day one, can design governance precisely for network needs.\n**Disadvantages:** Time to form (3–6 months minimum), cost to operate ($500,000–$2M annually for staffed consortium), requires participant commitment before first transaction.\n\n---\n\n### Option 3: Federated Governance (No Central Entity)\n\nGovernance encoded in smart contracts or Fabric consortium policies. Changes require on-chain vote from member nodes. No central legal entity required.\n\n**Advantages:** Most decentralized, lowest overhead, fastest to start.\n**Disadvantages:** Hard to handle legal disputes, no entity for regulatory relationships, difficult to enforce membership standards.\n\n**Best for:** Technical consortiums where members already trust each other deeply (e.g., subsidiaries of the same parent company using shared blockchain).",
+          "### Option 1: Industry Association as Neutral Governor\n\nAn existing industry association (a trade group) hosts the body that governs the network. The members already own the association, and every participant already trusts it.\n\n**Advantages:** Trust is already in place, members own it, and the legal entity and regulator relationships already exist.\n**Disadvantages:** Association bureaucracy slows decisions. Staff often know little about technology governance, and the group may move too slowly for blockchain-specific choices.\n\n**Examples:** MediLedger (drug supply chain, governed by Prescient Designs), GS1 (global supply chain standards governing several blockchain networks), MOBI (automotive blockchain consortium).\n\n---\n\n### Option 2: Purpose-Built Consortium Legal Entity\n\nThe members form a new LLC or nonprofit whose only job is to govern the blockchain network. Founding members become its shareholders or members, and they elect a governing board.\n\n**Structure:**\n\nConsortium LLC\n├── Governing Board (representatives from each member organization)\n│   ├── Executive Director (hired professional)\n│   ├── Technical Committee (evaluates code changes, security)\n│   ├── Policy Committee (data governance, admission standards)\n│   └── Dispute Resolution Committee\n├── Founding Members (full governance rights, higher fees)\n└── Participating Members (network access, limited governance)\n\n**Advantages:** Built for governing this network, neutral from day one, and its rules can be shaped to exactly what the network needs.\n**Disadvantages:** It takes at least 3–6 months to form. A staffed consortium costs $500,000–$2M a year to run. Members must commit before the first transaction is ever processed.\n\n---\n\n### Option 3: Federated Governance (No Central Entity)\n\nThe rules live in smart contracts or Fabric consortium policies. Any change needs an on-chain vote by the member nodes. No central legal entity is needed.\n\n**Advantages:** The most decentralized option, with the lowest overhead and the fastest start.\n**Disadvantages:** Legal disputes are hard to settle, no entity exists to deal with regulators, and membership standards are hard to enforce.\n\n**Best for:** Technical consortiums whose members already trust each other deeply, for example subsidiaries of one parent company sharing a blockchain.",
       },
       {
         type: "text",
         heading: "Governance Documents Required",
         content:
-          "### 1. Consortium Agreement\n\nThe master legal agreement signed by all members. Covers:\n- Network purpose and scope\n- Membership admission and exit\n- Governance structure and voting rights\n- Confidentiality and data sharing rules\n- Liability allocation\n- Dispute resolution\n\n**Typical length:** 30–60 pages. Requires experienced consortium legal counsel ($25,000–$80,000 to draft).\n\n### 2. Data Governance Policy\n\nDefines what data is shared, with whom, in what form:\n- What events are recorded on-chain\n- Who can query which data\n- Data retention and deletion policies (critical for GDPR-adjacent scenarios)\n- How to handle disputes about data accuracy\n\n### 3. Technical Governance Policy\n\nDefines how technical changes are made:\n- Who can propose chaincode upgrades\n- Approval process (unanimous? supermajority? voting by stake?)\n- Deployment timeline (testing, staging, production)\n- Incident response (who can emergency-pause the network?)\n\n### 4. Membership Standards\n\nDefines requirements for network participation:\n- Minimum technical requirements (node hosting, monitoring)\n- Financial requirements (membership fees, infrastructure costs)\n- Compliance requirements (AML, data security)\n- Behavior standards (accurate data submission, response SLAs)",
+          "### 1. Consortium Agreement\n\nThe main legal agreement that every member signs. It covers:\n- What the network is for and what it covers\n- How members join and leave\n- The governance structure and who gets which votes\n- Confidentiality and data sharing rules\n- Who carries which liabilities\n- How disputes are settled\n\n**Typical length:** 30–60 pages. You need lawyers with consortium experience to draft it ($25,000–$80,000).\n\n### 2. Data Governance Policy\n\nSets out what data is shared, with whom, and in what form:\n- Which events are recorded on-chain\n- Who can query which data\n- How long data is kept and when it is deleted (critical where GDPR-style privacy rules apply)\n- How to handle disputes about whether data is accurate\n\n### 3. Technical Governance Policy\n\nSets out how technical changes are made:\n- Who can propose chaincode upgrades (chaincode is Fabric's term for smart contracts)\n- How changes are approved: unanimous vote, supermajority, or votes weighted by stake\n- The rollout path through testing, staging and production\n- Incident response, including who can pause the network in an emergency\n\n### 4. Membership Standards\n\nSets out what a member must meet to take part:\n- Minimum technical requirements (node hosting, monitoring)\n- Financial requirements (membership fees, infrastructure costs)\n- Compliance requirements (AML, data security)\n- Behavior standards (accurate data submission, agreed response times, or SLAs)",
       },
       {
         type: "text",
         heading: "Admission and Exit Governance",
         content:
-          "PARTICIPANT ONBOARDING PROCESS:\n1. Application submitted to Consortium\n2. Technical Committee reviews infrastructure readiness (2 weeks)\n3. Policy Committee reviews compliance posture (2 weeks)\n4. Governing Board vote (simple majority of existing members)\n5. Legal: participant signs Consortium Agreement\n6. Technical: participant generates MSP certificates, nodes provisioned\n7. Onboarding: participant integration tested on staging\n8. Activation: participant added to production network\nTotal typical timeline: 8–12 weeks\n\nPARTICIPANT EXIT PROCESS:\n1. Written notice to Consortium (30–90 day notice period)\n2. Historical data retained per Data Governance Policy\n3. Participant's node removed from endorsement policies\n4. Chaincode updated if participant held specific roles\n5. Final settlement of any outstanding fees\n6. Certificate revocation",
+          "PARTICIPANT ONBOARDING PROCESS:\n1. The applicant sends an application to the consortium\n2. The Technical Committee checks the applicant's infrastructure is ready (2 weeks)\n3. The Policy Committee checks its compliance setup (2 weeks)\n4. The Governing Board votes (simple majority of existing members)\n5. Legal: the new member signs the Consortium Agreement\n6. Technical: the new member creates its MSP certificates (its network identity) and its nodes are set up\n7. Onboarding: its integration is tested on staging\n8. Activation: it is added to the production network\nTotal typical timeline: 8–12 weeks\n\nPARTICIPANT EXIT PROCESS:\n1. The member gives the consortium written notice (30–90 day notice period)\n2. Its historical data is kept as the Data Governance Policy requires\n3. Its node is removed from the endorsement policies\n4. Chaincode is updated if the member held specific roles\n5. Any outstanding fees are settled\n6. Its certificates are revoked",
       },
     ],
     faqs: [
@@ -7608,7 +7608,7 @@ const rawServices: RawService[] = [
         question:
           "Who has the highest-quality enterprise blockchain consortium governance?",
         answer:
-          "R3 Corda's financial services consortium has the most sophisticated governance documentation. The Baseline Protocol (EY-led) has published governance frameworks. We recommend engaging an experienced consortium legal advisor — not just a blockchain technology firm — when designing governance from scratch.",
+          "R3 Corda's financial services consortium has the most detailed governance documents. The Baseline Protocol (led by EY) has also published governance frameworks. If you are designing governance from scratch, bring in a legal advisor with consortium experience, not just a blockchain technology firm.",
       },
     ],
     relatedGuides: [
@@ -7694,7 +7694,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Infrastructure Requirements",
         content:
-          "A production Hyperledger Fabric deployment requires: Certificate Authority setup, peer node configuration, ordering service, channel creation, and Kubernetes deployment. Here is the complete process.\n\n**Kubernetes cluster:** Each organization runs its own Kubernetes nodes. No single organization controls the shared infrastructure. We use AWS EKS or Azure AKS — both support Hyperledger Fabric without custom configuration.\n\n**Minimum per-organization requirements:**\n- 2 peer nodes (for fault tolerance)\n- 1 CA (Certificate Authority) node\n- 4 vCPUs, 8GB RAM per peer node\n- 50GB SSD storage per peer (state database + ledger)\n- Private subnet (no direct internet access to peer nodes)\n- VPN or private peering to other organizations' networks\n\n**Ordering service (shared):**\n- 3 orderer nodes minimum (Raft consensus requires quorum)\n- Hosted by neutral party or distributed across organizations (1 per org)\n- 4 vCPUs, 8GB RAM per orderer",
+          "A production Hyperledger Fabric network has five parts to set up: the Certificate Authority (CA), the peer nodes, the ordering service, the channel, and the Kubernetes deployment. The steps below walk through each one in order.\n\n**Kubernetes cluster:** Each organization runs its own Kubernetes nodes, so no single member controls the shared network. We use AWS EKS or Azure AKS. Both run Hyperledger Fabric with no custom setup.\n\n**Minimum per-organization requirements:**\n- 2 peer nodes (peers hold the ledger and run chaincode; with two, one can fail and the other keeps serving)\n- 1 CA node (it issues the certificates that identify each member)\n- 4 vCPUs and 8GB RAM per peer node\n- 50GB SSD storage per peer, for the state database and the ledger\n- A private subnet, so peer nodes have no direct internet access\n- A VPN or private peering link to the other organizations' networks\n\n**Ordering service (shared):**\n- At least 3 orderer nodes (orderers put transactions into blocks, and Raft consensus needs a majority of them, a quorum, online)\n- Run by a neutral party, or spread across the members with one orderer per organization\n- 4 vCPUs and 8GB RAM per orderer",
       },
       {
         type: "code",
@@ -7729,14 +7729,14 @@ const rawServices: RawService[] = [
       {
         question: "How long does a Hyperledger Fabric network take to set up?",
         answer:
-          "From scratch with no prior Fabric experience: 4–6 weeks for a development network and basic chaincode. Production-ready network with HSM-backed CA, Kubernetes deployment, monitoring, and multi-organization onboarding: 10–16 weeks. Our pre-built Fabric deployment templates reduce this by 40–50%.",
+          "For a team starting with no Fabric experience, a development network with basic chaincode takes 4–6 weeks. A production-ready network takes 10–16 weeks. That covers a CA whose keys sit in a hardware security module (HSM), the Kubernetes deployment, monitoring, and bringing each member organization onto the network. Our pre-built Fabric deployment templates cut this time by 40–50%.",
       },
     ],
     relatedGuides: [
       {
         label: "Hyperledger Fabric endorsement policy design",
         href: "/blogs/hyperledger-fabric-endorsement-policy-design",
-        desc: "Turning multi-organization approval rules into chaincode, collection and key-level endorsement policies.",
+        desc: "How to turn the rules for which members must approve a transaction into chaincode, collection and key-level endorsement policies.",
       },
     ],
     cta: {
@@ -7761,7 +7761,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Contract Interaction Map",
         content:
-          "A complete GameFi system requires four contract categories: governance token, utility token, NFT items, and game mechanics (staking, tournament, crafting).",
+          "A complete GameFi smart contract suite needs four kinds of contract. A governance token lets players vote on the game's direction. A utility token is spent and earned in play. NFT items are the characters and gear players own. Game mechanics contracts run staking, tournaments and crafting. The two examples below show how the mechanics contracts pull in the token and NFT contracts.",
       },
       {
         type: "code",
@@ -7783,7 +7783,7 @@ const rawServices: RawService[] = [
         question:
           "Should crafting success be on-chain random or Chainlink VRF?",
         answer:
-          "For high-stakes crafting (burning valuable items for a chance at a legendary): Chainlink VRF. The verifiable randomness prevents accusations that the developer manipulated outcomes. For routine low-stakes crafting: on-chain pseudo-random (block.prevrandao) is acceptable — the value at risk is low enough that the manipulation incentive does not justify Chainlink's additional cost and latency.",
+          "Use Chainlink VRF (verifiable random function) for high-stakes crafting, such as burning valuable items for a chance at a legendary. Anyone can check that VRF randomness was not rigged, so players cannot accuse the developer of fixing outcomes. For routine, low-stakes crafting, on-chain pseudo-randomness (block.prevrandao) is fine. So little value is at risk that no one gains much by gaming it, and Chainlink's extra cost and delay are not worth it.",
       },
     ],
     cta: {

@@ -961,7 +961,7 @@ export const listicles = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Government blockchain initiatives in 2025 include: Wyoming DAO LLC (live — hundreds of DAOs incorporated), Arizona Electronic Transactions Amendment (live — blockchain records legally valid), FedNow (live — instant settlement, adjacent to blockchain), GSA digital asset contracts (exploring auction transparency), Pima County land records (pilot completed), CBDC research (wholesale CBDC studies, no retail decision), CBP supply chain (piloting blockchain manifests), and VA medical records (exploring veteran identity portability). The environment is 'cautious progress' — not hostile, not enthusiastically supportive.",
+        text: "Here is where US government blockchain work stood in 2025. Live: Wyoming's DAO LLC law, used by hundreds of DAOs. Live: Arizona's Electronic Transactions Amendment, which makes blockchain records legally valid. Live: FedNow, an instant payment system that is not blockchain but solves a similar problem. GSA has explored digital asset contracts to make auctions more transparent. Pima County completed a land records pilot. The Fed studied a wholesale CBDC (a digital dollar for banks), with no decision on a retail one. CBP is piloting blockchain cargo manifests, and the VA has explored portable veteran identity and records. The overall picture is 'cautious progress': not hostile, but not enthusiastic either.",
       },
       {
         type: "heading",
@@ -969,7 +969,7 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "This page is a 2025 snapshot. Since then: Executive Order 14178 (January 2025) ended federal CBDC work, and the GENIUS Act became law in July 2025. An Arizona land-records pilot we could not verify was removed.",
+        text: "This page is a 2025 snapshot. Two things have changed since. Executive Order 14178 (January 2025) ended federal CBDC work. The GENIUS Act became law in July 2025. We also removed an Arizona land-records pilot that we could not verify.",
       },
       {
         type: "paragraph",
@@ -989,19 +989,19 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "Wyoming DAO LLC (State Law): Wyoming's DAO LLC Act allows DAOs to incorporate as LLCs with on-chain governance as the legal governance mechanism. Active since 2021 — hundreds of DAOs have incorporated.",
+        text: "Wyoming DAO LLC (State Law): Wyoming's DAO LLC Act lets a DAO (a group run by token-holder votes) register as an LLC. Its on-chain votes then count as the company's legal way of making decisions. The law has been in force since 2021, and hundreds of DAOs have registered under it.",
       },
       {
         type: "paragraph",
-        text: "Arizona Electronic Transactions Act Amendment: Arizona explicitly recognized blockchain records as legally valid electronic records. Smart contract terms are legally enforceable in Arizona.",
+        text: "Arizona Electronic Transactions Act Amendment: Arizona law states plainly that a blockchain record is a valid electronic record. The terms of a smart contract can be enforced in Arizona.",
       },
       {
         type: "paragraph",
-        text: "FedNow (adjacent, not blockchain): The Federal Reserve's FedNow instant payment system launched July 2023. While not blockchain, it provides the instant settlement capability that blockchain advocates have cited as a use case — reducing the perceived urgency for blockchain-based payment rails in certain contexts.",
+        text: "FedNow (adjacent, not blockchain): The Federal Reserve launched FedNow, its instant payment system, in July 2023. It does not use a blockchain. But it settles payments instantly, which is one of the main benefits blockchain supporters have pointed to. In some cases, that makes a blockchain payment system feel less urgent.",
       },
       {
         type: "paragraph",
-        text: "GSA (General Services Administration) Digital Asset Contracts: GSA manages government surplus property sales and has explored blockchain-based auction transparency for government asset disposal.",
+        text: "GSA (General Services Administration) Digital Asset Contracts: GSA runs the sale of surplus government property. It has looked at using blockchain to make these auctions more transparent.",
       },
       {
         type: "heading",
@@ -1009,22 +1009,22 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "CBDC (Central Bank Digital Currency): the Federal Reserve studied wholesale CBDC, and the Boston Fed and MIT published Project Hamilton research. In January 2025, Executive Order 14178 directed federal agencies to stop any work toward establishing a CBDC in the United States.",
+        text: "CBDC (Central Bank Digital Currency): The Federal Reserve studied a wholesale CBDC, meaning a digital dollar used between banks. The Boston Fed and MIT published research on the idea as Project Hamilton. In January 2025, Executive Order 14178 told federal agencies to stop any work toward a CBDC in the United States.",
       },
       {
         type: "paragraph",
-        text: "Customs and Border Protection — Supply Chain: CBP has piloted blockchain-based cargo manifests for import tracking — connecting importer, freight forwarder, and CBP in a shared ledger.",
+        text: "Customs and Border Protection — Supply Chain: CBP has piloted cargo manifests on a blockchain to track imports. The importer, the freight forwarder and CBP all work from one shared ledger.",
       },
       {
         type: "paragraph",
-        text: "VA (Veterans Affairs) Medical Records: VA has explored blockchain for veteran identity and medical record portability across VA and private healthcare systems.",
+        text: "VA (Veterans Affairs) Medical Records: The VA has explored blockchain to help veterans prove who they are and carry their medical records between the VA and private healthcare providers.",
       },
     ],
     faqs: [
       {
         question: "Does the US government support blockchain development?",
         answer:
-          "The regulatory environment is mixed. The GENIUS Act (stablecoin legislation) was signed into law in July 2025. SEC policy moved in 2025 from enforcement toward guidance, including staff statements on protocol and liquid staking. Certain states (Wyoming, Arizona, Nevada) have been explicitly blockchain-friendly in legislation. Federal agencies are exploring use cases without strong executive direction. The environment is 'cautious progress' — not hostile, not enthusiastically supportive.",
+          "The picture is mixed. The GENIUS Act, a stablecoin law, was signed in July 2025. In 2025 the SEC also moved from enforcement toward guidance, including staff statements on protocol staking and liquid staking. Some states, such as Wyoming, Arizona and Nevada, have passed laws that openly support blockchain. Federal agencies are testing use cases without strong direction from the executive branch. Overall it is 'cautious progress': not hostile, but not enthusiastic either.",
       },
     ],
     cta: {
@@ -1067,7 +1067,7 @@ export const listicles = [
     content: [
       {
         type: "featuredAnswer",
-        text: "US blockchain regulation spans multiple agencies: FinCEN (MSB registration, AML programs, SAR/CTR filing — penalties up to $1M/violation + imprisonment), SEC (Howey Test, securities offerings, Regulation D/A+/CF exemptions — disgorgement + civil penalties), CFTC (commodity derivatives, leveraged trading — full regulatory authority), OCC (national bank crypto custody and payment services), state MTLs (money transmitter licenses in 47 states, 3-24 month approval, $50K-$1M bonds), and IRS (crypto as property — capital gains tax on every taxable event).",
+        text: "In the US, several agencies regulate blockchain, and each covers a different activity. FinCEN handles MSB registration, anti-money-laundering (AML) programs and SAR/CTR reports, with penalties up to $1M per violation plus prison. The SEC covers tokens that pass the Howey Test, and the Regulation D, A+ and CF exemptions; it can force you to give back profits (disgorgement) and pay civil penalties. The CFTC has full authority over crypto derivatives and leveraged trading. The OCC covers crypto custody and payments at national banks. States issue money transmitter licenses (MTLs) in 47 states, with 3-24 month approvals and $50K-$1M bonds. The IRS treats crypto as property, so every taxable event creates a capital gain or loss.",
       },
       {
         type: "heading",
@@ -1075,46 +1075,46 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "Jurisdiction: Money Services Businesses (MSBs) — businesses that transmit, exchange, or custody cryptocurrency.",
+        text: "Jurisdiction: Money Services Businesses (MSBs). These are businesses that send, exchange or hold cryptocurrency for other people.",
       },
       {
         type: "paragraph",
-        text: "Key requirement: MSB registration (free, at fincen.gov). Annual renewal required.",
+        text: "Key requirement: Register as an MSB. Registration is free at fincen.gov and must be renewed each year.",
       },
       {
         type: "paragraph",
-        text: "What triggers MSB classification:",
+        text: "You count as an MSB if you run any of these:",
       },
       {
         type: "list",
         items: [
-          "Cryptocurrency exchange (any exchange service, including peer-to-peer)",
+          "A cryptocurrency exchange of any kind, including peer-to-peer",
           "Cryptocurrency ATM operator",
           "Custodial cryptocurrency wallet provider",
-          "Initial Coin Offering (ICO) if it constitutes currency exchange",
-          "Payment processor accepting cryptocurrency",
+          "An Initial Coin Offering (ICO), if it amounts to exchanging currency",
+          "A payment processor that accepts cryptocurrency",
         ],
       },
       {
         type: "paragraph",
-        text: "AML program requirements (Bank Secrecy Act):",
+        text: "What your AML program must include under the Bank Secrecy Act:",
       },
       {
         type: "list",
         items: [
           "Written AML policy",
           "Designated compliance officer",
-          "KYC procedures for all customers",
+          "KYC (know your customer) checks on every customer",
           "Transaction monitoring",
-          "SAR filing (within 30 days of detecting suspicious activity)",
-          "CTR filing (for transactions ≥$10,000 within one business day)",
+          "Suspicious Activity Reports (SARs), filed within 30 days of spotting suspicious activity",
+          "Currency Transaction Reports (CTRs) for transactions of $10,000 or more within one business day",
           "Independent audit (annual)",
           "Record retention (5 years)",
         ],
       },
       {
         type: "paragraph",
-        text: "Penalties for non-compliance: Civil: $500–$1M per violation. Criminal: up to $250,000 fine + 5 years imprisonment.",
+        text: "Penalties if you do not comply: civil fines of $500–$1M per violation. Criminal penalties reach a $250,000 fine and 5 years in prison.",
       },
       {
         type: "heading",
@@ -1122,7 +1122,7 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "Jurisdiction: Any digital asset meeting the Howey Test definition of a security.",
+        text: "Jurisdiction: Any digital asset that counts as a security under the Howey Test. In short, that means people buy it expecting profit from the work of others.",
       },
       {
         type: "paragraph",
@@ -1134,25 +1134,25 @@ export const listicles = [
           "Security token offerings",
           "Crypto exchanges trading securities",
           "Investment advisers managing crypto portfolios",
-          "Security token custody (broker-dealer requirements)",
+          "Custody of security tokens, which brings broker-dealer rules",
         ],
       },
       {
         type: "paragraph",
-        text: "Key exemptions for token issuance:",
+        text: "Main exemptions that let you issue tokens without full SEC registration:",
       },
       {
         type: "list",
         items: [
-          "Regulation D Rule 506(b): Unlimited accredited investors, no general solicitation, Form D filing within 15 days",
-          "Regulation D Rule 506(c): Unlimited accredited investors, general solicitation allowed, mandatory accredited investor verification, Form D within 15 days",
-          "Regulation A+ (Tier 2): Up to $75M, all US investors, SEC qualification required",
-          "Regulation CF: Up to $5M, all US investors, must use registered funding portal",
+          "Regulation D Rule 506(b): any number of accredited investors, no public advertising, Form D filed within 15 days",
+          "Regulation D Rule 506(c): any number of accredited investors, public advertising allowed, but you must verify each investor is accredited; Form D within 15 days",
+          "Regulation A+ (Tier 2): raise up to $75M from any US investor, after the SEC qualifies the offering",
+          "Regulation CF: raise up to $5M from any US investor, through a registered funding portal",
         ],
       },
       {
         type: "paragraph",
-        text: "Penalties: SEC civil enforcement: disgorgement of profits + civil penalties. DOJ criminal referral: up to 20 years imprisonment for securities fraud.",
+        text: "Penalties: In a civil case, the SEC can make you give back profits and pay civil penalties. If the SEC refers the case to the DOJ, securities fraud carries up to 20 years in prison.",
       },
       {
         type: "heading",
@@ -1160,7 +1160,7 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "Jurisdiction: Commodity derivatives (Bitcoin and ETH have been ruled commodities by courts).",
+        text: "Jurisdiction: Commodity derivatives, meaning contracts whose value comes from a commodity. Courts have ruled that Bitcoin and ETH are commodities.",
       },
       {
         type: "paragraph",
@@ -1169,15 +1169,15 @@ export const listicles = [
       {
         type: "list",
         items: [
-          "Bitcoin and ETH spot market fraud (limited anti-fraud authority)",
+          "Fraud in Bitcoin and ETH spot markets (limited power here, mainly against fraud)",
           "Crypto futures and options (full regulatory authority)",
-          "Retail commodity transactions (levered/margined crypto trading)",
+          "Retail commodity transactions, such as crypto trading with leverage or margin",
           "Swap dealers offering crypto derivatives",
         ],
       },
       {
         type: "paragraph",
-        text: "Key requirement: Any platform offering leveraged crypto trading to US retail users must register with the CFTC or comply with the retail commodity transaction rules.",
+        text: "Key requirement: If your platform offers leveraged crypto trading to US retail users, you must register with the CFTC. The other option is to follow the retail commodity transaction rules.",
       },
       {
         type: "heading",
@@ -1196,7 +1196,7 @@ export const listicles = [
         items: [
           "OCC Interpretive Letter 1170 (2020): National banks may provide cryptocurrency custody services",
           "OCC Interpretive Letter 1174 (2021): National banks may use stablecoins for permissible payment activities",
-          "OCC has granted conditional bank charters to crypto companies (Anchorage Digital received OCC national bank charter)",
+          "The OCC has given conditional bank charters to crypto companies; Anchorage Digital received an OCC national bank charter",
         ],
       },
       {
@@ -1210,14 +1210,14 @@ export const listicles = [
       {
         type: "list",
         items: [
-          "47 states + DC require MTL for cryptocurrency exchange/transmission",
-          "Requirements vary: surety bond ($50,000–$1M), application fee ($500–$5,000), 3–24 month approval timeline",
-          "New York BitLicense: most demanding state crypto license, separate from standard MTL, 18–36 month approval",
+          "47 states plus DC require an MTL to exchange or send cryptocurrency",
+          "Requirements vary by state: a surety bond of $50,000–$1M, an application fee of $500–$5,000, and approval in 3–24 months",
+          "New York BitLicense: the strictest state crypto license, separate from the standard MTL, with 18–36 months to approval",
         ],
       },
       {
         type: "paragraph",
-        text: "No MTL required (as of 2025): Montana, South Carolina, and a few others — check current status as regulations change.",
+        text: "No MTL required (as of 2025): Montana, South Carolina and a few others. Rules change, so check the current status before you rely on this.",
       },
       {
         type: "heading",
@@ -1229,7 +1229,7 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "Classification: Cryptocurrency = property (not currency). Every taxable event triggers capital gain/loss.",
+        text: "Classification: The IRS treats cryptocurrency as property, not currency. Every taxable event creates a capital gain or loss.",
       },
       {
         type: "paragraph",
@@ -1240,7 +1240,7 @@ export const listicles = [
         items: [
           "Selling cryptocurrency for fiat",
           "Exchanging one cryptocurrency for another",
-          "Using cryptocurrency to purchase goods/services",
+          "Paying for goods or services with cryptocurrency",
           "Receiving cryptocurrency as income (mining, staking, airdrop, salary)",
         ],
       },
@@ -1262,7 +1262,7 @@ export const listicles = [
       {
         question: "What is the fastest path to US crypto exchange compliance?",
         answer:
-          "Start in MTL-exempt or MTL-waived states. Register with FinCEN immediately. Implement AML program from day one. Engage FinCEN-specialized legal counsel. Apply for key state MTLs (Texas, Florida, Illinois) in parallel with operations in exempt states. Pursue NY BitLicense after establishing revenue.",
+          "Start in states that do not require an MTL or have waived it. Register with FinCEN right away. Run your AML program from day one. Hire a lawyer who specializes in FinCEN rules. While you operate in exempt states, apply for MTLs in key states such as Texas, Florida and Illinois. Apply for the NY BitLicense once you have revenue.",
       },
     ],
 

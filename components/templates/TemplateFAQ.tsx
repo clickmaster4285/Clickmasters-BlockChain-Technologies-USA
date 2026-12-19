@@ -74,13 +74,13 @@ export default function TemplateFAQ({ item }: { item: TemplateItem }) {
                     {String(index + 1).padStart(2, "0")}
                   </span>
 
-                  <h2
+                  <h3
                     className={`text-sm font-bold leading-6 transition-colors sm:text-base ${
                       isOpen ? "text-amber-base" : "text-text-primary"
                     }`}
                   >
                     {faq.question}
-                  </h2>
+                  </h3>
                 </div>
 
                 <span

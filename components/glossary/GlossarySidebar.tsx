@@ -34,9 +34,9 @@ export default function GlossarySidebar({
             Expert Help
           </p>
 
-          <h2 className="mt-3 text-2xl font-black leading-tight text-text-primary">
+          <p className="mt-3 text-2xl font-black leading-tight text-text-primary">
             Need help applying this concept?
-          </h2>
+          </p>
 
           <p className="mt-3 text-sm leading-7 text-silver">
             Get practical guidance on how this blockchain term applies to your

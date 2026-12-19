@@ -126,7 +126,7 @@ export default async function CalculatorPage({ params }: CalculatorPageProps) {
             {calculator.faqs.length > 0 && (
               <div className="mt-14 sm:mt-16">
                 <CalculatorFaq
-                  title={`${calculator.title} FAQs`}
+                  title={`${calculator.title.split(/\s[—–]\s|:\s/)[0]} FAQs`}
                   faqs={calculator.faqs}
                 />
               </div>

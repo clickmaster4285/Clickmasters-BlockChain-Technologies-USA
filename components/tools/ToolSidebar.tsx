@@ -53,9 +53,9 @@ export default function ToolSidebar({
               Expert Support
             </div>
 
-            <h2 className="mt-4 text-2xl font-black leading-tight text-text-primary">
+            <p className="mt-4 text-2xl font-black leading-tight text-text-primary">
               Need help applying this tool?
-            </h2>
+            </p>
 
             <p className="mt-3 text-sm leading-7 text-silver">
               Get practical guidance on how to use the results for your
@@ -85,9 +85,9 @@ export default function ToolSidebar({
                 Tool Summary
               </p>
 
-              <h2 className="mt-1 text-lg font-black text-text-primary">
+              <p className="mt-1 text-lg font-black text-text-primary">
                 Quick details
-              </h2>
+              </p>
             </div>
           </div>
 
