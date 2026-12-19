@@ -861,7 +861,7 @@ export const resources = [
       },
       {
         label: "Public vs private blockchain for enterprise",
-        href: "/comparison/public-vs-private-blockchain-enterprise",
+        href: "/comparison/public-vs-private-blockchain",
         note: "Comparison",
       },
       {

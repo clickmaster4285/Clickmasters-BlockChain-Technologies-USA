@@ -135,8 +135,6 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Documented Blockchain Use Cases & Results | Clickmasters",
   "/comparison/blockchain-vs-traditional-database":
     "Blockchain vs Database: When Each Fits | Clickmasters",
-  "/comparison/blockchain-vs-traditional-database-comprehensive":
-    "Blockchain vs Traditional Database Guide | Clickmasters",
   "/comparison/cbdc-vs-stablecoin":
     "CBDC vs Stablecoin for Businesses | Clickmasters",
   "/comparison/cbdc-vs-stablecoin-vs-cryptocurrency":
@@ -201,12 +199,8 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "PoW vs PoS: A Guide for Businesses | Clickmasters",
   "/comparison/proof-of-work-vs-proof-of-stake-detailed":
     "PoW vs PoS: Technical Comparison | Clickmasters",
-  "/comparison/proof-of-work-vs-proof-of-stake-enterprise":
-    "Proof of Work vs Proof of Stake Explained | Clickmasters",
   "/comparison/public-vs-private-blockchain":
     "Public vs Private Blockchain for Enterprise | Clickmasters",
-  "/comparison/public-vs-private-blockchain-enterprise":
-    "Public vs Private Blockchain: Enterprise | Clickmasters",
   "/comparison/regulation-d-vs-regulation-a-plus-vs-cf":
     "Regulation D vs A+ vs CF Compared | Clickmasters",
   "/comparison/solidity-vs-rust-smart-contracts":

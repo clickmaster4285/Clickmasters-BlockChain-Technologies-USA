@@ -172,8 +172,6 @@ export const HUB_BLURBS: Record<string, string> = {
     "Seven named deployments with published results, from J.P. Morgan Kinexys and Walmart Food Trust to DTCC, plus lessons from TradeLens.",
   "blockchain-vs-traditional-database":
     "For CTOs: when a shared ledger is justified and when a database is better, compared on trust, performance and cost.",
-  "blockchain-vs-traditional-database-comprehensive":
-    "A five-question test for whether your project needs a blockchain at all, with a cost comparison.",
   "cbdc-vs-stablecoin":
     "Short version for businesses: who issues CBDCs and stablecoins, and what each means for settlement today.",
   "cbdc-vs-stablecoin-vs-cryptocurrency":
@@ -242,12 +240,8 @@ export const HUB_BLURBS: Record<string, string> = {
     "For business decisions: energy, security model, validator economics and what the choice means for your chain strategy.",
   "proof-of-work-vs-proof-of-stake-detailed":
     "Technical detail: finality, attack costs, decentralization and validator requirements.",
-  "proof-of-work-vs-proof-of-stake-enterprise":
-    "A short primer on how each mechanism reaches agreement and what it means when you build.",
   "public-vs-private-blockchain":
     "The full enterprise decision guide: access, privacy, consensus, cost, consortium models and hybrid designs.",
-  "public-vs-private-blockchain-enterprise":
-    "A short overview of permissionless vs permissioned networks, with a decision matrix and public anchoring.",
   "public-vs-private-vs-consortium-blockchain":
     "The three network models side by side, and when each one is the right fit.",
   "regulation-d-vs-regulation-a-plus-vs-cf":

@@ -1630,7 +1630,7 @@ export const news = [
       {
         type: "update",
         title: "2026 update",
-        text: "Nexus Mutual reports more than $24.7M in claims paid since 2019 and about $7B of cover written. Sherlock now offers Sherlock Shield coverage (up to $500,000) as a separate product rather than bundled with audits. The status of several earlier providers (InsurAce, Risk Harbor, Unslashed) could not be confirmed, so they are not presented as active alternatives. Premium ranges quoted below are 2025 estimates.",
+        text: "Nexus Mutual reports more than $24.7M in claims paid since 2019 and about $7B of cover written. Sherlock's site (checked December 2026) lists audits, audit contests, bug bounties and its Blackthorn service but no standalone coverage product, so confirm what Sherlock currently offers before relying on Sherlock coverage. The status of several earlier providers (InsurAce, Risk Harbor, Unslashed) could not be confirmed, so they are not presented as active alternatives. Premium ranges quoted below are 2025 estimates.",
       },
       {
         type: "heading",
@@ -1674,7 +1674,7 @@ export const news = [
       },
       {
         type: "paragraph",
-        text: "Builder implication: For new DeFi protocols, purchasing Nexus Mutual or Sherlock coverage is a trust signal — it tells users and institutional investors that the protocol is willing to stake its credibility on independent coverage underwriting.",
+        text: "Builder implication: For new DeFi protocols, purchasing Nexus Mutual coverage (or Sherlock coverage, where it is still offered) is a trust signal — it tells users and institutional investors that the protocol is willing to stake its credibility on independent coverage underwriting.",
       },
     ],
     faqs: [
@@ -1702,8 +1702,8 @@ export const news = [
         publisher: "Nexus Mutual",
       },
       {
-        title: "Sherlock Shield",
-        url: "https://sherlock.xyz/solutions/sherlock-shield",
+        title: "Sherlock: Blockchain Security and Smart Contract Auditing",
+        url: "https://sherlock.xyz/",
         publisher: "Sherlock",
       },
     ],

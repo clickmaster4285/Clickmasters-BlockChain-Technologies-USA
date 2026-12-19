@@ -2215,7 +2215,7 @@ ORDER BY day DESC`,
     title:
       "Blockchain Project Scope Document Template — Define Before You Build",
     excerpt:
-      "A scope document defines exactly what will be built, preventing scope creep and misaligned expectations. This template is used in every Clickmasters Blockchain Technologies engagement.",
+      "A scope document defines exactly what will be built, preventing scope creep and misaligned expectations. Replace the bracketed fields and the example milestones with your own project's details.",
     category: "Consulting",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -2227,7 +2227,7 @@ ORDER BY day DESC`,
       title:
         "Blockchain Project Scope Document Template — Define Before You Build",
       description:
-        "A scope document defines exactly what will be built, preventing scope creep and misaligned expectations. This template is used in every Clickmasters Blockchain Technologies engagement.",
+        "A scope document defines exactly what will be built, preventing scope creep and misaligned expectations. Replace the bracketed fields and the example milestones with your own project's details.",
     },
 
     credibility: [
@@ -2240,11 +2240,15 @@ ORDER BY day DESC`,
     content: [
       {
         type: "featuredAnswer",
-        text: "A blockchain project scope document template with 6 sections: Project Overview (problem statement, solution summary, success metric, stakeholders), In Scope (smart contracts, frontend/portal, integrations, blockchain network), Out of Scope (explicit exclusions), Deliverables and Acceptance Criteria (TSD approval, testnet deployment, audit, production deployment), Change Order Process (any feature not in scope requires signed change order), Payment Schedule (25% at signing, 25% at TSD approval, 25% at testnet deployment, 25% at production deployment).",
+        text: "A blockchain project scope document template with 6 sections: Project Overview (problem statement, solution summary, success metric, stakeholders), In Scope (smart contracts, frontend/portal, integrations, blockchain network), Out of Scope (explicit exclusions), Deliverables and Acceptance Criteria (TSD approval, testnet deployment, audit, production deployment), Change Order Process (any feature not in scope requires signed change order), Payment Schedule (milestone-based; the template shows an example four-way split to replace with your contract's terms).",
       },
       {
         type: "heading",
         text: "BLOCKCHAIN PROJECT SCOPE DOCUMENT",
+      },
+      {
+        type: "paragraph",
+        text: "How to use this template: replace every field in [square brackets], and change the example weeks, coverage targets and payment split to match your own plan. Both parties should sign the finished document before development starts.",
       },
       {
         type: "paragraph",
@@ -2408,6 +2412,10 @@ ORDER BY day DESC`,
       {
         type: "heading",
         text: "SECTION 6: PAYMENT SCHEDULE",
+      },
+      {
+        type: "paragraph",
+        text: "Example only: the split below shows one common milestone structure. Replace the amounts and timing with the terms agreed in your contract.",
       },
       {
         type: "table",
@@ -2835,6 +2843,10 @@ ORDER BY day DESC`,
       },
       {
         type: "paragraph",
+        text: "How to use this template: replace every field in [square brackets] with figures from your own records. Publish only numbers you can source (dashboards, finance reports, audit reports), and get written approval from every organization you name before publication. Delete any row you cannot support rather than estimating it.",
+      },
+      {
+        type: "paragraph",
         text: "Organization: [Company Name] | Industry: [Industry]",
       },
       {
@@ -2872,6 +2884,21 @@ ORDER BY day DESC`,
       },
       {
         type: "heading",
+        text: "SOLUTION AND TECHNOLOGY STACK",
+      },
+      {
+        type: "list",
+        items: [
+          "Network: [chain name; public, permissioned or hybrid; why it was chosen]",
+          "Smart contracts and standards: [e.g. ERC-20, ERC-3643, Fabric chaincode]",
+          "Off-chain components: [backend, indexer, oracle, wallet or custody provider]",
+          "Integrations: [ERP, payment, identity or reporting systems]",
+          "Security: [internal review, test coverage, external audit firm and public report link if any]",
+          "Delivery team: [in-house or vendor, named only with permission]",
+        ],
+      },
+      {
+        type: "heading",
         text: "RESULTS (QUANTIFIED)",
       },
       {
@@ -2897,6 +2924,31 @@ ORDER BY day DESC`,
           "Net annual benefit: $[Z - Y]",
           "Payback period: [months]",
           "3-year NPV: $[calculated]",
+        ],
+      },
+      {
+        type: "heading",
+        text: "LESSONS LEARNED",
+      },
+      {
+        type: "list",
+        items: [
+          "What worked: [decision or practice worth repeating]",
+          "What we would do differently: [specific change]",
+          "Unexpected costs or risks: [what appeared and how it was handled]",
+          "Advice for similar organizations: [one or two concrete recommendations]",
+        ],
+      },
+      {
+        type: "heading",
+        text: "EVIDENCE AND APPROVALS",
+      },
+      {
+        type: "list",
+        items: [
+          "Source for each metric: [system or report, owner, date measured]",
+          "Approval to publish: [name, title, organization, date]",
+          "Public proof, if any: [contract address, announcement, audit report link]",
         ],
       },
     ],

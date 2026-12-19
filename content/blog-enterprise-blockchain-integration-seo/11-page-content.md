@@ -338,7 +338,7 @@ When one organization controls the process, when a trusted operator is acceptabl
 - [Does your business need blockchain?](/blogs/does-my-business-need-blockchain): the feasibility decision before any integration.
 - [Enterprise blockchain proof of concept](/blogs/enterprise-blockchain-proof-of-concept): how to scope and judge a pilot.
 - [Blockchain consortium governance for banks](/blogs/blockchain-consortium-governance-for-banks): governance in a regulated consortium.
-- [Public vs private blockchain for enterprise](/comparison/public-vs-private-blockchain-enterprise): network trade-offs in more depth.
+- [Public vs private blockchain for enterprise](/comparison/public-vs-private-blockchain): network trade-offs in more depth.
 - [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup): standing up the permissioned network itself.
 - [Enterprise blockchain vendor evaluation](/resources/enterprise-blockchain-vendor-evaluation): questions to ask any integration partner.
 

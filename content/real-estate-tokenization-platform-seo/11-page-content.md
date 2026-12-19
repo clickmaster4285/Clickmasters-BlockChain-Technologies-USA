@@ -182,7 +182,7 @@ How an engagement runs:
 5. **Audit and launch:** independent audit of a frozen commit, then deployment with keys held by you.
 6. **After launch:** new properties, rule changes and regulatory updates; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
-You own the code, the contracts, the admin keys and the vendor accounts throughout. For budget ranges by scope, see the [asset tokenization cost](/cost/asset-tokenization-cost) guide.
+You own the code, the contracts, the admin keys and the vendor accounts throughout. For budget ranges by scope, see the [asset tokenization cost](/cost/asset-tokenization-cost) guide. If you are comparing us with white-label platforms or other build partners, our guide on [how to evaluate an RWA tokenization platform provider](/blogs/how-to-evaluate-rwa-tokenization-platform-provider) lists the questions to ask.
 
 ## Related
 

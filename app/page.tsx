@@ -43,43 +43,43 @@ export default function Index() {
       <main>
         <Hero />
         <TrustedMarquee />
-        <Reveal>
+        <Reveal className="cv-auto">
           <ProductionIntro />
         </Reveal>
-        <Reveal>
+        <Reveal className="cv-auto">
           <Services />
         </Reveal>
-        <Reveal>
+        <Reveal className="cv-auto">
           <Dominate />
         </Reveal>
-        <Reveal>
+        <Reveal className="cv-auto">
           <Benefits />
         </Reveal>
-        <Reveal>
+        <Reveal className="cv-auto">
           <WhyChooseAgency />
         </Reveal>
-        <Reveal>
+        <Reveal className="cv-auto">
           <Audience />
         </Reveal>
-        <Reveal>
+        <Reveal className="cv-auto">
           <Portfolio />
         </Reveal>
-        <Reveal>
+        <Reveal className="cv-auto">
           <Comparison />
         </Reveal>
-        <Reveal>
+        <Reveal className="cv-auto">
           <Process />
         </Reveal>
-        <Reveal>
+        <Reveal className="cv-auto">
           <Testimonials />
         </Reveal>
-        <Reveal>
+        <Reveal className="cv-auto">
           <TechStack />
         </Reveal>
-        <Reveal>
+        <Reveal className="cv-auto">
           <FAQ />
         </Reveal>
-        <Reveal>
+        <Reveal className="cv-auto">
           <FinalCTA />
         </Reveal>
       </main>

@@ -129,7 +129,7 @@ There is no default chain for finance. The choice follows from who the participa
 | Ethereum layer 2 networks (such as Arbitrum or Base) | Public rollups that settle to Ethereum | Lower-cost transfers for tokenized assets and payments | Sequencer and bridge risk. Check each network's upgrade controls |
 | GoQuorum and other legacy private EVM networks | Permissioned EVM | Existing deployments only | GoQuorum is no longer actively developed by Consensys. Plan a migration path, usually to Besu |
 
-Many institutions end up with a hybrid: private workflow on a permissioned ledger, with distribution or settlement on a public chain. Our [public vs private blockchain comparison for enterprises](/comparison/public-vs-private-blockchain-enterprise) sets out the trade-offs in more detail.
+Many institutions end up with a hybrid: private workflow on a permissioned ledger, with distribution or settlement on a public chain. Our [public vs private blockchain comparison for enterprises](/comparison/public-vs-private-blockchain) sets out the trade-offs in more detail.
 
 ## US Regulatory and Compliance Requirements
 

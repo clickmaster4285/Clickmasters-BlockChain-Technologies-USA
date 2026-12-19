@@ -492,7 +492,12 @@
         ]
       }
     ],
-    "faqs_add": []
+    "faqs_add": [
+      {
+        "question": "Can an enterprise earn staking rewards on a proof of stake network?",
+        "answer": "Yes, either by running its own validators or by using a staking provider. Before staking, review withdrawal delays, slashing risk, who controls the validator and withdrawal keys, accounting and tax treatment, and how regulators in your jurisdiction view staking services. Treasury policy should set limits on how much of a holding can be staked and through which providers."
+      }
+    ]
   },
   "centralized-exchange-vs-dex": {
     "neither": [
@@ -581,34 +586,6 @@
     "table": null,
     "faqs_add": []
   },
-  "blockchain-vs-traditional-database-comprehensive": {
-    "neither": [
-      {
-        "type": "heading",
-        "text": "When Neither Fits"
-      },
-      {
-        "type": "paragraph",
-        "text": "Some projects need more tamper evidence than a standard database gives but have no group of untrusting parties that would justify a blockchain. Others need data sharing between organizations that already accept a neutral operator. In these cases a middle option is often simpler: it keeps database performance, privacy and the ability to correct records, while adding verifiable history without running nodes, managing keys or paying transaction fees."
-      },
-      {
-        "type": "list",
-        "items": [
-          "A ledger or append-only table with cryptographic hash chaining, such as the ledger table features some relational databases now offer, when you need tamper-evident history inside one organization",
-          "Event sourcing, where every change is stored as an immutable event and current state is rebuilt from the log, when auditability matters more than independent verification",
-          "Trusted timestamping or digital signatures on documents when you only need to prove a record existed unchanged at a point in time",
-          "A shared database or data clearinghouse run by an industry body or neutral third party when all participants already trust that operator"
-        ]
-      }
-    ],
-    "table": null,
-    "faqs_add": [
-      {
-        "question": "Is a blockchain slower than a traditional database?",
-        "answer": "For writes, yes. A database commits a write as soon as one server accepts it, while a blockchain must propagate the transaction and reach consensus among nodes before it is final. Reads are a different story: most production applications index blockchain events into a database and query that copy, so users see database-speed reads. Plan for slower confirmation on writes and design the user experience around it."
-      }
-    ]
-  },
   "custodial-vs-non-custodial-wallet": {
     "neither": [
       {
@@ -631,34 +608,6 @@
     ],
     "table": null,
     "faqs_add": []
-  },
-  "public-vs-private-blockchain-enterprise": {
-    "neither": [
-      {
-        "type": "heading",
-        "text": "When Neither Fits"
-      },
-      {
-        "type": "paragraph",
-        "text": "A fully public chain exposes every transaction, and a single-operator private chain gives other parties little reason to trust its records. When several organizations need shared records with confidentiality, or when you need public verifiability without publishing business data, neither end of the spectrum is the best fit. The options below sit between them and are often a closer match to real enterprise requirements."
-      },
-      {
-        "type": "list",
-        "items": [
-          "A consortium network run jointly by known organizations, where governance and node operation are shared rather than controlled by one company",
-          "A public chain combined with zero-knowledge proofs or private transaction features, so results can be verified publicly while the underlying data stays confidential",
-          "A public Layer 2 or appchain with permissioned access controls when you want public-chain tooling and settlement but need to restrict who can transact",
-          "A conventional database with signed audit logs when only one organization writes the data and no outside verification is needed"
-        ]
-      }
-    ],
-    "table": null,
-    "faqs_add": [
-      {
-        "question": "Can competitors see our data on a public blockchain?",
-        "answer": "Yes. Every transaction, contract call and stored value on a public blockchain is readable by anyone, including competitors and analytics firms. Addresses are pseudonymous, but activity patterns can often be linked back to a company. If the data is commercially sensitive, keep it off-chain and store only a hash, use zero-knowledge proofs to prove facts without revealing them, or choose a permissioned network."
-      }
-    ]
   },
   "nft-vs-traditional-digital-asset": {
     "neither": [
@@ -1510,7 +1459,12 @@
       }
     ],
     "table": null,
-    "faqs_add": []
+    "faqs_add": [
+      {
+        "question": "Can competitors see our data on a public blockchain?",
+        "answer": "Yes. Every transaction, contract call and stored value on a public blockchain is readable by anyone, including competitors and analytics firms. Addresses are pseudonymous, but activity patterns can often be linked back to a company. If the data is commercially sensitive, keep it off-chain and store only a hash, use zero-knowledge proofs to prove facts without revealing them, or choose a permissioned network."
+      }
+    ]
   },
   "crypto-exchange-cex-vs-dex": {
     "neither": [
@@ -1811,75 +1765,6 @@
       {
         "question": "What are Avalanche L1s, and are they the same as subnets?",
         "answer": "Yes. Avalanche renamed subnets to Avalanche L1s as part of its Avalanche9000 upgrade, which also changed validator requirements so L1 validators no longer need to validate the Primary Network. The concept is the same: a dedicated chain with its own validator set, gas token and rules. Older documentation and tools may still use the subnet name."
-      }
-    ]
-  },
-  "proof-of-work-vs-proof-of-stake-enterprise": {
-    "neither": [
-      {
-        "type": "heading",
-        "text": "When Neither Fits"
-      },
-      {
-        "type": "paragraph",
-        "text": "The PoW-or-PoS choice matters when you are picking a public chain to build on or hold assets on. For a private or consortium network of known organizations, neither is usually the right model: participants are already identified, so open economic competition to produce blocks adds cost without adding trust. Permissioned networks use authority- or voting-based consensus instead, which gives deterministic finality among a fixed set of validators."
-      },
-      {
-        "type": "list",
-        "items": [
-          "Crash fault tolerant ordering (Raft in Hyperledger Fabric): suited to networks where ordering nodes are run by trusted parties.",
-          "Byzantine fault tolerant consensus (Fabric's BFT orderer, QBFT in Hyperledger Besu): tolerates some faulty or malicious validators among known participants.",
-          "Notary-based consensus (Corda): only the transaction parties and a notary service validate each transaction, with no global block production."
-        ]
-      }
-    ],
-    "table": [
-      {
-        "type": "heading",
-        "text": "Proof of Work vs Proof of Stake at a Glance"
-      },
-      {
-        "type": "table",
-        "columns": ["Factor", "Proof of Work", "Proof of Stake"],
-        "rows": [
-          [
-            "Who adds blocks",
-            "Miners competing to solve a computational puzzle",
-            "Validators selected in proportion to staked collateral"
-          ],
-          [
-            "Security source",
-            "Physical cost of energy and hardware",
-            "Economic value of staked assets, which can be slashed for misbehavior"
-          ],
-          [
-            "Attack requirement",
-            "Control of a majority of total hashrate",
-            "Control of a large share of stake, which is exposed to slashing"
-          ],
-          [
-            "Finality",
-            "Probabilistic; confidence grows with each confirmation",
-            "Economic finality once checkpoints are finalized"
-          ],
-          ["Energy use", "High", "Very low by comparison"],
-          ["Main examples", "Bitcoin", "Ethereum, Polygon, Solana"],
-          [
-            "Typical enterprise fit",
-            "Bitcoin treasury and payment use cases",
-            "Smart contract applications, tokenization and ESG-sensitive projects"
-          ]
-        ]
-      }
-    ],
-    "faqs_add": [
-      {
-        "question": "Does proof of stake make transactions cheaper than proof of work?",
-        "answer": "Not by itself. Fees depend mostly on demand for blockspace and a network's capacity, not on the consensus mechanism alone. Ethereum's fees did not drop when it moved to proof of stake; later reductions came mainly from Layer 2 rollups and cheaper data posting for them. Some proof of stake chains have low fees because they were designed for high throughput."
-      },
-      {
-        "question": "Can an enterprise earn staking rewards on a proof of stake network?",
-        "answer": "Yes, either by running its own validators or by using a staking provider. Before staking, review withdrawal delays, slashing risk, who controls the validator and withdrawal keys, accounting and tax treatment, and how regulators in your jurisdiction view staking services. Treasury policy should set limits on how much of a holding can be staked and through which providers."
       }
     ]
   },

@@ -58,7 +58,11 @@ function ProjectPicker() {
       {/* Glow behind the card */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -inset-6 rounded-[2.5rem] bg-amber-500/10 blur-3xl"
+        className="pointer-events-none absolute -inset-16"
+        style={{
+          background:
+            "radial-gradient(closest-side, rgba(245,158,11,0.1), rgba(245,158,11,0.06) 60%, transparent)",
+        }}
       />
       <div className="relative rounded-3xl border border-white/[0.1] bg-white/[0.04] p-5 shadow-[0_30px_80px_-20px_rgba(0,0,0,0.6)] backdrop-blur-xl sm:p-7">
         <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.2em] text-amber-light">
@@ -150,13 +154,25 @@ export function Hero() {
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.035)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.035)_1px,transparent_1px)] bg-size-[48px_48px] mask-[radial-gradient(ellipse_80%_70%_at_50%_40%,black,transparent)]"
       />
+      {/* Glows are radial gradients, not blur(120px) filters: the same soft
+          falloff without a GPU filter pass, which cost ~0.5 s before first
+          paint on throttled mobile (Dec 2026 remediation, C6). Boxes are
+          centred where the blurred discs were. */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-40 -top-40 h-140 w-140 rounded-full bg-amber-500/20 blur-[120px]"
+        className="pointer-events-none absolute -right-100 -top-100 h-260 w-260"
+        style={{
+          background:
+            "radial-gradient(closest-side, rgba(245,158,11,0.18), rgba(245,158,11,0.1) 54%, rgba(245,158,11,0.025) 77%, transparent)",
+        }}
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -bottom-56 -left-40 h-120 w-120 rounded-full bg-indigo-500/10 blur-[120px]"
+        className="pointer-events-none absolute -bottom-116 -left-100 h-240 w-240"
+        style={{
+          background:
+            "radial-gradient(closest-side, rgba(99,102,241,0.09), rgba(99,102,241,0.05) 50%, rgba(99,102,241,0.012) 75%, transparent)",
+        }}
       />
 
       <div className="site-container relative grid w-full items-center gap-12 px-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-16">

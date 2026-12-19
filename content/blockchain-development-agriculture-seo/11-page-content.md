@@ -162,7 +162,7 @@ A farm record that nobody else can read does not help a buyer or a regulator. We
 | Public network with stablecoins and oracles | Index insurance calculations shared with outside capital; grower payments in stablecoins | Data feed reliability, key management, insurance and payment licensing |
 | Join an existing industry platform | Grain and oilseed trade documents (Covantis), electronic warehouse receipts (USDA-approved providers) | Integrate rather than build; check membership terms and data rights |
 
-For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain-enterprise). The capture process and governance matter more than the chain. Whatever platform you choose, plan how records move if you change it later.
+For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain). The capture process and governance matter more than the chain. Whatever platform you choose, plan how records move if you change it later.
 
 ## US Regulatory and Compliance Requirements
 

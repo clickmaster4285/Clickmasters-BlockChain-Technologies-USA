@@ -155,7 +155,7 @@ A credential that no applicant tracking system can read does not help a recruite
 | Custom stablecoin payout contracts | Platforms paying large numbers of contractors with their own treasury | Key management, smart contract review and the same compliance duties |
 | Use an existing network or HR platform feature | Employers that want credential checks or stablecoin payouts without building | Integrate; check data rights and exit terms |
 
-For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain-enterprise). Consent, identity proofing and classification matter more than the chain. Whatever platform you choose, plan how records and payouts move if you change it later.
+For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain). Consent, identity proofing and classification matter more than the chain. Whatever platform you choose, plan how records and payouts move if you change it later.
 
 ## US Regulatory and Compliance Requirements
 

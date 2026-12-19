@@ -63,8 +63,18 @@ const topicGroups = COMPARISON_TOPICS.map((topic) => ({
 
 const quickDecisions = QUICK_DECISIONS.filter((d) => cardBySlug.has(d.slug));
 
-/** Short display title: the part before an em-dash subtitle. */
-const shortTitle = (title: string) => title.split(" — ")[0];
+/** Short display title: the part before an em-dash subtitle, unless another
+ * guide shares that short form (e.g. the two "Ethereum vs Solana" guides).
+ * Then the full title is kept, so no two links to different guides read the
+ * same (Dec 2026 remediation, comparison navigation). */
+const shortCounts = allCards.reduce<Map<string, number>>((m, c) => {
+  const s = c.title.split(" — ")[0];
+  return m.set(s, (m.get(s) ?? 0) + 1);
+}, new Map());
+const shortTitle = (title: string) => {
+  const s = title.split(" — ")[0];
+  return (shortCounts.get(s) ?? 0) > 1 ? title : s;
+};
 
 const HUB_URL = `${siteConfig.url}/comparison`;
 const OG_IMAGE = "/images/comparison/og-blockchain-comparisons.webp";

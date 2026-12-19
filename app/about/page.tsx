@@ -283,6 +283,33 @@ export default function AboutPage() {
                     networks shared by several companies.
                   </p>
                   <p>
+                    ClickMasters Blockchain Technologies is the blockchain and
+                    Web3 engineering practice of{" "}
+                    <a
+                      href={company.parentOrganization.value.url}
+                      className="font-semibold text-amber-700 underline-offset-4 hover:underline"
+                    >
+                      Clickmasters
+                    </a>
+                    , founded by {company.parentOrganization.value.founder}. The
+                    project count above is the company-wide figure; this site
+                    covers only our blockchain work. Clickmasters runs its other
+                    specialist practices on separate sites:{" "}
+                    {company.sisterPractices.map((p, i) => (
+                      <span key={p.url}>
+                        {i > 0 ? " and " : ""}
+                        <a
+                          href={p.url}
+                          className="font-semibold text-amber-700 underline-offset-4 hover:underline"
+                        >
+                          {p.name}
+                        </a>{" "}
+                        ({p.focus})
+                      </span>
+                    ))}
+                    .
+                  </p>
+                  <p>
                     Most blockchain failures we are asked to fix were not caused
                     by exotic attacks. They came from unclear requirements, keys
                     held by the wrong person, upgrade controls nobody

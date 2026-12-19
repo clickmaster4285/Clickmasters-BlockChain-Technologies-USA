@@ -271,6 +271,9 @@
     "/services/enterprise-blockchain-development": "/services/enterprise-blockchain-solutions",
     "/services/nft-marketplace-development": "/services/nft-marketplace-smart-contract",
     "/services/token-development": "/services/web3-digital-assets",
-    "/services/web3-development": "/services/web3-development-company"
+    "/services/web3-development": "/services/web3-development-company",
+    "/comparison/public-vs-private-blockchain-enterprise": "/comparison/public-vs-private-blockchain",
+    "/comparison/proof-of-work-vs-proof-of-stake-enterprise": "/comparison/proof-of-work-vs-proof-of-stake-business",
+    "/comparison/blockchain-vs-traditional-database-comprehensive": "/comparison/blockchain-vs-traditional-database"
   }
 }

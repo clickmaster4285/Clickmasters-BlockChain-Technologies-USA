@@ -211,11 +211,6 @@ export const TOPIC_CLUSTERS: TopicCluster[] = [
     title: "Proof of Work vs Proof of Stake",
     pages: [
       {
-        href: "/comparison/proof-of-work-vs-proof-of-stake-enterprise",
-        label: "PoW vs PoS explained",
-        role: "Plain-language introduction",
-      },
-      {
         href: "/comparison/proof-of-work-vs-proof-of-stake-business",
         label: "PoW vs PoS for business decisions",
         role: "Energy, economics and chain strategy",

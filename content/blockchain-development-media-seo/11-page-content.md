@@ -156,7 +156,7 @@ A royalty record that no one else can read does not help a songwriter or an audi
 | Public chain or layer 2 for fan passes and tickets | Fan access, collectibles and tickets that fans hold and transfer | Fees, wallet experience, storage of media, securities and ticketing rules |
 | C2PA Content Credentials, with optional anchoring | Newsrooms, photo agencies and studios proving origin | Signing keys and certificates matter more than any chain |
 
-For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain-enterprise). The rights data and the legal structure matter more than the chain. Whatever platform you choose, plan how records and tokens move if you change it later.
+For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain). The rights data and the legal structure matter more than the chain. Whatever platform you choose, plan how records and tokens move if you change it later.
 
 ## US Regulatory and Compliance Requirements
 

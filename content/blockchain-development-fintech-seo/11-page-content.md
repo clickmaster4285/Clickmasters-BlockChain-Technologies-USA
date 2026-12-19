@@ -156,7 +156,7 @@ A stablecoin feature that finance and compliance cannot see does not survive an 
 | Own wallets and smart contracts on public networks | Platforms with their own licences and treasury operations | Key management, smart contract review, full compliance program |
 | DeFi protocol integration (for example for crypto-backed loans) | Lenders with a licensed structure and risk appetite | Protocol risk, liquidation design, disclosures, state lending law |
 
-For a broader view of chains, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain-enterprise). Licences, partners and reconciliation matter more than the chain.
+For a broader view of chains, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain). Licences, partners and reconciliation matter more than the chain.
 
 ## US Regulatory and Compliance Requirements
 

@@ -139,7 +139,7 @@ The oracle is the part of a parametric system most likely to fail. A single data
 | Public chain or layer 2 | Ethereum, Avalanche, Solana | Tokenized reinsurance and parametric capital where investors sit outside a consortium, as at Oxbridge Re, OnRe and the Lemonade coalition | Entries are public and permanent; key custody, wallet screening and securities law apply |
 | No ledger | A shared database run by a trusted bureau or vendor, ACORD message exchange, an existing industry network | One trusted operator, or an existing service such as an industry claims database that already covers the need | Members must trust the operator; usually cheaper and faster to start |
 
-For workflows among carriers that already know each other, a permissioned ledger is usually the right choice. A public chain makes sense when outside capital or third-party verification is the point, and then only for non-identifying records. Our comparison of [public and private blockchains for enterprise](/comparison/public-vs-private-blockchain-enterprise) sets out the trade-offs, and [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) covers the permissioned option.
+For workflows among carriers that already know each other, a permissioned ledger is usually the right choice. A public chain makes sense when outside capital or third-party verification is the point, and then only for non-identifying records. Our comparison of [public and private blockchains for enterprise](/comparison/public-vs-private-blockchain) sets out the trade-offs, and [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) covers the permissioned option.
 
 ## US Regulatory and Compliance Requirements
 

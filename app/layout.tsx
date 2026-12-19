@@ -77,18 +77,26 @@ export default async function RootLayout({
     <html lang="en">
       <head>
         {/* Google Tag Manager (one container; see README "Analytics").
-            The dataLayer and gtm.start event are set up before the loader. */}
+            The dataLayer exists from the first byte, so events pushed by
+            lib/analytics.ts queue up and GTM processes them when it loads.
+            gtm.js (114 KB, mostly unused on first paint) is loaded on the
+            first interaction, or 4 s after the load event if there is none,
+            so it stays out of the first paint while visitors who never
+            interact are still counted (Dec 2026 remediation, unused-JS item). */}
         <script
           dangerouslySetInnerHTML={{
             __html: `window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
-dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});`,
+(function(w,d){var done=false,ev=['pointerdown','keydown','touchstart','scroll'];
+function load(){if(done)return;done=true;ev.forEach(function(e){w.removeEventListener(e,load,{passive:true})});
+w.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+var s=d.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id=${GTM_ID}';d.head.appendChild(s);}
+ev.forEach(function(e){w.addEventListener(e,load,{passive:true})});
+function later(){setTimeout(load,4000)}
+if(d.readyState==='complete')later();else w.addEventListener('load',later);
+})(window,document);`,
           }}
-        />
-        <script
-          async
-          src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`}
         />
         <link
           rel="stylesheet"

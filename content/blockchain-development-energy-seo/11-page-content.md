@@ -40,7 +40,7 @@ A REC represents the legal property rights to the environmental attributes of on
 
 | Tracking system | Coverage | Notes (December 2026) |
 |---|---|---|
-| M-RETS (now CleanCounts) | Midwest and many voluntary-market states | Founded in 2007 as M-RETS and now operating as CleanCounts. Has tracked hourly RECs since 2019, and completed its first hourly REC transaction with Google in 2021 ([M-RETS](https://www.mrets.org/hourlydata)) |
+| M-RETS (now CleanCounts) | Midwest and many voluntary-market states | Operated by CleanCounts, the creators of M-RETS. CleanCounts says it was the first registry in North America to pilot hourly certificates, working with Google in 2021 ([CleanCounts](https://cleancounts.org/granular.html)) |
 | PJM-GATS (PJM-EIS) | PJM region, 13 states and DC | Began issuing hourly, time-stamped certificates in March 2023 ([PJM Inside Lines](https://insidelines.pjm.com/pjm-eis-to-produce-energy-certificates-hourly/)); hourly trading followed in 2024 |
 | ERCOT REC Trading Program | Texas (ERCOT region) | The state's mandatory renewable portfolio standard was retired under House Bill 1500, effective 1 September 2025; ERCOT continues to run a voluntary REC trading program |
 | WREGIS | Western Interconnection | Run by WECC since 2006; moved to M-RETS software in November 2022. WECC papers in 2025 proposed separating WREGIS from WECC |

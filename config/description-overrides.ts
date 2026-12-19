@@ -429,6 +429,8 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "A CFO-ready enterprise blockchain business case template: problem definition, cost model, benefit assumptions and risk sections that hold up in review.",
   "/templates/blockchain-scope-document-template":
     "Blockchain project scope document template: overview, in-scope and out-of-scope items, deliverables, acceptance criteria, change orders and payments.",
+  "/templates/blockchain-case-study-template":
+    "Blockchain case study template: problem, solution and tech stack, quantified results, ROI, lessons learned and an evidence checklist before you publish.",
   "/templates/technical-scope-document-template":
     "Scope document template for blockchain builds: system overview, smart contract, front-end and integration scope, exclusions and acceptance criteria.",
   "/calculators/defi-yield-calculator":

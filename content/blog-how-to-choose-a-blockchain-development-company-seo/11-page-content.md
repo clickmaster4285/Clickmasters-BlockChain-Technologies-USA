@@ -95,7 +95,7 @@ Ask for the test suite and coverage report from a past project. Teams that test 
 
 No audit proves a contract is safe. A vendor that says audited code "cannot be hacked" is overselling, and you should treat other claims from them with the same caution.
 
-**Admin security:** ask how privileged actions are protected. Good answers include multisig wallets such as [Safe](https://docs.safe.global/home/what-is-safe), timelocks on upgrades and parameter changes ([OpenZeppelin TimelockController](https://docs.openzeppelin.com/contracts/5.x/api/governance#TimelockController)), role-based access, and emergency pause functions with clear rules about who can use them. Our [smart contract security checklist](/tools/smart-contract-security-checklist) lists what to review before launch.
+**Admin security:** ask how privileged actions are protected. Good answers include multisig wallets such as [Safe](https://docs.safe.global/advanced/smart-account-overview), timelocks on upgrades and parameter changes ([OpenZeppelin TimelockController](https://docs.openzeppelin.com/contracts/5.x/api/governance#TimelockController)), role-based access, and emergency pause functions with clear rules about who can use them. Our [smart contract security checklist](/tools/smart-contract-security-checklist) lists what to review before launch.
 
 ## Step 4: Check the Rest of the Stack: Apps, Backend, Indexing and Wallets
 
@@ -276,7 +276,7 @@ For most projects, a few weeks: one to two weeks to prepare the brief and shortl
 - ethereum.org, [Proof-of-stake](https://ethereum.org/en/developers/docs/consensus-mechanisms/pos/) (slots, epochs and finality).
 - ETHBEAT (formerly L2BEAT), [Stages framework](https://ethbeat.org/stages).
 - Foundry Book, [Invariant testing](https://book.getfoundry.sh/forge/invariant-testing).
-- Safe, [What is Safe](https://docs.safe.global/home/what-is-safe); OpenZeppelin, [TimelockController](https://docs.openzeppelin.com/contracts/5.x/api/governance#TimelockController) and [Access control](https://docs.openzeppelin.com/contracts/5.x/access-control).
+- Safe, [How Safe Smart Accounts work](https://docs.safe.global/advanced/smart-account-overview); OpenZeppelin, [TimelockController](https://docs.openzeppelin.com/contracts/5.x/api/governance#TimelockController) and [Access control](https://docs.openzeppelin.com/contracts/5.x/access-control).
 
 ## Related Guides and Services
 

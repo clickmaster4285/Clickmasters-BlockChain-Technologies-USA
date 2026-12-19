@@ -197,7 +197,7 @@ export function Figure({
   const { alt, description } = splitAlt(block.alt);
   const sizes = "(min-width: 1024px) 1024px, 100vw";
   return (
-    <figure className="group my-8 overflow-hidden rounded-2xl border border-slate-200 bg-[#0a1020] shadow-[0_20px_50px_-24px_rgba(15,23,42,0.45)]">
+    <figure className="group cp-fig">
       {/* Diagrams are served directly, not through next/image, whose lossy
           4:2:0 re-encode blurs fine colored text. Browsers with AVIF support
           get 4:4:4 AVIF copies at 1280/1920px (about a third of the bytes,
@@ -273,19 +273,16 @@ export function Blocks({
             return <List key={i} list={b} />;
           case "table":
             return (
-              <div
-                key={i}
-                className="my-8 overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm"
-              >
-                <table className="w-full min-w-[640px] border-collapse text-left text-sm">
+              <div key={i} className="cp-tbl">
+                {/* Below md, tables with 5+ columns get more room so cells do not wrap into
+                    very tall rows; the card scrolls sideways instead. */}
+                <table
+                  className={`w-full border-collapse text-left text-sm ${b.head.length > 4 ? "min-w-230 md:min-w-160" : "min-w-160"}`}
+                >
                   <thead>
                     <tr className="bg-slate-900 text-white">
                       {b.head.map((h, j) => (
-                        <th
-                          key={j}
-                          scope="col"
-                          className="px-4 py-3.5 font-semibold"
-                        >
+                        <th key={j} scope="col" className="cp-th">
                           <Inlines nodes={h} />
                         </th>
                       ))}

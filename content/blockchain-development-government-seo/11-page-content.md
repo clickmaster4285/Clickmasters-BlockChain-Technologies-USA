@@ -155,7 +155,7 @@ A record no other office can read does not help an auditor. We use the standards
 | Public chain anchoring | Independent public proof that records existed unchanged, such as published datasets or recorded documents | Only fingerprints go public; choose a network and anchoring method that will last as long as the records |
 | Verifiable credentials with trust lists | Mobile IDs, permits and licences checked by many relying parties | Wallet support, revocation and privacy; a ledger is optional |
 
-For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain-enterprise). Authorization, records law and governance matter more than the chain. Whatever platform you choose, plan how records move if you change it later.
+For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain). Authorization, records law and governance matter more than the chain. Whatever platform you choose, plan how records move if you change it later.
 
 ## US Regulatory and Compliance Requirements
 

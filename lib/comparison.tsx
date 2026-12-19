@@ -1,6 +1,7 @@
 import { comparisons } from "@/data/comparisons";
 import newGuides from "@/data/comparisons-2026-12.json";
 import sectionAdditions from "@/data/comparison-sections-2026-12.json";
+import contentRedirects from "@/config/content-redirects.json";
 import type {
   ComparisonItem,
   ContentBlock,
@@ -67,6 +68,14 @@ function withAdditions(item: ComparisonItem): ComparisonItem {
 
 const ADDITIONS_DATE = "2026-12-18";
 
+/** Guides consolidated into another guide (301 in middleware.ts): not listed,
+    not prerendered, not in the sitemap. */
+const REDIRECTED_SLUGS = new Set(
+  Object.keys(contentRedirects.redirects)
+    .filter((from) => from.startsWith("/comparison/"))
+    .map((from) => from.slice("/comparison/".length)),
+);
+
 let allArticles: ComparisonItem[] | undefined;
 
 export function getAllComparisonArticles() {
@@ -74,7 +83,7 @@ export function getAllComparisonArticles() {
     [
       ...((comparisons || []) as ComparisonItem[]),
       ...(newGuides as unknown as ComparisonItem[]),
-    ].filter((item) => item.slug !== "cex-vs-dex-exchange"),
+    ].filter((item) => !REDIRECTED_SLUGS.has(item.slug)),
   ).map(withAdditions);
   return allArticles;
 }

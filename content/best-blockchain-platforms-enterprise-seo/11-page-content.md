@@ -7,7 +7,7 @@ Meta description: Fabric, Besu, Corda, Canton and Ethereum L2s compared on priva
 URL: /listicles/best-blockchain-platforms-enterprise (unchanged)
 Breadcrumb: Home › Listicles › Best Enterprise Blockchain Platforms
 Primary keyword: best enterprise blockchain platforms (secondary: enterprise blockchain platforms, top enterprise blockchain platforms, best blockchain platforms for enterprise, enterprise blockchain comparison, permissioned blockchain platforms, Hyperledger Fabric vs Besu, enterprise blockchain software)
-Not targeted (owned elsewhere): enterprise blockchain solutions/service/development (/services/enterprise-blockchain-solutions), enterprise blockchain cost (/cost/enterprise-blockchain-cost), Ethereum vs Hyperledger (/comparison/ethereum-vs-hyperledger), Hyperledger vs Corda (/comparison/hyperledger-vs-corda), public vs private blockchain (/comparison/public-vs-private-blockchain-enterprise), how to choose a blockchain (/blogs/how-to-choose-the-right-blockchain)
+Not targeted (owned elsewhere): enterprise blockchain solutions/service/development (/services/enterprise-blockchain-solutions), enterprise blockchain cost (/cost/enterprise-blockchain-cost), Ethereum vs Hyperledger (/comparison/ethereum-vs-hyperledger), Hyperledger vs Corda (/comparison/hyperledger-vs-corda), public vs private blockchain (/comparison/public-vs-private-blockchain), how to choose a blockchain (/blogs/how-to-choose-the-right-blockchain)
 Author: Clickmasters Blockchain Team · Published 28 November 2026 · Updated 11 December 2026
 Company claims: approved "since 2022" and "1,000+ projects" only. No testing or benchmarking is claimed. Prices are copied, labelled, from /cost/enterprise-blockchain-cost. Every platform fact is dated and sourced in file 06.
 -->
@@ -300,7 +300,7 @@ Neither is better overall. Fabric is better when different members must see diff
 
 ### What is the difference between a private and a permissioned blockchain?
 
-A permissioned blockchain controls who can join and what each member may do, such as read, submit or validate. A private blockchain is a permissioned network run by one organization or a closed group, with data hidden from outsiders. All private blockchains are permissioned, but a permissioned network can still be shared by many organizations. Our [public vs private blockchain comparison](/comparison/public-vs-private-blockchain-enterprise) goes further.
+A permissioned blockchain controls who can join and what each member may do, such as read, submit or validate. A private blockchain is a permissioned network run by one organization or a closed group, with data hidden from outsiders. All private blockchains are permissioned, but a permissioned network can still be shared by many organizations. Our [public vs private blockchain comparison](/comparison/public-vs-private-blockchain) goes further.
 
 ### Which enterprise blockchain platforms support the EVM?
 
@@ -339,7 +339,7 @@ Not for new projects. Consensys archived the GoQuorum and Tessera repositories i
 - [How to choose the right blockchain](/blogs/how-to-choose-the-right-blockchain): network models, nine criteria and a scoring worksheet
 - [Ethereum vs Hyperledger](/comparison/ethereum-vs-hyperledger): public and permissioned platforms side by side
 - [Hyperledger vs Corda](/comparison/hyperledger-vs-corda): the two permissioned platforms in depth
-- [Public vs private blockchain for enterprises](/comparison/public-vs-private-blockchain-enterprise): the business trade-offs
+- [Public vs private blockchain for enterprises](/comparison/public-vs-private-blockchain): the business trade-offs
 - [Enterprise blockchain cost guide](/cost/enterprise-blockchain-cost): planning ranges by scope and integration
 - [Hyperledger development](/technologies/hyperledger-development): building on Fabric
 - [Hire Hyperledger developers](/hire/hire-hyperledger-developer): roles and screening questions

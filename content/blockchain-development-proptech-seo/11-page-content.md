@@ -159,7 +159,7 @@ A property record no other system can read does not help a lender or a regulator
 | Verifiable credentials for tenant history | Tenants carrying rental history between landlords | FCRA and fair housing duties; consent and correction |
 | Stablecoin rent and deposit options | Landlords and tenants who both want them | Keep standard payment methods; deposit law still applies |
 
-For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain-enterprise). State rules, consent and data quality matter more than the chain. Whatever platform you choose, plan how records move if you change it later.
+For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain). State rules, consent and data quality matter more than the chain. Whatever platform you choose, plan how records move if you change it later.
 
 ## US Regulatory and Compliance Requirements
 

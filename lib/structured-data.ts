@@ -83,6 +83,31 @@ export function organizationSchema(): JsonLdObject {
     ...(company.foundingYear.status === "verified"
       ? { foundingDate: String(company.foundingYear.value) }
       : {}),
+    ...(company.parentOrganization.status === "verified"
+      ? {
+          parentOrganization: {
+            "@type": "Organization",
+            "@id": company.parentOrganization.value.id,
+            name: company.parentOrganization.value.name,
+            url: company.parentOrganization.value.url,
+            founder: {
+              "@type": "Person",
+              name: company.parentOrganization.value.founder,
+            },
+            sameAs: company.parentOrganization.value.sameAs,
+            address: {
+              "@type": "PostalAddress",
+              ...company.parentOrganization.value.address,
+            },
+            subOrganization: company.sisterPractices.map((p) => ({
+              "@type": "Organization",
+              "@id": p.id,
+              name: p.name,
+              url: p.url,
+            })),
+          },
+        }
+      : {}),
     ...(sameAs.length > 0 ? { sameAs } : {}),
   };
 }

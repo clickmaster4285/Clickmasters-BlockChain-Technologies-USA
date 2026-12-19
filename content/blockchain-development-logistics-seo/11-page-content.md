@@ -155,7 +155,7 @@ A freight record that a partner's system cannot read does not help anyone. We us
 | Permissioned ledger shared by trading partners (for example Hyperledger Fabric) | A large shipper or broker network that requires its carriers to share invoices and events | Needs a governance agreement and someone to run nodes; see our [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) |
 | Public chain anchoring or stablecoin payments | Proof that documents existed unchanged; cross-border carrier payments | Only fingerprints go public; stablecoin choice, payee onboarding and tax reporting |
 
-For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain-enterprise). The legal framework and partner participation matter more than the chain. Whatever platform you choose, plan how records move if you change it later.
+For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain). The legal framework and partner participation matter more than the chain. Whatever platform you choose, plan how records move if you change it later.
 
 ## US Regulatory and Compliance Requirements
 

@@ -726,8 +726,8 @@ export function Navbar() {
           <Image
             src={
               scrolled || mobileOpen
-                ? "/media/logo-white-orange.webp"
-                : "/media/logo.webp"
+                ? "/media/logo-blockchain-white-orange.webp"
+                : "/media/logo-blockchain.webp"
             }
             alt="ClickMasters Logo"
             width={170}

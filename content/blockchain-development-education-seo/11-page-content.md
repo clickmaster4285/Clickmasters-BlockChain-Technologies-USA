@@ -151,7 +151,7 @@ A credential that no verifier can read does not help a graduate. We use the open
 | Join an existing network | Schools in a national or regional program, such as an EU network or a state learning and employment record pilot | Integrate rather than build; check the network's governance, costs and data terms |
 | Buy a credential platform (for example Hyland Credentials, Credly or Parchment) | Institutions that want issuance without building software | Check exportability, standard support and what happens to credentials if you leave |
 
-For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain-enterprise). Issuer vetting, key custody and revocation matter more than the chain. Whatever platform you choose, plan how credentials will be verified if you change it later.
+For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain). Issuer vetting, key custody and revocation matter more than the chain. Whatever platform you choose, plan how credentials will be verified if you change it later.
 
 ## US Regulatory and Compliance Requirements
 

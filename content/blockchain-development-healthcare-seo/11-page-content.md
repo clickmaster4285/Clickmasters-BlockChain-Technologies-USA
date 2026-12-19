@@ -143,7 +143,7 @@ There is no default chain for healthcare. The choice follows from who the partic
 | Public chain anchoring | Fingerprints posted to a public network | Proving that a trial protocol or document existed at a given time, to anyone, without joining a network | Never post PHI or guessable hashes. Public records are permanent and visible to everyone |
 | No ledger | Database with a signed, append-only audit log, or an existing HIE or TEFCA connection | One trusted operator, or an exchange that already covers the need | Participants must trust the operator. Usually cheaper and faster, and often the right answer |
 
-We compare these options against written criteria in the fit assessment. For a broader comparison see [public vs private blockchain for enterprises](/comparison/public-vs-private-blockchain-enterprise).
+We compare these options against written criteria in the fit assessment. For a broader comparison see [public vs private blockchain for enterprises](/comparison/public-vs-private-blockchain).
 
 ## US Regulatory and Compliance Requirements
 

@@ -12,6 +12,8 @@ import {
 } from "lucide-react";
 import type { ContentTag } from "@/lib/content-types";
 import type { ToolCardData, ToolData } from "@/lib/tools";
+import { INDEXABLE_LISTING_CATEGORIES } from "@/config/listing-categories";
+import { slugifyCategory } from "@/lib/pagination";
 
 export default function ToolSidebar({
   item,
@@ -24,6 +26,15 @@ export default function ToolSidebar({
 }) {
   const category =
     item?.category || item?.type || item?.group || "Blockchain Tool";
+
+  // Link the category to its listing page when that page is indexable
+  // (other category URLs 301 to /tools), e.g. /tools/category/checklist.
+  const categorySlug = slugifyCategory(String(category));
+  const categoryHref = (INDEXABLE_LISTING_CATEGORIES["/tools"] ?? []).includes(
+    categorySlug,
+  )
+    ? `/tools/category/${categorySlug}`
+    : null;
 
   const faqs = item?.faqs || item?.faq || [];
 
@@ -97,7 +108,16 @@ export default function ToolSidebar({
               </span>
 
               <strong className="max-w-[150px] text-right text-amber-base">
-                {category}
+                {categoryHref ? (
+                  <Link
+                    href={categoryHref}
+                    className="underline-offset-4 hover:underline"
+                  >
+                    {category}
+                  </Link>
+                ) : (
+                  category
+                )}
               </strong>
             </div>
 
