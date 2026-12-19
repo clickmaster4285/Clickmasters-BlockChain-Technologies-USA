@@ -4,6 +4,7 @@
 // table, numbered chapters, and a sticky spec sheet.
 
 import { faqPageSchema } from "@/lib/schema-primitives";
+import { articleSchema } from "@/lib/structured-data";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { createPageMetadata } from "@/lib/cms/page-metadata";
 import Link from "next/link";
@@ -1053,9 +1054,21 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
       </main>
 
       <JsonLd
-        data={faqPageSchema(
-          faqs.map((f) => ({ question: f.question, answer: f.text })),
-        )}
+        data={[
+          // Matches the visible page: H1 as headline, the page's own cover
+          // image, and the git-derived "Updated" date (no publish date is
+          // recorded, so none is claimed).
+          articleSchema({
+            headline: heading,
+            description: contentPage?.meta.description ?? caseStudy.excerpt,
+            path: contentPathFor(caseStudy.slug),
+            image: contentPage?.ogImage?.src ?? caseStudy.image,
+            dateModified: updated,
+          }),
+          faqPageSchema(
+            faqs.map((f) => ({ question: f.question, answer: f.text })),
+          ),
+        ]}
       />
 
       <Footer />

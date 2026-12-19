@@ -37,14 +37,12 @@ const organizationLogo = {
 
 const sameAs = siteConfig.sameAs.filter((url) => /^https:\/\//i.test(url));
 
-/** Compact Organization node used for publisher / provider / author. */
-const organizationReference = {
-  "@type": "Organization",
-  "@id": ORGANIZATION_ID,
-  name: siteConfig.name,
-  url: `${siteConfig.url}/`,
-  logo: organizationLogo,
-};
+/**
+ * Reference to the one Organization node. The full node is emitted once per
+ * page by the root layout (organizationSchema), so publisher / provider /
+ * author point at it by @id instead of repeating a partial copy.
+ */
+const organizationReference = { "@id": ORGANIZATION_ID };
 
 /**
  * Organization facts.
@@ -131,12 +129,15 @@ export function serviceSchema({
   path,
   serviceType,
   image,
+  areaServed,
 }: {
   name: string;
   description?: string;
   path: string;
   serviceType?: string;
   image?: string;
+  /** Defaults to the United States; location pages pass their city. */
+  areaServed?: JsonLdObject;
 }): JsonLdObject {
   const url = absoluteUrl(path);
   const resolvedImage = resolveSiteImage(image);
@@ -154,7 +155,7 @@ export function serviceSchema({
       ? { image: absoluteUrl(resolvedImage.path) }
       : {}),
     provider: organizationReference,
-    areaServed: { "@type": "Country", name: "United States" },
+    areaServed: areaServed ?? { "@type": "Country", name: "United States" },
   };
 }
 

@@ -23,7 +23,6 @@ import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import BackToTop from "@/components/ui/BackToTop";
 import { createMetadata } from "@/config/metadata";
-import { siteConfig } from "@/config/site";
 import { ORGANIZATION_ID, absoluteUrl } from "@/lib/structured-data";
 
 import {
@@ -275,11 +274,7 @@ export default async function HireDetailPage({ params }: HireDetailPageProps) {
     name: hirePage.title,
     description: hirePage.excerpt,
     serviceType: hirePage.title,
-    provider: {
-      "@type": "Organization",
-      "@id": ORGANIZATION_ID,
-      name: siteConfig.name,
-    },
+    provider: { "@id": ORGANIZATION_ID },
     areaServed: "Worldwide",
     url: absoluteUrl(`/hire/${hirePage.slug}`),
   };

@@ -97,3 +97,15 @@ The ticket's own fix is to cut the page to 2,500–3,500 words. That removes mor
 ## 10. Authority and visibility (S10, S11)
 
 These depend on time and off-site work, not code: 5 referring domains, and 5 ranking keywords in Ubersuggest. Track them in Search Console weekly. Fake backlinks and paid editorial placements are excluded.
+
+## 11. Enterprise pricing: minimum engagement vs assessment range (19 Dec 2026)
+
+Two published figures conflict:
+- `/cost/enterprise-blockchain-cost` (data/costs.ts) lists a standalone use-case assessment at $15,000–$30,000.
+- The pricing FAQ and other pages state a $40,000 minimum engagement.
+
+The enterprise service page now quotes the cost guide's ranges, but starts at the focused pilot ($100,000–$200,000) and leaves out the assessment row until this is settled. **Decision needed:** is a standalone assessment exempt from the minimum, or should the guide's range change?
+
+## 12. Enterprise service page: proof (19 Dec 2026)
+
+The page has no named or anonymized enterprise case study, named architects or certifications, because none exist in the repository. It uses only approved facts (founded 2022, 1,000+ projects, most clients unnamed, one project lead, client owns code and keys). **To add when available:** an anonymized enterprise project with client permission, and a named technical reviewer.

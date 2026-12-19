@@ -227,6 +227,7 @@ Costs grow with the amount of value-moving code, the number of chains and integr
 - [Blockchain oracle integration](/process/blockchain-oracle-integration) and [cross-chain bridge architecture](/process/cross-chain-bridge-architecture) for integration risks.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks that need test evidence for risk reviews.
 - [Hardhat vs Foundry](/comparison/hardhat-vs-foundry) for choosing a test framework.
+- [Grant milestone verification](/blogs/blockchain-grant-milestone-verification) for a worked example of testing approval, dispute and release logic.
 - [Blockchain monitoring setup](/howto/how-to-set-up-blockchain-monitoring) for after launch.
 
 ## Frequently Asked Questions

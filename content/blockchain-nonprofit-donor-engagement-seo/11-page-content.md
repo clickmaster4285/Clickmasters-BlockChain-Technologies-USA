@@ -293,6 +293,7 @@ You get a written scope and estimate after a first call.
 ## Related
 
 - [Blockchain grant management](/services/blockchain-nonprofit-grant-management) for tranches, restricted funds and grant audit trails.
+- [Grant milestone verification](/blogs/blockchain-grant-milestone-verification) for how milestones shown to donors are reviewed and approved.
 - [Blockchain for nonprofits](/comparison/blockchain-nonprofit-solutions) for an overview of donation transparency and impact verification.
 - [Crypto payment gateway development](/services/crypto-payment-gateway-development) for the payment components behind a giving page.
 - [How to accept crypto payments](/howto/how-to-accept-crypto-payments) for crypto as payment for goods and services.

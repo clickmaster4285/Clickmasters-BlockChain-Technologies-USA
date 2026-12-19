@@ -9,6 +9,8 @@ import LocationDetailPage from "@/components/locations/LocationDetailPage";
 import RelatedLinks from "@/components/RelatedLinks";
 import { getListingHref } from "@/lib/listing-pagination";
 import { createMetadata } from "@/config/metadata";
+import JsonLd from "@/components/seo/JsonLd";
+import { faqPageSchema, serviceSchema } from "@/lib/structured-data";
 
 import {
   getLocationBySlug,
@@ -79,7 +81,8 @@ export async function generateMetadata({
     description: pageDescription,
     path: canonicalPath,
     image: socialImage,
-    type: "article",
+    // A location page describes a service area, not a dated article.
+    type: "website",
   });
 }
 
@@ -100,12 +103,48 @@ export default async function LocationSlugPage({
 
   const relatedLocations = getRelatedLocations(location.slug, 3);
 
+  const city = location.city?.trim();
+  const state = location.state?.trim();
+  const schemas = [
+    serviceSchema({
+      name: location.title,
+      description: location.excerpt,
+      path: `/locations/${location.slug}`,
+      serviceType: "Blockchain development",
+      ...(city
+        ? {
+            areaServed: {
+              "@type": "City",
+              name: city,
+              ...(state
+                ? {
+                    containedInPlace: {
+                      "@type": "State",
+                      name: state,
+                      containedInPlace: {
+                        "@type": "Country",
+                        name: "United States",
+                      },
+                    },
+                  }
+                : {}),
+            },
+          }
+        : {}),
+    }),
+    // Same questions and answers as the visible FAQ section.
+    faqPageSchema(location.faqs),
+  ];
+
   return (
-    <LocationDetailPage
-      location={location}
-      relatedLocations={relatedLocations}
-      relatedLinks={<RelatedLinks type="locations" slug={location.slug} />}
-      listingHref={getListingHref("locations", location.slug)}
-    />
+    <>
+      <JsonLd data={schemas} />
+      <LocationDetailPage
+        location={location}
+        relatedLocations={relatedLocations}
+        relatedLinks={<RelatedLinks type="locations" slug={location.slug} />}
+        listingHref={getListingHref("locations", location.slug)}
+      />
+    </>
   );
 }

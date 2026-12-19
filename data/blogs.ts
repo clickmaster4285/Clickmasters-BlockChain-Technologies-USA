@@ -1148,6 +1148,32 @@ export const blogs: BlogMeta[] = [
       },
     ],
   },
+  {
+    slug: "blockchain-grant-milestone-verification",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-19",
+    readMinutes: 28,
+    excerpt:
+      "How to verify grant milestones before money moves: versioned evidence, reviewer quorums, dispute windows, partial releases, a tested contract and checklists.",
+    services: [
+      {
+        label: "Blockchain Grant Management",
+        href: "/services/blockchain-nonprofit-grant-management",
+        desc: "Tranche releases, restricted funds and funder reporting.",
+      },
+      {
+        label: "Nonprofit Donor Engagement",
+        href: "/services/blockchain-nonprofit-donor-engagement",
+        desc: "Verified milestones and impact updates donors can check.",
+      },
+      {
+        label: "Blockchain QA and Testing Strategy",
+        href: "/services/blockchain-qa-testing-strategy",
+        desc: "Test plans for contracts, integrations and failure cases.",
+      },
+    ],
+  },
 ];
 
 export const getBlogBySlug = (slug: string) =>

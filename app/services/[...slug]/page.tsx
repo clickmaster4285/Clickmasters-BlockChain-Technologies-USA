@@ -342,7 +342,7 @@ export async function generateMetadata({
       title: consultingService.metaTitle,
       description: consultingService.metaDescription,
       path: `/services/${slug}`,
-      type: "article",
+      type: "website",
     });
   }
 
@@ -353,7 +353,7 @@ export async function generateMetadata({
         ? "Browse blockchain development resources covering services, industry applications, technical guides, compliance, and practical tools."
         : (svc.description ?? svc.hero.blurb),
     path: `/services/${slug}`,
-    type: "article",
+    type: "website",
   });
 }
 

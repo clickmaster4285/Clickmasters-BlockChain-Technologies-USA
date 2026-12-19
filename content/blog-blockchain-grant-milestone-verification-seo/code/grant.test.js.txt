@@ -1,0 +1,176 @@
+const { expect } = require("chai");
+const { ethers, network } = require("hardhat");
+
+const H = (s) => ethers.keccak256(ethers.toUtf8Bytes(s));
+const DAY = 86400;
+const usd = (n) => ethers.parseUnits(String(n), 6);
+const S = { Pending: 0, Submitted: 1, Rejected: 2, Approved: 3, Disputed: 4, Released: 5, Cancelled: 6 };
+
+async function warp(sec) { await network.provider.send("evm_increaseTime", [sec]); await network.provider.send("evm_mine"); }
+
+async function setup() {
+  const [admin, grantee, funder, r1, r2, r3, finance, resolver, outsider] = await ethers.getSigners();
+  const token = await (await ethers.getContractFactory("TestToken")).deploy();
+  const g = await (await ethers.getContractFactory("GrantMilestoneVerifier"))
+    .deploy(await token.getAddress(), grantee.address, funder.address, admin.address, 2, 7 * DAY);
+  for (const r of [r1, r2, r3]) await g.grantRole(await g.REVIEWER_ROLE(), r.address);
+  await g.grantRole(await g.RELEASER_ROLE(), finance.address);
+  await g.grantRole(await g.RESOLVER_ROLE(), resolver.address);
+  for (const a of [40000, 35000, 25000]) await g.addMilestone(usd(a));
+  await token.transfer(await g.getAddress(), usd(100000));
+  return { g, token, admin, grantee, funder, r1, r2, r3, finance, resolver, outsider };
+}
+
+describe("GrantMilestoneVerifier", () => {
+  it("pays a milestone only after quorum and the dispute window", async () => {
+    const { g, token, grantee, r1, r2, finance } = await setup();
+    await g.connect(grantee).submitEvidence(0, H("bundle-m1-v1"));
+    await g.connect(r1).approve(0, 1);
+    expect((await g.milestone(0)).status).to.equal(S.Submitted);
+    await expect(g.connect(finance).release(0)).to.be.revertedWithCustomError(g, "WrongStatus");
+    await g.connect(r2).approve(0, 1);
+    expect((await g.milestone(0)).status).to.equal(S.Approved);
+    await expect(g.connect(finance).release(0)).to.be.revertedWithCustomError(g, "DisputeWindowOpen");
+    await warp(7 * DAY);
+    await expect(g.connect(finance).release(0)).to.emit(g, "FundsReleased").withArgs(0, usd(40000));
+    expect(await token.balanceOf(grantee.address)).to.equal(usd(40000));
+  });
+
+  it("cannot release the same milestone twice", async () => {
+    const { g, grantee, r1, r2, finance } = await setup();
+    await g.connect(grantee).submitEvidence(0, H("m1"));
+    await g.connect(r1).approve(0, 1); await g.connect(r2).approve(0, 1);
+    await warp(7 * DAY);
+    await g.connect(finance).release(0);
+    await expect(g.connect(finance).release(0)).to.be.revertedWithCustomError(g, "WrongStatus");
+  });
+
+  it("a reviewer cannot approve twice and only reviewers can approve", async () => {
+    const { g, grantee, r1, outsider } = await setup();
+    await g.connect(grantee).submitEvidence(0, H("m1"));
+    await g.connect(r1).approve(0, 1);
+    await expect(g.connect(r1).approve(0, 1)).to.be.revertedWithCustomError(g, "AlreadyApproved");
+    await expect(g.connect(outsider).approve(0, 1)).to.be.revertedWithCustomError(g, "AccessControlUnauthorizedAccount");
+    await expect(g.connect(grantee).approve(0, 1)).to.be.revertedWithCustomError(g, "AccessControlUnauthorizedAccount");
+  });
+
+  it("rejection forces a new evidence version and old approvals stop counting", async () => {
+    const { g, grantee, r1, r2, r3 } = await setup();
+    await g.connect(grantee).submitEvidence(1, H("m2-v1"));
+    await g.connect(r1).approve(1, 1);
+    await g.connect(r2).reject(1, 1, H("missing attendance sheets"));
+    expect((await g.milestone(1)).status).to.equal(S.Rejected);
+    await g.connect(grantee).submitEvidence(1, H("m2-v2"));
+    const m = await g.milestone(1);
+    expect(m.version).to.equal(2); expect(m.approvals).to.equal(0);
+    await expect(g.connect(r3).approve(1, 1)).to.be.revertedWithCustomError(g, "StaleVersion");
+    await g.connect(r1).approve(1, 2); await g.connect(r3).approve(1, 2);
+    expect((await g.milestone(1)).status).to.equal(S.Approved);
+  });
+
+  it("only the grantee submits, and not while a review is open", async () => {
+    const { g, grantee, outsider } = await setup();
+    await expect(g.connect(outsider).submitEvidence(0, H("x"))).to.be.revertedWithCustomError(g, "NotGrantee");
+    await g.connect(grantee).submitEvidence(0, H("v1"));
+    await expect(g.connect(grantee).submitEvidence(0, H("v1b"))).to.be.revertedWithCustomError(g, "WrongStatus");
+  });
+
+  it("a dispute inside the window blocks release; resolution can approve part", async () => {
+    const { g, token, grantee, r1, r2, r3, finance, resolver } = await setup();
+    await g.connect(grantee).submitEvidence(2, H("m3"));
+    await g.connect(r1).approve(2, 1); await g.connect(r2).approve(2, 1);
+    await expect(g.connect(grantee).raiseDispute(2, H("x"))).to.be.revertedWithCustomError(g, "NotAllowedToDispute");
+    await g.connect(r3).raiseDispute(2, H("two sites not visited"));
+    await warp(8 * DAY);
+    await expect(g.connect(finance).release(2)).to.be.revertedWithCustomError(g, "WrongStatus");
+    await expect(g.connect(r3).resolveDispute(2, true, usd(15000), H("d"))).to.be.revertedWithCustomError(g, "AccessControlUnauthorizedAccount");
+    await expect(g.connect(resolver).resolveDispute(2, true, usd(30000), H("d"))).to.be.revertedWithCustomError(g, "InvalidAmount");
+    await g.connect(resolver).resolveDispute(2, true, usd(15000), H("pay 3 of 5 sites"));
+    await expect(g.connect(r3).raiseDispute(2, H("again"))).to.be.revertedWithCustomError(g, "DisputeWindowClosed");
+    await g.connect(finance).release(2);
+    expect(await token.balanceOf(grantee.address)).to.equal(usd(15000));
+  });
+
+  it("no dispute after the window closes", async () => {
+    const { g, grantee, r1, r2, r3 } = await setup();
+    await g.connect(grantee).submitEvidence(0, H("m1"));
+    await g.connect(r1).approve(0, 1); await g.connect(r2).approve(0, 1);
+    await warp(7 * DAY);
+    await expect(g.connect(r3).raiseDispute(0, H("late"))).to.be.revertedWithCustomError(g, "DisputeWindowClosed");
+  });
+
+  it("the grantee can dispute a rejection; resolver can uphold it", async () => {
+    const { g, grantee, r1, resolver } = await setup();
+    await g.connect(grantee).submitEvidence(0, H("m1"));
+    await g.connect(r1).reject(0, 1, H("no"));
+    await g.connect(grantee).raiseDispute(0, H("evidence was in annex B"));
+    await g.connect(resolver).resolveDispute(0, false, 0, H("rejection upheld"));
+    expect((await g.milestone(0)).status).to.equal(S.Rejected);
+  });
+
+  it("enforces separation of duties", async () => {
+    const { g, grantee, r1, finance } = await setup();
+    await expect(g.grantRole(await g.RELEASER_ROLE(), r1.address)).to.be.revertedWithCustomError(g, "ConflictingRole");
+    await expect(g.grantRole(await g.REVIEWER_ROLE(), finance.address)).to.be.revertedWithCustomError(g, "ConflictingRole");
+    await expect(g.grantRole(await g.REVIEWER_ROLE(), grantee.address)).to.be.revertedWithCustomError(g, "ConflictingRole");
+  });
+
+  it("pause stops submissions, approvals and releases", async () => {
+    const { g, grantee, r1, r2, finance } = await setup();
+    await g.connect(grantee).submitEvidence(0, H("m1"));
+    await g.connect(r1).approve(0, 1);
+    await g.pause();
+    await expect(g.connect(r2).approve(0, 1)).to.be.revertedWithCustomError(g, "EnforcedPause");
+    await g.unpause();
+    await g.connect(r2).approve(0, 1);
+    await warp(7 * DAY);
+    await g.pause();
+    await expect(g.connect(finance).release(0)).to.be.revertedWithCustomError(g, "EnforcedPause");
+  });
+
+  it("cancellation refunds the unreleased balance and closes the grant", async () => {
+    const { g, token, grantee, funder, r1, r2, finance, outsider } = await setup();
+    await g.connect(grantee).submitEvidence(0, H("m1"));
+    await g.connect(r1).approve(0, 1); await g.connect(r2).approve(0, 1);
+    await warp(7 * DAY);
+    await g.connect(finance).release(0);
+    await expect(g.connect(outsider).cancelGrant(H("x"))).to.be.revertedWithCustomError(g, "AccessControlUnauthorizedAccount");
+    await g.pause();
+    await g.cancelGrant(H("grantee wound down"));
+    expect(await token.balanceOf(funder.address)).to.equal(usd(60000));
+    expect((await g.milestone(0)).status).to.equal(S.Released);
+    expect((await g.milestone(1)).status).to.equal(S.Cancelled);
+    await expect(g.addMilestone(usd(1))).to.be.revertedWithCustomError(g, "GrantClosed");
+    await expect(g.cancelGrant(H("again"))).to.be.revertedWithCustomError(g, "GrantClosed");
+  });
+  it("refuses the wrong caller on every guarded function", async () => {
+    const { g, grantee, r1, r2, finance, resolver, outsider } = await setup();
+    const U = "AccessControlUnauthorizedAccount";
+    await expect(g.connect(outsider).addMilestone(usd(1))).to.be.revertedWithCustomError(g, U);
+    await expect(g.connect(outsider).pause()).to.be.revertedWithCustomError(g, U);
+    await expect(g.connect(finance).unpause()).to.be.revertedWithCustomError(g, U);
+    await g.connect(grantee).submitEvidence(0, H("m1"));
+    await expect(g.connect(finance).approve(0, 1)).to.be.revertedWithCustomError(g, U);
+    await expect(g.connect(resolver).reject(0, 1, H("x"))).to.be.revertedWithCustomError(g, U);
+    await g.connect(r1).approve(0, 1); await g.connect(r2).approve(0, 1);
+    await expect(g.connect(outsider).raiseDispute(0, H("x"))).to.be.revertedWithCustomError(g, "NotAllowedToDispute");
+    await expect(g.connect(finance).raiseDispute(0, H("x"))).to.be.revertedWithCustomError(g, "NotAllowedToDispute");
+    await warp(7 * DAY);
+    await expect(g.connect(r1).release(0)).to.be.revertedWithCustomError(g, U);
+    await expect(g.connect(grantee).release(0)).to.be.revertedWithCustomError(g, U);
+    await expect(g.connect(finance).cancelGrant(H("x"))).to.be.revertedWithCustomError(g, U);
+  });
+
+  it("pause blocks every guarded function", async () => {
+    const { g, grantee, r1, r2, r3 } = await setup();
+    await g.connect(grantee).submitEvidence(0, H("m1"));
+    await g.connect(grantee).submitEvidence(1, H("m2"));
+    await g.connect(r1).approve(1, 1); await g.connect(r2).approve(1, 1);
+    await g.pause();
+    const P = "EnforcedPause";
+    await expect(g.connect(grantee).submitEvidence(2, H("m3"))).to.be.revertedWithCustomError(g, P);
+    await expect(g.connect(r1).approve(0, 1)).to.be.revertedWithCustomError(g, P);
+    await expect(g.connect(r1).reject(0, 1, H("x"))).to.be.revertedWithCustomError(g, P);
+    await expect(g.connect(r3).raiseDispute(1, H("x"))).to.be.revertedWithCustomError(g, P);
+  });
+});

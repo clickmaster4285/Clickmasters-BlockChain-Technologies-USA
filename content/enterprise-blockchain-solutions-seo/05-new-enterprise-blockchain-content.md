@@ -2,12 +2,12 @@
 
 **URL (unchanged):** https://clickmastersblockchaintechnologies.com/services/enterprise-blockchain-solutions
 **SEO title:** Enterprise Blockchain Solutions & Development | ClickMasters
-**Meta description:** Enterprise blockchain solutions: permissioned Fabric and Besu networks, identity and access, ERP integration, security, scaling and operations.
+**Meta description:** Enterprise blockchain solutions for multi-company processes: Fabric and Besu networks, governance, ERP integration, security, delivery and costs.
 
 > **Editor notes**
 > - Text in `[CONFIRM: …]` brackets is an internal note for the ClickMasters team. Resolve or delete every one before publishing. None of them should appear on the live page.
 > - Internal links are written as relative paths. Every destination was confirmed live (HTTP 200) on 26 Nov 2026. See `07-internal-linking-strategy.md`.
-> - Approx. 5,500 words including tables and FAQs. Long, but each section serves a distinct buyer question. If the template needs a shorter page, the industry H3s can be collapsed into an accordion without removing text.
+> - Revised 19 Dec 2026: lifecycle and governance sections added, industries condensed to a table, company facts and published cost ranges from the cost guide added, all earlier [CONFIRM] notes resolved or removed.
 
 ---
 
@@ -15,15 +15,13 @@
 
 # Enterprise Blockchain Solutions for Processes That Cross Company Lines
 
-When your organization, its suppliers, banks, insurers or regulators each keep their own version of the same transaction, someone pays for the gap in reconciliation teams, disputed invoices and slow audits. As an enterprise blockchain development company, we replace those parallel records with one shared ledger that every party can check.
+When your organization, its suppliers, banks, insurers or regulators each keep their own version of the same transaction, someone pays for the gap in reconciliation teams, disputed invoices and slow audits. We design, build and integrate permissioned blockchain networks that give those parties one shared, tamper-evident record, while each still controls what it shares.
 
-We design, build and integrate private, permissioned blockchain networks that give every authorized participant one shared, tamper-evident record, while each party still controls what it shares. We work on Hyperledger Fabric, Hyperledger Besu and other proven enterprise ledgers, connect them to the ERP, finance and operations systems your teams already use, and hand them over with the runbooks needed to operate them in production.
+The work runs from architecture and platform selection on Hyperledger Fabric or Hyperledger Besu, through smart contracts, identity and consortium governance, to integration with SAP, Oracle, Microsoft Dynamics and the other systems your teams already use. Networks are handed over with the monitoring and runbooks needed to operate them in production. It is for enterprises and consortiums in finance, trade, supply chain, insurance, healthcare and the public sector, where several organizations have to rely on the same records and none of them should own the master copy.
 
 **[Book a discovery call](/contact)**  ·  [See if blockchain fits your use case](#is-blockchain-right)
 
 *A first conversation is about your process, not our pitch. If a shared database or a standard integration would solve the problem better, we'll tell you.*
-
-[CONFIRM: Trust strip goes here, e.g. years in enterprise delivery, number of production networks, named certifications. The current site shows "Enterprise since 2022" and "1,000+ projects", but neither is substantiated anywhere on the site. Publish only figures the company can evidence. Otherwise leave the strip out.]
 
 > - **What we build:** permissioned networks, participant governance, private data controls, smart contracts, ERP and system integrations, and production operating procedures.
 > - **Who it is for:** enterprises and consortiums where several organizations need a shared record, controlled participation, and a cryptographic audit trail.
@@ -89,7 +87,7 @@ Treat these as heuristics, not hard rules. The number of organizations matters l
 
 ## Our Enterprise Blockchain Development Services
 
-Working with an enterprise blockchain development company usually means several of these services. Some clients come to us for one, such as an architecture review, or help integrating an existing network with SAP. Enterprise work is one part of what we do as a [private blockchain development company](/services/blockchain-development-services) that also builds on public chains.
+Working with an enterprise blockchain development company usually means several of these services. Some clients come to us for one, such as an architecture review, or help integrating an existing network with SAP. Enterprise networks are one part of our wider [blockchain development services](/services/blockchain-development-services), which also cover public chains.
 
 ### Enterprise Blockchain Consulting and Use-Case Validation
 
@@ -118,7 +116,6 @@ A ledger nobody's systems talk to is a science project. We build the integration
 ### Enterprise Asset Tokenization
 
 For organizations that want to represent real-world assets, receivables or internal value as digital tokens with controlled transfer rules, we design token models, permissioned transfer logic and the surrounding issuance and investor workflows. Our [asset tokenization platform](/services/asset-tokenization-platform) service covers real estate, private equity and other real-world assets.
-[CONFIRM: that enterprise-grade, permissioned tokenization (e.g. compliance-restricted tokens on Besu) is in scope, not only public-chain RWA platforms.]
 
 ### Applications, Dashboards and APIs
 
@@ -126,8 +123,7 @@ Participants need usable interfaces: operator consoles, partner portals, audit d
 
 ### Infrastructure, Deployment and Ongoing Operations
 
-We deploy with infrastructure as code on your cloud account or on-premises, set up monitoring and alerting, and hand over runbooks for routine and emergency tasks: certificate renewal, node recovery, member onboarding, contract upgrades. Ongoing maintenance and optimization can continue after launch.
-[CONFIRM: post-launch support model: hours, response times, whether managed node operations are offered, and any SLA terms. Don't publish "24/7" unless contracted.]
+We deploy with infrastructure as code on your cloud account or on-premises, set up monitoring and alerting, and hand over runbooks for routine and emergency tasks: certificate renewal, node recovery, member onboarding, contract upgrades. Maintenance can continue after launch on agreed terms; support hours and response times are set in the support agreement, not assumed.
 
 ---
 
@@ -148,20 +144,19 @@ There's no single best enterprise blockchain platform. The right choice depends 
 
 ### Hyperledger Fabric
 
-Fabric is one of the most widely adopted frameworks for permissioned consortium networks. Its standout feature is control over visibility. **Channels** create separate ledgers for different groups of members. **Private data collections** let everyone on a channel see that a transaction occurred while only authorized organizations see the underlying data; the others hold only a hash. Fabric's endorsement policies let you require, for example, sign-off from both a buyer and a carrier before a delivery is recorded.
+Fabric is one of the most widely adopted frameworks for permissioned consortium networks. Its standout feature is control over visibility. **Channels** create separate ledgers for different groups of members. [Private data collections](https://hyperledger-fabric.readthedocs.io/en/latest/private-data/private-data.html) let everyone on a channel see that a transaction occurred while only authorized organizations see the underlying data; the others hold only a hash. Fabric's endorsement policies let you require, for example, sign-off from both a buyer and a carrier before a delivery is recorded.
 
-Fabric v2.5 remains the long-term support (LTS) release for production users. The v3 line, first released in September 2024, adds a SmartBFT ordering service, useful when members don't want to rely on any single party to order transactions honestly. The newest release isn't automatically the right one. Many production networks stay on the LTS line, and moving an existing network to v3 means first removing the system channel and switching to the channel participation API, because v3 drops the system channel, Kafka and Solo ordering, and the legacy chaincode lifecycle. Explore our [Hyperledger Fabric development](/technologies/hyperledger-development) capabilities.
+Fabric v2.5 remains the [long-term support (LTS) release](https://hyperledger-fabric.readthedocs.io/en/latest/whatsnew.html) for production users and still receives patch releases. The v3 line, first released in September 2024, adds a SmartBFT ordering service, useful when members don't want to rely on any single party to order transactions honestly. The newest release isn't automatically the right one. Many production networks stay on the LTS line, and moving an existing network to v3 means first removing the system channel and switching to the channel participation API, because v3 drops the system channel, Kafka and Solo ordering, and the legacy chaincode lifecycle. Explore our [Hyperledger Fabric development](/technologies/hyperledger-development) capabilities.
 
 ### Hyperledger Besu
 
-Besu is an open-source Ethereum client that runs both on public Ethereum and as a private, permissioned network. It's the natural choice when you want Ethereum's tooling, the Solidity developer pool and standard token formats, or when a private network may need to interact with public Ethereum later. For private networks, Besu's documentation recommends **QBFT** as the enterprise-grade consensus protocol. IBFT 2.0, the older Byzantine fault-tolerant protocol, is still supported for existing networks. Both give immediate finality with a known validator set, but they aren't interchangeable, because switching consensus on a live network is a planned upgrade. We use QBFT for new networks and assess existing IBFT 2.0 networks case by case.
+Besu is an open-source Ethereum client that runs both on public Ethereum and as a private, permissioned network. It's the natural choice when you want Ethereum's tooling, the Solidity developer pool and standard token formats, or when a private network may need to interact with public Ethereum later. For private networks, [Besu's documentation](https://docs.besu-eth.org/private-networks/how-to/configure/consensus) recommends **QBFT** as the enterprise-grade consensus protocol. IBFT 2.0, the older Byzantine fault-tolerant protocol, is still supported for existing networks, while Clique and Ethash are no longer supported at all, so an older proof-of-authority network on Clique needs a consensus migration before it can move to a current Besu release. Both give immediate finality with a known validator set, but they aren't interchangeable, because switching consensus on a live network is a planned upgrade. We use QBFT for new networks and assess existing IBFT 2.0 networks case by case.
 
-One important design note: Besu no longer includes built-in private transactions. Every node on a Besu network can read every transaction. Confidential data therefore needs a deliberate design: separate networks per business group, off-chain storage with on-chain hashes, or a separate privacy layer such as Paladin, an LF Decentralized Trust project. We'll walk you through the options for your case. Compare the two leading options in our [Ethereum vs Hyperledger Fabric](/comparison/ethereum-vs-hyperledger-fabric-enterprise) guide, or see our [Ethereum development](/technologies/ethereum-blockchain-development) work.
+One important design note: Besu no longer includes built-in private transactions. Every node on a Besu network can read every transaction. Confidential data therefore needs a deliberate design: separate networks per business group, off-chain storage with on-chain hashes, or a separate privacy layer such as [Paladin](https://docs.besu-eth.org/private-networks/concepts/privacy-with-paladin), an LF Decentralized Trust project. We'll walk you through the options for your case. Compare the two leading options in our [Ethereum vs Hyperledger Fabric](/comparison/ethereum-vs-hyperledger-fabric-enterprise) guide, or see our [Ethereum development](/technologies/ethereum-blockchain-development) work.
 
 ### R3 Corda
 
 Corda was built for regulated finance. Rather than broadcasting transactions, it shares each one only with the parties involved, which suits bilateral agreements where even the existence of a deal is confidential. Support is set per release, not for Corda 4 as a whole. On R3's end-of-life schedule, Corda Enterprise 4.12 is supported until June 2027 and 4.13 until December 2028, while 4.10 and 4.11 have already reached end of support. An older Corda 4 installation may need an upgrade to stay supported. If you're evaluating Corda, we can help you assess whether its privacy model justifies the narrower talent pool and tooling compared with Fabric or Besu.
-[CONFIRM: whether ClickMasters delivers Corda builds or only advises on platform selection. The paragraph above is worded as advisory, so it is accurate either way. Add Corda to the services section only if delivery capability is confirmed.]
 
 ### When to Look Beyond These Platforms
 
@@ -171,7 +166,7 @@ Corda was built for regulated finance. Rather than broadcasting transactions, it
 
 ### A Note on Portability
 
-Enterprise networks often outlive the managed services that host them. Microsoft retired Azure Blockchain Service on 10 September 2021. IBM ended support for its Blockchain Platform software on 30 April 2023. Amazon Managed Blockchain closed to new customers on 29 October 2026. Existing customers can keep using it until 29 September 2027, after which access ends.
+Enterprise networks often outlive the managed services that host them. Microsoft retired Azure Blockchain Service on 10 September 2021. IBM ended support for its Blockchain Platform software on 30 April 2023. [Amazon Managed Blockchain](https://docs.aws.amazon.com/managed-blockchain/latest/managementguide/what-is-managed-blockchain.html) closed to new customers on 29 October 2026. Existing customers can keep using it until 29 September 2027, after which access ends.
 
 That's why we build on open-source clients and deploy with infrastructure as code, typically on Kubernetes. Your network can then move between cloud providers, or on-premises, without a rebuild.
 
@@ -204,12 +199,37 @@ A pilot can run on a few containers. A production network shared by several comp
 Throughput on a permissioned network depends on design choices more than on the platform's headline benchmark, so we measure it for your workload instead of quoting a vendor figure.
 
 - **Endorsement and consensus:** in Fabric, every extra organization required to endorse a transaction adds work and latency. In Besu with QBFT, block time and the number of validators set the pace, and BFT message traffic grows as validators are added.
-- **Contract and state design:** small, focused transactions and keys that don't collide scale better than large shared records that every transaction updates. In Fabric, CouchDB supports rich queries but is slower than LevelDB, so the choice is made per network.
+- **Contract and state design:** small, focused transactions and keys that don't collide scale better than large shared records that every transaction updates. In Fabric, CouchDB supports rich queries but is slower than LevelDB, so the choice is made per network. Fabric no longer publishes its own CouchDB image, so networks that use CouchDB run the official Apache CouchDB image at a version the Fabric release was tested with.
 - **Reads off the ledger:** dashboards, reports and search run against an off-chain query database kept in sync from ledger events, not against the peers that process transactions.
 - **Load testing before commitments:** we test with representative transactions, using tools such as Hyperledger Caliper, before agreeing service levels with members, and repeat the test after major upgrades.
 - **Growth in members:** onboarding a new organization means new nodes, certificates and policy updates, so the runbook and governance rules cover it from the first release.
 
 ---
+
+## Smart Contract and Chaincode Lifecycle Management
+
+Business rules change after launch: a new document type, a revised approval threshold, a regulator's request. How contracts change on a shared network is a governance question as much as a technical one, and the mechanics differ by platform.
+
+- **Hyperledger Fabric.** Each organization installs the chaincode package on its own peers and approves the chaincode definition. The definition is committed to the channel only when enough organizations have approved it to satisfy the channel's LifecycleEndorsement policy, which is a majority by default. Every upgrade increments the definition's sequence number and goes through the same approvals, so no single member can change the rules alone. See the [Fabric chaincode lifecycle documentation](https://hyperledger-fabric.readthedocs.io/en/latest/chaincode_lifecycle.html).
+- **Hyperledger Besu and other EVM networks.** Deployed contract code cannot be edited. An upgrade either uses a [proxy pattern](https://docs.openzeppelin.com/contracts/5.x/api/proxy), where a governed admin points the proxy at new logic, or deploys a new contract and migrates state to it. Proxy admin rights should sit with a multisig and a timelock that members agree on, not with one operator's key.
+- **Determinism.** Fabric runs chaincode on several endorsing peers and compares the results. Code that reads the system clock, generates random values or calls external APIs produces different results on different peers, and the transaction fails endorsement. We test for this before anything reaches a shared network.
+- **Data model changes.** Records written under the old version stay on the ledger. Contracts and the off-chain systems that read them must handle both versions, or a migration transaction converts them. We rehearse migrations on a copy of production data.
+- **Release path.** Every change moves through version control, automated tests and a staging network with the same policies as production, then member approval and deployment, with a documented rollback: a further definition update in Fabric, or pointing a proxy back to the previous implementation on an EVM network.
+
+## Identity, Permissions and Consortium Governance
+
+A consortium needs rules that members agree on and the network actually enforces. These are the decisions we help founding members settle before launch, and where each one ends up.
+
+| Decision | What members agree | Where it is enforced |
+|---|---|---|
+| Admitting a member | Entry criteria, who approves, onboarding checks | Fabric: a channel configuration update signed by enough organization admins to satisfy the channel's admin policy. Besu: each member adds the new node and accounts to its permissioning allowlists |
+| Consensus nodes | Who runs orderers or validators, how many, in which regions | Fabric: orderer settings in the channel configuration. Besu QBFT: existing validators vote validators in or out |
+| Contract changes | Who proposes, who approves, notice periods | Fabric lifecycle approvals; multisig and timelock on EVM proxies |
+| A member leaving | What happens to its nodes, certificates and the data it already holds | Certificates revoked and nodes removed. Data already replicated to that member stays with it, which is why sensitive data is kept off-chain |
+| Costs | Who pays for shared infrastructure, development and support | The consortium agreement, outside the ledger |
+| Incidents and disputes | Escalation path, who may pause or restrict what | Operating agreement and runbooks, backed by node and account permissions |
+
+Two details catch teams out. [Besu permissioning](https://docs.besu-eth.org/private-networks/concepts/permissioning) is configured on each node, so a node removed from one member's allowlist can still connect to other members until they update theirs. And in Fabric, every organization's certificate authority is part of the trust model: a member that loses control of its CA keys can issue identities the rest of the network will accept, so CA keys are held in hardware security modules or a cloud key service. For a deeper treatment of consortium rules, see our [enterprise blockchain governance](/services/enterprise-blockchain-governance) service and the guide to [blockchain consortium governance for banks](/blogs/blockchain-consortium-governance-for-banks).
 
 <a id="integration"></a>
 
@@ -238,76 +258,32 @@ A blockchain is tamper-evident, not invulnerable. Most real-world incidents come
 - **Staff sign-in and single sign-on:** employees log in to the application through your existing identity provider, such as Microsoft Entra ID or Okta, over OpenID Connect or SAML. The application then acts on the ledger in one of two ways. Each user can have their own ledger certificate, issued by your organization's certificate authority: attribution is strongest, but you manage many more certificates. Or the application can sign with its own service identity and record the user's ID and role in each transaction: this is simpler, but attribution then depends on the application's logs. We choose with your auditors, based on how individual actions must be proven.
 - **Access control and network permissions:** node-level and account-level permissioning decide who can join, transact or read. In Fabric, endorsement policies and certificate attributes enforce role-based rules inside contracts.
 - **Data privacy by design:** sensitive and personal data stays off-chain, with only hashes or references on the ledger. Fabric's private data collections or network segmentation restrict visibility further. This matters for erasure rights under laws such as GDPR, because data written to a ledger cannot simply be deleted.
-- **Smart contract and chaincode testing:** unit and integration tests, static analysis, peer review and tests for non-deterministic behavior. For high-value logic, we recommend an independent third-party audit.
+- **Smart contract and chaincode testing:** unit and integration tests, static analysis, peer review and tests for non-deterministic behavior. For contracts that hold value or enforce regulated rules, we recommend an independent audit by a separate firm. It isn't automatically included in a build, and the audit firm quotes it. We also audit contracts and chaincode written by other teams, but we don't audit our own code, so the review stays independent.
 - **Key management:** private keys for critical identities live in hardware security modules or cloud key management services, with rotation schedules and separation of duties.
 - **Operational security:** TLS between all nodes, segmented networks, patching schedules, secrets management and least-privilege access for administrators.
 - **Monitoring and incident response:** continuous monitoring and alerting, plus documented procedures for key compromise, node failure and member disputes.
 
 **On compliance:** a blockchain can provide strong audit trails and evidence for regulators and auditors. On its own, it does not make a business compliant with HIPAA, GDPR, SOX, PCI DSS, AML rules or any other regulation. Compliance depends on your jurisdiction, the data involved, how the system is built, and the controls you operate around it. We design with your compliance requirements in mind and work alongside your legal and compliance teams. They remain the final authority.
 
-[CONFIRM: whether ClickMasters offers independent security audits in-house or partners with an audit firm. The current site claims "formal verification + 3rd party" audits and "95%+ test coverage". Keep wording above unless those can be evidenced.]
-
 ---
 
 ## Enterprise Blockchain Use Cases by Industry
 
-The strongest use cases share a pattern: several organizations, a shared process, and a costly trust or verification gap. The limits matter just as much as the benefits, so each industry below includes both.
+The strongest use cases share a pattern: several organizations, a shared process, and a costly trust or verification gap. The limits matter as much as the benefits.
 
-### Banking and Financial Services
+| Industry | Shared process | What the ledger adds | Main limitation |
+|---|---|---|---|
+| [Banking and financial services](/services/enterprise-blockchain-banking) | Syndicated loans, interbank settlement, KYC information sharing | One view of positions and obligations; settlement conditions in code; tokenized deposits or securities with clear ownership | Regulatory approval, core banking integration and counterparties' willingness to join |
+| Trade finance | Bills of lading, invoices and letters of credit passed between exporters, importers, banks, carriers and insurers | A shared record of documents and their status, which makes duplicate financing of the same invoice harder | Value depends on reaching enough participants; many earlier trade-finance consortia did not |
+| [Supply chain and logistics](/industries/blockchain-development-supply-chain) | Handoffs between brands, manufacturers, carriers and retailers | A chain of custody recorded by the party responsible for each step; private collections keep competitors' pricing apart | The ledger preserves what is entered, errors included; sensors, packaging and audits still verify the physical goods |
+| Manufacturing | Component provenance, quality certificates, maintenance records | Suppliers record certificates and batch data that manufacturers and auditors can trace | Small suppliers need a web or API interface rather than their own node |
+| [Healthcare](/services/healthcare-data-exchange-blockchain) | Consent, credentials and data-sharing agreements between providers, payers, labs and researchers | A common audit trail of consent and access events, while clinical data stays in existing systems | Protected health information stays off the ledger; EHR integration needs standards such as HL7 FHIR |
+| [Insurance](/industries/blockchain-development-insurance) | Claims, subrogation, reinsurance | One shared claim record; parametric payouts on agreed external data | Payouts are only as good as the data feeds, and policy wording must match the code |
+| [Real estate](/industries/blockchain-development-real-estate) | Title, escrow and fractional ownership | Tokenized interests, escrow conditions and a shared transaction history | Legal title usually stays in a government registry; a token is only as strong as the legal structure behind it |
+| [Government](/industries/blockchain-development-government) | Procurement, grants, registries across agencies and suppliers | A tamper-evident record of bids, awards and payments that auditors can check | Procurement, security authorization and data-residency rules add time |
+| Retail and product authentication | Origin and handling claims for branded goods | A verifiable history tied to a serialized QR or NFC tag | The tag must be hard to copy and data must be entered honestly at each stage |
 
-**The challenge:** bilateral and multi-bank processes, such as syndicated loans, interbank settlement and KYC information sharing, rely on messages, spreadsheets and repeated checks at each institution.
-**How blockchain helps:** a shared ledger gives all parties the same view of positions and obligations, smart contracts can automate settlement conditions, and tokenized deposits or securities can move with clear ownership records.
-**Limitations:** regulatory approval, integration with core banking systems and the willingness of counterparties to join a shared network usually determine success more than the technology. Explore [enterprise blockchain for banking](/services/enterprise-blockchain-banking) and broader [blockchain for financial services](/industries/blockchain-development-finance).
-
-### Trade Finance
-
-**The challenge:** a single shipment can involve an exporter, importer, two banks, a carrier, an insurer and customs authorities, each holding paper or PDF copies of bills of lading, invoices and letters of credit. Fraud through duplicate financing of the same invoice remains a real risk.
-**How blockchain helps:** a shared record of documents and their status reduces duplicate financing and speeds up document checks between banks and traders.
-**Limitations:** value grows with the number of participants on the network. Many earlier trade-finance consortia struggled to reach critical mass, so plan the onboarding and business model, not just the build.
-
-### Supply Chain and Logistics
-
-**The challenge:** brands, manufacturers, carriers and retailers can't easily prove where goods came from or what happened to them in transit. Recalls take too long, and sustainability or origin claims are hard to verify.
-**How blockchain helps:** each handoff is recorded by the party responsible for it, creating a verifiable chain of custody from raw material to shelf. Fabric's private collections let competitors share a network without seeing each other's pricing.
-**Limitations:** the ledger records what participants enter. If data at the source is wrong, the blockchain preserves the error. IoT sensors, tamper-evident packaging and audits are still needed at the physical layer. See our work on [blockchain for supply chain](/industries/blockchain-development-supply-chain).
-
-### Manufacturing
-
-**The challenge:** component provenance, quality certificates and maintenance records are scattered across suppliers, making audits, warranty claims and counterfeit detection slow.
-**How blockchain helps:** suppliers record certifications and batch data to a shared ledger, so manufacturers and auditors can trace every component in a finished product back to its source.
-**Limitations:** supplier participation is the main hurdle. Smaller suppliers may need a simple web or API interface rather than their own node.
-
-### Healthcare
-
-**The challenge:** patient consent, credentials and data-sharing agreements between hospitals, payers, labs and researchers are fragmented, and every exchange must be auditable.
-**How blockchain helps:** the ledger can record consent, access events and data-sharing permissions, giving all parties a common audit trail. Clinical data itself stays in existing systems.
-**Limitations:** protected health information should not be written to a ledger. Health-data regulations still apply in full, and integration with EHR systems requires standards such as HL7 FHIR. Learn about [healthcare data exchange on blockchain](/services/healthcare-data-exchange-blockchain) and [blockchain for healthcare](/industries/blockchain-development-healthcare).
-
-### Insurance
-
-**The challenge:** claims, subrogation and reinsurance involve several firms re-validating the same information, which slows payment and invites duplicate or fraudulent claims.
-**How blockchain helps:** insurers, brokers and reinsurers can work from one shared claim record. Smart contracts can trigger parametric payouts when agreed external data, such as weather readings or flight delays, meets defined conditions.
-**Limitations:** parametric triggers depend on trustworthy data feeds, and contract wording must match the code exactly. Read more on [blockchain development for insurance](/industries/blockchain-development-insurance).
-
-### Real Estate
-
-**The challenge:** title, escrow and ownership records move slowly between registries, lenders, agents and buyers, and fractional ownership is hard to administer.
-**How blockchain helps:** tokenized ownership interests, automated escrow conditions and a shared transaction history can reduce administrative steps between parties.
-**Limitations:** in most jurisdictions the legal title still lives in a government registry. A token represents a claim only as far as the legal structure behind it allows. See [blockchain for real estate](/industries/blockchain-development-real-estate).
-
-### Government and Public Sector
-
-**The challenge:** procurement, grants and registries must be transparent and auditable across agencies and contractors, yet records are siloed and hard to verify independently.
-**How blockchain helps:** a permissioned ledger shared by agencies and approved suppliers creates a tamper-evident record of bids, awards and payments that auditors can check.
-**Limitations:** public-sector projects must meet procurement, security authorization and data-residency requirements that vary by jurisdiction and add time to delivery. See [blockchain for government](/industries/blockchain-development-government).
-
-### Retail and Product Authentication
-
-**The challenge:** counterfeit goods and unverifiable claims ("organic", "ethically sourced") erode brand trust.
-**How blockchain helps:** a product's verified origin and handling history can be tied to a serialized identifier, such as a QR code or NFC tag, that customers or resellers can check.
-**Limitations:** the physical tag must be hard to copy, and the data behind it must be entered honestly at each stage.
-
-Browse all [blockchain solutions by industry](/industries).
+For finance specifically, see [blockchain for financial services](/industries/blockchain-development-finance) and [healthcare](/industries/blockchain-development-healthcare). Browse all [blockchain solutions by industry](/industries).
 
 ---
 
@@ -329,8 +305,21 @@ Every engagement is shaped by its scope, the number of participating organizatio
 
 Stages 1 to 4 are about deciding whether and how to build: a PoC is a test, not a smaller production system. Production work starts at stage 5, and only after a go decision.
 
-**How long does it take?** It depends on the scope, the number of organizations and how quickly partners can make decisions. Onboarding a new consortium member often takes longer than building the feature they need. We give you a timeline estimate after discovery, when the scope is understood well enough to be meaningful.
-[CONFIRM: the current page quotes "pilot 12–18 weeks" and "multi-organization networks 28–44 weeks". If the company stands by these as typical ranges from past delivery, they can be added here as indicative, clearly labelled ranges. Note the current page's own three-phase timeline (5–12 weeks) contradicts the 12–18 week figure.]
+**How long does it take?** Our [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) publishes indicative ranges from our own project scoping: around 12–18 weeks for a focused pilot covering one process, and 36–52 weeks for a multi-organization consortium network. Partner onboarding and governance agreements usually set the pace more than development does, so we confirm the timeline after discovery.
+
+### What We Handle and What Stays With You
+
+| Area | ClickMasters | Your organization and partners |
+|---|---|---|
+| Architecture, contracts and tests | Design, build and document | Business rules, review and approval |
+| Integrations | Build connectors and test them with representative data | Access to ERP and system test environments, and system owners' time |
+| Infrastructure | Infrastructure as code, deployment, monitoring setup | Cloud accounts or data centers, network and security approvals. Cloud providers' own service levels apply to their platforms |
+| Keys and certificates | Design key management and integrate HSMs or cloud key services | Ownership of production keys and certificate authority roots |
+| Governance | Draft policies, configuration and runbooks | Member agreements, legal and compliance sign-off |
+| Security review | Internal testing and remediation | Commissioning an independent audit of the contracts we write |
+| After launch | Support and upgrades on agreed terms | Day-to-day ownership unless contracted otherwise |
+
+You own the code, the keys, the data and the cloud accounts.
 
 See our full [blockchain development process](/process).
 
@@ -363,7 +352,16 @@ Benefits vary widely by use case. We'll help you model the realistic impact for 
 
 ## What Does Enterprise Blockchain Development Cost?
 
-Costs vary widely enough that any single price would be misleading. The main factors are:
+These are the indicative ranges published in our [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost), from ClickMasters project scoping, last reviewed in December 2026. They are not a quote.
+
+| Scope | Indicative total | Typical timeline |
+|---|---|---|
+| Focused pilot: one process, limited participants | $100,000–$200,000 | 12–18 weeks |
+| Full process implementation: one process, whole organization | $185,000–$345,000 | 18–28 weeks |
+| Multi-process platform: three to five processes | $340,000–$600,000 | 28–40 weeks |
+| Consortium network: several organizations | $430,000–$840,000+ | 36–52 weeks |
+
+Where a project lands within these ranges depends mostly on:
 
 - The number of participating organizations and nodes
 - Platform choice and the complexity of privacy requirements
@@ -373,23 +371,14 @@ Costs vary widely enough that any single price would be misleading. The main fac
 - Hosting model, environments and high-availability needs
 - Ongoing support, monitoring and upgrade commitments
 
-Most enterprise work falls into one of these engagements:
-
-| Engagement | What it answers or delivers |
-|---|---|
-| Feasibility assessment | Whether blockchain is justified at all, and what a simpler alternative would cost |
-| Proof of concept | Whether the riskiest assumption holds, such as privacy between members or ERP integration |
-| Production consortium network | A governed, integrated network that members run for real business |
-| Migration | Moving off a closing managed service, an unsupported version or a retired client such as GoQuorum |
-| Ongoing support | Upgrades, certificates, member onboarding and incident response on agreed terms |
-
-A focused proof of concept costs a fraction of a production consortium network. We recommend starting with discovery and a scoped PoC, so investment decisions are based on evidence. Our [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) explains the cost drivers in more detail.
-[CONFIRM: the cost guide's title and H1 still say "in 2025". Update it before linking prominently. Also confirm the pricing approach that applies to enterprise projects.]
+The totals include a typical independent audit fee; the audit itself is quoted by the audit firm. Integration with each ERP, core banking or legacy system is priced separately, and the guide lists typical ranges by system. Migrations, such as moving off a closing managed service or from GoQuorum to Besu, and ongoing support are scoped on their own. We recommend starting with discovery and a scoped pilot, so investment decisions rest on evidence.
 
 ---
 
 ## Why Work with ClickMasters on Enterprise Blockchain
 
+- **Founded in 2022, 1,000+ projects delivered.** Clickmasters has built software since 2022 across its practices. Most clients ask us not to name them, so this page explains how we work in technical detail instead of showing logos.
+- **One project lead from discovery to support.** The person who scopes the work stays with it through delivery and handover.
 - **We'll tell you if you don't need blockchain.** Our first job is to test whether a shared ledger is justified. If it isn't, you'll hear that before you spend on a build.
 - **Production-grade deliverables, not demos.** Projects are handed over with auditable source code, automated test suites with continuous integration, deployment scripts and infrastructure as code, and monitoring dashboards with operational runbooks.
 - **Enterprise ledger experience.** We work with Hyperledger Fabric (including certificate authority and membership services, channels and private data) and Hyperledger Besu permissioned networks, and we deploy across major cloud providers or on-premises.
@@ -398,19 +387,9 @@ A focused proof of concept costs a fraction of a production consortium network. 
 - **Portable, open-source foundations.** We avoid locking your network into a hosting service that could disappear, and we deploy so you can move it.
 - **Flexible engagement.** Engage us for a full project, a specific stage such as architecture review or integration, or [hire an enterprise blockchain developer](/hire/hire-enterprise-blockchain-developer) to extend your own team. For Fabric networks you can also [hire Hyperledger developers](/hire/hire-hyperledger-developer) for chaincode and network operations.
 
-[CONFIRM: Add verified proof here. This section is the page's biggest E-E-A-T gap. In priority order:
-1. Named or anonymized enterprise case studies with real outcomes (client permission required). The homepage examples are labelled "illustrative", so they can't be used.
-2. Named lead architects or engineers, with short bios and relevant experience
-3. Certifications held by the company (e.g. ISO 27001, SOC 2) or by staff (e.g. Linux Foundation certifications)
-4. Verified client reviews (e.g. a Clutch profile link)
-Do not publish "1,000+ projects", "since 2022", "FedRAMP-ready" or "24/7 monitoring" without documentary evidence.]
-
 ---
 
 ## Frequently Asked Questions About Enterprise Blockchain
-
-### What are enterprise blockchain solutions?
-Enterprise blockchain solutions are shared-ledger systems built for businesses rather than public cryptocurrency networks. A known group of organizations runs the network. Every participant is identified, and access to data is controlled. They're used to share records, automate multi-party workflows and create audit trails that no single participant can alter.
 
 ### What is the difference between a private and a public blockchain?
 Anyone can join and read a public blockchain such as Ethereum, and anyone can help validate it. A private or permissioned blockchain restricts participation to approved organizations and controls who can read and write data. Enterprises usually choose permissioned networks for confidentiality, predictable performance and clear governance. They may still connect to public chains to settle tokenized assets or publish proofs.
@@ -428,16 +407,22 @@ Fabric keeps a shared ledger per channel, and every channel member holds a copy,
 Yes, and in most successful projects it has to. Integration services listen for business events in systems such as SAP, Oracle or Microsoft Dynamics and write them to the ledger automatically. Ledger events flow back the same way. Users keep working in their existing ERP screens. Message queues and APIs handle retries, ordering and partners that don't run their own nodes.
 
 ### How much does enterprise blockchain development cost?
-It depends on the number of organizations, platform, contract complexity, integration scope, security requirements and support needs. A proof of concept costs far less than a production consortium network. We provide an estimate after a discovery phase, once scope is clear enough to price responsibly. For more detail, see our [breakdown of enterprise blockchain costs](/cost/enterprise-blockchain-cost).
+Our published indicative ranges run from $100,000–$200,000 for a focused pilot covering one process to $430,000–$840,000 or more for a multi-organization consortium network, with ERP and legacy integrations priced separately. The number of organizations, platform, contract complexity, integration scope and support needs set where a project falls. We give a written estimate after discovery. For more detail, see our [breakdown of enterprise blockchain costs](/cost/enterprise-blockchain-cost).
 
 ### How long does enterprise blockchain implementation take?
-A focused proof of concept is much faster than a multi-organization production rollout, where partner onboarding, governance agreements, security reviews and integration testing usually set the pace. We give you a timeline after discovery, based on your actual scope and the number of organizations involved.
+Indicatively, 12–18 weeks for a focused pilot and 36–52 weeks for a multi-organization consortium network. In a consortium, partner onboarding, governance agreements, security reviews and integration testing usually set the pace. We confirm the timeline after discovery, based on your scope and the number of organizations involved.
 
 ### Is enterprise blockchain secure?
 A well-built enterprise blockchain is tamper-evident and attributes every transaction to a verified identity, which is a strong security foundation. It is not automatically secure, though. Risks come from weak key management, contract bugs, misconfigured permissions and poorly maintained infrastructure. Security depends on design, testing, key management and day-to-day operations.
 
-### What industries benefit from enterprise blockchain?
-The strongest fits are industries where several independent organizations share a process: banking and capital markets, trade finance, supply chain and logistics, manufacturing, insurance, healthcare data exchange, real estate and public-sector procurement. Industry matters less than process. If several parties must trust the same records, blockchain is worth evaluating.
+### Who owns the code, keys and infrastructure?
+You do. Source code, deployment scripts and documentation are handed over, production keys and certificate authority roots are held by your organization and the other members, and the network runs in cloud accounts or data centers that members control. We avoid hosting arrangements that would make you depend on us to keep the network running.
+
+### Can you take over, upgrade or audit a network another vendor built?
+Yes. We start with a review of the architecture, versions, certificates, policies and contracts, then plan upgrades or fixes. We can also audit contracts and chaincode written by other teams. For contracts we write ourselves, we recommend an independent audit by a separate firm, so the review stays independent.
+
+### What does our team need to provide?
+A business owner who can make decisions, access to the systems and test environments we integrate with, time from those systems' owners, and the member organizations' agreement on governance. Legal and compliance sign-off stays with your teams. Projects slow down most when partner decisions wait, not when code does.
 
 ### Does every enterprise need a private blockchain?
 No. If one organization controls the process and its partners already trust it, a conventional database with good access controls and APIs is usually cheaper and simpler. A private blockchain run by a single company often adds cost without a real benefit. Blockchain earns its place when multiple organizations need a shared record that none of them controls alone.

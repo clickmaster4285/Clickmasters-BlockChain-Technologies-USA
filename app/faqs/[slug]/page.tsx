@@ -28,6 +28,42 @@ import { withSupplementFaqs } from "@/lib/keyword-supplement";
 
 const CONSULTING_GUIDE_SLUG = "blockchain-development-consulting-enterprise";
 
+/**
+ * Most FAQ hubs write their questions as visible headings ("Q1: …?") with the
+ * answer in the paragraphs that follow, rather than in `faq.faqs`. Pair them
+ * up so the FAQPage schema carries exactly the questions shown on the page.
+ */
+function faqsFromContent(blocks: FAQContentBlock[] = []) {
+  const pairs: { question: string; answer: string }[] = [];
+  let current: { question: string; answer: string[] } | null = null;
+  const flush = () => {
+    if (current && current.answer.length > 0) {
+      pairs.push({
+        question: current.question,
+        answer: current.answer.join(" "),
+      });
+    }
+    current = null;
+  };
+  for (const block of blocks) {
+    const text = typeof block.text === "string" ? block.text.trim() : "";
+    if (block.type === "heading") {
+      flush();
+      if (text.endsWith("?")) {
+        current = { question: text.replace(/^Q\d+[:.]\s*/i, ""), answer: [] };
+      }
+    } else if (current && block.type === "paragraph" && text) {
+      current.answer.push(text);
+    } else if (current && block.type !== "paragraph") {
+      // A table, list or code block is part of the answer but cannot be
+      // carried as plain text, so stop the pair at the paragraphs.
+      flush();
+    }
+  }
+  flush();
+  return pairs;
+}
+
 interface FAQDetailPageProps {
   params: Promise<{
     slug: string;
@@ -90,7 +126,10 @@ export default async function FAQDetailPage({ params }: FAQDetailPageProps) {
 
   // FAQPage only when there are at least 3 Q&A pairs (see faqPageSchema).
   const faqSchema = faqPageSchema(
-    withSupplementFaqs(faq.faqs, `/faqs/${slug}`),
+    withSupplementFaqs(
+      [...(faq.faqs ?? []), ...faqsFromContent(faq.content)],
+      `/faqs/${slug}`,
+    ),
   );
 
   return (

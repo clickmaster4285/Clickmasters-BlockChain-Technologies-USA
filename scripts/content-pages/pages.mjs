@@ -256,7 +256,7 @@ export const PAGES = [
       "enterprise-blockchain-solutions-seo/05-new-enterprise-blockchain-content.md",
     h1: "Enterprise Blockchain Solutions",
     path: "/services/enterprise-blockchain-solutions",
-    navLabel: "Enterprise Blockchain Development",
+    navLabel: "Enterprise Blockchain Solutions",
     kicker: "Enterprise Blockchain Development",
     breadcrumb: [
       { name: "Home", path: "/" },
@@ -265,7 +265,7 @@ export const PAGES = [
     meta: {
       title: "Enterprise Blockchain Solutions & Development",
       description:
-        "Enterprise blockchain solutions: permissioned Fabric and Besu networks, identity and access, ERP integration, security, scaling and operations.",
+        "Enterprise blockchain solutions for multi-company processes: Fabric and Besu networks, governance, ERP integration, security, delivery and costs.",
     },
     imageDir: "enterprise-blockchain-solutions",
     og: "enterprise-blockchain-solutions-og.webp",
@@ -4167,6 +4167,47 @@ export const PAGES = [
         heading: "Scenario A: Supply chain delivery confirmation",
         file: "hyperledger-fabric-endorsement-policy-design-handover.webp",
         alt: "Key-level endorsement handover for one shipment: the supplier creates the shipment, checked against the chaincode-level policy of any two of supplier, carrier and buyer; in state CREATED the key-level policy requires supplier and carrier peers, so the carrier confirms pickup; in state IN_TRANSIT it requires carrier and buyer peers, so the buyer confirms receipt; in state DELIVERED it requires supplier and buyer peers for corrections or disputes. Each transaction sets the policy for the next write. Illustrative example with invented organizations",
+      },
+    ],
+  },
+  {
+    key: "blog-blockchain-grant-milestone-verification",
+    source:
+      "blog-blockchain-grant-milestone-verification-seo/11-page-content.md",
+    h1: "Blockchain Grant Milestone Verification",
+    path: "/blogs/blockchain-grant-milestone-verification",
+    navLabel: "Grant Milestone Verification",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Blockchain Grant Milestone Verification Guide",
+      description:
+        "How to verify grant milestones on a blockchain: evidence hashes, reviewer quorums, dispute windows, partial releases, contract states and test checklists.",
+    },
+    imageDir: "blogs/blockchain-grant-milestone-verification",
+    og: "og-blockchain-grant-milestone-verification.webp",
+    hero: {
+      file: "blockchain-grant-milestone-verification-hero.webp",
+      alt: "Blockchain grant milestone verification: a grantee submits a versioned evidence bundle, two of three reviewers approve it off-chain, a dispute window passes and only then does the payment contract release the milestone",
+    },
+    images: [
+      {
+        heading: "Designing the Evidence Package",
+        file: "grant-milestone-evidence-architecture.webp",
+        alt: "Grant milestone evidence architecture: reports, enrolment records, site visit notes, photos and expense summaries stay in an access-controlled document store; a salted manifest lists each file and its hash; only the manifest hash, its version and reviewer decisions are recorded on the ledger, and personal data never goes on-chain",
+      },
+      {
+        heading: "The Milestone Lifecycle, From Award to Closeout",
+        file: "grant-milestone-verification-lifecycle.webp",
+        alt: "Grant milestone lifecycle: award, evidence submission, automated checks, reviewer approval or rejection, resubmission of a new evidence version after rejection, dispute window after approval, dispute resolution with full, partial or no approval, release by finance, and closeout or cancellation with a refund to the funder; suspension can pause any stage",
+      },
+      {
+        heading: "Smart Contract Architecture: A Milestone State Machine",
+        file: "grant-milestone-state-machine.webp",
+        alt: "Milestone contract state machine: Pending to Submitted when the grantee submits evidence; Submitted to Approved when reviewer quorum is reached or to Rejected on rejection; Rejected back to Submitted on resubmission; Approved or Rejected to Disputed when challenged; Disputed to Approved or Rejected by the resolver; Approved to Released by the finance role after the dispute window; any state except Released to Cancelled by the program admin",
       },
     ],
   },
