@@ -115,6 +115,7 @@ export type ProcessCTA = {
 };
 
 export type NormalizedProcessEntry = {
+  dateModified?: string;
   id: number;
   slug: string;
   title: string;

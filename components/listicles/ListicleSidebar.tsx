@@ -75,11 +75,24 @@ export default function ListicleSidebar({
               <div className="flex items-center justify-between gap-4 rounded-2xl border border-white/10 bg-white/[0.03] p-4">
                 <span className="inline-flex items-center gap-2">
                   <CalendarDays className="h-4 w-4 text-amber-base" />
-                  Date
+                  Published
                 </span>
                 <strong className="text-amber-base">{item.date}</strong>
               </div>
             )}
+
+            {item.dateModified &&
+              item.dateModified.slice(0, 10) > (item.date ?? "").slice(0, 10) && (
+                <div className="flex items-center justify-between gap-4 rounded-2xl border border-white/10 bg-white/[0.03] p-4">
+                  <span className="inline-flex items-center gap-2">
+                    <CalendarDays className="h-4 w-4 text-amber-base" />
+                    Updated
+                  </span>
+                  <strong className="text-amber-base">
+                    <time dateTime={item.dateModified}>{item.dateModified}</time>
+                  </strong>
+                </div>
+              )}
 
             <div className="flex items-center justify-between gap-4 rounded-2xl border border-white/10 bg-white/[0.03] p-4">
               <span className="inline-flex items-center gap-2">

@@ -86,6 +86,7 @@ export type LocationHero = {
 ========================================================= */
 
 export type LocationEntry = {
+  dateModified?: string;
   id: number | string;
 
   slug: string;

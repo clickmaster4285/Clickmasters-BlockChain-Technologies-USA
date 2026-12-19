@@ -1,4 +1,5 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
+import { withReviewedDate } from "@/lib/reviewed-date";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
@@ -40,7 +41,7 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const item = getToolBySlug(slug);
+  const item = withReviewedDate(getToolBySlug(slug), `/tools/${slug}`);
 
   if (!item) return {};
 
@@ -85,7 +86,7 @@ export default async function SingleToolPage({
 }) {
   const { slug } = await params;
 
-  const item = getToolBySlug(slug);
+  const item = withReviewedDate(getToolBySlug(slug), `/tools/${slug}`);
 
   if (!item) {
     return notFound();

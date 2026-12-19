@@ -1,4 +1,5 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
+import { withReviewedDate } from "@/lib/reviewed-date";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -301,7 +302,7 @@ export async function generateMetadata({
   params,
 }: ResourcePageProps): Promise<Metadata> {
   const { slug } = await params;
-  const item = getResourceBySlug(slug);
+  const item = withReviewedDate(getResourceBySlug(slug), `/resources/${slug}`);
 
   if (!item) return {};
 
@@ -333,7 +334,7 @@ export default async function SingleResourcePage({
   params,
 }: ResourcePageProps) {
   const { slug } = await params;
-  const item = getResourceBySlug(slug);
+  const item = withReviewedDate(getResourceBySlug(slug), `/resources/${slug}`);
 
   if (!item) return notFound();
 

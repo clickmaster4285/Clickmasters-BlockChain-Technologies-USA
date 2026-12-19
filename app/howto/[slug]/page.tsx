@@ -1,4 +1,5 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
+import { withReviewedDate } from "@/lib/reviewed-date";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Navbar } from "@/components/landing/Navbar";
@@ -47,7 +48,7 @@ export async function generateMetadata({
       type: "article",
     });
   }
-  const item = getHowToBySlug(slug);
+  const item = withReviewedDate(getHowToBySlug(slug), `/howto/${slug}`);
 
   if (!item) return {};
 
@@ -73,7 +74,7 @@ export default async function SingleHowToPage({
     );
   }
 
-  const item = getHowToBySlug(slug);
+  const item = withReviewedDate(getHowToBySlug(slug), `/howto/${slug}`);
 
   if (!item) return notFound();
 

@@ -1,4 +1,5 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
+import { withReviewedDate } from "@/lib/reviewed-date";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -56,7 +57,7 @@ export async function generateMetadata({
   params,
 }: TemplatePageProps): Promise<Metadata> {
   const { slug } = await params;
-  const item = getTemplateBySlug(slug);
+  const item = withReviewedDate(getTemplateBySlug(slug), `/templates/${slug}`);
 
   if (!item) {
     return {
@@ -101,7 +102,7 @@ export async function generateMetadata({
 export default async function TemplateSlugPage({ params }: TemplatePageProps) {
   const { slug } = await params;
 
-  const item = getTemplateBySlug(slug);
+  const item = withReviewedDate(getTemplateBySlug(slug), `/templates/${slug}`);
 
   if (!item) {
     notFound();

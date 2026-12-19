@@ -141,6 +141,7 @@ export type PartnerEntry = {
 ========================================================= */
 
 export type NormalizedPartnerEntry = PartnerEntry & {
+  dateModified?: string;
   category: string;
   credibility: string[];
   content: PartnerContentBlock[];

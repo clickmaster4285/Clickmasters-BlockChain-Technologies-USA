@@ -1,6 +1,7 @@
 // app/partners/[slug]/page.tsx
 
 import { createPageMetadata } from "@/lib/cms/page-metadata";
+import { withReviewedDate } from "@/lib/reviewed-date";
 import type { Metadata } from "next";
 
 import { notFound } from "next/navigation";
@@ -44,7 +45,7 @@ export async function generateMetadata({
 }: PartnerPageProps): Promise<Metadata> {
   const { slug } = await params;
 
-  const partner = getPartnerBySlug(slug);
+  const partner = withReviewedDate(getPartnerBySlug(slug), `/partners/${slug}`);
 
   if (!partner) {
     return {
@@ -86,7 +87,7 @@ export async function generateMetadata({
 export default async function PartnerPage({ params }: PartnerPageProps) {
   const { slug } = await params;
 
-  const partner = getPartnerBySlug(slug);
+  const partner = withReviewedDate(getPartnerBySlug(slug), `/partners/${slug}`);
 
   if (!partner) {
     notFound();

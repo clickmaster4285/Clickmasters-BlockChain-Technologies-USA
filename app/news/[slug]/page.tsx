@@ -1,4 +1,5 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
+import { withReviewedDate } from "@/lib/reviewed-date";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Navbar } from "@/components/landing/Navbar";
@@ -32,7 +33,7 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const item = getNewsBySlug(slug);
+  const item = withReviewedDate(getNewsBySlug(slug), `/news/${slug}`);
 
   if (!item) return {};
 
@@ -57,7 +58,7 @@ export default async function SingleNewsPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const item = getNewsBySlug(slug);
+  const item = withReviewedDate(getNewsBySlug(slug), `/news/${slug}`);
 
   if (!item) return notFound();
 

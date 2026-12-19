@@ -138,6 +138,16 @@ export default function CalculatorHero({
                   icon={CalendarDays}
                 />
               )}
+
+              {calculator.dateModified &&
+                calculator.dateModified.slice(0, 10) >
+                  (calculator.date ?? "").slice(0, 10) && (
+                  <MetaItem
+                    label="Updated"
+                    value={formatDate(calculator.dateModified)}
+                    icon={CalendarDays}
+                  />
+                )}
             </div>
           </div>
 

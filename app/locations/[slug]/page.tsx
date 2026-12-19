@@ -1,6 +1,7 @@
 // app/locations/[slug]/page.tsx
 
 import { createPageMetadata } from "@/lib/cms/page-metadata";
+import { withReviewedDate } from "@/lib/reviewed-date";
 import type { Metadata } from "next";
 
 import { notFound } from "next/navigation";
@@ -47,7 +48,7 @@ export async function generateMetadata({
 }: LocationSlugPageProps): Promise<Metadata> {
   const { slug } = await params;
 
-  const location = getLocationBySlug(slug);
+  const location = withReviewedDate(getLocationBySlug(slug), `/locations/${slug}`);
 
   if (!location) {
     return {
@@ -95,7 +96,7 @@ export default async function LocationSlugPage({
 }: LocationSlugPageProps) {
   const { slug } = await params;
 
-  const location = getLocationBySlug(slug);
+  const location = withReviewedDate(getLocationBySlug(slug), `/locations/${slug}`);
 
   if (!location) {
     notFound();

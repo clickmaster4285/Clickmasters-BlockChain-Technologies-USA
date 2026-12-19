@@ -464,6 +464,18 @@ export default function PartnerDetailPage({
                       </span>
                     )}
 
+                    {partner.dateModified &&
+                      partner.dateModified.slice(0, 10) >
+                        (partner.date ?? "").slice(0, 10) && (
+                        <span className="inline-flex items-center gap-2">
+                          <FileText className="h-4 w-4 text-amber-base" />
+                          Updated{" "}
+                          <time dateTime={partner.dateModified}>
+                            {partner.dateModified}
+                          </time>
+                        </span>
+                      )}
+
                     {partner.author && (
                       <span className="inline-flex items-center gap-2">
                         <BadgeCheck className="h-4 w-4 text-amber-base" />

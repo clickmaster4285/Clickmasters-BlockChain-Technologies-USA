@@ -445,6 +445,18 @@ export default function LocationDetailPage({
                       </span>
                     )}
 
+                    {location.dateModified &&
+                      location.dateModified.slice(0, 10) >
+                        (location.date ?? "").slice(0, 10) && (
+                        <span className="inline-flex items-center gap-2">
+                          <FileText className="h-4 w-4 text-amber-base" />
+                          Updated{" "}
+                          <time dateTime={location.dateModified}>
+                            {location.dateModified}
+                          </time>
+                        </span>
+                      )}
+
                     {location.author && (
                       <span className="inline-flex items-center gap-2">
                         <BadgeCheck className="h-4 w-4 text-amber-base" />

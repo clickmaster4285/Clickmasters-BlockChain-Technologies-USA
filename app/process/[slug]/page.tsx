@@ -1,6 +1,7 @@
 // app/process/[slug]/page.tsx
 
 import { createPageMetadata } from "@/lib/cms/page-metadata";
+import { withReviewedDate } from "@/lib/reviewed-date";
 import type { Metadata } from "next";
 
 import { notFound } from "next/navigation";
@@ -51,7 +52,7 @@ export async function generateMetadata({
       type: "website",
     });
   }
-  const process = getProcessBySlug(slug);
+  const process = withReviewedDate(getProcessBySlug(slug), `/process/${slug}`);
 
   if (!process) {
     return createPageMetadata({
@@ -85,7 +86,7 @@ export default async function ProcessSlugPage({
       />
     );
   }
-  const process = getProcessBySlug(slug);
+  const process = withReviewedDate(getProcessBySlug(slug), `/process/${slug}`);
 
   if (!process) {
     notFound();

@@ -78,6 +78,7 @@ export type CalculatorHero = {
 };
 
 export type CalculatorData = {
+  dateModified?: string;
   id: number;
   slug: string;
   title: string;

@@ -1,4 +1,5 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
+import { withReviewedDate } from "@/lib/reviewed-date";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Navbar } from "@/components/landing/Navbar";
@@ -44,7 +45,7 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const article = getComparisonArticleBySlug(slug);
+  const article = withReviewedDate(getComparisonArticleBySlug(slug), `/comparison/${slug}`);
 
   if (!article) return {};
 
@@ -79,7 +80,7 @@ export default async function SingleComparisonPage({
 }) {
   const { slug } = await params;
 
-  const article = getComparisonArticleBySlug(slug);
+  const article = withReviewedDate(getComparisonArticleBySlug(slug), `/comparison/${slug}`);
 
   if (!article) return notFound();
 

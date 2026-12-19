@@ -1,4 +1,5 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
+import { withReviewedDate } from "@/lib/reviewed-date";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Navbar } from "@/components/landing/Navbar";
@@ -44,7 +45,7 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const item = getListicleBySlug(slug);
+  const item = withReviewedDate(getListicleBySlug(slug), `/listicles/${slug}`);
 
   if (!item) return {};
 
@@ -76,7 +77,7 @@ export default async function SingleListiclePage({
 }) {
   const { slug } = await params;
 
-  const item = getListicleBySlug(slug);
+  const item = withReviewedDate(getListicleBySlug(slug), `/listicles/${slug}`);
 
   if (!item) return notFound();
 
