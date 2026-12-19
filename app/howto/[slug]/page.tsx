@@ -106,7 +106,7 @@ export default async function SingleHowToPage({
 
         <section className="site-container relative px-4 sm:px-6 lg:px-8">
           <nav className="mb-6 flex flex-wrap items-center gap-2 text-sm text-silver">
-            <Link href="/" className="hover:text-amber-base">
+            <Link href="/" prefetch={false} className="hover:text-amber-base">
               Home
             </Link>
             <span>/</span>

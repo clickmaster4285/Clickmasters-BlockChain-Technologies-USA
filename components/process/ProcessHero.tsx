@@ -158,6 +158,7 @@ export default function ProcessHero({
         >
           <Link
             href="/"
+            prefetch={false}
             className="transition-colors duration-300 hover:text-amber-base"
           >
             Home

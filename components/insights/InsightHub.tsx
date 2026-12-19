@@ -100,6 +100,7 @@ export default function InsightHub({
                 <li>
                   <Link
                     href="/"
+                    prefetch={false}
                     className="transition-colors hover:text-amber-light"
                   >
                     Home

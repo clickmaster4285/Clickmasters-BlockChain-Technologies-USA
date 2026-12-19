@@ -631,6 +631,7 @@ export function getCalculatorSchemas(calculator: CalculatorData) {
       path: getCalculatorHref(slug),
       image: calculator.image,
       datePublished: calculator.date || undefined,
+      dateModified: calculator.dateModified,
       author: calculator.author,
     }),
     faqSchema: faqPageSchema(calculator.faqs),

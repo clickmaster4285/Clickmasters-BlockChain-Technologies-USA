@@ -676,7 +676,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
               aria-label="Breadcrumb"
               className="flex flex-wrap items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-slate-400"
             >
-              <Link href="/" className="hover:text-[var(--cs-accent)]">
+              <Link href="/" prefetch={false} className="hover:text-[var(--cs-accent)]">
                 Home
               </Link>
               <ChevronRight className="h-3 w-3" />

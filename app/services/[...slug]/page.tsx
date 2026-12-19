@@ -96,7 +96,7 @@ function ContentLibraryPage({ title }: { title: string }) {
             className="mb-8 flex flex-wrap items-center gap-2 text-sm text-slate-600"
             aria-label="Breadcrumb"
           >
-            <Link href="/" className="hover:text-amber-800">
+            <Link href="/" prefetch={false} className="hover:text-amber-800">
               Home
             </Link>
             <span aria-hidden="true">/</span>
@@ -452,7 +452,7 @@ export default async function ServicePage({
             className="mb-6 flex items-center gap-2 text-sm text-silver-mid"
             aria-label="Breadcrumb"
           >
-            <Link href="/" className="hover:text-amber-base transition-colors">
+            <Link href="/" prefetch={false} className="hover:text-amber-base transition-colors">
               Home
             </Link>
             <span aria-hidden="true">/</span>

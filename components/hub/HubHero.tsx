@@ -61,6 +61,7 @@ export default function HubHero({
             <li>
               <Link
                 href="/"
+                prefetch={false}
                 className="transition-colors hover:text-amber-light"
               >
                 Home

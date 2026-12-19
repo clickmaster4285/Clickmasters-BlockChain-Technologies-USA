@@ -134,7 +134,7 @@ export default function BlogIndexPage() {
             <nav aria-label="Breadcrumb" className="mb-6">
               <ol className="flex items-center gap-1.5 text-sm text-slate-400">
                 <li>
-                  <Link href="/" className="transition-colors hover:text-amber-light">
+                  <Link href="/" prefetch={false} className="transition-colors hover:text-amber-light">
                     Home
                   </Link>
                 </li>

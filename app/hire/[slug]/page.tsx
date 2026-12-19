@@ -319,7 +319,7 @@ export default async function HireDetailPage({ params }: HireDetailPageProps) {
             aria-label="Breadcrumb"
             className="mb-7 flex flex-wrap items-center gap-2 text-sm text-silver"
           >
-            <Link href="/" className="transition-colors hover:text-amber-base">
+            <Link href="/" prefetch={false} className="transition-colors hover:text-amber-base">
               Home
             </Link>
 

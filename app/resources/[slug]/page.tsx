@@ -383,7 +383,7 @@ export default async function SingleResourcePage({
 
         <section className="container relative mx-auto max-w-7xl px-4 sm:px-6">
           <nav className="mb-6 flex flex-wrap items-center gap-2 text-sm text-silver">
-            <Link href="/" className="hover:text-amber-base">
+            <Link href="/" prefetch={false} className="hover:text-amber-base">
               Home
             </Link>
             <span>/</span>

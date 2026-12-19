@@ -132,6 +132,7 @@ export function Footer() {
           <div className="max-w-md">
             <Link
               href="/"
+              prefetch={false}
               aria-label="ClickMasters home"
               className="inline-block"
             >
