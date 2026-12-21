@@ -249,6 +249,8 @@ const pages: ContentPageData[] = [
   require("./blog-cross-chain-yield-aggregator-architecture.json"),
   require("./blog-permissioned-blockchain-governance-hyperledger-fabric.json"),
   require("./blog-crypto-exchange-custody-architecture.json"),
+  require("./blog-food-provenance-tracking-blockchain.json"),
+  require("./blog-tokenized-private-equity-architecture.json"),
 ];
 /* eslint-enable @typescript-eslint/no-require-imports */
 

@@ -4657,6 +4657,89 @@ export const PAGES = [
     ],
   },
   {
+    key: "blog-food-provenance-tracking-blockchain",
+    source: "blog-food-provenance-tracking-blockchain-seo/11-page-content.md",
+    h1: "Food Provenance Tracking on Blockchain",
+    path: "/blogs/food-provenance-tracking-blockchain",
+    navLabel: "Food Provenance Tracking on Blockchain",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Food Provenance Tracking on Blockchain",
+      description:
+        "How food provenance tracking works on blockchain: lot graphs, EPCIS events, chain-of-custody claims, targeted recalls, farm data ownership and accuracy.",
+    },
+    imageDir: "blogs/food-provenance-tracking-blockchain",
+    og: "og-food-provenance-tracking-blockchain.webp",
+    hero: {
+      file: "food-provenance-tracking-hero.webp",
+      alt: "Food provenance tracking: farm harvest lots are packed, transformed into finished product lots, distributed and received at stores, with each event signed by the party that performed it and linked on a shared lot graph",
+    },
+    images: [
+      {
+        heading: "Transformation and Commingling: Where Provenance Breaks",
+        file: "chain-of-custody-models.webp",
+        alt: "Five chain-of-custody models from ISO 22095: identity preserved and segregated allow no mixing with material lacking the characteristic; controlled blending, mass balance and book and claim allow mixing under rules, so the claim moves from each unit to a share, a balanced quantity or a certificate",
+      },
+      {
+        heading: "Immutability Is Not Accuracy",
+        file: "immutability-vs-accuracy.webp",
+        alt: "Immutability is not accuracy: a ledger guarantees records are unaltered, signed and consistent with rules, while accuracy comes from controls where data enters: capture at the source, confirmation by the next party, plausibility checks and independent audits and tests",
+      },
+      {
+        heading:
+          "Worked Example: Tracing One Salad Kit Lot from Field to Shelf",
+        file: "salad-kit-lot-graph.webp",
+        alt: "Illustrative salad kit lot graph: romaine from Farm A (enrolled) and Farm B is blended into kit lot K-1, romaine from Farm C into kit lot K-2; K-1 cannot carry the regenerative claim because Farm B's lot has no credential, and a positive test on Farm B's lot traces forward only to K-1, one distribution center and twelve stores",
+      },
+    ],
+  },
+  {
+    key: "blog-tokenized-private-equity-architecture",
+    source: "blog-tokenized-private-equity-architecture-seo/11-page-content.md",
+    h1: "Tokenized Private Equity Architecture",
+    path: "/blogs/tokenized-private-equity-architecture",
+    navLabel: "Tokenized Private Equity Architecture",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Tokenized Private Equity Architecture",
+      description:
+        "Tokenized private equity architecture: fund interests vs company equity, cap tables, investor rights, transfer controls, ESOPs and exit distributions.",
+    },
+    imageDir: "blogs/tokenized-private-equity-architecture",
+    og: "og-tokenized-private-equity-architecture.webp",
+    hero: {
+      file: "tokenized-private-equity-hero.webp",
+      alt: "Tokenized private equity architecture: a fund register and an SPV each hold shares recorded on a company stock ledger by share class, each record authoritative for its own instrument and governed by the legal agreements",
+    },
+    images: [
+      {
+        heading:
+          "Reference Architecture: Registers, Identity and the Record of Truth",
+        file: "three-register-architecture.webp",
+        alt: "Reference architecture: one investor identity registry feeds compliance modules for every instrument; the fund register, SPV token and company class tokens each keep their own authoritative record, linked to off-chain documents by hash and reconciled daily against the legal register",
+      },
+      {
+        heading: "Representing Investor Rights in Smart Contracts",
+        file: "investor-rights-treatment.webp",
+        alt: "Investor rights mapped to treatment: transfer consent, first refusal, eligibility and holder limits are enforced on-chain; distributions, votes and pro rata entitlements are recorded on-chain; information rights, board seats and protective provisions stay off-chain with outcomes recorded",
+      },
+      {
+        heading:
+          "Worked Example: One Venture Investment Across Three Records",
+        file: "exit-distribution-layers.webp",
+        alt: "Illustrative exit across layers: sale proceeds are allocated across the company's share classes by its charter, paid to the fund and the SPV; the SPV allocates to token holders at a record date, and the fund runs its waterfall to LPs; each layer reconciles before the next is paid",
+      },
+    ],
+  },
+  {
     key: "blog-medical-device-traceability-data-validation",
     source:
       "blog-medical-device-traceability-data-validation-seo/11-page-content.md",

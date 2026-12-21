@@ -312,6 +312,7 @@ Our [asset tokenization cost guide](/cost/asset-tokenization-cost) explains what
 - [REIT tokenization](/services/blockchain-reit-tokenization) for fund-level property structures.
 - [Tokenized fund distribution waterfalls](/blogs/tokenized-fund-distribution-waterfall) for the equity side: preferred return, GP catch-up, carried interest and clawback in private funds.
 - [Tokenized private credit platform design](/blogs/tokenized-private-credit-platform-design) for the lending side: origination, loan-level repayment accounting and the rights each tranche carries.
+- [Tokenized private equity architecture](/blogs/tokenized-private-equity-architecture) for multi-class equity across fund, SPV and company layers.
 - [Asset tokenization legal structure](/process/asset-tokenization-legal-structure) for how the legal wrapper and the token fit together.
 - [Hire a security token developer](/hire/hire-security-token-developer) if you are building the team yourself.
 - [Blockchain regulatory glossary](/glossary/regulatory-glossary) for terms such as accredited investor and Regulation S.

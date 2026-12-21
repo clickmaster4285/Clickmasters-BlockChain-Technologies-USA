@@ -241,6 +241,7 @@ Our [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) lists a
 - [Blockchain development for energy](/industries/blockchain-development-energy) for carbon credit and renewable certificate platforms.
 - [Commodity tokenization](/services/commodity-tokenization) for custody-backed tokens of commodities and environmental credits.
 - [Blockchain for food and beverage companies](/services/blockchain-development-food-safety) for FSMA traceability and product claims.
+- [Food provenance tracking on blockchain](/blogs/food-provenance-tracking-blockchain) for carrying regenerative claims through processing under each chain-of-custody model.
 - [Blockchain development for supply chain](/industries/blockchain-development-supply-chain) for multi-tier supplier records.
 - [Blockchain oracle integration](/process/blockchain-oracle-integration) for lab, sensor and satellite data feeds.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned ledgers shared between companies.

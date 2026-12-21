@@ -1460,6 +1460,58 @@ export const blogs: BlogMeta[] = [
       },
     ],
   },
+  {
+    slug: "food-provenance-tracking-blockchain",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-21",
+    readMinutes: 20,
+    excerpt:
+      "How to trace food from farm to retail through packing, blending and distribution: lot graphs, EPCIS events, chain-of-custody models for claims, targeted recalls, farm data ownership and why an immutable record is not an accurate one.",
+    services: [
+      {
+        label: "Food Safety Blockchain",
+        href: "/services/blockchain-development-food-safety",
+        desc: "FSMA 204 lot codes and records.",
+      },
+      {
+        label: "Regenerative Agriculture",
+        href: "/services/blockchain-regenerative-agriculture",
+        desc: "Practice and soil carbon evidence.",
+      },
+      {
+        label: "Data Marketplace Platform",
+        href: "/services/blockchain-data-marketplace-platform",
+        desc: "Licensed, controlled data sharing.",
+      },
+    ],
+  },
+  {
+    slug: "tokenized-private-equity-architecture",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-21",
+    readMinutes: 20,
+    excerpt:
+      "How fund interests, SPVs and company equity fit together when private equity is tokenized: which record is legal, investor rights in contracts, transfer workflows, multi-class equity, ESOPs and one exit traced across three registers.",
+    services: [
+      {
+        label: "PE and VC Fund Tokenization",
+        href: "/services/blockchain-private-equity-venture-capital",
+        desc: "LP interests, holder caps, registers.",
+      },
+      {
+        label: "ESOP Tokenization",
+        href: "/services/employee-stock-option-tokenization-esop",
+        desc: "Grants, vesting and the stock ledger.",
+      },
+      {
+        label: "Multi-Tranche Architecture",
+        href: "/services/asset-tokenization-multi-tranche-architecture",
+        desc: "Class and tranche tokens, waterfalls.",
+      },
+    ],
+  },
 ];
 
 export const getBlogBySlug = (slug: string) =>

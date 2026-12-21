@@ -256,6 +256,7 @@ Our [asset tokenization cost guide](/cost/asset-tokenization-cost) lists develop
 
 - [Asset tokenization platform](/services/asset-tokenization-platform) for tokenized funds, real estate and other investor-facing securities.
 - [Asset tokenization legal structure](/process/asset-tokenization-legal-structure) for how offerings and SPVs are set up.
+- [Tokenized private equity architecture](/blogs/tokenized-private-equity-architecture) for where employee equity sits beside preferred series, SPVs and fund investors on a tokenized cap table.
 - [Asset tokenization cost](/cost/asset-tokenization-cost) for the full price ranges.
 - [How to launch a token](/howto/how-to-launch-a-token) for tokenomics and vesting for team and investor allocations at launch.
 - [Token vesting attack vectors](/services/defi-vesting-attack-vectors) for the security patterns vesting contracts need.
