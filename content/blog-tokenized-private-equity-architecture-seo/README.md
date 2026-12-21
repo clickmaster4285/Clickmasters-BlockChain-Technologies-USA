@@ -28,6 +28,6 @@
 
 ## Owner decisions
 
-1. Keyword volumes, difficulty and CPC were not measured: the Ubersuggest connector is unavailable in this session.
+1. Keyword volumes, difficulty and CPC were not measured (Ubersuggest sign-in refused). Demand was checked with Google autocomplete instead; see 00.
 2. The brief's title direction ("Private Equity Tokenization Architecture: Digitizing Fund Interests…") overlaps the PE/VC service, whose H1 owns "private equity and venture capital fund tokenization". The blog targets "tokenized private equity" with the cross-layer angle (fund, SPV, company cap table) and links to the service for fund-level rules.
 3. Back-links were added despite "do not rewrite service pages", following the owner's standing preference. Remove them if not wanted.

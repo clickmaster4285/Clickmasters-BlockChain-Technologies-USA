@@ -4,7 +4,7 @@ import { C, frame, box, text, pill, arrow, rect, timeline } from "../lib.mjs";
 // Images are written to public/images/blogs/permissioned-blockchain-governance-hyperledger-fabric/.
 // Diagrams only: no vendor logos. Signature defaults follow the Hyperledger Fabric
 // "Updating a channel configuration" documentation.
-const K = "Guide · Permissioned Blockchain Governance";
+const K = "Guide · Hyperledger Fabric Governance";
 const BLUE = { fill: "rgba(96,165,250,0.14)", color: C.blue };
 const GREEN = { fill: "rgba(52,211,153,0.12)", color: C.green };
 
@@ -19,19 +19,24 @@ export default {
       alt: "Permissioned blockchain governance: a consortium decision recorded in the agreement becomes a channel configuration change, which Fabric accepts only when the required organization admins have signed it",
       svg: () => {
         let body = "";
-        body += text(80, 200, "Permissioned blockchain", {
+        body += text(80, 200, "Hyperledger Fabric", {
           size: 50,
           weight: 700,
         });
-        body += text(80, 262, "governance on Fabric", {
+        body += text(80, 262, "governance", {
           size: 50,
           weight: 700,
           fill: C.amber,
         });
-        body += text(80, 320, "Membership, identity and change control", {
-          size: 23,
-          fill: C.muted,
-        });
+        body += text(
+          80,
+          320,
+          "Permissioned membership, identity and change control",
+          {
+            size: 23,
+            fill: C.muted,
+          },
+        );
         [
           "Who must sign",
           "Onboarding and removal",
@@ -251,21 +256,26 @@ export default {
       file: "og-permissioned-blockchain-governance-hyperledger-fabric.webp",
       og: true,
       placement: "OG / social image (1200×630, not rendered on page)",
-      alt: "Permissioned blockchain governance on Hyperledger Fabric: membership, identity and change control",
+      alt: "Hyperledger Fabric governance: permissioned membership, identity and change control",
       svg: () => {
-        let body = text(80, 200, "Permissioned blockchain", {
+        let body = text(80, 200, "Hyperledger Fabric", {
           size: 52,
           weight: 700,
         });
-        body += text(80, 264, "governance on Fabric", {
+        body += text(80, 264, "governance", {
           size: 52,
           weight: 700,
           fill: C.amber,
         });
-        body += text(80, 324, "Membership, identity and change control", {
-          size: 22,
-          fill: C.muted,
-        });
+        body += text(
+          80,
+          324,
+          "Permissioned membership, identity and change control",
+          {
+            size: 22,
+            fill: C.muted,
+          },
+        );
         ["Who must sign", "Revocation", "Upgrades"].forEach((l, i) => {
           body += pill(80 + i * 320, 390, l, { size: 15, w: 300 });
         });

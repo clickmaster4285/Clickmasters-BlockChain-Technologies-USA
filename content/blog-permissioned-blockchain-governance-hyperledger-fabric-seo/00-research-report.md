@@ -48,3 +48,19 @@ Searches: "permissioned blockchain governance framework Hyperledger Fabric"; "Hy
 ## 4. Angle
 
 The brief's title direction ("Enterprise Blockchain Governance: …") is the governance service's head term and overlaps the banks blog. The blog instead owns "permissioned blockchain governance" with the enforcement angle: how agreed decisions become Fabric policies, signatures, certificate actions and runbooks.
+
+
+## Keyword demand evidence (Google autocomplete, US, 21 Dec 2026)
+
+Ubersuggest was unavailable (sign-in refused), so demand was checked with Google's public autocomplete (suggestqueries.google.com, hl=en, gl=us). Autocomplete shows queries real users type; it gives **no volumes or difficulty**. "No suggestions" means demand too low to appear, not zero.
+
+#### permissioned blockchain governance
+- (no suggestions)
+
+#### hyperledger fabric governance
+- hyperledger fabric governance
+
+#### blockchain consortium governance
+- (no suggestions)
+
+Decision: retargeted 21 Dec. "Permissioned blockchain governance" returned no suggestions; **hyperledger fabric governance** is confirmed. H1, meta title, description, intro and the first FAQ updated; slug kept. No other page targets the phrase.
