@@ -177,6 +177,7 @@ You own the code, the descriptors, the developer and partner accounts, and the k
 - [Multisig vs MPC vs hardware wallets](/comparison/multisig-vs-hardware-vs-mpc-wallet) for choosing a custody model.
 - [Crypto wallet key management](/process/crypto-wallet-key-management) for HSMs, key ceremonies and recovery.
 - [Crypto exchange cold storage](/services/crypto-exchange-cold-storage) for exchange reserves.
+- [Crypto exchange custody architecture](/blogs/crypto-exchange-custody-architecture) for where approver devices sit among hot, warm and cold tiers.
 - [DApp development](/services/dapp-development) for wallet connections in dApps.
 - [How to build a crypto wallet](/howto/how-to-build-crypto-wallet) for the build sequence.
 

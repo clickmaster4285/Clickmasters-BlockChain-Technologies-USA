@@ -6338,6 +6338,11 @@ const rawServices: RawService[] = [
         href: "/blogs/institutional-crypto-exchange-architecture",
         desc: "Order entry, drop copy, pre-trade risk controls, RFQ and off-exchange settlement for institutional clients.",
       },
+      {
+        label: "Crypto exchange custody architecture",
+        href: "/blogs/crypto-exchange-custody-architecture",
+        desc: "Wallet segregation, signing trust models, withdrawal controls and the custody evidence institutions ask for.",
+      },
     ],
     cta: {
       text: "Book a Free Strategy Call →",
@@ -6525,7 +6530,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Cold Storage Withdrawal Procedure",
         content:
-          "STANDARD COLD WITHDRAWAL PROCEDURE\n\nTrigger: Hot wallet balance falls below 2% of total assets\n\nStep 1 — Request initiation\n- Treasury operations creates withdrawal request\n- Documents: amount, destination (hot wallet address), business justification\n- Requires sign-off from: CFO or CEO + Compliance Officer\n- 24-hour waiting period begins\n\nStep 2 — Signer notification (after 24 hours)\n- All M-of-N signers notified via secure channel (Signal or encrypted email)\n- Each signer independently verifies: destination address matches known hot wallet, amount is within expected range, no active security incident\n\nStep 3 — Transaction construction\n- Transaction constructed on air-gapped device by one signer\n- Transaction exported via QR code or USB to signing device\n- Never connected to internet\n\nStep 4 — Independent verification (each signer)\n- Each signer independently verifies transaction details on their device display\n- Any signer can veto if details do not match expectations\n\nStep 5 — Signing session\n- M signers gather (physically or via secure video with hardware device shown on camera)\n- Each signs independently on their hardware device\n- Signatures combined (for multi-sig) or transaction assembled from partial signatures (for MPC)\n\nStep 6 — Broadcast\n- Signed transaction exported from air-gapped environment\n- Broadcast to network via online computer\n- Confirmation monitored until sufficient confirmations\n\nStep 7 — Reconciliation\n- Post-withdrawal balance verified on-chain\n- Records updated in treasury management system\n- Incident report filed (even for routine withdrawals — creates audit trail)\n\nTARGET MAXIMUM FREQUENCY: Monthly or less for major cold→hot transfers",
+          "STANDARD COLD WITHDRAWAL PROCEDURE\n\nTrigger: Hot wallet balance falls below its refill threshold (a currency amount set per asset from expected withdrawals)\n\nStep 1 — Request initiation\n- Treasury operations creates withdrawal request\n- Documents: amount, destination (hot wallet address), business justification\n- Requires sign-off from: CFO or CEO + Compliance Officer\n- 24-hour waiting period begins\n\nStep 2 — Signer notification (after 24 hours)\n- All M-of-N signers notified via secure channel (Signal or encrypted email)\n- Each signer independently verifies: destination address matches known hot wallet, amount is within expected range, no active security incident\n\nStep 3 — Transaction construction\n- Transaction constructed on air-gapped device by one signer\n- Transaction exported via QR code or USB to signing device\n- Never connected to internet\n\nStep 4 — Independent verification (each signer)\n- Each signer independently verifies transaction details on their device display\n- Any signer can veto if details do not match expectations\n\nStep 5 — Signing session\n- M signers gather (physically or via secure video with hardware device shown on camera)\n- Each signs independently on their hardware device\n- Signatures combined (for multi-sig) or transaction assembled from partial signatures (for MPC)\n\nStep 6 — Broadcast\n- Signed transaction exported from air-gapped environment\n- Broadcast to network via online computer\n- Confirmation monitored until sufficient confirmations\n\nStep 7 — Reconciliation\n- Post-withdrawal balance verified on-chain\n- Records updated in treasury management system\n- Incident report filed (even for routine withdrawals — creates audit trail)\n\nTARGET MAXIMUM FREQUENCY: Monthly or less for major cold→hot transfers",
       },
       {
         type: "text",
@@ -6545,6 +6550,13 @@ const rawServices: RawService[] = [
         question: "How often should cold wallet balances be verified?",
         answer:
           "On-chain balance verification: daily (automated, compares expected vs actual balance). Physical signer access verification: quarterly. Full signing procedure test: semi-annually. Third-party proof-of-reserves audit: annually. FTX failed not because cold storage was technically broken but because customer assets were lent out without customer knowledge — on-chain verification alone cannot detect off-chain misuse of hot wallet assets.",
+      },
+    ],
+    relatedGuides: [
+      {
+        label: "Crypto exchange custody architecture",
+        href: "/blogs/crypto-exchange-custody-architecture",
+        desc: "How cold storage fits with hot and warm tiers, withdrawal controls, replenishment and reconciliation.",
       },
     ],
     cta: {
@@ -7655,6 +7667,11 @@ const rawServices: RawService[] = [
         href: "/blogs/hyperledger-fabric-endorsement-policy-design",
         desc: "How consortium decision rights become chaincode, collection and key-level endorsement policies.",
       },
+      {
+        label: "Permissioned blockchain governance on Hyperledger Fabric",
+        href: "/blogs/permissioned-blockchain-governance-hyperledger-fabric",
+        desc: "Who must sign each channel change, onboarding, certificate revocation, removal, chaincode upgrades and ordering-service governance.",
+      },
     ],
     cta: {
       text: "Book a Free Strategy Call →",
@@ -7770,6 +7787,11 @@ const rawServices: RawService[] = [
         label: "Hyperledger Fabric endorsement policy design",
         href: "/blogs/hyperledger-fabric-endorsement-policy-design",
         desc: "How to turn the rules for which members must approve a transaction into chaincode, collection and key-level endorsement policies.",
+      },
+      {
+        label: "Permissioned blockchain governance on Hyperledger Fabric",
+        href: "/blogs/permissioned-blockchain-governance-hyperledger-fabric",
+        desc: "Who must sign each channel change, onboarding, certificate revocation, removal, chaincode upgrades and ordering-service governance.",
       },
     ],
     cta: {

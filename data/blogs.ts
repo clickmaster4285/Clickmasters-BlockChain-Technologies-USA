@@ -1408,6 +1408,58 @@ export const blogs: BlogMeta[] = [
       },
     ],
   },
+  {
+    slug: "permissioned-blockchain-governance-hyperledger-fabric",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-21",
+    readMinutes: 18,
+    excerpt:
+      "How a permissioned Hyperledger Fabric network enforces consortium decisions: who signs config changes, onboarding, certificate revocation, removal, chaincode upgrades and ordering-service governance.",
+    services: [
+      {
+        label: "Enterprise Blockchain Governance",
+        href: "/services/enterprise-blockchain-governance",
+        desc: "Consortium structures, documents, admission and exit.",
+      },
+      {
+        label: "Hyperledger Fabric Network Setup",
+        href: "/services/hyperledger-fabric-network-setup",
+        desc: "CAs, peers, ordering nodes and Kubernetes.",
+      },
+      {
+        label: "Enterprise Blockchain Solutions",
+        href: "/services/enterprise-blockchain-solutions",
+        desc: "Permissioned network design and delivery.",
+      },
+    ],
+  },
+  {
+    slug: "crypto-exchange-custody-architecture",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-21",
+    readMinutes: 17,
+    excerpt:
+      "How an exchange holds, moves and accounts for crypto: hot, warm and cold wallet tiers, HSM, hardware wallet, multisig and MPC trust models, withdrawal controls, replenishment and reconciliation.",
+    services: [
+      {
+        label: "Crypto Exchange Cold Storage",
+        href: "/services/crypto-exchange-cold-storage",
+        desc: "Key ceremonies, cold withdrawals, audits.",
+      },
+      {
+        label: "Hardware Wallet Integration",
+        href: "/services/hardware-wallet-integration",
+        desc: "Approver devices and clear signing.",
+      },
+      {
+        label: "Institutional Exchange Features",
+        href: "/services/crypto-exchange-institutional-features",
+        desc: "Sub-accounts, FIX and prime workflows.",
+      },
+    ],
+  },
 ];
 
 export const getBlogBySlug = (slug: string) =>

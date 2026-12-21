@@ -247,6 +247,8 @@ const pages: ContentPageData[] = [
   require("./blog-seedless-crypto-wallet-architecture.json"),
   require("./blog-nft-royalty-smart-contracts.json"),
   require("./blog-cross-chain-yield-aggregator-architecture.json"),
+  require("./blog-permissioned-blockchain-governance-hyperledger-fabric.json"),
+  require("./blog-crypto-exchange-custody-architecture.json"),
 ];
 /* eslint-enable @typescript-eslint/no-require-imports */
 

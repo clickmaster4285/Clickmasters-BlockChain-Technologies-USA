@@ -4576,6 +4576,87 @@ export const PAGES = [
     ],
   },
   {
+    key: "blog-permissioned-blockchain-governance-hyperledger-fabric",
+    source:
+      "blog-permissioned-blockchain-governance-hyperledger-fabric-seo/11-page-content.md",
+    h1: "Permissioned Blockchain Governance on Hyperledger Fabric",
+    path: "/blogs/permissioned-blockchain-governance-hyperledger-fabric",
+    navLabel: "Permissioned Blockchain Governance",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Permissioned Blockchain Governance",
+      description:
+        "How to govern a permissioned Hyperledger Fabric network: who signs config changes, onboarding, certificate revocation, removal and chaincode upgrades.",
+    },
+    imageDir: "blogs/permissioned-blockchain-governance-hyperledger-fabric",
+    og: "og-permissioned-blockchain-governance-hyperledger-fabric.webp",
+    hero: {
+      file: "permissioned-blockchain-governance-hero.webp",
+      alt: "Permissioned blockchain governance: a consortium decision recorded in the agreement becomes a channel configuration change, which Fabric accepts only when the required organization admins have signed it",
+    },
+    images: [
+      {
+        heading: "Who Must Sign: Mapping Decisions to Fabric Policies",
+        file: "fabric-decision-rights-defaults.webp",
+        alt: "Default Hyperledger Fabric signatures by kind of change: admitting or removing a member, changing access control lists and approving chaincode need a majority of application organization admins; an organization's own admin certificates, anchor peers and revocation list need only that organization's admin; ordering parameters and consenters need a majority of ordering organization admins; channel-wide values need majorities of both",
+      },
+      {
+        heading: "Change Control: How a Configuration Update Actually Happens",
+        file: "fabric-governed-change-procedure.webp",
+        alt: "A governed Fabric configuration change in five steps: request with the configuration diff and the agreement clause that authorizes it, review in a test channel and against the agreement, collect admin signatures, submit and verify the new configuration, and record the request, approvals and configuration block together",
+      },
+      {
+        heading: "Membership Lifecycle: Onboarding, Revocation and Removal",
+        file: "fabric-membership-lifecycle.webp",
+        alt: "Membership lifecycle on a Fabric channel: onboarding adds the member's MSP after its agreement and checks are complete; revocation needs the member's CA to publish a revocation list to its nodes' local MSPs and to every channel MSP; removal first updates endorsement policies, settles data retention and removes ordering nodes one at a time, then takes the organization out of the channel",
+      },
+    ],
+  },
+  {
+    key: "blog-crypto-exchange-custody-architecture",
+    source: "blog-crypto-exchange-custody-architecture-seo/11-page-content.md",
+    h1: "Crypto Exchange Custody Architecture",
+    path: "/blogs/crypto-exchange-custody-architecture",
+    navLabel: "Crypto Exchange Custody Architecture",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Crypto Exchange Custody Architecture",
+      description:
+        "How crypto exchange custody architecture works: hot, warm and cold wallet tiers, signing models, withdrawal controls, replenishment and reconciliation.",
+    },
+    imageDir: "blogs/crypto-exchange-custody-architecture",
+    og: "og-crypto-exchange-custody-architecture.webp",
+    hero: {
+      file: "crypto-exchange-custody-architecture-hero.webp",
+      alt: "Crypto exchange custody architecture: customer deposits sweep toward safer tiers, while every movement from cold to warm and warm to hot needs approval, and reconciliation checks on-chain balances against the customer ledger",
+    },
+    images: [
+      {
+        heading: "Hot, Warm and Cold Wallet Roles",
+        file: "custody-tier-flows.webp",
+        alt: "Flows between custody tiers: deposit addresses sweep only to the exchange's own wallets, excess hot funds sweep back to warm and cold automatically, while cold-to-warm and warm-to-hot refills go only to registered exchange wallets and need approval; only the hot tier pays customers, within signer-enforced limits",
+      },
+      {
+        heading: "Withdrawal Workflows and Risk-Based Controls",
+        file: "withdrawal-control-pipeline.webp",
+        alt: "Withdrawal control pipeline: account checks, destination checks and risk scoring feed a routing decision; the signer then enforces its own per-transaction, velocity and balance limits before broadcast and monitoring, so a wrong decision upstream is still caught",
+      },
+      {
+        heading: "Wallet Reconciliation and Internal Accounting",
+        file: "custody-reconciliation-checks.webp",
+        alt: "Custody reconciliation: on-chain balances across all customer wallets and tiers plus sub-custodian holdings must cover customer balances in the internal ledger; every on-chain movement must match a ledger event, in-flight items are tracked separately, and unmatched items go to investigation",
+      },
+    ],
+  },
+  {
     key: "blog-medical-device-traceability-data-validation",
     source:
       "blog-medical-device-traceability-data-validation-seo/11-page-content.md",

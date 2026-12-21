@@ -547,7 +547,7 @@ const processData = [
     title:
       "Crypto Wallet Key Management — HSM, MPC, and Multi-Signature Architecture for Production Systems",
     excerpt:
-      "Private key management is where most crypto exchange and custodial wallet hacks originate. The $4.5 billion in exchange hacks trace almost entirely to key management failures.",
+      "Private key management is where most crypto exchange and custodial wallet hacks originate.",
     category: "Technical",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -558,7 +558,7 @@ const processData = [
       title:
         "Crypto Wallet Key Management — HSM, MPC, and Multi-Signature Architecture for Production Systems",
       description:
-        "Private key management is where most crypto exchange and custodial wallet hacks originate. The $4.5 billion in exchange hacks documented through 2024 trace almost entirely to key management failures. Here is the professional architecture that institutions use — and what it costs.",
+        "Private key management is where most crypto exchange and custodial wallet hacks originate. In February 2025 the FBI attributed the theft of about $1.5 billion from a single exchange, Bybit, to North Korean actors. Here is the professional architecture that institutions use — and what it costs.",
     },
     credibility: [
       "Software key storage risk",

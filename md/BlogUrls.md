@@ -63,3 +63,5 @@ https://clickmastersblockchaintechnologies.com/blogs/tokenized-private-credit-pl
 https://clickmastersblockchaintechnologies.com/blogs/seedless-crypto-wallet-architecture
 https://clickmastersblockchaintechnologies.com/blogs/nft-royalty-smart-contracts
 https://clickmastersblockchaintechnologies.com/blogs/cross-chain-yield-aggregator-architecture
+https://clickmastersblockchaintechnologies.com/blogs/permissioned-blockchain-governance-hyperledger-fabric
+https://clickmastersblockchaintechnologies.com/blogs/crypto-exchange-custody-architecture

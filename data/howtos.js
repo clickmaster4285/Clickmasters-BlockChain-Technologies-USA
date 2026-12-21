@@ -3169,7 +3169,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
         items: [
           "Hot wallet: 2–5% of total assets. HSM-backed. Online for withdrawal processing.",
           "Cold wallet: 95–98% of total assets. Offline MPC or multi-sig. Requires M-of-N human approval for withdrawal.",
-          "Automated rebalancing: When hot wallet drops below 2% of total assets, automatically queue a cold→hot transfer with human approval.",
+          "Automated rebalancing: When the hot wallet drops below its refill threshold (a currency amount set per asset from expected withdrawals), automatically queue a cold→hot transfer with human approval.",
         ],
       },
       {
