@@ -182,7 +182,7 @@ A risk score turns qualitative judgment into the annual charge and exposure caps
 | Bridge or messaging route | Verification model (issuer attestation, light client or proof-based, optimistic, or committee/multisig), signer set and key custody, rate limits, pause authority, upgrade process, recovery path for failed messages | Per-bridge cap on value in transit and value backed; allowed routes per asset |
 | Network | Finality and reorg history, sequencer or validator decentralization, upgrade authority, withdrawal delays, outage history | Per-chain cap; finality the strategy waits for before treating funds as arrived |
 
-Published frameworks can anchor this. The crosschain interoperability report by Coinchange, LI.FI and Hacken proposes a two-part bridge assessment of information gathering followed by scoring ([Coinchange](https://www.coinchange.io/research-reports/crosschain-interoperability-and-security-report)). Our [cross-chain bridge architecture](/process/cross-chain-bridge-architecture) guide explains the verification models, and [DeFi bridge security](/services/defi-bridge-security-advanced) covers the validator, withdrawal-delay and monitoring controls a bridge should have. Academic work points the same way: a 2026 study of Yearn and Cian vaults concluded that "strategic complexity in yield aggregation does not necessarily translate into higher returns but materially expands risk exposure" ([Kitzler et al., arXiv](https://arxiv.org/abs/2605.23298)). Every extra chain and route should earn its place in the score.
+Published research can anchor this: a systematization-of-knowledge paper on [cross-chain bridging architectural design flaws and mitigations](https://arxiv.org/abs/2403.00405) maps bridge designs to the flaws they are prone to. Our [cross-chain bridge architecture](/process/cross-chain-bridge-architecture) guide explains the verification models, and [DeFi bridge security](/services/defi-bridge-security-advanced) covers the validator, withdrawal-delay and monitoring controls a bridge should have. Academic work points the same way: a 2026 study of Yearn and Cian vaults concluded that "strategic complexity in yield aggregation does not necessarily translate into higher returns but materially expands risk exposure" ([Kitzler et al., arXiv](https://arxiv.org/abs/2605.23298)). Every extra chain and route should earn its place in the score.
 
 ## When a Bridge or Destination Protocol Fails
 
@@ -197,7 +197,7 @@ Failures in a cross-chain vault are rarely total; they are usually partial and i
 | Spoke report missing or implausible | Unknown current value | Reject the report; apply the staleness rule; pause deposits if the gap persists |
 | Source chain reorg after send | Possibly credited on destination without final backing | Wait for the finality level the route requires before treating funds as arrived; hold if in doubt |
 
-Messaging standards are adding recovery paths of their own. LayerZero's OVault documentation describes refunds when a hub operation fails, and Chainlink lists "failed message resolution" so that reverted funds "have a path back to the owner". A vault should use those paths, not rebuild them, and test each one before launch.
+Messaging standards are adding recovery paths of their own. LayerZero's OVault standard says "All error recovery functions are permissionless—anyone can trigger refunds or retries for failed operations", and Chainlink lists "failed message resolution" so that reverted funds "have a path back to the owner". A vault should use those paths, not rebuild them, and test each one before launch.
 
 Two rules hold for every row. Shutdown should stop new outbound capital while keeping withdrawals open, as Yearn's design does. And every manual recovery action should need more than one signer and leave an on-chain record.
 
@@ -274,5 +274,5 @@ Tell us which chains, assets and protocols you are considering, how much capital
 - Circle: [Cross-Chain Transfer Protocol](https://developers.circle.com/cctp) and [CCTP finality and block confirmations](https://developers.circle.com/cctp/concepts/finality-and-block-confirmations).
 - Ethereum Improvement Proposals: [ERC-4626, Tokenized Vaults](https://eips.ethereum.org/EIPS/eip-4626) and [ERC-7540, Asynchronous ERC-4626 Tokenized Vaults](https://eips.ethereum.org/EIPS/eip-7540).
 - Arbitrum: [Withdraw tokens](https://docs.arbitrum.io/build-decentralized-apps/token-bridging/withdraw-tokens).
-- Coinchange, LI.FI and Hacken: [Crosschain Interoperability and Security Report](https://www.coinchange.io/research-reports/crosschain-interoperability-and-security-report).
+- arXiv: [SoK: Cross-Chain Bridging Architectural Design Flaws and Mitigations](https://arxiv.org/abs/2403.00405).
 - Kitzler, Zarinehbaf Asadi, Kremer and Haslhofer: [DeFi Yield Aggregators: Analysing Investment Strategies and Structural Dependencies](https://arxiv.org/abs/2605.23298) (arXiv, May 2026).
