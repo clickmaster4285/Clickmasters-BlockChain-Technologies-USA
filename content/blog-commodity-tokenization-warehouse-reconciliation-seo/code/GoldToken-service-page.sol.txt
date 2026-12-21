@@ -1,0 +1,84 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.24;
+
+import {ERC20} from "@openzeppelin/contracts/token/ERC20/ERC20.sol";
+import {Ownable} from "@openzeppelin/contracts/access/Ownable.sol";
+
+contract GoldToken is ERC20, Ownable {
+    // 1 token = 1/100 troy ounce of gold (0.01 oz)
+    // Allows smaller denominations for retail
+    uint256 public constant MILLIGRAMS_PER_TOKEN = 311; // 0.01 troy oz ≈ 311 mg (0.311 g)
+    uint256 public constant MAX_RESERVE_AGE = 1 days;   // Older attestations block minting
+
+    address public custodian;        // Vault operator authorized to mint and confirm delivery
+    address public reserveReporter;  // Attestation service, separate key from the custodian
+    string public vaultLocation;     // LBMA vault ID
+
+    uint256 public attestedReserve;  // Eligible reserve in tokens, from the last approved report
+    uint256 public reserveUpdatedAt;
+
+    struct Redemption { address holder; uint256 amount; bool open; }
+    mapping(uint256 => Redemption) public redemptions;
+    uint256 public nextRedemptionId;
+
+    event ReserveUpdated(uint256 reserve, bytes32 reportHash);
+    event RedemptionRequested(uint256 indexed id, address indexed holder, uint256 amount, bytes32 deliveryRef);
+    event RedemptionClosed(uint256 indexed id, bool delivered);
+
+    modifier onlyCustodian() { require(msg.sender == custodian, "Not custodian"); _; }
+    modifier onlyReporter() { require(msg.sender == reserveReporter, "Not reporter"); _; }
+
+    constructor(address _custodian, address _reporter) ERC20("Gold Token", "GOLD") Ownable(msg.sender) {
+        custodian = _custodian;
+        reserveReporter = _reporter;
+    }
+
+    // Publish the eligible reserve after reconciliation and sign-off (report kept off-chain)
+    function updateReserve(uint256 reserveTokens, bytes32 reportHash) external onlyReporter {
+        attestedReserve = reserveTokens;
+        reserveUpdatedAt = block.timestamp;
+        emit ReserveUpdated(reserveTokens, reportHash);
+    }
+
+    // Mint only within a fresh, approved reserve
+    function mint(address to, uint256 ounces) external onlyCustodian {
+        uint256 amount = ounces * 100; // Each "ounce" = 100 tokens (1/100 oz each)
+        require(block.timestamp - reserveUpdatedAt <= MAX_RESERVE_AGE, "Reserve report stale");
+        require(totalSupply() + amount <= attestedReserve, "Exceeds attested reserve");
+        _mint(to, amount);
+    }
+
+    // Lock tokens in escrow; delivery details stay off-chain, referenced by a hash
+    function requestRedemption(uint256 tokenAmount, bytes32 deliveryRef) external returns (uint256 id) {
+        require(tokenAmount >= 100, "Minimum 1 oz redemption");
+        _transfer(msg.sender, address(this), tokenAmount);
+        id = nextRedemptionId++;
+        redemptions[id] = Redemption(msg.sender, tokenAmount, true);
+        emit RedemptionRequested(id, msg.sender, tokenAmount, deliveryRef);
+    }
+
+    // Burn only after the custodian confirms the gold was delivered
+    function confirmDelivery(uint256 id) external onlyCustodian {
+        Redemption storage r = redemptions[id];
+        require(r.open, "Not open");
+        r.open = false;
+        _burn(address(this), r.amount);
+        emit RedemptionClosed(id, true);
+    }
+
+    // A failed delivery returns the tokens to the holder
+    function cancelRedemption(uint256 id) external onlyCustodian {
+        Redemption storage r = redemptions[id];
+        require(r.open, "Not open");
+        r.open = false;
+        _transfer(address(this), r.holder, r.amount);
+        emit RedemptionClosed(id, false);
+    }
+
+    // Storage fee deduction (gold custody has annual cost)
+    function deductStorageFee() external onlyCustodian {
+        // 0.15% annual fee, deducted from all holders proportionally
+        // Implementation: reduce totalSupply by 0.15%/365 per day
+        // (Requires periodic on-chain storage fee deduction mechanism)
+    }
+}

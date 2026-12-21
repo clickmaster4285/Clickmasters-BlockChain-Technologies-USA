@@ -1,0 +1,50 @@
+import { accrue, contribute, distribute, newLedger, totalOf, type Terms } from "./waterfall.ts";
+
+const M = (x: number) => BigInt(Math.round(x * 100)) * 1_000_000n; // $ millions -> cents... (x*100 cents per $)
+const usd = (c: bigint) => `$${(Number(c) / 100 / 1e6).toFixed(2)}M`;
+
+const t: Terms = { prefBps: 800n, carryBps: 2000n, catchUpBps: 10_000n };
+
+// Fund: $100M paid in at year 0. Deals A, B, C cost $30M each; $10M fees and expenses.
+// Exits: A in year 2 for $80M, B in year 4 for $15M, C in year 5 for $90M.
+const exits = [
+  { deal: "A", year: 2, cash: M(80), cost: M(30) },
+  { deal: "B", year: 4, cash: M(15), cost: M(30) },
+  { deal: "C", year: 5, cash: M(90), cost: M(30) },
+];
+const fees = M(10);
+
+// ---- Whole fund (European)
+const eu = newLedger();
+contribute(eu, M(100));
+let lastYear = 0;
+console.log("WHOLE FUND (EUROPEAN)");
+for (const e of exits) {
+  accrue(eu, e.year - lastYear, t);
+  lastYear = e.year;
+  const s = distribute(eu, e.cash, t);
+  if (totalOf(s) !== e.cash) throw new Error("not conserved");
+  console.log(e.deal, `y${e.year}`, usd(e.cash), "ROC", usd(s.returnOfCapital), "pref", usd(s.preferredReturn), "catch-up", usd(s.gpCatchUp), "LP 80%", usd(s.lpResidual), "GP 20%", usd(s.gpResidual));
+}
+const euLp = M(185) - eu.gpCarry;
+console.log("EU total GP carry", usd(eu.gpCarry), "LP total", usd(euLp), "fund profit", usd(M(85)));
+
+// ---- Deal by deal (American): each deal returns its own cost plus a pro-rata share of fees.
+console.log("\nDEAL BY DEAL (AMERICAN)");
+let amGp = 0n;
+let amLp = 0n;
+for (const [i, e] of exits.entries()) {
+  const l = newLedger();
+  // pro-rata fees; the last deal takes the rounding remainder so all $10M is counted
+  const feeShare = i < exits.length - 1 ? fees / 3n : fees - 2n * (fees / 3n);
+  contribute(l, e.cost + feeShare);
+  accrue(l, e.year, t);
+  const s = distribute(l, e.cash, t);
+  if (totalOf(s) !== e.cash) throw new Error("not conserved");
+  amGp += s.gpCatchUp + s.gpResidual;
+  amLp += e.cash - s.gpCatchUp - s.gpResidual;
+  console.log(e.deal, `y${e.year}`, usd(e.cash), "ROC", usd(s.returnOfCapital), "pref", usd(s.preferredReturn), "catch-up", usd(s.gpCatchUp), "LP", usd(s.lpResidual), "GP", usd(s.gpResidual), "cum GP", usd(amGp));
+}
+console.log("AM total GP carry", usd(amGp), "LP total", usd(amLp));
+console.log("Clawback owed at end (AM carry - whole-fund carry)", usd(amGp - eu.gpCarry > 0n ? amGp - eu.gpCarry : 0n));
+console.log("Carry as % of fund profit: EU", (Number(eu.gpCarry) / Number(M(85)) * 100).toFixed(2), "AM", (Number(amGp) / Number(M(85)) * 100).toFixed(2));

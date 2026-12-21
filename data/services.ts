@@ -6242,6 +6242,13 @@ const rawServices: RawService[] = [
           "Neither — they are two outcomes of the same input: professional market maker relationships. A single committed market maker providing quotes within defined parameters simultaneously delivers tight spreads and adequate depth. Negotiate market maker obligations before launch; spreads and depth follow from those obligations.",
       },
     ],
+    relatedGuides: [
+      {
+        label: "Institutional crypto exchange architecture",
+        href: "/blogs/institutional-crypto-exchange-architecture",
+        desc: "Execution models, liquidity programmes and the metrics used to measure execution quality.",
+      },
+    ],
     cta: {
       text: "Book a Free Strategy Call →",
       type: "primary",
@@ -6323,6 +6330,13 @@ const rawServices: RawService[] = [
           "At what exchange volume level do institutional features become necessary?",
         answer:
           "FIX protocol: institutional traders will not trade >$100,000/day without it — they cannot integrate their OMS to a REST-only exchange. Sub-accounts: needed when your first prime broker client signs up (typically at $500K+ daily volume from a single firm). Portfolio margin: needed to compete for derivatives-focused institutional volume. Build in sequence: REST API → WebSocket → FIX → Sub-accounts → Portfolio margin.",
+      },
+    ],
+    relatedGuides: [
+      {
+        label: "Institutional crypto exchange architecture",
+        href: "/blogs/institutional-crypto-exchange-architecture",
+        desc: "Order entry, drop copy, pre-trade risk controls, RFQ and off-exchange settlement for institutional clients.",
       },
     ],
     cta: {
@@ -7285,6 +7299,11 @@ const rawServices: RawService[] = [
         href: "/blogs/concentrated-liquidity-strategy-backtesting",
         desc: "How to compare liquidity-provider strategies before you commit funds: fees left after protocol fees, IL vs LVR, rebalancing costs and overfitting.",
       },
+      {
+        label: "Cross-chain yield aggregator architecture",
+        href: "/blogs/cross-chain-yield-aggregator-architecture",
+        desc: "Net yield versus advertised APY, liquidity routing, capital in transit, bridge risk scoring and failure handling.",
+      },
     ],
     cta: {
       text: "Book a Free Strategy Call →",
@@ -7411,6 +7430,13 @@ const rawServices: RawService[] = [
         question: "Should I build my own bridge or use LayerZero/Axelar?",
         answer:
           "For most applications: use an existing bridge. Building a secure bridge is extremely expensive ($200,000–$500,000+) and the operational security burden (validator management, monitoring, incident response) is ongoing. The Wormhole, LayerZero, and Axelar teams have dedicated security teams. Unless your application has requirements they cannot meet: use an existing protocol.",
+      },
+    ],
+    relatedGuides: [
+      {
+        label: "Cross-chain yield aggregator architecture",
+        href: "/blogs/cross-chain-yield-aggregator-architecture",
+        desc: "Net yield versus advertised APY, liquidity routing, capital in transit, bridge risk scoring and failure handling.",
       },
     ],
     cta: {
@@ -7560,6 +7586,13 @@ const rawServices: RawService[] = [
           "Custom mechanics or compliance rules: a bespoke contract is justified",
           "Any custom contract holding user funds must be audited before launch",
         ],
+      },
+    ],
+    relatedGuides: [
+      {
+        label: "NFT royalty smart contracts",
+        href: "/blogs/nft-royalty-smart-contracts",
+        desc: "How settlement looks up, caps and splits royalties on fixed-price sales, offers, auctions, bundles and partial fills.",
       },
     ],
     cta: {
@@ -7830,6 +7863,13 @@ const rawServices: RawService[] = [
           "Yes. Debt instruments are securities, so private credit tokenization must use a valid SEC exemption. The usual one is Regulation D, for sales to accredited investors. The token stands for a note, or a share in a loan, and both are classic securities.",
       },
     ],
+    relatedGuides: [
+      {
+        label: "Tokenized private credit platform design",
+        href: "/blogs/tokenized-private-credit-platform-design",
+        desc: "Lending models, underwriting, loan-level repayment accounting, tranche rights, redemptions and defaults.",
+      },
+    ],
     cta: {
       text: "Book a Free Strategy Call →",
       type: "primary",
@@ -7854,14 +7894,14 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "What Makes a Commodity Token Real",
         content:
-          "Physical commodities (gold, silver, oil) and environmental credits (carbon credits and RECs, or renewable energy certificates) are now tokenized at scale. Below is the technical architecture that separates a real commodity token from a marketing claim. It is also the standard our commodity tokenization services are built to.\n\nA genuine commodity token must pass four tests: (1) the commodity really exists and a trusted custodian holds it, (2) each token matches a set quantity of the commodity, one to one, (3) the holder can redeem the token for the physical commodity or its cash value, and (4) an independent firm audits what the custodian holds.\n\n**PAXG (Pax Gold) — the model:** Each PAXG token stands for one fine troy ounce of gold held in LBMA vaults. Withum, an accounting firm, checks and reports on the reserves every month. Holders can redeem tokens for gold bars or cash. As of 2024, PAXG was backed by $1.2B in gold.",
+          "Physical commodities (gold, silver, oil) and environmental credits (carbon credits and RECs, or renewable energy certificates) are now tokenized at scale. Below is the technical architecture that separates a real commodity token from a marketing claim. It is also the standard our commodity tokenization services are built to.\n\nA genuine commodity token must pass four tests: (1) the commodity really exists and a trusted custodian holds it, (2) each token matches a set quantity of the commodity, one to one, (3) the holder can redeem the token for the physical commodity or its cash value, and (4) an independent firm audits what the custodian holds.\n\n**PAXG (Pax Gold) — the model:** Each PAXG token stands for one fine troy ounce of gold held in LBMA vaults. Paxos publishes a reserve report every month; since February 2025 these have been examinations by KPMG under AICPA attestation standards (earlier reports were by Withum). Holders can redeem tokens for gold bars or cash.",
       },
       {
         type: "code",
         heading: "Gold Token Architecture",
         language: "solidity",
         content:
-          'contract GoldToken is ERC20, Ownable {\n    // 1 token = 1/100 troy ounce of gold (0.01 oz)\n    // Allows smaller denominations for retail\n    uint256 public constant MILLIGRAMS_PER_TOKEN = 311; // 0.01 troy oz ≈ 311 mg (0.311 g)\n  \n    address public custodian;    // Vault operator authorized to mint/burn\n    string public vaultLocation; // LBMA vault ID\n  \n    // Mint tokens when physical gold is deposited to vault\n    function mint(address to, uint256 ounces) external onlyCustodian {\n        _mint(to, ounces * 100); // Each "ounce" = 100 tokens (1/100 oz each)\n    }\n  \n    // Burn tokens when holder redeems for physical gold\n    function redeem(uint256 tokenAmount, string calldata shippingAddress) external {\n        require(tokenAmount >= 100, "Minimum 1 oz redemption");\n      \n        _burn(msg.sender, tokenAmount);\n      \n        emit RedemptionRequested(msg.sender, tokenAmount, shippingAddress, block.timestamp);\n        // Custodian fulfills off-chain delivery\n    }\n  \n    // Storage fee deduction (gold custody has annual cost)\n    function deductStorageFee() external onlyCustodian {\n        // 0.15% annual fee, deducted from all holders proportionally\n        // Implementation: reduce totalSupply by 0.15%/365 per day\n        // (Requires periodic on-chain storage fee deduction mechanism)\n    }\n}',
+          'contract GoldToken is ERC20, Ownable {\n    // 1 token = 1/100 troy ounce of gold (0.01 oz)\n    // Allows smaller denominations for retail\n    uint256 public constant MILLIGRAMS_PER_TOKEN = 311; // 0.01 troy oz ≈ 311 mg (0.311 g)\n    uint256 public constant MAX_RESERVE_AGE = 1 days;   // Older attestations block minting\n\n    address public custodian;        // Vault operator authorized to mint and confirm delivery\n    address public reserveReporter;  // Attestation service, separate key from the custodian\n    string public vaultLocation;     // LBMA vault ID\n\n    uint256 public attestedReserve;  // Eligible reserve in tokens, from the last approved report\n    uint256 public reserveUpdatedAt;\n\n    struct Redemption { address holder; uint256 amount; bool open; }\n    mapping(uint256 => Redemption) public redemptions;\n    uint256 public nextRedemptionId;\n\n    event ReserveUpdated(uint256 reserve, bytes32 reportHash);\n    event RedemptionRequested(uint256 indexed id, address indexed holder, uint256 amount, bytes32 deliveryRef);\n    event RedemptionClosed(uint256 indexed id, bool delivered);\n\n    modifier onlyCustodian() { require(msg.sender == custodian, "Not custodian"); _; }\n    modifier onlyReporter() { require(msg.sender == reserveReporter, "Not reporter"); _; }\n\n    constructor(address _custodian, address _reporter) ERC20("Gold Token", "GOLD") Ownable(msg.sender) {\n        custodian = _custodian;\n        reserveReporter = _reporter;\n    }\n\n    // Publish the eligible reserve after reconciliation and sign-off (report kept off-chain)\n    function updateReserve(uint256 reserveTokens, bytes32 reportHash) external onlyReporter {\n        attestedReserve = reserveTokens;\n        reserveUpdatedAt = block.timestamp;\n        emit ReserveUpdated(reserveTokens, reportHash);\n    }\n\n    // Mint only within a fresh, approved reserve\n    function mint(address to, uint256 ounces) external onlyCustodian {\n        uint256 amount = ounces * 100; // Each "ounce" = 100 tokens (1/100 oz each)\n        require(block.timestamp - reserveUpdatedAt <= MAX_RESERVE_AGE, "Reserve report stale");\n        require(totalSupply() + amount <= attestedReserve, "Exceeds attested reserve");\n        _mint(to, amount);\n    }\n\n    // Lock tokens in escrow; delivery details stay off-chain, referenced by a hash\n    function requestRedemption(uint256 tokenAmount, bytes32 deliveryRef) external returns (uint256 id) {\n        require(tokenAmount >= 100, "Minimum 1 oz redemption");\n        _transfer(msg.sender, address(this), tokenAmount);\n        id = nextRedemptionId++;\n        redemptions[id] = Redemption(msg.sender, tokenAmount, true);\n        emit RedemptionRequested(id, msg.sender, tokenAmount, deliveryRef);\n    }\n\n    // Burn only after the custodian confirms the gold was delivered\n    function confirmDelivery(uint256 id) external onlyCustodian {\n        Redemption storage r = redemptions[id];\n        require(r.open, "Not open");\n        r.open = false;\n        _burn(address(this), r.amount);\n        emit RedemptionClosed(id, true);\n    }\n\n    // A failed delivery returns the tokens to the holder\n    function cancelRedemption(uint256 id) external onlyCustodian {\n        Redemption storage r = redemptions[id];\n        require(r.open, "Not open");\n        r.open = false;\n        _transfer(address(this), r.holder, r.amount);\n        emit RedemptionClosed(id, false);\n    }\n\n    // Storage fee deduction (gold custody has annual cost)\n    function deductStorageFee() external onlyCustodian {\n        // 0.15% annual fee, deducted from all holders proportionally\n        // Implementation: reduce totalSupply by 0.15%/365 per day\n        // (Requires periodic on-chain storage fee deduction mechanism)\n    }\n}',
       },
       {
         type: "code",
@@ -7874,7 +7914,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Our Commodity Tokenization Services",
         content:
-          "Our commodity tokenization services cover the full system around the token, not just the contract:\n\n- **Token design:** fungible tokens for metals and other bulk commodities, and non-fungible tokens for unique credits such as RECs and carbon credits.\n- **Custodian integration:** only the vault operator or registry can create (mint) or destroy (burn) tokens, so the token supply always matches what is held.\n- **Proof of reserves:** published attestations and on-chain reserve data that holders can check for themselves.\n- **Redemption:** steps for physical delivery or cash settlement, with minimums and fees enforced in the contract.\n- **Compliance hooks:** KYC and transfer rules where your offering or jurisdiction requires them.\n\nCommodity tokenization services only work when the custodian, auditor and legal structure are in place. We build the software and integrations. Licensed custodians and your lawyers handle their own roles.",
+          "Our commodity tokenization services cover the full system around the token, not just the contract:\n\n- **Token design:** fungible tokens for metals and other bulk commodities, and non-fungible tokens for unique credits such as RECs and carbon credits.\n- **Custodian integration:** only the vault operator or registry can create (mint) or destroy (burn) tokens, and every mint is capped by the latest verified reserve. Reconciliation after launch keeps supply matched to what is actually held.\n- **Proof of reserves:** published attestations and on-chain reserve data that holders can check for themselves.\n- **Redemption:** steps for physical delivery or cash settlement, with minimums and fees enforced in the contract.\n- **Compliance hooks:** KYC and transfer rules where your offering or jurisdiction requires them.\n\nCommodity tokenization services only work when the custodian, auditor and legal structure are in place. We build the software and integrations. Licensed custodians and your lawyers handle their own roles.",
       },
     ],
     faqs: [
@@ -7887,6 +7927,13 @@ const rawServices: RawService[] = [
         question: "What is the difference between a carbon credit and a REC?",
         answer:
           "A carbon credit stands for 1 metric ton of CO2 equivalent that was kept out of the air or removed from it, for example by a forest conservation project. A REC stands for 1 MWh of electricity made from renewable sources. Both are environmental commodities, but they back different claims. Carbon credits offset a company's direct emissions. RECs back a claim that it uses renewable electricity.",
+      },
+    ],
+    relatedGuides: [
+      {
+        label: "Reconciling warehouse receipts, inventory and token supply",
+        href: "/blogs/commodity-tokenization-warehouse-reconciliation",
+        desc: "How to keep token supply matched to eligible reserves after launch: pledges, duplicate receipts, shortfalls, pauses and tests.",
       },
     ],
     cta: {
@@ -8538,6 +8585,13 @@ const rawServices: RawService[] = [
           "For large pools of capital (>$1M), yes. Even a 1% APY gain on $1M is $10,000 a year, well above the bridge fees and the cost of building it. For retail users (under $50,000), transaction costs often eat the extra yield. In practice, active cross-chain rebalancing makes sense from about $100,000 per rebalance.",
       },
     ],
+    relatedGuides: [
+      {
+        label: "Cross-chain yield aggregator architecture",
+        href: "/blogs/cross-chain-yield-aggregator-architecture",
+        desc: "Net yield versus advertised APY, liquidity routing, capital in transit, bridge risk scoring and failure handling.",
+      },
+    ],
     cta: {
       text: "Book a Free Strategy Call →",
       type: "primary",
@@ -8832,26 +8886,26 @@ const rawServices: RawService[] = [
         heading: "Architecture 1: ERC-2981 (Standard, Not Enforced)",
         language: "solidity",
         content:
-          'import "@openzeppelin/contracts/token/ERC721/ERC721.sol";\nimport "@openzeppelin/contracts/interfaces/IERC2981.sol";\n\ncontract RoyaltyNFT is ERC721, IERC2981 {\n    uint256 public constant ROYALTY_BPS = 750; // 7.5%\n    address public royaltyRecipient;\n  \n    function royaltyInfo(\n        uint256, // tokenId\n        uint256 salePrice\n    ) external view override returns (address receiver, uint256 royaltyAmount) {\n        return (royaltyRecipient, salePrice * ROYALTY_BPS / 10000);\n    }\n}\n\n// ERC-2981 tells marketplaces \'this NFT expects 7.5% royalty on sales.\' Marketplaces can comply or ignore. Most secondary marketplaces now ignore it to attract volume.\n// Enforceability: 0% — completely optional.',
+          'import "@openzeppelin/contracts/token/ERC721/ERC721.sol";\nimport "@openzeppelin/contracts/interfaces/IERC2981.sol";\n\ncontract RoyaltyNFT is ERC721, IERC2981 {\n    uint256 public constant ROYALTY_BPS = 750; // 7.5%\n    address public royaltyRecipient;\n\n    constructor(address recipient) ERC721("RoyaltyNFT", "RNFT") {\n        royaltyRecipient = recipient;\n    }\n\n    function royaltyInfo(\n        uint256, // tokenId\n        uint256 salePrice\n    ) external view override returns (address receiver, uint256 royaltyAmount) {\n        return (royaltyRecipient, salePrice * ROYALTY_BPS / 10000);\n    }\n\n    // Advertise ERC-2981 (interface ID 0x2a55205a) so marketplaces can detect it\n    function supportsInterface(bytes4 interfaceId)\n        public view override(ERC721, IERC165) returns (bool)\n    {\n        return interfaceId == type(IERC2981).interfaceId || super.supportsInterface(interfaceId);\n    }\n}\n\n// ERC-2981 tells marketplaces \'this NFT expects 7.5% royalty on sales.\' Each marketplace decides whether to pay it, and many treat creator fees as optional.\n// Enforcement: none at the token level. Payment depends on each marketplace\'s settlement code.',
       },
       {
         type: "text",
         heading: "Architecture 2: Operator Filter (Deprecated but Instructive)",
         content:
-          "OpenSea introduced the Operator Filter. It let an NFT contract block marketplaces that don't pay royalties. Through the shared Operator Filter Registry, the contract refused transfers made by those zero-royalty platforms.\n\n**Why it failed:** Blur and other platforms deployed wrapper contracts (contracts that hold the NFT and trade a stand-in for it) to get around the filter. OpenSea later stopped enforcing its own filter. The code worked; the business incentives did not.\n\n**Current status:** Not recommended for new projects.",
+          "OpenSea introduced the Operator Filter. It let an NFT contract block marketplaces that don't pay royalties. Through the shared Operator Filter Registry, the contract refused transfers made by those zero-royalty platforms.\n\n**Why it failed:** It only worked if the whole market opted in, and several marketplaces and aggregators, including Blur, found ways around it. OpenSea retired the filter in August 2023, and creator fees became optional for new collections on OpenSea from 31 August 2023. The code worked; the business incentives did not.\n\n**Current status:** Not recommended for new projects. Transfer restrictions now usually use Limit Break's Creator Token Standards (ERC-721C and ERC-1155C), which OpenSea supports for creator fee enforcement when the collection uses a supported transfer validator.",
       },
       {
         type: "code",
         heading: "Architecture 3: Closed Marketplace (Enforced Royalties)",
         language: "solidity",
         content:
-          'contract EnforcedRoyaltyNFT is ERC721 {\n  \n    address public immutable approvedMarketplace; // Only this address can transfer\n    uint256 public constant ROYALTY_BPS = 750;\n    address public royaltyRecipient;\n  \n    // Override transfer to enforce marketplace routing\n    function _update(address to, uint256 tokenId, address auth) \n        internal override returns (address) \n    {\n        address from = _ownerOf(tokenId);\n      \n        // Allow: minting (from = 0) and burning (to = 0)\n        // Allow: transfers FROM the approved marketplace (marketplace executing a sale)\n        // Block: any other transfers\n        if (from != address(0) && to != address(0)) {\n            require(\n                msg.sender == approvedMarketplace,\n                "Transfers only through approved marketplace"\n            );\n        }\n      \n        return super._update(to, tokenId, auth);\n    }\n}\n\n// Approved marketplace: enforces royalty payment in the sale transaction\ncontract EnforcedRoyaltyMarketplace {\n  \n    function executeSale(\n        address nftContract,\n        uint256 tokenId,\n        address buyer,\n        uint256 salePrice\n    ) external payable {\n        require(msg.value == salePrice, "Incorrect payment");\n      \n        // Get royalty info\n        (address royaltyReceiver, uint256 royaltyAmount) = \n            IERC2981(nftContract).royaltyInfo(tokenId, salePrice);\n      \n        // Calculate and transfer seller amount\n        uint256 sellerAmount = salePrice - royaltyAmount;\n        address seller = IERC721(nftContract).ownerOf(tokenId);\n      \n        // Pay royalty first (required — if this fails, sale fails)\n        payable(royaltyReceiver).transfer(royaltyAmount);\n      \n        // Pay seller\n        payable(seller).transfer(sellerAmount);\n      \n        // Transfer NFT\n        IERC721(nftContract).transferFrom(seller, buyer, tokenId);\n    }\n}\n\n// Enforceability: 100% — no transfer without going through the marketplace.\n// Trade-off: Restricts where tokens can trade. Users cannot list on OpenSea or Blur. Reduces liquidity.',
+          'import "@openzeppelin/contracts/token/ERC721/ERC721.sol";\nimport "@openzeppelin/contracts/token/common/ERC2981.sol";\n\ncontract EnforcedRoyaltyNFT is ERC721, ERC2981 {\n    address public immutable approvedMarketplace; // Only this contract moves tokens between holders\n\n    constructor(address marketplace, address royaltyReceiver) ERC721("Enforced", "ENF") {\n        approvedMarketplace = marketplace;\n        _setDefaultRoyalty(royaltyReceiver, 750); // 7.5%\n        // Minting is omitted for brevity\n    }\n\n    // Allow minting (from = 0) and burning (to = 0); every other transfer must come from the marketplace\n    function _update(address to, uint256 tokenId, address auth)\n        internal override returns (address)\n    {\n        address from = _ownerOf(tokenId);\n        if (from != address(0) && to != address(0)) {\n            require(msg.sender == approvedMarketplace, "Transfers only through approved marketplace");\n        }\n        return super._update(to, tokenId, auth);\n    }\n\n    function supportsInterface(bytes4 interfaceId)\n        public view override(ERC721, ERC2981) returns (bool)\n    {\n        return super.supportsInterface(interfaceId);\n    }\n}\n\n// --- marketplace (separate file in a real project) ---\nimport "@openzeppelin/contracts/token/ERC721/IERC721.sol";\nimport "@openzeppelin/contracts/interfaces/IERC2981.sol";\nimport "@openzeppelin/contracts/utils/ReentrancyGuard.sol";\n\ncontract EnforcedRoyaltyMarketplace is ReentrancyGuard {\n    uint256 public constant MAX_ROYALTY_BPS = 1000; // Pay at most 10%\n\n    struct Listing { address seller; uint256 price; }\n    mapping(address => mapping(uint256 => Listing)) public listings;\n\n    // The seller must also approve this contract on the NFT\n    function list(address nft, uint256 tokenId, uint256 price) external {\n        require(IERC721(nft).ownerOf(tokenId) == msg.sender, "Not the owner");\n        require(price > 0, "Price required");\n        listings[nft][tokenId] = Listing(msg.sender, price);\n    }\n\n    function buy(address nft, uint256 tokenId) external payable nonReentrant {\n        Listing memory l = listings[nft][tokenId];\n        require(l.price > 0, "Not listed");\n        require(msg.value == l.price, "Incorrect payment");\n        require(IERC721(nft).ownerOf(tokenId) == l.seller, "Stale listing");\n        delete listings[nft][tokenId];\n\n        (address receiver, uint256 royalty) = IERC2981(nft).royaltyInfo(tokenId, l.price);\n        uint256 cap = (l.price * MAX_ROYALTY_BPS) / 10_000;\n        if (royalty > cap) royalty = cap;\n\n        // NFT transfer, royalty and seller payment succeed together or the purchase reverts\n        IERC721(nft).transferFrom(l.seller, msg.sender, tokenId);\n        if (royalty > 0) {\n            (bool paid, ) = payable(receiver).call{value: royalty}("");\n            require(paid, "Royalty payment failed");\n        }\n        (bool sent, ) = payable(l.seller).call{value: l.price - royalty}("");\n        require(sent, "Seller payment failed");\n    }\n}\n\n// Enforcement: every on-chain transfer between holders goes through the marketplace, so each sale pays the royalty on its on-chain price. A price agreed and paid off-chain still avoids most of it.\n// Trade-off: tokens can\'t be listed on other marketplaces or used in other protocols, and gifts or moves between a holder\'s own wallets need a path through the marketplace. Reduces liquidity.',
       },
       {
         type: "text",
         heading: "When to Use Each Approach",
         content:
-          "**General-purpose PFP collection:** Use ERC-2981 so the collection works on every marketplace. Accept that royalties are voluntary. Then give holders reasons to want to support the creator.\n\n**Gaming NFTs (items, characters):** Use the closed marketplace design. In-game items belong in the game's own economy anyway, and the royalties pay for ongoing development. Players already expect game assets to have trading limits.\n\n**High-value 1/1 art:** Go semi-closed. List only on platforms that enforce royalties (Zora, Sound.xyz, Foundation), which have chosen to honor creator terms. You give up some liquidity, meaning fewer places to sell, in return for royalties that are paid.",
+          "**General-purpose PFP collection:** Use ERC-2981 so the collection works on every marketplace. Accept that royalties are voluntary. Then give holders reasons to want to support the creator.\n\n**Gaming NFTs (items, characters):** Use the closed marketplace design. In-game items belong in the game's own economy anyway, and the royalties pay for ongoing development. Players already expect game assets to have trading limits.\n\n**High-value 1/1 art:** Go semi-closed. Use a transfer-restricted contract, such as ERC-721C, and trade only on marketplaces that currently enforce creator fees for collections set up that way. Check each marketplace's policy before launch, because policies have changed several times since 2022. You give up some liquidity, meaning fewer places to sell, in return for royalties that are paid.",
       },
     ],
     faqs: [
@@ -8859,7 +8913,14 @@ const rawServices: RawService[] = [
         question:
           "Can we start with ERC-2981 and switch to closed marketplace later?",
         answer:
-          "Not without a contract upgrade, because the transfer restriction has to be in the original contract. If you want the option to enforce royalties later, build the marketplace restriction in from the start. Deploy it with `approvedMarketplace` set to address(0), which means no restriction. Later, a governance vote can set the approved marketplace address and switch enforcement on.",
+          "Not without a contract upgrade, because the transfer restriction has to be in the original contract. If you want the option to enforce royalties later, build a switchable restriction in from the start: unlike the immutable example above, store the approved marketplace in a variable that an admin can set, treat address(0) as no restriction, and protect the setter with a multisig and a timelock. Switching it on later changes where existing holders can trade, so announce it in advance. ERC-721C collections can do this by changing their transfer validator ruleset.",
+      },
+    ],
+    relatedGuides: [
+      {
+        label: "NFT royalty smart contracts",
+        href: "/blogs/nft-royalty-smart-contracts",
+        desc: "ERC-2981 versus ERC-721C rulesets, atomic royalty settlement, payment splits, gifts and royalty reporting.",
       },
     ],
     cta: {

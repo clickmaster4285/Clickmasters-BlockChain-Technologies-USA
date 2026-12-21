@@ -1,0 +1,26 @@
+// Split a feeder's net distribution across record-date token balances.
+// Largest-remainder rounding: every unit is paid, and no holder is paid
+// more than one unit above their exact pro-rata share.
+export function allocate(
+  amount: bigint,
+  balances: Map<string, bigint>,
+): Map<string, bigint> {
+  const supply = [...balances.values()].reduce((a, b) => a + b, 0n);
+  if (supply === 0n) throw new Error("no holders on the record date");
+  const rows = [...balances].map(([holder, bal]) => ({
+    holder,
+    base: (amount * bal) / supply,
+    rem: (amount * bal) % supply,
+  }));
+  let left = amount - rows.reduce((a, r) => a + r.base, 0n);
+  // Largest remainder first; ties broken by holder id so the file is reproducible.
+  rows.sort((a, b) =>
+    a.rem === b.rem ? (a.holder < b.holder ? -1 : 1) : a.rem > b.rem ? -1 : 1,
+  );
+  for (const r of rows) {
+    if (left === 0n) break;
+    r.base += 1n;
+    left -= 1n;
+  }
+  return new Map(rows.map((r) => [r.holder, r.base]));
+}

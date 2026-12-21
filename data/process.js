@@ -1216,7 +1216,7 @@ const processData = [
     content: [
       {
         type: "featuredAnswer",
-        text: "EIP-2981 defines a standard interface for NFT royalty information. Any ERC-721 or ERC-1155 contract that implements EIP-2981 exposes a `royaltyInfo(tokenId, salePrice)` function that returns the royalty recipient and amount. Marketplaces can query this and pay the royalty automatically. Enforcement is not guaranteed — marketplaces choose to honor EIP-2981. Enforcement models: marketplace-enforced (current status quo), on-chain transfer restrictions (reduces composability), and royalty split contracts for complex revenue sharing. The Blur effect demonstrated that marketplace enforcement can be changed. For reliable royalties, build your own marketplace or deploy on a platform with contractual enforcement commitments.",
+        text: "EIP-2981 defines a standard interface for NFT royalty information. Any ERC-721 or ERC-1155 contract that implements EIP-2981 exposes a `royaltyInfo(tokenId, salePrice)` function that returns the royalty recipient and amount. Marketplaces can query this and pay the royalty automatically. Enforcement is not guaranteed — marketplaces choose to honor EIP-2981. Enforcement models: marketplace-enforced (current status quo), on-chain transfer restrictions such as ERC-721C (reduce composability), and royalty split contracts for complex revenue sharing. The Blur effect demonstrated that marketplace enforcement can be changed. For reliable royalties, build your own marketplace or deploy on a platform with contractual enforcement commitments.",
       },
       {
         type: "heading",
@@ -1244,7 +1244,7 @@ const processData = [
       },
       {
         type: "paragraph",
-        text: "Marketplaces voluntarily enforce royalties. OpenSea currently enforces creator royalties on collections that use their on-chain enforcement tool. Blur enforces royalties on collections that block Blur's fee-free trading. This creates a fragmented landscape where enforcement depends on which marketplace a trade occurs on.",
+        text: "Each marketplace decides whether to pay royalties. OpenSea retired its Operator Filter enforcement tool in August 2023 and made creator fees optional for new collections from 31 August 2023. Its developer documentation now describes enforcement only for collections built on ERC-721C or ERC-1155C that use a supported transfer validator. Other marketplaces set their own policies, and those policies change, so whether a royalty is paid depends on where the trade happens.",
       },
       {
         type: "heading",
@@ -1252,7 +1252,7 @@ const processData = [
       },
       {
         type: "paragraph",
-        text: "The NFT contract only allows transfers to approved marketplace contracts — marketplaces that have agreed to collect and pay royalties. Trade-off: Reduces composability. NFTs cannot be used in DeFi protocols, collateralized for loans, or transferred to cold storage without going through an approved marketplace.",
+        text: "The NFT contract only allows transfers through approved operators, such as marketplace contracts that pay royalties. Limit Break's open-source Creator Token Standards (ERC-721C and ERC-1155C) are the most widely used implementation, with a transfer validator whose rules the creator sets. Trade-off: Reduces composability. NFTs cannot be used in DeFi protocols, collateralized for loans, or transferred to cold storage without going through an approved marketplace.",
       },
       {
         type: "heading",
@@ -1260,19 +1260,19 @@ const processData = [
       },
       {
         type: "paragraph",
-        text: "In late 2022, Blur launched with a zero-fee, optional royalty model. Sellers could choose not to pay royalties. OpenSea responded by removing royalty enforcement for collections already trading on platforms that did not enforce royalties. This significantly reduced creator royalty income across the ecosystem. The lesson for new collections: If royalty income is material to your project's financial model, do not rely on marketplace voluntary enforcement. Either build your own marketplace, deploy on a platform with contractual enforcement commitments, or accept that royalty enforcement is a best-effort social contract.",
+        text: "In late 2022, Blur launched with a zero-fee, optional royalty model. Sellers could choose not to pay royalties. OpenSea responded with its Operator Filter in November 2022, which let collections block marketplaces that did not pay creator fees. Several marketplaces and aggregators, including Blur, found ways around it, and OpenSea retired it in August 2023, making creator fees optional for new collections. The lesson for new collections: If royalty income is material to your project's financial model, do not rely on marketplace voluntary enforcement. Either build your own marketplace, deploy on a platform with contractual enforcement commitments, or accept that royalty enforcement is a best-effort social contract.",
       },
     ],
     faqs: [
       {
         question: "Can royalties be enforced on every secondary sale?",
         answer:
-          "With on-chain transfer restrictions limiting transfers to approved royalty-paying marketplaces: yes, for trades through those marketplaces. Peer-to-peer transfers (wallet to wallet, bypassing any marketplace) can still bypass royalties even with transfer restrictions. The technical ceiling for royalty enforcement is approximately 90–95% of secondary trading volume (the portion going through marketplaces).",
+          "With on-chain transfer restrictions limiting transfers to approved royalty-paying marketplaces: yes, for trades through those marketplaces. Peer-to-peer transfers (wallet to wallet, bypassing any marketplace) can still bypass royalties unless the restriction also blocks owner-initiated transfers, which also blocks gifts and moves between a holder's own wallets. A price agreed and paid off-chain, with the token moved through an approved venue at a low price, also avoids most of the royalty. No design enforces royalties on every sale.",
       },
       {
         question: "What is the maximum royalty percentage?",
         answer:
-          "EIP-2981 supports any royalty up to 100% technically. Practically, the market has settled on 0%–10% as the acceptable range. Collections above 10% see significantly reduced secondary market liquidity.",
+          "EIP-2981 sets no maximum, and OpenZeppelin's implementation allows up to 100%. Marketplace settlement code usually caps what it pays, because it reads royalties from contracts it does not control (our marketplace contracts use a 10% example cap), so a rate above a venue's cap is not paid in full there. Check the limits of the venues you expect to trade on before setting a rate.",
       },
     ],
     cta: {

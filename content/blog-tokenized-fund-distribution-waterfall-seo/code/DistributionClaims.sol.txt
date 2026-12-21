@@ -1,0 +1,88 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.24;
+
+import {AccessControl} from "@openzeppelin/contracts/access/AccessControl.sol";
+import {IERC20} from "@openzeppelin/contracts/token/ERC20/IERC20.sol";
+import {SafeERC20} from "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol";
+import {MerkleProof} from "@openzeppelin/contracts/utils/cryptography/MerkleProof.sol";
+
+/// Pays an approved distribution to the holders on the record date.
+/// The waterfall is calculated off-chain by the fund administrator; this
+/// contract only checks that each claim matches the approved file and that
+/// the round never pays out more than was deposited. Illustrative, not audited.
+contract DistributionClaims is AccessControl {
+    using SafeERC20 for IERC20;
+
+    bytes32 public constant ADMINISTRATOR_ROLE = keccak256("ADMINISTRATOR_ROLE");
+    bytes32 public constant APPROVER_ROLE = keccak256("APPROVER_ROLE");
+
+    struct Round {
+        bytes32 merkleRoot; // leaves: (round, holder, amount)
+        bytes32 reportHash; // hash of the signed distribution notice and allocation file
+        uint64 recordDate; // holders as of this time are paid
+        uint128 total; // sum of all leaves, deposited when the round opens
+        uint128 claimed;
+        address proposer;
+        bool open;
+    }
+
+    IERC20 public immutable payToken;
+    uint256 public roundCount;
+    mapping(uint256 => Round) public rounds;
+    mapping(uint256 => mapping(address => bool)) public hasClaimed;
+
+    event RoundProposed(uint256 indexed id, bytes32 merkleRoot, bytes32 reportHash, uint64 recordDate, uint128 total);
+    event RoundOpened(uint256 indexed id, address approver);
+    event Claimed(uint256 indexed id, address indexed holder, uint256 amount);
+
+    error SameApprover();
+    error NotProposed();
+    error AlreadyOpen();
+    error RoundClosed();
+    error AlreadyClaimed();
+    error BadProof();
+    error OverPaid();
+
+    constructor(IERC20 token, address admin) {
+        payToken = token;
+        _grantRole(DEFAULT_ADMIN_ROLE, admin);
+    }
+
+    /// Step 1: the administrator posts the approved allocation.
+    function propose(bytes32 merkleRoot, bytes32 reportHash, uint64 recordDate, uint128 total)
+        external
+        onlyRole(ADMINISTRATOR_ROLE)
+        returns (uint256 id)
+    {
+        id = ++roundCount;
+        rounds[id] = Round(merkleRoot, reportHash, recordDate, total, 0, msg.sender, false);
+        emit RoundProposed(id, merkleRoot, reportHash, recordDate, total);
+    }
+
+    /// Step 2: a second person (for example the GP's CFO) checks the report hash
+    /// against the signed notice and funds the round in the same transaction.
+    function approveAndFund(uint256 id) external onlyRole(APPROVER_ROLE) {
+        Round storage r = rounds[id];
+        if (r.proposer == address(0)) revert NotProposed();
+        if (r.open) revert AlreadyOpen();
+        if (r.proposer == msg.sender) revert SameApprover();
+        r.open = true;
+        payToken.safeTransferFrom(msg.sender, address(this), r.total);
+        emit RoundOpened(id, msg.sender);
+    }
+
+    /// Step 3: each record-date holder claims once. Anyone may submit the claim;
+    /// funds always go to the holder named in the leaf.
+    function claim(uint256 id, address holder, uint256 amount, bytes32[] calldata proof) external {
+        Round storage r = rounds[id];
+        if (!r.open) revert RoundClosed();
+        if (hasClaimed[id][holder]) revert AlreadyClaimed();
+        bytes32 leaf = keccak256(bytes.concat(keccak256(abi.encode(id, holder, amount))));
+        if (!MerkleProof.verifyCalldata(proof, r.merkleRoot, leaf)) revert BadProof();
+        if (r.claimed + amount > r.total) revert OverPaid();
+        hasClaimed[id][holder] = true;
+        r.claimed += uint128(amount);
+        payToken.safeTransfer(holder, amount);
+        emit Claimed(id, holder, amount);
+    }
+}

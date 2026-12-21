@@ -229,6 +229,8 @@ Costs grow with the amount of value-moving code, the number of chains and integr
 - [Hardhat vs Foundry](/comparison/hardhat-vs-foundry) for choosing a test framework.
 - [Grant milestone verification](/blogs/blockchain-grant-milestone-verification) for a worked example of testing approval, dispute and release logic.
 - [P2P lending servicer migration](/blogs/p2p-lending-backup-servicer-migration) for reconciliation and cutover tests when a loan portfolio changes servicers.
+- [Commodity reserve reconciliation](/blogs/commodity-tokenization-warehouse-reconciliation) for reserve-ratio, duplicate receipt, stale attestation and pause-and-recovery tests in commodity tokenization.
+- [Break-glass access in healthcare data exchange](/blogs/break-glass-access-healthcare-data-exchange) for emergency-access tests: expired grants, scope limits, repeat use, policy-engine outage and audit completeness.
 - [Blockchain monitoring setup](/howto/how-to-set-up-blockchain-monitoring) for after launch.
 
 ## Frequently Asked Questions

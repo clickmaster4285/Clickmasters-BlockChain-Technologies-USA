@@ -677,6 +677,8 @@ An embedded wallet is built into your application, so users don't need a separat
 - **MPC wallets:** backed-up shares are used to re-share the key.
 - **Custodial wallets:** recovery means verifying identity through the provider's account recovery process.
 
+For how passkeys, a second signer, guardians and spending limits combine in one design, see our guide to [seedless crypto wallet architecture](/blogs/seedless-crypto-wallet-architecture).
+
 ### 19. Are MPC wallets completely secure?
 No wallet technology is completely secure. MPC removes the single point where a whole private key could be stolen. Its security still depends on:
 - a correctly implemented protocol

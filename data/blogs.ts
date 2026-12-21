@@ -1200,6 +1200,214 @@ export const blogs: BlogMeta[] = [
       },
     ],
   },
+  {
+    slug: "commodity-tokenization-warehouse-reconciliation",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-21",
+    readMinutes: 28,
+    excerpt:
+      "How a commodity tokenization platform keeps token supply matched to warehouse receipts and verified inventory, from deposit and pledge to redemption and shortfalls.",
+    services: [
+      {
+        label: "Commodity Tokenization",
+        href: "/services/commodity-tokenization",
+        desc: "Custodian integration, proof-of-reserve reporting and redemption.",
+      },
+      {
+        label: "Asset Tokenization Platform",
+        href: "/services/asset-tokenization-platform",
+        desc: "Asset onboarding, ownership records and transfer rules.",
+      },
+      {
+        label: "Blockchain QA and Testing Strategy",
+        href: "/services/blockchain-qa-testing-strategy",
+        desc: "Reserve, redemption and failure-handling tests.",
+      },
+    ],
+  },
+  {
+    slug: "break-glass-access-healthcare-data-exchange",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-21",
+    readMinutes: 30,
+    excerpt:
+      "How to design emergency break-glass access across a health information exchange: scoped, expiring grants, FHIR security labels and AuditEvent, consent overrides and review.",
+    services: [
+      {
+        label: "Healthcare Data Exchange",
+        href: "/services/healthcare-data-exchange-blockchain",
+        desc: "Consent, access control and audit across exchange members.",
+      },
+      {
+        label: "Smart Contract Development",
+        href: "/services/smart-contract-development",
+        desc: "Grant, review and audit-anchoring contracts with tested rules.",
+      },
+      {
+        label: "Blockchain QA and Testing Strategy",
+        href: "/services/blockchain-qa-testing-strategy",
+        desc: "Emergency-access, misuse and failure-mode tests.",
+      },
+    ],
+  },
+  {
+    slug: "tokenized-fund-distribution-waterfall",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-21",
+    readMinutes: 16,
+    excerpt:
+      "How distribution waterfalls work when private fund interests are tokenized: whole-fund vs deal-by-deal carry, catch-up, clawback reserves, record dates and tested payouts.",
+    services: [
+      {
+        label: "Private Equity and VC Fund Tokenization",
+        href: "/services/blockchain-private-equity-venture-capital",
+        desc: "Feeder structures, transfer rules and the fund register.",
+      },
+      {
+        label: "Multi-Tranche Tokenization",
+        href: "/services/asset-tokenization-multi-tranche-architecture",
+        desc: "Senior and junior classes and payment waterfalls.",
+      },
+      {
+        label: "Asset Tokenization Platform",
+        href: "/services/asset-tokenization-platform",
+        desc: "Issuance, distributions and corporate actions.",
+      },
+    ],
+  },
+  {
+    slug: "institutional-crypto-exchange-architecture",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-21",
+    readMinutes: 15,
+    excerpt:
+      "What institutional trading adds to a crypto exchange: execution models beyond price-time, pre-trade risk controls, FIX and drop copy, execution-quality metrics, off-exchange settlement and surveillance.",
+    services: [
+      {
+        label: "Crypto Exchange Development",
+        href: "/services/crypto-exchange-development",
+        desc: "Matching engine, ledger, wallets and trading APIs.",
+      },
+      {
+        label: "Institutional Exchange Features",
+        href: "/services/crypto-exchange-institutional-features",
+        desc: "FIX connectivity, sub-accounts, margin and block trading.",
+      },
+      {
+        label: "Exchange Market Microstructure",
+        href: "/services/crypto-exchange-market-microstructure",
+        desc: "Spreads, depth, fee design and order types.",
+      },
+    ],
+  },
+  {
+    slug: "tokenized-private-credit-platform-design",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-21",
+    readMinutes: 14,
+    excerpt:
+      "How to design a tokenized private credit platform: three lending models, origination and investor workflows, loan-level repayment accounting, tranche rights, redemptions and defaults.",
+    services: [
+      {
+        label: "Private Credit Tokenization",
+        href: "/services/private-credit-tokenization",
+        desc: "Debt tokens, credit fund structures and payment flows.",
+      },
+      {
+        label: "Blockchain P2P Lending Platform",
+        href: "/services/blockchain-p2p-lending-platform",
+        desc: "Loan notes, servicing, payment allocation and a shared loan record.",
+      },
+      {
+        label: "Multi-Tranche Tokenization",
+        href: "/services/asset-tokenization-multi-tranche-architecture",
+        desc: "Tranche tokens, waterfalls and per-class transfer rules.",
+      },
+    ],
+  },
+  {
+    slug: "seedless-crypto-wallet-architecture",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-21",
+    readMinutes: 14,
+    excerpt:
+      "How to combine passkeys, biometrics, a second signer, guardians and spending policies into a seedless non-custodial wallet, including lost devices, stolen keys and multi-chain recovery.",
+    services: [
+      {
+        label: "Crypto Wallet Development",
+        href: "/services/crypto-wallet-development",
+        desc: "Custodial, non-custodial, MPC and smart account wallets.",
+      },
+      {
+        label: "Social Recovery Wallet",
+        href: "/services/social-recovery-wallet",
+        desc: "Guardians, thresholds, recovery delays and cancellation.",
+      },
+      {
+        label: "Biometric Wallet Authentication",
+        href: "/services/biometric-wallet-authentication",
+        desc: "Passkey signers, Face ID unlock and lost-phone recovery.",
+      },
+    ],
+  },
+  {
+    slug: "nft-royalty-smart-contracts",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-21",
+    readMinutes: 18,
+    excerpt:
+      "How NFT royalty smart contracts work: ERC-2981 versus ERC-721C, atomic royalty settlement, payment splits, offers, auctions, bundles, gifts and reporting.",
+    services: [
+      {
+        label: "NFT Royalty Enforcement",
+        href: "/services/nft-royalty-enforcement-architecture",
+        desc: "Choose how strongly royalties are enforced.",
+      },
+      {
+        label: "NFT Marketplace Smart Contract",
+        href: "/services/nft-marketplace-smart-contract",
+        desc: "Listing, auction and settlement code.",
+      },
+      {
+        label: "NFT Game Asset Royalties",
+        href: "/services/nft-game-asset-royalties",
+        desc: "Royalties on in-game item trades.",
+      },
+    ],
+  },
+  {
+    slug: "cross-chain-yield-aggregator-architecture",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-21",
+    readMinutes: 20,
+    excerpt:
+      "How a cross-chain yield aggregator allocates capital across chains: net yield versus advertised APY, liquidity routing, in-transit accounting, bridge risk and failure handling.",
+    services: [
+      {
+        label: "Cross-Chain Yield Aggregation",
+        href: "/services/cross-chain-yield-aggregation",
+        desc: "Cross-chain vault, adapters and router.",
+      },
+      {
+        label: "DeFi Yield Strategy Optimization",
+        href: "/services/defi-yield-strategy-optimization",
+        desc: "Risk-adjusted routing and rebalancing.",
+      },
+      {
+        label: "DeFi Bridge Security",
+        href: "/services/defi-bridge-security-advanced",
+        desc: "Bridge controls, limits and monitoring.",
+      },
+    ],
+  },
 ];
 
 export const getBlogBySlug = (slug: string) =>

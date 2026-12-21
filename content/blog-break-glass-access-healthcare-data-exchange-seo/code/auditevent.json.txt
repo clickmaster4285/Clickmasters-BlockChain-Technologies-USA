@@ -1,0 +1,130 @@
+{
+  "resourceType": "AuditEvent",
+  "type": {
+    "system": "http://terminology.hl7.org/CodeSystem/audit-event-type",
+    "code": "rest",
+    "display": "RESTful Operation"
+  },
+  "subtype": [
+    {
+      "system": "http://hl7.org/fhir/restful-interaction",
+      "code": "search-type",
+      "display": "search type"
+    }
+  ],
+  "action": "E",
+  "recorded": "2026-12-14T03:12:10.512Z",
+  "outcome": "0",
+  "purposeOfEvent": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+          "code": "BTG",
+          "display": "break the glass"
+        }
+      ]
+    }
+  ],
+  "agent": [
+    {
+      "type": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/extra-security-role-type",
+            "code": "humanuser",
+            "display": "Human User"
+          }
+        ]
+      },
+      "who": {
+        "identifier": {
+          "system": "https://hospital-b.example.org/practitioners",
+          "value": "prac-771"
+        }
+      },
+      "requestor": true,
+      "policy": ["https://exchange.example.org/policies/emergency-access/ep-2026-12"],
+      "network": { "address": "10.20.4.17", "type": "2" },
+      "purposeOfUse": [
+        {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "BTG"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "who": {
+        "identifier": {
+          "system": "https://exchange.example.org/members",
+          "value": "org-hospital-b"
+        }
+      },
+      "requestor": false
+    }
+  ],
+  "source": {
+    "site": "clinic-a-fhir-gateway",
+    "observer": { "display": "Clinic A FHIR gateway" },
+    "type": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/security-source-type",
+        "code": "4",
+        "display": "Application Server"
+      }
+    ]
+  },
+  "entity": [
+    {
+      "what": { "reference": "Patient/ca-55120" },
+      "type": {
+        "system": "http://terminology.hl7.org/CodeSystem/audit-entity-type",
+        "code": "1",
+        "display": "Person"
+      },
+      "role": {
+        "system": "http://terminology.hl7.org/CodeSystem/object-role",
+        "code": "1",
+        "display": "Patient"
+      }
+    },
+    {
+      "type": {
+        "system": "http://terminology.hl7.org/CodeSystem/audit-entity-type",
+        "code": "2",
+        "display": "System Object"
+      },
+      "role": {
+        "system": "http://terminology.hl7.org/CodeSystem/object-role",
+        "code": "24",
+        "display": "Query"
+      },
+      "query": "TWVkaWNhdGlvblN0YXRlbWVudD9wYXRpZW50PWNhLTU1MTIwJnN0YXR1cz1hY3RpdmU="
+    },
+    {
+      "what": {
+        "identifier": {
+          "system": "https://exchange.example.org/break-glass-grants",
+          "value": "bg-20261214-0042"
+        }
+      },
+      "type": {
+        "system": "http://terminology.hl7.org/CodeSystem/audit-entity-type",
+        "code": "2",
+        "display": "System Object"
+      },
+      "detail": [
+        { "type": "reasonCode", "valueString": "unconscious-patient" },
+        { "type": "grantedCategories", "valueString": "medications,allergies" },
+        { "type": "excludedCategories", "valueString": "behavioral-health" },
+        { "type": "grantExpires", "valueString": "2026-12-14T07:12:09Z" },
+        { "type": "consentVersionOverridden", "valueString": "7" },
+        { "type": "policyVersion", "valueString": "ep-2026-12" }
+      ]
+    }
+  ]
+}

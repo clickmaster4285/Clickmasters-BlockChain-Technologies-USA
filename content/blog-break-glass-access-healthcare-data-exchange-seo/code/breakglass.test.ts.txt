@@ -1,0 +1,112 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { decideBreakGlass, type BreakGlassRequest, type EmergencyPolicy } from "./breakglass.js";
+
+const MIN = 60_000;
+const policy: EmergencyPolicy = {
+  version: "ep-2026-12",
+  allowedOrganizations: ["org-hospital-b", "org-clinic-a"],
+  allowedRoles: ["physician", "nurse-practitioner"],
+  reasonCodes: ["unconscious-patient", "unable-to-consent", "life-threatening"],
+  minReasonTextChars: 20,
+  maxAuthAgeMs: 5 * MIN,
+  defaultCategories: ["medications", "allergies", "problems", "labs"],
+  secondApprovalCategories: ["behavioral-health"],
+  neverCategories: ["psychotherapy-notes"],
+  maxDurationMs: 240 * MIN,
+  repeatThreshold24h: 3,
+};
+const now = 1_800_000_000_000;
+const base: BreakGlassRequest = {
+  normalDecision: "deny",
+  clinician: { id: "prac-771", organizationId: "org-hospital-b", role: "physician" },
+  mfaAt: now - 1 * MIN,
+  patientRef: "pt-9f3c2a",
+  reasonCode: "unconscious-patient",
+  reasonText: "Unresponsive on arrival, need current medications and allergies",
+  requestedCategories: ["medications", "allergies"],
+  grantsLast24h: 0,
+  now,
+};
+const req = (o: Partial<BreakGlassRequest>): BreakGlassRequest => ({ ...base, ...o });
+
+test("valid emergency access is granted with scope, expiry and an alert", () => {
+  const d = decideBreakGlass(base, policy);
+  assert.equal(d.outcome, "grant");
+  if (d.outcome !== "grant") return;
+  assert.deepEqual(d.categories, ["medications", "allergies"]);
+  assert.equal(d.expiresAt, now + 240 * MIN);
+  assert.deepEqual(d.alerts, ["privacy-team"]);
+  assert.equal(d.policyVersion, "ep-2026-12");
+});
+test("normal permit does not become a break-glass event", () => {
+  assert.equal(decideBreakGlass(req({ normalDecision: "permit" }), policy).outcome, "use-normal-access");
+});
+test("unauthorized organization is denied", () => {
+  const d = decideBreakGlass(req({ clinician: { ...base.clinician, organizationId: "org-unknown" } }), policy);
+  assert.deepEqual(d, { outcome: "deny", reason: "organization-not-authorized", policyVersion: "ep-2026-12" });
+});
+test("unauthorized role is denied", () => {
+  const d = decideBreakGlass(req({ clinician: { ...base.clinician, role: "billing-clerk" } }), policy);
+  assert.equal(d.outcome === "deny" && d.reason, "role-not-authorized");
+});
+test("missing or stale step-up authentication is denied", () => {
+  assert.equal((decideBreakGlass(req({ mfaAt: null }), policy) as { reason: string }).reason, "step-up-auth-required");
+  assert.equal((decideBreakGlass(req({ mfaAt: now - 6 * MIN }), policy) as { reason: string }).reason, "step-up-auth-required");
+});
+test("unknown reason code and empty justification are denied", () => {
+  assert.equal((decideBreakGlass(req({ reasonCode: "curious" }), policy) as { reason: string }).reason, "invalid-reason-code");
+  assert.equal((decideBreakGlass(req({ reasonText: "   emergency   " }), policy) as { reason: string }).reason, "justification-required");
+});
+test("scope restriction: sensitive category excluded without second approver", () => {
+  const d = decideBreakGlass(req({ requestedCategories: ["medications", "behavioral-health"] }), policy);
+  assert.equal(d.outcome, "grant");
+  if (d.outcome !== "grant") return;
+  assert.deepEqual(d.categories, ["medications"]);
+  assert.deepEqual(d.excluded, ["behavioral-health"]);
+});
+test("sensitive category released with a valid second approver, and flagged", () => {
+  const d = decideBreakGlass(
+    req({
+      requestedCategories: ["medications", "behavioral-health"],
+      secondApprover: { id: "prac-204", organizationId: "org-hospital-b", role: "physician" },
+    }),
+    policy,
+  );
+  assert.equal(d.outcome, "grant");
+  if (d.outcome !== "grant") return;
+  assert.deepEqual(d.categories, ["medications", "behavioral-health"]);
+  assert.ok(d.alerts.includes("sensitive-category"));
+});
+test("self-approval does not count as a second approver", () => {
+  const d = decideBreakGlass(
+    req({ requestedCategories: ["behavioral-health"], secondApprover: { ...base.clinician } }),
+    policy,
+  );
+  assert.equal(d.outcome === "deny" && d.reason, "no-permitted-categories");
+});
+test("never-categories are never released, even with approval", () => {
+  const d = decideBreakGlass(
+    req({
+      requestedCategories: ["psychotherapy-notes", "allergies"],
+      secondApprover: { id: "prac-204", organizationId: "org-hospital-b", role: "physician" },
+    }),
+    policy,
+  );
+  assert.equal(d.outcome, "grant");
+  if (d.outcome !== "grant") return;
+  assert.deepEqual(d.excluded, ["psychotherapy-notes"]);
+});
+test("repeated overrides need a second approver, then alert as repeat use", () => {
+  assert.equal((decideBreakGlass(req({ grantsLast24h: 3 }), policy) as { reason: string }).reason, "second-approval-required");
+  const d = decideBreakGlass(
+    req({ grantsLast24h: 3, secondApprover: { id: "prac-204", organizationId: "org-clinic-a", role: "nurse-practitioner" } }),
+    policy,
+  );
+  assert.equal(d.outcome, "grant");
+  if (d.outcome !== "grant") return;
+  assert.ok(d.alerts.includes("repeat-use"));
+});
+test("request with only unknown categories is denied", () => {
+  assert.equal((decideBreakGlass(req({ requestedCategories: ["encounters"] }), policy) as { reason: string }).reason, "no-permitted-categories");
+});

@@ -1,0 +1,32 @@
+// Structural check of auditevent.json against the FHIR R4 AuditEvent type (io-ts codec).
+import { readFileSync } from "node:fs";
+import { R4 } from "@ahryman40k/ts-fhir-types";
+import { isRight } from "fp-ts/lib/Either.js";
+import { PathReporter } from "io-ts/lib/PathReporter.js";
+
+const json: unknown = JSON.parse(readFileSync(new URL("../auditevent.json", import.meta.url), "utf8"));
+const result = R4.RTTI_AuditEvent.decode(json);
+if (isRight(result)) {
+  console.log("AuditEvent decodes as FHIR R4: OK");
+} else {
+  console.log(PathReporter.report(result).join("\n"));
+  process.exit(1);
+}
+// Unknown keys are tolerated by io-ts, so list them explicitly to catch invented fields.
+const allowed: Record<string, string[]> = {
+  root: ["resourceType", "type", "subtype", "action", "period", "recorded", "outcome", "outcomeDesc", "purposeOfEvent", "agent", "source", "entity"],
+  agent: ["type", "role", "who", "altId", "name", "requestor", "location", "policy", "media", "network", "purposeOfUse"],
+  source: ["site", "observer", "type"],
+  entity: ["what", "type", "role", "lifecycle", "securityLabel", "name", "description", "query", "detail"],
+  detail: ["type", "valueString", "valueBase64Binary"],
+};
+const o = json as Record<string, unknown> & { agent: object[]; entity: (object & { detail?: object[] })[]; source: object };
+const bad: string[] = [];
+const chk = (obj: object, k: string, where: string) =>
+  Object.keys(obj).forEach((key) => { if (!allowed[k]!.includes(key)) bad.push(`${where}.${key}`); });
+chk(o, "root", "AuditEvent");
+o.agent.forEach((a, i) => chk(a, "agent", `agent[${i}]`));
+chk(o.source, "source", "source");
+o.entity.forEach((e, i) => { chk(e, "entity", `entity[${i}]`); (e.detail ?? []).forEach((d, j) => chk(d, "detail", `entity[${i}].detail[${j}]`)); });
+console.log(bad.length ? "Unknown elements: " + bad.join(", ") : "No unknown elements");
+process.exit(bad.length ? 1 : 0);

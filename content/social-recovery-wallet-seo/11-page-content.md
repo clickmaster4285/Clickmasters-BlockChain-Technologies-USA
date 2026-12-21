@@ -346,6 +346,7 @@ Social recovery on an existing smart account sits near the first figure; a new w
 - [Multisig vs hardware vs MPC wallet](/comparison/multisig-vs-hardware-vs-mpc-wallet) for other ways to avoid a single point of failure.
 - [Custodial vs non-custodial wallet](/comparison/custodial-vs-non-custodial-wallet) for the custody decision behind recovery.
 - [Web3 mobile app development](/services/web3-mobile-app-development) for the app around the wallet.
+- [Seedless crypto wallet architecture](/blogs/seedless-crypto-wallet-architecture) for how guardians fit with passkeys, a second signer and spending limits.
 
 ## FAQ
 

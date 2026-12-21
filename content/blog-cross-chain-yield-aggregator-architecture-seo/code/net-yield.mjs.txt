@@ -1,0 +1,65 @@
+// Worked example for /blogs/cross-chain-yield-aggregator-architecture.
+// Run: node net-yield.mjs (copy without .txt). All inputs are ILLUSTRATIVE, not market quotes.
+//
+// Chain A: capital already deployed, earning a stable 4.6% supply APY.
+// Chain B: a lending pool advertising 7.9% = 4.8% base supply APY + 3.1% incentive emissions.
+// Pool B rate model (kinked, Aave-style, below the kink only):
+//   borrowRate(U) = slope1 * U / Uopt, slope1 = 7.5%, Uopt = 90%
+//   supplyRate    = borrowRate * U * (1 - reserveFactor), reserveFactor = 10%
+// Pool B today: supply $18.0M, borrows $14.4M (U = 80%) -> base supply 4.8%.
+// Incentives: a fixed emission budget worth 3.1% of $18M a year, shared pro rata.
+// Rewards are sold for USDC at a 20% haircut (price drift + sale slippage).
+// Risk charge for the extra chain, bridge route and protocol: 0.75%/yr (set by the
+// risk policy; illustrative). Holding horizon before the next review: 30 days.
+// Costs per move (one way, all-in, illustrative): gas on both chains, messaging/bridge
+// fee, and a swap leg: $350. A round trip (go now, come back later) costs $700.
+
+const slope1 = 0.075, Uopt = 0.9, rf = 0.1;
+const borrowRate = (U) => (slope1 * U) / Uopt;
+const supplyRate = (U) => borrowRate(U) * U * (1 - rf);
+
+const supply0 = 18_000_000, borrows = 14_400_000;
+const emissionsPerYear = 0.031 * supply0;
+const rateA = 0.046, haircut = 0.2, riskCharge = 0.0075, days = 30;
+const roundTrip = 700;
+
+function evaluate(P) {
+  const U1 = borrows / (supply0 + P);
+  const base = supplyRate(U1);
+  const incentives = (emissionsPerYear / (supply0 + P)) * (1 - haircut);
+  const gross = base + incentives;
+  const net = gross - riskCharge;
+  const edge = net - rateA;
+  const edgeUsd = P * edge * (days / 365);
+  const afterCosts = edgeUsd - roundTrip;
+  const breakEvenDays = edge > 0 ? (roundTrip / (P * edge)) * 365 : Infinity;
+  const withdrawable = supply0 + P - borrows;
+  return { P, U1, base, incentives, gross, net, edge, edgeUsd, afterCosts, breakEvenDays, withdrawable };
+}
+
+const pct = (x) => (x * 100).toFixed(2) + "%";
+const usd = (x) => "$" + Math.round(x).toLocaleString("en-US");
+console.log("Advertised on B:", pct(supplyRate(0.8) + 0.031), "(base", pct(supplyRate(0.8)) + ")");
+for (const P of [250_000, 2_000_000, 6_000_000]) {
+  const r = evaluate(P);
+  console.log(`\nPosition ${usd(P)}`);
+  console.log("  utilization after deposit", pct(r.U1));
+  console.log("  base supply APY after deposit", pct(r.base));
+  console.log("  incentives after dilution and haircut", pct(r.incentives));
+  console.log("  gross expected APY", pct(r.gross));
+  console.log("  net of risk charge", pct(r.net));
+  console.log("  edge over chain A", pct(r.edge));
+  console.log("  30-day edge", usd(r.edgeUsd), "| after round-trip costs", usd(r.afterCosts));
+  console.log("  break-even holding period (days)", r.breakEvenDays.toFixed(1));
+  console.log("  pool liquidity available to withdraw", usd(r.withdrawable));
+}
+
+// Size that maximises the 30-day edge after round-trip costs, and the size where the edge hits zero.
+let best = null, zero = null;
+for (let P = 50_000; P <= 8_000_000; P += 10_000) {
+  const r = evaluate(P);
+  if (!best || r.afterCosts > best.afterCosts) best = r;
+  if (zero === null && r.edge <= 0) zero = P;
+}
+console.log("\nBest size", usd(best.P), "30-day after costs", usd(best.afterCosts), "edge", pct(best.edge));
+console.log("Edge reaches zero at about", usd(zero));
