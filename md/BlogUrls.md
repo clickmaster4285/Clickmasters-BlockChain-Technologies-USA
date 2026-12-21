@@ -66,3 +66,4 @@ https://clickmastersblockchaintechnologies.com/blogs/cross-chain-yield-aggregato
 https://clickmastersblockchaintechnologies.com/blogs/permissioned-blockchain-governance-hyperledger-fabric
 https://clickmastersblockchaintechnologies.com/blogs/crypto-exchange-custody-architecture
 https://clickmastersblockchaintechnologies.com/blogs/food-provenance-tracking-blockchain
+https://clickmastersblockchaintechnologies.com/blogs/tokenized-private-equity-architecture

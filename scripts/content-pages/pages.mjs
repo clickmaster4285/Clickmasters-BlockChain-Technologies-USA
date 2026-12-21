@@ -4732,8 +4732,7 @@ export const PAGES = [
         alt: "Investor rights mapped to treatment: transfer consent, first refusal, eligibility and holder limits are enforced on-chain; distributions, votes and pro rata entitlements are recorded on-chain; information rights, board seats and protective provisions stay off-chain with outcomes recorded",
       },
       {
-        heading:
-          "Worked Example: One Venture Investment Across Three Records",
+        heading: "Worked Example: One Venture Investment Across Three Records",
         file: "exit-distribution-layers.webp",
         alt: "Illustrative exit across layers: sale proceeds are allocated across the company's share classes by its charter, paid to the fund and the SPV; the SPV allocates to token holders at a record date, and the fund runs its waterfall to LPs; each layer reconciles before the next is paid",
       },
