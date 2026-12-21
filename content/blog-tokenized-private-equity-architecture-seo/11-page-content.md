@@ -220,7 +220,7 @@ Three registers, each authoritative for its own instrument, linked by events rat
 - **Test the hard paths.** A transfer that should fail, a wallet recovery, a forced transfer, a record date with a pending transfer, a full exit allocation.
 - **Budget for operations.** Reconciliation, approvals and investor support continue for the life of the instrument.
 
-Choosing between a platform vendor and a custom build is covered in our guide on [how to evaluate an RWA tokenization platform provider](/blogs/how-to-evaluate-rwa-tokenization-platform-provider).
+Choosing between private equity tokenization platforms and a custom build is covered in our guide on [how to evaluate an RWA tokenization platform provider](/blogs/how-to-evaluate-rwa-tokenization-platform-provider).
 
 ## Frequently Asked Questions
 

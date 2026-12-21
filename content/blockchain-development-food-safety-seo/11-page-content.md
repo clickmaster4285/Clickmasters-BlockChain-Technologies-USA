@@ -211,7 +211,7 @@ What moves the cost: the number of suppliers and customers and how they send dat
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks in other sectors.
 - [Smart contract audit process](/process/smart-contract-audit-process) for how contracts and chaincode are reviewed before launch.
 - [Handling food cold chain temperature excursions](/blogs/food-cold-chain-temperature-excursions): monitoring, investigation and corrective-action records.
-- [Food provenance tracking on blockchain](/blogs/food-provenance-tracking-blockchain) for how lots, claims and recalls are traced through blending and transformation.
+- [Blockchain-based food traceability system design](/blogs/food-provenance-tracking-blockchain) for how lots, claims and recalls are traced through blending and transformation.
 
 ## FAQ
 

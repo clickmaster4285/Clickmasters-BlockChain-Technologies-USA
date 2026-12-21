@@ -7668,7 +7668,7 @@ const rawServices: RawService[] = [
         desc: "How consortium decision rights become chaincode, collection and key-level endorsement policies.",
       },
       {
-        label: "Permissioned blockchain governance on Hyperledger Fabric",
+        label: "Hyperledger Fabric governance",
         href: "/blogs/permissioned-blockchain-governance-hyperledger-fabric",
         desc: "Who must sign each channel change, onboarding, certificate revocation, removal, chaincode upgrades and ordering-service governance.",
       },
@@ -7789,7 +7789,7 @@ const rawServices: RawService[] = [
         desc: "How to turn the rules for which members must approve a transaction into chaincode, collection and key-level endorsement policies.",
       },
       {
-        label: "Permissioned blockchain governance on Hyperledger Fabric",
+        label: "Hyperledger Fabric governance",
         href: "/blogs/permissioned-blockchain-governance-hyperledger-fabric",
         desc: "Who must sign each channel change, onboarding, certificate revocation, removal, chaincode upgrades and ordering-service governance.",
       },

@@ -1,10 +1,10 @@
-# Food Provenance Tracking on Blockchain: A Farm-to-Retail Traceability Architecture
+# Blockchain-Based Food Traceability System: Farm-to-Retail Provenance Architecture
 
 A retailer sells a bagged salad kit with a "grown with regenerative practices" panel on the front. Two questions can land on the same bag in the same week. A sustainability auditor asks which farms the greens came from and whether those farms met the program's rules on the day of harvest. A food safety team, responding to an outbreak investigation, asks which lots went into the bag, where else those lots went, and which stores still have product on the shelf.
 
 Both questions are answered by the same records: which lots came from where, what happened to them, and who handled them next. And both fail at the same point. The greens were cooled at one facility, cut and blended with greens from other farms at another, packed into kits with ingredients from other suppliers, and shipped through a distribution center. Each step created new lots from old ones. If those links were not recorded, neither the claim nor the recall can be traced.
 
-This guide explains how to design food provenance tracking that survives those steps, with a shared ledger where it helps and ordinary systems where it doesn't. It is written for food manufacturers, growers and packers, distributors and retailers, agritech teams, regenerative agriculture programs and the technology leaders who have to choose a design. It covers:
+This guide explains how to design a blockchain-based food traceability system that keeps provenance intact through those steps, with a shared ledger where it helps and ordinary systems where it doesn't. It is written for food manufacturers, growers and packers, distributors and retailers, agritech teams, regenerative agriculture programs and the technology leaders who have to choose a design. It covers:
 
 - provenance as a graph of lots, and how batches, products and places are identified;
 - capturing events at farms, processing plants, warehouses and stores with barcodes, QR codes and sensors;
@@ -169,7 +169,7 @@ Weeks later, a test on Farm B's packed lot comes back positive. A trace forward 
 
 Whether K-2 is also in scope is a food safety decision, not a software one: shared equipment, line cleaning between runs and the investigators' view all matter. The graph gives the decision-makers the facts in minutes rather than days. Without transformation records per run, the only defensible scope would be everything made on that line that day.
 
-The speed claim is not new. In a 2018 test described to Congress, Walmart's food safety lead said tracing sliced mangoes from store to farm took 7 days by traditional methods and 2.2 seconds on a blockchain platform ([House Science Committee testimony, February 2018](https://docs.house.gov/meetings/SY/SY21/20180214/106862/HHRG-115-SY21-Wstate-YiannasF-20180214.pdf)). The speed came from having the links already recorded, digitally, by each party; the ledger was the place they were shared.
+The speed claim is not new. In Walmart's blockchain food traceability pilot, described to Congress in 2018, its food safety lead said tracing sliced mangoes from store to farm took 7 days by traditional methods and 2.2 seconds on a blockchain platform ([House Science Committee testimony, February 2018](https://docs.house.gov/meetings/SY/SY21/20180214/106862/HHRG-115-SY21-Wstate-YiannasF-20180214.pdf)). The speed came from having the links already recorded, digitally, by each party; the ledger was the place they were shared.
 
 ## Traditional Versus Blockchain-Supported Traceability
 
@@ -240,9 +240,9 @@ The network also needs rules that outlast the project team: who runs nodes, who 
 
 ## Frequently Asked Questions
 
-### What is food provenance tracking?
+### What is a blockchain-based food traceability system?
 
-It is recording where a food product came from and what happened to it, from farm through processing and distribution to retail, so that its origin, handling and claims can be verified. In practice it means linking lots through every event that created, moved, split, combined or transformed them.
+It is a traceability system in which growers, processors, distributors, retailers and auditors record lots and events on a shared ledger that none of them controls alone, so that a product's origin, handling and claims can be traced back and forward. In practice it links lots through every event that created, moved, split, combined or transformed them; the ledger makes those links shareable and tamper-evident, while the full records stay in each company's systems.
 
 ### How does blockchain improve food traceability?
 

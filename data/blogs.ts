@@ -1467,7 +1467,7 @@ export const blogs: BlogMeta[] = [
     datePublished: "2026-12-21",
     readMinutes: 20,
     excerpt:
-      "How to trace food from farm to retail through packing, blending and distribution: lot graphs, EPCIS events, chain-of-custody models for claims, targeted recalls, farm data ownership and why an immutable record is not an accurate one.",
+      "How to design a blockchain-based food traceability system that traces food from farm to retail through packing, blending and distribution: lot graphs, EPCIS events, chain-of-custody models for claims, targeted recalls, farm data ownership and why an immutable record is not an accurate one.",
     services: [
       {
         label: "Food Safety Blockchain",

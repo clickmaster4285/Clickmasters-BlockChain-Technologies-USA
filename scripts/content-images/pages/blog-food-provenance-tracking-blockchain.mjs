@@ -3,7 +3,7 @@ import { C, frame, box, text, pill, arrow, rect } from "../lib.mjs";
 // Blog post: /blogs/food-provenance-tracking-blockchain
 // Images are written to public/images/blogs/food-provenance-tracking-blockchain/.
 // Diagrams only: no logos. The salad kit example is illustrative, not a client project.
-const K = "Guide · Food Provenance Tracking";
+const K = "Guide · Blockchain Food Traceability";
 const BLUE = { fill: "rgba(96,165,250,0.14)", color: C.blue };
 const GREEN = { fill: "rgba(52,211,153,0.12)", color: C.green };
 const RED = { fill: "rgba(248,113,113,0.12)", color: C.red };
@@ -19,13 +19,16 @@ export default {
       alt: "Food provenance tracking: farm harvest lots are packed, transformed into finished product lots, distributed and received at stores, with each event signed by the party that performed it and linked on a shared lot graph",
       svg: () => {
         let body = "";
-        body += text(80, 200, "Food provenance", { size: 50, weight: 700 });
-        body += text(80, 262, "tracking on blockchain", {
+        body += text(80, 200, "Blockchain-based food", {
+          size: 50,
+          weight: 700,
+        });
+        body += text(80, 262, "traceability system", {
           size: 50,
           weight: 700,
           fill: C.amber,
         });
-        body += text(80, 320, "A farm-to-retail traceability architecture", {
+        body += text(80, 320, "Farm-to-retail provenance architecture", {
           size: 23,
           fill: C.muted,
         });
@@ -261,15 +264,18 @@ export default {
       file: "og-food-provenance-tracking-blockchain.webp",
       og: true,
       placement: "OG / social image (1200×630, not rendered on page)",
-      alt: "Food provenance tracking on blockchain: a farm-to-retail traceability architecture",
+      alt: "Blockchain-based food traceability system: farm-to-retail provenance architecture",
       svg: () => {
-        let body = text(80, 200, "Food provenance", { size: 52, weight: 700 });
-        body += text(80, 264, "tracking on blockchain", {
+        let body = text(80, 200, "Blockchain-based food", {
+          size: 52,
+          weight: 700,
+        });
+        body += text(80, 264, "traceability system", {
           size: 52,
           weight: 700,
           fill: C.amber,
         });
-        body += text(80, 324, "A farm-to-retail traceability architecture", {
+        body += text(80, 324, "Farm-to-retail provenance architecture", {
           size: 22,
           fill: C.muted,
         });

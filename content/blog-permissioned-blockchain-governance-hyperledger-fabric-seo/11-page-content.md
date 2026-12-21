@@ -1,8 +1,8 @@
-# Permissioned Blockchain Governance on Hyperledger Fabric: Membership, Identity and Change Control
+# Hyperledger Fabric Governance: Permissioned Blockchain Membership, Identity and Change Control
 
 Five organizations sign a consortium agreement. It says new members need a two-thirds vote, chaincode upgrades need every founding member's approval, and any member can be suspended for a security breach. Six months later the first upgrade goes live with three of five approvals, a departed member's administrators can still sign channel updates, and nobody can say which certificate authority issued the identity that submitted a disputed transaction. The agreement was clear. The network was never configured to match it.
 
-That gap is the subject of this guide. Permissioned blockchain governance has two halves: the decisions members agree on, and the policies, certificates and procedures that make the network enforce those decisions. Most writing covers one half. Legal and business guides describe committees and voting; technical documentation describes channel policies and certificate commands. Very little connects a consortium decision to the exact configuration change, signatures and runbook that carry it out.
+That gap is the subject of this guide. Hyperledger Fabric governance, like any permissioned blockchain governance, has two halves: the decisions members agree on, and the policies, certificates and procedures that make the network enforce those decisions. Most writing covers one half. Legal and business guides describe committees and voting; technical documentation describes channel policies and certificate commands. Very little connects a consortium decision to the exact configuration change, signatures and runbook that carry it out.
 
 This guide is for enterprise technology leaders, banks and financial institutions, consortium administrators, blockchain architects and infrastructure teams running or planning a permissioned network on Hyperledger Fabric. It covers:
 
@@ -219,9 +219,9 @@ Governance that works for four members often breaks at twenty. Plan for:
 
 ## Frequently Asked Questions
 
-### What is permissioned blockchain governance?
+### What is Hyperledger Fabric governance?
 
-It is the set of rules and procedures that decide who may join a permissioned network, which identities are trusted, who may change code and configuration, and how disputes are settled, together with the network configuration that enforces those rules. In Hyperledger Fabric, the enforcement side is mostly channel policies, MSP definitions and the chaincode lifecycle.
+It is the permissioned blockchain governance of a Fabric network: the set of rules and procedures that decide who may join a permissioned network, which identities are trusted, who may change code and configuration, and how disputes are settled, together with the network configuration that enforces those rules. In Hyperledger Fabric, the enforcement side is mostly channel policies, MSP definitions and the chaincode lifecycle.
 
 ### How are new organizations added to a Hyperledger Fabric network?
 

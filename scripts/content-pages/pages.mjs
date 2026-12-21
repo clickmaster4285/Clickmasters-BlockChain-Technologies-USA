@@ -4579,18 +4579,18 @@ export const PAGES = [
     key: "blog-permissioned-blockchain-governance-hyperledger-fabric",
     source:
       "blog-permissioned-blockchain-governance-hyperledger-fabric-seo/11-page-content.md",
-    h1: "Permissioned Blockchain Governance on Hyperledger Fabric",
+    h1: "Hyperledger Fabric Governance",
     path: "/blogs/permissioned-blockchain-governance-hyperledger-fabric",
-    navLabel: "Permissioned Blockchain Governance",
+    navLabel: "Hyperledger Fabric Governance",
     kicker: "Guide",
     breadcrumb: [
       { name: "Home", path: "/" },
       { name: "Blog", path: "/blogs" },
     ],
     meta: {
-      title: "Permissioned Blockchain Governance",
+      title: "Hyperledger Fabric Governance",
       description:
-        "How to govern a permissioned Hyperledger Fabric network: who signs config changes, onboarding, certificate revocation, removal and chaincode upgrades.",
+        "Hyperledger Fabric governance for permissioned networks: who signs config changes, onboarding, certificate revocation, removal and chaincode upgrades.",
     },
     imageDir: "blogs/permissioned-blockchain-governance-hyperledger-fabric",
     og: "og-permissioned-blockchain-governance-hyperledger-fabric.webp",
@@ -4659,18 +4659,18 @@ export const PAGES = [
   {
     key: "blog-food-provenance-tracking-blockchain",
     source: "blog-food-provenance-tracking-blockchain-seo/11-page-content.md",
-    h1: "Food Provenance Tracking on Blockchain",
+    h1: "Blockchain-Based Food Traceability System",
     path: "/blogs/food-provenance-tracking-blockchain",
-    navLabel: "Food Provenance Tracking on Blockchain",
+    navLabel: "Blockchain-Based Food Traceability System",
     kicker: "Guide",
     breadcrumb: [
       { name: "Home", path: "/" },
       { name: "Blog", path: "/blogs" },
     ],
     meta: {
-      title: "Food Provenance Tracking on Blockchain",
+      title: "Blockchain-Based Food Traceability System",
       description:
-        "How food provenance tracking works on blockchain: lot graphs, EPCIS events, chain-of-custody claims, targeted recalls, farm data ownership and accuracy.",
+        "How to design a blockchain-based food traceability system: lot graphs, EPCIS events, chain-of-custody claims, targeted recalls and data accuracy.",
     },
     imageDir: "blogs/food-provenance-tracking-blockchain",
     og: "og-food-provenance-tracking-blockchain.webp",

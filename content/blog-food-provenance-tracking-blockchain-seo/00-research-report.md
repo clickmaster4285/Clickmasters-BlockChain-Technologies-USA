@@ -32,3 +32,51 @@ No volume, difficulty or CPC data: the Ubersuggest connector was unreachable. Pr
 ## Angle
 
 Food provenance as a lot graph: participants and authority, identifiers, EPCIS capture, transformation and commingling with ISO 22095 models, signed credentials and claims, permissioned access and data ownership, smart contracts as rules, immutability vs accuracy, an illustrative salad kit trace and targeted recall, comparison table, integration, off-chain storage, governance.
+
+
+## Keyword demand evidence (Google autocomplete, US, 21 Dec 2026)
+
+Ubersuggest was unavailable (sign-in refused), so demand was checked with Google's public autocomplete (suggestqueries.google.com, hl=en, gl=us). Autocomplete shows queries real users type; it gives **no volumes or difficulty**. "No suggestions" means demand too low to appear, not zero.
+
+#### food provenance
+- food provenance
+- food provenance meaning
+- food provenance adalah
+- food provenance examples
+- food provenance gcse
+- food provenance mood board
+- food provenance bbc bitesize
+- provenance food hall
+- provenance food hall menu
+- provenance food hall reviews
+
+#### food provenance tracking
+- (no suggestions)
+
+#### blockchain food traceability
+- blockchain food traceability
+- blockchain food traceability companies
+- walmart blockchain food traceability
+- blockchain based food traceability system
+- blockchain based food traceability
+- blockchain technology for food traceability
+- blockchain for agri food traceability
+- walmart's blockchain based food traceability system
+
+#### farm to fork traceability
+- farm to fork traceability
+- farm to fork traceability india
+- farm to table traceability
+- farm to fork process
+- farm to fork policy
+
+#### food traceability blockchain
+- food traceability blockchain
+- walmart food traceability blockchain
+- food traceability using blockchain
+- food traceability from binders to blockchain
+- blockchain food traceability companies
+- what is blockchain traceability
+- food traceability examples
+
+Decision: retargeted 21 Dec. "Food provenance tracking" returned no suggestions and "food provenance" is school/educational intent (GCSE, BBC Bitesize). New primary: **blockchain-based food traceability system** (autocomplete-confirmed). H1, meta title, description, intro, one FAQ and the Walmart pilot sentence updated; slug kept. No other page targets the phrase (food safety service title is "Food Safety Blockchain for FSMA 204 Records").

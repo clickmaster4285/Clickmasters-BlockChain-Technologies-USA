@@ -30,3 +30,49 @@ No volume, difficulty or CPC data: Ubersuggest was not signed in and no other ke
 ## Angle
 
 Custody as an operating system: tier roles and sizing, one-way flows, ownership segregation, signing technologies as trust models, key lifecycle, deposits and sweeps, withdrawal decision separated from signing, replenishment, reconciliation, separation of duties, monitoring and response, continuity, institutional evidence, testing.
+
+
+## Keyword demand evidence (Google autocomplete, US, 21 Dec 2026)
+
+Ubersuggest was unavailable (sign-in refused), so demand was checked with Google's public autocomplete (suggestqueries.google.com, hl=en, gl=us). Autocomplete shows queries real users type; it gives **no volumes or difficulty**. "No suggestions" means demand too low to appear, not zero.
+
+#### crypto exchange custody
+- crypto custody exchange
+- crypto currency custody
+- crypto custody companies
+- crypto custody meaning
+- what is crypto custody
+
+#### crypto exchange custody architecture
+- (no suggestions)
+
+#### exchange hot wallet
+- exchange hot wallet
+- exchange hot wallet address
+- n exchange hot wallet
+- crypto exchange hot wallet
+- exchange vs hot wallet
+- fixed float exchange hot wallet
+- westwallet exchange hot wallet
+- onus exchange hot wallet
+- cryptomus exchange hot wallet
+- what is an exchange wallet
+
+#### hot warm cold wallet
+- hot warm cold wallet
+- hot warm cold storage
+- hot warm cold storage azure
+- hot warm cold data storage
+- sap hot warm cold storage
+- splunk hot warm cold storage
+- what is the difference between a hot and cold wallet
+- hot wallet vs cold storage
+- what is a cold and hot wallet
+
+#### crypto custody architecture
+- crypto custody architecture
+- crypto custody meaning
+- crypto custody companies
+- what is crypto custody
+
+Decision: keep the primary "crypto exchange custody architecture" (H1 and meta title), and use the phrase autocomplete confirms, "crypto custody architecture", in the body (added 21 Dec). "Hot warm cold wallet" is confirmed and already in an H2 and table.

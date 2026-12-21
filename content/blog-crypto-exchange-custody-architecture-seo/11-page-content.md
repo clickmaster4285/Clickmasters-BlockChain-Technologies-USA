@@ -20,7 +20,7 @@ Our service pages go deeper on individual parts. Offline procedures, key ceremon
 
 Every key that can sign without people present is a key that malware, a compromised insider or a stolen credential could use. Every key that requires people, devices and a procedure is slow to use and, as researchers at Princeton pointed out, exposed in its own way. Their WEIS 2016 paper on exchange reserves observed that offline reserves are "endangered on access", because moving them exposes keys that are otherwise kept secured ([Jain, Felten and Goldfeder](https://weis2016.econinfosec.org/wp-content/uploads/sites/2/2016/05/WEIS_2016_paper_68-2.pdf)). Their model treats the ceiling on online reserves as an optimization: too low and the exchange refills constantly, touching offline keys more often; too high and a single online breach costs more.
 
-That framing is the right one. Custody architecture is not "cold is safe, hot is risky". It is a set of tiers, each holding as much as its job requires and no more, connected by movements that are themselves controlled, monitored and reconciled.
+That framing is the right one. Crypto custody architecture is not "cold is safe, hot is risky". It is a set of tiers, each holding as much as its job requires and no more, connected by movements that are themselves controlled, monitored and reconciled.
 
 ## Hot, Warm and Cold Wallet Roles
 

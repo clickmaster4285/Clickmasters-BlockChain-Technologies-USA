@@ -31,3 +31,37 @@ No volume, difficulty or CPC data: the Ubersuggest connector is unavailable. Pri
 ## Angle
 
 Cross-layer architecture: current records, fund vs company tokenization comparison, legal limits of tokens, reference architecture, onboarding, transfers (first refusal, holders of record), investor rights treatment, multi-class, capital calls, exit across layers, cap table sync, ESOP, governance roles, reconciliation, security, an illustrative venture example.
+
+
+## Keyword demand evidence (Google autocomplete, US, 21 Dec 2026)
+
+Ubersuggest was unavailable (sign-in refused), so demand was checked with Google's public autocomplete (suggestqueries.google.com, hl=en, gl=us). Autocomplete shows queries real users type; it gives **no volumes or difficulty**. "No suggestions" means demand too low to appear, not zero.
+
+#### tokenized private equity
+- tokenized private equity
+- tokenized private equity fund
+- tokenized private equity robinhood
+- tokenized private funds
+- jpm.tokenized private equity
+- jpmorgan tokenized private equity fund
+- what is a tokenized asset
+- what assets can be tokenized
+- will stocks be tokenized
+
+#### private equity tokenization
+- private equity tokenization
+- private equity tokenization platforms
+- private equity fund tokenization
+- how does asset tokenization work
+- cost of tokenization
+
+#### tokenized cap table
+- (no suggestions)
+
+#### tokenized fund interests
+- tokenized fund interests
+- what is a tokenized fund
+- what are tokenized assets
+- what are tokenized payments
+
+Decision: primary "tokenized private equity" confirmed (fund, JPMorgan and Robinhood variants show demand). "Private equity tokenization platforms" confirmed and added to the body. "Tokenized cap table" returned no suggestions: kept as an entity, dropped as a target keyword.

@@ -1,10 +1,10 @@
-# Blog package: Permissioned Blockchain Governance on Hyperledger Fabric
+# Blog package: Hyperledger Fabric Governance
 
 - URL: /blogs/permissioned-blockchain-governance-hyperledger-fabric
-- H1: Permissioned Blockchain Governance on Hyperledger Fabric: Membership, Identity and Change Control (97 chars)
-- Meta title: Permissioned Blockchain Governance (rendered with " | ClickMasters", 469px)
-- Meta description: How to govern a permissioned Hyperledger Fabric network: who signs config changes, onboarding, certificate revocation, removal and chaincode upgrades. (150 chars)
-- Primary keyword: permissioned blockchain governance. Secondary: Hyperledger Fabric governance, Fabric channel policies, enterprise blockchain identity management, blockchain access control architecture, add/remove organization in Fabric, Fabric certificate revocation, chaincode upgrade governance, ordering service governance.
+- H1: Hyperledger Fabric Governance: Permissioned Blockchain Membership, Identity and Change Control (94 chars)
+- Meta title: Hyperledger Fabric Governance (rendered with " | ClickMasters", 415px)
+- Meta description: Hyperledger Fabric governance for permissioned networks: who signs config changes, onboarding, certificate revocation, removal and chaincode upgrades. (150 chars)
+- Primary keyword: Hyperledger Fabric governance (retargeted 21 Dec after the autocomplete check in 00). Secondary: permissioned blockchain governance, Fabric channel policies, enterprise blockchain identity management, blockchain access control architecture, add/remove organization in Fabric, Fabric certificate revocation, chaincode upgrade governance, ordering service governance.
 - Published: 2026-12-21. Category: Guides. Not committed, not deployed.
 
 ## Files
@@ -27,7 +27,7 @@
 
 ## Owner decisions
 
-1. Keyword volumes, difficulty and CPC were not measured: Ubersuggest needs sign-in in claude.ai connector settings.
+1. Keyword volumes, difficulty and CPC were not measured (Ubersuggest sign-in refused). Demand was checked with Google autocomplete instead; see 00.
 2. The brief's title direction ("Enterprise Blockchain Governance: …") is the governance service's head term and overlaps /blogs/blockchain-consortium-governance-for-banks, so the blog targets "permissioned blockchain governance" with the Fabric enforcement angle.
 3. Back-links were added despite the brief's "do not rewrite service pages", following the owner's standing preference. Remove them if not wanted.
 4. Flagged, not edited (out of scope): /services/enterprise-blockchain-governance gives unsourced cost figures ("$500,000–$2M a year" to run a staffed consortium, "$25,000–$80,000" legal drafting, "8–12 weeks" onboarding) and an FAQ naming "R3 Corda's financial services consortium" as having "the most detailed governance documents" without a source. /services/hyperledger-fabric-network-setup's Kubernetes sample sets CORE_VM_ENDPOINT to the Docker socket, which current Fabric-on-Kubernetes deployments usually replace with external chaincode builders.

@@ -31,7 +31,7 @@ Defensive architecture only. No thresholds, amounts, attacker techniques, addres
 
 ## Owner decisions
 
-1. Keyword volumes, difficulty and CPC were not measured: Ubersuggest needs sign-in in claude.ai connector settings.
+1. Keyword volumes, difficulty and CPC were not measured (Ubersuggest sign-in refused). Demand was checked with Google autocomplete instead; see 00.
 2. Back-links were added despite the brief's "do not rewrite service pages", following the owner's standing preference. Remove them if not wanted.
 3. Fixed on owner approval (21 Dec): the unsourced "2% of total assets" refill trigger now reads "falls below its refill threshold (a currency amount set per asset from expected withdrawals)" on /services/crypto-exchange-cold-storage (data/services.ts and data/md-services.js) and /howto (data/howtos.js); the unsourced "$4.5 billion in exchange hacks" line on /process/crypto-wallet-key-management was removed from the excerpt and replaced in the hero with the FBI-attributed $1.5 billion Bybit theft.
 4. Keyword volumes are still unmeasured: the Ubersuggest connector was unreachable on 21 Dec.
