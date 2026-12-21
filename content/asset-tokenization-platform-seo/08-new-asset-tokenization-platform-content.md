@@ -139,10 +139,10 @@ For credit-specific architecture, see [private credit tokenization](/services/pr
 A commodity token is credible only if its supply matches the reserve. The platform:
 - integrates with the **custodian or vault operator** for bar lists or warehouse receipts;
 - **blocks minting unless proof of reserve allows it**: a reserve attestation feed, such as Chainlink Proof of Reserve, is checked before supply increases;
-- runs a **physical redemption workflow**: eligibility check, minimum quantity, burn, delivery instruction;
+- runs a **physical redemption workflow**: eligibility check, minimum quantity, tokens locked in escrow, delivery instruction, burn once delivery is confirmed;
 - handles storage and custody fees as on-chain fees or periodic adjustments.
 
-Whether a commodity token is a security, a commodity or a payment instrument depends on its structure and jurisdiction. That's for counsel to decide before the token is designed. <!-- [LEGAL REVIEW] --> See [commodity tokenization](/services/commodity-tokenization) for gold and environmental-asset architectures.
+Whether a commodity token is a security, a commodity or a payment instrument depends on its structure and jurisdiction. That's for counsel to decide before the token is designed. <!-- [LEGAL REVIEW] --> See [commodity tokenization](/services/commodity-tokenization) for gold and environmental-asset architectures, and our guide to [reconciling warehouse receipts, inventory and token supply](/blogs/commodity-tokenization-warehouse-reconciliation) for keeping reserves matched after launch.
 
 ### Infrastructure and Renewable Energy
 
@@ -328,6 +328,8 @@ Servicing is where a tokenization platform saves the most operational effort, an
   - *Fiat:* paid through the paying agent's bank rails, with the platform providing the entitlement file and reconciliation.
 
 **Watch out for:** stablecoin issuer blacklists, frozen wallets, rounding dust, and withholding-tax rules by investor jurisdiction.
+
+For private funds, where carry, catch-up and clawback decide each holder's amount, see our guide to [tokenized fund distribution waterfalls](/blogs/tokenized-fund-distribution-waterfall).
 
 ### Corporate actions
 

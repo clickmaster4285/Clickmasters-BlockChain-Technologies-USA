@@ -1,0 +1,106 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { accrue, contribute, distribute, newLedger, totalOf, type Terms } from "./waterfall.ts";
+import { allocate } from "./allocate.ts";
+
+const M = (x: number) => BigInt(Math.round(x * 100)) * 1_000_000n;
+const T: Terms = { prefBps: 800n, carryBps: 2000n, catchUpBps: 10_000n };
+
+test("every distribution is fully allocated across tiers", () => {
+  const l = newLedger();
+  contribute(l, M(100));
+  accrue(l, 3, T);
+  for (const cash of [M(37.123457), M(80), M(0.01), M(250)]) {
+    assert.equal(totalOf(distribute(l, cash, T)), cash);
+  }
+});
+
+test("no carry until capital and preferred return are paid", () => {
+  const l = newLedger();
+  contribute(l, M(100));
+  accrue(l, 2, T); // hurdle balance 116.64
+  const s = distribute(l, M(116.64), T);
+  assert.equal(s.gpCatchUp + s.gpResidual, 0n);
+  assert.equal(s.returnOfCapital, M(100));
+  assert.equal(s.preferredReturn, M(16.64));
+});
+
+test("full 100% catch-up leaves the GP with exactly 20% of profit", () => {
+  const l = newLedger();
+  contribute(l, M(100));
+  accrue(l, 2, T);
+  distribute(l, M(200), T); // profit 100
+  assert.equal(l.gpCarry, M(20));
+  assert.equal(l.lpProfit, M(80));
+});
+
+test("an 80% catch-up also converges to 20% once it is complete", () => {
+  const t: Terms = { ...T, catchUpBps: 8000n };
+  const l = newLedger();
+  contribute(l, M(100));
+  accrue(l, 2, t);
+  distribute(l, M(200), t);
+  assert.equal(l.gpCarry, M(20));
+});
+
+test("cash that runs out inside the catch-up leaves the GP below 20%", () => {
+  const l = newLedger();
+  contribute(l, M(100));
+  accrue(l, 2, T);
+  const s = distribute(l, M(118), T); // only 1.36 into the catch-up tier
+  assert.equal(s.gpCatchUp, M(1.36));
+  assert.ok(l.gpCarry * 5n < l.gpCarry + l.lpProfit);
+});
+
+test("a fund that misses the hurdle pays no carry", () => {
+  const l = newLedger();
+  contribute(l, M(100));
+  accrue(l, 5, T); // hurdle ~146.93
+  distribute(l, M(140), T);
+  assert.equal(l.gpCarry, 0n);
+});
+
+test("GP residual rounds down and the odd cent goes to LPs", () => {
+  const l = newLedger();
+  contribute(l, 100n);
+  const s = distribute(l, 100n + 25n + 7n, { prefBps: 0n, carryBps: 2000n, catchUpBps: 10_000n });
+  assert.equal(totalOf(s), 132n);
+  assert.equal(s.gpCatchUp, 0n); // nothing to catch up on: pref paid is zero
+  assert.equal(s.gpResidual, 6n); // floor(32 * 20%) = 6
+  assert.equal(s.lpResidual, 26n);
+});
+
+test("worked example: whole-fund carry is $17.00M", () => {
+  const l = newLedger();
+  contribute(l, M(100));
+  accrue(l, 2, T);
+  distribute(l, M(80), T);
+  accrue(l, 2, T);
+  distribute(l, M(15), T);
+  accrue(l, 1, T);
+  const c = distribute(l, M(90), T);
+  assert.equal(c.returnOfCapital, M(5));
+  assert.equal(l.gpCarry, M(17));
+});
+
+test("allocation pays every unit and is within one unit of pro rata", () => {
+  const bal = new Map([["0xa", 333n], ["0xb", 333n], ["0xc", 334n]]);
+  const out = allocate(1_000_001n, bal);
+  const sum = [...out.values()].reduce((a, b) => a + b, 0n);
+  assert.equal(sum, 1_000_001n);
+  for (const [h, v] of out) {
+    const exact = (1_000_001n * bal.get(h)!) / 1000n;
+    assert.ok(v === exact || v === exact + 1n);
+  }
+});
+
+test("allocation is reproducible regardless of input order", () => {
+  const a = allocate(10n, new Map([["0xb", 1n], ["0xa", 1n], ["0xc", 1n]]));
+  const b = allocate(10n, new Map([["0xc", 1n], ["0xa", 1n], ["0xb", 1n]]));
+  assert.deepEqual([...a].sort(), [...b].sort());
+  assert.equal(a.get("0xa"), 4n);
+});
+
+test("allocation refuses an empty record date", () => {
+  assert.throws(() => allocate(1n, new Map()));
+});

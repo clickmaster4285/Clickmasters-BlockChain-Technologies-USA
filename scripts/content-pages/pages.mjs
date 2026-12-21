@@ -4247,6 +4247,498 @@ export const PAGES = [
     ],
   },
   {
+    key: "blog-commodity-tokenization-warehouse-reconciliation",
+    source:
+      "blog-commodity-tokenization-warehouse-reconciliation-seo/11-page-content.md",
+    h1: "Commodity Tokenization Controls",
+    path: "/blogs/commodity-tokenization-warehouse-reconciliation",
+    navLabel: "Commodity Reserve Reconciliation",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Tokenized Commodity Reserve Reconciliation",
+      description:
+        "How to keep tokenized commodity reserves matched to warehouse receipts, physical inventory and token supply: eligible reserves, pledges, breaks and tests.",
+    },
+    imageDir: "blogs/commodity-tokenization-warehouse-reconciliation",
+    og: "og-commodity-tokenization-warehouse-reconciliation.webp",
+    hero: {
+      file: "commodity-tokenization-warehouse-reconciliation-hero.webp",
+      alt: "Commodity tokenization reconciliation: physical inventory in the warehouse, warehouse receipts and custody records, and on-chain token supply are compared at one cutoff; only eligible reserves, excluding pledged, disputed, damaged or uninspected goods, set the cap on minting",
+    },
+    images: [
+      {
+        heading: "Warehouse Receipts, Custody Records and Asset Identity",
+        file: "warehouse-receipt-lifecycle.webp",
+        alt: "Warehouse receipt lifecycle: goods are deposited, weighed and graded, a receipt is issued to the depositor, control passes to the issuer's custody account, tokens are minted within the eligible reserve, a pledge adds a lien, a split or replacement cancels the original receipt, a partial delivery is noted on the receipt and the locked tokens are burned, and full delivery cancels the receipt; each step triggers a reconciliation",
+      },
+      {
+        heading: "Designing a Reserve Verification Architecture",
+        file: "commodity-reserve-reconciliation-architecture.webp",
+        alt: "Three-layer reserve verification architecture: the warehouse management system, custodian system, independent inspection provider and receipt and lien registry feed a reconciliation engine that applies tolerances and eligibility rules and sends breaks to an exception queue; after two sign-offs an attestation service publishes the eligible reserve and report hash on-chain, where the token contract enforces the supply cap, freshness check, redemption escrow and pause scopes; documents and personal data stay off-chain",
+      },
+      {
+        heading: "What Happens When Reserve Records Disagree?",
+        file: "commodity-reserve-discrepancy-workflow.webp",
+        alt: "Discrepancy-handling workflow: a break is detected beyond tolerance, minting pauses automatically, the shortfall is allocated provisionally, redemptions are restricted by location or paid pro rata under the token terms, the surveyor, warehouse, issuer and insurer investigate, a correction record is appended that references the original, a new reserve report is approved with two signatures and only then does minting resume",
+      },
+    ],
+  },
+  {
+    key: "blog-break-glass-access-healthcare-data-exchange",
+    source:
+      "blog-break-glass-access-healthcare-data-exchange-seo/11-page-content.md",
+    h1: "Break-Glass Access in Healthcare Data Exchange",
+    path: "/blogs/break-glass-access-healthcare-data-exchange",
+    navLabel: "Break-Glass Access in Healthcare",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Break-Glass Access in Healthcare Exchanges",
+      description:
+        "Break-glass access in healthcare data exchange: emergency consent overrides, FHIR security labels and AuditEvent, scoped grants, review and testing.",
+    },
+    imageDir: "blogs/break-glass-access-healthcare-data-exchange",
+    og: "og-break-glass-access-healthcare-data-exchange.webp",
+    hero: {
+      file: "break-glass-access-healthcare-data-exchange-hero.webp",
+      alt: "Break-glass access in healthcare data exchange: a clinician's emergency request is denied by the normal consent check, then evaluated by an emergency policy that grants only selected data categories for a fixed time, records every access as a FHIR AuditEvent and sends the grant for review",
+    },
+    images: [
+      {
+        heading:
+          "How a Break-Glass Request Moves Through a Health Information Exchange",
+        file: "break-glass-request-lifecycle.webp",
+        alt: "Break-glass request lifecycle in a health information exchange: the clinician requests emergency access, identity and organization are verified with step-up authentication, the normal consent check runs, the clinician records a reason and attestation, the policy engine evaluates the override, a scoped and time-limited grant is issued, every access is recorded as an audit event on both sides, the grant is flagged for review, reviewers decide whether it was justified, and suspected misuse goes to incident management",
+      },
+      {
+        heading: "Implementing Break-Glass With FHIR",
+        file: "break-glass-fhir-architecture.webp",
+        alt: "FHIR-oriented break-glass architecture: the requesting member's EHR and identity provider send a signed token with the clinician's identity, role, organization and BTG purpose of use; the responding member's authorization server and policy engine check the Consent resource and the versioned emergency policy, issue a category-scoped grant, and the FHIR server writes an AuditEvent per read; both members' audit stores keep PHI off-chain while a permissioned ledger holds only pseudonymous grant events, review outcomes and Merkle roots",
+      },
+      {
+        heading: "The review workflow",
+        file: "break-glass-review-workflow.webp",
+        alt: "Post-access review workflow: every break-glass grant enters a review queue, a reviewer without a conflict of interest is assigned, the justification is compared with the encounter record and the access pattern, the reviewer decides justified, justified with concern or not justified, not justified opens an incident with investigation, sanctions and breach assessment, and the signed review closes the grant",
+      },
+    ],
+  },
+  {
+    key: "blog-tokenized-fund-distribution-waterfall",
+    source: "blog-tokenized-fund-distribution-waterfall-seo/11-page-content.md",
+    h1: "Tokenized Fund Distribution Waterfalls",
+    path: "/blogs/tokenized-fund-distribution-waterfall",
+    navLabel: "Tokenized Fund Distribution Waterfalls",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Tokenized Fund Distribution Waterfalls",
+      description:
+        "How distribution waterfalls work in tokenized private funds: whole-fund vs deal-by-deal carry, catch-up, clawback reserves, record dates and payouts.",
+    },
+    imageDir: "blogs/tokenized-fund-distribution-waterfall",
+    og: "og-tokenized-fund-distribution-waterfall.webp",
+    hero: {
+      file: "tokenized-fund-distribution-waterfall-hero.webp",
+      alt: "Distribution waterfall for a tokenized private fund: exit proceeds pass through return of capital, preferred return, GP catch-up and the carried interest split; the LP share is approved by two people and paid to token holders on the record date",
+    },
+    images: [
+      {
+        heading: "A worked example",
+        file: "whole-fund-vs-deal-by-deal-carry.webp",
+        alt: "Worked example of the same three exits under two waterfalls: under the whole-fund waterfall the GP receives no carry until year 5 and ends with $17.00 million, 20% of the $85 million profit; under the deal-by-deal waterfall the GP receives $9.33 million in year 2, nothing on the loss in year 4 and ends with $20.67 million, 24.31% of profit, so a $3.67 million clawback is owed",
+      },
+      {
+        heading: "Where the Waterfall Runs in a Tokenized Fund",
+        file: "tokenized-fund-distribution-flow.webp",
+        alt: "Distribution flow in a tokenized feeder structure: the main fund's administrator runs the waterfall under the LPA and an independent shadow calculation checks it; the feeder receives its LP share and deducts feeder costs; a record-date snapshot produces an allocation file whose hash is published; the administrator proposes the round, a second person approves and funds it, and token holders claim once; the GP's carry goes to escrow where the LPA requires a holdback",
+      },
+      {
+        heading: "Record Dates, Cutoffs and Transfers Between Them",
+        file: "record-date-token-transfers.webp",
+        alt: "Record-date timeline for a tokenized fund distribution: transfers are allowed, then paused for a short window around the record date, the snapshot fixes who is paid, the payment date follows, and a token sold after the snapshot leaves this distribution with the seller while the buyer takes over the capital account for future allocations",
+      },
+    ],
+  },
+  {
+    key: "blog-institutional-crypto-exchange-architecture",
+    source:
+      "blog-institutional-crypto-exchange-architecture-seo/11-page-content.md",
+    h1: "Institutional Crypto Exchange Architecture",
+    path: "/blogs/institutional-crypto-exchange-architecture",
+    navLabel: "Institutional Crypto Exchange Architecture",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Institutional Crypto Exchange Architecture",
+      description:
+        "Institutional crypto exchange architecture: execution models, pre-trade risk controls, FIX drop copy, liquidity, off-exchange settlement and surveillance.",
+    },
+    imageDir: "blogs/institutional-crypto-exchange-architecture",
+    og: "og-institutional-crypto-exchange-architecture.webp",
+    hero: {
+      file: "institutional-crypto-exchange-architecture-hero.webp",
+      alt: "Institutional crypto exchange architecture: client order flow passes a gateway, a sequencer, a pre-trade risk stage and the matching engine, and every event feeds the ledger, drop copy, surveillance and settlement",
+    },
+    images: [
+      {
+        heading: "A Reference Architecture for Institutional Trading",
+        file: "institutional-exchange-reference-architecture.webp",
+        alt: "Reference architecture for an institutional crypto exchange: client order management systems connect to a gateway with throttles, commands pass a sequencer and a pre-trade risk stage that reads the account and credit service, the matching engine writes an event journal, and the journal feeds the ledger, market data, drop copy, surveillance and settlement connectors",
+      },
+      {
+        heading: "Pre-Trade Risk Controls Institutions Expect",
+        file: "pre-trade-risk-controls-pipeline.webp",
+        alt: "Where pre-trade risk controls run: message throttles at the gateway; credit and position limits, maximum order size and price bands in the sequenced risk stage; self-trade prevention and circuit breakers in the matching engine; cancel-on-disconnect, the dead man's switch and the kill switch send cancels back through the sequencer",
+      },
+      {
+        heading: "Custody and Off-Exchange Settlement",
+        file: "prefunded-vs-off-exchange-settlement.webp",
+        alt: "Prefunded versus off-exchange settlement: in the prefunded model the client deposits assets to exchange wallets and trades against the on-exchange balance; in the off-exchange model assets stay with a custodian or segregated wallet, the exchange extends credit against reported collateral and net positions settle each cycle",
+      },
+    ],
+  },
+  {
+    key: "blog-tokenized-private-credit-platform-design",
+    source:
+      "blog-tokenized-private-credit-platform-design-seo/11-page-content.md",
+    h1: "How to Design a Tokenized Private Credit Platform",
+    path: "/blogs/tokenized-private-credit-platform-design",
+    navLabel: "Tokenized Private Credit Platform Design",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Tokenized Private Credit Platform Design",
+      description:
+        "How to design a tokenized private credit platform: lending models, underwriting, loan-level repayment accounting, tranche rights, redemptions and defaults.",
+    },
+    imageDir: "blogs/tokenized-private-credit-platform-design",
+    og: "og-tokenized-private-credit-platform-design.webp",
+    hero: {
+      file: "tokenized-private-credit-platform-design-hero.webp",
+      alt: "Tokenized private credit platform design: borrowers are originated and underwritten off-chain, loans sit in a vehicle, borrower payments are booked in the loan ledger, the waterfall pays senior and junior tranche tokens, and investors claim distributions",
+    },
+    images: [
+      {
+        heading: "Private Credit and Blockchain Lending: Three Platform Models",
+        file: "private-credit-platform-models.webp",
+        alt: "Three blockchain lending platform models: in a lending marketplace investors fund individual loan notes and hold to maturity; in a tokenized private credit vehicle a fund or SPV lends and investors hold notes or tranche interests with redemption windows or permitted transfers; in an on-chain credit pool a manager lends pooled deposits and investors exit through a withdrawal queue",
+      },
+      {
+        heading: "The Lending Lifecycle, End to End",
+        file: "private-credit-lending-lifecycle.webp",
+        alt: "Private credit lending lifecycle in two lanes: on the borrower side, application, underwriting, credit decision, closing and funding; on the investor side, onboarding, eligibility claim, subscription request and token issuance; the lanes meet at funding, where investor capital is lent, and at distribution, where borrower repayments are paid to token holders",
+      },
+      {
+        heading:
+          "Repayment Accounting: From Borrower Payment to Investor Distribution",
+        file: "loan-repayment-accounting-example.webp",
+        alt: "Loan-level repayment accounting for a fictional $500,000 loan at 12% with $5,000 of monthly interest: a full $9,000 payment pays $5,000 interest and $4,000 principal, leaving $496,000; a partial $3,000 payment pays interest only, leaves $2,000 of interest in arrears and $500,000 of principal, and the loan becomes delinquent; booked payments then flow through the period dates to the waterfall and token holders",
+      },
+    ],
+  },
+  {
+    key: "blog-seedless-crypto-wallet-architecture",
+    source: "blog-seedless-crypto-wallet-architecture-seo/11-page-content.md",
+    h1: "Seedless Crypto Wallet Architecture",
+    path: "/blogs/seedless-crypto-wallet-architecture",
+    navLabel: "Seedless Crypto Wallet Architecture",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Seedless Crypto Wallet Architecture",
+      description:
+        "Seedless crypto wallet architecture: passkeys, biometrics, signer policies, social recovery with delays, lost devices and multi-chain recovery.",
+    },
+    imageDir: "blogs/seedless-crypto-wallet-architecture",
+    og: "og-seedless-crypto-wallet-architecture.webp",
+    hero: {
+      file: "seedless-crypto-wallet-architecture-hero.webp",
+      alt: "Seedless crypto wallet architecture: a smart account holds the funds and enforces spending policies; a primary passkey unlocked by a biometric signs everyday transactions, a second device and a recovery key replace lost signers, and guardians approve a replacement only after a delay the owner can cancel",
+    },
+    images: [
+      {
+        heading:
+          "Authentication, Authorization and Recovery Are Different Jobs",
+        file: "authentication-authorization-recovery.webp",
+        alt: "Authentication, authorization and recovery in a seedless wallet: the biometric is checked locally on the device and only unlocks the key; the passkey key signs a challenge that commits to the exact transaction; the smart account verifies the signature on-chain; recovery is a separate path in which another signer or guardians replace a lost key",
+      },
+      {
+        heading: "A Reference Signer Set for a Seedless Smart Account",
+        file: "seedless-wallet-signer-set.webp",
+        alt: "Reference signer set for a seedless smart account: the primary passkey can spend up to a limit; transfers above the limit wait for a delay and alert every device, or need a second signer; the recovery key and guardians can only replace signers, and signer changes are delayed so the owner can cancel",
+      },
+      {
+        heading: "The Account Lifecycle: From First Device to Recovery",
+        file: "guardian-recovery-timeline.webp",
+        alt: "Guardian recovery timeline for a seedless wallet: guardians reach the threshold and a recovery starts, every registered device and contact is alerted, the owner can cancel with any surviving signer during the delay, the new signer takes effect after the delay, and clean-up removes old signers, cancels pending actions and repeats the change on every chain",
+      },
+    ],
+  },
+  {
+    key: "blog-nft-royalty-smart-contracts",
+    source: "blog-nft-royalty-smart-contracts-seo/11-page-content.md",
+    h1: "NFT Royalty Smart Contracts",
+    path: "/blogs/nft-royalty-smart-contracts",
+    navLabel: "NFT Royalty Smart Contracts",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "NFT Royalty Smart Contracts and Settlement",
+      description:
+        "How NFT royalty smart contracts work: ERC-2981 signals, ERC-721C transfer rules, atomic payment splits, offers, bundles, gifts and royalty reporting.",
+    },
+    imageDir: "blogs/nft-royalty-smart-contracts",
+    og: "og-nft-royalty-smart-contracts.webp",
+    hero: {
+      file: "nft-royalty-smart-contracts-hero.webp",
+      alt: "NFT royalty settlement in one transaction: a buyer pays 2 ETH, the marketplace settlement contract looks up and caps the royalty, then pays the seller 1.85 ETH, the platform fee 0.05 ETH and the royalty 0.10 ETH to a split contract that divides it between creator, collaborator and publisher",
+    },
+    images: [
+      {
+        heading: "Royalty Signalling Versus Royalty Enforcement",
+        file: "nft-royalty-signal-vs-enforcement.webp",
+        alt: "Where an NFT royalty can be paid: the NFT contract publishes the royalty and may restrict transfers; a sale settled by your own marketplace pays it; a marketplace enforcing creator fees pays it when the collection is configured for that; a marketplace with optional fees leaves it to the buyer or seller; a direct transfer pays nothing because no sale price is visible",
+      },
+      {
+        heading: "Marketplace-Level Royalty Settlement: The Atomic Sale",
+        file: "atomic-royalty-settlement.webp",
+        alt: "Atomic royalty settlement in five steps: validate the order, look up the royalty for this token at this price, apply the marketplace policy (cap, skip zero, fallback if the lookup fails), pay the royalty, platform fee and seller and transfer the NFT, then emit an event for each payment; if any step fails the whole sale reverts",
+      },
+      {
+        heading: "Bundle across two collections",
+        file: "nft-bundle-royalty-allocation.webp",
+        alt: "Royalty on a 3 ETH bundle of two collection A tokens at 5% and one collection B token at 10%: an equal 1 ETH allocation pays 0.05, 0.05 and 0.10 ETH, 0.20 ETH in total; a seller-declared allocation of 1.4, 1.4 and 0.2 ETH pays 0.07, 0.07 and 0.02 ETH, 0.16 ETH in total, cutting collection B's royalty from 0.10 to 0.02 ETH",
+      },
+    ],
+  },
+  {
+    key: "blog-cross-chain-yield-aggregator-architecture",
+    source:
+      "blog-cross-chain-yield-aggregator-architecture-seo/11-page-content.md",
+    h1: "Cross-Chain Yield Aggregator Architecture",
+    path: "/blogs/cross-chain-yield-aggregator-architecture",
+    navLabel: "Cross-Chain Yield Aggregator Architecture",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Cross-Chain Yield Aggregator Architecture",
+      description:
+        "How a cross-chain yield aggregator allocates capital: net-yield math, liquidity routing, in-transit accounting, bridge risk scoring and failure handling.",
+    },
+    imageDir: "blogs/cross-chain-yield-aggregator-architecture",
+    og: "og-cross-chain-yield-aggregator-architecture.webp",
+    hero: {
+      file: "cross-chain-yield-aggregator-architecture-hero.webp",
+      alt: "Cross-chain yield aggregator: a hub vault on the home chain holds the ledger and share price, a router proposes moves, a policy layer checks caps and pauses, and capital travels through bridge routes to spoke strategies on two other chains, which report their value back to the hub",
+    },
+    images: [
+      {
+        heading:
+          "The Reference Architecture: Hub Ledger, Spoke Strategies, Off-Chain Router",
+        file: "hub-and-spoke-yield-architecture.webp",
+        alt: "Hub-and-spoke cross-chain yield architecture: the off-chain router proposes a move, the on-chain policy layer checks protocol, bridge and chain caps, the hub vault sends capital through a bridge route to a spoke strategy, the spoke deposits through protocol adapters, and the spoke reports its total value back to the hub, which updates the share price",
+      },
+      {
+        heading: "What the example shows",
+        file: "advertised-vs-net-yield.webp",
+        alt: "Advertised versus net yield for a 7.9% pool against a 4.6% pool: at $250,000 the net rate is 6.37% but the move loses $337 over 30 days after $700 of round-trip costs; at $2 million the deposit lowers the rate to 5.37% net and gains $566; at $6 million the rate falls to 3.81% net, below the 4.6% alternative, and loses $4,596",
+      },
+      {
+        heading: "When a Bridge or Destination Protocol Fails",
+        file: "rebalance-failure-states.webp",
+        alt: "The states of one cross-chain rebalance: withdrawn on the source, in transit, received on the spoke, deployed and reported; failures branch off each state: a delayed message stays in transit and uses the route's recovery path, a reverted deposit holds funds idle on the spoke, an exploited protocol triggers emergency withdrawal and a mark-down, and a missing report applies the staleness rule",
+      },
+    ],
+  },
+  {
+    key: "blog-permissioned-blockchain-governance-hyperledger-fabric",
+    source:
+      "blog-permissioned-blockchain-governance-hyperledger-fabric-seo/11-page-content.md",
+    h1: "Permissioned Blockchain Governance on Hyperledger Fabric",
+    path: "/blogs/permissioned-blockchain-governance-hyperledger-fabric",
+    navLabel: "Permissioned Blockchain Governance",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Permissioned Blockchain Governance",
+      description:
+        "How to govern a permissioned Hyperledger Fabric network: who signs config changes, onboarding, certificate revocation, removal and chaincode upgrades.",
+    },
+    imageDir: "blogs/permissioned-blockchain-governance-hyperledger-fabric",
+    og: "og-permissioned-blockchain-governance-hyperledger-fabric.webp",
+    hero: {
+      file: "permissioned-blockchain-governance-hero.webp",
+      alt: "Permissioned blockchain governance: a consortium decision recorded in the agreement becomes a channel configuration change, which Fabric accepts only when the required organization admins have signed it",
+    },
+    images: [
+      {
+        heading: "Who Must Sign: Mapping Decisions to Fabric Policies",
+        file: "fabric-decision-rights-defaults.webp",
+        alt: "Default Hyperledger Fabric signatures by kind of change: admitting or removing a member, changing access control lists and approving chaincode need a majority of application organization admins; an organization's own admin certificates, anchor peers and revocation list need only that organization's admin; ordering parameters and consenters need a majority of ordering organization admins; channel-wide values need majorities of both",
+      },
+      {
+        heading: "Change Control: How a Configuration Update Actually Happens",
+        file: "fabric-governed-change-procedure.webp",
+        alt: "A governed Fabric configuration change in five steps: request with the configuration diff and the agreement clause that authorizes it, review in a test channel and against the agreement, collect admin signatures, submit and verify the new configuration, and record the request, approvals and configuration block together",
+      },
+      {
+        heading: "Membership Lifecycle: Onboarding, Revocation and Removal",
+        file: "fabric-membership-lifecycle.webp",
+        alt: "Membership lifecycle on a Fabric channel: onboarding adds the member's MSP after its agreement and checks are complete; revocation needs the member's CA to publish a revocation list to its nodes' local MSPs and to every channel MSP; removal first updates endorsement policies, settles data retention and removes ordering nodes one at a time, then takes the organization out of the channel",
+      },
+    ],
+  },
+  {
+    key: "blog-crypto-exchange-custody-architecture",
+    source: "blog-crypto-exchange-custody-architecture-seo/11-page-content.md",
+    h1: "Crypto Exchange Custody Architecture",
+    path: "/blogs/crypto-exchange-custody-architecture",
+    navLabel: "Crypto Exchange Custody Architecture",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Crypto Exchange Custody Architecture",
+      description:
+        "How crypto exchange custody architecture works: hot, warm and cold wallet tiers, signing models, withdrawal controls, replenishment and reconciliation.",
+    },
+    imageDir: "blogs/crypto-exchange-custody-architecture",
+    og: "og-crypto-exchange-custody-architecture.webp",
+    hero: {
+      file: "crypto-exchange-custody-architecture-hero.webp",
+      alt: "Crypto exchange custody architecture: customer deposits sweep toward safer tiers, while every movement from cold to warm and warm to hot needs approval, and reconciliation checks on-chain balances against the customer ledger",
+    },
+    images: [
+      {
+        heading: "Hot, Warm and Cold Wallet Roles",
+        file: "custody-tier-flows.webp",
+        alt: "Flows between custody tiers: deposit addresses sweep only to the exchange's own wallets, excess hot funds sweep back to warm and cold automatically, while cold-to-warm and warm-to-hot refills go only to registered exchange wallets and need approval; only the hot tier pays customers, within signer-enforced limits",
+      },
+      {
+        heading: "Withdrawal Workflows and Risk-Based Controls",
+        file: "withdrawal-control-pipeline.webp",
+        alt: "Withdrawal control pipeline: account checks, destination checks and risk scoring feed a routing decision; the signer then enforces its own per-transaction, velocity and balance limits before broadcast and monitoring, so a wrong decision upstream is still caught",
+      },
+      {
+        heading: "Wallet Reconciliation and Internal Accounting",
+        file: "custody-reconciliation-checks.webp",
+        alt: "Custody reconciliation: on-chain balances across all customer wallets and tiers plus sub-custodian holdings must cover customer balances in the internal ledger; every on-chain movement must match a ledger event, in-flight items are tracked separately, and unmatched items go to investigation",
+      },
+    ],
+  },
+  {
+    key: "blog-food-provenance-tracking-blockchain",
+    source: "blog-food-provenance-tracking-blockchain-seo/11-page-content.md",
+    h1: "Food Provenance Tracking on Blockchain",
+    path: "/blogs/food-provenance-tracking-blockchain",
+    navLabel: "Food Provenance Tracking on Blockchain",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Food Provenance Tracking on Blockchain",
+      description:
+        "How food provenance tracking works on blockchain: lot graphs, EPCIS events, chain-of-custody claims, targeted recalls, farm data ownership and accuracy.",
+    },
+    imageDir: "blogs/food-provenance-tracking-blockchain",
+    og: "og-food-provenance-tracking-blockchain.webp",
+    hero: {
+      file: "food-provenance-tracking-hero.webp",
+      alt: "Food provenance tracking: farm harvest lots are packed, transformed into finished product lots, distributed and received at stores, with each event signed by the party that performed it and linked on a shared lot graph",
+    },
+    images: [
+      {
+        heading: "Transformation and Commingling: Where Provenance Breaks",
+        file: "chain-of-custody-models.webp",
+        alt: "Five chain-of-custody models from ISO 22095: identity preserved and segregated allow no mixing with material lacking the characteristic; controlled blending, mass balance and book and claim allow mixing under rules, so the claim moves from each unit to a share, a balanced quantity or a certificate",
+      },
+      {
+        heading: "Immutability Is Not Accuracy",
+        file: "immutability-vs-accuracy.webp",
+        alt: "Immutability is not accuracy: a ledger guarantees records are unaltered, signed and consistent with rules, while accuracy comes from controls where data enters: capture at the source, confirmation by the next party, plausibility checks and independent audits and tests",
+      },
+      {
+        heading:
+          "Worked Example: Tracing One Salad Kit Lot from Field to Shelf",
+        file: "salad-kit-lot-graph.webp",
+        alt: "Illustrative salad kit lot graph: romaine from Farm A (enrolled) and Farm B is blended into kit lot K-1, romaine from Farm C into kit lot K-2; K-1 cannot carry the regenerative claim because Farm B's lot has no credential, and a positive test on Farm B's lot traces forward only to K-1, one distribution center and twelve stores",
+      },
+    ],
+  },
+  {
+    key: "blog-tokenized-private-equity-architecture",
+    source: "blog-tokenized-private-equity-architecture-seo/11-page-content.md",
+    h1: "Tokenized Private Equity Architecture",
+    path: "/blogs/tokenized-private-equity-architecture",
+    navLabel: "Tokenized Private Equity Architecture",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Tokenized Private Equity Architecture",
+      description:
+        "Tokenized private equity architecture: fund interests vs company equity, cap tables, investor rights, transfer controls, ESOPs and exit distributions.",
+    },
+    imageDir: "blogs/tokenized-private-equity-architecture",
+    og: "og-tokenized-private-equity-architecture.webp",
+    hero: {
+      file: "tokenized-private-equity-hero.webp",
+      alt: "Tokenized private equity architecture: a fund register and an SPV each hold shares recorded on a company stock ledger by share class, each record authoritative for its own instrument and governed by the legal agreements",
+    },
+    images: [
+      {
+        heading:
+          "Reference Architecture: Registers, Identity and the Record of Truth",
+        file: "three-register-architecture.webp",
+        alt: "Reference architecture: one investor identity registry feeds compliance modules for every instrument; the fund register, SPV token and company class tokens each keep their own authoritative record, linked to off-chain documents by hash and reconciled daily against the legal register",
+      },
+      {
+        heading: "Representing Investor Rights in Smart Contracts",
+        file: "investor-rights-treatment.webp",
+        alt: "Investor rights mapped to treatment: transfer consent, first refusal, eligibility and holder limits are enforced on-chain; distributions, votes and pro rata entitlements are recorded on-chain; information rights, board seats and protective provisions stay off-chain with outcomes recorded",
+      },
+      {
+        heading: "Worked Example: One Venture Investment Across Three Records",
+        file: "exit-distribution-layers.webp",
+        alt: "Illustrative exit across layers: sale proceeds are allocated across the company's share classes by its charter, paid to the fund and the SPV; the SPV allocates to token holders at a record date, and the fund runs its waterfall to LPs; each layer reconciles before the next is paid",
+      },
+    ],
+  },
+  {
     key: "blog-medical-device-traceability-data-validation",
     source:
       "blog-medical-device-traceability-data-validation-seo/11-page-content.md",

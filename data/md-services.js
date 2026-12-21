@@ -12668,7 +12668,7 @@ const mdServices = [
       {
         heading: "Cold Storage Withdrawal Procedure",
         content:
-          "```\nSTANDARD COLD WITHDRAWAL PROCEDURE\n\nTrigger: Hot wallet balance falls below 2% of total assets\n\nStep 1 — Request initiation\n\nStep 2 — Signer notification (after 24 hours)\n\nStep 3 — Transaction construction\n\nStep 4 — Independent verification (each signer)\n\nStep 5 — Signing session\n\nStep 6 — Broadcast\n\nStep 7 — Reconciliation\n\nTARGET MAXIMUM FREQUENCY: Monthly or less for major cold→hot transfers\n```\n\n---",
+          "```\nSTANDARD COLD WITHDRAWAL PROCEDURE\n\nTrigger: Hot wallet balance falls below its refill threshold (a currency amount set per asset from expected withdrawals)\n\nStep 1 — Request initiation\n\nStep 2 — Signer notification (after 24 hours)\n\nStep 3 — Transaction construction\n\nStep 4 — Independent verification (each signer)\n\nStep 5 — Signing session\n\nStep 6 — Broadcast\n\nStep 7 — Reconciliation\n\nTARGET MAXIMUM FREQUENCY: Monthly or less for major cold→hot transfers\n```\n\n---",
         bullets: [
           "Treasury operations creates withdrawal request",
           "Documents: amount, destination (hot wallet address), business justification",

@@ -284,7 +284,7 @@ What we build:
 - **Hedging tools** for operators who internalise customer flow.
 - **Liquidity dashboards:** spread, depth at set distances from the mid-price, slippage for reference order sizes, and maker uptime.
 
-What you arrange: market-maker agreements (often with retainers or performance terms), your own trading capital where applicable, and accounts at external venues. A development company can't guarantee trading volume or order-book depth, and you should be wary of any that says it can. See [exchange market microstructure](/services/crypto-exchange-market-microstructure) for fee, tick and liquidity design.
+What you arrange: market-maker agreements (often with retainers or performance terms), your own trading capital where applicable, and accounts at external venues. A development company can't guarantee trading volume or order-book depth, and you should be wary of any that says it can. See [exchange market microstructure](/services/crypto-exchange-market-microstructure) for fee, tick and liquidity design. For how liquidity programmes, pre-trade risk controls, drop copy and off-exchange settlement fit together for institutional clients, read our guide to [institutional crypto exchange architecture](/blogs/institutional-crypto-exchange-architecture).
 
 ---
 

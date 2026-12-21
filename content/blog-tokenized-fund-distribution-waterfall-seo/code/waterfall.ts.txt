@@ -1,0 +1,124 @@
+// Whole-fund (European) and deal-by-deal (American) distribution waterfalls
+// for one LP class. Amounts are integer cents (bigint). Illustrative only.
+
+export type Terms = {
+  prefBps: bigint; // preferred return, e.g. 800n = 8% a year, compounded annually
+  carryBps: bigint; // GP carried interest, e.g. 2000n = 20%
+  catchUpBps: bigint; // share of catch-up tier paid to GP, e.g. 10000n = 100%
+};
+
+export type Split = {
+  returnOfCapital: bigint;
+  preferredReturn: bigint;
+  gpCatchUp: bigint;
+  lpResidual: bigint;
+  gpResidual: bigint;
+};
+
+export type Ledger = {
+  unreturnedCapital: bigint; // contributions not yet returned
+  hurdleBalance: bigint; // capital + accrued pref not yet paid to LPs
+  prefPaid: bigint; // cumulative preferred return paid
+  gpCarry: bigint; // cumulative catch-up + GP residual
+  lpProfit: bigint; // cumulative pref + LP residual
+};
+
+const BPS = 10_000n;
+
+export const newLedger = (): Ledger => ({
+  unreturnedCapital: 0n,
+  hurdleBalance: 0n,
+  prefPaid: 0n,
+  gpCarry: 0n,
+  lpProfit: 0n,
+});
+
+/** Accrue the preferred return for whole years. Rounds down: LPs never
+ *  accrue a fraction of a cent the documents did not promise. */
+export function accrue(l: Ledger, years: number, t: Terms): void {
+  for (let y = 0; y < years; y++) {
+    l.hurdleBalance += (l.hurdleBalance * t.prefBps) / BPS;
+  }
+}
+
+export function contribute(l: Ledger, amount: bigint): void {
+  l.unreturnedCapital += amount;
+  l.hurdleBalance += amount;
+}
+
+/** Run one distribution through the four tiers and update the ledger. */
+export function distribute(l: Ledger, cash: bigint, t: Terms): Split {
+  let left = cash;
+  const take = (cap: bigint) => {
+    const x = left < cap ? left : cap;
+    left -= x;
+    return x > 0n ? x : 0n;
+  };
+
+  // Tier 1: return of contributed capital (including fees and expenses).
+  const roc = take(l.unreturnedCapital);
+  l.unreturnedCapital -= roc;
+  l.hurdleBalance -= roc;
+
+  // Tier 2: preferred return until the hurdle balance is cleared.
+  const pref = take(l.hurdleBalance > 0n ? l.hurdleBalance : 0n);
+  l.hurdleBalance -= pref;
+  l.prefPaid += pref;
+  l.lpProfit += pref;
+
+  // Tier 3: catch-up until GP holds carryBps of all profit paid so far.
+  // Target: gp = carry/(1-carry) * lpProfit. Solve for the tier size when
+  // the GP takes catchUpBps of each dollar in the tier.
+  let gpCatchUp = 0n;
+  let lpCatchUp = 0n;
+  if (left > 0n && l.hurdleBalance === 0n) {
+    const target = (l.lpProfit * t.carryBps) / (BPS - t.carryBps);
+    const shortfall = target - l.gpCarry;
+    if (shortfall > 0n) {
+      // Each tier dollar raises gp by c and lp by (1-c). Need
+      // gp + c*x = r/(1-r) * (lp + (1-c)*x)  =>  x = shortfall*(1-r) / (c - r)
+      const c = t.catchUpBps;
+      const r = t.carryBps;
+      // Round the tier size up so integer division never leaves it short.
+      const num = shortfall * (BPS - r);
+      const den = c - r;
+      const tierSize = c === BPS ? shortfall : (num + den - 1n) / den;
+      const used = take(tierSize);
+      if (used === tierSize) {
+        // Tier completed: set the GP to exactly carryBps of all profit so far,
+        // instead of summing separately rounded pieces.
+        const profit = l.lpProfit + l.gpCarry + used;
+        gpCatchUp = (profit * r) / BPS - l.gpCarry;
+      } else {
+        gpCatchUp = (used * c) / BPS;
+      }
+      lpCatchUp = used - gpCatchUp;
+      l.gpCarry += gpCatchUp;
+      l.lpProfit += lpCatchUp;
+    }
+  }
+
+  // Tier 4: residual split, computed on cumulative profit so separately
+  // rounded distributions never drift. GP share rounds down; LPs get the cent.
+  let gpResidual = 0n;
+  if (left > 0n) {
+    const profit = l.lpProfit + l.gpCarry + left;
+    gpResidual = (profit * t.carryBps) / BPS - l.gpCarry;
+    if (gpResidual < 0n) gpResidual = 0n;
+    if (gpResidual > left) gpResidual = left;
+  }
+  const lpResidual = left - gpResidual;
+  l.gpCarry += gpResidual;
+  l.lpProfit += lpResidual;
+
+  return {
+    returnOfCapital: roc,
+    preferredReturn: pref,
+    gpCatchUp,
+    lpResidual: lpResidual + lpCatchUp,
+    gpResidual,
+  };
+}
+
+export const totalOf = (s: Split) =>
+  s.returnOfCapital + s.preferredReturn + s.gpCatchUp + s.lpResidual + s.gpResidual;

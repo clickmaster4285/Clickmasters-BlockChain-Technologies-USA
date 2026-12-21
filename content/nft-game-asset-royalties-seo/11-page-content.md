@@ -300,6 +300,7 @@ Our [GameFi development cost guide](/cost/gamefi-development-cost) lists an in-g
 - [Sustainable play-to-earn design](/services/sustainable-play-to-earn-design) for the economy the royalty sits in.
 - [NFT royalty mechanics](/process/nft-royalty-mechanics) for how ERC-2981 works outside games.
 - [NFT marketplace smart contract](/services/nft-marketplace-smart-contract) for listing and auction contracts.
+- [NFT royalty smart contracts](/blogs/nft-royalty-smart-contracts) for royalty settlement, payment splits, bundles and reporting outside games.
 - [NFT art platform development](/services/nft-art-platform-development) for artist royalties.
 - [GameFi smart contract suite](/services/gamefi-smart-contract-suite) for other game contracts.
 

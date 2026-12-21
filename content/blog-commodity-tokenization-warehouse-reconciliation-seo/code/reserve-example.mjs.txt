@@ -1,0 +1,75 @@
+// Worked example for /blogs/commodity-tokenization-warehouse-reconciliation
+// Run: node reserve-example.mjs   (rename from .txt; kept as .txt so the site tsc/eslint ignore it)
+// All quantities are integers in kilograms. 1 token = 1 kg, token decimals = 3 (1 base unit = 1 g).
+// Fictional: warehouse W-07, bin 3, milling wheat Grade A, receipts WR-0451..0453.
+
+const t = (kg) => (kg / 1000).toFixed(3) + " t";
+const pct = (x) => (x * 100).toFixed(2) + "%";
+const log = (...a) => console.log(...a);
+
+// Step 1: deposit
+const weighbridgeNet = 1_250_400; // 42 truck tickets, net
+const dockage = 400; // removed at cleaning
+const binStock = weighbridgeNet - dockage;
+log("1 deposit: weighbridge", t(weighbridgeNet), "dockage", t(dockage), "stock", t(binStock));
+
+// Step 2: receipt WR-0451 then split (Art. 28: original cancelled)
+const WR0451 = binStock;
+const WR0452 = 1_000_000; // control transferred to issuer custody account
+const WR0453 = WR0451 - WR0452; // stays with depositor
+log("2 receipts: WR-0451", t(WR0451), "-> split WR-0452", t(WR0452), "+ WR-0453", t(WR0453));
+if (WR0452 + WR0453 !== WR0451) throw new Error("split must cover totality");
+
+// Step 3: independent survey
+const survey1 = 1_251_300;
+const tol = 0.005;
+const diff1 = survey1 - binStock;
+log("3 survey:", t(survey1), "diff", t(diff1), pct(diff1 / binStock), "tolerance", t(binStock * tol), "within:", Math.abs(diff1) <= binStock * tol);
+// Eligible for token reserve: only receipts controlled by the issuer, capped at receipt quantity
+let eligible = Math.min(WR0452, WR0452 * Math.min(1, survey1 / binStock));
+log("  eligible token reserve", t(eligible), "(survey surplus not counted)");
+
+// Step 4: mint
+let supply = 0;
+const mint = 990_000;
+if (supply + mint > eligible) throw new Error("mint cap");
+supply += mint;
+log("4 mint", mint.toLocaleString(), "tokens; supply", t(supply), "excess", t(eligible - supply), "coverage", pct(eligible / supply));
+
+// Step 5: depositor pledges WR-0453 to a bank
+const pledged = WR0453;
+const naiveGross = binStock;
+log("5 pledge WR-0453", t(pledged), "| naive gross/supply", pct(naiveGross / supply), "| eligible/supply", pct(eligible / supply));
+
+// Step 6: partial redemption of 120,000 tokens
+const redeem = 120_000;
+let locked = redeem;
+let pendingOut = redeem;
+const headroomPending = eligible - pendingOut - (supply - locked);
+log("6a redemption pending: supply", t(supply), "locked", t(locked), "earmarked", t(pendingOut), "mint headroom", t(headroomPending));
+// delivery confirmed, Art. 27 partial delivery noted on WR-0452
+const delivered = 120_000;
+eligible -= delivered;
+supply -= locked;
+locked = 0;
+pendingOut = 0;
+const binAfter = binStock - delivered;
+log("6b delivered", t(delivered), "WR-0452 balance", t(eligible), "supply", t(supply), "coverage", pct(eligible / supply), "bin expected", t(binAfter));
+
+// Step 7: monthly survey finds a shortfall
+const survey2 = 1_108_100;
+const shortfall = binAfter - survey2;
+const tol2 = binAfter * tol;
+log("7 survey", t(survey2), "expected", t(binAfter), "shortfall", t(shortfall), pct(shortfall / binAfter), "tolerance", t(tol2), "break:", shortfall > tol2);
+// provisional pro-rata allocation across receipts in the commingled bin
+const shareTok = Math.round((shortfall * eligible) / binAfter);
+const shareDep = shortfall - shareTok;
+log("  allocated WR-0452", t(shareTok), "WR-0453", t(shareDep));
+const provEligible = eligible - shareTok;
+log("  provisional eligible", t(provEligible), "supply", t(supply), "reserve shortfall", t(supply - provEligible), "coverage", pct(provEligible / supply));
+
+// Measurement conversions used in tests
+const LB = 0.45359237; // kg per lb (exact)
+log("bushel (60 lb) =", (60 * LB).toFixed(7), "kg; 1 t =", (1000 / (60 * LB)).toFixed(4), "bu");
+const gross = 400.125, fineness = 0.9995;
+log("gold bar fine oz =", (gross * fineness).toFixed(3));

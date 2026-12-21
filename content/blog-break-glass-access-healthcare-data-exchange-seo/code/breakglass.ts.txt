@@ -1,0 +1,113 @@
+// Break-glass decision for a member's policy engine (teaching example).
+// Runs only after the normal consent and access check has denied the request.
+
+export type DataCategory =
+  | "medications"
+  | "allergies"
+  | "problems"
+  | "labs"
+  | "encounters"
+  | "behavioral-health"
+  | "sud-part2"
+  | "psychotherapy-notes";
+
+export interface EmergencyPolicy {
+  version: string;
+  allowedOrganizations: string[]; // exchange members allowed to break the glass
+  allowedRoles: string[]; // e.g. "physician", "nurse-practitioner"
+  reasonCodes: string[]; // structured reasons the network agreed
+  minReasonTextChars: number; // free-text justification required as well
+  maxAuthAgeMs: number; // step-up authentication must be this recent
+  defaultCategories: DataCategory[]; // released on a single-clinician grant
+  secondApprovalCategories: DataCategory[]; // need a second clinician
+  neverCategories: DataCategory[]; // never released through break-glass
+  maxDurationMs: number; // grant expiry
+  repeatThreshold24h: number; // more grants than this needs a second approver
+}
+
+export interface Clinician {
+  id: string;
+  organizationId: string;
+  role: string;
+}
+
+export interface BreakGlassRequest {
+  normalDecision: "permit" | "deny";
+  clinician: Clinician;
+  mfaAt: number | null; // time of the step-up MFA, null if none
+  patientRef: string; // network pseudonym, never a local MRN
+  reasonCode: string;
+  reasonText: string;
+  requestedCategories: DataCategory[];
+  secondApprover?: Clinician;
+  grantsLast24h: number; // this clinician's earlier break-glass grants
+  now: number;
+}
+
+export type Decision =
+  | { outcome: "use-normal-access"; policyVersion: string }
+  | { outcome: "deny"; reason: string; policyVersion: string }
+  | {
+      outcome: "grant";
+      categories: DataCategory[];
+      excluded: DataCategory[];
+      expiresAt: number;
+      alerts: string[];
+      policyVersion: string;
+    };
+
+export function decideBreakGlass(req: BreakGlassRequest, policy: EmergencyPolicy): Decision {
+  const v = policy.version;
+  const deny = (reason: string): Decision => ({ outcome: "deny", reason, policyVersion: v });
+
+  // 1. Break-glass is only for requests the normal rules refuse.
+  if (req.normalDecision === "permit") return { outcome: "use-normal-access", policyVersion: v };
+
+  // 2. Who may ask: a member organization, a qualifying role, a recent step-up login.
+  const c = req.clinician;
+  if (!policy.allowedOrganizations.includes(c.organizationId)) return deny("organization-not-authorized");
+  if (!policy.allowedRoles.includes(c.role)) return deny("role-not-authorized");
+  if (req.mfaAt === null || req.now - req.mfaAt > policy.maxAuthAgeMs) return deny("step-up-auth-required");
+
+  // 3. A structured reason and a written justification, both recorded.
+  if (!policy.reasonCodes.includes(req.reasonCode)) return deny("invalid-reason-code");
+  if (req.reasonText.trim().length < policy.minReasonTextChars) return deny("justification-required");
+
+  // 4. A valid second approver is a different person, in a qualifying role, at a member organization.
+  const a = req.secondApprover;
+  const approved =
+    a !== undefined &&
+    a.id !== c.id &&
+    policy.allowedRoles.includes(a.role) &&
+    policy.allowedOrganizations.includes(a.organizationId);
+
+  // 5. Repeated use needs a second approver instead of another self-approved override.
+  const repeat = req.grantsLast24h >= policy.repeatThreshold24h;
+  if (repeat && !approved) return deny("second-approval-required");
+
+  // 6. Scope: default categories, plus sensitive ones only with a second approver; never-categories never.
+  const categories: DataCategory[] = [];
+  const excluded: DataCategory[] = [];
+  for (const cat of req.requestedCategories) {
+    const ok =
+      !policy.neverCategories.includes(cat) &&
+      (policy.defaultCategories.includes(cat) ||
+        (approved && policy.secondApprovalCategories.includes(cat)));
+    (ok ? categories : excluded).push(cat);
+  }
+  if (categories.length === 0) return deny("no-permitted-categories");
+
+  // 7. Every grant alerts the privacy team; some alert louder.
+  const alerts = ["privacy-team"];
+  if (repeat) alerts.push("repeat-use");
+  if (categories.some((cat) => policy.secondApprovalCategories.includes(cat))) alerts.push("sensitive-category");
+
+  return {
+    outcome: "grant",
+    categories,
+    excluded,
+    expiresAt: req.now + policy.maxDurationMs,
+    alerts,
+    policyVersion: v,
+  };
+}

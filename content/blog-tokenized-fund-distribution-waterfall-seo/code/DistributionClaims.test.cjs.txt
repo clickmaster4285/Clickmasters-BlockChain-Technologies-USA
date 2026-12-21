@@ -1,0 +1,121 @@
+// Runtime test of DistributionClaims on an in-process ganache chain.
+const solc = require("solc");
+const fs = require("fs");
+const path = require("path");
+const assert = require("assert");
+const ganache = require("ganache");
+const { ethers } = require("ethers");
+const { StandardMerkleTree } = require("@openzeppelin/merkle-tree");
+
+const MOCK = `// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.24;
+import {ERC20} from "@openzeppelin/contracts/token/ERC20/ERC20.sol";
+contract MockUSD is ERC20 { constructor() ERC20("Mock USD","mUSD") {} function decimals() public pure override returns (uint8) { return 6; } function mint(address to, uint256 a) external { _mint(to, a); } }`;
+
+const find = (p) => {
+  try { return { contents: fs.readFileSync(path.join(__dirname, "node_modules", p), "utf8") }; }
+  catch { return { error: "not found " + p }; }
+};
+const input = {
+  language: "Solidity",
+  sources: {
+    "DistributionClaims.sol": { content: fs.readFileSync(path.join(__dirname, "DistributionClaims.sol"), "utf8") },
+    "MockUSD.sol": { content: MOCK },
+  },
+  settings: { evmVersion: "paris", outputSelection: { "*": { "*": ["abi", "evm.bytecode.object"] } } },
+};
+const out = JSON.parse(solc.compile(JSON.stringify(input), { import: find }));
+const errs = (out.errors || []).filter((e) => e.severity === "error");
+if (errs.length) { console.log(errs.map((e) => e.formattedMessage).join("\n")); process.exit(1); }
+const art = (f, n) => out.contracts[f][n];
+const DC_IFACE = new ethers.Interface(art("DistributionClaims.sol","DistributionClaims").abi);
+
+let passed = 0;
+const ok = (name) => { passed++; console.log("ok -", name); };
+async function reverts(p, err, name) {
+  try { await p; } catch (e) {
+    const data = e.data || e.info?.error?.data || e.error?.data;
+    let got = e.revert?.name;
+    if (!got && data && data !== "0x") { try { got = DC_IFACE.parseError(data)?.name; } catch {} }
+    if (err && got !== err) throw new Error(name + ": expected " + err + ", got " + got + " / " + (e.shortMessage || e.message).slice(0, 200));
+    return ok(name + (got ? " [" + got + "]" : ""));
+  }
+  throw new Error(name + ": did not revert");
+}
+
+(async () => {
+  const provider = new ethers.BrowserProvider(ganache.provider({ logging: { quiet: true }, chain: { hardfork: "merge" }, wallet: { totalAccounts: 6 } }));
+  const [admin, administrator, approver, lpA, lpB, lpC] = await Promise.all([0, 1, 2, 3, 4, 5].map((i) => provider.getSigner(i)));
+
+  const mk = async (f, n, signer, ...args) => {
+    const a = art(f, n);
+    const c = await new ethers.ContractFactory(a.abi, a.evm.bytecode.object, signer).deploy(...args);
+    await c.waitForDeployment();
+    return c;
+  };
+  const usd = await mk("MockUSD.sol", "MockUSD", admin);
+  const dc = await mk("DistributionClaims.sol", "DistributionClaims", admin, await usd.getAddress(), admin.address);
+  await (await dc.grantRole(await dc.ADMINISTRATOR_ROLE(), administrator.address)).wait();
+  await (await dc.grantRole(await dc.APPROVER_ROLE(), approver.address)).wait();
+  await (await dc.grantRole(await dc.APPROVER_ROLE(), administrator.address)).wait(); // also an approver, to test SameApprover
+
+  // Round 1: amounts in 6-decimal units
+  const alloc = [[lpA.address, 600_000_000n], [lpB.address, 300_000_000n], [lpC.address, 100_000_001n]];
+  const total = alloc.reduce((s, [, a]) => s + a, 0n);
+  const id = 1n;
+  const tree = StandardMerkleTree.of(alloc.map(([h, a]) => [id, h, a]), ["uint256", "address", "uint256"]);
+  const proofOf = (h) => { for (const [i, v] of tree.entries()) if (v[1] === h) return tree.getProof(i); };
+  const reportHash = ethers.id("distribution-notice-2026-Q4.pdf + allocation.csv");
+
+  await (await dc.connect(administrator).propose(tree.root, reportHash, 1767139200n, total)).wait();
+  ok("administrator proposes round");
+
+  await reverts(dc.connect(lpA).claim.staticCall(id, lpA.address, 600_000_000n, proofOf(lpA.address)), "RoundClosed", "claim before funding is refused");
+  await reverts(dc.connect(administrator).approveAndFund.staticCall(id), "SameApprover", "proposer cannot approve own round");
+
+  await (await usd.mint(approver.address, total)).wait();
+  await (await usd.connect(approver).approve(await dc.getAddress(), total)).wait();
+  await (await dc.connect(approver).approveAndFund(id)).wait();
+  assert.equal(await usd.balanceOf(await dc.getAddress()), total);
+  ok("second person approves and funds the exact total");
+
+  await reverts(dc.connect(approver).approveAndFund.staticCall(id), "AlreadyOpen", "round cannot be funded twice");
+
+  await reverts(dc.connect(lpA).claim.staticCall(id, lpA.address, 700_000_000n, proofOf(lpA.address)), "BadProof", "inflated amount is refused");
+  await reverts(dc.connect(lpA).claim.staticCall(id, lpA.address, 300_000_000n, proofOf(lpB.address)), "BadProof", "another holder's proof is refused");
+
+  // anyone may submit, funds go to the holder in the leaf
+  await (await dc.connect(lpC).claim(id, lpA.address, 600_000_000n, proofOf(lpA.address))).wait();
+  assert.equal(await usd.balanceOf(lpA.address), 600_000_000n);
+  assert.equal(await usd.balanceOf(lpC.address), 0n);
+  ok("relayed claim pays the named holder, not the sender");
+
+  await reverts(dc.connect(lpA).claim.staticCall(id, lpA.address, 600_000_000n, proofOf(lpA.address)), "AlreadyClaimed", "double claim is refused");
+
+  await (await dc.connect(lpB).claim(id, lpB.address, 300_000_000n, proofOf(lpB.address))).wait();
+  await (await dc.connect(lpC).claim(id, lpC.address, 100_000_001n, proofOf(lpC.address))).wait();
+  const r = await dc.rounds(id);
+  assert.equal(r.claimed, total);
+  assert.equal(await usd.balanceOf(await dc.getAddress()), 0n);
+  ok("all claims paid; claimed equals total; contract balance is zero");
+
+  // Round 2: a bad allocation file whose leaves sum above the deposited total
+  const id2 = 2n;
+  const bad = [[lpA.address, 80n], [lpB.address, 30n]];
+  const tree2 = StandardMerkleTree.of(bad.map(([h, a]) => [id2, h, a]), ["uint256", "address", "uint256"]);
+  await (await dc.connect(administrator).propose(tree2.root, reportHash, 1767139200n, 100n)).wait();
+  await (await usd.mint(approver.address, 100n)).wait();
+  await (await usd.connect(approver).approve(await dc.getAddress(), 100n)).wait();
+  await (await dc.connect(approver).approveAndFund(id2)).wait();
+  const p2 = (h) => { for (const [i, v] of tree2.entries()) if (v[1] === h) return tree2.getProof(i); };
+  await (await dc.connect(lpA).claim(id2, lpA.address, 80n, p2(lpA.address))).wait();
+  await reverts(dc.connect(lpB).claim.staticCall(id2, lpB.address, 30n, p2(lpB.address)), "OverPaid", "leaves summing above the total cannot overdraw the round");
+
+  // A round-1 proof cannot be replayed in round 2 (round id is in the leaf)
+  await reverts(dc.connect(lpC).claim.staticCall(id2, lpC.address, 100_000_001n, proofOf(lpC.address)), "BadProof", "proof from another round is refused");
+
+  await reverts(dc.connect(lpA).propose.staticCall(tree.root, reportHash, 0n, 1n), null, "non-administrator cannot propose");
+
+  console.log(`\n${passed} checks passed`);
+  process.exit(0);
+})().catch((e) => { console.error(e); process.exit(1); });

@@ -1,0 +1,10 @@
+import { allocate } from "./allocate.ts";
+// Feeder holds 10% of LP interests. Deal C: LPs receive 5,000,000 + 24,955,847.68 + 43,044,152.32 = 73,000,000.00
+const lpShareC = 73_000_000_00n; // cents
+const feederGross = lpShareC / 10n; // 7,300,000.00
+const feederExpenses = 25_000_00n; // illustrative feeder admin cost withheld per its documents
+const net = (feederGross - feederExpenses) * 10_000n; // cents -> USDC 6 decimals
+const bal = new Map([["0xA1", 3_333_333n], ["0xB2", 3_333_333n], ["0xC3", 3_333_334n]]);
+const out = allocate(net, bal);
+for (const [h, v] of out) console.log(h, bal.get(h), (Number(v) / 1e6).toFixed(6), v.toString());
+console.log("sum", [...out.values()].reduce((a, b) => a + b, 0n).toString(), "net", net.toString());

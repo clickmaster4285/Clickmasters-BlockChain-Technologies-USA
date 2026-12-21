@@ -489,7 +489,7 @@ export const technologies = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Arbitrum One runs transactions away from Ethereum mainnet, then posts them to mainnet in compressed batches. Because the batches settle on Ethereum, Arbitrum relies on Ethereum's security, while gas falls from $2–$50 on mainnet to $0.02–$0.50. GMX, Camelot, Radiant Capital and Uniswap V3 all run on Arbitrum, so a new DeFi protocol there has more existing protocols to connect to than on any other L2.",
+        text: "Arbitrum One runs transactions away from Ethereum mainnet, then posts them to mainnet in compressed batches. Because the batches settle on Ethereum, Arbitrum relies on Ethereum's security, while gas falls from $2–$50 on mainnet to $0.02–$0.50. GMX, Camelot and Uniswap V3 all run on Arbitrum, so a new DeFi protocol there has more existing protocols to connect to than on any other L2.",
       },
       {
         type: "heading",

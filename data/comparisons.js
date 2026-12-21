@@ -423,7 +423,7 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "Arbitrum: Strongest DeFi ecosystem. GMX (perpetuals), Camelot (DEX), Radiant (lending), Pendle (yield), Stryke (options, formerly Dopex). Most institutional DeFi volume. Best for DeFi protocols targeting sophisticated users.",
+        text: "Arbitrum: Strongest DeFi ecosystem. GMX (perpetuals), Camelot (DEX), Pendle (yield), Stryke (options, formerly Dopex). Most institutional DeFi volume. Best for DeFi protocols targeting sophisticated users.",
       },
       {
         type: "paragraph",

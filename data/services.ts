@@ -6242,6 +6242,13 @@ const rawServices: RawService[] = [
           "Neither — they are two outcomes of the same input: professional market maker relationships. A single committed market maker providing quotes within defined parameters simultaneously delivers tight spreads and adequate depth. Negotiate market maker obligations before launch; spreads and depth follow from those obligations.",
       },
     ],
+    relatedGuides: [
+      {
+        label: "Institutional crypto exchange architecture",
+        href: "/blogs/institutional-crypto-exchange-architecture",
+        desc: "Execution models, liquidity programmes and the metrics used to measure execution quality.",
+      },
+    ],
     cta: {
       text: "Book a Free Strategy Call →",
       type: "primary",
@@ -6323,6 +6330,18 @@ const rawServices: RawService[] = [
           "At what exchange volume level do institutional features become necessary?",
         answer:
           "FIX protocol: institutional traders will not trade >$100,000/day without it — they cannot integrate their OMS to a REST-only exchange. Sub-accounts: needed when your first prime broker client signs up (typically at $500K+ daily volume from a single firm). Portfolio margin: needed to compete for derivatives-focused institutional volume. Build in sequence: REST API → WebSocket → FIX → Sub-accounts → Portfolio margin.",
+      },
+    ],
+    relatedGuides: [
+      {
+        label: "Institutional crypto exchange architecture",
+        href: "/blogs/institutional-crypto-exchange-architecture",
+        desc: "Order entry, drop copy, pre-trade risk controls, RFQ and off-exchange settlement for institutional clients.",
+      },
+      {
+        label: "Crypto exchange custody architecture",
+        href: "/blogs/crypto-exchange-custody-architecture",
+        desc: "Wallet segregation, signing trust models, withdrawal controls and the custody evidence institutions ask for.",
       },
     ],
     cta: {
@@ -6511,7 +6530,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Cold Storage Withdrawal Procedure",
         content:
-          "STANDARD COLD WITHDRAWAL PROCEDURE\n\nTrigger: Hot wallet balance falls below 2% of total assets\n\nStep 1 — Request initiation\n- Treasury operations creates withdrawal request\n- Documents: amount, destination (hot wallet address), business justification\n- Requires sign-off from: CFO or CEO + Compliance Officer\n- 24-hour waiting period begins\n\nStep 2 — Signer notification (after 24 hours)\n- All M-of-N signers notified via secure channel (Signal or encrypted email)\n- Each signer independently verifies: destination address matches known hot wallet, amount is within expected range, no active security incident\n\nStep 3 — Transaction construction\n- Transaction constructed on air-gapped device by one signer\n- Transaction exported via QR code or USB to signing device\n- Never connected to internet\n\nStep 4 — Independent verification (each signer)\n- Each signer independently verifies transaction details on their device display\n- Any signer can veto if details do not match expectations\n\nStep 5 — Signing session\n- M signers gather (physically or via secure video with hardware device shown on camera)\n- Each signs independently on their hardware device\n- Signatures combined (for multi-sig) or transaction assembled from partial signatures (for MPC)\n\nStep 6 — Broadcast\n- Signed transaction exported from air-gapped environment\n- Broadcast to network via online computer\n- Confirmation monitored until sufficient confirmations\n\nStep 7 — Reconciliation\n- Post-withdrawal balance verified on-chain\n- Records updated in treasury management system\n- Incident report filed (even for routine withdrawals — creates audit trail)\n\nTARGET MAXIMUM FREQUENCY: Monthly or less for major cold→hot transfers",
+          "STANDARD COLD WITHDRAWAL PROCEDURE\n\nTrigger: Hot wallet balance falls below its refill threshold (a currency amount set per asset from expected withdrawals)\n\nStep 1 — Request initiation\n- Treasury operations creates withdrawal request\n- Documents: amount, destination (hot wallet address), business justification\n- Requires sign-off from: CFO or CEO + Compliance Officer\n- 24-hour waiting period begins\n\nStep 2 — Signer notification (after 24 hours)\n- All M-of-N signers notified via secure channel (Signal or encrypted email)\n- Each signer independently verifies: destination address matches known hot wallet, amount is within expected range, no active security incident\n\nStep 3 — Transaction construction\n- Transaction constructed on air-gapped device by one signer\n- Transaction exported via QR code or USB to signing device\n- Never connected to internet\n\nStep 4 — Independent verification (each signer)\n- Each signer independently verifies transaction details on their device display\n- Any signer can veto if details do not match expectations\n\nStep 5 — Signing session\n- M signers gather (physically or via secure video with hardware device shown on camera)\n- Each signs independently on their hardware device\n- Signatures combined (for multi-sig) or transaction assembled from partial signatures (for MPC)\n\nStep 6 — Broadcast\n- Signed transaction exported from air-gapped environment\n- Broadcast to network via online computer\n- Confirmation monitored until sufficient confirmations\n\nStep 7 — Reconciliation\n- Post-withdrawal balance verified on-chain\n- Records updated in treasury management system\n- Incident report filed (even for routine withdrawals — creates audit trail)\n\nTARGET MAXIMUM FREQUENCY: Monthly or less for major cold→hot transfers",
       },
       {
         type: "text",
@@ -6531,6 +6550,13 @@ const rawServices: RawService[] = [
         question: "How often should cold wallet balances be verified?",
         answer:
           "On-chain balance verification: daily (automated, compares expected vs actual balance). Physical signer access verification: quarterly. Full signing procedure test: semi-annually. Third-party proof-of-reserves audit: annually. FTX failed not because cold storage was technically broken but because customer assets were lent out without customer knowledge — on-chain verification alone cannot detect off-chain misuse of hot wallet assets.",
+      },
+    ],
+    relatedGuides: [
+      {
+        label: "Crypto exchange custody architecture",
+        href: "/blogs/crypto-exchange-custody-architecture",
+        desc: "How cold storage fits with hot and warm tiers, withdrawal controls, replenishment and reconciliation.",
       },
     ],
     cta: {
@@ -7255,7 +7281,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "The Optimization Problem",
         content:
-          "A yield optimizer moves deposits between DeFi protocols to earn the best return. Three parts decide how well it performs and how safe it is: the routing algorithm (where funds go), the rebalancing trigger (when they move), and the emergency withdrawal path (how they get out fast).\n\nOn a given day, USDC might earn these rates (examples only, not current quotes):\n- Aave V3 (Arbitrum): 4.2% APY\n- Compound V3 (Arbitrum): 4.8% APY\n- Radiant Capital (Arbitrum): 5.1% APY\n- GMX GLP (Arbitrum): 12.4% APY (higher yield, higher risk; GLP minting was disabled after the July 2025 GMX V1 exploit)\n\nA naive optimizer sends 100% of funds to the highest rate. A production optimizer does three things instead. It weighs each yield against the risk of the protocol paying it. It caps how much can sit in any one protocol. And it keeps watching for rate changes and signs that a protocol is in trouble.",
+          "A yield optimizer moves deposits between DeFi protocols to earn the best return. Three parts decide how well it performs and how safe it is: the routing algorithm (where funds go), the rebalancing trigger (when they move), and the emergency withdrawal path (how they get out fast).\n\nOn a given day, USDC might earn these rates (examples only, not current quotes):\n- Aave V3 (Arbitrum): 4.2% APY\n- Compound V3 (Arbitrum): 4.8% APY\n- A curated lending vault (Arbitrum): 5.1% APY\n- GMX GLP (Arbitrum): 12.4% APY (higher yield, higher risk; GLP minting was disabled after the July 2025 GMX V1 exploit)\n\nA naive optimizer sends 100% of funds to the highest rate. A production optimizer does three things instead. It weighs each yield against the risk of the protocol paying it. It caps how much can sit in any one protocol. And it keeps watching for rate changes and signs that a protocol is in trouble.",
       },
       {
         type: "code",
@@ -7284,6 +7310,11 @@ const rawServices: RawService[] = [
         label: "How to backtest concentrated liquidity strategies",
         href: "/blogs/concentrated-liquidity-strategy-backtesting",
         desc: "How to compare liquidity-provider strategies before you commit funds: fees left after protocol fees, IL vs LVR, rebalancing costs and overfitting.",
+      },
+      {
+        label: "Cross-chain yield aggregator architecture",
+        href: "/blogs/cross-chain-yield-aggregator-architecture",
+        desc: "Net yield versus advertised APY, liquidity routing, capital in transit, bridge risk scoring and failure handling.",
       },
     ],
     cta: {
@@ -7382,7 +7413,7 @@ const rawServices: RawService[] = [
   },
   {
     title:
-      "DeFi Bridge Security — Anatomy of $1.5B in Bridge Exploits and the Architecture That Prevents Them",
+      "DeFi Bridge Security — Anatomy of $1.2B in Bridge Exploits and the Architecture That Prevents Them",
     slug: "defi-bridge-security-advanced",
     url: "/defi-bridge-security-advanced/",
     schema: ["Article", "FAQPage", "BreadcrumbList"],
@@ -7403,14 +7434,21 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "The Secure Bridge Specification",
         content:
-          "VALIDATOR REQUIREMENTS:\n- Minimum 9 validators\n- Maximum 30% of validators from any single institution/geography\n- All validator keys in HSM (not hot keys)\n- Validator key rotation every 6 months\n- Multi-party approval for any validator set change\n\nWITHDRAWAL CONTROLS:\n- Small withdrawals (<$10,000): immediate after threshold validator signatures\n- Medium withdrawals ($10,000–$100,000): 1-hour delay\n- Large withdrawals (>$100,000): 24-hour delay\n- Very large (>$1,000,000): 7-day delay + governance notification\n\nTVL LIMITS (first 12 months):\n- Month 1-3: $5M maximum TVL\n- Month 4-6: $25M maximum TVL\n- Month 7-12: $100M maximum TVL\n- Remove limits after 12 months of clean operation\n\nMONITORING:\n- Real-time alert on any single withdrawal > $100,000\n- Alert on withdrawal velocity > $1M/hour\n- Automatic circuit breaker: pause all outbound messages if velocity > $5M/hour",
+          "EXAMPLE POLICY: illustrative starting values, not an industry standard. Size every threshold to your bridge's value at risk and review it with your auditors.\n\nVALIDATOR REQUIREMENTS:\n- Minimum 9 validators\n- Maximum 30% of validators from any single institution/geography\n- All validator keys in HSM (not hot keys)\n- Validator key rotation every 6 months\n- Multi-party approval for any validator set change\n\nWITHDRAWAL CONTROLS:\n- Small withdrawals (<$10,000): immediate after threshold validator signatures\n- Medium withdrawals ($10,000–$100,000): 1-hour delay\n- Large withdrawals (>$100,000): 24-hour delay\n- Very large (>$1,000,000): 7-day delay + governance notification\n\nTVL LIMITS (first 12 months):\n- Month 1-3: $5M maximum TVL\n- Month 4-6: $25M maximum TVL\n- Month 7-12: $100M maximum TVL\n- Raise limits in steps after a period of clean operation; keep a ceiling\n\nMONITORING:\n- Real-time alert on any single withdrawal > $100,000\n- Alert on withdrawal velocity > $1M/hour\n- Automatic circuit breaker: pause all outbound messages if velocity > $5M/hour",
       },
     ],
     faqs: [
       {
         question: "Should I build my own bridge or use LayerZero/Axelar?",
         answer:
-          "For most applications: use an existing bridge. Building a secure bridge is extremely expensive ($200,000–$500,000+) and the operational security burden (validator management, monitoring, incident response) is ongoing. The Wormhole, LayerZero, and Axelar teams have dedicated security teams. Unless your application has requirements they cannot meet: use an existing protocol.",
+          "For most applications: use an existing bridge. Building a secure bridge is a large project, and the operational security burden (validator management, monitoring, incident response) is ongoing. The Wormhole, LayerZero, and Axelar teams have dedicated security teams. Unless your application has requirements they cannot meet: use an existing protocol.",
+      },
+    ],
+    relatedGuides: [
+      {
+        label: "Cross-chain yield aggregator architecture",
+        href: "/blogs/cross-chain-yield-aggregator-architecture",
+        desc: "Net yield versus advertised APY, liquidity routing, capital in transit, bridge risk scoring and failure handling.",
       },
     ],
     cta: {
@@ -7562,6 +7600,13 @@ const rawServices: RawService[] = [
         ],
       },
     ],
+    relatedGuides: [
+      {
+        label: "NFT royalty smart contracts",
+        href: "/blogs/nft-royalty-smart-contracts",
+        desc: "How settlement looks up, caps and splits royalties on fixed-price sales, offers, auctions, bundles and partial fills.",
+      },
+    ],
     cta: {
       text: "Book a Free Strategy Call →",
       type: "primary",
@@ -7621,6 +7666,11 @@ const rawServices: RawService[] = [
         label: "Hyperledger Fabric endorsement policy design",
         href: "/blogs/hyperledger-fabric-endorsement-policy-design",
         desc: "How consortium decision rights become chaincode, collection and key-level endorsement policies.",
+      },
+      {
+        label: "Permissioned blockchain governance on Hyperledger Fabric",
+        href: "/blogs/permissioned-blockchain-governance-hyperledger-fabric",
+        desc: "Who must sign each channel change, onboarding, certificate revocation, removal, chaincode upgrades and ordering-service governance.",
       },
     ],
     cta: {
@@ -7738,6 +7788,11 @@ const rawServices: RawService[] = [
         href: "/blogs/hyperledger-fabric-endorsement-policy-design",
         desc: "How to turn the rules for which members must approve a transaction into chaincode, collection and key-level endorsement policies.",
       },
+      {
+        label: "Permissioned blockchain governance on Hyperledger Fabric",
+        href: "/blogs/permissioned-blockchain-governance-hyperledger-fabric",
+        desc: "Who must sign each channel change, onboarding, certificate revocation, removal, chaincode upgrades and ordering-service governance.",
+      },
     ],
     cta: {
       text: "Book a Free Strategy Call →",
@@ -7830,6 +7885,13 @@ const rawServices: RawService[] = [
           "Yes. Debt instruments are securities, so private credit tokenization must use a valid SEC exemption. The usual one is Regulation D, for sales to accredited investors. The token stands for a note, or a share in a loan, and both are classic securities.",
       },
     ],
+    relatedGuides: [
+      {
+        label: "Tokenized private credit platform design",
+        href: "/blogs/tokenized-private-credit-platform-design",
+        desc: "Lending models, underwriting, loan-level repayment accounting, tranche rights, redemptions and defaults.",
+      },
+    ],
     cta: {
       text: "Book a Free Strategy Call →",
       type: "primary",
@@ -7854,14 +7916,14 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "What Makes a Commodity Token Real",
         content:
-          "Physical commodities (gold, silver, oil) and environmental credits (carbon credits and RECs, or renewable energy certificates) are now tokenized at scale. Below is the technical architecture that separates a real commodity token from a marketing claim. It is also the standard our commodity tokenization services are built to.\n\nA genuine commodity token must pass four tests: (1) the commodity really exists and a trusted custodian holds it, (2) each token matches a set quantity of the commodity, one to one, (3) the holder can redeem the token for the physical commodity or its cash value, and (4) an independent firm audits what the custodian holds.\n\n**PAXG (Pax Gold) — the model:** Each PAXG token stands for one fine troy ounce of gold held in LBMA vaults. Withum, an accounting firm, checks and reports on the reserves every month. Holders can redeem tokens for gold bars or cash. As of 2024, PAXG was backed by $1.2B in gold.",
+          "Physical commodities (gold, silver, oil) and environmental credits (carbon credits and RECs, or renewable energy certificates) are now tokenized at scale. Below is the technical architecture that separates a real commodity token from a marketing claim. It is also the standard our commodity tokenization services are built to.\n\nA genuine commodity token must pass four tests: (1) the commodity really exists and a trusted custodian holds it, (2) each token matches a set quantity of the commodity, one to one, (3) the holder can redeem the token for the physical commodity or its cash value, and (4) an independent firm audits what the custodian holds.\n\n**PAXG (Pax Gold) — the model:** Each PAXG token stands for one fine troy ounce of gold held in LBMA vaults. Paxos publishes a reserve report every month; since February 2025 these have been examinations by KPMG under AICPA attestation standards (earlier reports were by Withum). Holders can redeem tokens for gold bars or cash.",
       },
       {
         type: "code",
         heading: "Gold Token Architecture",
         language: "solidity",
         content:
-          'contract GoldToken is ERC20, Ownable {\n    // 1 token = 1/100 troy ounce of gold (0.01 oz)\n    // Allows smaller denominations for retail\n    uint256 public constant MILLIGRAMS_PER_TOKEN = 311; // 0.01 troy oz ≈ 311 mg (0.311 g)\n  \n    address public custodian;    // Vault operator authorized to mint/burn\n    string public vaultLocation; // LBMA vault ID\n  \n    // Mint tokens when physical gold is deposited to vault\n    function mint(address to, uint256 ounces) external onlyCustodian {\n        _mint(to, ounces * 100); // Each "ounce" = 100 tokens (1/100 oz each)\n    }\n  \n    // Burn tokens when holder redeems for physical gold\n    function redeem(uint256 tokenAmount, string calldata shippingAddress) external {\n        require(tokenAmount >= 100, "Minimum 1 oz redemption");\n      \n        _burn(msg.sender, tokenAmount);\n      \n        emit RedemptionRequested(msg.sender, tokenAmount, shippingAddress, block.timestamp);\n        // Custodian fulfills off-chain delivery\n    }\n  \n    // Storage fee deduction (gold custody has annual cost)\n    function deductStorageFee() external onlyCustodian {\n        // 0.15% annual fee, deducted from all holders proportionally\n        // Implementation: reduce totalSupply by 0.15%/365 per day\n        // (Requires periodic on-chain storage fee deduction mechanism)\n    }\n}',
+          'contract GoldToken is ERC20, Ownable {\n    // 1 token = 1/100 troy ounce of gold (0.01 oz)\n    // Allows smaller denominations for retail\n    uint256 public constant MILLIGRAMS_PER_TOKEN = 311; // 0.01 troy oz ≈ 311 mg (0.311 g)\n    uint256 public constant MAX_RESERVE_AGE = 1 days;   // Older attestations block minting\n\n    address public custodian;        // Vault operator authorized to mint and confirm delivery\n    address public reserveReporter;  // Attestation service, separate key from the custodian\n    string public vaultLocation;     // LBMA vault ID\n\n    uint256 public attestedReserve;  // Eligible reserve in tokens, from the last approved report\n    uint256 public reserveUpdatedAt;\n\n    struct Redemption { address holder; uint256 amount; bool open; }\n    mapping(uint256 => Redemption) public redemptions;\n    uint256 public nextRedemptionId;\n\n    event ReserveUpdated(uint256 reserve, bytes32 reportHash);\n    event RedemptionRequested(uint256 indexed id, address indexed holder, uint256 amount, bytes32 deliveryRef);\n    event RedemptionClosed(uint256 indexed id, bool delivered);\n\n    modifier onlyCustodian() { require(msg.sender == custodian, "Not custodian"); _; }\n    modifier onlyReporter() { require(msg.sender == reserveReporter, "Not reporter"); _; }\n\n    constructor(address _custodian, address _reporter) ERC20("Gold Token", "GOLD") Ownable(msg.sender) {\n        custodian = _custodian;\n        reserveReporter = _reporter;\n    }\n\n    // Publish the eligible reserve after reconciliation and sign-off (report kept off-chain)\n    function updateReserve(uint256 reserveTokens, bytes32 reportHash) external onlyReporter {\n        attestedReserve = reserveTokens;\n        reserveUpdatedAt = block.timestamp;\n        emit ReserveUpdated(reserveTokens, reportHash);\n    }\n\n    // Mint only within a fresh, approved reserve\n    function mint(address to, uint256 ounces) external onlyCustodian {\n        uint256 amount = ounces * 100; // Each "ounce" = 100 tokens (1/100 oz each)\n        require(block.timestamp - reserveUpdatedAt <= MAX_RESERVE_AGE, "Reserve report stale");\n        require(totalSupply() + amount <= attestedReserve, "Exceeds attested reserve");\n        _mint(to, amount);\n    }\n\n    // Lock tokens in escrow; delivery details stay off-chain, referenced by a hash\n    function requestRedemption(uint256 tokenAmount, bytes32 deliveryRef) external returns (uint256 id) {\n        require(tokenAmount >= 100, "Minimum 1 oz redemption");\n        _transfer(msg.sender, address(this), tokenAmount);\n        id = nextRedemptionId++;\n        redemptions[id] = Redemption(msg.sender, tokenAmount, true);\n        emit RedemptionRequested(id, msg.sender, tokenAmount, deliveryRef);\n    }\n\n    // Burn only after the custodian confirms the gold was delivered\n    function confirmDelivery(uint256 id) external onlyCustodian {\n        Redemption storage r = redemptions[id];\n        require(r.open, "Not open");\n        r.open = false;\n        _burn(address(this), r.amount);\n        emit RedemptionClosed(id, true);\n    }\n\n    // A failed delivery returns the tokens to the holder\n    function cancelRedemption(uint256 id) external onlyCustodian {\n        Redemption storage r = redemptions[id];\n        require(r.open, "Not open");\n        r.open = false;\n        _transfer(address(this), r.holder, r.amount);\n        emit RedemptionClosed(id, false);\n    }\n\n    // Storage fee deduction (gold custody has annual cost)\n    function deductStorageFee() external onlyCustodian {\n        // 0.15% annual fee, deducted from all holders proportionally\n        // Implementation: reduce totalSupply by 0.15%/365 per day\n        // (Requires periodic on-chain storage fee deduction mechanism)\n    }\n}',
       },
       {
         type: "code",
@@ -7874,7 +7936,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Our Commodity Tokenization Services",
         content:
-          "Our commodity tokenization services cover the full system around the token, not just the contract:\n\n- **Token design:** fungible tokens for metals and other bulk commodities, and non-fungible tokens for unique credits such as RECs and carbon credits.\n- **Custodian integration:** only the vault operator or registry can create (mint) or destroy (burn) tokens, so the token supply always matches what is held.\n- **Proof of reserves:** published attestations and on-chain reserve data that holders can check for themselves.\n- **Redemption:** steps for physical delivery or cash settlement, with minimums and fees enforced in the contract.\n- **Compliance hooks:** KYC and transfer rules where your offering or jurisdiction requires them.\n\nCommodity tokenization services only work when the custodian, auditor and legal structure are in place. We build the software and integrations. Licensed custodians and your lawyers handle their own roles.",
+          "Our commodity tokenization services cover the full system around the token, not just the contract:\n\n- **Token design:** fungible tokens for metals and other bulk commodities, and non-fungible tokens for unique credits such as RECs and carbon credits.\n- **Custodian integration:** only the vault operator or registry can create (mint) or destroy (burn) tokens, and every mint is capped by the latest verified reserve. Reconciliation after launch keeps supply matched to what is actually held.\n- **Proof of reserves:** published attestations and on-chain reserve data that holders can check for themselves.\n- **Redemption:** steps for physical delivery or cash settlement, with minimums and fees enforced in the contract.\n- **Compliance hooks:** KYC and transfer rules where your offering or jurisdiction requires them.\n\nCommodity tokenization services only work when the custodian, auditor and legal structure are in place. We build the software and integrations. Licensed custodians and your lawyers handle their own roles.",
       },
     ],
     faqs: [
@@ -7887,6 +7949,13 @@ const rawServices: RawService[] = [
         question: "What is the difference between a carbon credit and a REC?",
         answer:
           "A carbon credit stands for 1 metric ton of CO2 equivalent that was kept out of the air or removed from it, for example by a forest conservation project. A REC stands for 1 MWh of electricity made from renewable sources. Both are environmental commodities, but they back different claims. Carbon credits offset a company's direct emissions. RECs back a claim that it uses renewable electricity.",
+      },
+    ],
+    relatedGuides: [
+      {
+        label: "Reconciling warehouse receipts, inventory and token supply",
+        href: "/blogs/commodity-tokenization-warehouse-reconciliation",
+        desc: "How to keep token supply matched to eligible reserves after launch: pledges, duplicate receipts, shortfalls, pauses and tests.",
       },
     ],
     cta: {
@@ -8513,21 +8582,21 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "The Cross-Chain Yield Problem",
         content:
-          "The best yields are spread across many chains at the same time. A cross-chain yield aggregator moves funds to whichever chain offers the best return for the risk, wherever that is. The catch is that every move costs bridge fees and time, so the aggregator must check that a higher rate pays for the trip. Here is the architecture.\n\n```\nCurrent yields (illustrative, verify in real time):\n  Aave USDC on Ethereum:    4.2% APY\n  Aave USDC on Arbitrum:    5.8% APY  ← 38% higher\n  Compound USDC on Polygon: 5.1% APY\n  Morpho USDC on Ethereum:  6.2% APY  ← Highest, but Ethereum gas is $10/deposit\n  \nCross-chain capital allocation challenge:\n  Bridge USDC from Ethereum to Arbitrum: $3-10 cost, 10-20 min delay\n  Bridge back when Ethereum becomes better: another $3-10, 10-20 min\n  \nBreak-even calculation:\n  At 1.6% APY advantage: break-even bridge cost recovery time\n    = $7 bridge cost / ($10,000 * 1.6% / 365 days)\n    = $7 / $0.44 per day\n    = 16 days to recover bridge cost\n    Only worth it for large positions held long-term\n```",
+          "The best yields are spread across many chains at the same time. A cross-chain yield aggregator moves funds to whichever chain offers the best return for the risk, wherever that is. The catch is that every move costs bridge fees and time, so the aggregator must check that a higher rate pays for the trip. Here is the architecture.\n\n```\nCurrent yields (illustrative, verify in real time):\n  Aave USDC on Ethereum:    4.2% APY\n  Aave USDC on Arbitrum:    5.8% APY  ← 38% higher\n  Compound USDC on Polygon: 5.1% APY\n  Morpho USDC on Ethereum:  6.2% APY  ← Highest, but Ethereum gas costs more per deposit\n  \nCross-chain capital allocation challenge:\n  Bridge USDC from Ethereum to Arbitrum: fee + gas (assume $7), minutes to finality\n  Bridge back when Ethereum becomes better: another fee + gas\n  \nBreak-even calculation:\n  At 1.6% APY advantage: break-even bridge cost recovery time\n    = $7 bridge cost / ($10,000 * 1.6% / 365 days)\n    = $7 / $0.44 per day\n    = 16 days to recover bridge cost\n    Only worth it for large positions held long-term\n```",
       },
       {
         type: "code",
         heading: "Architecture: Cross-Chain Vault",
         language: "solidity",
         content:
-          '// Master vault on Ethereum — deploys capital to highest-yield chain\ncontract CrossChainYieldVault is ERC4626, Ownable {\n  \n    struct ChainAllocation {\n        uint32 chainId;\n        address bridgeAdapter;    // Chain-specific bridge integration\n        address yieldStrategy;    // Strategy contract on destination chain\n        uint256 currentBalance;   // Tracked balance on destination chain\n        uint256 targetAllocation; // % allocation (basis points)\n        uint256 minBridgeAmount;  // Don\'t bridge less than this\n        uint256 lastRebalance;\n    }\n  \n    ChainAllocation[] public chainAllocations;\n  \n    // Rebalance: move capital to highest-yield chain\n    function rebalance(uint256[] calldata newTargets) external onlyOwner {\n        require(newTargets.length == chainAllocations.length, "Length mismatch");\n      \n        uint256 totalAssets = totalAssets();\n      \n        for (uint256 i = 0; i < chainAllocations.length; i++) {\n            uint256 targetBalance = totalAssets * newTargets[i] / 10000;\n            uint256 currentBalance = chainAllocations[i].currentBalance;\n          \n            if (targetBalance > currentBalance + chainAllocations[i].minBridgeAmount) {\n                // Need to bridge more capital to this chain\n                uint256 bridgeAmount = targetBalance - currentBalance;\n                _bridgeToChain(i, bridgeAmount);\n            } else if (currentBalance > targetBalance + chainAllocations[i].minBridgeAmount) {\n                // Need to recall capital from this chain\n                uint256 recallAmount = currentBalance - targetBalance;\n                _recallFromChain(i, recallAmount);\n            }\n        }\n    }\n  \n    function _bridgeToChain(uint256 chainIndex, uint256 amount) internal {\n        ChainAllocation storage chain = chainAllocations[chainIndex];\n      \n        // Use LayerZero OFT or specific bridge adapter\n        IBridgeAdapter(chain.bridgeAdapter).bridge(\n            chain.chainId,\n            chain.yieldStrategy, // Deposit directly to strategy on destination\n            amount\n        );\n      \n        // Optimistically update tracked balance (will be reconciled on callback)\n        chain.currentBalance += amount;\n        chain.lastRebalance = block.timestamp;\n    }\n}',
+          '// Master vault on Ethereum — deploys capital to highest-yield chain\ncontract CrossChainYieldVault is ERC4626, Ownable {\n  \n    struct ChainAllocation {\n        uint32 chainId;\n        address bridgeAdapter;    // Chain-specific bridge integration\n        address yieldStrategy;    // Strategy contract on destination chain\n        uint256 currentBalance;   // Balance confirmed by the destination strategy\n        uint256 pendingInbound;   // Sent, not yet confirmed as arrived\n        uint256 targetAllocation; // % allocation (basis points)\n        uint256 minBridgeAmount;  // Don\'t bridge less than this\n        uint256 lastRebalance;\n    }\n  \n    ChainAllocation[] public chainAllocations;\n  \n    // Rebalance: move capital to highest-yield chain\n    function rebalance(uint256[] calldata newTargets) external onlyOwner {\n        require(newTargets.length == chainAllocations.length, "Length mismatch");\n      \n        uint256 totalAssets = totalAssets();\n      \n        for (uint256 i = 0; i < chainAllocations.length; i++) {\n            uint256 targetBalance = totalAssets * newTargets[i] / 10000;\n            uint256 currentBalance = chainAllocations[i].currentBalance + chainAllocations[i].pendingInbound;\n          \n            if (targetBalance > currentBalance + chainAllocations[i].minBridgeAmount) {\n                // Need to bridge more capital to this chain\n                uint256 bridgeAmount = targetBalance - currentBalance;\n                _bridgeToChain(i, bridgeAmount);\n            } else if (currentBalance > targetBalance + chainAllocations[i].minBridgeAmount) {\n                // Need to recall capital from this chain\n                uint256 recallAmount = currentBalance - targetBalance;\n                _recallFromChain(i, recallAmount);\n            }\n        }\n    }\n  \n    function _bridgeToChain(uint256 chainIndex, uint256 amount) internal {\n        ChainAllocation storage chain = chainAllocations[chainIndex];\n      \n        // Use LayerZero OFT or specific bridge adapter\n        IBridgeAdapter(chain.bridgeAdapter).bridge(\n            chain.chainId,\n            chain.yieldStrategy, // Deposit directly to strategy on destination\n            amount\n        );\n      \n        // Record as in transit; move to currentBalance only when the spoke confirms arrival\n        chain.pendingInbound += amount;\n        chain.lastRebalance = block.timestamp;\n    }\n}',
       },
       {
         type: "code",
         heading: "Off-Chain Yield Router",
         language: "javascript",
         content:
-          "class CrossChainYieldRouter {\n    async findBestAllocation(totalUSDC, chains) {\n        const opportunities = await Promise.all(\n            chains.map(async chain => {\n                const apy = await this.getChainAPY(chain);\n                const gasCost = await this.estimateGasCost(chain);\n                const bridgeCost = await this.estimateBridgeCost(chain);\n              \n                // Risk-adjusted net APY after costs\n                const netAPY = apy - (gasCost / totalUSDC * 365) - (bridgeCost / totalUSDC * 12);\n              \n                return {\n                    chain,\n                    apy,\n                    gasCost,\n                    bridgeCost,\n                    netAPY,\n                    riskScore: chain.riskScore\n                };\n            })\n        );\n      \n        // Sort by risk-adjusted net APY\n        return opportunities.sort((a, b) => \n            (b.netAPY / b.riskScore) - (a.netAPY / a.riskScore)\n        );\n    }\n  \n    async shouldRebalance(currentAllocation, optimalAllocation, rebalanceCost) {\n        // Calculate expected yield improvement from rebalancing\n        const yieldImprovement = this.calculateYieldImprovement(\n            currentAllocation,\n            optimalAllocation\n        );\n      \n        // Only rebalance if yield improvement exceeds cost within 30 days\n        const breakEvenDays = rebalanceCost / (yieldImprovement * 30);\n        return breakEvenDays < 30;\n    }\n}",
+          "class CrossChainYieldRouter {\n    async findBestAllocation(totalUSDC, chains) {\n        const opportunities = await Promise.all(\n            chains.map(async chain => {\n                const apy = await this.getChainAPY(chain);\n                const gasCost = await this.estimateGasCost(chain);\n                const bridgeCost = await this.estimateBridgeCost(chain);\n              \n                // Net APY: amortize one round trip (gas + bridge, both ways) over the holding period\n                const holdingDays = 30;\n                const netAPY = apy - ((2 * (gasCost + bridgeCost)) / totalUSDC) * (365 / holdingDays);\n              \n                return {\n                    chain,\n                    apy,\n                    gasCost,\n                    bridgeCost,\n                    netAPY,\n                    riskScore: chain.riskScore\n                };\n            })\n        );\n      \n        // Sort by risk-adjusted net APY\n        return opportunities.sort((a, b) => \n            (b.netAPY / b.riskScore) - (a.netAPY / a.riskScore)\n        );\n    }\n  \n    async shouldRebalance(currentAllocation, optimalAllocation, rebalanceCost) {\n        // Calculate expected yield improvement from rebalancing\n        const yieldImprovement = this.calculateYieldImprovement(\n            currentAllocation,\n            optimalAllocation\n        );\n      \n        // Only rebalance if yield improvement exceeds cost within 30 days\n        const breakEvenDays = rebalanceCost / (yieldImprovement * 30);\n        return breakEvenDays < 30;\n    }\n}",
       },
     ],
     faqs: [
@@ -8535,7 +8604,14 @@ const rawServices: RawService[] = [
         question:
           "Is cross-chain yield aggregation worth the additional complexity?",
         answer:
-          "For large pools of capital (>$1M), yes. Even a 1% APY gain on $1M is $10,000 a year, well above the bridge fees and the cost of building it. For retail users (under $50,000), transaction costs often eat the extra yield. In practice, active cross-chain rebalancing makes sense from about $100,000 per rebalance.",
+          "It depends on position size, costs and how long the capital stays put. A 1% APY gain on $1M is $10,000 a year, which easily covers bridge and gas fees; on $50,000 the same gain is $500 a year, and a few round trips can use it up. Size also cuts the other way: a large deposit lowers the rate of the pool it enters. Model the net gain of each move before relying on a rule of thumb.",
+      },
+    ],
+    relatedGuides: [
+      {
+        label: "Cross-chain yield aggregator architecture",
+        href: "/blogs/cross-chain-yield-aggregator-architecture",
+        desc: "Net yield versus advertised APY, liquidity routing, capital in transit, bridge risk scoring and failure handling.",
       },
     ],
     cta: {
@@ -8832,26 +8908,26 @@ const rawServices: RawService[] = [
         heading: "Architecture 1: ERC-2981 (Standard, Not Enforced)",
         language: "solidity",
         content:
-          'import "@openzeppelin/contracts/token/ERC721/ERC721.sol";\nimport "@openzeppelin/contracts/interfaces/IERC2981.sol";\n\ncontract RoyaltyNFT is ERC721, IERC2981 {\n    uint256 public constant ROYALTY_BPS = 750; // 7.5%\n    address public royaltyRecipient;\n  \n    function royaltyInfo(\n        uint256, // tokenId\n        uint256 salePrice\n    ) external view override returns (address receiver, uint256 royaltyAmount) {\n        return (royaltyRecipient, salePrice * ROYALTY_BPS / 10000);\n    }\n}\n\n// ERC-2981 tells marketplaces \'this NFT expects 7.5% royalty on sales.\' Marketplaces can comply or ignore. Most secondary marketplaces now ignore it to attract volume.\n// Enforceability: 0% — completely optional.',
+          'import "@openzeppelin/contracts/token/ERC721/ERC721.sol";\nimport "@openzeppelin/contracts/interfaces/IERC2981.sol";\n\ncontract RoyaltyNFT is ERC721, IERC2981 {\n    uint256 public constant ROYALTY_BPS = 750; // 7.5%\n    address public royaltyRecipient;\n\n    constructor(address recipient) ERC721("RoyaltyNFT", "RNFT") {\n        royaltyRecipient = recipient;\n    }\n\n    function royaltyInfo(\n        uint256, // tokenId\n        uint256 salePrice\n    ) external view override returns (address receiver, uint256 royaltyAmount) {\n        return (royaltyRecipient, salePrice * ROYALTY_BPS / 10000);\n    }\n\n    // Advertise ERC-2981 (interface ID 0x2a55205a) so marketplaces can detect it\n    function supportsInterface(bytes4 interfaceId)\n        public view override(ERC721, IERC165) returns (bool)\n    {\n        return interfaceId == type(IERC2981).interfaceId || super.supportsInterface(interfaceId);\n    }\n}\n\n// ERC-2981 tells marketplaces \'this NFT expects 7.5% royalty on sales.\' Each marketplace decides whether to pay it, and many treat creator fees as optional.\n// Enforcement: none at the token level. Payment depends on each marketplace\'s settlement code.',
       },
       {
         type: "text",
         heading: "Architecture 2: Operator Filter (Deprecated but Instructive)",
         content:
-          "OpenSea introduced the Operator Filter. It let an NFT contract block marketplaces that don't pay royalties. Through the shared Operator Filter Registry, the contract refused transfers made by those zero-royalty platforms.\n\n**Why it failed:** Blur and other platforms deployed wrapper contracts (contracts that hold the NFT and trade a stand-in for it) to get around the filter. OpenSea later stopped enforcing its own filter. The code worked; the business incentives did not.\n\n**Current status:** Not recommended for new projects.",
+          "OpenSea introduced the Operator Filter. It let an NFT contract block marketplaces that don't pay royalties. Through the shared Operator Filter Registry, the contract refused transfers made by those zero-royalty platforms.\n\n**Why it failed:** It only worked if the whole market opted in, and several marketplaces and aggregators, including Blur, found ways around it. OpenSea retired the filter in August 2023, and creator fees became optional for new collections on OpenSea from 31 August 2023. The code worked; the business incentives did not.\n\n**Current status:** Not recommended for new projects. Transfer restrictions now usually use Limit Break's Creator Token Standards (ERC-721C and ERC-1155C), which OpenSea supports for creator fee enforcement when the collection uses a supported transfer validator.",
       },
       {
         type: "code",
         heading: "Architecture 3: Closed Marketplace (Enforced Royalties)",
         language: "solidity",
         content:
-          'contract EnforcedRoyaltyNFT is ERC721 {\n  \n    address public immutable approvedMarketplace; // Only this address can transfer\n    uint256 public constant ROYALTY_BPS = 750;\n    address public royaltyRecipient;\n  \n    // Override transfer to enforce marketplace routing\n    function _update(address to, uint256 tokenId, address auth) \n        internal override returns (address) \n    {\n        address from = _ownerOf(tokenId);\n      \n        // Allow: minting (from = 0) and burning (to = 0)\n        // Allow: transfers FROM the approved marketplace (marketplace executing a sale)\n        // Block: any other transfers\n        if (from != address(0) && to != address(0)) {\n            require(\n                msg.sender == approvedMarketplace,\n                "Transfers only through approved marketplace"\n            );\n        }\n      \n        return super._update(to, tokenId, auth);\n    }\n}\n\n// Approved marketplace: enforces royalty payment in the sale transaction\ncontract EnforcedRoyaltyMarketplace {\n  \n    function executeSale(\n        address nftContract,\n        uint256 tokenId,\n        address buyer,\n        uint256 salePrice\n    ) external payable {\n        require(msg.value == salePrice, "Incorrect payment");\n      \n        // Get royalty info\n        (address royaltyReceiver, uint256 royaltyAmount) = \n            IERC2981(nftContract).royaltyInfo(tokenId, salePrice);\n      \n        // Calculate and transfer seller amount\n        uint256 sellerAmount = salePrice - royaltyAmount;\n        address seller = IERC721(nftContract).ownerOf(tokenId);\n      \n        // Pay royalty first (required — if this fails, sale fails)\n        payable(royaltyReceiver).transfer(royaltyAmount);\n      \n        // Pay seller\n        payable(seller).transfer(sellerAmount);\n      \n        // Transfer NFT\n        IERC721(nftContract).transferFrom(seller, buyer, tokenId);\n    }\n}\n\n// Enforceability: 100% — no transfer without going through the marketplace.\n// Trade-off: Restricts where tokens can trade. Users cannot list on OpenSea or Blur. Reduces liquidity.',
+          'import "@openzeppelin/contracts/token/ERC721/ERC721.sol";\nimport "@openzeppelin/contracts/token/common/ERC2981.sol";\n\ncontract EnforcedRoyaltyNFT is ERC721, ERC2981 {\n    address public immutable approvedMarketplace; // Only this contract moves tokens between holders\n\n    constructor(address marketplace, address royaltyReceiver) ERC721("Enforced", "ENF") {\n        approvedMarketplace = marketplace;\n        _setDefaultRoyalty(royaltyReceiver, 750); // 7.5%\n        // Minting is omitted for brevity\n    }\n\n    // Allow minting (from = 0) and burning (to = 0); every other transfer must come from the marketplace\n    function _update(address to, uint256 tokenId, address auth)\n        internal override returns (address)\n    {\n        address from = _ownerOf(tokenId);\n        if (from != address(0) && to != address(0)) {\n            require(msg.sender == approvedMarketplace, "Transfers only through approved marketplace");\n        }\n        return super._update(to, tokenId, auth);\n    }\n\n    function supportsInterface(bytes4 interfaceId)\n        public view override(ERC721, ERC2981) returns (bool)\n    {\n        return super.supportsInterface(interfaceId);\n    }\n}\n\n// --- marketplace (separate file in a real project) ---\nimport "@openzeppelin/contracts/token/ERC721/IERC721.sol";\nimport "@openzeppelin/contracts/interfaces/IERC2981.sol";\nimport "@openzeppelin/contracts/utils/ReentrancyGuard.sol";\n\ncontract EnforcedRoyaltyMarketplace is ReentrancyGuard {\n    uint256 public constant MAX_ROYALTY_BPS = 1000; // Pay at most 10%\n\n    struct Listing { address seller; uint256 price; }\n    mapping(address => mapping(uint256 => Listing)) public listings;\n\n    // The seller must also approve this contract on the NFT\n    function list(address nft, uint256 tokenId, uint256 price) external {\n        require(IERC721(nft).ownerOf(tokenId) == msg.sender, "Not the owner");\n        require(price > 0, "Price required");\n        listings[nft][tokenId] = Listing(msg.sender, price);\n    }\n\n    function buy(address nft, uint256 tokenId) external payable nonReentrant {\n        Listing memory l = listings[nft][tokenId];\n        require(l.price > 0, "Not listed");\n        require(msg.value == l.price, "Incorrect payment");\n        require(IERC721(nft).ownerOf(tokenId) == l.seller, "Stale listing");\n        delete listings[nft][tokenId];\n\n        (address receiver, uint256 royalty) = IERC2981(nft).royaltyInfo(tokenId, l.price);\n        uint256 cap = (l.price * MAX_ROYALTY_BPS) / 10_000;\n        if (royalty > cap) royalty = cap;\n\n        // NFT transfer, royalty and seller payment succeed together or the purchase reverts\n        IERC721(nft).transferFrom(l.seller, msg.sender, tokenId);\n        if (royalty > 0) {\n            (bool paid, ) = payable(receiver).call{value: royalty}("");\n            require(paid, "Royalty payment failed");\n        }\n        (bool sent, ) = payable(l.seller).call{value: l.price - royalty}("");\n        require(sent, "Seller payment failed");\n    }\n}\n\n// Enforcement: every on-chain transfer between holders goes through the marketplace, so each sale pays the royalty on its on-chain price. A price agreed and paid off-chain still avoids most of it.\n// Trade-off: tokens can\'t be listed on other marketplaces or used in other protocols, and gifts or moves between a holder\'s own wallets need a path through the marketplace. Reduces liquidity.',
       },
       {
         type: "text",
         heading: "When to Use Each Approach",
         content:
-          "**General-purpose PFP collection:** Use ERC-2981 so the collection works on every marketplace. Accept that royalties are voluntary. Then give holders reasons to want to support the creator.\n\n**Gaming NFTs (items, characters):** Use the closed marketplace design. In-game items belong in the game's own economy anyway, and the royalties pay for ongoing development. Players already expect game assets to have trading limits.\n\n**High-value 1/1 art:** Go semi-closed. List only on platforms that enforce royalties (Zora, Sound.xyz, Foundation), which have chosen to honor creator terms. You give up some liquidity, meaning fewer places to sell, in return for royalties that are paid.",
+          "**General-purpose PFP collection:** Use ERC-2981 so the collection works on every marketplace. Accept that royalties are voluntary. Then give holders reasons to want to support the creator.\n\n**Gaming NFTs (items, characters):** Use the closed marketplace design. In-game items belong in the game's own economy anyway, and the royalties pay for ongoing development. Players already expect game assets to have trading limits.\n\n**High-value 1/1 art:** Go semi-closed. Use a transfer-restricted contract, such as ERC-721C, and trade only on marketplaces that currently enforce creator fees for collections set up that way. Check each marketplace's policy before launch, because policies have changed several times since 2022. You give up some liquidity, meaning fewer places to sell, in return for royalties that are paid.",
       },
     ],
     faqs: [
@@ -8859,7 +8935,14 @@ const rawServices: RawService[] = [
         question:
           "Can we start with ERC-2981 and switch to closed marketplace later?",
         answer:
-          "Not without a contract upgrade, because the transfer restriction has to be in the original contract. If you want the option to enforce royalties later, build the marketplace restriction in from the start. Deploy it with `approvedMarketplace` set to address(0), which means no restriction. Later, a governance vote can set the approved marketplace address and switch enforcement on.",
+          "Not without a contract upgrade, because the transfer restriction has to be in the original contract. If you want the option to enforce royalties later, build a switchable restriction in from the start: unlike the immutable example above, store the approved marketplace in a variable that an admin can set, treat address(0) as no restriction, and protect the setter with a multisig and a timelock. Switching it on later changes where existing holders can trade, so announce it in advance. ERC-721C collections can do this by changing their transfer validator ruleset.",
+      },
+    ],
+    relatedGuides: [
+      {
+        label: "NFT royalty smart contracts",
+        href: "/blogs/nft-royalty-smart-contracts",
+        desc: "ERC-2981 versus ERC-721C rulesets, atomic royalty settlement, payment splits, gifts and royalty reporting.",
       },
     ],
     cta: {

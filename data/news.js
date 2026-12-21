@@ -247,7 +247,7 @@ export const news = [
       },
       {
         type: "paragraph",
-        text: "Arbitrum One: Largest TVL among L2s in 2025 ($18B+; 2025 figure, check ETHBEAT or DeFiLlama for current values). Strongest DeFi ecosystem (GMX, Camelot, Radiant Capital). Best for: DeFi protocols needing existing liquidity and user base.",
+        text: "Arbitrum One: Largest TVL among L2s in 2025 ($18B+; 2025 figure, check ETHBEAT or DeFiLlama for current values). Strongest DeFi ecosystem (GMX, Camelot). Best for: DeFi protocols needing existing liquidity and user base.",
       },
       {
         type: "paragraph",

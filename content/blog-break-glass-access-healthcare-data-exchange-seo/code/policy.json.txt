@@ -1,0 +1,13 @@
+{
+  "version": "ep-2026-12",
+  "allowedOrganizations": ["org-hospital-b", "org-clinic-a"],
+  "allowedRoles": ["physician", "nurse-practitioner"],
+  "reasonCodes": ["unconscious-patient", "unable-to-consent", "life-threatening"],
+  "minReasonTextChars": 20,
+  "maxAuthAgeMs": 300000,
+  "defaultCategories": ["medications", "allergies", "problems", "labs"],
+  "secondApprovalCategories": ["behavioral-health"],
+  "neverCategories": ["psychotherapy-notes"],
+  "maxDurationMs": 14400000,
+  "repeatThreshold24h": 3
+}

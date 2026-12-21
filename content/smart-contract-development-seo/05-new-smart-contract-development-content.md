@@ -527,3 +527,4 @@ Tell us what you are building, whether it is a token launch, a DeFi protocol, an
 - [Smart contract audit process](/process/smart-contract-audit-process)
 - [Hardhat vs Foundry](/comparison/hardhat-vs-foundry)
 - [Smart contract security checklist](/tools/smart-contract-security-checklist)
+- [Break-glass access in healthcare data exchange](/blogs/break-glass-access-healthcare-data-exchange), where contracts record emergency grants and review outcomes while the access decision stays in the policy engine
