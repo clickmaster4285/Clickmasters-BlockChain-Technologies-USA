@@ -33,8 +33,12 @@ function publicFileExists(sitePath: string) {
   let exists = false;
   try {
     const clean = decodeURI(sitePath.split(/[?#]/)[0]);
-    const publicDir = path.join(process.cwd(), "public");
-    const filePath = path.join(publicDir, clean);
+    // turbopackIgnore: runtime lookup, don't trace/bundle all of /public.
+    const publicDir = path.join(
+      /* turbopackIgnore: true */ process.cwd(),
+      "public",
+    );
+    const filePath = path.join(/* turbopackIgnore: true */ publicDir, clean);
     // Guard against path traversal outside /public.
     exists = filePath.startsWith(publicDir) && fs.statSync(filePath).isFile();
   } catch {
