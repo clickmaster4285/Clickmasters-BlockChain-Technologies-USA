@@ -161,7 +161,7 @@ function hasWebpFallback(src: string) {
       src.endsWith(".webp") &&
       existsSync(
         path.join(
-          process.cwd(),
+          /* turbopackIgnore: true */ process.cwd(),
           "public",
           src.replace(/\.webp$/, "-1280.webp"),
         ),
@@ -175,7 +175,11 @@ const avifCache = new Map<string, boolean>();
 function hasAvif(src: string) {
   let ok = avifCache.get(src);
   if (ok === undefined) {
-    const base = path.join(process.cwd(), "public", src.replace(/\.webp$/, ""));
+    const base = path.join(
+      /* turbopackIgnore: true */ process.cwd(),
+      "public",
+      src.replace(/\.webp$/, ""),
+    );
     ok =
       src.startsWith("/") &&
       src.endsWith(".webp") &&
