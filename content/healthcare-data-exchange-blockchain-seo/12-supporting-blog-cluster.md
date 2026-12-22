@@ -16,16 +16,16 @@
 | 2 | Healthcare Blockchain vs Traditional Health Information Exchange | blockchain vs health information exchange | Informational | PMC/JMIR studies, a book chapter | Low: this page has a layer table only. **Write** | "where a ledger sits beside an HIE" |
 | 3 | Healthcare Audit Trails With Merkle Trees and Ledger Anchoring | healthcare audit trail blockchain | Informational / technical | Not tested separately; anchoring is absent from competitor pages | Overlaps the audit H3. **Write** with batching, proof formats, verification walk-through, what it proves | "tamper-evident audit anchoring service" |
 | 4 | How FHIR APIs Work With Permissioned Blockchain Networks | FHIR blockchain integration | Developer | FHIRChain, WiraChain papers | Overlaps FHIR H3/gateways. **Write** as a technical guide: Consent/Provenance/AuditEvent mapping, gateway patterns, SMART on FHIR auth | "FHIR integration gateways" |
-| 5 | Can Medical Records Be Stored on a Blockchain? | can blockchain store medical records | Informational | PMC papers, IEEE, USPTO patents | Pillar FAQ answers it in 2–3 sentences. **Write** (long-form answer, size/cost/legal reasons, what goes on-chain instead); pillar FAQ links to it | "what belongs on-chain and what stays off-chain" |
+| 5 | Can Medical Records Be Stored on a Blockchain? | can blockchain store medical records | Informational | PMC papers, IEEE, USPTO patents | **Covered, do not write (22 Dec 2026).** `/blogs/blockchain-electronic-health-records` answers it (FAQ "Can electronic health records be stored on a blockchain?" plus the on-chain vs off-chain table); a separate article would compete with it | Already linked: this page's Related list links the EHR blog |
 | 6 | Blockchain Record Locators and Patient Data Discovery | blockchain record locator service | Informational | Not tested | Low. **Write after #1–#4**; tie to CMS Interoperability Framework criteria | "record locator services" |
 | 7 | HIPAA Considerations for Blockchain Healthcare Applications | HIPAA blockchain | Informational | PMC, arXiv, Healthcare IT News 2017, Bloomberg Law | **High overlap** with the pillar's HIPAA H3 and FAQ "Is blockchain HIPAA compliant?". **Hold**: only write if GSC shows the pillar ranking poorly for it; needs counsel review | — |
 | 8 | Blockchain for EHR Interoperability: Benefits and Limitations | blockchain EHR interoperability | Informational | PMC systematic and scoping reviews | Medium overlap with #2. **Merge into #2** | — |
 | 9 | Healthcare Blockchain Architecture: A Technical Guide | healthcare blockchain architecture | Informational | Not tested | **High overlap** with this page and the pillar's reference architecture. **Do not write** | — |
 | 10 | Hyperledger Fabric for Healthcare Data Exchange | hyperledger fabric healthcare | Developer | JMIR prototype, AWS 2019 blog (Fabric 1.4.1), Azure blog | Overlaps `/technologies/hyperledger-development` and Fabric setup. **Optional**; write only as a Fabric 2.5/3.x-specific guide (private data collections, purge, channels per consent domain) | "Fabric-based consent registry" |
 | 11 | Blockchain in Healthcare Data Exchange: Architecture and Real-World Use Cases | blockchain healthcare data sharing examples | Informational | Not tested | **High overlap** with this page's deployments table and the pillar. **Do not write**; expand the deployments table instead if needed | — |
-| 12 | On-Chain vs Off-Chain Storage for Healthcare Data | (same as #5 / existing comparison) | Informational | — | Duplicates #5 and `/comparison/on-chain-vs-off-chain-storage`. **Merge into #5** | — |
+| 12 | On-Chain vs Off-Chain Storage for Healthcare Data | (same as #5 / existing comparison) | Informational | — | Duplicates #5 (now covered by `/blogs/blockchain-electronic-health-records`) and `/comparison/on-chain-vs-off-chain-storage`. **Do not write** | — |
 
-**Recommended first wave:** #1, #2, #3, #4, #5 (five distinct primaries). Then #6, then #10 if Fabric demand shows in GSC.
+**Recommended first wave:** #1, #2, #3, #4 (#5 is covered by `/blogs/blockchain-electronic-health-records`, 22 Dec 2026). Then #6, then #10 if Fabric demand shows in GSC.
 
 ## Outlines (first wave)
 
@@ -41,7 +41,7 @@ H2 Why audit logs need integrity (Security Rule 164.312(b), (c)) · H2 Merkle tr
 ### 4. How FHIR APIs Work With Permissioned Blockchain Networks
 H2 FHIR R4 basics for ledger designers · H2 Consent, Provenance and AuditEvent resources · H2 Gateway pattern: check before release, log after · H2 SMART on FHIR and member identity · H2 Mapping ledger entries to FHIR (tables) · H2 Performance and failure handling (ledger unavailable = deny or fall back?) · H2 Testing with synthetic patients · FAQ.
 
-### 5. Can Medical Records Be Stored on a Blockchain?
+### 5. Can Medical Records Be Stored on a Blockchain? (covered by /blogs/blockchain-electronic-health-records; do not write)
 H2 Short answer · H2 Technical reasons (size, replication, immutability) · H2 Legal reasons (HIPAA disposal, encrypted ePHI guidance, state deletion rights) · H2 What does go on-chain instead · H2 Patterns that look safe but are not (plain hashes, encrypted blobs, IPFS) · H2 Examples · FAQ.
 
 ## How the cluster supports this page

@@ -341,6 +341,7 @@ Our [Web3 development cost guide](/cost/web3-development-cost) lists a Web3 mark
 
 - [Healthcare data exchange blockchain](/services/healthcare-data-exchange-blockchain) for consent, record locators and audit trails between health organizations.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks across business processes.
+- [Blockchain data sharing architecture](/blogs/blockchain-data-sharing-marketplace) for catalogs, licence policies, access grants, revocation and anchored audit logs.
 - [Blockchain oracle integration](/process/blockchain-oracle-integration) for bringing outside data into smart contracts.
 - [On-chain vs off-chain storage](/comparison/on-chain-vs-off-chain-storage) for where files and records should live.
 - [Blockchain-based food traceability system design](/blogs/food-provenance-tracking-blockchain) for farm data ownership and controlled sharing in a food supply chain.

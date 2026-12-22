@@ -1,0 +1,309 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.28;
+
+import {Test} from "forge-std/Test.sol";
+import {GameToken} from "../contracts/GameToken.sol";
+import {RewardController} from "../contracts/RewardController.sol";
+
+contract Base is Test {
+    uint256 constant SIGNER_PK = 0xA11CE;
+    uint256 constant EPOCH = 30 days;
+    GameToken token;
+    RewardController c;
+    address admin = makeAddr("admin");
+    address economy = makeAddr("economyMultisig");
+    address guardian = makeAddr("antiFraud");
+    address pauser = makeAddr("onCall");
+    address alice = makeAddr("alice");
+    address bob = makeAddr("bob");
+
+    function deploy(uint256 bootstrap) internal {
+        token = new GameToken(address(this), 520_000_000e18);
+        RewardController.Params memory p = RewardController.Params({
+            maxBudget: 14_000_000e18,
+            sinkLinkBps: 9_000,
+            accountCap: 150e18,
+            signer: vm.addr(SIGNER_PK)
+        });
+        c = new RewardController(token, admin, EPOCH, bootstrap, 12, 30 days, 5_000, 2, p);
+        token.transfer(address(c), 500_000_000e18); // reward reserve
+        vm.startPrank(admin);
+        c.grantRole(c.PARAM_ROLE(), economy);
+        c.grantRole(c.GUARDIAN_ROLE(), guardian);
+        c.grantRole(c.PAUSER_ROLE(), pauser);
+        vm.stopPrank();
+        token.transfer(alice, 10_000e18);
+        token.transfer(bob, 10_000e18);
+    }
+
+    /// Builds the EIP-712 digest independently of the contract (no external call, so pranks are not consumed).
+    function digest(address player, uint256 epoch, uint256 amount) internal view returns (bytes32) {
+        bytes32 domain = keccak256(
+            abi.encode(
+                keccak256("EIP712Domain(string name,string version,uint256 chainId,address verifyingContract)"),
+                keccak256("RewardController"),
+                keccak256("1"),
+                block.chainid,
+                address(c)
+            )
+        );
+        bytes32 structHash =
+            keccak256(abi.encode(keccak256("Claim(address player,uint256 epoch,uint256 amount)"), player, epoch, amount));
+        return keccak256(abi.encodePacked("\x19\x01", domain, structHash));
+    }
+
+    function voucher(address player, uint256 epoch, uint256 amount) internal view returns (bytes memory) {
+        (uint8 v, bytes32 r, bytes32 s) = vm.sign(SIGNER_PK, digest(player, epoch, amount));
+        return abi.encodePacked(r, s, v);
+    }
+
+    function spendAs(address player, uint256 amount) internal {
+        vm.startPrank(player);
+        token.approve(address(c), amount);
+        c.spend(amount);
+        vm.stopPrank();
+    }
+}
+
+contract RewardControllerTest is Base {
+    function setUp() public {
+        deploy(6_000_000e18);
+    }
+
+    function test_serverDigestMatchesContract() public view {
+        assertEq(c.claimDigest(alice, 3, 42e18), digest(alice, 3, 42e18));
+    }
+
+    function test_budgetIsLaunchAllowancePlusLinkedSinks() public {
+        assertEq(c.budget(0), 6_000_000e18);
+        spendAs(alice, 1_000e18); // 500 burned, 500 back to the reserve
+        assertEq(token.balanceOf(address(c)), 500_000_500e18);
+        vm.warp(block.timestamp + EPOCH);
+        assertEq(c.budget(1), (6_000_000e18 * 11) / 12 + 900e18);
+        vm.warp(block.timestamp + 12 * EPOCH);
+        assertEq(c.budget(13), 0); // allowance gone, no sinks in epoch 12
+    }
+
+    function test_claimIsLockedThenReleased() public {
+        vm.warp(block.timestamp + EPOCH);
+        vm.prank(alice);
+        c.claim(0, 120e18, voucher(alice, 0, 120e18));
+        assertEq(c.reserve(), 500_000_000e18 - 120e18);
+        vm.prank(alice);
+        vm.expectRevert(RewardController.StillLocked.selector);
+        c.release(0);
+        vm.warp(block.timestamp + 30 days);
+        vm.prank(alice);
+        c.release(0);
+        assertEq(token.balanceOf(alice), 10_120e18);
+    }
+
+    function test_rejectsReplayForgeryAndBorrowedVouchers() public {
+        vm.warp(block.timestamp + EPOCH);
+        bytes memory sig = voucher(alice, 0, 100e18);
+        vm.prank(alice);
+        c.claim(0, 100e18, sig);
+        vm.prank(alice);
+        vm.expectRevert(RewardController.AlreadyClaimed.selector);
+        c.claim(0, 100e18, sig);
+        vm.prank(bob); // Alice's voucher does not work for Bob
+        vm.expectRevert(RewardController.BadSignature.selector);
+        c.claim(0, 100e18, sig);
+        (uint8 v, bytes32 r, bytes32 s) = vm.sign(0xB0B, digest(bob, 0, 100e18));
+        vm.prank(bob); // signed by a key that is not the game server
+        vm.expectRevert(RewardController.BadSignature.selector);
+        c.claim(0, 100e18, abi.encodePacked(r, s, v));
+        vm.prank(bob); // amount changed after signing
+        vm.expectRevert(RewardController.BadSignature.selector);
+        c.claim(0, 150e18, voucher(bob, 0, 100e18));
+    }
+
+    function test_epochAndWindowAndAccountCap() public {
+        vm.prank(alice);
+        vm.expectRevert(RewardController.EpochNotFinished.selector);
+        c.claim(0, 100e18, voucher(alice, 0, 100e18));
+        vm.warp(block.timestamp + EPOCH);
+        vm.prank(alice);
+        vm.expectRevert(RewardController.OverAccountCap.selector);
+        c.claim(0, 151e18, voucher(alice, 0, 151e18));
+        vm.warp(block.timestamp + 2 * EPOCH); // now epoch 3: epoch 0 is outside the 2-epoch window
+        vm.prank(alice);
+        vm.expectRevert(RewardController.ClaimWindowClosed.selector);
+        c.claim(0, 100e18, voucher(alice, 0, 100e18));
+    }
+
+    function test_forfeitOnlyWhileLocked() public {
+        vm.warp(block.timestamp + EPOCH);
+        vm.prank(bob);
+        c.claim(0, 150e18, voucher(bob, 0, 150e18));
+        vm.prank(alice);
+        vm.expectRevert(); // not the guardian
+        c.forfeit(bob, 0);
+        vm.prank(guardian);
+        c.forfeit(bob, 0);
+        assertEq(c.reserve(), 500_000_000e18); // back in the reserve
+        vm.prank(alice);
+        c.claim(0, 150e18, voucher(alice, 0, 150e18));
+        vm.warp(block.timestamp + 30 days);
+        vm.prank(guardian);
+        vm.expectRevert(RewardController.LockPassed.selector);
+        c.forfeit(alice, 0);
+    }
+
+    function test_parameterChangesAreBoundedAndDelayed() public {
+        (uint256 maxBudget,,, address signer) = c.params();
+        RewardController.Params memory p = RewardController.Params(maxBudget * 2, 9_000, 150e18, signer);
+        vm.prank(economy);
+        vm.expectRevert(RewardController.StepTooLarge.selector);
+        c.queueParams(p);
+        p.maxBudget = (maxBudget * 12) / 10; // +20% is the limit
+        vm.prank(economy);
+        c.queueParams(p);
+        vm.prank(economy);
+        vm.expectRevert(RewardController.TooEarly.selector);
+        c.executeParams();
+        vm.warp(block.timestamp + 2 days);
+        vm.prank(economy);
+        c.executeParams();
+        (uint256 newMax,,,) = c.params();
+        assertEq(newMax, 16_800_000e18);
+    }
+
+    function test_pauserCanPauseButNotUnpause() public {
+        vm.warp(block.timestamp + EPOCH);
+        vm.prank(pauser);
+        c.pause();
+        vm.prank(alice);
+        vm.expectRevert(); // EnforcedPause
+        c.claim(0, 100e18, voucher(alice, 0, 100e18));
+        vm.prank(pauser);
+        vm.expectRevert(); // missing DEFAULT_ADMIN_ROLE
+        c.unpause();
+        vm.prank(admin);
+        c.unpause();
+        vm.prank(alice);
+        c.claim(0, 100e18, voucher(alice, 0, 100e18));
+    }
+}
+
+contract BudgetFuzzTest is Base {
+    function setUp() public {
+        deploy(300e18); // small allowance so the epoch budget binds
+    }
+
+    /// Whatever players spend and whatever valid vouchers the server signs,
+    /// one epoch never pays out more than its budget.
+    function testFuzz_claimsNeverExceedBudget(uint96 spent, uint8 n, uint256 seed) public {
+        uint256 s = bound(spent, 0, 10_000e18);
+        if (s > 0) spendAs(alice, s);
+        vm.warp(block.timestamp + EPOCH);
+        uint256 b = c.budget(1);
+        vm.warp(block.timestamp + EPOCH);
+        uint256 players = bound(n, 1, 60);
+        for (uint256 i; i < players; i++) {
+            address pl = address(uint160(0x1000 + i));
+            uint256 amt = bound(uint256(keccak256(abi.encode(seed, i))), 1, 150e18);
+            bytes memory sig = voucher(pl, 1, amt);
+            vm.prank(pl);
+            try c.claim(1, amt, sig) {} catch {}
+        }
+        assertLe(c.claimed(1), b);
+    }
+}
+
+contract Handler is Test {
+    RewardController c;
+    GameToken token;
+    uint256 pk;
+    address[] public players;
+    address guardian;
+    uint256 public ghostReleased;
+    uint256 public ghostSpent;
+    uint256 public ghostBurned;
+    uint256 public maxEpochSeen;
+
+    constructor(RewardController c_, GameToken t, uint256 pk_, address g, address[] memory ps) {
+        c = c_;
+        token = t;
+        pk = pk_;
+        guardian = g;
+        players = ps;
+    }
+
+    function spend(uint256 who, uint256 amount) external {
+        address p = players[who % players.length];
+        amount = bound(amount, 0, token.balanceOf(p));
+        vm.startPrank(p);
+        token.approve(address(c), amount);
+        c.spend(amount);
+        vm.stopPrank();
+        ghostSpent += amount;
+        ghostBurned += (amount * 5_000) / 10_000;
+    }
+
+    function claim(uint256 who, uint256 amount, uint256 back) external {
+        uint256 now_ = c.currentEpoch();
+        if (now_ == 0) return;
+        uint256 epoch = now_ - 1 - (back % (now_ < 2 ? 1 : 2));
+        address p = players[who % players.length];
+        amount = bound(amount, 1, 150e18);
+        (uint8 v, bytes32 r, bytes32 s) = vm.sign(pk, c.claimDigest(p, epoch, amount));
+        vm.prank(p);
+        try c.claim(epoch, amount, abi.encodePacked(r, s, v)) {} catch {}
+    }
+
+    function release(uint256 who, uint256 epoch) external {
+        address p = players[who % players.length];
+        epoch = bound(epoch, 0, c.currentEpoch());
+        (uint128 amt,) = c.pending(p, epoch);
+        vm.prank(p);
+        try c.release(epoch) {
+            ghostReleased += amt;
+        } catch {}
+    }
+
+    function forfeit(uint256 who, uint256 epoch) external {
+        address p = players[who % players.length];
+        epoch = bound(epoch, 0, c.currentEpoch());
+        vm.prank(guardian);
+        try c.forfeit(p, epoch) {} catch {}
+    }
+
+    function warp(uint256 secs) external {
+        vm.warp(block.timestamp + bound(secs, 1 hours, 20 days));
+        if (c.currentEpoch() > maxEpochSeen) maxEpochSeen = c.currentEpoch();
+    }
+}
+
+contract RewardControllerInvariantTest is Base {
+    Handler h;
+
+    function setUp() public {
+        deploy(300e18);
+        address[] memory ps = new address[](4);
+        ps[0] = alice;
+        ps[1] = bob;
+        ps[2] = makeAddr("carol");
+        ps[3] = makeAddr("bot");
+        token.transfer(ps[2], 10_000e18);
+        token.transfer(ps[3], 10_000e18);
+        h = new Handler(c, token, SIGNER_PK, guardian, ps);
+        targetContract(address(h));
+    }
+
+    /// No epoch ever pays out more than its budget.
+    function invariant_epochBudgetHolds() public view {
+        for (uint256 e; e <= h.maxEpochSeen(); e++) {
+            assertLe(c.claimed(e), c.budget(e));
+        }
+    }
+
+    /// Every token is accounted for: reserve funding + spending - burns - releases.
+    function invariant_reserveAccounting() public view {
+        assertEq(
+            token.balanceOf(address(c)),
+            500_000_000e18 + h.ghostSpent() - h.ghostBurned() - h.ghostReleased()
+        );
+        assertGe(token.balanceOf(address(c)), c.totalPending());
+    }
+}

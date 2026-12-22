@@ -1,0 +1,52 @@
+// Illustrative only: not production code, not audited. Node.js 20+, no dependencies.
+import { createHmac, timingSafeEqual } from "node:crypto";
+
+// Amounts are integer token units (USDC uses 6 decimals). Never use floats for money.
+export function createInvoice({ id, amountDue, quoteExpiresAt, requiredConfs }) {
+  return { id, amountDue, quoteExpiresAt, requiredConfs, txs: {}, seen: new Set(),
+           hold: false, everPaid: false, status: "awaiting_payment", history: [] };
+}
+
+const live = (inv) => Object.values(inv.txs).filter((t) => !t.dropped);
+const sum = (txs) => txs.reduce((s, t) => s + t.amount, 0n);
+
+function deriveStatus(inv, now) {
+  const txs = live(inv);
+  const total = sum(txs);
+  const final = sum(txs.filter((t) => t.confs >= inv.requiredConfs));
+  if (total === 0n) return inv.everPaid ? "reversed" : now > inv.quoteExpiresAt ? "expired" : "awaiting_payment";
+  if (Math.min(...txs.map((t) => t.seenAt)) > inv.quoteExpiresAt) return "late_payment";
+  if (total < inv.amountDue) return now > inv.quoteExpiresAt ? "underpaid" : "partially_paid";
+  if (final < inv.amountDue) return "confirming";
+  if (inv.hold) return "on_hold";
+  return total > inv.amountDue ? "paid_over" : "paid";
+}
+
+// Apply one chain-watcher or compliance event. Safe to call twice with the same event.
+export function applyEvent(inv, ev) {
+  if (inv.seen.has(ev.eventId)) return { changed: false, duplicate: true };
+  inv.seen.add(ev.eventId);
+  const tx = inv.txs[ev.txHash];
+  if (ev.type === "transfer_seen") inv.txs[ev.txHash] = { amount: ev.amount, confs: ev.confs, seenAt: ev.at, dropped: false };
+  if (ev.type === "confirmations" && tx) tx.confs = Math.max(tx.confs, ev.confs);
+  if (ev.type === "tx_dropped" && tx) tx.dropped = true; // reorg or replacement
+  if (ev.type === "screening") inv.hold = ev.result !== "clear";
+  const next = deriveStatus(inv, ev.at);
+  if (next === "paid" || next === "paid_over") inv.everPaid = true;
+  const changed = next !== inv.status;
+  if (changed) inv.history.push({ from: inv.status, to: next, at: ev.at, cause: ev.eventId });
+  inv.status = next;
+  return { changed, duplicate: false };
+}
+
+export const canFulfil = (inv) => inv.status === "paid" || inv.status === "paid_over";
+
+// Verify a signed webhook: HMAC-SHA256 over "id.timestamp.rawBody", with a replay window.
+export function verifyWebhook(secret, headers, rawBody, nowSec, toleranceSec = 300) {
+  const { id, timestamp, signature } = headers;
+  if (!id || !timestamp || !signature) return false;
+  if (Math.abs(nowSec - Number(timestamp)) > toleranceSec) return false;
+  const expected = createHmac("sha256", secret).update(`${id}.${timestamp}.${rawBody}`).digest();
+  const given = Buffer.from(signature, "base64");
+  return given.length === expected.length && timingSafeEqual(given, expected);
+}

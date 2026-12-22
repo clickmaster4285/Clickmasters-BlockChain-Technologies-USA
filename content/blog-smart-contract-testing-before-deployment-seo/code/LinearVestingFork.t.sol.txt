@@ -1,0 +1,20 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.24;
+
+import {Test} from "forge-std/Test.sol";
+import {LinearVesting, IERC20} from "../contracts/LinearVesting.sol";
+
+contract LinearVestingForkTest is Test {
+    address constant USDT = 0xdAC17F958D2ee523a2206206994597C13D831ec7; // returns no bool from transfer
+    uint256 constant FORK_BLOCK = 26_684_450; // the block we used; older blocks need an archive RPC
+
+    function test_fork_releaseWorksWithUsdt() public {
+        vm.createSelectFork(vm.envString("MAINNET_RPC_URL"), FORK_BLOCK); // pin the block
+        address beneficiary = makeAddr("beneficiary");
+        LinearVesting v = new LinearVesting(IERC20(USDT), beneficiary, uint64(block.timestamp), 0, 30 days, 1_000e6);
+        deal(USDT, address(v), 1_000e6);
+        vm.warp(block.timestamp + 30 days);
+        v.release();
+        assertEq(IERC20(USDT).balanceOf(beneficiary), 1_000e6);
+    }
+}

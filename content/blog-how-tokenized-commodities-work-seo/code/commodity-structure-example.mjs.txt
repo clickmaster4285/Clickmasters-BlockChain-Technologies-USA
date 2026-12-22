@@ -1,0 +1,156 @@
+// Hypothetical worked example for /blogs/how-tokenized-commodities-work
+// Rename to .mjs and run with: node commodity-structure-example.mjs
+// Every figure below is fictional. The gold price is an assumption for the
+// arithmetic only, not a forecast or a market quote.
+
+const PRICE = 4000; // USD per fine troy ounce (assumption)
+const r3 = (x) => Math.round(x * 1000) / 1000;
+const usd = (x) => Math.round(x).toLocaleString("en-US");
+
+// ---------------------------------------------------------------- Program A
+// 1 token = 1 fine troy ounce of allocated gold in segregated account A-01.
+const barsA = [
+  ["A-1001", 401.235],
+  ["A-1002", 398.77],
+  ["A-1003", 404.102],
+  ["A-1004", 399.884],
+  ["A-1005", 402.517],
+  ["A-1006", 396.009],
+];
+const fineA = r3(barsA.reduce((s, [, oz]) => s + oz, 0));
+console.log("Program A bars:", barsA.length, "fine oz:", fineA);
+const supplyA = fineA; // mint cap = eligible fine ounces
+const holders = { "Fund X": 1250.0, "Family office Y": 900.0 };
+holders["Distributor Z (omnibus, 312 end clients)"] = r3(
+  supplyA - holders["Fund X"] - holders["Family office Y"],
+);
+console.log("Program A supply:", supplyA, "holders:", holders);
+
+// Fund X redeems physical metal: it must receive whole bars. The custodian
+// picks bars whose total fine weight is <= the tokens it can lock.
+const want = 1250.0;
+const picked = ["A-1001", "A-1002", "A-1003"]; // 1,204.107 oz
+const pickedOz = r3(
+  barsA.filter(([id]) => picked.includes(id)).reduce((s, [, oz]) => s + oz, 0),
+);
+const remainder = r3(want - pickedOz);
+const feePct = 0.0025; // hypothetical 0.25% physical redemption fee, paid in tokens
+const feeTokens = r3(pickedOz * feePct);
+console.log(
+  "Fund X locks",
+  r3(pickedOz + feeTokens),
+  "tokens; burns",
+  pickedOz,
+  "for bars",
+  picked.join(", "),
+  "; fee",
+  feeTokens,
+  "; keeps",
+  r3(want - pickedOz - feeTokens),
+);
+const supplyAfter = r3(supplyA - pickedOz);
+const fineAfter = r3(fineA - pickedOz);
+console.log(
+  "Program A after burn: supply",
+  supplyAfter,
+  "fine oz",
+  fineAfter,
+  "match:",
+  supplyAfter === fineAfter,
+);
+console.log("Remainder if Fund X wanted the full 1,250 in metal:", remainder);
+
+// ---------------------------------------------------------------- Program B
+// Gold inventory financing for a refiner. Bars B-2001..B-2010 sit in
+// pledged account B-02 at the same vault. They never count toward Program A.
+const fineB = 4000.0; // ten bars, 4,000.000 fine oz in total (assumed)
+const collateral = fineB * PRICE;
+const advanceRate = 0.75;
+const facility = collateral * advanceRate;
+const senior = facility * 0.8;
+const junior = facility * 0.2;
+console.log(
+  "Program B collateral $",
+  usd(collateral),
+  "facility $",
+  usd(facility),
+  "senior $",
+  usd(senior),
+  "junior $",
+  usd(junior),
+  "borrower cushion $",
+  usd(collateral - facility),
+);
+
+// LTV = facility outstanding / collateral value.
+const ltv = (p) => facility / (fineB * p);
+const priceAt = (target) => facility / (fineB * target);
+const pMargin = priceAt(0.85);
+const pLiq = priceAt(0.9);
+console.log(
+  "Start LTV",
+  (ltv(PRICE) * 100).toFixed(1) + "%",
+  "| margin call (85%) below $",
+  pMargin.toFixed(0),
+  "(",
+  ((pMargin / PRICE - 1) * 100).toFixed(1) + "% )",
+  "| enforcement (90%) below $",
+  pLiq.toFixed(0),
+  "(",
+  ((pLiq / PRICE - 1) * 100).toFixed(1) + "% )",
+);
+
+// Monthly interest waterfall (30/360), hypothetical coupons.
+const seniorRate = 0.07,
+  juniorRate = 0.12,
+  feesMonth = 6000;
+const seniorInt = (senior * seniorRate) / 12;
+const juniorInt = (junior * juniorRate) / 12;
+const borrowerPays = 72000; // assumed monthly payment received
+let cash = borrowerPays;
+const paid = {};
+for (const [k, due] of [
+  ["fees", feesMonth],
+  ["senior interest", seniorInt],
+  ["junior interest", juniorInt],
+]) {
+  paid[k] = Math.min(cash, due);
+  cash -= paid[k];
+}
+console.log(
+  "Month: due fees",
+  usd(feesMonth),
+  "senior",
+  usd(seniorInt),
+  "junior",
+  usd(juniorInt),
+  "| received",
+  usd(borrowerPays),
+  "| paid",
+  Object.fromEntries(Object.entries(paid).map(([k, v]) => [k, usd(v)])),
+  "| junior shortfall",
+  usd(juniorInt - paid["junior interest"]),
+);
+
+// Stress case: borrower defaults after a price gap; bars sold at a lower price.
+const salePrice = 2700;
+const saleCost = 0.02;
+const proceeds = fineB * salePrice * (1 - saleCost);
+const toSenior = Math.min(proceeds, senior);
+const toJunior = Math.min(proceeds - toSenior, junior);
+console.log(
+  "Enforcement sale at $",
+  salePrice,
+  "net of 2% costs: proceeds $",
+  usd(proceeds),
+  "| senior recovers $",
+  usd(toSenior),
+  "(",
+  ((toSenior / senior) * 100).toFixed(1) + "% )",
+  "| junior recovers $",
+  usd(toJunior),
+  "(",
+  ((toJunior / junior) * 100).toFixed(1) + "% )",
+  "| junior loss $",
+  usd(junior - toJunior),
+);

@@ -4739,6 +4739,464 @@ export const PAGES = [
     ],
   },
   {
+    key: "blog-perpetual-dex-liquidation-engine",
+    source: "blog-perpetual-dex-liquidation-engine-seo/11-page-content.md",
+    h1: "Perpetual DEX Liquidation Engine Architecture",
+    path: "/blogs/perpetual-dex-liquidation-engine",
+    navLabel: "Perpetual DEX Liquidation Engine",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Perpetual DEX Liquidation Engine Design",
+      description:
+        "How a perpetual DEX liquidation engine, risk engine and execution layer work together: margin math, partial liquidation, ADL, oracles and MEV defense.",
+    },
+    imageDir: "blogs/perpetual-dex-liquidation-engine",
+    og: "og-perpetual-dex-liquidation-engine.webp",
+    hero: {
+      file: "perpetual-dex-liquidation-engine-hero.webp",
+      alt: "Perpetual DEX liquidation engine architecture: an oracle and mark price feed the risk engine, which computes equity and margin for every account; the liquidation engine closes unsafe accounts through the order book or pool, then a backstop, insurance fund and auto-deleveraging; an execution protection layer bounds every order and liquidation before on-chain settlement rechecks it",
+    },
+    images: [
+      {
+        heading: "Three Systems, One Solvency Guarantee",
+        file: "risk-liquidation-execution-systems.webp",
+        alt: "Three systems of a perpetual DEX: the risk engine turns positions, collateral, open orders, mark price and funding into equity, maintenance requirement and free collateral; the liquidation engine finds accounts below maintenance and closes them; the execution protection layer applies fresh signed prices, slippage bounds, deadlines and private submission; the on-chain settlement contract rechecks margin and price before any change is final",
+      },
+      {
+        heading: "What the example shows",
+        file: "account-health-falling-market.webp",
+        alt: "Illustrative account through a falling ETH market: equity falls from $9,000 at $3,000 to $400 at $2,800 while the maintenance requirement stays near $3,200; the account becomes liquidatable at about $2,871, crosses the backstop threshold at about $2,844 and is bankrupt at $2,790; a partial close of 35.4% at $2,868 restores 125% of maintenance, while at $2,800 no partial close is enough",
+      },
+      {
+        heading:
+          "The Liquidation Waterfall: Insurance Fund and Auto-Deleveraging",
+        file: "liquidation-waterfall.webp",
+        alt: "Liquidation waterfall: an account below maintenance is first reduced through the order book or pool within a price bound; if it is still unsafe below the backstop threshold, a protocol vault takes the position; if equity ends below zero, the insurance fund covers the shortfall; if the fund cannot, auto-deleveraging closes profitable opposing positions ranked by profit and leverage",
+      },
+    ],
+  },
+  {
+    key: "blog-blockchain-electronic-health-records",
+    source: "blog-blockchain-electronic-health-records-seo/11-page-content.md",
+    h1: "Blockchain for Electronic Health Records",
+    path: "/blogs/blockchain-electronic-health-records",
+    navLabel: "Blockchain for Electronic Health Records",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Blockchain for Electronic Health Records",
+      description:
+        "How blockchain supports electronic health records: records off-chain, proofs on-chain, FHIR Provenance, device data, medication lots and HIPAA limits.",
+    },
+    imageDir: "blogs/blockchain-electronic-health-records",
+    og: "og-blockchain-electronic-health-records.webp",
+    hero: {
+      file: "blockchain-electronic-health-records-hero.webp",
+      alt: "Blockchain for electronic health records: clinical documents, device observations and medication lots stay in hospital, device and pharmacy systems, while a permissioned ledger shared by the organizations holds keyed fingerprints and provenance events that any member can verify",
+    },
+    images: [
+      {
+        heading:
+          "The Reference Architecture: Records Off-Chain, Proofs On-Chain",
+        file: "ehr-verification-architecture.webp",
+        alt: "Reference architecture: EHRs, laboratory, pharmacy and device systems keep the records; an integration gateway computes keyed fingerprints and FHIR Provenance; an off-chain evidence store keeps encrypted copies; a permissioned ledger run by member organizations records fingerprints and events; a verification service lets a receiving organization check a record against the ledger",
+      },
+      {
+        heading: "Verifying a Clinical Document Across Organizations",
+        file: "clinical-document-verification-flow.webp",
+        alt: "Clinical document verification flow: the hospital finalizes a discharge summary, the gateway canonicalizes it, computes a keyed SHA-256 fingerprint and signs a Provenance record, the ledger records the version; the clinic receives the summary over FHIR, recomputes the fingerprint and gets a match, a mismatch or a superseded-version result",
+      },
+      {
+        heading:
+          "Medication Provenance: Connecting DSCSA Data to the Patient Record",
+        file: "medication-lot-to-patient-record.webp",
+        alt: "Medication provenance: manufacturer, distributor and hospital record DSCSA provenance events for a product identifier on the ledger; at the bedside the lot is recorded on the administration record; during a recall the hospital confirms received packages on the ledger and searches its own records by lot, so patient data stays inside the hospital",
+      },
+    ],
+  },
+  {
+    key: "blog-permissioned-blockchain-disaster-recovery",
+    source:
+      "blog-permissioned-blockchain-disaster-recovery-seo/11-page-content.md",
+    h1: "Permissioned Blockchain Disaster Recovery",
+    path: "/blogs/permissioned-blockchain-disaster-recovery",
+    navLabel: "Permissioned Blockchain Disaster Recovery",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Permissioned Blockchain Disaster Recovery",
+      description:
+        "Permissioned blockchain disaster recovery for Fabric and Besu: what to back up, node rebuilds without forks, key revocation, RTO/RPO and consortium drills.",
+    },
+    imageDir: "blogs/permissioned-blockchain-disaster-recovery",
+    og: "og-permissioned-blockchain-disaster-recovery.webp",
+    hero: {
+      file: "permissioned-blockchain-disaster-recovery-hero.webp",
+      alt: "Permissioned blockchain disaster recovery: the shared ledger survives on other members' nodes, while each member must recover its own keys, certificate authority, private data, state databases and application records",
+    },
+    images: [
+      {
+        heading: "Disaster Recovery Architecture for a Consortium Network",
+        file: "consortium-recovery-architecture.webp",
+        alt: "Example consortium recovery architecture: three organizations each run two peers in two availability zones, a certificate authority and an application database; five Raft ordering nodes are split two, two and one across the organizations so that losing any one member's region leaves a majority",
+      },
+      {
+        heading: "What to Back Up: Ledger, Identities and Everything Else",
+        file: "what-other-members-cannot-restore.webp",
+        alt: "Backup inventory: blocks and channel configuration can be fetched from other members, world state can be rebuilt from blocks, while private keys, certificate authority data, private data held only by you and application databases must be backed up by the member itself",
+      },
+      {
+        heading: "Recovering Nodes Without Forking the Ledger",
+        file: "node-recovery-decision-flow.webp",
+        alt: "Node recovery decision flow: confirm whether consensus quorum is intact; if yes, fence the failed node and replace it, let it sync and verify block hashes; if no, restart original consensus nodes first, and restore from backups only after members agree on a common block height and hash",
+      },
+    ],
+  },
+  {
+    key: "blog-smart-contract-testing-before-deployment",
+    source:
+      "blog-smart-contract-testing-before-deployment-seo/11-page-content.md",
+    h1: "Smart Contract Testing Before Deployment",
+    path: "/blogs/smart-contract-testing-before-deployment",
+    navLabel: "Smart Contract Testing Before Deployment",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Smart Contract Testing Before Deployment",
+      description:
+        "Smart contract testing before deployment, worked end to end: unit, fuzz and invariant tests, Slither, fork tests, deployment scripts and release gates.",
+    },
+    imageDir: "blogs/smart-contract-testing-before-deployment",
+    og: "og-smart-contract-testing-before-deployment.webp",
+    hero: {
+      file: "smart-contract-testing-before-deployment-hero.webp",
+      alt: "Smart contract testing before deployment: a vesting contract moves through unit tests, fuzz tests, invariant tests, static analysis, a mainnet fork test, a deployment script test and release gates before mainnet",
+    },
+    images: [
+      {
+        heading: "Step 1: Turn the Specification Into Testable Properties",
+        file: "specification-to-test-plan.webp",
+        alt: "Smart contract test plan: each rule in the vesting specification maps to a property and to the technique that can check it, from boundary unit tests to invariant tests, fork tests and a deployment script test",
+      },
+      {
+        heading: "Step 4: Invariant Tests for Call Sequences",
+        file: "invariant-caught-refund-bug.webp",
+        alt: "Invariant testing result: with a planted refund bug, the token conservation invariant passed while the solvency invariant failed on a two-call sequence of moving time forward and then revoking, and unit and fuzz tests also passed",
+      },
+      {
+        heading: "Testnet Rehearsal and Release Gates",
+        file: "smart-contract-release-gates.webp",
+        alt: "Smart contract release gates before mainnet: specification coverage, test suites, static analysis, fork tests, deployment rehearsal, test quality, independent audit and operations, each with evidence that can be checked",
+      },
+    ],
+  },
+  {
+    key: "blog-gamefi-tokenomics-economy-model",
+    source: "blog-gamefi-tokenomics-economy-model-seo/11-page-content.md",
+    h1: "GameFi Tokenomics",
+    path: "/blogs/gamefi-tokenomics-economy-model",
+    navLabel: "GameFi Tokenomics: Worked Economy Model",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "GameFi Tokenomics: Worked Economy Model",
+      description:
+        "GameFi tokenomics worked through: a hypothetical economy model comparing reward designs, stress tests, token sinks and a tested reward contract.",
+    },
+    imageDir: "blogs/gamefi-tokenomics-economy-model",
+    og: "og-gamefi-tokenomics-economy-model.webp",
+    hero: {
+      file: "gamefi-tokenomics-economy-model-hero.webp",
+      alt: "GameFi tokenomics: a game economy where player rewards flow out of a reward reserve and token sinks such as crafting, repairs and entry fees burn or recycle tokens, with the reward budget linked to sink spending",
+    },
+    images: [
+      {
+        heading: "Base-Case Results for the Three Designs",
+        after: "Three things stand out",
+        file: "unspent-supply-per-player-three-designs.webp",
+        alt: "Hypothetical GameFi economy model: unspent tokens per active player over 24 months for three reward designs, rising to 2,333 with a fixed monthly pool, 1,069 with a per-action reward and 437 with a sink-linked budget",
+      },
+      {
+        heading: "Stress Test Results",
+        after: "The bot result",
+        file: "bot-farm-share-of-rewards.webp",
+        alt: "GameFi stress test with a bot farm of 20% of players: bots take 34.9% of rewards with a per-action reward, 32.8% with a fixed pool and 9.1% with a sink-linked budget, per-account cap and forfeitable lock",
+      },
+      {
+        heading: "How Smart Contracts Enforce the Economy",
+        file: "gamefi-reward-contract-flow.webp",
+        alt: "GameFi reward contract flow: the game server signs an activity voucher, the reward controller checks the claim window, signature, account cap and epoch budget, locks the reward for 30 days, then releases it or the anti-fraud team forfeits it, while sink spending is burned or recycled and sets the next budget",
+      },
+    ],
+  },
+  {
+    key: "blog-application-specific-blockchain-architecture-cosmos",
+    source:
+      "blog-application-specific-blockchain-architecture-cosmos-seo/11-page-content.md",
+    h1: "Application-Specific Blockchain Architecture on Cosmos",
+    path: "/blogs/application-specific-blockchain-architecture-cosmos",
+    navLabel: "Application-Specific Blockchain Architecture",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Application-Specific Blockchain Architecture",
+      description:
+        "Application-specific blockchain architecture on Cosmos, using data from six live chains: modules, validators, genesis, IBC trusting periods and upgrades.",
+    },
+    imageDir: "blogs/application-specific-blockchain-architecture-cosmos",
+    og: "og-application-specific-blockchain-architecture-cosmos.webp",
+    hero: {
+      file: "application-specific-blockchain-architecture-cosmos-hero.webp",
+      alt: "Application-specific blockchain architecture on Cosmos: custom and standard SDK modules on top of CometBFT consensus, a validator set and IBC light clients connecting to other chains",
+    },
+    images: [
+      {
+        heading: "What the module lists show",
+        file: "cosmos-chain-module-composition.webp",
+        alt: "Module composition of six live Cosmos SDK chains: standard modules shared by all six, optional components such as fee grants, packet forwarding, CosmWasm and IBC rate limits, and custom modules such as the dYdX order book and Celestia blob modules",
+      },
+      {
+        heading: "Trusting periods: what 653 live clients show",
+        file: "ibc-light-client-trusting-periods.webp",
+        alt: "IBC light client trusting periods across 653 live Tendermint clients: 70% use two-thirds of the unbonding period, 74 use less than half and 12 use 95% or more",
+      },
+      {
+        heading: "A Worked Architecture: Commodity Trade Settlement Appchain",
+        file: "commodity-settlement-appchain-architecture.webp",
+        alt: "Hypothetical commodity trade settlement appchain: membership, receipts and settlement modules, standard Cosmos SDK modules, 10 equal-power member validators and an IBC channel with rate limits for stablecoin payments",
+      },
+    ],
+  },
+  {
+    key: "blog-how-tokenized-commodities-work",
+    source: "blog-how-tokenized-commodities-work-seo/11-page-content.md",
+    h1: "How Tokenized Commodities Work",
+    path: "/blogs/how-tokenized-commodities-work",
+    navLabel: "How Tokenized Commodities Work",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "How Tokenized Commodities Work: Custody to Redemption",
+      description:
+        "How tokenized commodities and tokenized gold work: allocated vs unallocated claims, custody, minting, transfer rules, redemption and when tranches fit.",
+    },
+    imageDir: "blogs/how-tokenized-commodities-work",
+    og: "og-how-tokenized-commodities-work.webp",
+    hero: {
+      file: "how-tokenized-commodities-work-hero.webp",
+      alt: "How tokenized commodities work: physical goods in a vault, the legal documents that define the holder's claim and the on-chain token are three separate layers; the token is only as strong as the custody and legal terms behind it",
+    },
+    images: [
+      {
+        heading: "What a Commodity-Backed Token Actually Represents",
+        file: "commodity-token-claim-types.webp",
+        alt: "Four claim types behind commodity-backed tokens, from strongest link to the goods to weakest: allocated title to specific bars, pool-allocated co-ownership of a bar pool, an unallocated contractual claim against the issuer, and an indirect financial interest such as a fund unit, note or SPV equity; each row shows what the holder has and where they stand if the issuer fails",
+      },
+      {
+        heading: "The Tokenized Commodity Lifecycle, End to End",
+        file: "tokenized-commodity-lifecycle.webp",
+        alt: "Tokenized commodity lifecycle in nine stages: sourcing and eligibility, custody, independent verification, issuance against eligible holdings, distribution to onboarded investors, permissioned transfer, servicing and lifecycle events, redemption with tokens locked then burned after delivery, and program wind-down",
+      },
+      {
+        heading: "Redemption and Settlement",
+        file: "commodity-token-redemption-workflow.webp",
+        alt: "Physical redemption workflow for a commodity token: request and eligibility check, tokens locked in redemption escrow, the custodian selects whole bars that fit within the locked tokens, goods are released or delivered, tokens are burned only after delivery is confirmed, then supply, bar list and investor register are reconciled; fractional remainders stay with the holder or settle in cash",
+      },
+      {
+        heading: "Hypothetical Example: One Vault, Two Gold Programs",
+        file: "one-vault-two-gold-programs.webp",
+        alt: "Hypothetical example: one vault holds two segregated accounts; Program A is a 1:1 allocated gold token of 2,402.517 fine ounces with physical bar redemption, and Program B is a 12 million dollar inventory financing facility secured by 4,000 pledged ounces, split into a 9.6 million senior tranche and a 2.4 million junior tranche with margin call and enforcement LTV triggers",
+      },
+    ],
+  },
+  {
+    key: "blog-defi-protocol-upgrades",
+    source: "blog-defi-protocol-upgrades-seo/11-page-content.md",
+    h1: "DeFi Protocol Upgrades",
+    path: "/blogs/defi-protocol-upgrades",
+    navLabel: "DeFi Protocol Upgrades",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "DeFi Protocol Upgrades: A Safe Release Process",
+      description:
+        "How to ship DeFi protocol upgrades safely: upgrade vs migrate vs fork, integrator impact, storage checks, governance, fork simulation and rollback limits.",
+    },
+    imageDir: "blogs/defi-protocol-upgrades",
+    og: "og-defi-protocol-upgrades.webp",
+    hero: {
+      file: "defi-protocol-upgrades-hero.webp",
+      alt: "DeFi protocol upgrades: a proxy keeps the address and stored state while governance points it at a new implementation after validation, fork simulation and a timelock; integrators, indexers and oracles around the protocol are part of the upgrade's blast radius",
+    },
+    images: [
+      {
+        heading: "Upgrade, Migrate or Fork?",
+        file: "upgrade-migrate-or-fork.webp",
+        alt: "Decision diagram for changing a live DeFi protocol: a parameter change uses a governed setter, a change that fits existing storage and behaviour is an in-place upgrade, a new accounting model or storage design is a migration to new contracts, and building your own protocol from existing code is a fork",
+      },
+      {
+        heading: "The Blast Radius of a DeFi Upgrade",
+        file: "defi-upgrade-blast-radius.webp",
+        alt: "Blast radius of a DeFi upgrade: the upgraded pool sits among other protocol modules such as the configurator, oracle adapter and rate models, and outside integrators such as vaults, aggregators, liquidation bots, indexers and front-ends, each of which can break on removed functions, changed return values, new reverts or changed events",
+      },
+      {
+        heading: "Testing an Upgrade Before It Ships",
+        file: "upgrade-testing-layers.webp",
+        alt: "Eight testing layers for a smart contract upgrade: storage and safety validation, upgrade-path unit tests, mainnet fork tests, state diff review, differential testing, integration tests, testnet rehearsal of the governance path, and re-simulation against current state before execution",
+      },
+      {
+        heading: "A Hypothetical Upgrade, From Proposal to Verification",
+        file: "hypothetical-upgrade-timeline.webp",
+        alt: "Hypothetical 17-day upgrade timeline for a fictional lending protocol: specification, code freeze and storage validation, review and audit, a fork-test finding about a changed event, deployment and payload simulation, proposal, a 3-day vote, a 2-day timelock with daily re-simulation, execution with on-chain checks, and a week of heightened monitoring",
+      },
+    ],
+  },
+  {
+    key: "blog-crypto-payment-processing",
+    source: "blog-crypto-payment-processing-seo/11-page-content.md",
+    h1: "How Crypto Payment Processing Works",
+    path: "/blogs/crypto-payment-processing",
+    navLabel: "Crypto Payment Processing",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Crypto Payment Processing: Checkout to Settlement",
+      description:
+        "How crypto payment processing works end to end: invoices, confirmations and reorgs, underpayments, settlement, refunds, compliance roles and security.",
+    },
+    imageDir: "blogs/crypto-payment-processing",
+    og: "og-crypto-payment-processing.webp",
+    hero: {
+      file: "crypto-payment-processing-hero.webp",
+      alt: "Crypto payment processing from checkout to settlement: quote and invoice, detect the transfer, confirm it under a per-chain rule, settle in crypto, stablecoins or fiat, and record it for accounting, compliance and tax",
+    },
+    images: [
+      {
+        heading: "The Payment Lifecycle as a State Machine",
+        file: "crypto-payment-state-machine.webp",
+        alt: "Crypto payment invoice state machine: awaiting payment moves to confirming when the full amount is seen and to paid when the confirmation rule is met and screening is clear, then the order is released and settled in a separate batch. Branches: partially paid, then underpaid if the window closes short; expired if nothing arrives, then late payment if funds arrive later; on hold when screening needs review, back to paid when cleared; reversed when a reorg drops a transaction counted as paid",
+      },
+      {
+        heading: "Who Does What: Gateway, Merchant, Exchange, Custodian and Compliance Provider",
+        file: "crypto-payment-responsibility-split.webp",
+        alt: "A typical, not universal, split of crypto payment responsibilities: gateway software quotes, invoices, watches chains and sends webhooks; the merchant sets prices and refund policy, fulfils and keeps books; the exchange or off-ramp converts and pays out and verifies its own customers; the custodian holds keys and signs under policy; the compliance provider supplies screening and identity tools while the obligation stays with the regulated party",
+      },
+      {
+        heading: "A Hypothetical End-to-End Flow, Step by Step",
+        file: "crypto-payment-hypothetical-sequence.webp",
+        alt: "Sequence diagram of the fictional Kestrel Supply example: the merchant checkout creates an invoice with an idempotency key, the gateway returns a 250 USDC quote and address valid for 30 minutes, the customer sends USDC on-chain, the gateway's watcher sees the transfer, screens the sender and waits 12 blocks, then sends a signed invoice.paid webhook; the merchant verifies, deduplicates, re-fetches and fulfils; a daily batch sweeps, converts and pays out by ACH through a settlement partner and the payout reference is recorded in the ledger",
+      },
+    ],
+  },
+  {
+    key: "blog-blockchain-data-sharing-marketplace",
+    source: "blog-blockchain-data-sharing-marketplace-seo/11-page-content.md",
+    h1: "Blockchain Data Sharing for Data Marketplaces",
+    path: "/blogs/blockchain-data-sharing-marketplace",
+    navLabel: "Blockchain Data Sharing",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Blockchain Data Sharing: Data Marketplace Architecture",
+      description:
+        "Blockchain data sharing for data marketplaces: what goes on-chain, catalogs, ODRL licences, provenance, access grants, revocation and audit logs.",
+    },
+    imageDir: "blogs/blockchain-data-sharing-marketplace",
+    og: "og-blockchain-data-sharing-marketplace.webp",
+    hero: {
+      file: "blockchain-data-sharing-marketplace-hero.webp",
+      alt: "Blockchain data sharing for a data marketplace: datasets, catalog, access gateway and delivery stay off-chain, while the ledger records listing IDs, manifest hashes, licence terms, payments, revocations and anchored audit-log roots",
+    },
+    images: [
+      {
+        heading: "Reference Architecture: What Runs On-Chain and Off-Chain",
+        file: "data-marketplace-on-chain-off-chain-architecture.webp",
+        alt: "Data marketplace reference architecture: providers onboard through identity verification and dataset ingestion that builds a manifest; the catalog indexes metadata and machine-readable licence policies for search; buyers sign in through enterprise single sign-on; the access gateway checks the licence and issues short-lived grants; the delivery API serves files, queries or compute results from encrypted storage; an append-only access log is batched into Merkle roots. The ledger below records listing IDs, manifest hashes, licence terms hashes, licence start and expiry, payments and revenue shares, revocations and the anchored log roots",
+      },
+      {
+        heading: "Time-Limited Access, Revocation and Expiry",
+        file: "data-access-grant-revocation-timeline.webp",
+        alt: "Timeline of a 90-day dataset licence: the licence is recorded on day 0; the gateway issues 15-minute access grants on request; on day 40 the licence is revoked, and a grant issued minutes earlier is refused at the delivery API because revocation is re-checked there; new grants are refused; day 90 would have been the expiry. Files downloaded before revocation cannot be recalled, so licence terms, watermarking and audits cover reuse",
+      },
+      {
+        heading: "A Hypothetical Enterprise Data Marketplace, Step by Step",
+        file: "data-marketplace-hypothetical-sequence.webp",
+        alt: "Sequence diagram of the fictional Harbourline Data Cooperative example: a terminal operator registers a dataset version with a manifest hash; the catalog publishes searchable metadata and a licence offer; the buyer searches and requests a 90-day licence; the licence and payment confirmation are recorded on the ledger; the access gateway issues short-lived grants and the buyer downloads through the delivery API; access events are logged and their Merkle root anchored; revenue shares are recorded and paid out; the licence expires or is revoked and further grants are refused",
+      },
+    ],
+  },
+  {
+    key: "blog-how-decentralized-identity-works",
+    source: "blog-how-decentralized-identity-works-seo/11-page-content.md",
+    h1: "How Decentralized Identity Works",
+    path: "/blogs/how-decentralized-identity-works",
+    navLabel: "How Decentralized Identity Works",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "How Decentralized Identity Works: DIDs and VCs",
+      description:
+        "How decentralized identity works: DIDs and resolution, verifiable credentials, selective disclosure, revocation, wallet sign-in and what goes on-chain.",
+    },
+    imageDir: "blogs/how-decentralized-identity-works",
+    og: "og-how-decentralized-identity-works.webp",
+    hero: {
+      file: "how-decentralized-identity-works-hero.webp",
+      alt: "How decentralized identity works: an issuer signs a verifiable credential, the holder keeps it in a wallet and presents only the claims a verifier asks for, and the verifier checks the issuer's key, the signature, the credential's status and its own trust policy; personal data stays off-chain",
+    },
+    images: [
+      {
+        heading: "Issuers, Holders and Verifiers",
+        file: "decentralized-identity-trust-triangle.webp",
+        alt: "Decentralized identity roles: the issuer proofs the person and signs a verifiable credential with a key listed in its DID document; the holder's wallet stores the credential and creates a verifiable presentation bound to the verifier's nonce; the verifier resolves the issuer's DID, verifies signatures, checks the status list and its trust registry, then applies its own access policy. A ledger, if used, holds DID documents, key rotations, status list anchors or a trust registry, never personal data",
+      },
+      {
+        heading: "The Credential Lifecycle: Issue, Present, Expire, Revoke",
+        file: "verifiable-credential-lifecycle.webp",
+        alt: "Verifiable credential lifecycle: identity proofing, issuance with validity dates and a status list index, storage in the holder's wallet, repeated presentations each bound to a fresh nonce, status checks by verifiers, then suspension, revocation or expiry, followed by re-issuance; issuer key rotation keeps old credentials verifiable only if the old key stays resolvable",
+      },
+      {
+        heading: "A Hypothetical Enterprise Example, Step by Step",
+        file: "decentralized-identity-hypothetical-sequence.webp",
+        alt: "Sequence diagram of the fictional Calder Engineering example: Calder's HR system issues a site-contractor credential to the contractor's wallet; the client's contractor portal requests proof of an active certification with a nonce; the wallet discloses only the requested claims and signs a key-binding proof; the portal resolves Calder's issuer key, verifies signatures, checks the status list and its trusted-issuer list, and grants access by policy; later the credential expires or Calder revokes it and the next check fails",
+      },
+    ],
+  },
+  {
     key: "blog-medical-device-traceability-data-validation",
     source:
       "blog-medical-device-traceability-data-validation-seo/11-page-content.md",

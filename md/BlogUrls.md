@@ -67,3 +67,14 @@ https://clickmastersblockchaintechnologies.com/blogs/permissioned-blockchain-gov
 https://clickmastersblockchaintechnologies.com/blogs/crypto-exchange-custody-architecture
 https://clickmastersblockchaintechnologies.com/blogs/food-provenance-tracking-blockchain
 https://clickmastersblockchaintechnologies.com/blogs/tokenized-private-equity-architecture
+https://clickmastersblockchaintechnologies.com/blogs/perpetual-dex-liquidation-engine
+https://clickmastersblockchaintechnologies.com/blogs/blockchain-electronic-health-records
+https://clickmastersblockchaintechnologies.com/blogs/permissioned-blockchain-disaster-recovery
+https://clickmastersblockchaintechnologies.com/blogs/smart-contract-testing-before-deployment
+https://clickmastersblockchaintechnologies.com/blogs/gamefi-tokenomics-economy-model
+https://clickmastersblockchaintechnologies.com/blogs/application-specific-blockchain-architecture-cosmos
+https://clickmastersblockchaintechnologies.com/blogs/how-tokenized-commodities-work
+https://clickmastersblockchaintechnologies.com/blogs/defi-protocol-upgrades
+https://clickmastersblockchaintechnologies.com/blogs/crypto-payment-processing
+https://clickmastersblockchaintechnologies.com/blogs/blockchain-data-sharing-marketplace
+https://clickmastersblockchaintechnologies.com/blogs/how-decentralized-identity-works

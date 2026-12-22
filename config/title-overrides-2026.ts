@@ -454,6 +454,16 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Blockchain vs Traditional Development | ClickMasters",
   "/blogs/how-to-build-a-blockchain-application":
     "How to Build a Blockchain Application | ClickMasters",
+  "/blogs/how-tokenized-commodities-work":
+    "How Tokenized Commodities Work, End to End | ClickMasters",
+  "/blogs/defi-protocol-upgrades":
+    "DeFi Protocol Upgrades: Safe Release Process | ClickMasters",
+  "/blogs/crypto-payment-processing":
+    "Crypto Payment Processing, End to End | ClickMasters",
+  "/blogs/blockchain-data-sharing-marketplace":
+    "Blockchain Data Sharing for Marketplaces | ClickMasters",
+  "/blogs/how-decentralized-identity-works":
+    "How Decentralized Identity Works | ClickMasters",
   "/services/blockchain-development-for-businesses":
     "Blockchain Development for Businesses | ClickMasters",
   "/services/blockchain-project-planning":

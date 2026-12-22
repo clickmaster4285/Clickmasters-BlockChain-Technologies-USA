@@ -1,0 +1,182 @@
+// Worked example for /blogs/perpetual-dex-liquidation-engine
+// Copy to risk-engine-example.mjs and run: node risk-engine-example.mjs
+//
+// All parameters are illustrative assumptions chosen for the article. They are
+// not the parameters of any live protocol. Conventions:
+//   equity = collateral + unrealized PnL (at mark) - accrued funding owed
+//   maintenance margin requirement (MMR) = sum |size| * mark * MMF
+//   initial margin requirement (IMR) = sum |size| * mark * IMF
+//                                      + IMF * notional of resting orders that would increase exposure
+//   liquidatable when equity < MMR
+//   backstop when equity < (2/3) * MMR (a threshold of this shape is used by Hyperliquid)
+//   bankrupt when equity <= 0
+
+const markets = {
+  ETH: { imf: 0.05, mmf: 0.025 }, // 20x max leverage, maintenance = half of initial at max leverage
+  BTC: { imf: 0.025, mmf: 0.0125 }, // 40x max leverage
+};
+
+const account = {
+  collateral: 9000, // USDC
+  accruedFunding: 0, // USDC owed (positive = owed by the account)
+  positions: [
+    { mkt: "ETH", size: 40, entry: 3000 }, // long 40 ETH  = $120,000 notional at entry
+    { mkt: "BTC", size: -0.5, entry: 60000 }, // short 0.5 BTC = $30,000 notional at entry
+  ],
+  orders: [{ mkt: "ETH", size: 10, price: 2900 }], // resting buy that would add to the long
+};
+
+const fmt = (n) =>
+  (n < 0 ? "-" : "") +
+  "$" +
+  Math.abs(n).toLocaleString("en-US", { maximumFractionDigits: 0 });
+
+function health(acct, marks) {
+  let upnl = 0,
+    mmr = 0,
+    imr = 0,
+    notional = 0;
+  for (const p of acct.positions) {
+    const m = marks[p.mkt];
+    upnl += p.size * (m - p.entry);
+    const n = Math.abs(p.size) * m;
+    notional += n;
+    mmr += n * markets[p.mkt].mmf;
+    imr += n * markets[p.mkt].imf;
+  }
+  let orderIm = 0;
+  for (const o of acct.orders) {
+    // Reserve initial margin only for orders that increase exposure on their side.
+    const pos = acct.positions.find((p) => p.mkt === o.mkt);
+    const increases = !pos || Math.sign(pos.size) === Math.sign(o.size);
+    if (increases) orderIm += Math.abs(o.size) * o.price * markets[o.mkt].imf;
+  }
+  const equity = acct.collateral + upnl - acct.accruedFunding;
+  return { upnl, equity, mmr, imr, orderIm, imrWithOrders: imr + orderIm, notional };
+}
+
+function show(label, acct, marks) {
+  const h = health(acct, marks);
+  const state =
+    h.equity <= 0
+      ? "BANKRUPT (ADL / insurance)"
+      : h.equity < (2 / 3) * h.mmr
+        ? "BACKSTOP"
+        : h.equity < h.mmr
+          ? "LIQUIDATABLE"
+          : h.equity < h.imrWithOrders
+            ? "REDUCE-ONLY (below initial incl. orders)"
+            : "HEALTHY";
+  console.log(
+    `${label.padEnd(34)} ETH ${marks.ETH}  BTC ${marks.BTC}  uPnL ${fmt(h.upnl)}  equity ${fmt(h.equity)}  ` +
+      `MMR ${fmt(h.mmr)}  IMR+orders ${fmt(h.imrWithOrders)}  ratio ${(h.equity / h.mmr).toFixed(2)}  ${state}`,
+  );
+  return h;
+}
+
+console.log("== 1. Account health as the oracle moves ==");
+const steps = [
+  { ETH: 3000, BTC: 60000 },
+  { ETH: 2940, BTC: 60400 },
+  { ETH: 2890, BTC: 60900 },
+  { ETH: 2868, BTC: 61200 },
+  { ETH: 2840, BTC: 61200 },
+  { ETH: 2800, BTC: 61200 },
+];
+steps.forEach((s, i) => show(`step ${i}`, account, s));
+
+// Effect of the resting order: how much free collateral it consumes at step 0
+const h0 = health(account, steps[0]);
+console.log(
+  `\nResting 10 ETH buy at 2,900 reserves ${fmt(h0.orderIm)} of initial margin; ` +
+    `free collateral at step 0 = ${fmt(h0.equity - h0.imrWithOrders)} (without the order: ${fmt(h0.equity - h0.imr)})`,
+);
+
+// ── 2. Partial liquidation sizing ──────────────────────────────────────────
+// At the liquidatable step, close fraction f of the ETH long at the mark price
+// less slippage s, plus a liquidation fee phi on closed notional. Find the
+// smallest f that restores equity >= target * MMR (target buffer above maintenance).
+console.log("\n== 2. Partial liquidation sizing ==");
+const liqMarks = { ETH: 2868, BTC: 61200 };
+const hL = health(account, liqMarks);
+const eth = account.positions[0];
+const nEth = eth.size * liqMarks.ETH;
+const slip = 0.003; // 0.3% execution slippage against the book (assumption)
+const fee = 0.005; // 0.5% liquidation fee on closed notional (assumption)
+const target = 1.25; // restore to 125% of maintenance (assumption)
+
+// equity' = equity - f*nEth*(slip+fee); MMR' = MMR - f*nEth*mmfEth
+// solve equity' = target * MMR'  ->  f = (equity - target*MMR) / (nEth*(slip+fee) - target*nEth*mmfEth)
+const mmfEth = markets.ETH.mmf;
+const f = (hL.equity - target * hL.mmr) / (nEth * (slip + fee) - target * nEth * mmfEth);
+const closeQty = f * eth.size;
+const cost = f * nEth * (slip + fee);
+const eqAfter = hL.equity - cost;
+const mmrAfter = hL.mmr - f * nEth * mmfEth;
+console.log(
+  `equity ${fmt(hL.equity)} vs MMR ${fmt(hL.mmr)} (ratio ${(hL.equity / hL.mmr).toFixed(3)})`,
+);
+console.log(
+  `close f = ${(f * 100).toFixed(1)}% of the ETH long = ${closeQty.toFixed(2)} ETH; ` +
+    `slippage + fee cost ${fmt(cost)}; equity after ${fmt(eqAfter)}; MMR after ${fmt(mmrAfter)}; ratio ${(eqAfter / mmrAfter).toFixed(3)}`,
+);
+// Full liquidation for comparison: close everything at mark less slippage, pay fee on all notional
+const allNotional = hL.notional;
+const fullCost = allNotional * (slip + fee);
+console.log(
+  `full liquidation instead: closes ${fmt(allNotional)} notional, costs the trader ${fmt(fullCost)}, ` +
+    `returns ${fmt(hL.equity - fullCost)} of equity`,
+);
+
+// The same calculation if the engine only acts at ETH 2,800 (late detection)
+{
+  const late = { ETH: 2800, BTC: 61200 };
+  const hX = health(account, late);
+  const nX = eth.size * late.ETH;
+  const fX = (hX.equity - target * hX.mmr) / (nX * (slip + fee) - target * nX * mmfEth);
+  console.log(
+    `late: at ETH 2,800 equity is ${fmt(hX.equity)} vs MMR ${fmt(hX.mmr)}; required f = ${(fX * 100).toFixed(0)}% ` +
+      `(more than 100%, so no partial close of the ETH long restores the target)`,
+  );
+}
+
+// ── 3. Bankruptcy price of the ETH long, holding BTC fixed ─────────────────
+// equity(p) = collateral + 40*(p-3000) + btcPnL = 0
+console.log("\n== 3. Bankruptcy and backstop prices (ETH moves, BTC held at 61,200) ==");
+const btcPnl = account.positions[1].size * (61200 - account.positions[1].entry);
+const bankrupt = eth.entry - (account.collateral + btcPnl) / eth.size;
+// liquidation price: equity(p) = MMR(p); MMR(p) = 40*p*mmfEth + 0.5*61200*mmfBtc
+const mmrBtc = Math.abs(account.positions[1].size) * 61200 * markets.BTC.mmf;
+const liqPrice =
+  (eth.size * eth.entry - account.collateral - btcPnl + mmrBtc) / (eth.size - eth.size * mmfEth);
+const backstopPrice =
+  (eth.size * eth.entry - account.collateral - btcPnl + (2 / 3) * mmrBtc) /
+  (eth.size - (2 / 3) * eth.size * mmfEth);
+console.log(
+  `liquidation price ${liqPrice.toFixed(2)}  backstop price ${backstopPrice.toFixed(2)}  bankruptcy price ${bankrupt.toFixed(2)}`,
+);
+console.log(
+  `distance liquidation -> bankruptcy: ${(((liqPrice - bankrupt) / liqPrice) * 100).toFixed(2)}% of price`,
+);
+
+// ── 4. Isolated margin comparison ──────────────────────────────────────────
+// Same ETH long, but isolated with 6,000 of the 9,000 assigned to it.
+console.log("\n== 4. Isolated vs cross for the ETH long ==");
+const isoMargin = 6000;
+const isoLiq = (eth.size * eth.entry - isoMargin) / (eth.size - eth.size * mmfEth);
+console.log(
+  `isolated (6,000 margin) liquidation price ${isoLiq.toFixed(2)} vs cross ${liqPrice.toFixed(2)}; ` +
+    `in isolated mode the BTC short's loss of ${fmt(-btcPnl)} cannot pull ETH closer to liquidation, ` +
+    `but the remaining 3,000 cannot defend it either`,
+);
+
+// ── 5. Liquidation waterfall at a gap move ─────────────────────────────────
+console.log("\n== 5. Waterfall when the book cannot absorb the close ==");
+const gapExec = 2700; // close fills at 2,700 after a gap (assumption)
+const eqAtGap = account.collateral + eth.size * (gapExec - eth.entry) + btcPnl;
+console.log(
+  `closing the whole account at ETH ${gapExec}: equity ${fmt(eqAtGap)} -> ` +
+    (eqAtGap < 0
+      ? `shortfall ${fmt(-eqAtGap)} goes to the insurance fund; if the fund cannot cover it, ADL closes profitable opposing positions at the bankruptcy price`
+      : `no bad debt`),
+);

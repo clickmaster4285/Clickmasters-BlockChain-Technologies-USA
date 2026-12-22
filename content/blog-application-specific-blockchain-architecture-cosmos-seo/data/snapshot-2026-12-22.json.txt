@@ -1,0 +1,5128 @@
+{
+ "takenAt": "2026-12-22T08:57:27.583Z",
+ "chains": {
+  "Cosmos Hub": {
+   "chainId": "cosmoshub-4",
+   "appVersion": "v29.2.0",
+   "cosmosSdk": "v0.53.9-rc1",
+   "cometbft": "0.38.26",
+   "ibcGo": "v10.7.0",
+   "wasmd": "v0.60.10",
+   "modules": [
+    "07-tendermint",
+    "08-wasm",
+    "auth",
+    "authz",
+    "bank",
+    "capability",
+    "consensus",
+    "crisis",
+    "distribution",
+    "evidence",
+    "feegrant",
+    "feeibc",
+    "feemarket",
+    "genutil",
+    "globalfee",
+    "gov",
+    "ibc",
+    "interchainaccounts",
+    "liquid",
+    "liquidity",
+    "metaprotocols",
+    "mint",
+    "packetfowardmiddleware",
+    "params",
+    "provider",
+    "ratelimit",
+    "slashing",
+    "staking",
+    "tokenfactory",
+    "transfer",
+    "upgrade",
+    "vesting",
+    "wasm"
+   ],
+   "staking": {
+    "unbonding_time": "1814400s",
+    "max_validators": 180,
+    "bond_denom": "uatom"
+   },
+   "slashing": {
+    "signed_blocks_window": "10000",
+    "min_signed_per_window": "0.050000000000000000",
+    "downtime_jail_duration": "600s",
+    "slash_fraction_double_sign": "0.050000000000000000",
+    "slash_fraction_downtime": "0.000100000000000000"
+   },
+   "gov": {
+    "voting_period": "604800s",
+    "expedited_voting_period": "259200s",
+    "quorum": "0.400000000000000000",
+    "threshold": "0.500000000000000000",
+    "veto": "0.334000000000000000"
+   },
+   "consensus": {
+    "block": {
+     "max_bytes": "2000000",
+     "max_gas": "75000000"
+    },
+    "evidence": {
+     "max_age_num_blocks": "1000000",
+     "max_age_duration": "172800s",
+     "max_bytes": "50000"
+    },
+    "abci": {
+     "vote_extensions_enable_height": "0"
+    }
+   },
+   "bondedValidators": "180",
+   "height": 34446476,
+   "avgBlockSeconds1000": 5.62,
+   "ibcClients": 201,
+   "ibcTendermintClientsSample": [
+    {
+     "id": "07-tendermint-0",
+     "chain": "okwme",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1",
+     "chain": "irishub-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-10",
+     "chain": "akashnet-2",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "3s"
+    },
+    {
+     "id": "07-tendermint-100",
+     "chain": "planet",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1000",
+     "chain": "osmosis-1",
+     "trusting": "1026000s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1001",
+     "chain": "blockx_12345-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1002",
+     "chain": "acre_9052-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1003",
+     "chain": "desmos-mainnet",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1004",
+     "chain": "agoric-3",
+     "trusting": "1814399s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1005",
+     "chain": "desmos-mainnet",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1006",
+     "chain": "darchub",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1007",
+     "chain": "darchub",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1008",
+     "chain": "darchub",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1009",
+     "chain": "darchub",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-101",
+     "chain": "planet",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1010",
+     "chain": "darchub",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1011",
+     "chain": "darchub",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1012",
+     "chain": "exchain-100",
+     "trusting": "1026000s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1013",
+     "chain": "taxblock-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1014",
+     "chain": "acre_9052-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "30s"
+    },
+    {
+     "id": "07-tendermint-1015",
+     "chain": "quicksilver-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1016",
+     "chain": "ixo-4",
+     "trusting": "777600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "1800s"
+    },
+    {
+     "id": "07-tendermint-1017",
+     "chain": "ixo-4",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "1800s"
+    },
+    {
+     "id": "07-tendermint-1018",
+     "chain": "quicksilver-2",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1019",
+     "chain": "darchub",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-102",
+     "chain": "planet",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1020",
+     "chain": "darchub",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1021",
+     "chain": "irishub-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1022",
+     "chain": "exchain-65",
+     "trusting": "18000s",
+     "unbonding": "21600s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1023",
+     "chain": "onomy-mainnet-1",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1024",
+     "chain": "aioztestnet_4102-1",
+     "trusting": "72000s",
+     "unbonding": "86400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1025",
+     "chain": "aioztestnet_4102-1",
+     "trusting": "72000s",
+     "unbonding": "86400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1026",
+     "chain": "local-test-20",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1027",
+     "chain": "local-test-21",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1028",
+     "chain": "local-test-120",
+     "trusting": "1036800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1029",
+     "chain": "local-test-121",
+     "trusting": "1036800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-103",
+     "chain": "planet",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1030",
+     "chain": "local-test-122",
+     "trusting": "1036800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1031",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "60s"
+    },
+    {
+     "id": "07-tendermint-1032",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "60s"
+    },
+    {
+     "id": "07-tendermint-1033",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "60s"
+    },
+    {
+     "id": "07-tendermint-1034",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "30s"
+    },
+    {
+     "id": "07-tendermint-1035",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "30s"
+    },
+    {
+     "id": "07-tendermint-1036",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "30s"
+    },
+    {
+     "id": "07-tendermint-1037",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "30s"
+    },
+    {
+     "id": "07-tendermint-1038",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "30s"
+    },
+    {
+     "id": "07-tendermint-1039",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "30s"
+    },
+    {
+     "id": "07-tendermint-104",
+     "chain": "planet",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1040",
+     "chain": "checkers",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1041",
+     "chain": "checkers",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1042",
+     "chain": "checkers",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1043",
+     "chain": "checkers",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1044",
+     "chain": "checkers",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1045",
+     "chain": "planq_7070-2",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1046",
+     "chain": "planq_7070-2",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1047",
+     "chain": "planq_7070-2",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1048",
+     "chain": "planq_7070-2",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1049",
+     "chain": "planq_7070-2",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-105",
+     "chain": "gaia-photon",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1050",
+     "chain": "planq_7070-2",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1051",
+     "chain": "planq_7070-2",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1052",
+     "chain": "planq_7070-2",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1053",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "55s"
+    },
+    {
+     "id": "07-tendermint-1054",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "50s"
+    },
+    {
+     "id": "07-tendermint-1055",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "55s"
+    },
+    {
+     "id": "07-tendermint-1056",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "55s"
+    },
+    {
+     "id": "07-tendermint-1057",
+     "chain": "ixo-5",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "1800s"
+    },
+    {
+     "id": "07-tendermint-1058",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1059",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-106",
+     "chain": "gaia-photon",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1060",
+     "chain": "origo_8587-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1061",
+     "chain": "origo_8587-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1062",
+     "chain": "stayking-hub",
+     "trusting": "86400s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1063",
+     "chain": "stayking-hub",
+     "trusting": "86400s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1064",
+     "chain": "stayking-hub",
+     "trusting": "86400s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1065",
+     "chain": "stayking-hub",
+     "trusting": "86400s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1066",
+     "chain": "stayking-hub",
+     "trusting": "86400s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1067",
+     "chain": "stayking-hub",
+     "trusting": "86400s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1068",
+     "chain": "stayking-hub",
+     "trusting": "86400s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1069",
+     "chain": "stayking-hub",
+     "trusting": "86400s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-107",
+     "chain": "planet",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1070",
+     "chain": "stayking-hub",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1071",
+     "chain": "stayking-hub",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1072",
+     "chain": "stayking-hub",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1073",
+     "chain": "stayking-hub",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1074",
+     "chain": "stayking-hub",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1075",
+     "chain": "stayking-hub",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1076",
+     "chain": "stayking-hub",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1077",
+     "chain": "stayking-hub",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1078",
+     "chain": "stayking-hub",
+     "trusting": "86400s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1079",
+     "chain": "stayking-hub",
+     "trusting": "86400s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-108",
+     "chain": "planet",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1080",
+     "chain": "stayking-hub",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1081",
+     "chain": "stayking-hub",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1082",
+     "chain": "stayking-hub",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1083",
+     "chain": "stayking-hub",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1084",
+     "chain": "stayking-hub",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1085",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "50s"
+    },
+    {
+     "id": "07-tendermint-1086",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "50s"
+    },
+    {
+     "id": "07-tendermint-1087",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "50s"
+    },
+    {
+     "id": "07-tendermint-1088",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "50s"
+    },
+    {
+     "id": "07-tendermint-1089",
+     "chain": "stayking-hub",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-109",
+     "chain": "planet",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1090",
+     "chain": "stayking-hub",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1091",
+     "chain": "local-test-1",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1092",
+     "chain": "local-test-1001",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1093",
+     "chain": "local-test-1002",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1094",
+     "chain": "local-test-1003",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1095",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "60s"
+    },
+    {
+     "id": "07-tendermint-1096",
+     "chain": "fetchhub-4",
+     "trusting": "806400s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "50s"
+    },
+    {
+     "id": "07-tendermint-1097",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "60s"
+    },
+    {
+     "id": "07-tendermint-1098",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "60s"
+    },
+    {
+     "id": "07-tendermint-1099",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "60s"
+    },
+    {
+     "id": "07-tendermint-11",
+     "chain": "akashnet-2",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "3s"
+    },
+    {
+     "id": "07-tendermint-110",
+     "chain": "planet",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1100",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "60s"
+    },
+    {
+     "id": "07-tendermint-1101",
+     "chain": "acre_9052-1",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "50s"
+    },
+    {
+     "id": "07-tendermint-1102",
+     "chain": "acre_9052-1",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "50s"
+    },
+    {
+     "id": "07-tendermint-1103",
+     "chain": "acre_9052-1",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "50s"
+    },
+    {
+     "id": "07-tendermint-1104",
+     "chain": "acre_9052-1",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "50s"
+    },
+    {
+     "id": "07-tendermint-1105",
+     "chain": "cronosmainnet_25-1",
+     "trusting": "1612800s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1106",
+     "chain": "cronosmainnet_25-1",
+     "trusting": "1612800s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1107",
+     "chain": "exchain-65",
+     "trusting": "39600s",
+     "unbonding": "50400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1108",
+     "chain": "exchain-65",
+     "trusting": "39600s",
+     "unbonding": "50400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1109",
+     "chain": "router-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-111",
+     "chain": "planet",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1110",
+     "chain": "router-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1111",
+     "chain": "router-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1112",
+     "chain": "router-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1113",
+     "chain": "dimension_37-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "60s"
+    },
+    {
+     "id": "07-tendermint-1114",
+     "chain": "quasar-1",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1115",
+     "chain": "uptick_117-1",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1116",
+     "chain": "noble-1",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1117",
+     "chain": "ollo-testnet-1",
+     "trusting": "1026000s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1118",
+     "chain": "chihuahua-1",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "30s"
+    },
+    {
+     "id": "07-tendermint-1119",
+     "chain": "neutron-1",
+     "trusting": "1140480s",
+     "unbonding": "1728000s",
+     "maxClockDrift": "10s"
+    },
+    {
+     "id": "07-tendermint-112",
+     "chain": "planet",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1120",
+     "chain": "lum-network-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "595s"
+    },
+    {
+     "id": "07-tendermint-1121",
+     "chain": "aioz_168-1",
+     "trusting": "1612800s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1122",
+     "chain": "phoenix-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1123",
+     "chain": "phoenix-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1124",
+     "chain": "injective-1",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "35s"
+    },
+    {
+     "id": "07-tendermint-1125",
+     "chain": "eightball-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1126",
+     "chain": "mantle-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1127",
+     "chain": "testmun-3",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1128",
+     "chain": "chihuahua-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1129",
+     "chain": "arkh",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-113",
+     "chain": "planet",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1130",
+     "chain": "chihuahua-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1131",
+     "chain": "mars-1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1132",
+     "chain": "migaloo-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1133",
+     "chain": "odin-mainnet-freya",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1134",
+     "chain": "sentinelhub-2",
+     "trusting": "1612800s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1135",
+     "chain": "columbus-5",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1136",
+     "chain": "vidulum-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1137",
+     "chain": "desmos-mainnet",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1138",
+     "chain": "jackal-1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1139",
+     "chain": "regen-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-114",
+     "chain": "planet",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1140",
+     "chain": "pacific-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "1070s"
+    },
+    {
+     "id": "07-tendermint-1141",
+     "chain": "fxcore",
+     "trusting": "1728000s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1142",
+     "chain": "ununifi-beta-v1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1143",
+     "chain": "ununifi-beta-v1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1144",
+     "chain": "neutron-1",
+     "trusting": "1468800s",
+     "unbonding": "1728000s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1145",
+     "chain": "umee-1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "30s"
+    },
+    {
+     "id": "07-tendermint-1146",
+     "chain": "umee-1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "35s"
+    },
+    {
+     "id": "07-tendermint-1147",
+     "chain": "umee-1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "35s"
+    },
+    {
+     "id": "07-tendermint-1148",
+     "chain": "ununifi-beta-v1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1149",
+     "chain": "ununifi-beta-v1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-115",
+     "chain": "planet",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1150",
+     "chain": "centauri-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "1070s"
+    },
+    {
+     "id": "07-tendermint-1151",
+     "chain": "empowerchain-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1152",
+     "chain": "archway-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1153",
+     "chain": "haqq_11235-1",
+     "trusting": "403200s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1154",
+     "chain": "stride-1",
+     "trusting": "798336s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "10s"
+    },
+    {
+     "id": "07-tendermint-1155",
+     "chain": "stride-1",
+     "trusting": "1026000s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1156",
+     "chain": "mun-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1157",
+     "chain": "realionetwork_3301-1",
+     "trusting": "403200s",
+     "unbonding": "604800s",
+     "maxClockDrift": "1070s"
+    },
+    {
+     "id": "07-tendermint-1158",
+     "chain": "xstaxy-1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "35s"
+    },
+    {
+     "id": "07-tendermint-1159",
+     "chain": "coreum-mainnet-1",
+     "trusting": "432000s",
+     "unbonding": "604800s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-116",
+     "chain": "planet",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1160",
+     "chain": "coreum-mainnet-1",
+     "trusting": "432000s",
+     "unbonding": "604800s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1161",
+     "chain": "coreum-mainnet-1",
+     "trusting": "403200s",
+     "unbonding": "604800s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1162",
+     "chain": "coreum-mainnet-1",
+     "trusting": "403200s",
+     "unbonding": "604800s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1163",
+     "chain": "umee-1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "35s"
+    },
+    {
+     "id": "07-tendermint-1164",
+     "chain": "spchain_19000-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1165",
+     "chain": "osmosis-1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1166",
+     "chain": "ununifi-beta-v1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1167",
+     "chain": "ununifi-beta-v1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1168",
+     "chain": "ununifi-beta-v1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-1169",
+     "chain": "xstaxy-1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-117",
+     "chain": "nyancat-8",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1170",
+     "chain": "xstaxy-1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1171",
+     "chain": "xstaxy-1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1172",
+     "chain": "xstaxy-1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1173",
+     "chain": "xstaxy-1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1174",
+     "chain": "xstaxy-1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1175",
+     "chain": "xstaxy-1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1176",
+     "chain": "xstaxy-1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1177",
+     "chain": "xstaxy-1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "20s"
+    }
+   ],
+   "ibcChannels": "1949"
+  },
+  "Osmosis": {
+   "chainId": "osmosis-1",
+   "appVersion": "33.0.0",
+   "cosmosSdk": "v0.50.14-v30-osmo",
+   "cometbft": "0.38.26",
+   "ibcGo": "v8.8.0",
+   "wasmd": "v0.54.12",
+   "modules": [
+    "08-wasm",
+    "auction",
+    "auth",
+    "authz",
+    "bank",
+    "bech32ibc",
+    "capability",
+    "claim",
+    "concentratedliquidity",
+    "consensus",
+    "cosmwasmpool",
+    "crisis",
+    "distribution",
+    "downtimedetector",
+    "epochs",
+    "evidence",
+    "gamm",
+    "genutil",
+    "gov",
+    "ibc",
+    "ibchooks",
+    "incentives",
+    "interchainaccounts",
+    "interchainquery",
+    "lockup",
+    "mint",
+    "packetfowardmiddleware",
+    "params",
+    "poolincentives",
+    "poolmanager",
+    "protorev",
+    "rate-limited-ibc",
+    "slashing",
+    "smartaccount",
+    "staking",
+    "superfluid",
+    "tokenfactory",
+    "transfer",
+    "twap",
+    "txfees",
+    "upgrade",
+    "valsetpref",
+    "vesting",
+    "wasm"
+   ],
+   "staking": {
+    "unbonding_time": "1209600s",
+    "max_validators": 30,
+    "bond_denom": "uosmo"
+   },
+   "slashing": {
+    "signed_blocks_window": "80000",
+    "min_signed_per_window": "0.800000000000000000",
+    "downtime_jail_duration": "60s",
+    "slash_fraction_double_sign": "0.050000000000000000",
+    "slash_fraction_downtime": "0.000000000000000000"
+   },
+   "gov": {
+    "voting_period": "432000s",
+    "expedited_voting_period": "86400s",
+    "quorum": "0.300000000000000000",
+    "threshold": "0.500000000000000000",
+    "veto": "0.334000000000000000"
+   },
+   "consensus": {
+    "block": {
+     "max_bytes": "3000000",
+     "max_gas": "300000000"
+    },
+    "evidence": {
+     "max_age_num_blocks": "100000",
+     "max_age_duration": "172800s",
+     "max_bytes": "1048576"
+    },
+    "abci": {
+     "vote_extensions_enable_height": "0"
+    }
+   },
+   "bondedValidators": "30",
+   "height": 78742849,
+   "avgBlockSeconds1000": 0.93,
+   "ibcClients": 201,
+   "ibcTendermintClientsSample": [
+    {
+     "id": "07-tendermint-0",
+     "chain": "akashnet-2",
+     "trusting": "1810800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1",
+     "chain": "cosmoshub-4",
+     "trusting": "1810800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-10",
+     "chain": "crypto-org-chain-mainnet-1",
+     "trusting": "1612800s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-100",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1000",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1001",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1002",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1003",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1004",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1005",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1006",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1007",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1008",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1009",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-101",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1010",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1011",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1012",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1013",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1014",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1015",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1016",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1017",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1018",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1019",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-102",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1020",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1021",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1022",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1023",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1024",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1025",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1026",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1027",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1028",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1029",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-103",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1030",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1031",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1032",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1033",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1034",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1035",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1036",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1037",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1038",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1039",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-104",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1040",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1041",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1042",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1043",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1044",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1045",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1046",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1047",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1048",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1049",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-105",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1050",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1051",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1052",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1053",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1054",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1055",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1056",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1057",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1058",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1059",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-106",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1060",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1061",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1062",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1063",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1064",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1065",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1066",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1067",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1068",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1069",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-107",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1070",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1071",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1072",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1073",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1074",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1075",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1076",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1077",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1078",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1079",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-108",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1080",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1081",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1082",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1083",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1084",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1085",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1086",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1087",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1088",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1089",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-109",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1090",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1091",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1092",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1093",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1094",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1095",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1096",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1097",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1098",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1099",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-11",
+     "chain": "crypto-org-chain-mainnet-1",
+     "trusting": "1612800s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-110",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1100",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1101",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1102",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1103",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1104",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1105",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1106",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1107",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1108",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1109",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-111",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1110",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1111",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1112",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1113",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1114",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1115",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1116",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1117",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1118",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1119",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-112",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1120",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1121",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1122",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1123",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1124",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1125",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1126",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1127",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1128",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1129",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-113",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1130",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1131",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1132",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1133",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1134",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1135",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1136",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1137",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1138",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1139",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-114",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1140",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1141",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1142",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1143",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1144",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1145",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1146",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1147",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1148",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1149",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-115",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1150",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1151",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1152",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1153",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1154",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1155",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1156",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1157",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1158",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1159",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-116",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1160",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1161",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1162",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1163",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1164",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1165",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1166",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1167",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1168",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1169",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-117",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1170",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1171",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1172",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1173",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1174",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1175",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1176",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-1177",
+     "chain": "sifchain-testnet-042-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    }
+   ],
+   "ibcChannels": "111113"
+  },
+  "dYdX": {
+   "chainId": "dydx-mainnet-1",
+   "appVersion": "9.11.1",
+   "cosmosSdk": "v0.50.6-0.20261207154647-0977fc4ea08c",
+   "cometbft": "0.38.5",
+   "ibcGo": "v8.5.1",
+   "modules": [
+    "affiliates",
+    "assets",
+    "auth",
+    "authz",
+    "bank",
+    "blocktime",
+    "bridge",
+    "canonicalusdc",
+    "capability",
+    "clob",
+    "consensus",
+    "crisis",
+    "delaymsg",
+    "distribution",
+    "dydxaccountplus",
+    "epochs",
+    "evidence",
+    "feegrant",
+    "feetiers",
+    "genutil",
+    "gov",
+    "govplus",
+    "ibc",
+    "interchainaccounts",
+    "listing",
+    "marketmap",
+    "params",
+    "perpetuals",
+    "prices",
+    "ratelimit",
+    "revshare",
+    "rewards",
+    "sending",
+    "slashing",
+    "staking",
+    "stats",
+    "subaccounts",
+    "transfer",
+    "upgrade",
+    "vault",
+    "vest"
+   ],
+   "staking": {
+    "unbonding_time": "1814400s",
+    "max_validators": 21,
+    "bond_denom": "adydx"
+   },
+   "slashing": {
+    "signed_blocks_window": "8192",
+    "min_signed_per_window": "0.200000000000000000",
+    "downtime_jail_duration": "7200s",
+    "slash_fraction_double_sign": "0.000000000000000000",
+    "slash_fraction_downtime": "0.000000000000000000"
+   },
+   "gov": {
+    "voting_period": "259200s",
+    "expedited_voting_period": "129600s",
+    "quorum": "0.5",
+    "threshold": "0.5",
+    "veto": "0.334"
+   },
+   "consensus": {
+    "block": {
+     "max_bytes": "4194304",
+     "max_gas": "-1"
+    },
+    "evidence": {
+     "max_age_num_blocks": "100000",
+     "max_age_duration": "172800s",
+     "max_bytes": "1048576"
+    },
+    "abci": {
+     "vote_extensions_enable_height": "17560004"
+    }
+   },
+   "bondedValidators": "21",
+   "height": 119036711,
+   "avgBlockSeconds1000": 0.92,
+   "ibcClients": 54,
+   "ibcTendermintClientsSample": [
+    {
+     "id": "07-tendermint-0",
+     "chain": "noble-1",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1",
+     "chain": "stride-1",
+     "trusting": "1026000s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-10",
+     "chain": "sifchain-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "90s"
+    },
+    {
+     "id": "07-tendermint-11",
+     "chain": "neutron-1",
+     "trusting": "1152000s",
+     "unbonding": "1728000s",
+     "maxClockDrift": "11s"
+    },
+    {
+     "id": "07-tendermint-12",
+     "chain": "coreum-mainnet-1",
+     "trusting": "115200s",
+     "unbonding": "604800s",
+     "maxClockDrift": "90s"
+    },
+    {
+     "id": "07-tendermint-13",
+     "chain": "coreum-mainnet-1",
+     "trusting": "115200s",
+     "unbonding": "604800s",
+     "maxClockDrift": "90s"
+    },
+    {
+     "id": "07-tendermint-14",
+     "chain": "coreum-mainnet-1",
+     "trusting": "403200s",
+     "unbonding": "604800s",
+     "maxClockDrift": "90s"
+    },
+    {
+     "id": "07-tendermint-15",
+     "chain": "vota-ash",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-16",
+     "chain": "archway-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "60s"
+    },
+    {
+     "id": "07-tendermint-17",
+     "chain": "evmos_9001-2",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "143s"
+    },
+    {
+     "id": "07-tendermint-18",
+     "chain": "archway-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "60s"
+    },
+    {
+     "id": "07-tendermint-19",
+     "chain": "vota-ash",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-2",
+     "chain": "secret-4",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-20",
+     "chain": "quicksilver-2",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-21",
+     "chain": "local-test-1",
+     "trusting": "204s",
+     "unbonding": "240s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-22",
+     "chain": "local-test-1",
+     "trusting": "204s",
+     "unbonding": "240s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-23",
+     "chain": "local-test-1",
+     "trusting": "204s",
+     "unbonding": "240s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-24",
+     "chain": "local-test-1",
+     "trusting": "201600s",
+     "unbonding": "240000s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-25",
+     "chain": "local-test-1",
+     "trusting": "201600s",
+     "unbonding": "240000s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-26",
+     "chain": "injective-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "75s"
+    },
+    {
+     "id": "07-tendermint-27",
+     "chain": "ssc-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-28",
+     "chain": "penumbra-1",
+     "trusting": "403200s",
+     "unbonding": "604800s",
+     "maxClockDrift": "7235s"
+    },
+    {
+     "id": "07-tendermint-29",
+     "chain": "pryzm-1",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-3",
+     "chain": "osmosis-1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "21s"
+    },
+    {
+     "id": "07-tendermint-30",
+     "chain": "kyve-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-31",
+     "chain": "sifchain-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "14430s"
+    },
+    {
+     "id": "07-tendermint-32",
+     "chain": "penumbra-1",
+     "trusting": "403200s",
+     "unbonding": "604800s",
+     "maxClockDrift": "50s"
+    },
+    {
+     "id": "07-tendermint-33",
+     "chain": "localchain-1",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-34",
+     "chain": "injective-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "75s"
+    },
+    {
+     "id": "07-tendermint-35",
+     "chain": "lumera-mainnet-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "60s"
+    },
+    {
+     "id": "07-tendermint-36",
+     "chain": "lumera-mainnet-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "60s"
+    },
+    {
+     "id": "07-tendermint-37",
+     "chain": "umee-1",
+     "trusting": "1026000s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-38",
+     "chain": "umee-1",
+     "trusting": "1026000s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-39",
+     "chain": "umee-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-4",
+     "chain": "core-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "65s"
+    },
+    {
+     "id": "07-tendermint-40",
+     "chain": "umee-1",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-41",
+     "chain": "umee-1",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-42",
+     "chain": "umee-1",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-43",
+     "chain": "umee-1",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-44",
+     "chain": "umee-1",
+     "trusting": "1728000s",
+     "unbonding": "2592000s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-45",
+     "chain": "infra",
+     "trusting": "259200s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "25s"
+    },
+    {
+     "id": "07-tendermint-46",
+     "chain": "infra",
+     "trusting": "259200s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "25s"
+    },
+    {
+     "id": "07-tendermint-47",
+     "chain": "infra",
+     "trusting": "259200s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "25s"
+    },
+    {
+     "id": "07-tendermint-48",
+     "chain": "bridge-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "55s"
+    },
+    {
+     "id": "07-tendermint-49",
+     "chain": "infra",
+     "trusting": "259200s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "25s"
+    },
+    {
+     "id": "07-tendermint-5",
+     "chain": "kaiyo-1",
+     "trusting": "1026000s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-50",
+     "chain": "infra",
+     "trusting": "259200s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "25s"
+    },
+    {
+     "id": "07-tendermint-51",
+     "chain": "quad",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "50s"
+    },
+    {
+     "id": "07-tendermint-52",
+     "chain": "carbon-1",
+     "trusting": "1209600s",
+     "unbonding": "2592000s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-6",
+     "chain": "carbon-1",
+     "trusting": "1209600s",
+     "unbonding": "2592000s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-7",
+     "chain": "kava_2222-10",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-8",
+     "chain": "umee-1",
+     "trusting": "864000s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-9",
+     "chain": "phoenix-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    }
+   ],
+   "ibcChannels": "126"
+  },
+  "Celestia": {
+   "chainId": "celestia",
+   "appVersion": "11.0.0",
+   "cosmosSdk": "v0.52.12",
+   "cometbft": "0.38.17",
+   "ibcGo": "v8.7.0",
+   "modules": [
+    "06-solomachine",
+    "07-tendermint",
+    "auth",
+    "authz",
+    "bank",
+    "blob",
+    "capability",
+    "circuit",
+    "consensus",
+    "crisis",
+    "distribution",
+    "evidence",
+    "feegrant",
+    "fibre",
+    "forwarding",
+    "genutil",
+    "gov",
+    "hyperlane",
+    "ibc",
+    "interchainaccounts",
+    "minfee",
+    "mint",
+    "packetfowardmiddleware",
+    "params",
+    "qgb",
+    "signal",
+    "slashing",
+    "staking",
+    "transfer",
+    "upgrade",
+    "valaddr",
+    "vesting",
+    "warp",
+    "zkism"
+   ],
+   "staking": {
+    "unbonding_time": "1213200s",
+    "max_validators": 100,
+    "bond_denom": "utia"
+   },
+   "slashing": {
+    "signed_blocks_window": "10000",
+    "min_signed_per_window": "0.001000000000000000",
+    "downtime_jail_duration": "60s",
+    "slash_fraction_double_sign": "0.020000000000000000",
+    "slash_fraction_downtime": "0.000000000000000000"
+   },
+   "gov": {
+    "voting_period": "604800s",
+    "expedited_voting_period": "86400s",
+    "quorum": "0.334000000000000000",
+    "threshold": "0.500000000000000000",
+    "veto": "0.334000000000000000"
+   },
+   "consensus": {
+    "block": {
+     "max_bytes": "33554432",
+     "max_gas": "-1"
+    },
+    "evidence": {
+     "max_age_num_blocks": "404400",
+     "max_age_duration": "1213200s",
+     "max_bytes": "1048576"
+    },
+    "abci": {
+     "vote_extensions_enable_height": "0"
+    }
+   },
+   "bondedValidators": "95",
+   "height": 17037455,
+   "avgBlockSeconds1000": 2.83,
+   "ibcClients": "The operation was aborted due to timeout",
+   "ibcTendermintClientsSample": [],
+   "ibcChannels": "711"
+  },
+  "Neutron": {
+   "chainId": 404,
+   "modules": 404,
+   "staking": 404,
+   "slashing": 404,
+   "gov": 404,
+   "consensus": 404,
+   "bondedValidators": 404,
+   "ibcClients": 404,
+   "ibcTendermintClientsSample": [],
+   "ibcChannels": 404
+  },
+  "Injective": {
+   "chainId": "injective-1",
+   "appVersion": "v1.21.1",
+   "cosmosSdk": "v0.50.15-inj.4",
+   "cometbft": "1.0.1",
+   "ibcGo": "v8.7.0",
+   "wasmd": "v0.54.10",
+   "modules": [
+    "07-tendermint",
+    "08-cardano-probabilistic",
+    "auction",
+    "auth",
+    "authz",
+    "bank",
+    "capability",
+    "chainlink",
+    "consensus",
+    "crisis",
+    "distribution",
+    "downtimedetector",
+    "erc20",
+    "evidence",
+    "evm",
+    "exchange",
+    "feegrant",
+    "feeibc",
+    "genutil",
+    "gov",
+    "hyperlane",
+    "ibc",
+    "ibchooks",
+    "insurance",
+    "interchainaccounts",
+    "mint",
+    "ocr",
+    "oracle",
+    "packetfowardmiddleware",
+    "params",
+    "peggy",
+    "permissions",
+    "slashing",
+    "staking",
+    "tokenfactory",
+    "transfer",
+    "txfees",
+    "upgrade",
+    "vesting",
+    "warp",
+    "wasm",
+    "xwasm"
+   ],
+   "staking": {
+    "unbonding_time": "1814400s",
+    "max_validators": 43,
+    "bond_denom": "inj"
+   },
+   "slashing": {
+    "signed_blocks_window": "100000",
+    "min_signed_per_window": "0.500000000000000000",
+    "downtime_jail_duration": "600s",
+    "slash_fraction_double_sign": "0.000000000000000000",
+    "slash_fraction_downtime": "0.000000000000000000"
+   },
+   "gov": {
+    "voting_period": "345600s",
+    "expedited_voting_period": "86400s",
+    "quorum": "0.334000000000000000",
+    "threshold": "0.500000000000000000",
+    "veto": "0.334000000000000000"
+   },
+   "consensus": {
+    "block": {
+     "max_bytes": "4194304",
+     "max_gas": "150000000"
+    },
+    "evidence": {
+     "max_age_num_blocks": "100000",
+     "max_age_duration": "172800s",
+     "max_bytes": "1048576"
+    },
+    "abci": {
+     "vote_extensions_enable_height": "0"
+    },
+    "feature": null
+   },
+   "bondedValidators": "43",
+   "height": 197104537,
+   "avgBlockSeconds1000": 0.61,
+   "ibcClients": "The operation was aborted due to timeout",
+   "ibcTendermintClientsSample": [],
+   "ibcChannels": "517"
+  },
+  "Noble": {
+   "chainId": 404,
+   "modules": 404,
+   "staking": 404,
+   "slashing": 404,
+   "gov": 404,
+   "consensus": 404,
+   "bondedValidators": 404,
+   "ibcClients": 404,
+   "ibcTendermintClientsSample": [],
+   "ibcChannels": 404
+  },
+  "Akash": {
+   "chainId": "akashnet-2",
+   "appVersion": "2.4.1",
+   "cosmosSdk": "v0.53.9-akash.0",
+   "cometbft": "0.38.26",
+   "ibcGo": "v10.7.0",
+   "wasmd": "v0.61.17",
+   "modules": [
+    "07-tendermint",
+    "agov",
+    "astaking",
+    "audit",
+    "auth",
+    "authz",
+    "awasm",
+    "bank",
+    "bme",
+    "capability",
+    "cert",
+    "consensus",
+    "crisis",
+    "deployment",
+    "distribution",
+    "epochs",
+    "escrow",
+    "evidence",
+    "feegrant",
+    "genutil",
+    "gov",
+    "hold",
+    "ibc",
+    "icaauth",
+    "inflation",
+    "interchainaccounts",
+    "market",
+    "mint",
+    "oracle",
+    "params",
+    "provider",
+    "sink",
+    "slashing",
+    "staking",
+    "take",
+    "transfer",
+    "upgrade",
+    "vesting",
+    "wasm"
+   ],
+   "staking": {
+    "unbonding_time": "1814400s",
+    "max_validators": 100,
+    "bond_denom": "uakt"
+   },
+   "slashing": {
+    "signed_blocks_window": "10000",
+    "min_signed_per_window": "0.050000000000000000",
+    "downtime_jail_duration": "600s",
+    "slash_fraction_double_sign": "0.050000000000000000",
+    "slash_fraction_downtime": "0.000100000000000000"
+   },
+   "gov": {
+    "voting_period": "604800s",
+    "expedited_voting_period": "86400s",
+    "quorum": "0.334000000000000000",
+    "threshold": "0.500000000000000000",
+    "veto": "0.334000000000000000"
+   },
+   "consensus": {
+    "block": {
+     "max_bytes": "22020096",
+     "max_gas": "-1"
+    },
+    "evidence": {
+     "max_age_num_blocks": "279138",
+     "max_age_duration": "1814400s",
+     "max_bytes": "0"
+    },
+    "abci": null
+   },
+   "bondedValidators": "69",
+   "height": 30068555,
+   "avgBlockSeconds1000": 5.81,
+   "ibcClients": 201,
+   "ibcTendermintClientsSample": [
+    {
+     "id": "07-tendermint-0",
+     "chain": "cosmoshub-4",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-1",
+     "chain": "cosmoshub-4",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "3s"
+    },
+    {
+     "id": "07-tendermint-10",
+     "chain": "swap-testnet-2005",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-100",
+     "chain": "secret-4",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "60s"
+    },
+    {
+     "id": "07-tendermint-101",
+     "chain": "secret-4",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "60s"
+    },
+    {
+     "id": "07-tendermint-102",
+     "chain": "secret-4",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "60s"
+    },
+    {
+     "id": "07-tendermint-103",
+     "chain": "irishub-1",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-104",
+     "chain": "comdex-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "57s"
+    },
+    {
+     "id": "07-tendermint-105",
+     "chain": "phoenix-1",
+     "trusting": "864000s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "70s"
+    },
+    {
+     "id": "07-tendermint-106",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-107",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-108",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-109",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-11",
+     "chain": "core-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-110",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-111",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-112",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-113",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "45s"
+    },
+    {
+     "id": "07-tendermint-114",
+     "chain": "planq_7070-2",
+     "trusting": "604800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-115",
+     "chain": "canto_7700-1",
+     "trusting": "1728000s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-116",
+     "chain": "canto_7700-1",
+     "trusting": "1728000s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-117",
+     "chain": "canto_7700-1",
+     "trusting": "1728000s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-118",
+     "chain": "umee-1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "30s"
+    },
+    {
+     "id": "07-tendermint-119",
+     "chain": "omniflixhub-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "130s"
+    },
+    {
+     "id": "07-tendermint-12",
+     "chain": "core-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-120",
+     "chain": "juno-1",
+     "trusting": "1612800s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-121",
+     "chain": "juno-1",
+     "trusting": "1612800s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-122",
+     "chain": "juno-1",
+     "trusting": "1612800s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-123",
+     "chain": "juno-1",
+     "trusting": "1612800s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-124",
+     "chain": "secret-4",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "60s"
+    },
+    {
+     "id": "07-tendermint-125",
+     "chain": "phoenix-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-126",
+     "chain": "kaiyo-1",
+     "trusting": "1026000s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-127",
+     "chain": "phoenix-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-128",
+     "chain": "phoenix-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-129",
+     "chain": "phoenix-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-13",
+     "chain": "cosmoshub-4",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-130",
+     "chain": "eightball-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-131",
+     "chain": "eightball-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-132",
+     "chain": "crescent-1",
+     "trusting": "864000s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-133",
+     "chain": "agoric-3",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-134",
+     "chain": "arkh",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-135",
+     "chain": "mantle-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-136",
+     "chain": "axelar-dojo-1",
+     "trusting": "403200s",
+     "unbonding": "604800s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-137",
+     "chain": "bitcanna-1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-138",
+     "chain": "bostrom",
+     "trusting": "460800s",
+     "unbonding": "691200s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-139",
+     "chain": "carbon-1",
+     "trusting": "1728000s",
+     "unbonding": "2592000s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-14",
+     "chain": "cosmoshub-4",
+     "trusting": "1810800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-140",
+     "chain": "cheqd-mainnet-1",
+     "trusting": "806666.666666666s",
+     "unbonding": "1210000s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-141",
+     "chain": "chihuahua-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-142",
+     "chain": "desmos-mainnet",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-143",
+     "chain": "fetchhub-4",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-144",
+     "chain": "gravity-bridge-3",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-145",
+     "chain": "kichain-2",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-146",
+     "chain": "mars-1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-147",
+     "chain": "migaloo-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-148",
+     "chain": "odin-mainnet-freya",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-149",
+     "chain": "core-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-15",
+     "chain": "core-1",
+     "trusting": "1810800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-150",
+     "chain": "planq_7070-2",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-151",
+     "chain": "regen-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-152",
+     "chain": "sentinelhub-2",
+     "trusting": "1612800s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-153",
+     "chain": "sommelier-3",
+     "trusting": "1612800s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-154",
+     "chain": "stargaze-1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-155",
+     "chain": "vidulum-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-156",
+     "chain": "arkh",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-157",
+     "chain": "chihuahua-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-158",
+     "chain": "irishub-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-159",
+     "chain": "irishub-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-16",
+     "chain": "cosmoshub-4",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-160",
+     "chain": "irishub-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-161",
+     "chain": "odin-mainnet-freya",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-162",
+     "chain": "quicksilver-2",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-163",
+     "chain": "iov-mainnet-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-164",
+     "chain": "stride-1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-165",
+     "chain": "teritori-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-166",
+     "chain": "archway-1",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-167",
+     "chain": "phoenix-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-168",
+     "chain": "quicksilver-2",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-169",
+     "chain": "centauri-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "90s"
+    },
+    {
+     "id": "07-tendermint-17",
+     "chain": "osmosis-1",
+     "trusting": "1206000s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-170",
+     "chain": "sync-devnet-f0e470f1",
+     "trusting": "204s",
+     "unbonding": "240s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-171",
+     "chain": "sync-devnet-f666006f",
+     "trusting": "590400s",
+     "unbonding": "604800s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-172",
+     "chain": "morocco-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-173",
+     "chain": "phoenix-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-174",
+     "chain": "cvm_323-1",
+     "trusting": "300s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-175",
+     "chain": "cvm_323-1",
+     "trusting": "300s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-176",
+     "chain": "cvm_323-1",
+     "trusting": "300s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-177",
+     "chain": "cvm_323-1",
+     "trusting": "300s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-178",
+     "chain": "cvm_323-1",
+     "trusting": "300s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-179",
+     "chain": "cvm_323-1",
+     "trusting": "300s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-18",
+     "chain": "osmosis-1",
+     "trusting": "1206000s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-180",
+     "chain": "cvm_323-1",
+     "trusting": "300s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-181",
+     "chain": "cvm_323-1",
+     "trusting": "300s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-182",
+     "chain": "cvm_323-1",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-183",
+     "chain": "vota-ash",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-184",
+     "chain": "archway-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "60s"
+    },
+    {
+     "id": "07-tendermint-185",
+     "chain": "vota-ash",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-186",
+     "chain": "omniflixhub-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "60s"
+    },
+    {
+     "id": "07-tendermint-187",
+     "chain": "omniflixhub-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "130s"
+    },
+    {
+     "id": "07-tendermint-188",
+     "chain": "core-1",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-189",
+     "chain": "canto_7700-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "35s"
+    },
+    {
+     "id": "07-tendermint-19",
+     "chain": "osmosis-1",
+     "trusting": "864000s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-190",
+     "chain": "comdex-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "57s"
+    },
+    {
+     "id": "07-tendermint-191",
+     "chain": "elys-1",
+     "trusting": "1123200s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-192",
+     "chain": "stargaze-1",
+     "trusting": "1026000s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-193",
+     "chain": "umee-1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "30s"
+    },
+    {
+     "id": "07-tendermint-194",
+     "chain": "umee-1",
+     "trusting": "864000s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "50s"
+    },
+    {
+     "id": "07-tendermint-195",
+     "chain": "umee-1",
+     "trusting": "864000s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "50s"
+    },
+    {
+     "id": "07-tendermint-196",
+     "chain": "umee-1",
+     "trusting": "864000s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "50s"
+    },
+    {
+     "id": "07-tendermint-197",
+     "chain": "umee-1",
+     "trusting": "864000s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "50s"
+    },
+    {
+     "id": "07-tendermint-198",
+     "chain": "umee-1",
+     "trusting": "864000s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "50s"
+    },
+    {
+     "id": "07-tendermint-199",
+     "chain": "umee-1",
+     "trusting": "864000s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "50s"
+    },
+    {
+     "id": "07-tendermint-2",
+     "chain": "cosmoshub-4",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "3s"
+    },
+    {
+     "id": "07-tendermint-20",
+     "chain": "osmosis-1",
+     "trusting": "864000s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-200",
+     "chain": "umee-1",
+     "trusting": "864000s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "50s"
+    },
+    {
+     "id": "07-tendermint-201",
+     "chain": "blockx_19191-1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-202",
+     "chain": "blockx_19191-1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "40s"
+    },
+    {
+     "id": "07-tendermint-203",
+     "chain": "juno-1",
+     "trusting": "1209600s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-204",
+     "chain": "provider",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-205",
+     "chain": "provider",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-206",
+     "chain": "osmo-test-5",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-207",
+     "chain": "provider",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-208",
+     "chain": "osmo-test-5",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-209",
+     "chain": "umee-1",
+     "trusting": "1123200s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-21",
+     "chain": "sentinelhub-2",
+     "trusting": "1209600s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-210",
+     "chain": "morocco-1",
+     "trusting": "1540800s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-211",
+     "chain": "umee-1",
+     "trusting": "806400s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "30s"
+    },
+    {
+     "id": "07-tendermint-212",
+     "chain": "infra",
+     "trusting": "259200s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "30s"
+    },
+    {
+     "id": "07-tendermint-213",
+     "chain": "quad",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "50s"
+    },
+    {
+     "id": "07-tendermint-214",
+     "chain": "bridge-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "55s"
+    },
+    {
+     "id": "07-tendermint-215",
+     "chain": "infra",
+     "trusting": "259200s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "30s"
+    },
+    {
+     "id": "07-tendermint-216",
+     "chain": "quad",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "50s"
+    },
+    {
+     "id": "07-tendermint-217",
+     "chain": "luxa-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "35s"
+    },
+    {
+     "id": "07-tendermint-22",
+     "chain": "sentinelhub-2",
+     "trusting": "1209600s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-23",
+     "chain": "sentinelhub-2",
+     "trusting": "1209600s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-24",
+     "chain": "regen-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-25",
+     "chain": "regen-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-26",
+     "chain": "regen-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-27",
+     "chain": "regen-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-28",
+     "chain": "regen-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-29",
+     "chain": "regen-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-3",
+     "chain": "akashnet-2",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-30",
+     "chain": "sentinelhub-2",
+     "trusting": "1209600s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-31",
+     "chain": "cosmoshub-4",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "1800s"
+    },
+    {
+     "id": "07-tendermint-32",
+     "chain": "sentinelhub-2",
+     "trusting": "1209600s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-33",
+     "chain": "sentinelhub-2",
+     "trusting": "1209600s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-34",
+     "chain": "sentinelhub-2",
+     "trusting": "1209600s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-35",
+     "chain": "regen-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-36",
+     "chain": "sentinelhub-2",
+     "trusting": "1209600s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-37",
+     "chain": "sentinelhub-2",
+     "trusting": "1209600s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-38",
+     "chain": "sentinelhub-2",
+     "trusting": "1209600s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-39",
+     "chain": "sentinelhub-2",
+     "trusting": "1209600s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-4",
+     "chain": "akashnet-2",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-40",
+     "chain": "regen-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-41",
+     "chain": "regen-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-42",
+     "chain": "irishub-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "1800s"
+    },
+    {
+     "id": "07-tendermint-43",
+     "chain": "irishub-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "1800s"
+    },
+    {
+     "id": "07-tendermint-44",
+     "chain": "irishub-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "1800s"
+    },
+    {
+     "id": "07-tendermint-45",
+     "chain": "sentinelhub-2",
+     "trusting": "1209600s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "1800s"
+    },
+    {
+     "id": "07-tendermint-46",
+     "chain": "regen-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "1800s"
+    },
+    {
+     "id": "07-tendermint-47",
+     "chain": "regen-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "1800s"
+    },
+    {
+     "id": "07-tendermint-48",
+     "chain": "crypto-org-chain-mainnet-1",
+     "trusting": "1209600s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-49",
+     "chain": "iov-mainnet-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-5",
+     "chain": "cosmoshub-4",
+     "trusting": "1206000s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-50",
+     "chain": "iov-mainnet-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-51",
+     "chain": "dig-testnet-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-52",
+     "chain": "irishub-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "1800s"
+    },
+    {
+     "id": "07-tendermint-53",
+     "chain": "cosmoshub-4",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "1800s"
+    },
+    {
+     "id": "07-tendermint-54",
+     "chain": "crypto-org-chain-mainnet-1",
+     "trusting": "1209600s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "1800s"
+    },
+    {
+     "id": "07-tendermint-55",
+     "chain": "osmosis-1",
+     "trusting": "777600s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "1800s"
+    },
+    {
+     "id": "07-tendermint-56",
+     "chain": "core-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "1800s"
+    },
+    {
+     "id": "07-tendermint-57",
+     "chain": "regen-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "1800s"
+    },
+    {
+     "id": "07-tendermint-58",
+     "chain": "sentinelhub-2",
+     "trusting": "1209600s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "1800s"
+    },
+    {
+     "id": "07-tendermint-59",
+     "chain": "iov-mainnet-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-6",
+     "chain": "cosmoshub-4",
+     "trusting": "1512000s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-60",
+     "chain": "sifchain-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-61",
+     "chain": "sifchain-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-62",
+     "chain": "sifchain-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "20s"
+    },
+    {
+     "id": "07-tendermint-63",
+     "chain": "osmosis-1",
+     "trusting": "864000s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-64",
+     "chain": "osmosis-1",
+     "trusting": "864000s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-65",
+     "chain": "osmosis-1",
+     "trusting": "864000s",
+     "unbonding": "1209600s",
+     "maxClockDrift": "5s"
+    },
+    {
+     "id": "07-tendermint-66",
+     "chain": "iov-mainnet-ibc",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "1800s"
+    },
+    {
+     "id": "07-tendermint-67",
+     "chain": "microtick-1",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "1800s"
+    },
+    {
+     "id": "07-tendermint-68",
+     "chain": "impacthub-3",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "1800s"
+    },
+    {
+     "id": "07-tendermint-69",
+     "chain": "impacthub-3",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "1800s"
+    },
+    {
+     "id": "07-tendermint-7",
+     "chain": "cosmoshub-4",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "3s"
+    },
+    {
+     "id": "07-tendermint-70",
+     "chain": "impacthub-3",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "1800s"
+    },
+    {
+     "id": "07-tendermint-71",
+     "chain": "impacthub-3",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "1800s"
+    },
+    {
+     "id": "07-tendermint-72",
+     "chain": "impacthub-3",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "1800s"
+    },
+    {
+     "id": "07-tendermint-73",
+     "chain": "impacthub-3",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "1800s"
+    },
+    {
+     "id": "07-tendermint-74",
+     "chain": "impacthub-3",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "1800s"
+    },
+    {
+     "id": "07-tendermint-75",
+     "chain": "impacthub-3",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "1800s"
+    },
+    {
+     "id": "07-tendermint-76",
+     "chain": "impacthub-3",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "1800s"
+    },
+    {
+     "id": "07-tendermint-77",
+     "chain": "emoney-3",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "70s"
+    },
+    {
+     "id": "07-tendermint-78",
+     "chain": "juno-1",
+     "trusting": "1209600s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "10s"
+    },
+    {
+     "id": "07-tendermint-79",
+     "chain": "juno-1",
+     "trusting": "1209600s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "10s"
+    },
+    {
+     "id": "07-tendermint-8",
+     "chain": "cosmoshub-4",
+     "trusting": "1209600s",
+     "unbonding": "1814400s",
+     "maxClockDrift": "600s"
+    },
+    {
+     "id": "07-tendermint-80",
+     "chain": "juno-1",
+     "trusting": "1209600s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "10s"
+    },
+    {
+     "id": "07-tendermint-81",
+     "chain": "juno-1",
+     "trusting": "1209600s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "10s"
+    },
+    {
+     "id": "07-tendermint-82",
+     "chain": "juno-1",
+     "trusting": "1209600s",
+     "unbonding": "2419200s",
+     "maxClockDrift": "10s"
+    }
+   ],
+   "ibcChannels": "146"
+  }
+ }
+}

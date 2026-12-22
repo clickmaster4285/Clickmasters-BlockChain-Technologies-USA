@@ -1,0 +1,158 @@
+// GameFi reward-economy model: three reward designs x four scenarios, 24 monthly steps.
+// Every number below is a HYPOTHETICAL assumption for a fictional game, not data from a real one.
+// The model works in token units only: it never assumes or predicts a token price.
+// Run: node economy-model.mjs            (prints the summary tables)
+//      node economy-model.mjs --monthly  (also prints month-by-month rows for design C, base case)
+
+const MONTHS = 24;
+
+// ---------- Hypothetical assumptions ----------
+const BASE = {
+  newPlayers: (m) => (m <= 6 ? 50_000 : 25_000), // new active players per month (paid launch, then organic)
+  retention: 0.7, // share of last month's active players who stay active
+  sinkPerPlayer: 70, // tokens a genuine active player spends per month on crafting, upgrades, entry fees
+  burnShare: 0.5, // share of sink spending burned; the rest returns to the reward reserve
+  reserve: 500_000_000, // tokens allocated to player rewards at launch (fixed supply, no minting)
+  initialFloat: 20_000_000, // tokens already circulating at launch (liquidity and early allocations)
+  bots: (m) => 0, // bot accounts as a share of genuine active players
+  botActivity: 3, // a bot grinds 3x the activity of an average genuine player
+  botDetect: 0.6, // share of bot accounts the game server flags within 30 days
+  sinkFactor: (m) => 1, // multiplier on sink spending (content droughts lower it)
+};
+
+const SCENARIOS = {
+  base: {},
+  "acquisition halves": { newPlayers: (m) => (m <= 6 ? 50_000 : 12_500) },
+  "bot farm (20% from month 4)": { bots: (m) => (m >= 4 ? 0.2 : 0) },
+  "content drought (months 13-18)": { sinkFactor: (m) => (m >= 13 && m <= 18 ? 0.6 : 1) },
+};
+
+const DESIGNS = {
+  // A: fixed reward per unit of activity, no overall budget (first-generation play-to-earn).
+  "A: per-action reward": {
+    budget: () => Infinity,
+    perUnit: 100, // tokens per unit of activity
+    accountCap: Infinity,
+    lock: false,
+  },
+  // B: fixed monthly pool shared by activity score.
+  "B: fixed monthly pool": {
+    budget: () => 14_000_000,
+    perUnit: Infinity,
+    accountCap: Infinity,
+    lock: false,
+  },
+  // Design C: launch allowance falling linearly to zero over 12 months + 90% of last month's sinks, capped;
+  //    per-account monthly cap; rewards locked 30 days so flagged accounts forfeit them.
+  "C: sink-linked budget": {
+    budget: (m, lastSinks) => Math.min(14_000_000, (6_000_000 * Math.max(0, 12 - (m - 1))) / 12 + 0.9 * lastSinks),
+    perUnit: 100,
+    accountCap: 150,
+    lock: true,
+  },
+};
+
+function run(design, scenarioOverrides) {
+  const p = { ...BASE, ...scenarioOverrides };
+  let players = 0;
+  let reserve = p.reserve;
+  let float = p.initialFloat; // tokens held by players and the market
+  let lastSinks = 0;
+  let totals = { emitted: 0, sinks: 0, burned: 0, toBots: 0, forfeited: 0 };
+  const rows = [];
+  for (let m = 1; m <= MONTHS; m++) {
+    players = players * p.retention + p.newPlayers(m);
+    const bots = players * p.bots(m);
+    // Activity units: one per genuine player, botActivity per bot.
+    const genuineUnits = players;
+    const botUnits = bots * p.botActivity;
+    // Uncapped demand for rewards at the design's per-unit rate.
+    const perUnit = design.perUnit;
+    let genuineAsk = genuineUnits * perUnit;
+    let botAsk = botUnits * perUnit;
+    // Per-account caps bind on bots first (they grind more).
+    if (design.accountCap !== Infinity) {
+      genuineAsk = Math.min(genuineAsk, players * design.accountCap);
+      botAsk = Math.min(botAsk, bots * design.accountCap);
+    }
+    const budget = Math.min(design.budget(m, lastSinks), reserve);
+    let genuinePay, botPay;
+    if (perUnit === Infinity) {
+      // Pool split pro rata by activity.
+      const share = budget / (genuineUnits + botUnits || 1);
+      genuinePay = share * genuineUnits;
+      botPay = share * botUnits;
+    } else {
+      const ask = genuineAsk + botAsk;
+      const scale = ask > budget ? budget / ask : 1;
+      genuinePay = genuineAsk * scale;
+      botPay = botAsk * scale;
+    }
+    // Locked rewards let flagged bot accounts be forfeited before they are liquid.
+    const forfeited = design.lock ? botPay * p.botDetect : 0;
+    const emitted = genuinePay + botPay - forfeited;
+    reserve -= emitted;
+    // Sinks: genuine players only; bots do not spend.
+    const sinks = players * p.sinkPerPlayer * p.sinkFactor(m);
+    const burned = sinks * p.burnShare;
+    reserve += sinks - burned;
+    float += emitted - sinks;
+    lastSinks = sinks;
+    totals.emitted += emitted;
+    totals.sinks += sinks;
+    totals.burned += burned;
+    totals.toBots += botPay - forfeited;
+    totals.forfeited += forfeited;
+    rows.push({
+      m,
+      players: Math.round(players),
+      emitted: Math.round(emitted),
+      sinks: Math.round(sinks),
+      ratio: sinks / emitted,
+      rewardPerPlayer: genuinePay / players,
+      float: Math.round(float),
+      floatPerPlayer: float / players,
+      reserve: Math.round(reserve),
+    });
+  }
+  const last = rows[rows.length - 1];
+  const netDraw = last.emitted - (last.sinks - last.sinks * p.burnShare);
+  return {
+    rows,
+    summary: {
+      emitted24: totals.emitted,
+      avgRatio: totals.sinks / totals.emitted,
+      ratioM24: last.ratio,
+      rewardPerPlayerM6: rows[5].rewardPerPlayer,
+      rewardPerPlayerM24: last.rewardPerPlayer,
+      floatPerPlayerM24: last.floatPerPlayer,
+      botShare: totals.toBots / totals.emitted,
+      reserveM24: last.reserve,
+      runwayMonths: netDraw > 0 ? last.reserve / netDraw : Infinity,
+    },
+  };
+}
+
+const f = (n, d = 0) =>
+  n === Infinity ? "n/a (reserve growing)" : n.toLocaleString("en-US", { maximumFractionDigits: d, minimumFractionDigits: d });
+const pct = (n) => (n * 100).toFixed(1) + "%";
+
+for (const [sName, s] of Object.entries(SCENARIOS)) {
+  console.log(`\n=== Scenario: ${sName}`);
+  console.log("design | tokens emitted (24 mo) | sinks/emission avg | sinks/emission m24 | reward/player m6 | reward/player m24 | unspent float per player m24 | share of emission to bots | reserve m24 | runway at m24 draw (months)");
+  for (const [dName, d] of Object.entries(DESIGNS)) {
+    const r = run(d, s).summary;
+    console.log(
+      [dName, f(r.emitted24), r.avgRatio.toFixed(2), r.ratioM24.toFixed(2), f(r.rewardPerPlayerM6, 1), f(r.rewardPerPlayerM24, 1), f(r.floatPerPlayerM24), pct(r.botShare), f(r.reserveM24), f(r.runwayMonths, 1)].join(" | "),
+    );
+  }
+}
+
+if (process.argv.includes("--monthly")) {
+  for (const dName of Object.keys(DESIGNS)) {
+    console.log(`\n--- ${dName}, base case, by month`);
+    console.log("month | active players | emitted | sinks | sinks/emission | reward/player | float/player | reserve");
+    for (const r of run(DESIGNS[dName], {}).rows)
+      console.log([r.m, f(r.players), f(r.emitted), f(r.sinks), r.ratio.toFixed(2), f(r.rewardPerPlayer, 1), f(r.floatPerPlayer, 0), f(r.reserve)].join(" | "));
+  }
+}

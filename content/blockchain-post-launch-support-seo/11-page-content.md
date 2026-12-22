@@ -118,6 +118,7 @@ For budget ranges, including ongoing costs after launch, see our [blockchain dev
 - [Smart contract audit process](/process/smart-contract-audit-process) for how changed code is reviewed.
 - [Blockchain QA and testing strategy](/services/blockchain-qa-testing-strategy) for the tests every release runs.
 - [Blockchain development process](/process) for all phases from discovery to support.
+- [Checks after a permissioned network recovery](/blogs/permissioned-blockchain-disaster-recovery) for what to verify and monitor after a Fabric or Besu node is restored.
 
 ## FAQ
 

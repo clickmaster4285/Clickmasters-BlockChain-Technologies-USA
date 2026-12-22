@@ -1,0 +1,77 @@
+// Illustrative only: not production code, not audited. Node.js 20+, no dependencies.
+// SD-JWT (RFC 9901) with an SD-JWT VC payload and a Token Status List check.
+import { createHash, createPublicKey, randomBytes, sign, verify } from "node:crypto";
+import { inflateSync } from "node:zlib";
+
+const b64u = (buf) => Buffer.from(buf).toString("base64url");
+const enc = (obj) => b64u(JSON.stringify(obj));
+const dec = (s) => JSON.parse(Buffer.from(s, "base64url").toString("utf8"));
+export const digest = (s) => b64u(createHash("sha256").update(s, "ascii").digest());
+export const newNonce = () => randomBytes(16).toString("hex"); // single use, per request
+
+function signJwt(header, payload, key) {
+  const input = `${enc(header)}.${enc(payload)}`;
+  return `${input}.${b64u(sign(null, Buffer.from(input), key))}`; // EdDSA (Ed25519)
+}
+function verifyJwt(token, key) {
+  const [h, p, s] = token.split(".");
+  if (!s || !verify(null, Buffer.from(`${h}.${p}`), key, Buffer.from(s, "base64url"))) return null;
+  return { header: dec(h), payload: dec(p) };
+}
+
+// Issuer: each claim becomes a salted Disclosure; only its digest is signed.
+export function issue({ iss, vct, claims, holderJwk, status, iat, exp }, issuerKey) {
+  const disclosures = Object.entries(claims).map(([k, v]) => enc([b64u(randomBytes(16)), k, v]));
+  const payload = { iss, vct, iat, exp, cnf: { jwk: holderJwk }, status,
+                    _sd: disclosures.map(digest).sort(), _sd_alg: "sha-256" };
+  return `${signJwt({ alg: "EdDSA", typ: "dc+sd-jwt" }, payload, issuerKey)}~${disclosures.join("~")}~`;
+}
+
+// Holder wallet: keep only the requested claims, then sign a Key Binding JWT
+// over them, bound to this verifier (aud) and this request (nonce).
+export function present(sdJwt, wanted, { aud, nonce, iat }, holderKey) {
+  const [jwt, ...ds] = sdJwt.split("~").filter(Boolean);
+  const shown = `${[jwt, ...ds.filter((d) => wanted.includes(dec(d)[1]))].join("~")}~`;
+  return shown + signJwt({ alg: "EdDSA", typ: "kb+jwt" }, { iat, aud, nonce, sd_hash: digest(shown) }, holderKey);
+}
+
+// Token Status List: zlib-compressed bytes; index 0 is the least significant bit of byte 0.
+export function statusAt({ bits, lst }, idx) {
+  const bytes = inflateSync(Buffer.from(lst, "base64url"));
+  return (bytes[Math.floor((idx * bits) / 8)] >> ((idx * bits) % 8)) & ((1 << bits) - 1);
+}
+
+const fail = (reason) => ({ ok: false, reason });
+
+// Verifier: issuer trust, signatures, validity, disclosures, key binding, replay, status.
+export function verifyPresentation(presentation, ctx) {
+  const { trustedIssuers, statusLists, aud, nonce, now, usedNonces, maxAge = 300 } = ctx;
+  const parts = presentation.split("~");
+  const kbJwt = parts.pop();
+  const [jwt, ...disclosures] = parts;
+  const issuerKey = trustedIssuers.get(dec(jwt.split(".")[1]).iss); // resolved DID key, on the trust list
+  if (!issuerKey) return fail("untrusted_issuer");
+  const vc = verifyJwt(jwt, issuerKey);
+  if (!vc || vc.header.typ !== "dc+sd-jwt") return fail("bad_issuer_signature");
+  const p = vc.payload;
+  if (now >= p.exp) return fail("expired");
+  const claims = {};
+  for (const d of disclosures) {
+    if (!p._sd.includes(digest(d))) return fail("unknown_disclosure");
+    const [, name, value] = dec(d);
+    claims[name] = value;
+  }
+  const kb = verifyJwt(kbJwt ?? "", createPublicKey({ key: p.cnf.jwk, format: "jwk" }));
+  if (!kb || kb.header.typ !== "kb+jwt") return fail("bad_holder_signature");
+  if (kb.payload.aud !== aud || kb.payload.nonce !== nonce) return fail("wrong_audience_or_nonce");
+  if (Math.abs(now - kb.payload.iat) > maxAge) return fail("stale_presentation");
+  if (kb.payload.sd_hash !== digest(`${parts.join("~")}~`)) return fail("sd_hash_mismatch");
+  if (usedNonces.has(nonce)) return fail("replayed");
+  usedNonces.add(nonce);
+  const list = statusLists.get(p.status.status_list.uri); // fetched and verified status list token
+  if (!list) return fail("status_unavailable");
+  const s = statusAt(list, p.status.status_list.idx);
+  if (s === 1) return fail("revoked");
+  if (s === 2) return fail("suspended");
+  return { ok: true, issuer: p.iss, type: p.vct, claims };
+}

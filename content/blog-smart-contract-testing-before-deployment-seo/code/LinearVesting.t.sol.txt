@@ -1,0 +1,151 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.24;
+
+import {Test} from "forge-std/Test.sol";
+import {LinearVesting, IERC20} from "../contracts/LinearVesting.sol";
+import {TestToken} from "../contracts/TestToken.sol";
+import {DeployVesting} from "../script/DeployVesting.s.sol";
+
+contract LinearVestingUnitTest is Test {
+    TestToken token;
+    LinearVesting vesting;
+    address beneficiary = makeAddr("beneficiary");
+    uint64 constant START = 1_700_000_000;
+    uint64 constant CLIFF = 90 days;
+    uint64 constant DURATION = 360 days;
+    uint256 constant TOTAL = 1_000_000e18;
+
+    function setUp() public {
+        token = new TestToken();
+        vesting = new LinearVesting(IERC20(address(token)), beneficiary, START, CLIFF, DURATION, TOTAL);
+        token.mint(address(vesting), TOTAL);
+    }
+
+    function test_nothingVestsBeforeCliff() public {
+        vm.warp(START + CLIFF - 1);
+        assertEq(vesting.releasable(), 0);
+        vm.expectRevert(LinearVesting.NothingToRelease.selector);
+        vesting.release();
+    }
+
+    function test_cliffReleasesAccruedAmount() public {
+        vm.warp(START + CLIFF);
+        assertEq(vesting.releasable(), TOTAL / 4); // 90 of 360 days
+    }
+
+    function test_everythingVestsAtEnd() public {
+        vm.warp(START + DURATION);
+        vesting.release();
+        assertEq(token.balanceOf(beneficiary), TOTAL);
+    }
+
+    function test_onlyOwnerCanRevoke() public {
+        vm.prank(beneficiary);
+        vm.expectRevert(LinearVesting.NotOwner.selector);
+        vesting.revoke();
+    }
+
+    function test_rejectsCliffLongerThanDuration() public {
+        vm.expectRevert(LinearVesting.BadSchedule.selector);
+        new LinearVesting(IERC20(address(token)), beneficiary, START, DURATION + 1, DURATION, TOTAL);
+    }
+
+    // Regression test: an earlier draft refunded `total - released` on revoke,
+    // which took back tokens that had vested but not yet been released.
+    function test_regression_revokeKeepsVestedButUnreleased() public {
+        vm.warp(START + 180 days);
+        vesting.revoke();
+        assertEq(token.balanceOf(address(this)), TOTAL / 2);
+        vesting.release();
+        assertEq(token.balanceOf(beneficiary), TOTAL / 2);
+    }
+
+    function testFuzz_vestedNeverDecreases(uint64 t1, uint64 t2) public view {
+        t1 = uint64(bound(t1, START, START + 2 * DURATION));
+        t2 = uint64(bound(t2, t1, START + 2 * DURATION));
+        assertLe(vesting.vestedAmount(t1), vesting.vestedAmount(t2));
+    }
+
+    function testFuzz_releaseNeverExceedsTotal(uint64 elapsed) public {
+        vm.warp(START + bound(elapsed, CLIFF, 3 * DURATION));
+        vesting.release();
+        assertLe(token.balanceOf(beneficiary), TOTAL);
+        assertEq(vesting.releasable(), 0);
+    }
+}
+
+contract VestingHandler is Test {
+    LinearVesting public vesting;
+    uint256 public revokedRefund;
+
+    constructor(LinearVesting v) {
+        vesting = v;
+    }
+
+    function warp(uint256 secondsForward) external {
+        vm.warp(block.timestamp + bound(secondsForward, 1, 60 days));
+    }
+
+    function release() external {
+        if (vesting.releasable() > 0) vesting.release();
+    }
+
+    function revoke() external {
+        if (!vesting.revoked()) {
+            vm.prank(vesting.owner());
+            vesting.revoke();
+        }
+    }
+}
+
+contract LinearVestingInvariantTest is Test {
+    TestToken token;
+    LinearVesting vesting;
+    VestingHandler handler;
+    address beneficiary = makeAddr("beneficiary");
+    address treasury = makeAddr("treasury");
+    uint256 constant TOTAL = 1_000_000e18;
+
+    function setUp() public {
+        token = new TestToken();
+        vm.prank(treasury); // treasury is the owner that receives refunds
+        vesting = new LinearVesting(IERC20(address(token)), beneficiary, uint64(block.timestamp), 30 days, 365 days, TOTAL);
+        token.mint(address(vesting), TOTAL);
+        handler = new VestingHandler(vesting);
+        targetContract(address(handler));
+    }
+
+    // Every token is in exactly one place: still in the contract, released, or refunded.
+    function invariant_tokensConserved() public view {
+        assertEq(token.balanceOf(address(vesting)) + token.balanceOf(beneficiary) + token.balanceOf(treasury), TOTAL);
+    }
+
+    // The contract can always pay what the beneficiary is owed right now.
+    function invariant_solvent() public view {
+        assertGe(token.balanceOf(address(vesting)), vesting.releasable());
+    }
+
+    function invariant_releasedNeverExceedsVested() public view {
+        assertLe(vesting.released(), vesting.vestedAmount(uint64(block.timestamp)));
+    }
+}
+
+contract DeployVestingTest is Test {
+    function test_deployScriptFundsExactlyTheSchedule() public {
+        TestToken token = new TestToken();
+        DeployVesting script = new DeployVesting();
+        DeployVesting.Config memory c = DeployVesting.Config({
+            token: address(token),
+            beneficiary: makeAddr("beneficiary"),
+            start: uint64(block.timestamp),
+            cliffSeconds: 90 days,
+            duration: 360 days,
+            total: 1_000_000e18
+        });
+        LinearVesting v = script.deploy(c);
+        assertEq(token.balanceOf(address(v)), v.total());
+        assertEq(v.beneficiary(), c.beneficiary);
+        assertEq(v.cliff(), c.start + c.cliffSeconds);
+        assertEq(v.duration(), c.duration);
+    }
+}

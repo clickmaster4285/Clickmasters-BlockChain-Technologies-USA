@@ -1,0 +1,88 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { generateKeyPairSync } from "node:crypto";
+import { deflateSync } from "node:zlib";
+import { digest, issue, present, statusAt, verifyPresentation, newNonce } from "./sd-jwt-verifier.mjs";
+
+const T0 = 1_800_000_000;
+const ISS = "did:web:id.calder.example";
+const LIST = "https://id.calder.example/status/1";
+const issuer = generateKeyPairSync("ed25519");
+const holder = generateKeyPairSync("ed25519");
+const lstOf = (bytes) => Buffer.from(deflateSync(Buffer.from(bytes), { level: 9 })).toString("base64url");
+
+const credential = () =>
+  issue({
+    iss: ISS, vct: "https://calder.example/credentials/site-contractor", iat: T0, exp: T0 + 365 * 86400,
+    holderJwk: holder.publicKey.export({ format: "jwk" }),
+    status: { status_list: { idx: 5, uri: LIST } },
+    claims: { given_name: "Ana", family_name: "Reyes", birthdate: "1990-04-02",
+              certification: "high-voltage-site-work", certification_valid_until: "2027-06-30" },
+  }, issuer.privateKey);
+
+const ctx = (over = {}) => ({
+  trustedIssuers: new Map([[ISS, issuer.publicKey]]),
+  statusLists: new Map([[LIST, { bits: 1, lst: lstOf([0x00]) }]]),
+  aud: "https://portal.ridgeway.example", nonce: "n-1", now: T0 + 3600, usedNonces: new Set(), ...over,
+});
+const show = (sd, opts = {}) =>
+  present(sd, ["certification", "certification_valid_until"],
+    { aud: "https://portal.ridgeway.example", nonce: "n-1", iat: T0 + 3590, ...opts }, holder.privateKey);
+
+test("RFC 9901 disclosure digest test vector", () => {
+  assert.equal(digest("WyJfMjZiYzRMVC1hYzZxMktJNmNCVzVlcyIsICJmYW1pbHlfbmFtZSIsICJNw7ZiaXVzIl0"),
+               "X9yH0Ajrdm1Oij4tWso9UzzKJvPoDxwmuEcO3XAdRC0");
+});
+
+test("Token Status List test vectors (1-bit and 2-bit)", () => {
+  const one = [1, 0, 0, 1, 1, 1, 0, 1, 1, 1, 0, 0, 0, 1, 0, 1];
+  one.forEach((v, i) => assert.equal(statusAt({ bits: 1, lst: "eNrbuRgAAhcBXQ" }, i), v));
+  const two = [1, 2, 0, 3, 0, 1, 0, 1, 1, 2, 3, 3];
+  two.forEach((v, i) => assert.equal(statusAt({ bits: 2, lst: "eNo76fITAAPfAgc" }, i), v));
+});
+
+test("valid presentation reveals only the requested claims", () => {
+  const r = verifyPresentation(show(credential()), ctx());
+  assert.equal(r.ok, true);
+  assert.deepEqual(r.claims, { certification: "high-voltage-site-work", certification_valid_until: "2027-06-30" });
+  assert.equal(r.claims.birthdate, undefined);
+});
+
+test("a tampered disclosure is rejected", () => {
+  const p = show(credential()).split("~");
+  p[1] = Buffer.from(JSON.stringify(["salt", "certification", "anything"])).toString("base64url");
+  assert.equal(verifyPresentation(p.join("~"), ctx()).reason, "unknown_disclosure");
+});
+
+test("wrong audience, wrong nonce and stale presentations are rejected", () => {
+  assert.equal(verifyPresentation(show(credential(), { aud: "https://evil.example" }), ctx()).reason, "wrong_audience_or_nonce");
+  assert.equal(verifyPresentation(show(credential(), { nonce: "other" }), ctx()).reason, "wrong_audience_or_nonce");
+  assert.equal(verifyPresentation(show(credential(), { iat: T0 }), ctx()).reason, "stale_presentation");
+});
+
+test("replaying the same presentation fails", () => {
+  const c = ctx();
+  const p = show(credential());
+  assert.equal(verifyPresentation(p, c).ok, true);
+  assert.equal(verifyPresentation(p, c).reason, "replayed");
+});
+
+test("revoked, suspended, expired and status-unavailable credentials fail", () => {
+  assert.equal(verifyPresentation(show(credential()), ctx({ statusLists: new Map([[LIST, { bits: 1, lst: lstOf([0x20]) }]]) })).reason, "revoked");
+  assert.equal(verifyPresentation(show(credential()), ctx({ statusLists: new Map([[LIST, { bits: 2, lst: lstOf([0, 0x08]) }]]) })).reason, "suspended");
+  assert.equal(verifyPresentation(show(credential()), ctx({ now: T0 + 366 * 86400 })).reason, "expired");
+  assert.equal(verifyPresentation(show(credential()), ctx({ statusLists: new Map() })).reason, "status_unavailable");
+});
+
+test("untrusted issuer and a stolen credential without the holder key fail", () => {
+  assert.equal(verifyPresentation(show(credential()), ctx({ trustedIssuers: new Map() })).reason, "untrusted_issuer");
+  const thief = generateKeyPairSync("ed25519");
+  const stolen = present(credential(), ["certification"], { aud: "https://portal.ridgeway.example", nonce: "n-1", iat: T0 + 3590 }, thief.privateKey);
+  assert.equal(verifyPresentation(stolen, ctx()).reason, "bad_holder_signature");
+});
+
+test("nonces are random and alphanumeric", () => {
+  const a = newNonce(), b = newNonce();
+  assert.match(a, /^[0-9a-f]{32}$/);
+  assert.notEqual(a, b);
+});

@@ -227,6 +227,7 @@ Costs grow with the amount of value-moving code, the number of chains and integr
 - [Blockchain oracle integration](/process/blockchain-oracle-integration) and [cross-chain bridge architecture](/process/cross-chain-bridge-architecture) for integration risks.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks that need test evidence for risk reviews.
 - [Hardhat vs Foundry](/comparison/hardhat-vs-foundry) for choosing a test framework.
+- [Smart contract testing before deployment](/blogs/smart-contract-testing-before-deployment) for a worked test plan on one contract, with the fuzz, invariant, fork and mutation results.
 - [Grant milestone verification](/blogs/blockchain-grant-milestone-verification) for a worked example of testing approval, dispute and release logic.
 - [P2P lending servicer migration](/blogs/p2p-lending-backup-servicer-migration) for reconciliation and cutover tests when a loan portfolio changes servicers.
 - [Commodity reserve reconciliation](/blogs/commodity-tokenization-warehouse-reconciliation) for reserve-ratio, duplicate receipt, stale attestation and pause-and-recovery tests in commodity tokenization.

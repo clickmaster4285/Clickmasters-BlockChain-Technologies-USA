@@ -420,6 +420,7 @@ ClickMasters, founded in 2022, has delivered 1,000+ projects. Our blockchain exp
 - [Enterprise blockchain vendor evaluation](/resources/enterprise-blockchain-vendor-evaluation) for questions to ask any vendor, including us.
 - [Blockchain consulting](/services/blockchain-consulting) for a fit assessment before any build.
 - [Break-glass access in healthcare data exchange](/blogs/break-glass-access-healthcare-data-exchange) for emergency overrides of consent: scoped, expiring grants, FHIR AuditEvent records and post-access review.
+- [Blockchain for electronic health records](/blogs/blockchain-electronic-health-records) for verifying clinical documents, device data and medication lots that move between organizations.
 
 ## Frequently Asked Questions
 

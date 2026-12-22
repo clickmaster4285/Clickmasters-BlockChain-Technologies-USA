@@ -1,0 +1,4 @@
+export default {
+  solidity: { version: "0.8.28" },
+  test: { solidity: { fuzz: { runs: 1000 }, invariant: { runs: 256, depth: 50 } } },
+};

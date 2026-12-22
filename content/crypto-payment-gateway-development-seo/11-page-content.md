@@ -292,6 +292,7 @@ Ask these of every vendor, including us.
 
 - [How to accept crypto payments](/howto/how-to-accept-crypto-payments) for the processor-first setup most merchants need.
 - [Best crypto payment gateways](/listicles/best-crypto-payment-gateways) to compare processors before building.
+- [How crypto payment processing works](/blogs/crypto-payment-processing) for the invoice state machine, failure handling and who carries each regulated function.
 - [Blockchain for small business](/industries/blockchain-for-small-business#accepting-crypto-and-stablecoin-payments) for stablecoin payments at small-business scale.
 - [Blockchain development for fintech](/industries/blockchain-development-fintech) for stablecoin payouts, remittances and licensing in depth.
 - [Crypto wallet development](/services/crypto-wallet-development) for customer and treasury wallets.
