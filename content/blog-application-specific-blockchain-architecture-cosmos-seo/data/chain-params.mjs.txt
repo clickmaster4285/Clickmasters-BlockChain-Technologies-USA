@@ -1,0 +1,72 @@
+// Read-only snapshot of production Cosmos SDK chains via public REST (LCD) endpoints.
+// Usage: node chain-params.mjs > snapshot.json
+const CHAINS = {
+  "Cosmos Hub": "https://cosmos-rest.publicnode.com",
+  Osmosis: "https://osmosis-rest.publicnode.com",
+  dYdX: "https://dydx-rest.publicnode.com",
+  Celestia: "https://celestia-rest.publicnode.com",
+  Neutron: "https://neutron-rest.publicnode.com",
+  Injective: "https://injective-rest.publicnode.com",
+  Noble: "https://noble-rest.publicnode.com",
+  Akash: "https://akash-rest.publicnode.com",
+};
+
+const get = async (base, path) => {
+  try {
+    const r = await fetch(base + path, { headers: { accept: "application/json" }, signal: AbortSignal.timeout(20000) });
+    if (!r.ok) return { _err: r.status };
+    return await r.json();
+  } catch (e) {
+    return { _err: String(e.message || e) };
+  }
+};
+
+const out = { takenAt: new Date().toISOString(), chains: {} };
+for (const [name, base] of Object.entries(CHAINS)) {
+  const c = {};
+  const ni = await get(base, "/cosmos/base/tendermint/v1beta1/node_info");
+  c.chainId = ni.default_node_info?.network ?? ni._err;
+  c.appVersion = ni.application_version?.version;
+  c.cosmosSdk = ni.application_version?.cosmos_sdk_version;
+  c.cometbft = ni.default_node_info?.version;
+  const deps = ni.application_version?.build_deps || [];
+  const dep = (p) => deps.find((d) => d.path === p)?.version;
+  c.ibcGo = dep("github.com/cosmos/ibc-go/v10") || dep("github.com/cosmos/ibc-go/v8") || dep("github.com/cosmos/ibc-go/v7") || dep("github.com/cosmos/ibc-go/v9");
+  c.wasmd = dep("github.com/CosmWasm/wasmd");
+  const mv = await get(base, "/cosmos/upgrade/v1beta1/module_versions");
+  c.modules = mv.module_versions?.map((m) => m.name) ?? mv._err;
+  const sp = await get(base, "/cosmos/staking/v1beta1/params");
+  c.staking = sp.params ? { unbonding_time: sp.params.unbonding_time, max_validators: sp.params.max_validators, bond_denom: sp.params.bond_denom } : sp._err;
+  const sl = await get(base, "/cosmos/slashing/v1beta1/params");
+  c.slashing = sl.params ?? sl._err;
+  const gv = await get(base, "/cosmos/gov/v1/params/tallying");
+  c.gov = gv.params ? { voting_period: gv.params.voting_period, expedited_voting_period: gv.params.expedited_voting_period, quorum: gv.params.quorum, threshold: gv.params.threshold, veto: gv.params.veto_threshold } : gv._err;
+  const cp = await get(base, "/cosmos/consensus/v1/params");
+  c.consensus = cp.params ? { block: cp.params.block, evidence: cp.params.evidence, abci: cp.params.abci, feature: cp.params.feature } : cp._err;
+  const bonded = await get(base, "/cosmos/staking/v1beta1/validators?status=BOND_STATUS_BONDED&pagination.limit=1&pagination.count_total=true");
+  c.bondedValidators = bonded.pagination?.total ?? bonded._err;
+  const latest = await get(base, "/cosmos/base/tendermint/v1beta1/blocks/latest");
+  const h = Number(latest.block?.header?.height);
+  if (h) {
+    const old = await get(base, `/cosmos/base/tendermint/v1beta1/blocks/${h - 1000}`);
+    const t1 = Date.parse(latest.block.header.time);
+    const t0 = Date.parse(old.block?.header?.time);
+    c.height = h;
+    c.avgBlockSeconds1000 = t0 ? +((t1 - t0) / 1000 / 1000).toFixed(2) : old._err;
+  }
+  const cl = await get(base, "/ibc/core/client/v1/client_states?pagination.limit=200");
+  const tm = (cl.client_states || []).filter((x) => x.client_state?.["@type"]?.includes("tendermint"));
+  c.ibcClients = cl.client_states ? cl.client_states.length : cl._err;
+  c.ibcTendermintClientsSample = tm.slice(0, 200).map((x) => ({
+    id: x.client_id,
+    chain: x.client_state.chain_id,
+    trusting: x.client_state.trusting_period,
+    unbonding: x.client_state.unbonding_period,
+    maxClockDrift: x.client_state.max_clock_drift,
+  }));
+  const ch = await get(base, "/ibc/core/channel/v1/channels?pagination.limit=1&pagination.count_total=true");
+  c.ibcChannels = ch.pagination?.total ?? ch._err;
+  out.chains[name] = c;
+  console.error(name, "done");
+}
+console.log(JSON.stringify(out, null, 1));

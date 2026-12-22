@@ -133,6 +133,7 @@ Our [blockchain case studies](/case-studies) and [example engagements](/example-
 
 - [The ClickMasters difference](/services/clickmasters-difference) for what to expect from a blockchain development partner.
 - [Blockchain testing services](/services/blockchain-qa-testing-strategy) for test strategy and methods.
+- [Release gates for smart contracts](/blogs/smart-contract-testing-before-deployment) for the evidence to check before mainnet, shown on a worked example.
 - [Smart contract audit process](/process/smart-contract-audit-process) for audit preparation and fixes.
 - [Blockchain advisory and security](/services/blockchain-advisory-security) for key management, reviews and incident response.
 - [Blockchain engineering](/services/blockchain-engineering) for everything we build.

@@ -1,0 +1,26 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.24;
+
+import {Script} from "forge-std/Script.sol";
+import {LinearVesting, IERC20} from "../contracts/LinearVesting.sol";
+
+interface IMintable {
+    function mint(address to, uint256 amount) external;
+}
+
+contract DeployVesting is Script {
+    struct Config {
+        address token;
+        address beneficiary;
+        uint64 start;
+        uint64 cliffSeconds;
+        uint64 duration;
+        uint256 total;
+    }
+
+    // The script and the tests call the same function, so the tests check what will really be deployed.
+    function deploy(Config memory c) public returns (LinearVesting v) {
+        v = new LinearVesting(IERC20(c.token), c.beneficiary, c.start, c.cliffSeconds, c.duration, c.total);
+        IMintable(c.token).mint(address(v), c.total); // funding step; on mainnet this is a transfer from treasury
+    }
+}

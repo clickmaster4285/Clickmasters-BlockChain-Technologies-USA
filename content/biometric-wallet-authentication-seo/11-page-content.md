@@ -201,6 +201,7 @@ Passkey support for an existing smart account, recovery modules and the number o
 - [Crypto wallet key management](/process/crypto-wallet-key-management) for key ceremonies, backups and rotation.
 - [Custodial vs non-custodial wallets](/comparison/custodial-vs-non-custodial-wallet) for the custody decision.
 - [Seedless crypto wallet architecture](/blogs/seedless-crypto-wallet-architecture) for combining passkey signers with recovery keys, guardians and spending limits.
+- [How decentralized identity works](/blogs/how-decentralized-identity-works) for DIDs, verifiable credentials, selective disclosure and wallet sign-in beyond device unlock.
 
 ## FAQ
 

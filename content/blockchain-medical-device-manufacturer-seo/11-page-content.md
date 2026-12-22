@@ -293,6 +293,7 @@ What moves the cost: how many partners sign records, how many systems connect (Q
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks outside life sciences.
 - [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) for the network layer.
 - [Validating device traceability data before blockchain integration](/blogs/medical-device-traceability-data-validation) for UDI, supplier lot, genealogy and distribution checks.
+- [Verifying device data in electronic health records](/blogs/blockchain-electronic-health-records) for UDI-linked device identity, signed observations and calibration history across hospitals and service providers.
 
 ## FAQ
 

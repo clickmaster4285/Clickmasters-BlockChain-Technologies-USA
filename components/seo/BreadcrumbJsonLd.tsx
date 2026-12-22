@@ -89,6 +89,7 @@ const UPPERCASE_WORDS = new Set([
 
 const WORD_OVERRIDES: Record<string, string> = {
   defi: "DeFi",
+  gamefi: "GameFi",
   dapp: "dApp",
   dapps: "dApps",
   nfts: "NFTs",

@@ -243,6 +243,7 @@ If you would rather hire your own engineers, see [hire blockchain developers](/h
 - [Blockchain QA and testing services](/services/blockchain-qa-testing-strategy) for audit-readiness testing.
 - [Cross-chain bridge architecture](/process/cross-chain-bridge-architecture) for products that span networks.
 - [Blockchain consensus mechanisms](/process/blockchain-consensus-mechanisms) for how network choice affects finality.
+- [Application-specific blockchain architecture on Cosmos](/blogs/application-specific-blockchain-architecture-cosmos) for modules, validators, genesis, IBC and upgrades, with data from six live chains.
 - [Blockchain solutions by use case](/solution) for problems organized by industry and stage.
 - [Illustrative blockchain case studies](/case-studies) for example engagements by industry; they are illustrative, not verified client results.
 

@@ -225,6 +225,7 @@ You get a written scope and estimate after a first call.
 - [Blockchain development for gaming](/industries/blockchain-development-gaming) for the industry overview, store rules and US law.
 - [GameFi vs traditional gaming](/comparison/gamefi-vs-traditional-gaming) for how the money models compare.
 - [GameFi smart contract suite](/services/gamefi-smart-contract-suite) for item, crafting and tournament contracts.
+- [GameFi tokenomics: a worked economy model](/blogs/gamefi-tokenomics-economy-model) for three reward designs modelled and stress-tested, and a tested reward contract.
 - [Token burn mechanisms](/services/token-burn-mechanisms) for burn and buyback sinks.
 - [NFT game asset royalties](/services/nft-game-asset-royalties) for creator fees on item resales.
 - [How to integrate Chainlink VRF](/howto/how-to-integrate-chainlink-vrf) for provable randomness in drops and crafting.

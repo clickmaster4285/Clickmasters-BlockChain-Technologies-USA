@@ -292,6 +292,7 @@ Costs rise with the value at risk, the number of chains and integrations, custod
 - [Hire blockchain developers](/hire) for dedicated engineers and teams.
 - [DeFi protocol security](/process/defi-protocol-security) for attack patterns specific to DeFi.
 - [Blockchain vs a traditional database](/comparison/blockchain-vs-traditional-database) if you are still deciding whether you need a blockchain.
+- [Recovering a permissioned network after a compromise](/blogs/permissioned-blockchain-disaster-recovery) for revoking Fabric identities, replacing validators and separating recovery privileges.
 
 ## Frequently Asked Questions
 

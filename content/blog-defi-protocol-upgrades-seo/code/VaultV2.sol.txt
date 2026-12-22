@@ -1,0 +1,83 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.28;
+
+import {Initializable} from "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol";
+import {UUPSUpgradeable} from "@openzeppelin/contracts-upgradeable/proxy/utils/UUPSUpgradeable.sol";
+import {OwnableUpgradeable} from "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol";
+
+/// Illustrative only. Adds a withdrawal fee. The new field is APPENDED to the
+/// namespaced struct, and set once by a reinitializer during the upgrade call.
+/// @custom:oz-upgrades-from VaultV1
+contract VaultV2 is Initializable, UUPSUpgradeable, OwnableUpgradeable {
+    /// @custom:storage-location erc7201:example.vault.main
+    struct VaultStorage {
+        mapping(address => uint256) balances;
+        uint256 totalDeposits;
+        uint16 withdrawFeeBps; // new in v2: appended, never inserted
+        uint256 feesAccrued; // new in v2
+    }
+
+    bytes32 private constant VAULT_STORAGE =
+        0x759bc706db29959a8b5020bef2e82530d74b2d1169e95ce6eb268dd3abdd0b00;
+    uint16 public constant MAX_FEE_BPS = 100; // 1%
+
+    function _s() internal pure returns (VaultStorage storage $) {
+        assembly {
+            $.slot := VAULT_STORAGE
+        }
+    }
+
+    /// @custom:oz-upgrades-unsafe-allow constructor
+    constructor() {
+        _disableInitializers();
+    }
+
+    /// For fresh deployments of v2 (tests, new chains).
+    function initialize(address timelock, uint16 feeBps) external initializer {
+        __Ownable_init(timelock);
+        _setFee(feeBps);
+    }
+
+    /// For the live proxy: runs once, inside upgradeToAndCall.
+    function initializeV2(uint16 feeBps) external reinitializer(2) onlyOwner {
+        _setFee(feeBps);
+    }
+
+    function _setFee(uint16 feeBps) private {
+        require(feeBps <= MAX_FEE_BPS, "fee too high");
+        _s().withdrawFeeBps = feeBps;
+    }
+
+    function deposit() external payable {
+        _s().balances[msg.sender] += msg.value;
+        _s().totalDeposits += msg.value;
+    }
+
+    function withdraw(uint256 amount) external {
+        VaultStorage storage $ = _s();
+        $.balances[msg.sender] -= amount;
+        $.totalDeposits -= amount;
+        uint256 fee = (amount * $.withdrawFeeBps) / 10_000;
+        $.feesAccrued += fee;
+        (bool ok, ) = msg.sender.call{value: amount - fee}("");
+        require(ok, "transfer failed");
+    }
+
+    function balanceOf(address a) external view returns (uint256) {
+        return _s().balances[a];
+    }
+
+    function totalDeposits() external view returns (uint256) {
+        return _s().totalDeposits;
+    }
+
+    function withdrawFeeBps() external view returns (uint16) {
+        return _s().withdrawFeeBps;
+    }
+
+    function version() external pure returns (string memory) {
+        return "2.0.0";
+    }
+
+    function _authorizeUpgrade(address) internal override onlyOwner {}
+}

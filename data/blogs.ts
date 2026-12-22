@@ -1512,6 +1512,292 @@ export const blogs: BlogMeta[] = [
       },
     ],
   },
+  {
+    slug: "perpetual-dex-liquidation-engine",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-22",
+    readMinutes: 24,
+    excerpt:
+      "How a perpetual DEX risk engine, liquidation engine and execution layer work together: margin math, partial liquidation, insurance fund, ADL, oracles and MEV.",
+    services: [
+      {
+        label: "DeFi Perpetuals Architecture",
+        href: "/services/defi-perpetuals-architecture",
+        desc: "Pool and order-book perpetual designs.",
+      },
+      {
+        label: "Liquidation Bot Architecture",
+        href: "/services/defi-liquidation-bot-architecture",
+        desc: "Keepers, simulation and private submission.",
+      },
+      {
+        label: "DeFi MEV Protection",
+        href: "/services/defi-mev-protection",
+        desc: "Commit-reveal, private routing, slippage bounds.",
+      },
+    ],
+  },
+  {
+    slug: "blockchain-electronic-health-records",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-22",
+    readMinutes: 17,
+    excerpt:
+      "How blockchain supports electronic health records without storing them: off-chain records, on-chain proofs, FHIR Provenance, device data and medication lots.",
+    services: [
+      {
+        label: "Healthcare Data Exchange Blockchain",
+        href: "/services/healthcare-data-exchange-blockchain",
+        desc: "Consent, record locators, audit anchoring.",
+      },
+      {
+        label: "Blockchain for Medical Device Manufacturers",
+        href: "/services/blockchain-medical-device-manufacturer",
+        desc: "UDI, device history and recall tracing.",
+      },
+      {
+        label: "Pharmaceutical Blockchain",
+        href: "/services/blockchain-development-pharmaceutical",
+        desc: "DSCSA tracing and GMP records.",
+      },
+    ],
+  },
+  {
+    slug: "permissioned-blockchain-disaster-recovery",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-22",
+    readMinutes: 24,
+    excerpt:
+      "How to recover a Fabric or Besu network after node, region or credential failure without forking the ledger: backups, quorum, key revocation and drills.",
+    services: [
+      {
+        label: "Blockchain Disaster Recovery Planning",
+        href: "/services/blockchain-disaster-recovery-planning",
+        desc: "Recovery targets, key recovery and drills.",
+      },
+      {
+        label: "Blockchain Advisory and Security",
+        href: "/services/blockchain-advisory-security",
+        desc: "Architecture, key and governance reviews.",
+      },
+      {
+        label: "Blockchain Maintenance and Support",
+        href: "/services/blockchain-post-launch-support",
+        desc: "Monitoring, upgrades and incident handling.",
+      },
+    ],
+  },
+  {
+    slug: "smart-contract-testing-before-deployment",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-22",
+    readMinutes: 20,
+    excerpt:
+      "A worked smart contract test plan for one vesting contract: unit, fuzz and invariant tests, a mainnet fork test, deployment script tests and release gates.",
+    services: [
+      {
+        label: "Blockchain QA and Testing Strategy",
+        href: "/services/blockchain-qa-testing-strategy",
+        desc: "Fuzz, invariant, fork and wallet testing.",
+      },
+      {
+        label: "Smart Contract Development",
+        href: "/services/smart-contract-development",
+        desc: "Contracts built with tests from day one.",
+      },
+      {
+        label: "Blockchain Quality and Outcomes",
+        href: "/services/blockchain-quality-outcomes",
+        desc: "Quality gates and measurable outcomes.",
+      },
+    ],
+  },
+  {
+    slug: "gamefi-tokenomics-economy-model",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-22",
+    readMinutes: 22,
+    excerpt:
+      "One hypothetical game, three reward designs: a worked GameFi tokenomics model with stress tests, token sinks, emission budgets and a tested reward contract.",
+    services: [
+      {
+        label: "GameFi Development Company",
+        href: "/services/gamefi-development-company",
+        desc: "Game economies, item contracts and wallets.",
+      },
+      {
+        label: "Sustainable Play-to-Earn Design",
+        href: "/services/sustainable-play-to-earn-design",
+        desc: "Reward budgets, sinks and stress tests.",
+      },
+      {
+        label: "GameFi Smart Contract Suite",
+        href: "/services/gamefi-smart-contract-suite",
+        desc: "Token, NFT, staking and tournament contracts.",
+      },
+    ],
+  },
+  {
+    slug: "application-specific-blockchain-architecture-cosmos",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-22",
+    readMinutes: 23,
+    excerpt:
+      "How application-specific blockchains are designed on Cosmos, with live data from six production chains and a worked enterprise architecture example.",
+    services: [
+      {
+        label: "Cosmos SDK Appchain Development",
+        href: "/services/cosmos-sdk-appchain-development",
+        desc: "Custom modules, validators and IBC.",
+      },
+      {
+        label: "Blockchain Engineering",
+        href: "/services/blockchain-engineering",
+        desc: "Architecture through to operations.",
+      },
+      {
+        label: "Enterprise Blockchain Solutions",
+        href: "/services/enterprise-blockchain-solutions",
+        desc: "Consortium networks and integration.",
+      },
+    ],
+  },
+  {
+    slug: "how-tokenized-commodities-work",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-22",
+    readMinutes: 30,
+    excerpt:
+      "How tokenized commodities work: what the holder owns, custody and verification, minting, transfer rules, redemption minimums and when tranches apply.",
+    services: [
+      {
+        label: "Commodity Tokenization",
+        href: "/services/commodity-tokenization",
+        desc: "Custodian-backed tokens, reserves and redemption.",
+      },
+      {
+        label: "Asset Tokenization Platform",
+        href: "/services/asset-tokenization-platform",
+        desc: "Onboarding, ownership registers and transfer rules.",
+      },
+      {
+        label: "Multi-Tranche Tokenization",
+        href: "/services/asset-tokenization-multi-tranche-architecture",
+        desc: "Senior and junior tranches, waterfalls and triggers.",
+      },
+    ],
+  },
+  {
+    slug: "defi-protocol-upgrades",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-22",
+    readMinutes: 24,
+    excerpt:
+      "How to ship DeFi protocol upgrades safely: upgrade vs migrate vs fork, integrator impact, tested storage checks, governance, fork simulation and rollback.",
+    services: [
+      {
+        label: "DeFi Protocol Upgradeability",
+        href: "/services/defi-protocol-upgradeability",
+        desc: "UUPS proxies, timelocks and governed upgrades.",
+      },
+      {
+        label: "Smart Contract Upgrade Patterns",
+        href: "/services/smart-contract-upgrade-patterns",
+        desc: "UUPS, transparent, beacon and ERC-7201 storage.",
+      },
+      {
+        label: "DeFi Protocol Fork Analysis",
+        href: "/services/defi-protocol-fork-analysis",
+        desc: "What a fork inherits and what to re-audit.",
+      },
+    ],
+  },
+  {
+    slug: "crypto-payment-processing",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-22",
+    readMinutes: 25,
+    excerpt:
+      "How crypto payment processing works: invoice states, confirmations and reorgs, underpayments, settlement, refunds, who carries KYC/AML, tax records, security.",
+    services: [
+      {
+        label: "Crypto Payment Gateway Development",
+        href: "/services/crypto-payment-gateway-development",
+        desc: "Checkout, confirmation rules, settlement and refunds.",
+      },
+      {
+        label: "Crypto Exchange KYC Integration",
+        href: "/services/crypto-exchange-kyc-aml",
+        desc: "Identity verification and onboarding for platforms.",
+      },
+      {
+        label: "Crypto Tax Reporting Integration",
+        href: "/services/crypto-tax-reporting-integration",
+        desc: "Form 1099-DA records and tax data pipelines.",
+      },
+    ],
+  },
+  {
+    slug: "blockchain-data-sharing-marketplace",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-22",
+    readMinutes: 25,
+    excerpt:
+      "Blockchain data sharing for data marketplaces: on-chain vs off-chain, catalogs, ODRL licences, provenance, access grants, revocation and audit logs.",
+    services: [
+      {
+        label: "Blockchain Data Marketplace Platform",
+        href: "/services/blockchain-data-marketplace-platform",
+        desc: "Licences, payments and compute-to-data access.",
+      },
+      {
+        label: "Enterprise Blockchain Solutions",
+        href: "/services/enterprise-blockchain-solutions",
+        desc: "Permissioned ledgers, governance, ERP and identity.",
+      },
+      {
+        label: "Blockchain Engineering",
+        href: "/services/blockchain-engineering",
+        desc: "Architecture, contracts, indexers and operations.",
+      },
+    ],
+  },
+  {
+    slug: "how-decentralized-identity-works",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-22",
+    readMinutes: 24,
+    excerpt:
+      "How decentralized identity works: DIDs, verifiable credentials, selective disclosure, revocation, wallet sign-in and what belongs on-chain.",
+    services: [
+      {
+        label: "Biometric Wallet Authentication",
+        href: "/services/biometric-wallet-authentication",
+        desc: "Passkeys, device-bound keys and recovery.",
+      },
+      {
+        label: "Crypto Wallet Development",
+        href: "/services/crypto-wallet-development",
+        desc: "Wallet apps, key management and smart accounts.",
+      },
+      {
+        label: "Blockchain Engineering",
+        href: "/services/blockchain-engineering",
+        desc: "Issuer, verifier, DID and registry services.",
+      },
+    ],
+  },
 ];
 
 export const getBlogBySlug = (slug: string) =>

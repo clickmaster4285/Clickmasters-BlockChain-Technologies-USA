@@ -12915,7 +12915,7 @@ const mdServices = [
         heading:
           "H1: DeFi Perpetuals Protocol Architecture — GLP Pool Model and Order Book Hybrid",
         content:
-          "**H2: Perpetual futures allow traders to maintain leveraged positions indefinitely. DeFi perpetuals handle $10B+ in daily volume. Here is the two dominant architectures: GLP pool model (GMX) and off-chain order book with on-chain settlement (dYdX).*",
+          "**H2: Perpetual futures allow traders to maintain leveraged positions indefinitely. Here is the two dominant architectures: GLP pool model (GMX) and off-chain order book with on-chain settlement (dYdX).*",
       },
       {
         heading: "Architecture 1: GLP Pool Model (GMX)",
@@ -13644,7 +13644,7 @@ const mdServices = [
         heading:
           "H1: DeFi Liquidation Bot Architecture — Building a Production Keeper That Earns Real Revenue",
         content:
-          "**H2: Liquidation bots (keepers) earn the liquidation bonus on undercollateralized positions — typically 5–15% of the collateral. A well-built keeper earns $10,000–$500,000/month in liquid markets. Here is the complete production architecture.*",
+          "**H2: Liquidation bots (keepers) earn the liquidation bonus on undercollateralized positions — typically 5–15% of the collateral. Revenue depends on market volatility, gas costs and competition from other keepers. Here is the complete production architecture.*",
       },
       {
         heading: "What a Liquidation Keeper Does",

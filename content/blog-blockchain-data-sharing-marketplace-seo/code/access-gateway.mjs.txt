@@ -1,0 +1,69 @@
+// Illustrative only: not production code, not audited. Node.js 20+, no dependencies.
+import { createHash, createHmac, timingSafeEqual } from "node:crypto";
+
+const sha256 = (...parts) => createHash("sha256").update(Buffer.concat(parts)).digest();
+
+// Licence records come from indexed contract events (granted, revoked). Times are Unix seconds.
+export function licenceStatus(lic, { buyer, datasetId, version, now }) {
+  if (!lic || lic.buyer !== buyer || lic.datasetId !== datasetId) return "no_licence";
+  if (!lic.versions.includes(version)) return "version_not_licensed";
+  if (lic.revokedAt !== undefined && lic.revokedAt <= now) return "revoked";
+  if (now >= lic.expiresAt) return "expired";
+  return "ok";
+}
+
+// Issue a short-lived grant bound to one buyer, dataset version and licence.
+export function issueGrant(secret, lic, req, ttl = 900) {
+  const status = licenceStatus(lic, req);
+  if (status !== "ok") return { status };
+  const exp = Math.min(req.now + ttl, lic.expiresAt); // never outlives the licence
+  const claims = { sub: req.buyer, ds: req.datasetId, v: req.version, lic: lic.id, exp };
+  const body = Buffer.from(JSON.stringify(claims)).toString("base64url");
+  const sig = createHmac("sha256", secret).update(body).digest("base64url");
+  return { status, token: `${body}.${sig}`, exp };
+}
+
+// Delivery API check. Revocation is re-checked here because a grant issued
+// before a revocation would otherwise stay usable until it expires.
+export function checkGrant(secret, token, { datasetId, version, now, revoked }) {
+  const [body, sig] = String(token).split(".");
+  if (!body || !sig) return { ok: false, reason: "malformed" };
+  const expected = createHmac("sha256", secret).update(body).digest();
+  const given = Buffer.from(sig, "base64url");
+  if (given.length !== expected.length || !timingSafeEqual(given, expected))
+    return { ok: false, reason: "bad_signature" };
+  const c = JSON.parse(Buffer.from(body, "base64url").toString("utf8"));
+  if (now >= c.exp) return { ok: false, reason: "expired" };
+  if (c.ds !== datasetId || c.v !== version) return { ok: false, reason: "wrong_dataset" };
+  if (revoked.has(c.lic)) return { ok: false, reason: "revoked" };
+  return { ok: true, buyer: c.sub, licence: c.lic };
+}
+
+// Append-only access log: each entry commits to the one before it.
+export function appendLog(log, event) {
+  const prev = log.length ? log[log.length - 1].hash : "0".repeat(64);
+  const entry = { ...event, prev };
+  entry.hash = sha256(Buffer.from(JSON.stringify(entry))).toString("hex");
+  log.push(entry);
+  return entry;
+}
+
+export function verifyLog(log) {
+  let prev = "0".repeat(64);
+  for (const { hash, ...rest } of log) {
+    if (rest.prev !== prev) return false;
+    if (sha256(Buffer.from(JSON.stringify(rest))).toString("hex") !== hash) return false;
+    prev = hash;
+  }
+  return true;
+}
+
+// Merkle tree hash as defined in RFC 9162 section 2.1.1, so one root per batch
+// of log entries can be anchored on-chain instead of every entry.
+export function merkleRoot(leaves) {
+  if (leaves.length === 0) return sha256(Buffer.alloc(0));
+  if (leaves.length === 1) return sha256(Buffer.from([0x00]), leaves[0]);
+  let k = 1;
+  while (k * 2 < leaves.length) k *= 2;
+  return sha256(Buffer.from([0x01]), merkleRoot(leaves.slice(0, k)), merkleRoot(leaves.slice(k)));
+}

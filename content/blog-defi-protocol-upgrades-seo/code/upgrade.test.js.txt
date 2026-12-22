@@ -1,0 +1,91 @@
+const { expect } = require("chai");
+const { ethers, network } = require("hardhat");
+
+// ERC-1967 implementation slot: keccak256("eip1967.proxy.implementation") - 1
+const IMPL_SLOT =
+  "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc";
+const DELAY = 2 * 24 * 60 * 60; // 2-day timelock (a choice, not a rule)
+
+async function implOf(proxy) {
+  const raw = await ethers.provider.getStorage(await proxy.getAddress(), IMPL_SLOT);
+  return ethers.getAddress("0x" + raw.slice(26));
+}
+
+describe("Governed UUPS upgrade: VaultV1 -> VaultV2", function () {
+  let multisig, alice, bob, attacker, timelock, vault, v2Impl;
+
+  beforeEach(async function () {
+    [multisig, alice, bob, attacker] = await ethers.getSigners();
+
+    // Timelock: the multisig proposes and executes; no admin bypass.
+    const Timelock = await ethers.getContractFactory("TimelockController");
+    timelock = await Timelock.deploy(DELAY, [multisig.address], [multisig.address], ethers.ZeroAddress);
+
+    // v1 behind an ERC-1967 proxy, owned by the timelock.
+    const V1 = await ethers.getContractFactory("VaultV1");
+    const v1Impl = await V1.deploy();
+    const Proxy = await ethers.getContractFactory("ERC1967Proxy");
+    const init = V1.interface.encodeFunctionData("initialize", [await timelock.getAddress()]);
+    const proxy = await Proxy.deploy(await v1Impl.getAddress(), init);
+    vault = V1.attach(await proxy.getAddress());
+
+    // Live state before the upgrade.
+    await vault.connect(alice).deposit({ value: ethers.parseEther("10") });
+    await vault.connect(bob).deposit({ value: ethers.parseEther("4") });
+
+    v2Impl = await (await ethers.getContractFactory("VaultV2")).deploy();
+  });
+
+  async function scheduleUpgrade(feeBps) {
+    const V2 = await ethers.getContractFactory("VaultV2");
+    const initV2 = V2.interface.encodeFunctionData("initializeV2", [feeBps]);
+    const data = vault.interface.encodeFunctionData("upgradeToAndCall", [await v2Impl.getAddress(), initV2]);
+    const target = await vault.getAddress();
+    const salt = ethers.id("vault-v2.0.0");
+    await timelock.connect(multisig).schedule(target, 0, data, ethers.ZeroHash, salt, DELAY);
+    return { target, data, salt };
+  }
+
+  it("cannot be executed before the delay", async function () {
+    const { target, data, salt } = await scheduleUpgrade(30);
+    await expect(
+      timelock.connect(multisig).execute(target, 0, data, ethers.ZeroHash, salt),
+    ).to.be.revertedWithCustomError(timelock, "TimelockUnexpectedOperationState");
+  });
+
+  it("upgrades after the delay and preserves state", async function () {
+    const before = { alice: await vault.balanceOf(alice), total: await vault.totalDeposits() };
+    const { target, data, salt } = await scheduleUpgrade(30);
+    await network.provider.send("evm_increaseTime", [DELAY]);
+    await network.provider.send("evm_mine");
+    await timelock.connect(multisig).execute(target, 0, data, ethers.ZeroHash, salt);
+
+    const v2 = (await ethers.getContractFactory("VaultV2")).attach(target);
+    expect(await implOf(vault)).to.equal(await v2Impl.getAddress());
+    expect(await v2.version()).to.equal("2.0.0");
+    expect(await v2.balanceOf(alice)).to.equal(before.alice);
+    expect(await v2.totalDeposits()).to.equal(before.total);
+    expect(await v2.withdrawFeeBps()).to.equal(30);
+    expect(await v2.owner()).to.equal(await timelock.getAddress());
+
+    // The reinitializer ran inside the upgrade and cannot run again.
+    await expect(v2.connect(attacker).initializeV2(100)).to.be.revertedWithCustomError(v2, "InvalidInitialization");
+
+    // New behaviour works on old balances: 0.3% fee on 1 ETH.
+    const bal0 = await ethers.provider.getBalance(alice);
+    const tx = await v2.connect(alice).withdraw(ethers.parseEther("1"));
+    const r = await tx.wait();
+    const gas = r.gasUsed * r.gasPrice;
+    expect((await ethers.provider.getBalance(alice)) - bal0 + gas).to.equal(ethers.parseEther("0.997"));
+  });
+
+  it("rejects upgrades not sent by the timelock", async function () {
+    await expect(
+      vault.connect(attacker).upgradeToAndCall(await v2Impl.getAddress(), "0x"),
+    ).to.be.revertedWithCustomError(vault, "OwnableUnauthorizedAccount");
+  });
+
+  it("locks the implementation contract itself", async function () {
+    await expect(v2Impl.initialize(attacker.address, 0)).to.be.revertedWithCustomError(v2Impl, "InvalidInitialization");
+  });
+});

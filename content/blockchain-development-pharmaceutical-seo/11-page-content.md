@@ -194,6 +194,7 @@ What moves the cost: the number of trading partners and their EPCIS versions, ho
 - [Blockchain for food safety](/services/blockchain-development-food-safety) for FSMA 204 traceability records.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks outside life sciences.
 - [Smart contract audit process](/process/smart-contract-audit-process) for how contracts and chaincode are reviewed before launch.
+- [Connecting medication lots to patient records](/blogs/blockchain-electronic-health-records) for linking DSCSA product identifiers to administration records during a recall.
 
 ## FAQ
 

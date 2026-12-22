@@ -243,7 +243,7 @@ IBC works only while relayers run. Current IBC releases no longer include on-cha
 - **Monitoring:** alerts on packet backlogs.
 - **Light-client refreshes before expiry:** an expired client freezes the connection until governance intervenes.
 
-When packets stick, time out or a client expires, our [IBC relayer troubleshooting guide](/blogs/ibc-relayer-troubleshooting) walks through the diagnosis step by step.
+When packets stick, time out or a client expires, our [IBC relayer troubleshooting guide](/blogs/ibc-relayer-troubleshooting) walks through the diagnosis step by step. For how six live chains configure modules, validators, governance and IBC trusting periods, see our guide to [application-specific blockchain architecture on Cosmos](/blogs/application-specific-blockchain-architecture-cosmos).
 
 ### IBC vs traditional bridges
 

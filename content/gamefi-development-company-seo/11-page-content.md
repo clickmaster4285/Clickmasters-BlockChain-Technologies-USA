@@ -293,6 +293,7 @@ Ask these of every vendor, including us.
 - [GameFi vs traditional gaming](/comparison/gamefi-vs-traditional-gaming) for the economic model comparison.
 - [GameFi development FAQ](/faqs/gamefi-development-faq) for short definitions.
 - [GameFi security](/blogs/gamefi-security) for the exploits that have hit blockchain games and the controls that prevent them.
+- [GameFi tokenomics](/blogs/gamefi-tokenomics-economy-model) for a worked economy model, stress tests and the reward contract that enforces the budget.
 
 ## FAQ
 

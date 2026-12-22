@@ -1,0 +1,198 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.28;
+
+import {IERC20} from "@openzeppelin/contracts/token/ERC20/IERC20.sol";
+import {ERC20Burnable} from "@openzeppelin/contracts/token/ERC20/extensions/ERC20Burnable.sol";
+import {SafeERC20} from "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol";
+import {AccessControl} from "@openzeppelin/contracts/access/AccessControl.sol";
+import {Pausable} from "@openzeppelin/contracts/utils/Pausable.sol";
+import {EIP712} from "@openzeppelin/contracts/utils/cryptography/EIP712.sol";
+import {ECDSA} from "@openzeppelin/contracts/utils/cryptography/ECDSA.sol";
+
+/// @notice Holds a fixed reward reserve and pays it out under a sink-linked budget.
+/// Example code for an article: not audited, not production-ready.
+contract RewardController is AccessControl, Pausable, EIP712 {
+    using SafeERC20 for IERC20;
+
+    bytes32 public constant PARAM_ROLE = keccak256("PARAM_ROLE"); // economy multisig
+    bytes32 public constant GUARDIAN_ROLE = keccak256("GUARDIAN_ROLE"); // anti-fraud team: forfeits
+    bytes32 public constant PAUSER_ROLE = keccak256("PAUSER_ROLE"); // on-call: pause only
+    bytes32 private constant CLAIM_TYPEHASH = keccak256("Claim(address player,uint256 epoch,uint256 amount)");
+
+    uint256 public constant MAX_STEP_BPS = 2_000; // a parameter moves at most 20% per change
+    uint256 public constant PARAM_DELAY = 2 days;
+
+    struct Params {
+        uint256 maxBudget; // hard ceiling on one epoch's rewards
+        uint256 sinkLinkBps; // share of last epoch's sink spending that funds this epoch
+        uint256 accountCap; // most one account can claim per epoch
+        address signer; // game server key that signs activity vouchers
+    }
+
+    struct Pending {
+        uint128 amount;
+        uint64 unlockAt;
+    }
+
+    ERC20Burnable public immutable token;
+    uint256 public immutable start;
+    uint256 public immutable epochLength;
+    uint256 public immutable bootstrap; // launch allowance in epoch 0, falling linearly to zero
+    uint256 public immutable bootstrapEpochs;
+    uint256 public immutable lockPeriod;
+    uint256 public immutable burnBps; // share of sink spending burned; the rest stays in the reserve
+    uint256 public immutable claimWindow; // epochs after an epoch ends during which it can be claimed
+
+    Params public params;
+    Params public queued;
+    uint256 public queuedAt; // 0 = nothing queued
+
+    mapping(uint256 epoch => uint256) public sinks;
+    mapping(uint256 epoch => uint256) public claimed;
+    mapping(uint256 epoch => mapping(address player => bool)) public hasClaimed;
+    mapping(address player => mapping(uint256 epoch => Pending)) public pending;
+    uint256 public totalPending;
+
+    event Spent(address indexed player, uint256 indexed epoch, uint256 amount, uint256 burned);
+    event Claimed(address indexed player, uint256 indexed epoch, uint256 amount, uint256 unlockAt);
+    event Released(address indexed player, uint256 indexed epoch, uint256 amount);
+    event Forfeited(address indexed player, uint256 indexed epoch, uint256 amount);
+    event ParamsQueued(Params p, uint256 executableAt);
+    event ParamsExecuted(Params p);
+
+    error EpochNotFinished();
+    error AlreadyClaimed();
+    error BadSignature();
+    error OverAccountCap();
+    error OverEpochBudget();
+    error StillLocked();
+    error NothingPending();
+    error StepTooLarge();
+    error TooEarly();
+    error ClaimWindowClosed();
+    error LockPassed();
+
+    constructor(
+        ERC20Burnable token_,
+        address admin,
+        uint256 epochLength_,
+        uint256 bootstrap_,
+        uint256 bootstrapEpochs_,
+        uint256 lockPeriod_,
+        uint256 burnBps_,
+        uint256 claimWindow_,
+        Params memory p
+    ) EIP712("RewardController", "1") {
+        require(burnBps_ <= 10_000 && p.sinkLinkBps <= 10_000 && p.signer != address(0));
+        token = token_;
+        start = block.timestamp;
+        epochLength = epochLength_;
+        bootstrap = bootstrap_;
+        bootstrapEpochs = bootstrapEpochs_;
+        lockPeriod = lockPeriod_;
+        burnBps = burnBps_;
+        claimWindow = claimWindow_;
+        params = p;
+        _grantRole(DEFAULT_ADMIN_ROLE, admin);
+    }
+
+    function currentEpoch() public view returns (uint256) {
+        return (block.timestamp - start) / epochLength;
+    }
+
+    /// @notice Budget for an epoch: linear launch allowance plus a share of the previous epoch's sinks.
+    function budget(uint256 epoch) public view returns (uint256) {
+        uint256 b = epoch < bootstrapEpochs ? (bootstrap * (bootstrapEpochs - epoch)) / bootstrapEpochs : 0;
+        if (epoch > 0) b += (sinks[epoch - 1] * params.sinkLinkBps) / 10_000;
+        return b < params.maxBudget ? b : params.maxBudget;
+    }
+
+    /// @notice Players spend tokens on crafting, upgrades or entry fees. Part is burned, the rest refills the reserve.
+    function spend(uint256 amount) external whenNotPaused {
+        uint256 e = currentEpoch();
+        uint256 burned = (amount * burnBps) / 10_000;
+        sinks[e] += amount; // state first, then token calls
+        emit Spent(msg.sender, e, amount, burned);
+        IERC20(address(token)).safeTransferFrom(msg.sender, address(this), amount);
+        token.burn(burned);
+    }
+
+    /// @notice Claim a finished epoch's reward with a voucher signed by the game server.
+    function claim(uint256 epoch, uint256 amount, bytes calldata sig) external whenNotPaused {
+        uint256 now_ = currentEpoch();
+        if (epoch >= now_) revert EpochNotFinished();
+        if (now_ - epoch > claimWindow) revert ClaimWindowClosed();
+        if (hasClaimed[epoch][msg.sender]) revert AlreadyClaimed();
+        if (ECDSA.recover(claimDigest(msg.sender, epoch, amount), sig) != params.signer) revert BadSignature();
+        if (amount > params.accountCap) revert OverAccountCap();
+        if (claimed[epoch] + amount > budget(epoch)) revert OverEpochBudget();
+
+        hasClaimed[epoch][msg.sender] = true;
+        claimed[epoch] += amount;
+        totalPending += amount;
+        uint64 unlockAt = uint64(block.timestamp + lockPeriod);
+        pending[msg.sender][epoch] = Pending(uint128(amount), unlockAt);
+        emit Claimed(msg.sender, epoch, amount, unlockAt);
+    }
+
+    /// @notice EIP-712 digest the game server signs for one player, epoch and amount.
+    function claimDigest(address player, uint256 epoch, uint256 amount) public view returns (bytes32) {
+        return _hashTypedDataV4(keccak256(abi.encode(CLAIM_TYPEHASH, player, epoch, amount)));
+    }
+
+    function release(uint256 epoch) external whenNotPaused {
+        Pending memory p = pending[msg.sender][epoch];
+        if (p.amount == 0) revert NothingPending();
+        if (block.timestamp < p.unlockAt) revert StillLocked();
+        delete pending[msg.sender][epoch];
+        totalPending -= p.amount;
+        IERC20(address(token)).safeTransfer(msg.sender, p.amount);
+        emit Released(msg.sender, epoch, p.amount);
+    }
+
+    /// @notice Anti-fraud: cancel a locked reward from an account flagged as a bot. Tokens stay in the reserve.
+    function forfeit(address player, uint256 epoch) external onlyRole(GUARDIAN_ROLE) {
+        Pending memory p = pending[player][epoch];
+        if (p.amount == 0) revert NothingPending();
+        if (block.timestamp >= p.unlockAt) revert LockPassed();
+        delete pending[player][epoch];
+        totalPending -= p.amount;
+        emit Forfeited(player, epoch, p.amount);
+    }
+
+    /// @notice Queue new economy parameters. Each numeric value may move at most 20%, and only after a delay.
+    function queueParams(Params calldata p) external onlyRole(PARAM_ROLE) {
+        _checkStep(params.maxBudget, p.maxBudget);
+        _checkStep(params.accountCap, p.accountCap);
+        _checkStep(params.sinkLinkBps, p.sinkLinkBps);
+        require(p.sinkLinkBps <= 10_000 && p.signer != address(0));
+        queued = p;
+        queuedAt = block.timestamp;
+        emit ParamsQueued(p, block.timestamp + PARAM_DELAY);
+    }
+
+    function executeParams() external onlyRole(PARAM_ROLE) {
+        if (queuedAt == 0 || block.timestamp < queuedAt + PARAM_DELAY) revert TooEarly();
+        params = queued;
+        queuedAt = 0;
+        emit ParamsExecuted(params);
+    }
+
+    function pause() external onlyRole(PAUSER_ROLE) {
+        _pause();
+    }
+
+    function unpause() external onlyRole(DEFAULT_ADMIN_ROLE) {
+        _unpause();
+    }
+
+    /// @notice Tokens left for future rewards: balance minus rewards already promised.
+    function reserve() external view returns (uint256) {
+        return token.balanceOf(address(this)) - totalPending;
+    }
+
+    function _checkStep(uint256 oldV, uint256 newV) private pure {
+        uint256 diff = newV > oldV ? newV - oldV : oldV - newV;
+        if (diff * 10_000 > oldV * MAX_STEP_BPS) revert StepTooLarge();
+    }
+}

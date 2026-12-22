@@ -160,7 +160,7 @@ Corda was built for regulated finance. Rather than broadcasting transactions, it
 
 ### When to Look Beyond These Platforms
 
-- **Your own application-specific chain:** if you need sovereign control of the chain's rules and economics, a [Cosmos SDK appchain](/services/cosmos-sdk-appchain-development) may fit better than a permissioned framework.
+- **Your own application-specific chain:** if you need sovereign control of the chain's rules and economics, a [Cosmos SDK appchain](/services/cosmos-sdk-appchain-development) may fit better than a permissioned framework. Our guide to [application-specific blockchain architecture](/blogs/application-specific-blockchain-architecture-cosmos) includes a worked consortium example.
 - **Public-chain anchoring:** some private networks periodically publish a hash of their state to a public blockchain, so outsiders can verify records without seeing them.
 - **Interoperability:** networks that must exchange assets or data with other ledgers can use integration frameworks such as Hyperledger Cacti or purpose-built bridges, each with its own security trade-offs.
 

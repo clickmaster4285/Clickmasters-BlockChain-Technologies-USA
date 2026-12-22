@@ -1,0 +1,79 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { createHmac } from "node:crypto";
+import { createInvoice, applyEvent, canFulfil, verifyWebhook } from "./payment-intent.mjs";
+
+const USDC = (n) => BigInt(Math.round(n * 1e6)); // 6 decimals
+const T0 = 1_000_000; // seconds
+const inv = () => createInvoice({ id: "inv_1", amountDue: USDC(250), quoteExpiresAt: T0 + 1800, requiredConfs: 12 });
+
+test("delayed confirmation: no fulfilment until the rule is met", () => {
+  const i = inv();
+  applyEvent(i, { eventId: "e1", type: "transfer_seen", txHash: "0xa", amount: USDC(250), confs: 0, at: T0 + 60 });
+  assert.equal(i.status, "confirming"); assert.equal(canFulfil(i), false);
+  applyEvent(i, { eventId: "e2", type: "confirmations", txHash: "0xa", confs: 5, at: T0 + 120 });
+  assert.equal(i.status, "confirming");
+  applyEvent(i, { eventId: "e3", type: "confirmations", txHash: "0xa", confs: 12, at: T0 + 200 });
+  assert.equal(i.status, "paid"); assert.equal(canFulfil(i), true);
+});
+
+test("duplicate event is ignored", () => {
+  const i = inv();
+  const ev = { eventId: "e1", type: "transfer_seen", txHash: "0xa", amount: USDC(250), confs: 12, at: T0 + 60 };
+  assert.deepEqual(applyEvent(i, ev), { changed: true, duplicate: false });
+  assert.deepEqual(applyEvent(i, ev), { changed: false, duplicate: true });
+  assert.equal(i.history.length, 1);
+});
+
+test("underpayment, then top-up inside the window", () => {
+  const i = inv();
+  applyEvent(i, { eventId: "e1", type: "transfer_seen", txHash: "0xa", amount: USDC(249.5), confs: 12, at: T0 + 60 });
+  assert.equal(i.status, "partially_paid");
+  applyEvent(i, { eventId: "e2", type: "transfer_seen", txHash: "0xb", amount: USDC(0.5), confs: 12, at: T0 + 600 });
+  assert.equal(i.status, "paid");
+});
+
+test("underpaid when the window closes short", () => {
+  const i = inv();
+  applyEvent(i, { eventId: "e1", type: "transfer_seen", txHash: "0xa", amount: USDC(200), confs: 12, at: T0 + 60 });
+  applyEvent(i, { eventId: "tick", type: "clock", at: T0 + 1801 });
+  assert.equal(i.status, "underpaid"); assert.equal(canFulfil(i), false);
+});
+
+test("expired invoice, then a late payment", () => {
+  const i = inv();
+  applyEvent(i, { eventId: "tick", type: "clock", at: T0 + 1801 });
+  assert.equal(i.status, "expired");
+  applyEvent(i, { eventId: "e1", type: "transfer_seen", txHash: "0xa", amount: USDC(250), confs: 12, at: T0 + 2400 });
+  assert.equal(i.status, "late_payment"); assert.equal(canFulfil(i), false);
+});
+
+test("overpayment is paid but flagged", () => {
+  const i = inv();
+  applyEvent(i, { eventId: "e1", type: "transfer_seen", txHash: "0xa", amount: USDC(275), confs: 12, at: T0 + 60 });
+  assert.equal(i.status, "paid_over");
+});
+
+test("reorg after paid reverses the status", () => {
+  const i = inv();
+  applyEvent(i, { eventId: "e1", type: "transfer_seen", txHash: "0xa", amount: USDC(250), confs: 12, at: T0 + 60 });
+  applyEvent(i, { eventId: "e2", type: "tx_dropped", txHash: "0xa", at: T0 + 90 });
+  assert.equal(i.status, "reversed"); assert.equal(canFulfil(i), false);
+});
+
+test("screening hold blocks fulfilment until cleared", () => {
+  const i = inv();
+  applyEvent(i, { eventId: "s1", type: "screening", result: "review", at: T0 + 30 });
+  applyEvent(i, { eventId: "e1", type: "transfer_seen", txHash: "0xa", amount: USDC(250), confs: 12, at: T0 + 60 });
+  assert.equal(i.status, "on_hold");
+  applyEvent(i, { eventId: "s2", type: "screening", result: "clear", at: T0 + 900 });
+  assert.equal(i.status, "paid");
+});
+
+test("webhook signature: valid, tampered, replayed", () => {
+  const secret = "test-secret", id = "evt_1", ts = String(T0), body = '{"invoice":"inv_1","status":"paid"}';
+  const signature = createHmac("sha256", secret).update(`${id}.${ts}.${body}`).digest("base64");
+  assert.equal(verifyWebhook(secret, { id, timestamp: ts, signature }, body, T0 + 10), true);
+  assert.equal(verifyWebhook(secret, { id, timestamp: ts, signature }, body.replace("paid", "PAID"), T0 + 10), false);
+  assert.equal(verifyWebhook(secret, { id, timestamp: ts, signature }, body, T0 + 301), false);
+});

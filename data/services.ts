@@ -7260,6 +7260,13 @@ const rawServices: RawService[] = [
           "No. A proxy upgrade switches the code for every user at once, and no user is asked individually. That is why three safeguards matter: (1) the upgrade governance process must be open and well documented, (2) the timelock gives users time to exit if they disagree with an upgrade, and (3) some protocols add 'emergency exit' functions so users can withdraw assets even while the protocol is paused.",
       },
     ],
+    relatedGuides: [
+      {
+        label: "Shipping DeFi protocol upgrades safely",
+        href: "/blogs/defi-protocol-upgrades",
+        desc: "Upgrade vs migrate vs fork, integrator impact, storage checks, governance, fork simulation, monitoring and rollback limits.",
+      },
+    ],
     cta: {
       text: "Book a Free Strategy Call →",
       type: "primary",
@@ -7338,7 +7345,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Architecture 1: GLP Pool Model (GMX)",
         content:
-          "Perpetual futures allow traders to maintain leveraged positions indefinitely. DeFi perpetuals handle $10B+ in daily volume. Here are the two dominant architectures: the pooled-liquidity model GMX introduced with GLP, and off-chain order book with on-chain settlement (dYdX). Status as of December 2026: GMX V1 and its GLP pool were exploited in July 2025, after which V1 trading and GLP minting and redemption were disabled; GMX V2 uses GM pools instead. The GLP design below is described for reference.\n\n**Concept:** A single multi-asset liquidity pool (GLP) acts as the counterparty to all traders. LPs provide assets to GLP and earn fees; traders take positions against GLP.\n\n**GLP composition:** A basket of assets (ETH, BTC, USDC, stablecoins) in defined ratios. When traders profit, GLP loses. When traders lose, GLP gains. Long-term: traders statistically lose (edge goes to house over time), so GLP historically profits.",
+          "Perpetual futures allow traders to maintain leveraged positions indefinitely. Here are the two dominant architectures: the pooled-liquidity model GMX introduced with GLP, and off-chain order book with on-chain settlement (dYdX). Status as of December 2026: GMX V1 and its GLP pool were exploited in July 2025, after which V1 trading and GLP minting and redemption were disabled; GMX V2 uses GM pools instead. The GLP design below is described for reference.\n\n**Concept:** A single multi-asset liquidity pool (GLP) acts as the counterparty to all traders. LPs provide assets to GLP and earn fees; traders take positions against GLP.\n\n**GLP composition:** A basket of assets (ETH, BTC, USDC, stablecoins) in defined ratios. When traders profit, GLP loses. When traders lose, GLP gains. Long-term: traders statistically lose (edge goes to house over time), so GLP historically profits.",
       },
       {
         type: "text",
@@ -7366,6 +7373,13 @@ const rawServices: RawService[] = [
           "Is GLP model better than order book for a new perpetuals protocol?",
         answer:
           "For a new protocol: GLP model is significantly simpler to build and requires less bootstrapping (one LP pool vs. needing market makers to populate an order book). Trade-off: GLP LPs are exposed to trader performance (if traders are profitable, LPs lose). Order book provides better price discovery and tighter spreads for large trades.",
+      },
+    ],
+    relatedGuides: [
+      {
+        label: "Perpetual DEX liquidation engine architecture",
+        href: "/blogs/perpetual-dex-liquidation-engine",
+        desc: "Margin math, partial liquidation, insurance fund and ADL, oracle checks and MEV-resistant execution.",
       },
     ],
     cta: {
@@ -7957,6 +7971,11 @@ const rawServices: RawService[] = [
         href: "/blogs/commodity-tokenization-warehouse-reconciliation",
         desc: "How to keep token supply matched to eligible reserves after launch: pledges, duplicate receipts, shortfalls, pauses and tests.",
       },
+      {
+        label: "How tokenized commodities work",
+        href: "/blogs/how-tokenized-commodities-work",
+        desc: "What the holder legally owns, custody and verification, minting, transfer rules, redemption minimums and when tranches fit.",
+      },
     ],
     cta: {
       text: "Book a Free Strategy Call →",
@@ -8289,7 +8308,7 @@ const rawServices: RawService[] = [
     schema: ["Article", "FAQPage", "BreadcrumbList"],
     internalLinks: [
       "/defi-development-company/",
-      "/defi-liquidation-engine-architecture/",
+      "/services/defi-perpetuals-architecture",
       "/defi-mev-protection/",
       "/blockchain-security/",
     ],
@@ -8298,7 +8317,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "What a Liquidation Keeper Does",
         content:
-          "Liquidation bots (keepers) earn the liquidation bonus on undercollateralized positions — typically 5–15% of the collateral. A well-built keeper earns $10,000–$500,000/month in liquid markets. Here is the complete production architecture.\n\n1. Continuously monitors all open borrowing positions in a lending protocol\n2. When a position's health factor drops below 1.0: the keeper is eligible to liquidate it\n3. The keeper pays off part of the borrower's debt and receives the borrower's collateral at a discount (the liquidation bonus)\n4. The keeper sells the received collateral for profit\n\n**Economics example:**\n- Borrower has $10,000 ETH collateral, $7,500 USDC debt (HF = 1.2 at 125% min CR)\n- ETH price falls 20% → collateral now worth $8,000 → HF = 0.93 → liquidatable\n- Keeper pays $5,000 USDC (50% of debt — partial liquidation)\n- Keeper receives $5,250 worth of ETH collateral (5% bonus)\n- Keeper sells $5,250 ETH on Uniswap → receives ~$5,240 USDC (some slippage)\n- Keeper profit: $5,240 - $5,000 = **$240** in ~12 seconds",
+          "Liquidation bots (keepers) earn the liquidation bonus on undercollateralized positions — typically 5–15% of the collateral. Revenue depends on market volatility, gas costs and competition from other keepers, so it varies widely. Here is the complete production architecture.\n\n1. Continuously monitors all open borrowing positions in a lending protocol\n2. When a position's health factor drops below 1.0: the keeper is eligible to liquidate it\n3. The keeper pays off part of the borrower's debt and receives the borrower's collateral at a discount (the liquidation bonus)\n4. The keeper sells the received collateral for profit\n\n**Economics example:**\n- Borrower has $10,000 ETH collateral, $7,500 USDC debt (HF = 1.2 at 125% min CR)\n- ETH price falls 20% → collateral now worth $8,000 → HF = 0.93 → liquidatable\n- Keeper pays $5,000 USDC (50% of debt — partial liquidation)\n- Keeper receives $5,250 worth of ETH collateral (5% bonus)\n- Keeper sells $5,250 ETH on Uniswap → receives ~$5,240 USDC (some slippage)\n- Keeper profit: $5,240 - $5,000 = **$240** in ~12 seconds",
       },
       {
         type: "code",
@@ -8320,6 +8339,13 @@ const rawServices: RawService[] = [
         question: "How much capital is needed to run a liquidation keeper?",
         answer:
           "With flash loan liquidations: $0 in capital (but you pay the 0.05% flash loan fee). With direct liquidation: you need sufficient capital in the debt asset to cover 50% of the largest position you want to liquidate. Most production keepers use flash loans to avoid capital requirements.",
+      },
+    ],
+    relatedGuides: [
+      {
+        label: "How a perpetual DEX liquidation engine works",
+        href: "/blogs/perpetual-dex-liquidation-engine",
+        desc: "The protocol side of liquidations: eligibility, position discovery, partial vs full closes and the liquidation waterfall.",
       },
     ],
     cta: {
@@ -8524,7 +8550,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Understanding MEV Attack Vectors",
         content:
-          "MEV (Maximal Extractable Value) is the profit a bot or block builder can take by reordering, inserting or copying transactions. It costs DeFi users $500M+ a year through sandwich attacks, front-running and arbitrage. Here is the full architecture for protecting your protocol and its users.\n\n**Sandwich Attack (most common for AMM users):**\n\n1. A user sends a swap: sell 10 ETH for USDC at an expected price of $3,000\n2. An MEV bot spots the pending transaction in the mempool (the public queue of unconfirmed transactions)\n3. The bot front-runs it, buying ETH first and pushing the price up\n4. The user's swap goes through at a worse price ($3,050)\n5. The bot back-runs it, selling ETH right after and keeping the difference\nBot profit: ~$500 per $30,000 trade at typical market depths\n\n**Front-running (liquidations):**\n\n1. A lending position becomes unsafe (its health factor, HF, drops below 1.0)\n2. Several liquidation bots see the chance\n3. They bid up gas prices to be first to liquidate\n4. The winner takes the liquidation bonus\nResult: The race is healthy competition, which is good for the protocol\n         BUT: validators can take value by putting their own transactions first\n\n**JIT Liquidity (Uniswap V3 specific):**\n\n1. A large swap is waiting in the mempool\n2. An MEV bot adds liquidity in the exact price range the swap will hit (just-in-time, or JIT)\n3. The bot collects nearly all the fees from that swap\n4. It pulls the liquidity out straight after\nResult: Regular LPs earn fewer fees, and the MEV bot takes most of them",
+          "MEV (Maximal Extractable Value) is the profit a bot or block builder can take by reordering, inserting or copying transactions. Users pay for it through sandwich attacks and front-running, and protocols lose value to arbitrage. Here is the full architecture for protecting your protocol and its users.\n\n**Sandwich Attack (most common for AMM users):**\n\n1. A user sends a swap: sell 10 ETH for USDC at an expected price of $3,000\n2. An MEV bot spots the pending transaction in the mempool (the public queue of unconfirmed transactions)\n3. The bot front-runs it, buying ETH first and pushing the price up\n4. The user's swap goes through at a worse price ($3,050)\n5. The bot back-runs it, selling ETH right after and keeping the difference\nBot profit: ~$500 per $30,000 trade at typical market depths\n\n**Front-running (liquidations):**\n\n1. A lending position becomes unsafe (its health factor, HF, drops below 1.0)\n2. Several liquidation bots see the chance\n3. They bid up gas prices to be first to liquidate\n4. The winner takes the liquidation bonus\nResult: The race is healthy competition, which is good for the protocol\n         BUT: validators can take value by putting their own transactions first\n\n**JIT Liquidity (Uniswap V3 specific):**\n\n1. A large swap is waiting in the mempool\n2. An MEV bot adds liquidity in the exact price range the swap will hit (just-in-time, or JIT)\n3. The bot collects nearly all the fees from that swap\n4. It pulls the liquidity out straight after\nResult: Regular LPs earn fewer fees, and the MEV bot takes most of them",
       },
       {
         type: "code",
@@ -8559,6 +8585,13 @@ const rawServices: RawService[] = [
         question: "Can MEV be eliminated entirely from DeFi?",
         answer:
           "No. MEV exists in any system where someone can profit from the order of transactions. The aim is to reduce it and share it back, not to remove it. Flashbots MEV-Share returns part of the MEV to the users whose transactions created it. Private order flow (Flashbots Protect, CoW Protocol) keeps trades out of public view, so less MEV is taken from users. As long as block producers compete, MEV cannot be removed entirely.",
+      },
+    ],
+    relatedGuides: [
+      {
+        label: "MEV-resistant execution for perpetual exchanges",
+        href: "/blogs/perpetual-dex-liquidation-engine",
+        desc: "Two-step execution, delayed settlement, private submission limits and slippage bounds for leveraged trades and liquidations.",
       },
     ],
     cta: {
