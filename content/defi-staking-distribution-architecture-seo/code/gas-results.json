@@ -1,0 +1,46 @@
+{
+  "precision": {
+    "rewardRateLegacyPerSec": "1653",
+    "strandedByDivision": "265600",
+    "secondsElapsed": "1300",
+    "legacyEarned": "0",
+    "fixedEarned": "2149470",
+    "fixedExpected": "2149470"
+  },
+  "accumulator": {
+    "1": {
+      "stake": 137661,
+      "claim": 105989,
+      "withdraw": 113751
+    },
+    "100": {
+      "stake": 120561,
+      "claim": 92309,
+      "withdraw": 96651
+    },
+    "1000": {
+      "stake": 120561,
+      "claim": 92309,
+      "withdraw": 96651
+    }
+  },
+  "pushDistribution": {
+    "10": 337829,
+    "100": 2910796,
+    "500": 13570945
+  },
+  "merkleClaim": {
+    "16": {
+      "proofLength": 4,
+      "claim": 84659
+    },
+    "1024": {
+      "proofLength": 10,
+      "claim": 89183
+    },
+    "16384": {
+      "proofLength": 14,
+      "claim": 92231
+    }
+  }
+}

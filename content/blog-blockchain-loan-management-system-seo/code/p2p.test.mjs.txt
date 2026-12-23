@@ -1,0 +1,200 @@
+// node --test test/p2p.test.mjs  (hardhat 2.26.3, viem 2.58.15, OpenZeppelin 5.4.0)
+import test from "node:test";
+import assert from "node:assert/strict";
+import hre from "hardhat";
+import { createPublicClient, createWalletClient, custom, keccak256, toHex } from "viem";
+import { hardhat } from "viem/chains";
+import { schedule, splitToNotes, replay, payoffQuote, lenderDistribution, DEFAULT_POLICY } from "../servicing.mjs";
+
+const D = (s) => Date.parse(s + "T00:00:00Z");
+const loan = { principal: 1_000_000, rateBps: 1199, months: 36, firstDue: D("2026-02-01") }; // $10,000 at 11.99%, 36 months
+const P = schedule(loan).payment;
+
+// ───────────── Off-chain servicing engine ─────────────
+
+test("schedule: level payment, last payment absorbs rounding, principal sums exactly", () => {
+  const { payment, rows } = schedule(loan);
+  assert.equal(payment, 33_210); // $332.10
+  assert.equal(rows.at(-1).payment, 33_190);
+  assert.equal(rows.reduce((s, r) => s + r.interest, 0), 195_540);
+  assert.equal(rows.reduce((s, r) => s + r.principal, 0), 1_000_000);
+  assert.equal(rows.at(-1).balance, 0);
+  const totalInterest = rows.reduce((s, r) => s + r.interest, 0);
+  console.log(`payment ${payment}, last ${rows.at(-1).payment}, first interest ${rows[0].interest}, total interest ${totalInterest}`);
+  assert.notEqual(rows.at(-1).payment, payment);
+});
+
+test("split: 7 notes, exact to the cent, deterministic", () => {
+  const notes = [
+    { id: "n1", principal: 250_000 }, { id: "n2", principal: 250_000 }, { id: "n3", principal: 200_000 },
+    { id: "n4", principal: 100_000 }, { id: "n5", principal: 100_000 }, { id: "n6", principal: 75_000 }, { id: "n7", principal: 25_000 },
+  ];
+  const s = splitToNotes(32_870, notes); // $328.70
+  assert.equal(Object.values(s).reduce((a, b) => a + b, 0), 32_870);
+  assert.deepEqual(s, { n1: 8218, n2: 8217, n3: 6574, n4: 3287, n5: 3287, n6: 2465, n7: 822 });
+  const naive = notes.reduce((t, n) => t + Math.round((32_870 * n.principal) / 1_000_000), 0);
+  assert.equal(naive, 32_871);
+  console.log("split:", JSON.stringify(s), "naive rounding total:", naive);
+  
+});
+
+test("allocation: fees, then interest, then principal; partial payment leaves arrears", () => {
+  const ev = [{ type: "payment", id: "p1", date: D("2026-02-01"), amount: P }, { type: "payment", id: "p2", date: D("2026-03-01"), amount: 10_000 }];
+  const st = replay(loan, ev, DEFAULT_POLICY, D("2026-03-01"));
+  assert.deepEqual(st.allocations[0], { paymentId: "p1", lateFee: 0, interest: 9_992, principal: 23_218, prepayment: 0 });
+  assert.equal(st.allocations[1].interest, 9_760);
+  assert.equal(st.allocations[1].principal, 240);
+  assert.equal(st.principalDue, 23_450 - 240);
+  console.log("partial:", JSON.stringify(st.allocations[1]), "principal still due", st.principalDue);
+});
+
+test("late fee after the grace period, collected first", () => {
+  const ev = [{ type: "payment", id: "p1", date: D("2026-02-20"), amount: P + 1_500 }];
+  const st = replay(loan, ev, DEFAULT_POLICY, D("2026-02-20"));
+  assert.equal(st.allocations[0].lateFee, 1_500); // min(5% of 332.09, $15.00)
+  assert.equal(st.allocations[0].interest, 9_992);
+  assert.equal(st.allocations[0].principal, 23_218);
+});
+
+test("one cent short: installment stays unpaid and the late fee applies after grace", () => {
+  const st = replay(loan, [{ type: "payment", id: "p1", date: D("2026-02-01"), amount: P - 1 }], DEFAULT_POLICY, D("2026-02-17"));
+  assert.equal(st.principalDue, 1);
+  assert.equal(st.lateFees, 1_500);
+  assert.equal(st.daysPastDue, 16);
+});
+
+test("returned payment: replay without it puts the loan back past due", () => {
+  const ev = [{ type: "payment", id: "p1", date: D("2026-02-01"), amount: P }, { type: "payment", id: "p2", date: D("2026-03-01"), amount: P }];
+  const ok = replay(loan, ev, DEFAULT_POLICY, D("2026-03-10"));
+  assert.equal(ok.daysPastDue, 0);
+  const back = replay(loan, [...ev, { type: "returned", paymentId: "p2", date: D("2026-03-04"), code: "R01" }], DEFAULT_POLICY, D("2026-03-10"));
+  assert.equal(back.daysPastDue, 9);
+  assert.equal(back.interestDue + back.principalDue, P);
+});
+
+test("backdated payment: replay gives the same state as if posted on time", () => {
+  const p1 = { type: "payment", id: "p1", date: D("2026-02-01"), amount: P };
+  const p2 = { type: "payment", id: "p2", date: D("2026-03-01"), amount: P };
+  const a = replay(loan, [p1, p2], DEFAULT_POLICY, D("2026-03-15"));
+  const b = replay(loan, [p2, p1], DEFAULT_POLICY, D("2026-03-15")); // arrival order differs
+  assert.deepEqual(a.allocations, b.allocations);
+  assert.equal(a.principal, b.principal);
+});
+
+test("prepayment: shorten term vs reduce payment", () => {
+  const ev = [{ type: "payment", id: "p1", date: D("2026-02-01"), amount: P + 200_000 }];
+  const shorten = replay(loan, ev, { ...DEFAULT_POLICY, overpayment: "shorten-term" }, D("2026-02-01"));
+  const reduce = replay(loan, ev, { ...DEFAULT_POLICY, overpayment: "reduce-payment" }, D("2026-02-01"));
+  assert.equal(shorten.allocations[0].prepayment, 200_000);
+  assert.equal(shorten.currentPayment, 33_210);
+  assert.equal(reduce.currentPayment, 26_410);
+  const runOut = replay(loan, [...ev, ...Array.from({ length: 40 }, (_, i) => ({ type: "payment", id: `q${i}`, date: Date.UTC(2026, 2 + i, 1), amount: P }))], DEFAULT_POLICY, Date.UTC(2030, 0, 1));
+  console.log(`reduce-payment new payment ${reduce.currentPayment}; shorten-term paid off after ${runOut.log.length} installments`);
+  assert.equal(runOut.log.length, 28);
+  assert.equal(runOut.allocations.filter((a) => a.unapplied > 0).length, 14); // overpayment and payments after payoff are flagged for refund, not kept
+  assert.equal(runOut.principal, 0);
+});
+
+test("payoff quote: per-diem interest since the last due date", () => {
+  const ev = [{ type: "payment", id: "p1", date: D("2026-02-01"), amount: P }];
+  const q = payoffQuote(loan, ev, D("2026-02-16"));
+  assert.equal(q.principal, 976_782);
+  assert.equal(q.accruedSinceLastDue, 4_813);
+  assert.equal(q.total, 981_595);
+  assert.equal(q.days, 15);
+  console.log("payoff:", JSON.stringify({ ...q, perDiemCents: +q.perDiemCents.toFixed(4) }));
+  assert.equal(q.total, q.principal + q.accruedSinceLastDue);
+});
+
+test("lender distribution: servicing fee then exact split", () => {
+  const notes = [{ id: "a", principal: 600_000 }, { id: "b", principal: 300_000 }, { id: "c", principal: 100_000 }];
+  const d = lenderDistribution({ interest: 9_992, principal: 23_218, prepayment: 0 }, notes);
+  assert.equal(d.fee, 332);
+  assert.equal(d.fee + Object.values(d.perNote).reduce((a, b) => a + b, 0), 33_210);
+  assert.deepEqual(d.perNote, { a: 19_727, b: 9_863, c: 3_288 });
+  console.log("distribution:", JSON.stringify(d));
+});
+
+// ───────────── On-chain payouts with a return window ─────────────
+
+await hre.run("compile", { quiet: true });
+const transport = custom(hre.network.provider);
+const pub = createPublicClient({ chain: hardhat, transport, cacheTime: 0 });
+const accts = await hre.network.provider.request({ method: "eth_accounts" });
+const [admin, servicer, l1, l2, l3] = accts.map((a) => a.toLowerCase());
+const wc = (a) => createWalletClient({ account: a, chain: hardhat, transport });
+const rpc = (m, p = []) => hre.network.provider.request({ method: m, params: p });
+const deploy = async (name, args) => {
+  const art = await hre.artifacts.readArtifact(name);
+  const h = await wc(admin).deployContract({ abi: art.abi, bytecode: art.bytecode, args });
+  return { address: (await pub.waitForTransactionReceipt({ hash: h })).contractAddress, abi: art.abi };
+};
+const send = async (from, c, fn, args = []) => {
+  const h = await wc(from).writeContract({ address: c.address, abi: c.abi, functionName: fn, args });
+  return pub.waitForTransactionReceipt({ hash: h });
+};
+const read = (c, fn, args = []) => pub.readContract({ address: c.address, abi: c.abi, functionName: fn, args });
+const fails = async (p, re) => { await assert.rejects(p, re); };
+const now = async () => Number((await pub.getBlock()).timestamp);
+const warp = async (s) => { await rpc("evm_increaseTime", [s]); await rpc("evm_mine"); };
+
+test("contract: hold, cancel inside window, release, late reversal netted from next payout", async () => {
+  const usd = await deploy("TestToken", ["Test USD", "TUSD", 6]);
+  const nd = await deploy("NoteDistribution", [usd.address, admin]);
+  await send(admin, nd, "grantRole", [await read(nd, "SERVICER_ROLE"), servicer]);
+  await send(admin, usd, "mint", [servicer, 10_000_000_000n]);
+  await send(servicer, usd, "approve", [nd.address, 2n ** 255n]);
+  const ref = (s) => keccak256(toHex(s));
+  const DAYS = 86_400;
+
+  // payment p1: $328.78 split 197.27 / 98.63 / 32.88, the engine's split (6-decimal token: cents * 10_000)
+  const amt = [19_727n, 9_863n, 3_288n].map((c) => c * 10_000n);
+  const r1 = await send(servicer, nd, "post", [ref("p1"), [l1, l2, l3], amt, BigInt((await now()) + 3 * DAYS)]);
+  console.log("gas post (3 lenders):", r1.gasUsed.toString());
+  await fails(send(l1, nd, "release", [0n]), /TooEarly/);
+
+  // payment p2 returned R01 inside the window: cancel and refund
+  await send(servicer, nd, "post", [ref("p2"), [l1, l2, l3], amt, BigInt((await now()) + 3 * DAYS)]);
+  const before = await read(usd, "balanceOf", [servicer]);
+  await send(servicer, nd, "cancel", [1n]);
+  assert.equal((await read(usd, "balanceOf", [servicer])) - before, 328_780_000n);
+  await fails(send(l1, nd, "release", [1n]), /NotPending/);
+
+  // p1 releases after the window; l1 claims
+  await warp(3 * DAYS + 1);
+  await send(l2, nd, "release", [0n]);
+  await send(l1, nd, "claim");
+  assert.equal(await read(usd, "balanceOf", [l1]), 197_270_000n);
+
+  // 40 days later an unauthorized-debit return arrives for p1
+  await warp(40 * DAYS);
+  await send(servicer, nd, "reverseAfterRelease", [0n]);
+  assert.equal(await read(nd, "owed", [l1]), 197_270_000n); // already claimed: becomes a debt
+  assert.equal(await read(nd, "claimable", [l2]), 0n); // unclaimed: taken back
+  assert.equal(await read(nd, "recoveredForServicer"), 98_630_000n + 32_880_000n);
+
+  // next payment p3 releases; l1's share is netted against the debt
+  const big = [30_000n, 10_000n, 5_000n].map((c) => c * 10_000n);
+  await send(servicer, nd, "post", [ref("p3"), [l1, l2, l3], big, BigInt((await now()) + 3 * DAYS)]);
+  await warp(3 * DAYS + 1);
+  const r3 = await send(l3, nd, "release", [2n]);
+  console.log("gas release (3 lenders):", r3.gasUsed.toString());
+  assert.equal(await read(nd, "owed", [l1]), 0n);
+  assert.equal(await read(nd, "claimable", [l1]), 300_000_000n - 197_270_000n);
+  assert.equal(await read(nd, "recoveredForServicer"), 98_630_000n + 32_880_000n + 197_270_000n);
+  await fails(send(l1, nd, "post", [ref("x"), [l1], [1n], 0n]), /AccessControlUnauthorizedAccount/);
+});
+
+test("contract gas: posting to 50 lenders", async () => {
+  const usd = await deploy("TestToken", ["Test USD", "TUSD", 6]);
+  const nd = await deploy("NoteDistribution", [usd.address, admin]);
+  await send(admin, nd, "grantRole", [await read(nd, "SERVICER_ROLE"), servicer]);
+  await send(admin, usd, "mint", [servicer, 10n ** 15n]);
+  await send(servicer, usd, "approve", [nd.address, 2n ** 255n]);
+  const lenders = accts.slice(0, 20).map((a) => a.toLowerCase());
+  const many = Array.from({ length: 50 }, (_, i) => lenders[i % 20]);
+  const r = await send(servicer, nd, "post", [keccak256(toHex("p50")), many, many.map(() => 1_000_000n), BigInt((await now()) + 1)]);
+  await warp(2);
+  const rel = await send(admin, nd, "release", [0n]);
+  console.log("gas post (50):", r.gasUsed.toString(), "release (50):", rel.gasUsed.toString());
+});

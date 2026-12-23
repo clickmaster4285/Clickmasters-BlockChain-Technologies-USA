@@ -1,0 +1,156 @@
+// Customer risk rating (CRR) reference engine for a crypto exchange.
+// Plain JavaScript, no dependencies. Weights, thresholds and controls are
+// illustrative inputs that a compliance officer sets and approves.
+import { createHash } from "node:crypto";
+
+export const LEVELS = ["low", "medium", "high"];
+const rank = (r) => LEVELS.indexOf(r);
+const max = (a, b) => (rank(a) >= rank(b) ? a : b);
+
+// Model v1: each factor returns points and a reason, or null.
+export const MODEL_V1 = {
+  version: "crr-1.0.0",
+  thresholds: { medium: 30, high: 60 },
+  factors: [
+    { id: "customer-type", score: (c) => c.type === "business" ? { points: 10, reason: "business customer" } : null },
+    { id: "nested-vasp", floor: "high", score: (c) => c.business?.isVasp ? { points: 30, reason: "customer is itself a virtual asset service provider" } : null },
+    { id: "pep", floor: "high", score: (c) => c.pep ? { points: 25, reason: "politically exposed person" } : null },
+    { id: "jurisdiction", score: (c, m) => m.highRiskCountries.includes(c.country) ? { points: 25, reason: `residence in higher-risk jurisdiction ${c.country}` } : null },
+    { id: "geo-mismatch", score: (c) => c.ipCountry && c.ipCountry !== c.country ? { points: 10, reason: `login country ${c.ipCountry} differs from declared ${c.country}` } : null },
+    { id: "wallet-exposure", score: (c) => {
+        const e = c.exposure?.highRiskShare ?? 0; // share of deposited value with direct or indirect high-risk exposure
+        if (e >= 0.25) return { points: 30, reason: `${(e * 100).toFixed(0)}% of deposits exposed to high-risk sources` };
+        if (e >= 0.05) return { points: 15, reason: `${(e * 100).toFixed(0)}% of deposits exposed to high-risk sources` };
+        return null;
+      } },
+    { id: "activity-vs-expected", score: (c) => {
+        if (!c.expectedMonthlyUsd || !c.actualMonthlyUsd) return null;
+        const r = c.actualMonthlyUsd / c.expectedMonthlyUsd;
+        return r >= 3 ? { points: 20, reason: `activity ${r.toFixed(1)}x the expected monthly volume` } : null;
+      } },
+    { id: "self-hosted", score: (c) => (c.selfHostedWithdrawalShare ?? 0) >= 0.5 ? { points: 10, reason: "most withdrawals go to self-hosted wallets" } : null },
+    { id: "travel-rule", score: (c) => (c.travelRuleFailures90d ?? 0) >= 3 ? { points: 10, reason: `${c.travelRuleFailures90d} Travel Rule data failures in 90 days` } : null },
+    { id: "sar", floor: "high", score: (c) => c.sarFiled ? { points: 40, reason: "suspicious activity report previously filed" } : null },
+    { id: "account-age", score: (c) => (c.accountAgeDays ?? 999) < 30 ? { points: 5, reason: "account younger than 30 days" } : null },
+  ],
+  highRiskCountries: ["XA", "XB"], // placeholder codes; your list comes from your risk assessment
+};
+
+const hashInputs = (c) => createHash("sha256").update(JSON.stringify(c, Object.keys(c).sort())).digest("hex");
+
+/** Rate a customer. Sanctions are NOT handled here: a sanctions match never produces a rating. */
+export function rate(c, model = MODEL_V1) {
+  if (c.sanctionsMatch) throw new Error("sanctions match: route to the sanctions workflow, not the risk model");
+  let score = 0, floor = "low";
+  const reasons = [];
+  for (const f of model.factors) {
+    const r = f.score(c, model);
+    if (!r) continue;
+    score += r.points;
+    reasons.push({ factor: f.id, points: r.points, reason: r.reason });
+    if (f.floor) floor = max(floor, f.floor);
+  }
+  const byScore = score >= model.thresholds.high ? "high" : score >= model.thresholds.medium ? "medium" : "low";
+  return { rating: max(byScore, floor), score, byScore, floor, reasons, modelVersion: model.version, inputsHash: hashInputs(c) };
+}
+
+/**
+ * Apply a new computed rating to the stored one.
+ * Upgrades take effect at once. Downgrades wait for an analyst review, so one
+ * quiet month cannot undo a rating that took evidence to raise.
+ */
+export function transition(stored, computed, { reviewApprovedBy } = {}) {
+  if (!stored || rank(computed.rating) >= rank(stored.rating)) return { ...computed, effective: computed.rating, pendingDowngrade: null };
+  if (reviewApprovedBy) return { ...computed, effective: computed.rating, pendingDowngrade: null, approvedBy: reviewApprovedBy };
+  return { ...computed, effective: stored.effective ?? stored.rating, pendingDowngrade: computed.rating };
+}
+
+/** Manual override: needs a reason, an expiry and a second approver. */
+export function override(current, { to, reason, by, approvedBy, expires }) {
+  if (!reason || !expires) throw new Error("override needs a reason and an expiry date");
+  if (!approvedBy || approvedBy === by) throw new Error("override needs a second approver");
+  return { ...current, effective: to, override: { from: current.effective, to, reason, by, approvedBy, expires } };
+}
+
+export const effectiveAt = (r, now) => (r.override && now > r.override.expires ? r.override.from : r.effective);
+
+// Illustrative mapping from rating to controls. Your compliance officer sets the values.
+export const CONTROLS = {
+  low: { dailyWithdrawalUsd: 50_000, monitoringMultiplier: 1.0, reviewMonths: 36, edd: false },
+  medium: { dailyWithdrawalUsd: 25_000, monitoringMultiplier: 0.75, reviewMonths: 12, edd: false },
+  high: { dailyWithdrawalUsd: 10_000, monitoringMultiplier: 0.5, reviewMonths: 6, edd: true },
+};
+export const controlsFor = (rating) => CONTROLS[rating];
+
+/**
+ * What the withdrawal path reads. It never calls the model; it reads the stored rating.
+ * A missing rating blocks. A rating older than its review cadence keeps working but
+ * is capped at the next level's limits and raises a review task.
+ */
+export function withdrawalPolicy(stored, now) {
+  if (!stored) return { allow: false, reason: "no customer risk rating on file" };
+  const eff = effectiveAt(stored, now);
+  const ctl = controlsFor(eff);
+  const ageMonths = (now - stored.ratedAt) / (30 * 864e5);
+  if (ageMonths > ctl.reviewMonths) {
+    const capped = LEVELS[Math.min(rank(eff) + 1, 2)];
+    return { allow: true, limitUsd: controlsFor(capped).dailyWithdrawalUsd, reason: `rating overdue for review (${ageMonths.toFixed(0)} months); limits capped as ${capped}`, task: "periodic-review" };
+  }
+  return { allow: true, limitUsd: ctl.dailyWithdrawalUsd, reason: `rated ${eff}` };
+}
+
+/** Compare two model versions on the same population before switching. */
+export function migrationMatrix(population, a, b) {
+  const m = Object.fromEntries(LEVELS.map((x) => [x, Object.fromEntries(LEVELS.map((y) => [y, 0]))]));
+  for (const c of population) m[rate(c, a).rating][rate(c, b).rating]++;
+  return m;
+}
+
+/** Daily reconciliation: every active customer has a current rating under the live model. */
+export function reconcile(customers, ratings, liveVersion, now) {
+  const issues = [];
+  for (const c of customers) {
+    const r = ratings.get(c.id);
+    if (!r) { issues.push({ id: c.id, issue: "missing rating" }); continue; }
+    if (r.modelVersion !== liveVersion) issues.push({ id: c.id, issue: `rated under ${r.modelVersion}, live is ${liveVersion}` });
+    const months = (now - r.ratedAt) / (30 * 864e5);
+    if (months > controlsFor(effectiveAt(r, now)).reviewMonths) issues.push({ id: c.id, issue: "periodic review overdue" });
+  }
+  return issues;
+}
+
+/**
+ * Event-driven re-rating. Events come from KYC, wallet screening, monitoring,
+ * Travel Rule and case management. Each event is applied once (idempotency by id)
+ * and stale events (older than the last applied version of that field) are ignored.
+ */
+export function createRatingService(model = MODEL_V1) {
+  const profiles = new Map(), ratings = new Map(), seen = new Set(), fieldTs = new Map(), log = [];
+  const apply = {
+    "kyc.updated": (p, d) => Object.assign(p, d),
+    "screening.exposure": (p, d) => { p.exposure = { highRiskShare: d.highRiskShare }; },
+    "monitoring.volume": (p, d) => { p.actualMonthlyUsd = d.actualMonthlyUsd; },
+    "travelrule.failure": (p) => { p.travelRuleFailures90d = (p.travelRuleFailures90d ?? 0) + 1; },
+    "case.sar-filed": (p) => { p.sarFiled = true; },
+  };
+  return {
+    handle(evt) {
+      if (seen.has(evt.id)) return { skipped: "duplicate" };
+      seen.add(evt.id);
+      const key = `${evt.customerId}:${evt.type}`;
+      if (evt.type !== "travelrule.failure" && (fieldTs.get(key) ?? -1) > evt.ts) return { skipped: "out of order" };
+      fieldTs.set(key, evt.ts);
+      const p = profiles.get(evt.customerId) ?? { id: evt.customerId };
+      apply[evt.type](p, evt.data ?? {});
+      profiles.set(evt.customerId, p);
+      const { id, ...inputs } = p;
+      const next = transition(ratings.get(evt.customerId), { ...rate(inputs, model), ratedAt: evt.ts });
+      const prev = ratings.get(evt.customerId)?.effective;
+      ratings.set(evt.customerId, next);
+      log.push({ event: evt.id, customer: evt.customerId, from: prev ?? null, to: next.effective, pendingDowngrade: next.pendingDowngrade, model: next.modelVersion, inputsHash: next.inputsHash });
+      return next;
+    },
+    rating: (id) => ratings.get(id),
+    log,
+  };
+}

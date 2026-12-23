@@ -1,0 +1,178 @@
+// node --test alm.test.mjs
+import test from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import {
+  sqrtAtTick,
+  amountsForLiquidity,
+  liquidityForAmounts,
+  getSqrtRatioAtTick,
+  liquidityForAmountsX96,
+} from "./clmath.mjs";
+import {
+  swapToRatioNoImpact,
+  planRebalance,
+  idleIfImpactIgnored,
+  simulateSwap,
+} from "./planner.mjs";
+import { decide } from "./policy.mjs";
+
+// Deterministic PRNG so failures are reproducible.
+let seed = 42;
+const rnd = () => ((seed = (seed * 1103515245 + 12345) % 2 ** 31) / 2 ** 31);
+
+test("TickMath constants match Uniswap v3-core source", () => {
+  const src = fs.readFileSync(new URL("./TickMath.sol", import.meta.url), "utf8");
+  const consts = [...src.matchAll(/ratio \* (0x[0-9a-f]+)\)/g)].map((m) => BigInt(m[1]));
+  const mine = fs
+    .readFileSync(new URL("./clmath.mjs", import.meta.url), "utf8")
+    .match(/0x[0-9a-f]{20,}n/g)
+    .map((h) => BigInt(h.slice(0, -1)));
+  for (const c of consts) assert.ok(mine.includes(c), `missing ${c.toString(16)}`);
+  // Known reference values from TickMath.sol.
+  assert.equal(getSqrtRatioAtTick(-887272), 4295128739n);
+  assert.equal(getSqrtRatioAtTick(887272), 1461446703485210103287273052203988822378723970342n);
+  assert.equal(getSqrtRatioAtTick(0), 1n << 96n);
+});
+
+test("float sqrt price drifts from exact TickMath at extreme ticks", () => {
+  // Measured: about 1e-12 for |tick| <= 200,000, about 2e-10 at the limits.
+  // Planning can use floats; calldata (ticks, limits, minimums) must not.
+  let worst = 0;
+  for (let t = -887272; t <= 887272; t += 997) {
+    const exact = Number(getSqrtRatioAtTick(t)) / 2 ** 96;
+    worst = Math.max(worst, Math.abs(sqrtAtTick(t) / exact - 1));
+  }
+  assert.ok(worst < 5e-10 && worst > 1e-11, `worst ${worst}`);
+  for (let t = -200000; t <= 200000; t += 97) {
+    const exact = Number(getSqrtRatioAtTick(t)) / 2 ** 96;
+    assert.ok(Math.abs(sqrtAtTick(t) / exact - 1) < 2e-12, `tick ${t}`);
+  }
+});
+
+test("float liquidity maths agrees with exact LiquidityAmounts (differential)", () => {
+  for (let i = 0; i < 300; i++) {
+    const lo = Math.round((rnd() - 0.5) * 200000);
+    const hi = lo + 10 + Math.round(rnd() * 20000);
+    const cur = lo - 2000 + Math.round(rnd() * (hi - lo + 4000));
+    const a0 = BigInt(Math.floor(1e18 * (0.01 + rnd() * 100)));
+    const a1 = BigInt(Math.floor(1e18 * (0.01 + rnd() * 100)));
+    const [s, sa, sb] = [cur, lo, hi].map(getSqrtRatioAtTick);
+    const exact = Number(liquidityForAmountsX96(s, sa, sb, a0, a1));
+    const f = (x) => Number(x) / 2 ** 96;
+    const approx = liquidityForAmounts(Number(a0), Number(a1), f(s), f(sa), f(sb));
+    assert.ok(Math.abs(approx / exact - 1) < 1e-9, `case ${i}: ${approx} vs ${exact}`);
+  }
+});
+
+// A WETH/USDC-like pool in human units: price 3,000, ±5% new range.
+const base = () => {
+  const s = Math.sqrt(3000);
+  return { s, sa: Math.sqrt(3000 * 0.95), sb: Math.sqrt(3000 * 1.05), fee: 0.0005 };
+};
+
+test("no-impact closed form leaves essentially nothing idle", () => {
+  const { s, sa, sb, fee } = base();
+  // After a price drop the vault holds mostly token0 (ETH).
+  const x0 = 10, x1 = 2000;
+  const q = swapToRatioNoImpact({ x0, x1, s, sa, sb, fee });
+  assert.equal(q.zeroForOne, true);
+  const out = q.amountIn * s * s * (1 - fee);
+  const n0 = x0 - q.amountIn, n1 = x1 + out;
+  const L = liquidityForAmounts(n0, n1, s, sa, sb);
+  const used = amountsForLiquidity(L, s, sa, sb);
+  const idle = ((n0 - used.x0) * s * s + (n1 - used.x1)) / (n0 * s * s + n1);
+  assert.ok(idle < 1e-12, `idle ${idle}`);
+});
+
+test("with price impact, the planner beats the no-impact formula", () => {
+  const { s, sa, sb, fee } = base();
+  // Thin pool: active liquidity small relative to the vault.
+  const Lp = 40000;
+  const pos = { x0: 100, x1: 0, s, sa, sb, fee, Lp };
+  const plan = planRebalance(pos);
+  const naive = idleIfImpactIgnored(pos);
+  assert.ok(plan.idleFraction < 1e-6, `planner idle ${plan.idleFraction}`);
+  assert.ok(naive > 0.005, `naive idle ${naive}`);
+  assert.ok(plan.amountIn < plan.noImpactAmountIn, "impact means swap less");
+  assert.ok(plan.priceImpact > 0.01, "scenario really has impact");
+});
+
+test("direction flips when the vault is heavy in token1", () => {
+  const { s, sa, sb, fee } = base();
+  const plan = planRebalance({ x0: 0, x1: 300000, s, sa, sb, fee, Lp: 5e6 });
+  assert.equal(plan.zeroForOne, false);
+  assert.ok(plan.idleFraction < 1e-6);
+});
+
+test("range wholly above price needs only token0", () => {
+  const s = Math.sqrt(3000);
+  const q = swapToRatioNoImpact({ x0: 1, x1: 5000, s, sa: Math.sqrt(3100), sb: Math.sqrt(3300), fee: 0.003 });
+  assert.equal(q.zeroForOne, false);
+  assert.equal(q.amountIn, 5000);
+});
+
+test("minOut and price limit bound the swap a searcher could squeeze", () => {
+  const { s, sa, sb, fee } = base();
+  const plan = planRebalance({ x0: 20, x1: 0, s, sa, sb, fee, Lp: 2e6, slippage: 0.002 });
+  const sim = simulateSwap({ s, Lp: 2e6, fee, zeroForOne: true, amountIn: plan.amountIn });
+  assert.ok(Math.abs(sim.amountOut - plan.expectedOut) < 1e-9);
+  assert.ok(plan.minOut < plan.expectedOut && plan.minOut > plan.expectedOut * 0.997);
+  assert.ok(plan.sqrtPriceLimit < sim.sAfter, "zeroForOne limit sits below the expected price");
+});
+
+const cfg = {
+  maxTwapDeviationTicks: 50,
+  maxRefDeviationTicks: 80,
+  cooldownSec: 3600,
+  maxRebalancesPerDay: 6,
+  edgeBufferFraction: 0.1,
+  maxAgeSec: 0,
+  costMargin: 1.5,
+  targetWidthTicks: 1000,
+  minWidthTicks: 200,
+  maxWidthTicks: 4000,
+  tickSpacing: 10,
+};
+const state = (o = {}) => ({
+  tick: 80000, twapTick: 80000, lower: 79500, upper: 80500,
+  now: 100000, lastRebalance: 0, rebalancesToday: 0, ...o,
+});
+const econ = (o = {}) => ({ expectedFeesNew: 300, expectedFeesStay: 0, costGas: 20, costSwap: 30, ...o });
+
+test("policy: centred position holds", () => {
+  assert.equal(decide(state(), cfg, econ()).reason, "IN_BAND");
+});
+
+test("policy: out of range and worth it -> rebalance around the TWAP", () => {
+  const d = decide(state({ tick: 80620, twapTick: 80600 }), cfg, econ());
+  assert.equal(d.action, "REBALANCE");
+  assert.equal(d.trigger, "OUT_OF_RANGE");
+  assert.equal((d.lower + d.upper) / 2, 80600);
+  assert.equal(d.lower % 10, 0);
+});
+
+test("policy: near-edge triggers before the price leaves", () => {
+  const d = decide(state({ tick: 80420, twapTick: 80415 }), cfg, econ());
+  assert.equal(d.trigger, "NEAR_EDGE");
+});
+
+test("policy: spot far from TWAP blocks the move even when out of range", () => {
+  const d = decide(state({ tick: 81500, twapTick: 80000 }), cfg, econ());
+  assert.equal(d.reason, "GUARD_TWAP_DEVIATION");
+});
+
+test("policy: spot far from an external oracle blocks the move", () => {
+  const d = decide(state({ tick: 80620, twapTick: 80600, refTick: 80000 }), cfg, econ());
+  assert.equal(d.reason, "GUARD_ORACLE_DEVIATION");
+});
+
+test("policy: cooldown, daily cap and cost gate", () => {
+  const out = { tick: 80620, twapTick: 80600 };
+  assert.equal(decide(state({ ...out, lastRebalance: 99000 }), cfg, econ()).reason, "COOLDOWN");
+  assert.equal(decide(state({ ...out, rebalancesToday: 6 }), cfg, econ()).reason, "DAILY_LIMIT");
+  assert.equal(
+    decide(state(out), cfg, econ({ expectedFeesNew: 60 })).reason,
+    "COST_EXCEEDS_GAIN",
+  );
+});

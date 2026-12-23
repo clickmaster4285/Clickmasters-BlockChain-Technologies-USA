@@ -1,0 +1,152 @@
+// Integration tests: the tracker against a real Hardhat node via viem.
+// Run: node --test tracker.test.mjs   (hardhat@2.26.3, viem@2.58.15)
+import test from "node:test";
+import assert from "node:assert/strict";
+import hre from "hardhat";
+import { createPublicClient, createWalletClient, custom, parseEther, parseGwei } from "viem";
+import { privateKeyToAccount } from "viem/accounts";
+import { hardhat } from "viem/chains";
+import { reconcile, S, applyServerUpdate, createDeduper } from "./tracker.mjs";
+
+const provider = hre.network.provider;
+const transport = custom(provider);
+// cacheTime: 0 -- viem caches eth_blockNumber for the polling interval by
+// default; a tracker must not judge confirmations from a cached head.
+const pub = createPublicClient({ chain: hardhat, transport, cacheTime: 0 });
+// Hardhat's well-known development key #0 (public test key, never for real funds).
+const account = privateKeyToAccount("0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80");
+const wallet = createWalletClient({ account, chain: hardhat, transport });
+const BOB = "0x70997970C51812dc3A010C7d01b50e0d17dc79C8";
+const call = (method, params = []) => provider.request({ method, params });
+
+// RPC adapter for the tracker. Hardhat has no beacon-chain finality, so
+// finalizedNumber() returns null and the confirmations rule applies.
+const rpc = {
+  blockNumber: async () => Number(await pub.getBlockNumber()),
+  finalizedNumber: async () => null,
+  blockHash: async (n) => (await pub.getBlock({ blockNumber: BigInt(n) }).catch(() => null))?.hash ?? null,
+  receipt: async (hash) => {
+    const r = await pub.getTransactionReceipt({ hash }).catch(() => null);
+    return r && { status: r.status, blockNumber: Number(r.blockNumber), blockHash: r.blockHash };
+  },
+  transaction: async (hash) => pub.getTransaction({ hash }).catch(() => null),
+  minedNonce: async (from) => pub.getTransactionCount({ address: from, blockTag: "latest" }),
+  findBySenderNonce: async (from, nonce, fromBlock, toBlock) => {
+    for (let n = fromBlock; n <= toBlock; n++) {
+      const b = await pub.getBlock({ blockNumber: BigInt(n), includeTransactions: true });
+      const tx = b.transactions.find((t) => t.from.toLowerCase() === from.toLowerCase() && t.nonce === nonce);
+      if (tx) return tx;
+    }
+    return null;
+  },
+};
+const rules = { confirmations: 3, dropAfterMs: 60_000 };
+
+async function submit(params) {
+  const nonce = params.nonce ?? (await pub.getTransactionCount({ address: account.address, blockTag: "pending" }));
+  const req = { to: BOB, value: parseEther("1"), maxFeePerGas: parseGwei("3"), maxPriorityFeePerGas: parseGwei("1"), gas: 21000n, ...params, nonce };
+  const serialized = await wallet.signTransaction(req);
+  const hash = await wallet.sendRawTransaction({ serializedTransaction: serialized });
+  const rec = {
+    id: `tx-${nonce}-${hash.slice(2, 8)}`, from: account.address, nonce, hash,
+    to: req.to, value: req.value, input: req.data ?? "0x",
+    firstBlock: Number(await pub.getBlockNumber()), submittedAt: 0, state: S.PENDING, version: 0,
+  };
+  return { rec, req, serialized };
+}
+
+test("confirmed, then final after the chain's confirmation rule", async () => {
+  await call("evm_setAutomine", [true]);
+  const { rec } = await submit({});
+  let { rec: r, events } = await reconcile(rec, rpc, rules, 1);
+  assert.equal(r.state, S.CONFIRMED);
+  assert.equal(r.final, false);
+  assert.deepEqual(events.map((e) => e.type), ["confirmed"]);
+  await call("hardhat_mine", ["0x2"]);
+  ({ rec: r, events } = await reconcile(r, rpc, rules, 2));
+  assert.equal(r.final, true);
+  assert.deepEqual(events.map((e) => e.type), ["confirmed:final"]);
+  assert.equal((await reconcile(r, rpc, rules, 3)).events.length, 0, "final records are not re-read");
+});
+
+test("speed-up: same nonce, same call, higher fee -> replaced (repriced)", async () => {
+  await call("evm_setAutomine", [false]);
+  const { rec } = await submit({});
+  let { rec: r } = await reconcile(rec, rpc, rules, 1);
+  assert.equal(r.state, S.PENDING);
+  const fast = await submit({ nonce: rec.nonce, maxFeePerGas: parseGwei("6"), maxPriorityFeePerGas: parseGwei("2") });
+  await call("hardhat_mine", ["0x1"]);
+  const { rec: done, events } = await reconcile(r, rpc, rules, 2);
+  assert.equal(done.state, S.REPLACED);
+  assert.equal(done.reason, "repriced");
+  assert.equal(done.replacedBy, fast.rec.hash);
+  assert.equal(done.outcome, "success");
+  assert.equal(events[0].type, "replaced");
+});
+
+test("cancel: zero-value send to self at the same nonce -> replaced (cancelled)", async () => {
+  await call("evm_setAutomine", [false]);
+  const { rec } = await submit({});
+  await submit({ nonce: rec.nonce, to: account.address, value: 0n, maxFeePerGas: parseGwei("6"), maxPriorityFeePerGas: parseGwei("2") });
+  await call("hardhat_mine", ["0x1"]);
+  const { rec: done } = await reconcile(rec, rpc, rules, 1);
+  assert.equal(done.state, S.REPLACED);
+  assert.equal(done.reason, "cancelled");
+});
+
+test("dropped is not final: a rebroadcast brings it back to pending", async () => {
+  await call("evm_setAutomine", [false]);
+  const { rec, serialized } = await submit({});
+  await call("hardhat_dropTransaction", [rec.hash]);
+  let { rec: r } = await reconcile(rec, rpc, rules, 30_000);
+  assert.equal(r.state, S.PENDING, "inside the grace period it is still pending");
+  ({ rec: r } = await reconcile(r, rpc, rules, 120_000));
+  assert.equal(r.state, S.DROPPED);
+  assert.equal(r.final, undefined);
+  await wallet.sendRawTransaction({ serializedTransaction: serialized });
+  ({ rec: r } = await reconcile(r, rpc, rules, 130_000));
+  assert.equal(r.state, S.PENDING);
+  await call("hardhat_mine", ["0x1"]);
+  ({ rec: r } = await reconcile(r, rpc, rules, 140_000));
+  assert.equal(r.state, S.CONFIRMED);
+});
+
+test("reverted: included in a block, execution failed, fee spent", async () => {
+  await call("evm_setAutomine", [true]);
+  // Contract whose runtime code is PUSH1 0 PUSH1 0 REVERT.
+  const deployHash = await wallet.sendTransaction({ data: "0x6005600c60003960056000f360006000fd" });
+  const { contractAddress } = await pub.waitForTransactionReceipt({ hash: deployHash });
+  const { rec } = await submit({ to: contractAddress, value: 0n, gas: 50_000n });
+  const { rec: r } = await reconcile(rec, rpc, rules, 1);
+  assert.equal(r.state, S.REVERTED);
+  assert.ok(r.blockHash);
+});
+
+test("reorg: the recorded block is replaced, the status goes back to pending", async () => {
+  await call("evm_setAutomine", [true]);
+  const snap = await call("evm_snapshot");
+  const { rec } = await submit({});
+  let { rec: r } = await reconcile(rec, rpc, rules, 1);
+  assert.equal(r.state, S.CONFIRMED);
+  const lost = r.blockHash;
+  await call("evm_revert", [snap]); // rewind: the block and the tx are gone
+  await call("hardhat_mine", ["0x3"]); // a different block at the same height
+  const { rec: after, events } = await reconcile(r, rpc, rules, 2);
+  assert.notEqual(await rpc.blockHash(r.blockNumber), lost);
+  assert.equal(events[0].type, "reorged");
+  assert.equal(after.state, S.PENDING);
+  assert.equal(after.blockHash, null);
+});
+
+test("duplicates and stale updates cannot change what the user sees", async () => {
+  await call("evm_setAutomine", [true]);
+  const { rec } = await submit({});
+  const a = await reconcile(rec, rpc, rules, 1);
+  const b = await reconcile(rec, rpc, rules, 1); // a second worker, same input
+  assert.equal(a.events[0].key, b.events[0].key, "same transition, same key");
+  const deliver = createDeduper();
+  assert.equal(deliver(a.events[0]), true);
+  assert.equal(deliver(b.events[0]), false, "second push suppressed");
+  const screen = applyServerUpdate(a.rec, { ...rec, version: 0 });
+  assert.equal(screen.state, S.CONFIRMED, "an older version is ignored");
+});

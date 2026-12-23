@@ -1,0 +1,192 @@
+// node --test register.test.mjs   (Node 20+, no dependencies)
+import test from "node:test";
+import assert from "node:assert/strict";
+import { createRegister, monthlySchedule, addPeriod, replay, reconcile, fmtUsd } from "./register.mjs";
+import { validate } from "./ocf-validate.mjs";
+
+const COMMON = "CLASS-COMMON";
+const PLAN = "PLAN-2024";
+let n = 0;
+const id = (p) => `${p}-${++n}`;
+// Fields OCF requires on every stock issuance (custom id, price, legends).
+const si = (o) => ({ custom_id: o.security_id, share_price: { amount: "0.0001", currency: "USD" }, stock_legend_ids: ["LEGEND-RULE-144"], ...o });
+
+function grant(r, { holder, start, qty = 48_000, price = "1.25", windows }) {
+  const security_id = id("OPT");
+  r.apply({
+    object_type: "TX_EQUITY_COMPENSATION_ISSUANCE", id: id("tx"), date: start, security_id, custom_id: security_id,
+    stakeholder_id: holder, stock_plan_id: PLAN, stock_class_id: COMMON, compensation_type: "OPTION_ISO",
+    quantity: qty, exercise_price: { amount: price, currency: "USD" }, expiration_date: addPeriod(start, 10, "YEARS"),
+    security_law_exemptions: [{ description: "Rule 701", jurisdiction: "US" }],
+    termination_exercise_windows: windows ?? [
+      { reason: "VOLUNTARY_OTHER", period: 3, period_type: "MONTHS" },
+      { reason: "INVOLUNTARY_DEATH", period: 12, period_type: "MONTHS" },
+    ],
+    vestings: monthlySchedule({ start, quantity: qty, months: 48, cliffMonths: 12 }),
+  });
+  return security_id;
+}
+const status = (r, holder, date, new_status) =>
+  r.apply({ object_type: "CE_STAKEHOLDER_STATUS", id: id("ce"), date, stakeholder_id: holder, new_status });
+function exercise(r, security_id, date, quantity, holder) {
+  const resulting = id("CS");
+  r.apply({ object_type: "TX_EQUITY_COMPENSATION_EXERCISE", id: id("tx"), date, security_id, quantity, resulting_security_ids: [resulting] });
+  r.apply(si({ object_type: "TX_STOCK_ISSUANCE", id: id("tx"), date, security_id: resulting, stakeholder_id: holder, stock_class_id: COMMON, quantity, security_law_exemptions: [] }));
+  return resulting;
+}
+function fresh(rules) {
+  const r = createRegister({ rules });
+  // Every transaction the tests feed in must be valid OCF v1.2.1.
+  const apply = r.apply;
+  r.apply = (tx) => {
+    assert.deepEqual(validate(tx), [], `${tx.object_type} ${tx.id} is not valid OCF`);
+    return apply(tx);
+  };
+  r.seed(PLAN, 1_000_000);
+  r.apply(si({ object_type: "TX_STOCK_ISSUANCE", id: id("tx"), date: "2024-01-02", security_id: "CS-FOUNDER", stakeholder_id: "SH-FOUNDER", stock_class_id: COMMON, quantity: 1_000_001, security_law_exemptions: [] }));
+  return r;
+}
+
+test("calendar vesting: months end on real month ends, not 30-day blocks", () => {
+  assert.equal(addPeriod("2024-01-31", 1, "MONTHS"), "2024-02-29");
+  assert.equal(addPeriod("2025-01-31", 1, "MONTHS"), "2025-02-28");
+  const s = monthlySchedule({ start: "2024-01-31", quantity: 48_000, months: 48, cliffMonths: 12 });
+  assert.equal(s[0].date, "2025-01-31");
+  assert.equal(s[0].amount, 12_000);
+  assert.equal(s[1].date, "2025-02-28");
+  assert.equal(s.reduce((a, v) => a + v.amount, 0), 48_000);
+});
+
+test("termination: unvested units cancelled and returned to the pool; window from the plan", () => {
+  const r = fresh();
+  const g = grant(r, { holder: "SH-A", start: "2024-01-01" });
+  status(r, "SH-A", "2024-01-01", "ACTIVE");
+  status(r, "SH-A", "2025-07-15", "TERMINATION_VOLUNTARY_OTHER");
+  const s = r.st.grants.get(g);
+  assert.equal(r.vestedAt(s, "2025-07-15"), 18_000); // cliff + 6 monthly tranches
+  assert.equal(s.cancelled, 30_000);
+  assert.equal(s.exerciseDeadline, "2025-10-15");
+  assert.equal(r.st.pools.get(PLAN), 1_000_000 - 48_000 + 30_000);
+  assert.deepEqual(r.derived.map((d) => d.object_type), ["TX_EQUITY_COMPENSATION_CANCELLATION", "TX_STOCK_PLAN_RETURN_TO_POOL"]);
+});
+
+test("exercise: within the vested amount and the post-termination window only", () => {
+  const r = fresh();
+  const g = grant(r, { holder: "SH-A", start: "2024-01-01" });
+  status(r, "SH-A", "2025-07-15", "TERMINATION_VOLUNTARY_OTHER");
+  assert.throws(() => exercise(r, g, "2025-09-01", 18_001, "SH-A"), /only 18000 vested/);
+  exercise(r, g, "2025-09-01", 5_000, "SH-A");
+  assert.throws(() => exercise(r, g, "2025-10-16", 1_000, "SH-A"), /window ended 2025-10-15/);
+  assert.equal(r.holdings().get(`SH-A|${COMMON}`), 5_000);
+});
+
+test("exercised shares can only be issued to the option holder", () => {
+  const r = fresh();
+  const g = grant(r, { holder: "SH-A", start: "2023-01-01" });
+  assert.throws(() => exercise(r, g, "2024-06-01", 100, "SH-SOMEONE-ELSE"), /option holder/);
+});
+
+test("leave of absence: if the plan suspends vesting, later tranches move by the leave length", () => {
+  const withRule = fresh({ suspendVestingDuringLeave: true });
+  const without = fresh();
+  for (const r of [withRule, without]) {
+    const g = grant(r, { holder: "SH-B", start: "2024-03-01" });
+    status(r, "SH-B", "2025-04-01", "LEAVE_OF_ABSENCE");
+    status(r, "SH-B", "2025-07-01", "ACTIVE");
+    r.g = g;
+  }
+  assert.equal(without.vestedAt(without.st.grants.get(without.g), "2025-06-30"), 15_000);
+  // The 1 April tranche falls on the first day of leave and vests; May and
+  // June move 91 days later, to 31 July and 31 August.
+  assert.equal(withRule.vestedAt(withRule.st.grants.get(withRule.g), "2025-06-30"), 13_000);
+  assert.equal(withRule.vestedAt(withRule.st.grants.get(withRule.g), "2025-07-31"), 14_000);
+  assert.equal(withRule.st.grants.get(withRule.g).vestings.find((v) => v.date === "2025-08-31")?.amount, 1_000);
+});
+
+test("acceleration is capped at what is still unvested", () => {
+  const r = fresh();
+  const g = grant(r, { holder: "SH-C", start: "2024-01-01" });
+  r.apply({ object_type: "TX_VESTING_ACCELERATION", id: id("tx"), date: "2025-06-01", security_id: g, quantity: 100_000, reason_text: "Double trigger: change of control and termination" });
+  assert.equal(r.vestedAt(r.st.grants.get(g), "2025-06-01"), 48_000);
+});
+
+test("2-for-1 split, then 1-for-3 reverse split: shares, options, prices and fractions", () => {
+  const r = fresh();
+  const g = grant(r, { holder: "SH-D", start: "2024-01-01", qty: 48_001 });
+  const before = r.fullyDiluted();
+  r.apply({ object_type: "TX_STOCK_CLASS_SPLIT", id: id("tx"), date: "2025-02-01", stock_class_id: COMMON, split_ratio: { numerator: 2, denominator: 1 } });
+  let s = r.st.grants.get(g);
+  assert.equal(r.holdings().get(`SH-FOUNDER|${COMMON}`), 2_000_002);
+  assert.equal(s.quantity, 96_002);
+  assert.equal(fmtUsd(s.price), "0.63"); // 1.25 / 2 = 0.625, rounded up to the cent
+  assert.equal(r.fullyDiluted().total, before.total * 2);
+
+  r.apply({ object_type: "TX_STOCK_CLASS_SPLIT", id: id("tx"), date: "2025-03-01", stock_class_id: COMMON, split_ratio: { numerator: 1, denominator: 3 } });
+  s = r.st.grants.get(g);
+  assert.equal(r.holdings().get(`SH-FOUNDER|${COMMON}`), 666_667);
+  assert.deepEqual(r.st.cashInLieu.map((c) => c.fraction), [0.333333]);
+  assert.equal(fmtUsd(s.price), "1.89");
+  assert.equal(s.vestings.reduce((a, v) => a + v.amount, 0), s.quantity, "tranches still sum to the grant");
+  assert.ok(r.vestedAt(s, "2027-12-31") <= s.quantity);
+  assert.deepEqual(reconcile(r.holdings(), replay(r.ops)), [], "token register burned the right amounts");
+});
+
+test("repricing: refused below the current valuation, history kept above it", () => {
+  const r = fresh({ minExercisePrice: () => ({ amount: "0.80", currency: "USD" }) });
+  const g = grant(r, { holder: "SH-E", start: "2024-01-01", price: "1.25" });
+  const reprice = (amount) => r.apply({ object_type: "TX_EQUITY_COMPENSATION_REPRICING", id: id("tx"), date: "2025-05-01", security_id: g, new_exercise_price: { amount, currency: "USD" } });
+  assert.throws(() => reprice("0.50"), /below the current valuation/);
+  reprice("0.80");
+  const s = r.st.grants.get(g);
+  assert.equal(fmtUsd(s.price), "0.80");
+  assert.deepEqual(s.priceHistory.map((h) => [fmtUsd(h.from), fmtUsd(h.to)]), [["1.25", "0.80"]]);
+});
+
+test("transfers are denied unless a company rule approves them", () => {
+  const transfer = (r) => {
+    r.apply({ object_type: "TX_STOCK_TRANSFER", id: "tx-transfer-1", date: "2026-01-15", security_id: "CS-FOUNDER", quantity: 10_000, resulting_security_ids: ["CS-T1"] });
+    r.apply(si({ object_type: "TX_STOCK_ISSUANCE", id: "tx-transfer-1b", date: "2026-01-15", security_id: "CS-T1", stakeholder_id: "SH-TRUST", stock_class_id: COMMON, quantity: 10_000, security_law_exemptions: [] }));
+  };
+  assert.throws(() => transfer(fresh()), /not permitted/);
+  const r = fresh({ approveTransfer: (tx, s) => (s.stakeholder === "SH-FOUNDER" ? "Estate-planning transfer; ROFR waived by board consent 2026-01-10" : null) });
+  transfer(r);
+  assert.equal(r.ops.at(-1).op, "TRANSFER");
+  assert.equal(r.holdings().get(`SH-TRUST|${COMMON}`), 10_000);
+});
+
+test("reconciliation finds missing, wrong and unexpected on-chain balances", () => {
+  const r = fresh();
+  const g = grant(r, { holder: "SH-F", start: "2023-01-01" });
+  exercise(r, g, "2024-06-01", 2_000, "SH-F");
+  assert.deepEqual(reconcile(r.holdings(), replay(r.ops)), []);
+  const chain = replay(r.ops.slice(0, -1)); // the exercise mint never landed
+  chain.set(`SH-FOUNDER|${COMMON}`, 1_000_000); // one share short
+  chain.set(`SH-UNKNOWN|${COMMON}`, 5); // a holder the register does not know
+  assert.deepEqual(reconcile(r.holdings(), chain).map((b) => b.type).sort(), ["MISSING_ON_CHAIN", "QUANTITY_MISMATCH", "UNEXPECTED_ON_CHAIN"]);
+});
+
+test("idempotent: a replayed transaction is ignored, a reused id with new content is refused", () => {
+  const r = fresh();
+  const tx = si({ object_type: "TX_STOCK_ISSUANCE", id: "tx-dup", date: "2024-02-01", security_id: "CS-X", stakeholder_id: "SH-X", stock_class_id: COMMON, quantity: 10, security_law_exemptions: [] });
+  r.apply(tx);
+  assert.deepEqual(r.apply({ ...tx }), { applied: false, duplicate: true });
+  assert.throws(() => r.apply({ ...tx, quantity: 11 }), /reused with different content/);
+  assert.equal(r.holdings().get(`SH-X|${COMMON}`), 10);
+});
+
+test("fully diluted total is unchanged by grants, exercises and terminations", () => {
+  const r = fresh();
+  const start = r.fullyDiluted().total;
+  const g = grant(r, { holder: "SH-G", start: "2023-01-01" });
+  exercise(r, g, "2024-02-01", 4_000, "SH-G");
+  status(r, "SH-G", "2024-03-01", "TERMINATION_INVOLUNTARY_OTHER");
+  assert.equal(r.fullyDiluted().total, start);
+});
+
+test("records the register generates itself are valid OCF too", () => {
+  const r = fresh();
+  grant(r, { holder: "SH-H", start: "2024-01-01" });
+  status(r, "SH-H", "2025-03-10", "TERMINATION_VOLUNTARY_OTHER");
+  assert.equal(r.derived.length, 2);
+  for (const d of r.derived) assert.deepEqual(validate(d), [], d.object_type);
+});

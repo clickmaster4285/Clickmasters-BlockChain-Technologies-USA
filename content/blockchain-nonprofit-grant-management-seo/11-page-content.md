@@ -292,6 +292,7 @@ You get a written scope and estimate after a first call.
 - [Enterprise blockchain governance](/services/enterprise-blockchain-governance) for ledgers shared by several funders.
 - [Nonprofit grant cost allocation](/blogs/nonprofit-grant-cost-allocation) for splitting shared costs across grants and reconciling them.
 - [Grant milestone verification](/blogs/blockchain-grant-milestone-verification) for evidence, reviewer quorums and disputes before a tranche is released.
+- [The grant management process on blockchain](/blogs/blockchain-grant-management-process) for each stage from program budget to closeout, payment rails and reconciliation with your accounts.
 - [Blockchain grant funding guide](/resources/blockchain-grant-funding) if you are seeking grants for a Web3 project.
 
 ## FAQ

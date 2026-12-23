@@ -1,0 +1,67 @@
+// Off-chain rules for an agricultural sustainability data platform.
+// No dependencies. Illustrative reference code: tested, not audited.
+
+/**
+ * Aggregation release gate. Aggregated figures are only "aggregated" if no
+ * single farm can be identified from them. Two checks, in the style used by
+ * statistical agencies:
+ *  - minimum number of distinct producers behind the figure;
+ *  - no single producer contributing more than a set share of the total.
+ * The thresholds are policy inputs, not constants of nature.
+ */
+export function releaseAggregate(rows, { field, minProducers = 3, maxShare = 0.6 } = {}) {
+  const byProducer = new Map();
+  for (const r of rows) byProducer.set(r.producerId, (byProducer.get(r.producerId) ?? 0) + r[field]);
+  const producers = byProducer.size;
+  const total = [...byProducer.values()].reduce((a, b) => a + b, 0);
+  const largest = Math.max(0, ...byProducer.values());
+  if (producers < minProducers) return { released: false, reason: `only ${producers} producer(s); minimum is ${minProducers}` };
+  if (total > 0 && largest / total > maxShare)
+    return { released: false, reason: `one producer is ${(100 * largest / total).toFixed(1)}% of the total; maximum is ${maxShare * 100}%` };
+  return { released: true, producers, total, mean: total / producers };
+}
+
+/**
+ * Soil results are only comparable over time if they were produced the same
+ * way: same sampling plan, same depth, same lab method, and sampled in the
+ * same season. Returns the reasons two results cannot be compared.
+ */
+export function comparability(a, b, { seasonWindowDays = 30 } = {}) {
+  const reasons = [];
+  if (a.fieldRef !== b.fieldRef) reasons.push("different field");
+  if (a.indicator !== b.indicator) reasons.push("different indicator");
+  if (a.samplingPlanHash !== b.samplingPlanHash) reasons.push("different sampling plan");
+  if (a.depthCm[0] !== b.depthCm[0] || a.depthCm[1] !== b.depthCm[1]) reasons.push(`depth ${a.depthCm.join("-")} cm vs ${b.depthCm.join("-")} cm`);
+  if (a.labMethod !== b.labMethod) reasons.push(`method ${a.labMethod} vs ${b.labMethod}`);
+  // Day of the season, on a fixed non-leap year, so 10 April is the same
+  // day in 2024 and 2026.
+  const doy = (d) => {
+    const [, m, day] = d.split("-").map(Number);
+    return Math.round((Date.UTC(2001, m - 1, day) - Date.UTC(2001, 0, 1)) / 86_400_000);
+  };
+  const diff = Math.abs(doy(a.sampledOn) - doy(b.sampledOn));
+  const seasonal = Math.min(diff, 365 - diff);
+  if (seasonal > seasonWindowDays) reasons.push(`sampled ${seasonal} days apart in the season (window ${seasonWindowDays})`);
+  return { comparable: reasons.length === 0, reasons };
+}
+
+/**
+ * A claim may only cite evidence that is (1) verified by an independent
+ * party, (2) still valid on the claim date and (3) comparable with its
+ * baseline. Anything else is reported, not silently dropped.
+ */
+export function checkClaim(claim, evidence) {
+  const problems = [];
+  for (const id of claim.evidenceIds) {
+    const e = evidence.get(id);
+    if (!e) { problems.push(`${id}: missing`); continue; }
+    if (e.verifiedBy == null) problems.push(`${id}: not independently verified`);
+    if (e.validUntil && e.validUntil < claim.date) problems.push(`${id}: expired ${e.validUntil}`);
+    if (e.baselineId) {
+      const base = evidence.get(e.baselineId);
+      const c = base ? comparability(base, e) : { comparable: false, reasons: ["baseline missing"] };
+      if (!c.comparable) problems.push(`${id}: not comparable with baseline (${c.reasons.join("; ")})`);
+    }
+  }
+  return { supportable: problems.length === 0, problems };
+}

@@ -1,0 +1,11 @@
+import type { Contract } from "@hyperledger/fabric-gateway";
+// eslint-disable-next-line @typescript-eslint/no-require-imports
+const { sideRecord } = require("./normalize") as { sideRecord: (v: unknown, s: string) => unknown };
+
+export async function postSide(contract: Contract, view: unknown, pairSecret: string): Promise<string> {
+  const result = await contract.submit("PostSide", {
+    transientData: { side: JSON.stringify(sideRecord(view, pairSecret)) },
+    endorsingOrganizations: ["BankAMSP"],
+  });
+  return Buffer.from(result).toString();
+}

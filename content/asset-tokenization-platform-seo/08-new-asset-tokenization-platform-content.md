@@ -121,7 +121,7 @@ Fund tokenization involves workflows that real estate doesn't have:
 - **Holder-count and investor-type limits.** In the US these come from Investment Company Act exemptions such as the 100-holder limit under section 3(c)(1) or the qualified-purchaser requirement under 3(c)(7). A transferable token that ignores them can push a fund over the limit. <!-- [LEGAL REVIEW] -->
 - **NAV publication** from the fund administrator, through a signed update or an oracle feed, with sanity bounds.
 
-Equity in operating companies, including employee equity, follows similar cap-table logic. See [ESOP tokenization](/services/employee-stock-option-tokenization-esop).
+Equity in operating companies, including employee equity, follows similar cap-table logic. See [ESOP tokenization](/services/employee-stock-option-tokenization-esop), and our guide to [running equity administration on a tokenized register](/blogs/tokenized-equity-administration) for terminations, splits and reconciliation.
 
 ### Private Credit and Debt
 

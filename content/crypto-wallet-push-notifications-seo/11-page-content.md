@@ -291,6 +291,7 @@ Notifications are one part of such a build. Adding or fixing them in an existing
 
 - [Crypto wallet development](/services/crypto-wallet-development) for the full wallet build.
 - [Web3 mobile app development](/services/web3-mobile-app-development) for the iOS and Android app around the wallet.
+- [Transaction lifecycle in mobile dApps](/blogs/blockchain-transaction-lifecycle-mobile-dapps) for tracking the status behind each alert, including replaced and reorged transactions.
 - [Social recovery wallet](/services/social-recovery-wallet) for guardian recovery, whose delay depends on alerts.
 - [Biometric wallet authentication](/services/biometric-wallet-authentication) for passkey signers and new-device sign-in.
 - [How to set up blockchain monitoring](/howto/how-to-set-up-blockchain-monitoring) for monitoring your own contracts as an operator.

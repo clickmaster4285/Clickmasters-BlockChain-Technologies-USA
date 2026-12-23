@@ -1,0 +1,126 @@
+// node --test crr.test.mjs
+import test from "node:test";
+import assert from "node:assert/strict";
+import { rate, transition, override, effectiveAt, withdrawalPolicy, migrationMatrix, reconcile, createRatingService, MODEL_V1 } from "./crr.mjs";
+
+const D = (s) => Date.parse(s);
+const base = { type: "individual", country: "US", ipCountry: "US", accountAgeDays: 400, expectedMonthlyUsd: 5_000, actualMonthlyUsd: 4_000 };
+
+test("ordinary individual rates low with no reasons", () => {
+  const r = rate(base);
+  assert.equal(r.rating, "low");
+  assert.equal(r.score, 0);
+  assert.equal(r.reasons.length, 0);
+  assert.equal(r.modelVersion, "crr-1.0.0");
+});
+
+test("score adds up and every point has a reason", () => {
+  const r = rate({ ...base, ipCountry: "XA", exposure: { highRiskShare: 0.08 }, actualMonthlyUsd: 18_000 });
+  assert.equal(r.score, 45); // 10 geo + 15 exposure + 20 activity
+  assert.equal(r.rating, "medium");
+  assert.deepEqual(r.reasons.map((x) => x.reason), [
+    "login country XA differs from declared US",
+    "8% of deposits exposed to high-risk sources",
+    "activity 3.6x the expected monthly volume",
+  ]);
+  console.log("medium example:", r.score, r.reasons.map((x) => `${x.points} ${x.reason}`));
+});
+
+test("floors: a PEP is high even with a low score", () => {
+  const r = rate({ ...base, pep: true });
+  assert.equal(r.score, 25);
+  assert.equal(r.byScore, "low");
+  assert.equal(r.rating, "high");
+});
+
+test("sanctions match never becomes a rating", () => {
+  assert.throws(() => rate({ ...base, sanctionsMatch: true }), /sanctions workflow/);
+});
+
+test("upgrades apply at once; downgrades wait for review", () => {
+  const high = { ...rate({ ...base, exposure: { highRiskShare: 0.3 }, ipCountry: "XA", actualMonthlyUsd: 20_000 }) };
+  assert.equal(high.rating, "high");
+  const s1 = transition(null, high);
+  const quiet = rate(base);
+  const s2 = transition(s1, quiet);
+  assert.equal(s2.effective, "high");
+  assert.equal(s2.pendingDowngrade, "low");
+  const s3 = transition(s1, quiet, { reviewApprovedBy: "analyst-7" });
+  assert.equal(s3.effective, "low");
+});
+
+test("overrides need reason, expiry and a second approver; they lapse", () => {
+  const cur = { ...transition(null, rate(base)), ratedAt: D("2026-01-01") };
+  assert.throws(() => override(cur, { to: "high", reason: "law enforcement request", by: "a1", approvedBy: "a1", expires: D("2026-07-01") }), /second approver/);
+  const o = override(cur, { to: "high", reason: "law enforcement request", by: "a1", approvedBy: "mlro", expires: D("2026-07-01") });
+  assert.equal(effectiveAt(o, D("2026-03-01")), "high");
+  assert.equal(effectiveAt(o, D("2026-08-01")), "low");
+});
+
+test("withdrawal path: missing rating blocks, overdue rating caps limits", () => {
+  assert.deepEqual(withdrawalPolicy(undefined, D("2026-12-01")), { allow: false, reason: "no customer risk rating on file" });
+  const med = { ...transition(null, rate({ ...base, ipCountry: "XA", exposure: { highRiskShare: 0.08 }, actualMonthlyUsd: 18_000 })), ratedAt: D("2025-06-01") };
+  const p = withdrawalPolicy(med, D("2026-12-01"));
+  assert.equal(p.limitUsd, 10_000);
+  assert.equal(p.task, "periodic-review");
+  console.log("overdue:", p.reason);
+});
+
+test("event-driven re-rating: idempotent, ignores stale events, logs every change", () => {
+  const svc = createRatingService();
+  svc.handle({ id: "e1", customerId: "c1", type: "kyc.updated", ts: 1, data: base });
+  assert.equal(svc.rating("c1").effective, "low");
+  svc.handle({ id: "e2", customerId: "c1", type: "screening.exposure", ts: 3, data: { highRiskShare: 0.3 } });
+  assert.equal(svc.rating("c1").effective, "medium");
+  assert.equal(svc.handle({ id: "e2", customerId: "c1", type: "screening.exposure", ts: 3, data: { highRiskShare: 0.3 } }).skipped, "duplicate");
+  assert.equal(svc.handle({ id: "e3", customerId: "c1", type: "screening.exposure", ts: 2, data: { highRiskShare: 0 } }).skipped, "out of order");
+  svc.handle({ id: "e4", customerId: "c1", type: "case.sar-filed", ts: 4 });
+  assert.equal(svc.rating("c1").effective, "high");
+  svc.handle({ id: "e5", customerId: "c1", type: "screening.exposure", ts: 5, data: { highRiskShare: 0 } });
+  assert.equal(svc.rating("c1").effective, "high"); // SAR floor still applies
+  assert.equal(svc.log.length, 4);
+  console.log("log:", svc.log.map((l) => `${l.event} ${l.from}->${l.to}`).join(", "));
+});
+
+// Deterministic synthetic population (mulberry32), not real customer data.
+function population(n, seed = 42) {
+  let a = seed;
+  const rnd = () => { a |= 0; a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  return Array.from({ length: n }, () => ({
+    type: rnd() < 0.1 ? "business" : "individual",
+    country: rnd() < 0.03 ? "XA" : "US",
+    ipCountry: rnd() < 0.08 ? "XB" : "US",
+    pep: rnd() < 0.005,
+    exposure: { highRiskShare: rnd() < 0.1 ? rnd() * 0.4 : 0 },
+    expectedMonthlyUsd: 5_000,
+    actualMonthlyUsd: rnd() < 0.07 ? 20_000 : 3_000,
+    selfHostedWithdrawalShare: rnd(),
+    accountAgeDays: Math.floor(rnd() * 900),
+  }));
+}
+
+test("model change: migration matrix before switching", () => {
+  const v2 = { ...MODEL_V1, version: "crr-1.1.0", thresholds: { medium: 25, high: 55 } };
+  const pop = population(10_000);
+  const m = migrationMatrix(pop, MODEL_V1, v2);
+  const total = Object.values(m).flatMap(Object.values).reduce((s, x) => s + x, 0);
+  assert.equal(total, 10_000);
+  assert.equal(m.high.low + m.high.medium + m.medium.low, 0); // lowering thresholds can only move customers up
+  console.log("migration v1->v2:", JSON.stringify(m));
+});
+
+test("reconciliation finds missing, outdated-model and overdue ratings", () => {
+  const now = D("2026-12-01");
+  const r = (x, at, v = "crr-1.0.0") => ({ ...transition(null, rate(x)), ratedAt: D(at), modelVersion: v });
+  const ratings = new Map([
+    ["a", r(base, "2026-10-01")],
+    ["b", r({ ...base, pep: true }, "2026-01-15")],
+    ["c", r(base, "2026-10-01", "crr-0.9.0")],
+  ]);
+  const issues = reconcile([{ id: "a" }, { id: "b" }, { id: "c" }, { id: "d" }], ratings, "crr-1.0.0", now);
+  assert.deepEqual(issues, [
+    { id: "b", issue: "periodic review overdue" },
+    { id: "c", issue: "rated under crr-0.9.0, live is crr-1.0.0" },
+    { id: "d", issue: "missing rating" },
+  ]);
+});

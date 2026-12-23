@@ -1,0 +1,49 @@
+// Keeper decision policy: guards first, then triggers, then the cost gate.
+// Every HOLD carries a reason, so monitoring can explain why nothing moved.
+
+/**
+ * @param {object} st  observed state
+ *   tick, twapTick, refTick (external oracle, optional), lower, upper,
+ *   now, lastRebalance, rebalancesToday, poolLiquidityOk (bool)
+ * @param {object} cfg strategy limits (mirrored by on-chain limits)
+ * @param {object} econ estimates in quote units over the horizon
+ *   expectedFeesNew, expectedFeesStay, costGas, costSwap
+ */
+export function decide(st, cfg, econ) {
+  // 1. Guards: never act on a price we cannot trust.
+  if (Math.abs(st.tick - st.twapTick) > cfg.maxTwapDeviationTicks)
+    return { action: "HOLD", reason: "GUARD_TWAP_DEVIATION" };
+  if (st.refTick !== undefined && Math.abs(st.tick - st.refTick) > cfg.maxRefDeviationTicks)
+    return { action: "HOLD", reason: "GUARD_ORACLE_DEVIATION" };
+  if (st.poolLiquidityOk === false)
+    return { action: "HOLD", reason: "GUARD_THIN_POOL" };
+
+  // 2. Rate limits.
+  if (st.now - st.lastRebalance < cfg.cooldownSec)
+    return { action: "HOLD", reason: "COOLDOWN" };
+  if (st.rebalancesToday >= cfg.maxRebalancesPerDay)
+    return { action: "HOLD", reason: "DAILY_LIMIT" };
+
+  // 3. Triggers. Edge buffer gives hysteresis: inside the inner band we
+  // never move, so small oscillations do not cause churn.
+  const width = st.upper - st.lower;
+  const buffer = Math.floor(width * cfg.edgeBufferFraction);
+  const outOfRange = st.tick < st.lower || st.tick >= st.upper;
+  const nearEdge = st.tick < st.lower + buffer || st.tick >= st.upper - buffer;
+  const stale = cfg.maxAgeSec && st.now - st.lastRebalance > cfg.maxAgeSec;
+  const trigger = outOfRange ? "OUT_OF_RANGE" : nearEdge ? "NEAR_EDGE" : stale ? "MAX_AGE" : null;
+  if (!trigger) return { action: "HOLD", reason: "IN_BAND" };
+
+  // 4. Cost gate: move only if the extra fees cover the full cost.
+  const gain = econ.expectedFeesNew - econ.expectedFeesStay;
+  const cost = econ.costGas + econ.costSwap;
+  if (gain < cost * cfg.costMargin)
+    return { action: "HOLD", reason: "COST_EXCEEDS_GAIN", trigger, gain, cost };
+
+  // 5. New range, centred on the TWAP (not the spot tick) and snapped to
+  // the pool's tick spacing, within the width the contract allows.
+  const w = Math.min(Math.max(cfg.targetWidthTicks, cfg.minWidthTicks), cfg.maxWidthTicks);
+  const centre = Math.round(st.twapTick / cfg.tickSpacing) * cfg.tickSpacing;
+  const half = Math.ceil(w / 2 / cfg.tickSpacing) * cfg.tickSpacing;
+  return { action: "REBALANCE", trigger, lower: centre - half, upper: centre + half, gain, cost };
+}

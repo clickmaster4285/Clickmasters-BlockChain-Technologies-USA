@@ -1,0 +1,38 @@
+// Validate OCF-shaped transactions against the published OCF v1.2.1 schemas.
+import fs from "node:fs";
+import path from "node:path";
+import Ajv from "ajv";
+import addFormats from "ajv-formats";
+const dir = new URL("./ocf/Open-Cap-Format-OCF-1.2.1/schema/", import.meta.url);
+const ajv = new Ajv({ strict: false, allErrors: true });
+addFormats(ajv);
+const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : e.name.endsWith(".json") ? [path.join(d, e.name)] : []));
+for (const f of walk(dir.pathname.replace(/^\/([A-Z]:)/, "$1"))) ajv.addSchema(JSON.parse(fs.readFileSync(f, "utf8")));
+const ID = (p) => `https://schema.opencaptablecoalition.com/v/1.2.1/objects/transactions/${p}.schema.json`;
+export const SCHEMA = {
+  TX_STOCK_ISSUANCE: ID("issuance/StockIssuance"),
+  TX_EQUITY_COMPENSATION_ISSUANCE: ID("issuance/EquityCompensationIssuance"),
+  TX_EQUITY_COMPENSATION_EXERCISE: ID("exercise/EquityCompensationExercise"),
+  TX_EQUITY_COMPENSATION_CANCELLATION: ID("cancellation/EquityCompensationCancellation"),
+  TX_STOCK_PLAN_RETURN_TO_POOL: ID("return_to_pool/StockPlanReturnToPool"),
+  TX_EQUITY_COMPENSATION_REPRICING: ID("repricing/EquityCompensationRepricing"),
+  TX_VESTING_ACCELERATION: ID("vesting/VestingAcceleration"),
+  TX_STOCK_CLASS_SPLIT: ID("split/StockClassSplit"),
+  TX_STOCK_TRANSFER: ID("transfer/StockTransfer"),
+  CE_STAKEHOLDER_STATUS: ID("change_event/StakeholderStatusChangeEvent"),
+};
+/** OCF stores quantities and ratios as numeric strings; the register uses numbers. */
+export function toOcf(tx) {
+  const num = (v) => (typeof v === "number" ? String(v) : v);
+  const o = structuredClone(tx);
+  for (const k of ["quantity"]) if (k in o) o[k] = num(o[k]);
+  if (o.split_ratio) o.split_ratio = { numerator: num(o.split_ratio.numerator), denominator: num(o.split_ratio.denominator) };
+  if (o.vestings) o.vestings = o.vestings.map((v) => ({ ...v, amount: num(v.amount) }));
+  return o;
+}
+export function validate(tx) {
+  const v = ajv.getSchema(SCHEMA[tx.object_type]);
+  if (!v) throw new Error("no schema for " + tx.object_type);
+  const ok = v(toOcf(tx));
+  return ok ? [] : v.errors.map((e) => `${e.instancePath || "/"} ${e.message}${e.params?.additionalProperty ? " (" + e.params.additionalProperty + ")" : ""}`);
+}

@@ -1,0 +1,135 @@
+// EVM transaction tracker for a mobile dApp backend (or the app itself).
+// reconcile() turns "what the chain says now" into one status per
+// transaction. Every status change gets a version number and an idempotency
+// key, so the app screen, the activity feed and push notifications are all
+// driven by the same transitions and cannot disagree with each other.
+
+export const S = Object.freeze({
+  PENDING: "pending", // hash known, nonce not used yet
+  CONFIRMED: "confirmed", // in a block, execution succeeded
+  REVERTED: "reverted", // in a block, execution failed, fee was paid
+  REPLACED: "replaced", // same sender + nonce mined under another hash
+  DROPPED: "dropped", // not in the pool any more, nonce still unused
+});
+
+/**
+ * Classify a replacement as viem's waitForTransactionReceipt does:
+ * same to/value/input = "repriced" (a speed-up); a zero-value send to self =
+ * "cancelled"; anything else = "replaced".
+ */
+export function replacementReason(original, replacement) {
+  const same = (a, b) => (a ?? "").toLowerCase() === (b ?? "").toLowerCase();
+  if (
+    same(replacement.to, original.to) &&
+    BigInt(replacement.value ?? 0) === BigInt(original.value ?? 0) &&
+    same(replacement.input, original.input)
+  )
+    return "repriced";
+  if (same(replacement.from, replacement.to) && BigInt(replacement.value ?? 0) === 0n)
+    return "cancelled";
+  return "replaced";
+}
+
+/**
+ * @param rec   { id, from, nonce, hash, to, value, input, firstBlock,
+ *                submittedAt, lastSeenAt, state, blockNumber, blockHash,
+ *                replacedBy, reason, final, version }
+ * @param rpc   { blockNumber(), finalizedNumber() -> number|null, blockHash(n),
+ *                receipt(hash), transaction(hash), minedNonce(from),
+ *                findBySenderNonce(from, nonce, fromBlock, toBlock) }
+ * @param rules { confirmations, dropAfterMs } for this chain
+ */
+export async function reconcile(rec, rpc, rules, now = Date.now()) {
+  if (rec.final) return { rec, events: [] }; // nothing can change any more
+  const events = [];
+  let next = { ...rec };
+  const head = await rpc.blockNumber();
+  const finalized = await rpc.finalizedNumber();
+  const isFinal = (n) =>
+    finalized != null ? n <= finalized : head - n + 1 >= rules.confirmations;
+
+  // 1. Reorg: is the block we recorded still the canonical one?
+  if (next.blockHash) {
+    const canonical = await rpc.blockHash(next.blockNumber);
+    if (canonical !== next.blockHash) {
+      events.push(event(next, "reorged", { lostBlock: next.blockNumber }));
+      next = { ...next, state: S.PENDING, blockNumber: null, blockHash: null, replacedBy: null, reason: null };
+    }
+  }
+
+  // 2. Our own hash has a receipt: confirmed or reverted.
+  const own = await rpc.receipt(next.hash);
+  if (own) {
+    next = {
+      ...next,
+      state: own.status === "success" ? S.CONFIRMED : S.REVERTED,
+      blockNumber: own.blockNumber,
+      blockHash: own.blockHash,
+      final: isFinal(own.blockNumber),
+    };
+    return finish(rec, next, events);
+  }
+
+  // 3. Our nonce was used by another transaction: speed-up, cancel or other.
+  if ((await rpc.minedNonce(next.from)) > next.nonce) {
+    const tx = await rpc.findBySenderNonce(next.from, next.nonce, next.firstBlock, head);
+    const rr = tx ? await rpc.receipt(tx.hash) : null;
+    next = {
+      ...next,
+      state: S.REPLACED,
+      replacedBy: tx?.hash ?? null,
+      reason: tx ? replacementReason(next, tx) : "unknown",
+      outcome: rr?.status ?? null, // did the replacement itself succeed?
+      blockNumber: rr?.blockNumber ?? null,
+      blockHash: rr?.blockHash ?? null,
+      final: rr ? isFinal(rr.blockNumber) : false,
+    };
+    return finish(rec, next, events);
+  }
+
+  // 4. Nonce unused: still waiting in a pool, or dropped. A dropped
+  // transaction is not final: anyone holding the signed bytes can rebroadcast
+  // it, so it keeps being checked (less often) until its nonce is used.
+  if (await rpc.transaction(next.hash)) next = { ...next, state: S.PENDING, lastSeenAt: now };
+  else if (now - (next.lastSeenAt ?? next.submittedAt) > rules.dropAfterMs)
+    next = { ...next, state: S.DROPPED };
+  else next = { ...next, state: S.PENDING };
+  return finish(rec, next, events);
+}
+
+const SIGNIFICANT = ["state", "blockHash", "replacedBy", "outcome", "final"];
+
+function finish(prev, next, events) {
+  if (SIGNIFICANT.some((k) => (prev[k] ?? null) !== (next[k] ?? null))) {
+    next.version = (prev.version ?? 0) + 1;
+    events.push(event(next, next.final ? `${next.state}:final` : next.state));
+  }
+  return { rec: next, events };
+}
+
+function event(rec, type, extra = {}) {
+  return {
+    // The same transition always produces the same key, however many
+    // workers, retries or reconnects observe it.
+    key: [rec.id, type, rec.replacedBy ?? rec.hash, rec.blockHash ?? ""].join(":"),
+    id: rec.id,
+    type,
+    version: rec.version ?? 0,
+    hash: rec.hash,
+    replacedBy: rec.replacedBy ?? null,
+    reason: rec.reason ?? null,
+    outcome: rec.outcome ?? null,
+    blockNumber: rec.blockNumber ?? null,
+    ...extra,
+  };
+}
+
+/** App side: only a newer version from the server may change the screen. */
+export function applyServerUpdate(local, incoming) {
+  return !local || (incoming.version ?? 0) > (local.version ?? 0) ? incoming : local;
+}
+
+/** Notification side: deliver each event key at most once. */
+export function createDeduper(seen = new Set()) {
+  return (evt) => (seen.has(evt.key) ? false : (seen.add(evt.key), true));
+}

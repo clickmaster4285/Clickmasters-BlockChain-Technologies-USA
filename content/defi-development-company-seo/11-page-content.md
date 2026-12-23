@@ -366,6 +366,7 @@ Figures are from our [DeFi development cost guide](/cost/defi-development-cost),
 - [DApp development](/services/dapp-development) for the full application layer: wallets, transaction states, indexing and backend.
 - [DeFi protocol upgradeability](/services/defi-protocol-upgradeability) for proxy and timelock design.
 - [Illustrative DeFi lending protocol case study](/case-studies/case-study-defi-lending-protocol) for how pre-launch modeling can change parameters.
+- [Blockchain loan management system](/blogs/blockchain-loan-management-system) for P2P lending without crypto collateral: repayment schedules, payment allocation and ACH returns after lenders are paid.
 - [DeFi tokenomics model template](/templates/defi-tokenomics-modeling-template) for emission and incentive planning.
 - [Blockchain development for startups](/services/blockchain-development-startups) for stage-based budgets.
 - [Blockchain development services](/services/blockchain-development-services) and [blockchain consulting](/services/blockchain-consulting) for wider products and feasibility work.

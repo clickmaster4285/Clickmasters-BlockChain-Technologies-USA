@@ -264,6 +264,7 @@ None of our published cost guides covers a P2P lending platform, so we do not qu
 - [Smart contract audit process](/process/smart-contract-audit-process) for how contracts are checked before launch.
 - [P2P lending servicer migration](/blogs/p2p-lending-backup-servicer-migration) for moving active loans to a backup or new servicer without losing payment history.
 - [Tokenized private credit platform design](/blogs/tokenized-private-credit-platform-design) for how lending marketplaces, tokenized credit vehicles and on-chain pools differ, and how repayments reach investors.
+- [Blockchain loan management system](/blogs/blockchain-loan-management-system) for repayment schedules, payment allocation, payoff quotes, exact lender splits and ACH returns after lenders are paid.
 
 ## FAQ
 

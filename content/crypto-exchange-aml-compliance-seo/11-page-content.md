@@ -181,6 +181,7 @@ You own the code, the infrastructure accounts, the keys and the provider contrac
 - [GENIUS Act explained](/news/us-stablecoin-legislation) for the US stablecoin law.
 - [Blockchain regulatory glossary](/glossary/regulatory-glossary) for terms such as MSB, SAR and VASP.
 - [How the Travel Rule works in practice](/blogs/crypto-travel-rule-implementation): messaging protocols, counterparty VASP checks and unhosted wallet transfers.
+- [Customer risk rating for crypto exchanges](/blogs/crypto-exchange-customer-risk-rating): how KYC, wallet exposure, monitoring and Travel Rule results combine into one rating that sets limits and monitoring thresholds.
 
 ## FAQ
 

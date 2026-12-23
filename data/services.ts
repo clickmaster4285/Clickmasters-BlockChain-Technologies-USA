@@ -60,6 +60,15 @@ type RawService = {
   relatedGuides?: Array<{ label: string; href: string; desc?: string }>;
 };
 
+/** One renderable piece of a legacy service section. */
+export type ServiceBlock =
+  | { kind: "p"; text: string }
+  | { kind: "h3"; text: string }
+  | { kind: "ul"; items: string[] }
+  | { kind: "ol"; items: string[]; start?: number }
+  | { kind: "code"; code: string; language?: string }
+  | { kind: "table"; columns: string[]; rows: string[][] };
+
 export type Service = {
   id?: number;
   slug: string;
@@ -76,8 +85,11 @@ export type Service = {
   };
   sections: Array<{
     heading: string;
+    /** Short plain-text summary of the section (used where space is tight). */
     content: string;
     bullets: string[];
+    /** The full section, parsed for rendering on the service page. */
+    blocks: ServiceBlock[];
   }>;
   timeline: Array<{
     phase: string;
@@ -6485,6 +6497,13 @@ const rawServices: RawService[] = [
           "In most states: no — operating without a required MTL is illegal, and pending status does not grant permission to operate. In a few states: temporary licenses or provisional status may be available. Your licensing attorney must verify the specific rules for each state where you want to operate before you begin serving residents of that state.",
       },
     ],
+    relatedGuides: [
+      {
+        label: "Customer risk rating for crypto exchanges",
+        href: "/blogs/crypto-exchange-customer-risk-rating",
+        desc: "What US rules say about rating customers, and how an exchange builds an explainable, versioned rating service.",
+      },
+    ],
     cta: {
       text: "Book a Free Strategy Call →",
       type: "primary",
@@ -7323,6 +7342,11 @@ const rawServices: RawService[] = [
         href: "/blogs/cross-chain-yield-aggregator-architecture",
         desc: "Net yield versus advertised APY, liquidity routing, capital in transit, bridge risk scoring and failure handling.",
       },
+      {
+        label: "Automated liquidity management for concentrated liquidity",
+        href: "/blogs/automated-liquidity-management-concentrated-liquidity",
+        desc: "The rebalancer behind an LP position: when to move, how much to swap, safe execution and on-chain keeper limits.",
+      },
     ],
     cta: {
       text: "Book a Free Strategy Call →",
@@ -7471,9 +7495,12 @@ const rawServices: RawService[] = [
     },
   },
   {
-    title:
-      "DeFi Staking Reward Distribution — The MasterChef Pattern and Scalable Alternatives",
+    title: "Staking Smart Contracts: Reward Distribution",
     slug: "defi-staking-distribution-architecture",
+    description:
+      "Staking smart contracts that pay every staker correctly: reward-per-token, Merkle and push designs, measured gas costs and tested accounting fixes.",
+    excerpt:
+      "Staking contracts with reward accounting that stays correct and flat in gas at any number of stakers, plus Merkle distribution for complex programs.",
     url: "/defi-staking-distribution-architecture/",
     schema: ["Article", "FAQPage", "BreadcrumbList"],
     internalLinks: [
@@ -7694,7 +7721,7 @@ const rawServices: RawService[] = [
   },
   {
     title:
-      "Enterprise Blockchain for Banking — The Three Proven Use Cases and How to Implement Each",
+      "Enterprise Blockchain for Banking — Three Use Cases and How to Implement Each",
     slug: "enterprise-blockchain-banking",
     url: "/enterprise-blockchain-banking/",
     schema: ["Article", "FAQPage", "BreadcrumbList"],
@@ -7706,27 +7733,33 @@ const rawServices: RawService[] = [
     sections: [
       {
         type: "text",
-        heading: "Use Case 1: Intraday Liquidity Management",
+        heading: "Use Case 1: Intraday Liquidity and Repo Settlement",
         content:
-          "Banks have spent $10B+ exploring blockchain. Three use cases have proven economics: intraday liquidity management, trade finance LC automation, and correspondent banking settlement. Here is the implementation architecture for each.\n\n**The problem:** Banks hold excess liquidity buffers (5–10% of assets) to ensure they can settle obligations throughout the trading day. This idle capital has a cost. With batch settlement (and T+1 for US securities), the bank cannot know exactly when inflows will arrive — so it holds more than needed.\n\n**Blockchain solution:** Tokenized reserves on shared ledger between banks enables real-time settlement. With real-time settlement: banks need smaller liquidity buffers. JPMorgan Onyx processes $1B+ daily in repo transactions using this model.\n\n**Implementation:**\n\nParticipating banks → Tokenized reserve tokens (1 token = $1 reserve)\nIntraday obligation → Atomic swap of reserve tokens\nSettlement → Immediate (no T+1 lag)\nNet liquidity saving → 20–40% reduction in required liquidity buffers\n\n**ROI:** For a bank with $50B in assets maintaining 7% liquidity buffer ($3.5B): 25% reduction = $875M freed. At 4.5% opportunity cost: $39M annual saving. Development cost: $2–5M for a multi-bank shared ledger.",
+          "Three bank use cases keep reaching production or late-stage pilots: intraday liquidity and repo settlement, interbank reconciliation, and correspondent (cross-border) settlement. Trade finance letters of credit were once the fourth, but the main bank-owned networks have closed. Here is how each works and what to check before building.\n\n**The problem:** Banks hold liquidity buffers so they can meet payment and settlement obligations through the day. When settlement runs in batches, treasury cannot be sure when inflows will arrive, so it holds more than it would with real-time settlement.\n\n**Blockchain approach:** Tokenized deposits or reserve balances on a shared ledger let participants settle obligations, including intraday repo legs, atomically and outside batch windows. J.P. Morgan's Kinexys (renamed from Onyx in November 2024) is the best-known example; J.P. Morgan reports more than $2 billion a day in average transaction volume (2024 average).\n\n**Implementation:**\n\nParticipating entities → Tokenized deposit or reserve balances (1 token = 1 unit of a bank liability)\nIntraday obligation → Delivery-versus-payment or payment-versus-payment swap on the ledger\nSettlement → When both legs commit, within the ledger's operating hours and rulebook\nLiquidity effect → Measured from your own payment timing data, not assumed\n\n**Business case:** The saving depends on how much buffer real-time settlement lets you release, which only your own intraday flow data can show. Model it as buffer released × your funding cost − build and running costs. We do not quote a generic percentage.",
       },
       {
         type: "text",
-        heading: "Use Case 2: Trade Finance Letter of Credit",
+        heading: "Use Case 2: Interbank Reconciliation",
         content:
-          "**The problem:** Traditional letter of credit processing: 5–10 business days, $500–$5,000 per LC, paper-based documentary review, 3–5 parties (issuing bank, advising bank, confirming bank, importer, exporter).\n\n**Blockchain solution:** LC terms encoded as smart contract. When the exporter presents shipping documents (bill of lading, invoice, inspection certificate), the smart contract validates against LC terms and releases payment within hours.\n\n**Implementation:**\n\nImporter → Smart contract (LC terms encoded)\nExporter → Submits documents (bill of lading hash, invoice hash)\nSmart contract → Validates documents against LC terms\nPayment → Released automatically within 4 hours (vs 5-10 days)\n\n**Deployed examples:** Contour (formerly Voltron), WeTradeGo, and Marco Polo are live trade finance blockchain platforms. HSBC, BNP Paribas, and ING have processed thousands of LCs on blockchain.",
+          "**The problem:** Each bank keeps its own record of the payments on the accounts it holds with other banks (nostro and vostro accounts). Timing differences, deducted charges, wrong value dates and missing entries become breaks that are investigated by message, email and phone.\n\n**Blockchain approach:** Both banks post their view of each payment to a shared permissioned ledger, and matching runs continuously. The money still settles over existing rails. Italy's Spunta network, built by ABI Lab on R3 Corda, moved the country's interbank reconciliation onto a shared ledger in 2020; R3's case study reports 100 banks using it as their only reconciliation method from October 2020 (vendor-published figures).\n\n**Implementation on Hyperledger Fabric:**\n\nEach bank → Posts its side of a payment to its own private data collection\nShared ledger → Holds salted hashes only; chaincode compares them field by field\nResult → MATCHED, BREAK (naming the field that differs) or ONE_SIDED\nSettlement → Unchanged: Fedwire, CHIPS or correspondent accounts\n\nOur guide to interbank reconciliation on a permissioned blockchain, linked below, covers the full design with tested chaincode.",
       },
       {
         type: "text",
-        heading: "Use Case 3: Correspondent Banking Settlement",
+        heading: "Use Case 3: Correspondent and Cross-Border Settlement",
         content:
-          "**The problem:** Cross-border wire transfers route through 2–5 correspondent banks. Each hop charges $15–$45 in fees and adds 1–2 days to settlement. Total US cross-border payment cost: $45–$80 per transaction, 3–7 days.\n\n**Blockchain solution:** SWIFT (the traditional correspondent banking messaging network) launched SWIFT GPI (Global Payments Innovation) and is now exploring blockchain settlement. Alternative: direct bank-to-bank settlement using stablecoins or CBDCs.\n\n**Implementation (bilateral bank agreement):**\n\nBank A (sender) → USDC balance held on shared ledger\nBank B (receiver) → USDC balance on same ledger\nPayment instruction → Transfer USDC from Bank A to Bank B on-chain\nSettlement → Immediate (4 minutes on Polygon)\nFX conversion → Handled by Bank B using local FX desk",
+          "**The problem:** A cross-border payment can pass through several correspondent banks. Each hop can add fees and delay, and the funds sit in pre-funded nostro accounts.\n\n**What already changed:** Swift gpi gives banks end-to-end tracking with a unique transaction reference (UETR), and Swift ended MT and ISO 20022 coexistence for payment instructions on 22 November 2025, so structured payment data is now the norm. A blockchain design has to beat that baseline.\n\n**Blockchain approaches:** settlement in tokenized deposits between banks on a shared ledger; payment stablecoins, which in the US fall under the GENIUS Act (signed 18 July 2025, taking effect on 18 January 2027); and multi-currency wholesale platforms tested by central banks, such as the BIS-led Project Agorá.\n\n**Implementation (bilateral bank agreement):**\n\nBank A and Bank B → Agree the settlement asset, ledger and rulebook\nPayment instruction → ISO 20022 message with a UETR, as today\nSettlement leg → Tokenized deposit or stablecoin transfer on the shared ledger\nFX → The banks' existing FX desks or a payment-versus-payment arrangement\nMeasure → Cost and time per payment against your current corridor data",
+      },
+      {
+        type: "text",
+        heading: "Trade Finance: What Happened to the Bank Networks",
+        content:
+          "Letters of credit looked like an ideal blockchain use case, and several bank-owned networks were built for them. Most did not survive: we.trade closed in 2022, Marco Polo entered insolvency in early 2023, and Contour shut down on 30 November 2023 after its bank shareholders stopped funding it. The networks worked technically but could not attract enough paying participants.\n\nA trade finance project today should start from that lesson. Confirm who will join and pay before choosing a ledger, and check whether digital trade documents on their own (for example electronic bills of lading under the UK Electronic Trade Documents Act 2023) solve the problem without a new consortium.",
       },
       {
         type: "text",
         heading: "What Banks Are NOT Using Blockchain For",
         content:
-          "**Account management:** Banks are not putting customer accounts on public blockchains. Account records stay in core banking systems. Blockchain sits at the interbank layer, not the customer account layer.\n\n**Loan origination:** The credit assessment process does not benefit from blockchain. Blockchain benefits are in settlement and documentation — not in the credit decision itself.\n\n**Retail payments:** FedNow (launched 2023) already provides instant payment in the US. Blockchain adds complexity without benefit for domestic retail payments.",
+          "**Account management:** Banks are not putting customer accounts on public blockchains. Account records stay in core banking systems. Blockchain sits at the interbank layer, not the customer account layer.\n\n**Loan origination:** The credit assessment process does not benefit from blockchain. Blockchain benefits are in settlement and documentation — not in the credit decision itself.\n\n**Retail payments:** FedNow (launched July 2023) already provides instant payment in the US. Blockchain adds complexity without benefit for domestic retail payments.",
       },
     ],
     faqs: [
@@ -7734,6 +7767,13 @@ const rawServices: RawService[] = [
         question: "Does blockchain settlement require a regulatory license?",
         answer:
           "The regulatory treatment depends on the asset being settled. Settling USD-denominated tokenized reserves between banks (intraday liquidity): arguably not money transmission (bank-to-bank). Settling stablecoins on behalf of customers: likely money transmission. Engage banking regulatory counsel before implementation.",
+      },
+    ],
+    relatedGuides: [
+      {
+        label: "Interbank reconciliation on a permissioned blockchain",
+        href: "/blogs/interbank-reconciliation-permissioned-blockchain",
+        desc: "How banks can match each other's payment records on Hyperledger Fabric without sharing amounts or counterparties.",
       },
     ],
     cta: {
@@ -7806,6 +7846,11 @@ const rawServices: RawService[] = [
         label: "Hyperledger Fabric governance",
         href: "/blogs/permissioned-blockchain-governance-hyperledger-fabric",
         desc: "Who must sign each channel change, onboarding, certificate revocation, removal, chaincode upgrades and ordering-service governance.",
+      },
+      {
+        label: "Interbank reconciliation on a permissioned blockchain",
+        href: "/blogs/interbank-reconciliation-permissioned-blockchain",
+        desc: "A bank reconciliation network on Fabric: implicit private collections, salted hash matching and the channel-count trade-off.",
       },
     ],
     cta: {
@@ -7904,6 +7949,11 @@ const rawServices: RawService[] = [
         label: "Tokenized private credit platform design",
         href: "/blogs/tokenized-private-credit-platform-design",
         desc: "Lending models, underwriting, loan-level repayment accounting, tranche rights, redemptions and defaults.",
+      },
+      {
+        label: "Blockchain loan management system",
+        href: "/blogs/blockchain-loan-management-system",
+        desc: "Cent-exact repayment schedules, payment allocation, payoff quotes and pro-rata investor payouts.",
       },
     ],
     cta: {
@@ -8420,6 +8470,11 @@ const rawServices: RawService[] = [
         label: "How to backtest concentrated liquidity strategies",
         href: "/blogs/concentrated-liquidity-strategy-backtesting",
         desc: "Backtest it net of IL, LVR and costs: hold and rebalancing benchmarks, event data, stress and out-of-sample tests.",
+      },
+      {
+        label: "Automated liquidity management for concentrated liquidity",
+        href: "/blogs/automated-liquidity-management-concentrated-liquidity",
+        desc: "Why each rebalance locks in impermanent loss, and how a rebalancer decides whether moving the range pays.",
       },
     ],
     cta: {
@@ -9092,29 +9147,114 @@ const plainText = (value = "") =>
     .replace(/\s+/g, " ")
     .trim();
 
-const extractBullets = (text: string, fallback: string[] = []) => {
-  const boldPhrases = Array.from(text.matchAll(/\*\*([^*]+)\*\*/g))
-    .map((match) => match[1].replace(/:$/, "").trim())
-    .filter(Boolean);
+/**
+ * Parse the Markdown subset used in service sections (paragraphs, "-" and
+ * numbered lists, "#" headings, fenced code) into blocks. Inline markup
+ * (**bold**, `code`, [links](url)) is left in the text for the renderer.
+ */
+const textToBlocks = (text: string): ServiceBlock[] => {
+  const blocks: ServiceBlock[] = [];
+  // split() with two capture groups yields [prose, lang, code, prose, …].
+  const parts = text
+    .replace(/example\.com/gi, "fabric.test")
+    .split(/```(\w*)\n?([\s\S]*?)```/g);
+  for (let i = 0; i < parts.length; i += 3) {
+    for (const chunk of parts[i].split(/\n\s*\n/)) {
+      const lines = chunk.split("\n").filter((l) => l.trim());
+      let para: string[] = [];
+      let list: { kind: "ul" | "ol"; items: string[]; start?: number } | null =
+        null;
+      const flush = () => {
+        if (para.length) blocks.push({ kind: "p", text: para.join(" ") });
+        para = [];
+      };
+      for (const line of lines) {
+        const t = line.trim();
+        const heading = t.match(/^#{1,4}\s+(.*)$/);
+        const bullet = t.match(/^[-*•]\s+(.*)$/);
+        const numbered = t.match(/^(\d+)[.)]\s+(.*)$/);
+        if (heading) {
+          flush();
+          list = null;
+          blocks.push({ kind: "h3", text: heading[1] });
+        } else if (bullet || numbered) {
+          flush();
+          const kind = bullet ? "ul" : "ol";
+          if (!list || list.kind !== kind) {
+            // A numbered list split by blank lines keeps its numbering.
+            list = numbered
+              ? { kind, items: [], start: Number(numbered[1]) }
+              : { kind, items: [] };
+            blocks.push(list);
+          }
+          list.items.push(bullet ? bullet[1] : numbered![2]);
+        } else if (list && /^\s{2,}/.test(line)) {
+          list.items[list.items.length - 1] += ` ${t}`;
+        } else {
+          list = null;
+          para.push(t);
+        }
+      }
+      flush();
+    }
+    if (i + 2 < parts.length) {
+      blocks.push({
+        kind: "code",
+        language: parts[i + 1] || undefined,
+        code: parts[i + 2].replace(/\n+$/, ""),
+      });
+    }
+  }
+  return blocks;
+};
 
-  if (boldPhrases.length > 0) return boldPhrases.slice(0, 4);
-  return fallback.slice(0, 4);
+const sectionToBlocks = (section: RawSection): ServiceBlock[] => {
+  const blocks: ServiceBlock[] = [];
+  const type = section.type ?? "text";
+  const content = section.content ?? "";
+  if (type === "code" || type === "solidity") {
+    if (content.trim()) {
+      blocks.push({
+        kind: "code",
+        language:
+          (section.language as string | undefined) ??
+          (type === "solidity" ? "solidity" : undefined),
+        code: content
+          .replace(/example\.com/gi, "fabric.test")
+          .replace(/\n+$/, ""),
+      });
+    }
+  } else if (content.trim()) {
+    blocks.push(...textToBlocks(content));
+  }
+  const rows = section.rows as Array<Record<string, unknown>> | undefined;
+  if (Array.isArray(rows) && rows.length > 0) {
+    const columns = Object.keys(rows[0]);
+    blocks.push({
+      kind: "table",
+      columns,
+      rows: rows.map((r) => columns.map((c) => String(r[c] ?? ""))),
+    });
+  }
+  return blocks;
 };
 
 const normalizeSections = (raw: RawService): Service["sections"] => {
   if (raw.sections && raw.sections.length > 0) {
-    return raw.sections.slice(0, 6).map((section, index) => ({
+    // Every section is published in full: before Dec 2026 only the first six
+    // were rendered, each cut to 320 characters, and table sections showed
+    // the page excerpt instead of the table.
+    return raw.sections.map((section, index) => ({
       heading:
         section.heading ||
         (index === 0 ? "Overview" : `Capability ${index + 1}`),
       content: truncate(
-        plainText(section.content || raw.excerpt || raw.title),
+        plainText(section.content || section.heading || ""),
         320,
       ),
       bullets:
-        section.bullets && section.bullets.length > 0
-          ? section.bullets
-          : extractBullets(section.content || "", raw.credibility),
+        section.bullets && section.bullets.length > 0 ? section.bullets : [],
+      blocks: sectionToBlocks(section),
     }));
   }
 
@@ -9133,6 +9273,7 @@ const normalizeSections = (raw: RawService): Service["sections"] => {
           (index === 0 ? "Overview" : `Capability ${index + 1}`),
         content: truncate(plainText(block.text || block.content || ""), 320),
         bullets: raw.credibility?.slice(0, 4) ?? [],
+        blocks: [],
       })) ?? [];
 
   if (contentSections.length > 0) return contentSections;
@@ -9142,6 +9283,7 @@ const normalizeSections = (raw: RawService): Service["sections"] => {
       heading: "Overview",
       content: truncate(raw.excerpt || raw.description || raw.title, 320),
       bullets: raw.credibility?.slice(0, 4) ?? [],
+      blocks: [],
     },
   ];
 };

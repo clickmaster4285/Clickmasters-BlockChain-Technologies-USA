@@ -1,0 +1,244 @@
+// node --test test/staking.test.mjs   (hardhat 2.26.3, viem 2.58.15, OpenZeppelin 5.4.0)
+import test from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import hre from "hardhat";
+import { createPublicClient, createWalletClient, custom, parseUnits, getAddress, encodeFunctionData } from "viem";
+import { hardhat } from "viem/chains";
+import { StandardMerkleTree } from "@openzeppelin/merkle-tree";
+
+await hre.run("compile", { quiet: true });
+const provider = hre.network.provider;
+const transport = custom(provider);
+const pub = createPublicClient({ chain: hardhat, transport, cacheTime: 0 });
+const [owner] = await provider.request({ method: "eth_accounts" });
+const wallet = (account) => createWalletClient({ account, chain: hardhat, transport });
+const W = wallet(owner);
+const call = (method, params = []) => provider.request({ method, params });
+const GAS = {}; // measurements written to gas-results.json
+
+async function deploy(name, args = []) {
+  const a = await hre.artifacts.readArtifact(name);
+  const hash = await W.deployContract({ abi: a.abi, bytecode: a.bytecode, args });
+  const r = await pub.waitForTransactionReceipt({ hash });
+  return { address: r.contractAddress, abi: a.abi };
+}
+async function send(c, fn, args = [], from = owner) {
+  const hash = await wallet(from).writeContract({ address: c.address, abi: c.abi, functionName: fn, args });
+  const r = await pub.waitForTransactionReceipt({ hash });
+  if (r.status !== "success") throw new Error(`${fn} reverted`);
+  return r;
+}
+const read = (c, fn, args = []) => pub.readContract({ address: c.address, abi: c.abi, functionName: fn, args });
+async function reverts(c, fn, args, errName, from = owner) {
+  await assert.rejects(send(c, fn, args, from), (e) => String(e.message + (e.cause?.message ?? "")).includes(errName) || /reverted/.test(String(e)));
+}
+const at = async (ts) => { await call("evm_setNextBlockTimestamp", [ts]); };
+const now = async () => Number((await pub.getBlock()).timestamp);
+// Fresh funded EOA (impersonated) for staker-count tests.
+let seq = 0;
+async function newUser() {
+  const addr = getAddress("0x" + (0x100000 + ++seq).toString(16).padStart(40, "0"));
+  await call("hardhat_impersonateAccount", [addr]);
+  await call("hardhat_setBalance", [addr, "0x56BC75E2D63100000"]);
+  return addr;
+}
+
+test("time-weighted split: two stakers, the second joins halfway", async () => {
+  const stakeT = await deploy("TestToken", ["Stake", "STK", 18]);
+  const rewT = await deploy("TestToken", ["Reward", "RWD", 18]);
+  const pool = await deploy("RewardPerTokenStaking", [stakeT.address, rewT.address, 1000n, owner]);
+  const [a, b] = [await newUser(), await newUser()];
+  for (const u of [a, b]) {
+    await send(stakeT, "mint", [u, parseUnits("1000", 18)]);
+    await send(stakeT, "approve", [pool.address, 2n ** 255n], u);
+  }
+  await send(rewT, "mint", [pool.address, parseUnits("1000", 18)]);
+  const t0 = (await now()) + 10;
+  await at(t0); await send(pool, "stake", [parseUnits("100", 18)], a);
+  await at(t0 + 1); await send(pool, "notifyRewardAmount", [parseUnits("1000", 18)]); // 1 reward/sec for 1000 s
+  await at(t0 + 501); await send(pool, "stake", [parseUnits("300", 18)], b);
+  await at(t0 + 1101); await call("evm_mine");
+  const ea = await read(pool, "earned", [a]);
+  const eb = await read(pool, "earned", [b]);
+  // A alone for 500 s (500) + a quarter of the last 500 s (125) = 625; B = 375.
+  assert.equal(ea, parseUnits("625", 18));
+  assert.equal(eb, parseUnits("375", 18));
+});
+
+test("precision: 1e18 accumulator loses small rewards; 1e36 + scaled rate does not", async () => {
+  const stakeT = await deploy("TestToken", ["Stake", "STK", 18]);
+  const usdc = await deploy("TestToken", ["USD Coin", "USDC", 6]);
+  const WEEK = 604800n;
+  const legacy = await deploy("LegacyPrecisionStaking", [stakeT.address, usdc.address, WEEK]);
+  const fixed = await deploy("RewardPerTokenStaking", [stakeT.address, usdc.address, WEEK, owner]);
+  const big = await newUser();
+  const other = await newUser();
+  const supply = parseUnits("1000000000", 18); // 1 billion staked tokens
+  await send(stakeT, "mint", [big, supply * 2n]);
+  await send(stakeT, "mint", [other, 1000n]);
+  const start = {};
+  for (const p of [legacy, fixed]) {
+    await send(stakeT, "approve", [p.address, 2n ** 255n], big);
+    await send(stakeT, "approve", [p.address, 2n ** 255n], other);
+    await send(p, "stake", [supply], big);
+    await send(usdc, "mint", [p.address, parseUnits("1000", 6)]);
+    const r = await send(p, "notifyRewardAmount", [parseUnits("1000", 6)]); // 1,000 USDC over 7 days
+    start[p.address] = Number((await pub.getBlock({ blockNumber: r.blockNumber })).timestamp);
+  }
+  const legacyRate = await read(legacy, "rewardRate");
+  const stranded = parseUnits("1000", 6) - legacyRate * WEEK;
+  // Another user interacts with each pool once per 12-second block, 100 times.
+  for (let i = 0; i < 100; i++) {
+    await call("evm_increaseTime", [12]);
+    await send(legacy, "stake", [1n], other);
+    await send(fixed, "stake", [1n], other);
+  }
+  const lost = await read(legacy, "earned", [big]);
+  const kept = await read(fixed, "earned", [big]);
+  const elapsed = BigInt((await now()) - start[fixed.address]);
+  const expected = ((await read(fixed, "rewardRateX18")) * elapsed) / 10n ** 18n;
+  GAS.precision = {
+    rewardRateLegacyPerSec: String(legacyRate),
+    strandedByDivision: String(stranded),
+    secondsElapsed: String(elapsed),
+    legacyEarned: String(lost),
+    fixedEarned: String(kept),
+    fixedExpected: String(expected),
+  };
+  assert.equal(legacyRate, 1653n); // 1,000,000,000 / 604,800, rounded down
+  assert.equal(stranded, 265_600n); // 0.2656 USDC per period never paid out
+  assert.equal(lost, 0n, "every per-block increment rounded to zero");
+  // The fixed version pays the staker what the schedule says, to within 1 unit.
+  assert.ok(expected - kept <= 1n && kept <= expected, `kept ${kept} expected ${expected}`);
+});
+
+test("rewards for time with nothing staked roll into the next period", async () => {
+  const stakeT = await deploy("TestToken", ["Stake", "STK", 18]);
+  const rewT = await deploy("TestToken", ["Reward", "RWD", 18]);
+  const pool = await deploy("RewardPerTokenStaking", [stakeT.address, rewT.address, 1000n, owner]);
+  const u = await newUser();
+  await send(stakeT, "mint", [u, parseUnits("10", 18)]);
+  await send(stakeT, "approve", [pool.address, 2n ** 255n], u);
+  await send(rewT, "mint", [pool.address, parseUnits("1000", 18)]);
+  const t0 = (await now()) + 10;
+  await at(t0); await send(pool, "notifyRewardAmount", [parseUnits("1000", 18)]);
+  await at(t0 + 400); await send(pool, "stake", [parseUnits("10", 18)], u); // 400 s with nobody staked
+  assert.equal(await read(pool, "undistributedX18"), parseUnits("400", 18) * 10n ** 18n);
+  await at(t0 + 1000); await send(pool, "notifyRewardAmount", [0n]); // re-funds the 400 from what is held
+  await at(t0 + 2000); await call("evm_mine");
+  const total = await read(pool, "earned", [u]);
+  // 600 in the first period + the 400 re-used in the second = everything funded.
+  assert.equal(total, parseUnits("1000", 18));
+});
+
+test("fee-on-transfer staking token: credit what arrived, stay solvent", async () => {
+  const fee = await deploy("FeeOnTransferToken");
+  const rewT = await deploy("TestToken", ["Reward", "RWD", 18]);
+  const pool = await deploy("RewardPerTokenStaking", [fee.address, rewT.address, 1000n, owner]);
+  const u = await newUser();
+  await send(fee, "mint", [u, parseUnits("100", 18)]);
+  await send(fee, "approve", [pool.address, 2n ** 255n], u);
+  await send(pool, "stake", [parseUnits("100", 18)], u);
+  assert.equal(await read(pool, "balanceOf", [u]), parseUnits("99", 18));
+  assert.equal(await read(fee, "balanceOf", [pool.address]), await read(pool, "totalSupply"));
+  await send(pool, "withdraw", [parseUnits("99", 18)], u); // would revert if credited 100
+});
+
+test("funding and configuration guards", async () => {
+  const t = await deploy("TestToken", ["Same", "SAME", 18]);
+  await assert.rejects(deploy("RewardPerTokenStaking", [t.address, t.address, 1000n, owner]));
+  const rewT = await deploy("TestToken", ["Reward", "RWD", 18]);
+  const pool = await deploy("RewardPerTokenStaking", [t.address, rewT.address, 1000n, owner]);
+  await send(rewT, "mint", [pool.address, parseUnits("500", 18)]);
+  await reverts(pool, "notifyRewardAmount", [parseUnits("1000", 18)], "RewardTooHigh");
+  // Owed-but-unclaimed rewards are not counted as available for a new period.
+  const u = await newUser();
+  await send(t, "mint", [u, parseUnits("1", 18)]);
+  await send(t, "approve", [pool.address, 2n ** 255n], u);
+  await send(pool, "stake", [parseUnits("1", 18)], u);
+  const t0 = (await now()) + 5;
+  await at(t0); await send(pool, "notifyRewardAmount", [parseUnits("500", 18)]);
+  await at(t0 + 1000); await send(pool, "withdraw", [parseUnits("1", 18)], u); // credits 500 owed
+  await send(rewT, "mint", [pool.address, parseUnits("100", 18)]);
+  await reverts(pool, "notifyRewardAmount", [parseUnits("200", 18)], "RewardTooHigh");
+  await send(pool, "notifyRewardAmount", [parseUnits("100", 18)]);
+});
+
+test("cumulative Merkle rewards: pay the difference, refuse replays and forged amounts", async () => {
+  const rewT = await deploy("TestToken", ["Reward", "RWD", 18]);
+  const dist = await deploy("CumulativeMerkleRewards", [rewT.address, owner]);
+  await send(rewT, "mint", [dist.address, parseUnits("1000", 18)]);
+  const [a, b] = [await newUser(), await newUser()];
+  const epoch1 = StandardMerkleTree.of([[a, parseUnits("10", 18)], [b, parseUnits("20", 18)]], ["address", "uint256"]);
+  await send(dist, "setRoot", [epoch1.root]);
+  await send(dist, "claim", [a, parseUnits("10", 18), epoch1.getProof(0)], a);
+  await reverts(dist, "claim", [a, parseUnits("10", 18), epoch1.getProof(0)], "NothingToClaim", a);
+  await reverts(dist, "claim", [b, parseUnits("200", 18), epoch1.getProof(1)], "InvalidProof", b);
+  const epoch2 = StandardMerkleTree.of([[a, parseUnits("25", 18)], [b, parseUnits("20", 18)]], ["address", "uint256"]);
+  await send(dist, "setRoot", [epoch2.root]);
+  await send(dist, "claim", [a, parseUnits("25", 18), epoch2.getProof(0)], a);
+  assert.equal(await read(rewT, "balanceOf", [a]), parseUnits("25", 18)); // 10 + 15, never 35
+});
+
+test("gas: per-user cost stays flat for the accumulator, grows for push loops", async () => {
+  const stakeT = await deploy("TestToken", ["Stake", "STK", 18]);
+  const rewT = await deploy("TestToken", ["Reward", "RWD", 18]);
+  const pool = await deploy("RewardPerTokenStaking", [stakeT.address, rewT.address, 604800n, owner]);
+  await send(rewT, "mint", [pool.address, parseUnits("1000000", 18)]);
+  await send(pool, "notifyRewardAmount", [parseUnits("1000000", 18)]);
+  const acc = {};
+  let stakers = 0;
+  for (const target of [1, 100, 1000]) {
+    while (stakers < target) {
+      const u = await newUser();
+      await send(stakeT, "mint", [u, parseUnits("10", 18)]);
+      await send(stakeT, "approve", [pool.address, 2n ** 255n], u);
+      await send(pool, "stake", [parseUnits("5", 18)], u);
+      stakers++;
+    }
+    const probe = await newUser();
+    await send(stakeT, "mint", [probe, parseUnits("10", 18)]);
+    await send(stakeT, "approve", [pool.address, 2n ** 255n], probe);
+    await call("evm_increaseTime", [3600]);
+    const s = await send(pool, "stake", [parseUnits("5", 18)], probe);
+    await call("evm_increaseTime", [3600]);
+    const g = await send(pool, "getReward", [], probe);
+    const w = await send(pool, "withdraw", [parseUnits("5", 18)], probe);
+    acc[target] = { stake: Number(s.gasUsed), claim: Number(g.gasUsed), withdraw: Number(w.gasUsed) };
+  }
+  const push = {};
+  const naive = await deploy("NaivePushDistributor", [rewT.address]);
+  await send(rewT, "mint", [naive.address, parseUnits("1000000", 18)]);
+  let pushed = 0;
+  for (const target of [10, 100, 500]) {
+    while (pushed < target) {
+      await send(naive, "setStake", [await newUser(), parseUnits("1", 18)]);
+      pushed++;
+    }
+    const r = await send(naive, "distribute", [parseUnits("100", 18)]);
+    push[target] = Number(r.gasUsed);
+  }
+  const merkle = {};
+  const dist = await deploy("CumulativeMerkleRewards", [rewT.address, owner]);
+  await send(rewT, "mint", [dist.address, parseUnits("1000000", 18)]);
+  for (const n of [16, 1024, 16384]) {
+    const claimer = await newUser();
+    const rows = [[claimer, parseUnits("1", 18)]];
+    for (let i = 1; i < n; i++) rows.push([getAddress("0x" + (0xa00000 + i).toString(16).padStart(40, "0")), parseUnits("1", 18)]);
+    const tree = StandardMerkleTree.of(rows, ["address", "uint256"]);
+    await send(dist, "setRoot", [tree.root]);
+    const proof = tree.getProof(0);
+    const r = await send(dist, "claim", [claimer, parseUnits("1", 18), proof], claimer);
+    merkle[n] = { proofLength: proof.length, claim: Number(r.gasUsed) };
+  }
+  Object.assign(GAS, { accumulator: acc, pushDistribution: push, merkleClaim: merkle });
+  fs.writeFileSync(new URL("../gas-results.json", import.meta.url), JSON.stringify(GAS, null, 2));
+  // Identical from 100 to 1,000 stakers (the 1-staker run also pays one-time
+  // storage initialisation, so it is reported but not compared).
+  for (const k of ["stake", "claim", "withdraw"]) assert.equal(acc[1000][k], acc[100][k], `${k} not flat`);
+  // Push cost grows with stakers (roughly linear).
+  assert.ok(push[500] > push[100] * 4 && push[100] > push[10] * 4);
+  // Merkle claim grows only with proof length (log2 of leaves).
+  assert.ok(merkle[16384].proofLength === 14 && merkle[16].proofLength === 4);
+});

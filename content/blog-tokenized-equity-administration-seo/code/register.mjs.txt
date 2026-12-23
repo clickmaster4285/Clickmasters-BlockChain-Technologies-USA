@@ -1,0 +1,271 @@
+// Event-sourced employee equity register.
+// Input: transactions shaped like the Open Cap Table Format (OCF v1.2.1):
+// StockIssuance, EquityCompensationIssuance, VestingAcceleration,
+// StakeholderStatusChangeEvent, EquityCompensationExercise,
+// EquityCompensationRepricing, StockClassSplit, StockTransfer.
+// Output: current state, derived transactions (cancellations, returns to
+// pool) and the operations a permissioned share token must perform.
+// The register holds no names or tax data: stakeholder ids only.
+
+const DAY = 86_400_000;
+const toTime = (d) => Date.parse(`${d}T00:00:00Z`);
+const toDate = (t) => new Date(t).toISOString().slice(0, 10);
+
+/** Calendar arithmetic: months clamp to the end of the month (Jan 31 + 1 month = Feb 28/29). */
+export function addPeriod(date, period, type) {
+  const d = new Date(toTime(date));
+  if (type === "DAYS") return toDate(d.getTime() + period * DAY);
+  const months = type === "YEARS" ? period * 12 : period;
+  const y = d.getUTCFullYear(), m = d.getUTCMonth() + months, day = d.getUTCDate();
+  const last = new Date(Date.UTC(y, m + 1, 0)).getUTCDate();
+  return toDate(Date.UTC(y, m, Math.min(day, last)));
+}
+
+/** Monthly schedule with a cliff, built from calendar dates, not 30-day months. */
+export function monthlySchedule({ start, quantity, months, cliffMonths }) {
+  const out = [];
+  let prevCum = 0;
+  for (let i = cliffMonths; i <= months; i++) {
+    const cum = Math.floor((quantity * i) / months);
+    out.push({ date: addPeriod(start, i, "MONTHS"), amount: cum - prevCum });
+    prevCum = cum;
+  }
+  return out;
+}
+
+// Exercise prices are kept as integer micro-dollars to avoid float drift.
+export const usd = (s) => Math.round(Number(s) * 1e6);
+export const fmtUsd = (m) => {
+  if (m % 10_000 === 0) return (m / 1e6).toFixed(2);
+  return (m / 1e6).toFixed(6).replace(/0+$/, "");
+};
+
+export function createRegister({ rules = {} } = {}) {
+  const st = {
+    stakeholders: new Map(), // id -> { status, since, leaveStart }
+    stock: new Map(), // securityId -> { stakeholder, classId, quantity, acquired }
+    grants: new Map(), // securityId -> grant
+    pools: new Map(), // planId -> available
+    seen: new Map(), // tx id -> JSON (idempotency)
+    cashInLieu: [], // fractional shares paid out on reverse splits
+  };
+  const ops = []; // operations for the on-chain share register
+  const pending = new Map(); // resulting security id -> source exercise or transfer
+  const derived = []; // transactions the register generated itself
+
+  const vestedAt = (g, date) => {
+    const t = toTime(date);
+    const scheduled = g.vestings.filter((v) => toTime(v.date) <= t).reduce((a, v) => a + v.amount, 0);
+    return Math.min(scheduled + g.accelerated, g.quantity - g.cancelled);
+  };
+
+  const handlers = {
+    CE_STAKEHOLDER_STATUS(tx) {
+      const prev = st.stakeholders.get(tx.stakeholder_id);
+      const s = tx.new_status;
+      if (s === "LEAVE_OF_ABSENCE") {
+        st.stakeholders.set(tx.stakeholder_id, { status: s, since: tx.date, leaveStart: tx.date });
+      } else if (s === "ACTIVE") {
+        // Returning from leave: if the plan suspends vesting during leave,
+        // shift every tranche dated after the leave start by its length.
+        if (prev?.leaveStart && rules.suspendVestingDuringLeave) {
+          const lost = toTime(tx.date) - toTime(prev.leaveStart);
+          for (const g of st.grants.values())
+            if (g.stakeholder === tx.stakeholder_id)
+              g.vestings = g.vestings.map((v) =>
+                // A tranche dated on the first day of leave still vests here;
+                // the plan has to say which way that boundary goes.
+                toTime(v.date) > toTime(prev.leaveStart) ? { ...v, date: toDate(toTime(v.date) + lost) } : v,
+              );
+        }
+        st.stakeholders.set(tx.stakeholder_id, { status: s, since: tx.date });
+      } else if (s.startsWith("TERMINATION_")) {
+        st.stakeholders.set(tx.stakeholder_id, { status: s, since: tx.date });
+        const reason = s.replace("TERMINATION_", "");
+        for (const g of st.grants.values()) {
+          if (g.stakeholder !== tx.stakeholder_id || g.terminatedOn) continue;
+          g.terminatedOn = tx.date;
+          const unvested = g.quantity - g.cancelled - vestedAt(g, tx.date);
+          if (unvested > 0) {
+            g.cancelled += unvested;
+            st.pools.set(g.planId, (st.pools.get(g.planId) ?? 0) + unvested);
+            derived.push(
+              // Deterministic ids: replaying the same status change yields the same records.
+              { object_type: "TX_EQUITY_COMPENSATION_CANCELLATION", id: `${tx.id}:cancel:${g.id}`, security_id: g.id, date: tx.date, quantity: unvested, reason_text: "Unvested at termination" },
+              { object_type: "TX_STOCK_PLAN_RETURN_TO_POOL", id: `${tx.id}:pool:${g.id}`, security_id: g.id, stock_plan_id: g.planId, date: tx.date, quantity: unvested, reason_text: "Unvested at termination" },
+            );
+          }
+          const w = g.windows.find((x) => x.reason === reason);
+          const deadline = w ? addPeriod(tx.date, w.period, w.period_type) : tx.date;
+          g.exerciseDeadline = g.expiration && g.expiration < deadline ? g.expiration : deadline;
+        }
+      } else throw new Error(`unsupported status ${s}`);
+    },
+
+    TX_STOCK_ISSUANCE(tx) {
+      // In OCF an exercise or a transfer names the new security in
+      // resulting_security_ids; its StockIssuance arrives as its own record.
+      const p = pending.get(tx.security_id);
+      if (p) {
+        if (p.quantity !== tx.quantity || p.classId !== tx.stock_class_id) throw new Error("resulting issuance does not match its source transaction");
+        if (p.kind === "exercise" && tx.stakeholder_id !== p.holder) throw new Error("exercised shares must go to the option holder");
+        pending.delete(tx.security_id);
+        st.stock.set(tx.security_id, { stakeholder: tx.stakeholder_id, classId: tx.stock_class_id, quantity: tx.quantity, acquired: p.acquired ?? tx.date, from: p.source });
+        if (p.kind === "exercise") ops.push({ op: "MINT", holder: tx.stakeholder_id, classId: tx.stock_class_id, amount: tx.quantity, ref: p.ref });
+        else ops.push({ op: "TRANSFER", from: p.holder, to: tx.stakeholder_id, classId: tx.stock_class_id, amount: tx.quantity, ref: p.ref, approval: p.approval });
+        return;
+      }
+      st.stock.set(tx.security_id, { stakeholder: tx.stakeholder_id, classId: tx.stock_class_id, quantity: tx.quantity, acquired: tx.date });
+      ops.push({ op: "MINT", holder: tx.stakeholder_id, classId: tx.stock_class_id, amount: tx.quantity, ref: tx.id });
+    },
+
+    TX_EQUITY_COMPENSATION_ISSUANCE(tx) {
+      const avail = st.pools.get(tx.stock_plan_id) ?? 0;
+      if (tx.quantity > avail) throw new Error(`plan ${tx.stock_plan_id} has ${avail} available, grant needs ${tx.quantity}`);
+      if (rules.minExercisePrice && usd(tx.exercise_price.amount) < usd(rules.minExercisePrice(tx).amount))
+        throw new Error("exercise price below the current valuation");
+      st.pools.set(tx.stock_plan_id, avail - tx.quantity);
+      const total = tx.vestings.reduce((a, v) => a + v.amount, 0);
+      if (total !== tx.quantity) throw new Error(`vestings sum to ${total}, grant is ${tx.quantity}`);
+      st.grants.set(tx.security_id, {
+        id: tx.security_id, stakeholder: tx.stakeholder_id, planId: tx.stock_plan_id, classId: tx.stock_class_id,
+        type: tx.compensation_type, quantity: tx.quantity, exercised: 0, cancelled: 0, accelerated: 0,
+        price: usd(tx.exercise_price.amount), vestings: tx.vestings.map((v) => ({ ...v })),
+        expiration: tx.expiration_date, windows: tx.termination_exercise_windows, terminatedOn: null, exerciseDeadline: null,
+        priceHistory: [],
+      });
+    },
+
+    TX_VESTING_ACCELERATION(tx) {
+      const g = st.grants.get(tx.security_id);
+      const room = g.quantity - g.cancelled - vestedAt(g, tx.date);
+      g.accelerated += Math.min(tx.quantity, room);
+    },
+
+    TX_EQUITY_COMPENSATION_EXERCISE(tx) {
+      const g = st.grants.get(tx.security_id);
+      if (!g) throw new Error("unknown grant");
+      if (g.expiration && tx.date > g.expiration) throw new Error("grant expired");
+      if (g.exerciseDeadline && tx.date > g.exerciseDeadline) throw new Error(`post-termination window ended ${g.exerciseDeadline}`);
+      const available = vestedAt(g, tx.date) - g.exercised;
+      if (tx.quantity > available) throw new Error(`only ${available} vested and unexercised`);
+      g.exercised += tx.quantity;
+      pending.set(tx.resulting_security_ids[0], { kind: "exercise", holder: g.stakeholder, classId: g.classId, quantity: tx.quantity, acquired: tx.date, source: g.id, ref: tx.id });
+    },
+
+    TX_EQUITY_COMPENSATION_REPRICING(tx) {
+      const g = st.grants.get(tx.security_id);
+      const p = usd(tx.new_exercise_price.amount);
+      if (rules.minExercisePrice && p < usd(rules.minExercisePrice(tx).amount)) throw new Error("repricing below the current valuation");
+      g.priceHistory.push({ date: tx.date, from: g.price, to: p });
+      g.price = p;
+    },
+
+    TX_STOCK_CLASS_SPLIT(tx) {
+      const { numerator: n, denominator: d } = tx.split_ratio;
+      const scale = (x) => Math.floor((x * n) / d);
+      // Shares: round each holding down; pay the fraction in cash if the board says so.
+      for (const [id, s] of st.stock) {
+        if (s.classId !== tx.stock_class_id) continue;
+        const next = scale(s.quantity);
+        const frac = (s.quantity * n) / d - next;
+        if (frac > 0) st.cashInLieu.push({ security_id: id, stakeholder: s.stakeholder, fraction: Number(frac.toFixed(6)) });
+        const delta = next - s.quantity;
+        if (delta) ops.push({ op: delta > 0 ? "MINT" : "BURN", holder: s.stakeholder, classId: s.classId, amount: Math.abs(delta), ref: tx.id });
+        s.quantity = next;
+      }
+      // Options: scale cumulative amounts (so vested never exceeds total and
+      // rounding never drifts), round the exercise price up to the cent.
+      for (const g of st.grants.values()) {
+        if (g.classId !== tx.stock_class_id) continue;
+        let cum = 0, prev = 0;
+        g.vestings = g.vestings.map((v) => {
+          cum += v.amount;
+          const c = scale(cum), amount = c - prev;
+          prev = c;
+          return { ...v, amount };
+        });
+        g.quantity = scale(g.quantity);
+        g.exercised = scale(g.exercised);
+        g.cancelled = scale(g.cancelled);
+        g.accelerated = scale(g.accelerated);
+        g.price = Math.ceil((g.price * d) / n / 10_000) * 10_000;
+      }
+      for (const [pid, a] of st.pools) st.pools.set(pid, scale(a));
+    },
+
+    TX_STOCK_TRANSFER(tx) {
+      const s = st.stock.get(tx.security_id);
+      if (!s) throw new Error("unknown security");
+      // Default deny: only a rule the company has approved can allow a transfer.
+      const approval = rules.approveTransfer?.(tx, s, st);
+      if (!approval) throw new Error("transfer not permitted: no approved exemption or company consent");
+      if (tx.quantity > s.quantity) throw new Error("transfer exceeds holding");
+      s.quantity -= tx.quantity; // OCF would reissue the remainder as balance_security_id
+      pending.set(tx.resulting_security_ids[0], { kind: "transfer", holder: s.stakeholder, classId: s.classId, quantity: tx.quantity, acquired: s.acquired, source: tx.security_id, ref: tx.id, approval });
+    },
+  };
+
+  function apply(tx) {
+    const key = JSON.stringify(tx);
+    if (st.seen.has(tx.id)) {
+      if (st.seen.get(tx.id) === key) return { applied: false, duplicate: true };
+      throw new Error(`transaction ${tx.id} reused with different content`);
+    }
+    const h = handlers[tx.object_type];
+    if (!h) throw new Error(`unsupported ${tx.object_type}`);
+    h(tx);
+    st.seen.set(tx.id, key);
+    return { applied: true };
+  }
+
+  /** Issued shares per holder and class: what the on-chain register must show. */
+  function holdings() {
+    const out = new Map();
+    for (const s of st.stock.values()) {
+      if (!s.quantity) continue;
+      const k = `${s.stakeholder}|${s.classId}`;
+      out.set(k, (out.get(k) ?? 0) + s.quantity);
+    }
+    return out;
+  }
+
+  /** Fully diluted view: issued shares + outstanding options + unallocated pool. */
+  function fullyDiluted() {
+    const issued = [...st.stock.values()].reduce((a, s) => a + s.quantity, 0);
+    const options = [...st.grants.values()].reduce((a, g) => a + g.quantity - g.exercised - g.cancelled, 0);
+    const pool = [...st.pools.values()].reduce((a, v) => a + v, 0);
+    return { issued, options, pool, total: issued + options + pool };
+  }
+
+  return { st, ops, derived, pending, apply, vestedAt, holdings, fullyDiluted, seed: (planId, n) => st.pools.set(planId, n) };
+}
+
+/** Replay share-register operations into balances (what the chain holds). */
+export function replay(ops) {
+  const b = new Map();
+  const add = (h, c, a) => {
+    const k = `${h}|${c}`;
+    const v = (b.get(k) ?? 0) + a;
+    if (v < 0) throw new Error(`negative balance ${k}`);
+    v ? b.set(k, v) : b.delete(k);
+  };
+  for (const o of ops) {
+    if (o.op === "MINT") add(o.holder, o.classId, o.amount);
+    else if (o.op === "BURN") add(o.holder, o.classId, -o.amount);
+    else if (o.op === "TRANSFER") { add(o.from, o.classId, -o.amount); add(o.to, o.classId, o.amount); }
+  }
+  return b;
+}
+
+/** Compare the authoritative register with on-chain balances; return breaks. */
+export function reconcile(authoritative, onchain) {
+  const breaks = [];
+  for (const [k, q] of authoritative) {
+    const c = onchain.get(k);
+    if (c === undefined) breaks.push({ key: k, type: "MISSING_ON_CHAIN", expected: q, actual: 0 });
+    else if (c !== q) breaks.push({ key: k, type: "QUANTITY_MISMATCH", expected: q, actual: c });
+  }
+  for (const [k, c] of onchain) if (!authoritative.has(k)) breaks.push({ key: k, type: "UNEXPECTED_ON_CHAIN", expected: 0, actual: c });
+  return breaks;
+}

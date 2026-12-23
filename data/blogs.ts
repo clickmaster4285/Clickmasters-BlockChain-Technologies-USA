@@ -1798,6 +1798,214 @@ export const blogs: BlogMeta[] = [
       },
     ],
   },
+  {
+    slug: "blockchain-grant-management-process",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-22",
+    readMinutes: 24,
+    excerpt:
+      "The grant management process on blockchain: restricted budgets, awards, approvals, disbursement, reconciliation with your books and closeout.",
+    services: [
+      {
+        label: "Blockchain Grant Management",
+        href: "/services/blockchain-nonprofit-grant-management",
+        desc: "Tranches, restricted funds and funder reporting.",
+      },
+      {
+        label: "Nonprofit Donor Engagement",
+        href: "/services/blockchain-nonprofit-donor-engagement",
+        desc: "Crypto donations, receipts and impact updates.",
+      },
+      {
+        label: "Blockchain Campaign Finance",
+        href: "/services/blockchain-political-campaign-finance",
+        desc: "Contribution limits, records and reporting.",
+      },
+    ],
+  },
+  {
+    slug: "interbank-reconciliation-permissioned-blockchain",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-23",
+    readMinutes: 23,
+    excerpt:
+      "Interbank reconciliation on Hyperledger Fabric: each bank keeps its own record, the ledger compares salted hashes, and breaks show which field differs.",
+    services: [
+      {
+        label: "Blockchain Consulting for Banks",
+        href: "/services/blockchain-consulting-banks",
+        desc: "Use case, permissions, vendors and controls.",
+      },
+      {
+        label: "Enterprise Blockchain for Banking",
+        href: "/services/enterprise-blockchain-banking",
+        desc: "Shared-ledger settlement and liquidity designs.",
+      },
+      {
+        label: "Hyperledger Fabric Network Setup",
+        href: "/services/hyperledger-fabric-network-setup",
+        desc: "CAs, peers, ordering and Kubernetes.",
+      },
+    ],
+  },
+  {
+    slug: "automated-liquidity-management-concentrated-liquidity",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-23",
+    readMinutes: 22,
+    excerpt:
+      "How a concentrated liquidity rebalancer decides when to move, sizes the swap for price impact, executes safely and stays inside on-chain keeper limits.",
+    services: [
+      {
+        label: "Concentrated Liquidity Market Making",
+        href: "/services/concentrated-liquidity-market-making",
+        desc: "Range strategies, vaults and keepers.",
+      },
+      {
+        label: "Impermanent Loss Deep Dive",
+        href: "/services/defi-impermanent-loss-deep-dive",
+        desc: "IL math, examples and mitigation.",
+      },
+      {
+        label: "DeFi Yield Strategy Optimization",
+        href: "/services/defi-yield-strategy-optimization",
+        desc: "Allocating capital across protocols.",
+      },
+    ],
+  },
+  {
+    slug: "blockchain-transaction-lifecycle-mobile-dapps",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-23",
+    readMinutes: 21,
+    excerpt:
+      "How a mobile dApp tracks a transaction after the wallet returns a hash: replaced, dropped, reverted and reorged states, and one status for app and push.",
+    services: [
+      {
+        label: "Web3 Mobile App Development",
+        href: "/services/web3-mobile-app-development",
+        desc: "iOS and Android apps with wallets and on-chain data.",
+      },
+      {
+        label: "DApp Development",
+        href: "/services/dapp-development",
+        desc: "Contracts, frontends, indexing and transaction UX.",
+      },
+      {
+        label: "Crypto Wallet Push Notifications",
+        href: "/services/crypto-wallet-push-notifications",
+        desc: "Transaction and security alerts via APNs and FCM.",
+      },
+    ],
+  },
+  {
+    slug: "tokenized-equity-administration",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-23",
+    readMinutes: 24,
+    excerpt:
+      "How a tokenized share register handles grants, leaves, terminations, exercises, splits and repricing as OCF events, and stays reconciled with HR and the cap table.",
+    services: [
+      {
+        label: "ESOP Tokenization",
+        href: "/services/employee-stock-option-tokenization-esop",
+        desc: "Grants, vesting, exercises and transfer rules.",
+      },
+      {
+        label: "Asset Tokenization Platform",
+        href: "/services/asset-tokenization-platform",
+        desc: "Issuance, compliance and investor platforms.",
+      },
+      {
+        label: "PE and VC Fund Tokenization",
+        href: "/services/blockchain-private-equity-venture-capital",
+        desc: "Fund interests, company equity and registers.",
+      },
+    ],
+  },
+  {
+    slug: "agricultural-data-platform-sustainability",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-23",
+    readMinutes: 21,
+    excerpt:
+      "How to build an agricultural data platform for sustainability claims: producer consent under new farm data laws, evidence levels, comparable soil data and safe aggregates.",
+    services: [
+      {
+        label: "Regenerative Agriculture",
+        href: "/services/blockchain-regenerative-agriculture",
+        desc: "Practice evidence, soil data and verification.",
+      },
+      {
+        label: "Food Safety Blockchain",
+        href: "/services/blockchain-development-food-safety",
+        desc: "Supplier records, FSMA 204 and recalls.",
+      },
+      {
+        label: "Data Marketplace Platform",
+        href: "/services/blockchain-data-marketplace-platform",
+        desc: "Licensing, access control and compute-to-data.",
+      },
+    ],
+  },
+  {
+    slug: "crypto-exchange-customer-risk-rating",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-23",
+    readMinutes: 23,
+    excerpt:
+      "How a crypto exchange rates customer risk: measurable factors, explainable scores, event-driven re-rating, controls, model changes and what US rules require.",
+    services: [
+      {
+        label: "Crypto Exchange AML Compliance",
+        href: "/services/crypto-exchange-aml-compliance",
+        desc: "Screening, monitoring, Travel Rule and SAR cases.",
+      },
+      {
+        label: "Crypto Exchange KYC",
+        href: "/services/crypto-exchange-kyc-aml",
+        desc: "Onboarding, verification tiers and KYB.",
+      },
+      {
+        label: "Exchange Regulatory Strategy",
+        href: "/services/crypto-exchange-regulatory-strategy",
+        desc: "The US licensing roadmap.",
+      },
+    ],
+  },
+  {
+    slug: "blockchain-loan-management-system",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-23",
+    readMinutes: 20,
+    excerpt:
+      "The servicing core of a P2P lending platform: cent-exact repayment schedules, payment allocation, payoff quotes, lender splits and ACH returns after payout.",
+    services: [
+      {
+        label: "P2P Lending Platform Development",
+        href: "/services/blockchain-p2p-lending-platform",
+        desc: "Marketplace, loan notes and servicing.",
+      },
+      {
+        label: "Private Credit Tokenization",
+        href: "/services/private-credit-tokenization",
+        desc: "Tokenized loan pools for institutional lenders.",
+      },
+      {
+        label: "DeFi Development",
+        href: "/services/defi-development-company",
+        desc: "Collateralized on-chain lending protocols.",
+      },
+    ],
+  },
 ];
 
 export const getBlogBySlug = (slug: string) =>

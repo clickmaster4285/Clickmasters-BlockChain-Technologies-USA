@@ -1,0 +1,129 @@
+// SPDX-License-Identifier: MIT
+pragma solidity 0.8.28;
+
+import {IERC20} from "@openzeppelin/contracts/token/ERC20/IERC20.sol";
+import {SafeERC20} from "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol";
+import {AccessControl} from "@openzeppelin/contracts/access/AccessControl.sol";
+
+/// @notice Lender payouts for a P2P lending platform, in a stablecoin.
+/// The off-chain servicing system decides every amount. This contract only holds
+/// each posting until the bank-payment return window has passed, lets the servicer
+/// cancel a posting whose borrower payment came back, and nets later returns
+/// against future payouts. Reference code, not audited.
+contract NoteDistribution is AccessControl {
+    using SafeERC20 for IERC20;
+
+    bytes32 public constant SERVICER_ROLE = keccak256("SERVICER_ROLE");
+
+    struct Posting {
+        uint64 releaseAt;
+        bool cancelled;
+        bool released;
+        bytes32 paymentRef; // hash of the servicing system's payment id, no borrower data
+        address[] lenders;
+        uint256[] amounts;
+    }
+
+    IERC20 public immutable asset;
+    Posting[] private _postings;
+    mapping(address => uint256) public claimable;
+    mapping(address => uint256) public owed; // reversed after release, recovered from future payouts
+    uint256 public recoveredForServicer;
+
+    event Posted(uint256 indexed id, bytes32 indexed paymentRef, uint256 total, uint64 releaseAt);
+    event Cancelled(uint256 indexed id, bytes32 indexed paymentRef);
+    event Released(uint256 indexed id);
+    event ReversedAfterRelease(uint256 indexed id, bytes32 indexed paymentRef);
+
+    error LengthMismatch();
+    error NotPending();
+    error TooEarly();
+    error NotReleased();
+
+    constructor(IERC20 asset_, address admin) {
+        asset = asset_;
+        _grantRole(DEFAULT_ADMIN_ROLE, admin);
+    }
+
+    /// Fund and record one payment's lender shares. Nothing is claimable until releaseAt.
+    function post(bytes32 paymentRef, address[] calldata lenders, uint256[] calldata amounts, uint64 releaseAt)
+        external
+        onlyRole(SERVICER_ROLE)
+        returns (uint256 id)
+    {
+        if (lenders.length != amounts.length) revert LengthMismatch();
+        uint256 total;
+        for (uint256 i; i < amounts.length; ++i) total += amounts[i];
+        asset.safeTransferFrom(msg.sender, address(this), total);
+        id = _postings.length;
+        _postings.push(Posting(releaseAt, false, false, paymentRef, lenders, amounts));
+        emit Posted(id, paymentRef, total, releaseAt);
+    }
+
+    /// The borrower's payment was returned inside the window: refund the servicer.
+    function cancel(uint256 id) external onlyRole(SERVICER_ROLE) {
+        Posting storage p = _postings[id];
+        if (p.cancelled || p.released) revert NotPending();
+        p.cancelled = true;
+        uint256 total;
+        for (uint256 i; i < p.amounts.length; ++i) total += p.amounts[i];
+        asset.safeTransfer(msg.sender, total);
+        emit Cancelled(id, p.paymentRef);
+    }
+
+    /// Anyone can release a posting once its window has passed.
+    function release(uint256 id) external {
+        Posting storage p = _postings[id];
+        if (p.cancelled || p.released) revert NotPending();
+        if (block.timestamp < p.releaseAt) revert TooEarly();
+        p.released = true;
+        for (uint256 i; i < p.lenders.length; ++i) _credit(p.lenders[i], p.amounts[i]);
+        emit Released(id);
+    }
+
+    /// A late return (for example an unauthorized-debit claim) after release.
+    /// Unclaimed balances are taken back first; the rest becomes a debt netted
+    /// against the lender's future payouts.
+    function reverseAfterRelease(uint256 id) external onlyRole(SERVICER_ROLE) {
+        Posting storage p = _postings[id];
+        if (!p.released || p.cancelled) revert NotReleased();
+        p.cancelled = true;
+        for (uint256 i; i < p.lenders.length; ++i) {
+            address l = p.lenders[i];
+            uint256 a = p.amounts[i];
+            uint256 fromBalance = a <= claimable[l] ? a : claimable[l];
+            claimable[l] -= fromBalance;
+            recoveredForServicer += fromBalance;
+            owed[l] += a - fromBalance;
+        }
+        emit ReversedAfterRelease(id, p.paymentRef);
+    }
+
+    function claim() external {
+        uint256 a = claimable[msg.sender];
+        claimable[msg.sender] = 0;
+        asset.safeTransfer(msg.sender, a);
+    }
+
+    function withdrawRecovered(address to) external onlyRole(SERVICER_ROLE) {
+        uint256 a = recoveredForServicer;
+        recoveredForServicer = 0;
+        asset.safeTransfer(to, a);
+    }
+
+    function posting(uint256 id) external view returns (Posting memory) {
+        return _postings[id];
+    }
+
+    function _credit(address lender, uint256 amount) private {
+        uint256 debt = owed[lender];
+        uint256 net = amount;
+        if (debt > 0) {
+            uint256 take = debt <= amount ? debt : amount;
+            owed[lender] = debt - take;
+            recoveredForServicer += take;
+            net = amount - take;
+        }
+        claimable[lender] += net;
+    }
+}
