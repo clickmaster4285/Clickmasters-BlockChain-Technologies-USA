@@ -345,6 +345,7 @@ Our [Web3 development cost guide](/cost/web3-development-cost) lists a Web3 mark
 - [Blockchain oracle integration](/process/blockchain-oracle-integration) for bringing outside data into smart contracts.
 - [On-chain vs off-chain storage](/comparison/on-chain-vs-off-chain-storage) for where files and records should live.
 - [Blockchain-based food traceability system design](/blogs/food-provenance-tracking-blockchain) for farm data ownership and controlled sharing in a food supply chain.
+- [Agricultural data platforms for sustainability](/blogs/agricultural-data-platform-sustainability) for producer consent to share or sell farm data, and release rules that stop aggregates identifying a single farm.
 - [Enterprise blockchain governance](/process/enterprise-blockchain-governance) for consortium rules, membership and decision rights.
 - [Smart contract development](/services/smart-contract-development) for the contracts on their own.
 - [Hire a smart contract developer](/hire/hire-smart-contract-developer) if you need engineers on your own team.

@@ -469,11 +469,15 @@ export default async function ServicePage({
           <Hero service={service} />
 
           {/* Main content grid */}
-          <section className="mt-12 grid gap-8 md:grid-cols-3">
-            <div className="md:col-span-2 space-y-8">
+          <section className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-3">
+            <div className="min-w-0 md:col-span-2 space-y-8">
               {/* Service Sections */}
               {service.sections.map((sec, idx) => (
-                <ServiceSection key={sec.heading} section={sec} index={idx} />
+                <ServiceSection
+                  key={`${idx}-${sec.heading}`}
+                  section={sec}
+                  index={idx}
+                />
               ))}
 
               {/* Related guides (optional, set per service in data/services.ts) */}

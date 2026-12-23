@@ -1,0 +1,91 @@
+// SPDX-License-Identifier: MIT
+pragma solidity 0.8.28;
+
+import {EIP712} from "@openzeppelin/contracts/utils/cryptography/EIP712.sol";
+import {SignatureChecker} from "@openzeppelin/contracts/utils/cryptography/SignatureChecker.sol";
+
+/// @notice Producer-signed consent for sharing farm data with a named
+/// recipient for a named purpose. Producers sign off-chain (EIP-712), so they
+/// never need gas or a wallet balance; the platform relays the signature.
+/// Selling data is a separate permission from sharing it, so a "share for
+/// verification" consent can never be read as consent to sell.
+/// No farm data, names or field locations are stored: only addresses,
+/// purpose codes and expiry. Illustrative reference code: tested, not audited.
+contract FarmDataConsent is EIP712 {
+    /// The message a producer signs.
+    struct Consent {
+        address producer;
+        address recipient;
+        bytes32 purpose;
+        bool share;
+        bool sale;
+        uint64 expiry;
+    }
+
+    struct Grant {
+        bool share;
+        bool sale;
+        uint64 expiry; // unix seconds; 0 = no grant
+    }
+
+    bytes32 private constant CONSENT_TYPEHASH = keccak256(
+        "Consent(address producer,address recipient,bytes32 purpose,bool share,bool sale,uint64 expiry,uint256 nonce)"
+    );
+
+    // producer => recipient => purpose => grant
+    mapping(address => mapping(address => mapping(bytes32 => Grant))) private _grants;
+    mapping(address => uint256) public nonces;
+
+    event ConsentSet(
+        address indexed producer, address indexed recipient, bytes32 indexed purpose, bool share, bool sale, uint64 expiry
+    );
+    event ConsentRevoked(address indexed producer, address indexed recipient, bytes32 indexed purpose);
+
+    error BadSignature();
+    error Expired();
+    error SaleWithoutShare();
+
+    constructor() EIP712("FarmDataConsent", "1") {}
+
+    /// @notice Record a consent the producer signed off-chain. Works for EOAs
+    /// and for smart-contract wallets (ERC-1271) through SignatureChecker.
+    function setConsentBySig(Consent calldata c, bytes calldata signature) external {
+        if (c.expiry <= block.timestamp) revert Expired();
+        if (c.sale && !c.share) revert SaleWithoutShare();
+        if (!SignatureChecker.isValidSignatureNow(c.producer, _digest(c), signature)) revert BadSignature();
+        nonces[c.producer] += 1; // each signature can be used once
+        _grants[c.producer][c.recipient][c.purpose] = Grant(c.share, c.sale, c.expiry);
+        emit ConsentSet(c.producer, c.recipient, c.purpose, c.share, c.sale, c.expiry);
+    }
+
+    function _digest(Consent calldata c) private view returns (bytes32) {
+        return _hashTypedDataV4(
+            keccak256(
+                abi.encode(
+                    CONSENT_TYPEHASH, c.producer, c.recipient, c.purpose, c.share, c.sale, c.expiry, nonces[c.producer]
+                )
+            )
+        );
+    }
+
+    /// @notice The producer (or their smart wallet) can revoke at any time.
+    function revoke(address recipient, bytes32 purpose) external {
+        delete _grants[msg.sender][recipient][purpose];
+        emit ConsentRevoked(msg.sender, recipient, purpose);
+    }
+
+    /// @notice What the data platform checks before releasing records.
+    function isPermitted(address producer, address recipient, bytes32 purpose, bool forSale)
+        external
+        view
+        returns (bool)
+    {
+        Grant memory g = _grants[producer][recipient][purpose];
+        if (g.expiry <= block.timestamp) return false;
+        return forSale ? g.sale : g.share;
+    }
+
+    function domainSeparator() external view returns (bytes32) {
+        return _domainSeparatorV4();
+    }
+}

@@ -1,0 +1,123 @@
+// node --test test/agdata.test.mjs  (hardhat 2.26.3, viem 2.58.15, OpenZeppelin 5.4.0)
+import test from "node:test";
+import assert from "node:assert/strict";
+import hre from "hardhat";
+import { createPublicClient, createWalletClient, custom, keccak256, toHex } from "viem";
+import { privateKeyToAccount, generatePrivateKey } from "viem/accounts";
+import { hardhat } from "viem/chains";
+import { releaseAggregate, comparability, checkClaim } from "../agdata.mjs";
+
+await hre.run("compile", { quiet: true });
+const transport = custom(hre.network.provider);
+const pub = createPublicClient({ chain: hardhat, transport, cacheTime: 0 });
+const [relayer] = await hre.network.provider.request({ method: "eth_accounts" });
+const W = createWalletClient({ account: relayer, chain: hardhat, transport });
+const call = (m, p = []) => hre.network.provider.request({ method: m, params: p });
+const art = await hre.artifacts.readArtifact("FarmDataConsent");
+const deploy = async () => {
+  const r = await pub.waitForTransactionReceipt({ hash: await W.deployContract({ abi: art.abi, bytecode: art.bytecode }) });
+  return r.contractAddress;
+};
+const PURPOSE_VERIFY = keccak256(toHex("verification:soil-carbon-2026"));
+const PURPOSE_RESEARCH = keccak256(toHex("research:university-soil-study"));
+const now = async () => Number((await pub.getBlock()).timestamp);
+
+async function sign(addr, producer, msg) {
+  const nonce = await pub.readContract({ address: addr, abi: art.abi, functionName: "nonces", args: [producer.address] });
+  return producer.signTypedData({
+    domain: { name: "FarmDataConsent", version: "1", chainId: 31337, verifyingContract: addr },
+    types: { Consent: [
+      { name: "producer", type: "address" }, { name: "recipient", type: "address" }, { name: "purpose", type: "bytes32" },
+      { name: "share", type: "bool" }, { name: "sale", type: "bool" }, { name: "expiry", type: "uint64" }, { name: "nonce", type: "uint256" },
+    ] },
+    primaryType: "Consent",
+    message: { producer: producer.address, nonce, ...msg },
+  });
+}
+const relay = async (addr, producer, msg, sig) => {
+  const hash = await W.writeContract({ address: addr, abi: art.abi, functionName: "setConsentBySig",
+    args: [{ producer: producer.address, recipient: msg.recipient, purpose: msg.purpose, share: msg.share, sale: msg.sale, expiry: msg.expiry }, sig] });
+  return pub.waitForTransactionReceipt({ hash });
+};
+const permitted = (addr, p, r, purpose, sale) =>
+  pub.readContract({ address: addr, abi: art.abi, functionName: "isPermitted", args: [p, r, purpose, sale] });
+
+test("consent: producer signs, platform relays, sharing is not sale", async () => {
+  const addr = await deploy();
+  const farmer = privateKeyToAccount(generatePrivateKey()); // no ETH, no transactions
+  const verifier = privateKeyToAccount(generatePrivateKey()).address;
+  const msg = { recipient: verifier, purpose: PURPOSE_VERIFY, share: true, sale: false, expiry: BigInt((await now()) + 86400 * 365) };
+  const r = await relay(addr, farmer, msg, await sign(addr, farmer, msg));
+  assert.equal(r.status, "success");
+  assert.equal(await permitted(addr, farmer.address, verifier, PURPOSE_VERIFY, false), true);
+  assert.equal(await permitted(addr, farmer.address, verifier, PURPOSE_VERIFY, true), false, "share consent is not sale consent");
+  assert.equal(await permitted(addr, farmer.address, verifier, PURPOSE_RESEARCH, false), false, "purpose-bound");
+  console.log(`   gas to record a consent: ${r.gasUsed}`);
+});
+
+test("consent: forged, replayed, expired and sale-without-share are refused", async () => {
+  const addr = await deploy();
+  const farmer = privateKeyToAccount(generatePrivateKey());
+  const other = privateKeyToAccount(generatePrivateKey());
+  const buyer = privateKeyToAccount(generatePrivateKey()).address;
+  const msg = { recipient: buyer, purpose: PURPOSE_RESEARCH, share: true, sale: true, expiry: BigInt((await now()) + 3600) };
+  const forged = await sign(addr, other, msg); // signed by someone else
+  await assert.rejects(relay(addr, farmer, msg, forged));
+  const good = await sign(addr, farmer, msg);
+  await relay(addr, farmer, msg, good);
+  await assert.rejects(relay(addr, farmer, msg, good), "the same signature cannot be replayed");
+  await assert.rejects(relay(addr, farmer, { ...msg, share: false, sale: true }, await sign(addr, farmer, { ...msg, share: false, sale: true })));
+  await call("evm_increaseTime", [3601]); await call("evm_mine");
+  assert.equal(await permitted(addr, farmer.address, buyer, PURPOSE_RESEARCH, true), false, "expired consent no longer permits");
+});
+
+test("consent: the producer can revoke without the platform", async () => {
+  const addr = await deploy();
+  const farmerKey = generatePrivateKey();
+  const farmer = privateKeyToAccount(farmerKey);
+  const buyer = privateKeyToAccount(generatePrivateKey()).address;
+  const msg = { recipient: buyer, purpose: PURPOSE_RESEARCH, share: true, sale: true, expiry: BigInt((await now()) + 86400) };
+  await relay(addr, farmer, msg, await sign(addr, farmer, msg));
+  await call("hardhat_setBalance", [farmer.address, "0x56BC75E2D63100000"]);
+  const fw = createWalletClient({ account: farmer, chain: hardhat, transport });
+  await pub.waitForTransactionReceipt({ hash: await fw.writeContract({ address: addr, abi: art.abi, functionName: "revoke", args: [buyer, PURPOSE_RESEARCH] }) });
+  assert.equal(await permitted(addr, farmer.address, buyer, PURPOSE_RESEARCH, false), false);
+});
+
+test("aggregation gate: small or dominated groups are withheld", () => {
+  const rows = [
+    { producerId: "F1", tonsCO2e: 120 }, { producerId: "F2", tonsCO2e: 80 },
+  ];
+  // Two farms: anyone who knows one farm's figure can subtract it from the total.
+  assert.equal(releaseAggregate(rows, { field: "tonsCO2e" }).released, false);
+  const dominated = [...rows, { producerId: "F3", tonsCO2e: 900 }];
+  const d = releaseAggregate(dominated, { field: "tonsCO2e" });
+  assert.equal(d.released, false);
+  assert.match(d.reason, /81\.8% of the total/);
+  const ok = releaseAggregate([...rows, { producerId: "F3", tonsCO2e: 100 }, { producerId: "F3", tonsCO2e: 20 }], { field: "tonsCO2e" });
+  assert.deepEqual(ok, { released: true, producers: 3, total: 320, mean: 320 / 3 });
+});
+
+test("soil results: only like-for-like samples are compared", () => {
+  const base = { fieldRef: "f-9c1", indicator: "SOC", samplingPlanHash: "0xplan1", depthCm: [0, 15], labMethod: "dry-combustion", sampledOn: "2024-04-10" };
+  assert.equal(comparability(base, { ...base, sampledOn: "2026-04-22" }).comparable, true);
+  const bad = comparability(base, { ...base, depthCm: [0, 30], labMethod: "loss-on-ignition", sampledOn: "2026-09-15" });
+  assert.equal(bad.comparable, false);
+  assert.deepEqual(bad.reasons, ["depth 0-15 cm vs 0-30 cm", "method dry-combustion vs loss-on-ignition", "sampled 158 days apart in the season (window 30)"]);
+});
+
+test("claims: unverified, expired or non-comparable evidence is reported", () => {
+  const ev = new Map([
+    ["cert-1", { verifiedBy: "certifier-A", validUntil: "2026-06-30" }],
+    ["soil-2024", { verifiedBy: "lab-B", fieldRef: "f-9c1", indicator: "SOC", samplingPlanHash: "0xplan1", depthCm: [0, 15], labMethod: "dry-combustion", sampledOn: "2024-04-10" }],
+    ["soil-2026", { verifiedBy: "lab-B", baselineId: "soil-2024", fieldRef: "f-9c1", indicator: "SOC", samplingPlanHash: "0xplan1", depthCm: [0, 30], labMethod: "dry-combustion", sampledOn: "2026-04-12" }],
+    ["practice-log", { verifiedBy: null }],
+  ]);
+  const r = checkClaim({ date: "2026-11-01", evidenceIds: ["cert-1", "soil-2026", "practice-log"] }, ev);
+  assert.equal(r.supportable, false);
+  assert.deepEqual(r.problems, [
+    "cert-1: expired 2026-06-30",
+    "soil-2026: not comparable with baseline (depth 0-15 cm vs 0-30 cm)",
+    "practice-log: not independently verified",
+  ]);
+});

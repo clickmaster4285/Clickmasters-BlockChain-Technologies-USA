@@ -17,7 +17,11 @@ import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import BackToTop from "@/components/ui/BackToTop";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { articleSchema, faqPageSchema } from "@/lib/structured-data";
+import {
+  articleSchema,
+  breadcrumbSchema,
+  faqPageSchema,
+} from "@/lib/structured-data";
 import type { Block, ContentPageData, Inline } from "@/data/content-pages";
 import type { BlogMeta } from "@/data/blogs";
 import { Blocks, CtaButtons, Figure, Inlines } from "@/components/content-page/Blocks";
@@ -230,6 +234,12 @@ export default function BlogPost({
             dateModified: meta.dateModified,
             author: meta.author,
           }),
+          // Same crumbs as the visible breadcrumb in <Hero>, so the leaf is
+          // the post's navLabel rather than a name guessed from the slug.
+          breadcrumbSchema([
+            ...page.breadcrumb,
+            { name: page.navLabel, path: page.path },
+          ]),
           faqPageSchema(page.faq.map((f) => ({ question: f.q, answer: f.text }))),
         ]}
       />

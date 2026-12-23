@@ -200,6 +200,7 @@ Our [crypto exchange development cost guide](/cost/crypto-exchange-development-c
 - [Crypto exchange AML compliance](/services/crypto-exchange-aml-compliance) for monitoring, screening, the Travel Rule and SAR case management.
 - [Crypto exchange regulatory strategy](/services/crypto-exchange-regulatory-strategy) for registration and licensing planning.
 - [Red flags in customer behavior](/blogs/crypto-aml-red-flags): how FATF and FinCEN indicators become monitoring rules after onboarding.
+- [Customer risk rating](/blogs/crypto-exchange-customer-risk-rating): how onboarding data, wallet exposure and later activity set and update each customer's rating.
 - [Biometric wallet authentication](/services/biometric-wallet-authentication) for passkeys and device biometrics at login.
 - [Blockchain customer identity management](/comparison/blockchain-customer-identity-management) for reusable, user-held identity credentials.
 - [How to start a crypto exchange](/howto/how-to-start-crypto-exchange) for the launch sequence.

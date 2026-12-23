@@ -190,7 +190,7 @@ Before the wallet opens, we **simulate the transaction**. If it would fail becau
 
 "Confirmed" also needs a definition per network. A transaction can be included in a block and still be reorganized out on some chains, and on a rollup, confirmation on the layer 2 comes well before finality on Ethereum. We decide how many confirmations each action waits for, and high-value actions wait for the stronger guarantee.
 
-Token approvals default to the exact amount needed. Pending transactions survive a page refresh. Transaction history uses readable labels ("Deposited 2 ETH to Vault"), not raw function names.
+Token approvals default to the exact amount needed. Pending transactions survive a page refresh, and on mobile they survive the app being closed: see [how mobile dApps track replaced, dropped and reorged transactions](/blogs/blockchain-transaction-lifecycle-mobile-dapps). Transaction history uses readable labels ("Deposited 2 ETH to Vault"), not raw function names.
 
 ### 3. Errors Users Can Recover From
 

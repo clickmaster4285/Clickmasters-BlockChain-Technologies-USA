@@ -2,6 +2,17 @@
 
 **Status:** diagnosed 7 December 2026 from outside the server. **Not applied**: the fix is on the production nginx host, which is not in this repository, and needs authorization to change.
 
+**Re-checked 23 December 2026: still broken, same cause.**
+
+| Check | Result |
+|---|---|
+| Certificate for `www.clickmastersblockchaintechnologies.com` | CN `clickmastersartificialintelligencecompany.com` (wrong site), valid to 8 Mar 2027 |
+| Certificate for the apex | CN apex, SANs **apex + www**, valid to 9 Mar 2027 (renewed since 7 Dec) |
+| `http://www…/` | 301 to `https://www…/`, which then fails the TLS handshake |
+| Apex HSTS | `max-age=63072000; includeSubDomains; preload` |
+
+Both certificates have renewed since 7 December, but nginx still has no `server_name` for www. Steps 1–5 below still apply unchanged.
+
 ## What is wrong
 
 | Check | Apex `clickmastersblockchaintechnologies.com` | `www.clickmastersblockchaintechnologies.com` |

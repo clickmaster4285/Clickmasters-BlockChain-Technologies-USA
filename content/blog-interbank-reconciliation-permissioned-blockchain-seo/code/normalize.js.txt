@@ -1,0 +1,70 @@
+"use strict";
+// Off-chain adapter helpers: turn a bank's own view of an interbank payment
+// (taken from pacs.008 / pacs.009 / camt.054) into the canonical side record
+// that both counterparties must produce byte-for-byte.
+const crypto = require("node:crypto");
+
+// ISO 4217 minor-unit exponents for the currencies used in the examples.
+// A production adapter loads the full ISO 4217 table.
+const EXPONENT = { USD: 2, EUR: 2, GBP: 2, JPY: 0, BHD: 3, KWD: 3 };
+
+/** "1500.5" + USD -> "150050" (minor units, no float maths). */
+function toMinorUnits(decimal, currency) {
+  const exp = EXPONENT[currency];
+  if (exp === undefined) throw new Error(`unknown currency ${currency}`);
+  const m = /^(\d+)(?:\.(\d+))?$/.exec(String(decimal).trim());
+  if (!m) throw new Error(`bad amount ${decimal}`);
+  const frac = (m[2] || "").replace(/0+$/, "");
+  if (frac.length > exp)
+    throw new Error(`${currency} allows ${exp} decimals, got ${decimal}`);
+  const minor = (m[1] + frac.padEnd(exp, "0")).replace(/^0+(?=\d)/, "");
+  return minor;
+}
+
+const BIC = /^[A-Z]{4}[A-Z]{2}[A-Z0-9]{2}([A-Z0-9]{3})?$/;
+/** 8-character BICs are padded to 11 with "XXX" so both sides agree. */
+function normBic(bic) {
+  const b = String(bic).trim().toUpperCase();
+  if (!BIC.test(b)) throw new Error(`bad BIC ${bic}`);
+  return b.length === 8 ? b + "XXX" : b;
+}
+
+const UETR =
+  /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/;
+
+/**
+ * Per-pair salt: HMAC of the UETR under a secret the two banks agreed at
+ * onboarding. Other channel members never see the secret, so they cannot
+ * dictionary-attack the field hashes on the ledger.
+ */
+function pairSalt(pairSecret, uetr) {
+  return crypto.createHmac("sha256", pairSecret).update(uetr).digest("hex");
+}
+
+/**
+ * Build the canonical side record. `view` is what one bank's systems say
+ * about the payment; field names follow ISO 20022 (IntrBkSttlmAmt,
+ * IntrBkSttlmDt, InstgAgt, InstdAgt).
+ */
+function sideRecord(view, pairSecret) {
+  const uetr = String(view.uetr).toLowerCase();
+  if (!UETR.test(uetr)) throw new Error(`bad UETR ${view.uetr}`);
+  const currency = String(view.currency).toUpperCase();
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(view.settlementDate))
+    throw new Error(`bad settlement date ${view.settlementDate}`);
+  return {
+    uetr,
+    salt: pairSalt(pairSecret, uetr),
+    fields: {
+      amount: toMinorUnits(view.amount, currency),
+      currency,
+      settlementDate: view.settlementDate,
+      instructingAgent: normBic(view.instructingAgent),
+      instructedAgent: normBic(view.instructedAgent),
+    },
+    // Kept in the bank's own collection only, never compared.
+    internalRef: view.internalRef ?? null,
+  };
+}
+
+module.exports = { toMinorUnits, normBic, pairSalt, sideRecord, EXPONENT };

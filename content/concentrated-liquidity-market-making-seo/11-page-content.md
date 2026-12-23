@@ -215,6 +215,7 @@ You own the code, the contracts, the keys and the vendor accounts throughout. Fo
 - [MEV protection architecture](/services/defi-mev-protection) for private order flow and slippage design.
 - [DeFi yield strategy optimization](/services/defi-yield-strategy-optimization) for routing capital across protocols.
 - [How to backtest concentrated liquidity strategies](/blogs/concentrated-liquidity-strategy-backtesting) for measuring a strategy net of fees, IL, LVR and rebalancing costs.
+- [Automated liquidity management](/blogs/automated-liquidity-management-concentrated-liquidity) for the rebalancer itself: trigger policy, swap sizing, execution and keeper limits.
 - [Hire a DeFi developer](/hire/hire-defi-developer) if you need engineers for an in-house team.
 - [Illustrative DeFi yield aggregator case](/case-studies/case-study-defi-yield-aggregator) for a worked scenario.
 

@@ -5197,6 +5197,335 @@ export const PAGES = [
     ],
   },
   {
+    key: "blog-blockchain-grant-management-process",
+    source: "blog-blockchain-grant-management-process-seo/11-page-content.md",
+    h1: "The Grant Management Process on Blockchain",
+    path: "/blogs/blockchain-grant-management-process",
+    navLabel: "Grant Management Process on Blockchain",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Blockchain Grant Management Process: Budgets to Closeout",
+      description:
+        "The grant management process on blockchain: restricted budgets, awards, approvals, disbursement, reconciliation, closeout and what to keep human.",
+    },
+    imageDir: "blogs/blockchain-grant-management-process",
+    og: "og-blockchain-grant-management-process.webp",
+    hero: {
+      file: "blockchain-grant-management-process-hero.webp",
+      alt: "The grant management process with a blockchain record: applications and reviews stay in the grant system, while approved budgets, awards, payment approvals, payments and closeout are recorded as events that funders and auditors can check; evidence of impact still comes from people and documents, not the ledger",
+    },
+    images: [
+      {
+        heading: "The Grant Management Process, Stage by Stage",
+        file: "grant-management-process-lifecycle.webp",
+        alt: "Grant management process flow chart in ten stages: program design and budget, applicant registration and due diligence, application and review, approval and award, grant agreement, milestones, evidence review, payment authorization and execution, reporting and reconciliation, closeout and unused funds. Stages marked as people decide include due diligence, review, evidence review and disputes; stages marked as contract enforces include budget limits, award ceilings, approval thresholds and payment records",
+      },
+      {
+        heading: "What Goes On-Chain and What Stays Off-Chain",
+        file: "grant-program-on-chain-off-chain-architecture.webp",
+        alt: "Grant program architecture: the grant portal, review workspace, document store, identity and sanctions screening, and the accounting system stay off-chain and hold personal and financial detail; the program contract on the ledger holds budget lines, award ceilings, agreement and evidence hashes, approval records, payment events and closeout events; a payment rail pays recipients in stablecoins or through a bank or payment partner; an indexer feeds funder dashboards and reconciliation into the general ledger",
+      },
+      {
+        heading: "A Hypothetical Grant Program, Step by Step",
+        file: "grant-program-hypothetical-sequence.webp",
+        alt: "Sequence diagram of the fictional Larkspur Education Fund example: the fund sets a restricted school-meals budget line; applicants apply through the portal and reviewers score them; an award is recorded with the agreement hash and three milestones; the school submits milestone evidence; two reviewers accept it; the program officer requests the tranche, approvers approve and the treasury executes the payment; events feed the funder dashboard and accounting; at closeout the unpaid balance returns to the budget line or to the donor under the agreement",
+      },
+    ],
+  },
+  {
+    key: "blog-interbank-reconciliation-permissioned-blockchain",
+    source:
+      "blog-interbank-reconciliation-permissioned-blockchain-seo/11-page-content.md",
+    h1: "Interbank Reconciliation on a Permissioned Blockchain",
+    path: "/blogs/interbank-reconciliation-permissioned-blockchain",
+    navLabel: "Interbank Reconciliation on a Permissioned Blockchain",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Interbank Reconciliation on Blockchain",
+      description:
+        "Interbank reconciliation on a permissioned blockchain: a Hyperledger Fabric design that matches both banks' records without sharing the underlying data.",
+    },
+    imageDir: "blogs/interbank-reconciliation-permissioned-blockchain",
+    og: "og-interbank-reconciliation-permissioned-blockchain.webp",
+    hero: {
+      file: "interbank-reconciliation-permissioned-blockchain-hero.webp",
+      alt: "Interbank reconciliation on a permissioned blockchain: Bank A and Bank B each keep their own record of a payment in their own private collection; only salted hashes of each field reach the shared ledger, where chaincode compares them and records matched, break or one-sided; the money still settles over the existing payment rail",
+    },
+    images: [
+      {
+        heading:
+          "A Hyperledger Fabric Reference Architecture for Interbank Reconciliation",
+        file: "interbank-reconciliation-fabric-reference-architecture.webp",
+        alt: "Hyperledger Fabric reference architecture for interbank reconciliation: inside each member bank, the payment hub and booking system feed an integration adapter that normalizes ISO 20022 fields and submits through the Fabric Gateway to the bank's own peers, which hold the shared channel ledger and the bank's implicit private collection; a certificate authority with an HSM issues the bank's identities; the network operator runs ordering nodes and the participant registry; ledger events flow back to each bank's reconciliation workbench; an optional auditor peer has read access to statuses and hashes",
+      },
+      {
+        heading:
+          "Choosing the Privacy Topology: Channels, Collections or Hashes",
+        file: "fabric-privacy-topology-scaling.webp",
+        alt: "Bar chart comparing how many private channels or collections a bank reconciliation network needs: with pairwise channels or pairwise collections the count is n times n minus one over two, which is 10 for 5 banks, 45 for 10 banks, 561 for 34 banks and 4,950 for 100 banks; with each bank's implicit collection and hash matching it equals the number of banks: 5, 10, 34 and 100, created automatically",
+      },
+      {
+        heading: "Matching Both Sides on Hashes",
+        file: "interbank-reconciliation-hash-matching-sequence.webp",
+        alt: "Sequence diagram of hash matching: Bank A's adapter submits PostSide with the record in transient data, endorsed only by Bank A's peer, which writes each field to Bank A's implicit collection while the hashes go to the channel ledger; Bank B does the same with an amount that has charges deducted; Bank B calls Reconcile, chaincode compares the hashes field by field and records BREAK on amount; after investigation Bank B posts a corrected side as revision 2, Reconcile records MATCHED, and both workbenches close the item from the ledger events",
+      },
+    ],
+  },
+  {
+    key: "blog-automated-liquidity-management-concentrated-liquidity",
+    source:
+      "blog-automated-liquidity-management-concentrated-liquidity-seo/11-page-content.md",
+    h1: "Automated Liquidity Management",
+    path: "/blogs/automated-liquidity-management-concentrated-liquidity",
+    navLabel: "Automated Liquidity Management for Concentrated Liquidity",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Automated Liquidity Management for DeFi LPs",
+      description:
+        "Automated liquidity management for concentrated liquidity: when to rebalance, how much to swap, safe execution, keeper limits and monitoring.",
+    },
+    imageDir: "blogs/automated-liquidity-management-concentrated-liquidity",
+    og: "og-automated-liquidity-management-concentrated-liquidity.webp",
+    hero: {
+      file: "automated-liquidity-management-concentrated-liquidity-hero.webp",
+      alt: "Automated liquidity management for concentrated liquidity: a price line drifts towards the edge of a liquidity range; the rebalancer observes the pool, checks guards, decides whether moving pays, plans the swap and executes it privately, and the vault contract enforces limits on the keeper",
+    },
+    images: [
+      {
+        heading: "What an Automated Liquidity Manager Does",
+        file: "automated-liquidity-manager-architecture.webp",
+        alt: "Architecture of an automated liquidity manager: off-chain, an observer reads the pool's price, tick and liquidity, a TWAP and an external reference price; the policy decides to rebalance or hold with a reason; the planner computes new ticks, swap size, price limit and minimum amounts; the executor simulates on a fork and sends the transaction privately; on-chain, the vault contract checks keeper limits, then collects, removes, swaps and adds liquidity in the pool; a monitor indexes pool and vault events and raises alerts",
+      },
+      {
+        heading: "Worked Example: Price Impact and Idle Inventory",
+        file: "rebalance-swap-price-impact-idle-inventory.webp",
+        alt: "Bar chart from the article's model: a vault holding 100 ETH re-centres a plus or minus 5% range at a price of 3,000 in a 0.05% pool; if the swap is sized ignoring its own price impact, the share of the vault left idle is 52.93% when the pool's active liquidity is 40,000, 36.58% at 200,000, 5.44% at 2,000,000 and 0.57% at 20,000,000; sizing the swap with impact leaves under one part in a million idle in every case",
+      },
+      {
+        heading: "Executing the Rebalance Safely",
+        file: "concentrated-liquidity-rebalance-execution-sequence.webp",
+        alt: "Sequence diagram of a protected rebalance: the keeper simulates the exact transaction on a fork, then sends it through a private route; the vault checks the keeper role, cooldown, spot price against the TWAP and the new range limits; it collects fees and removes the old position from the pool, swaps with a price limit and checks the minimum output, adds liquidity to the new range with minimum amounts, checks idle inventory is under tolerance and emits a Rebalanced event that the monitor indexes",
+      },
+    ],
+  },
+  {
+    key: "blog-blockchain-transaction-lifecycle-mobile-dapps",
+    source:
+      "blog-blockchain-transaction-lifecycle-mobile-dapps-seo/11-page-content.md",
+    h1: "Blockchain Transaction Lifecycle in Mobile dApps",
+    path: "/blogs/blockchain-transaction-lifecycle-mobile-dapps",
+    navLabel: "Blockchain Transaction Lifecycle in Mobile dApps",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Blockchain Transaction Lifecycle in dApps",
+      description:
+        "Blockchain transaction lifecycle in mobile dApps: track pending, replaced, dropped, reverted and reorged transactions with one status for app and push.",
+    },
+    imageDir: "blogs/blockchain-transaction-lifecycle-mobile-dapps",
+    og: "og-blockchain-transaction-lifecycle-mobile-dapps.webp",
+    hero: {
+      file: "blockchain-transaction-lifecycle-mobile-dapps-hero.webp",
+      alt: "Blockchain transaction lifecycle in a mobile dApp: after the wallet returns a hash, a backend tracker follows the transaction to one of five outcomes, confirmed, reverted, replaced, dropped or reorged and checked again, and the phone shows the same versioned status on screen, in the activity feed and in push notifications",
+    },
+    images: [
+      {
+        heading: "Where a Transaction's Status Lives in a Mobile dApp",
+        file: "mobile-dapp-transaction-tracking-architecture.webp",
+        alt: "Mobile dApp transaction tracking architecture: the wallet signs and returns a hash to the mobile app, which registers it with the backend API; a tracker worker reconciles each record against RPC nodes every block, checking receipts, the account nonce and block hashes, and writes versioned records and events to a database; events flow to a live stream for the open app, to a push service that sends content-free alerts through APNs and FCM, and to the activity feed; when the app resumes it asks the API for changes since its last version",
+      },
+      {
+        heading: "The Blockchain Transaction Lifecycle, as Your App Sees It",
+        file: "evm-transaction-lifecycle-states.webp",
+        alt: "EVM transaction lifecycle states as an app tracks them: pending leads to confirmed if the hash has a successful receipt, to reverted if the receipt failed, to replaced if another transaction used the same nonce, classified as repriced, cancelled or replaced, and to dropped if no node has it after a grace period; dropped returns to pending if the signed transaction is rebroadcast; confirmed, reverted and replaced return to pending if a reorg removes their block; each included outcome becomes final once the block passes the chain's finality rule",
+      },
+      {
+        heading:
+          "Getting the Status to the Phone: Foreground, Background and Resume",
+        file: "mobile-dapp-transaction-status-sync-sequence.webp",
+        alt: "Sequence of status delivery to a phone: the app registers the hash and receives version 1 pending over the live stream; the user locks the phone and the stream closes; the tracker sees a receipt and records version 2 confirmed, and the push service sends one deduplicated alert; a delayed duplicate event is suppressed; when the user opens the app it asks for changes since version 1 and receives version 2; a late version 1 event arriving afterwards is ignored because its version is older",
+      },
+    ],
+  },
+  {
+    key: "blog-tokenized-equity-administration",
+    source: "blog-tokenized-equity-administration-seo/11-page-content.md",
+    h1: "Equity Administration on a Tokenized Share Register",
+    path: "/blogs/tokenized-equity-administration",
+    navLabel: "Equity Administration on a Tokenized Share Register",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Equity Administration on a Tokenized Ledger",
+      description:
+        "Equity administration on a tokenized share register: grants, vesting, leavers, splits and repricing as events, reconciled with HR, payroll and cap table.",
+    },
+    imageDir: "blogs/tokenized-equity-administration",
+    og: "og-tokenized-equity-administration.webp",
+    hero: {
+      file: "tokenized-equity-administration-hero.webp",
+      alt: "Equity administration on a tokenized share register: grants, status changes, exercises, splits and repricings arrive as Open Cap Table Format events; the register applies the plan's rules and produces holdings, grants and the plan pool; a permissioned share token mints, burns and transfers only what the register approves, and a daily reconciliation compares the two",
+    },
+    images: [
+      {
+        heading: "An Event Model for Employee Equity",
+        file: "equity-administration-event-model.webp",
+        alt: "Event model for tokenized equity administration: the HR system sends effective-dated status changes, the board and plan administrator send grants, repricings, pool changes and corporate actions, and employees request exercises; every input becomes an Open Cap Table Format transaction with an idempotency id and is validated against the OCF schemas; the register applies plan rules, generates cancellations and returns to pool with deterministic ids, and emits approved operations to the share token, data to payroll and finance, and an OCF export for cap table software",
+      },
+      {
+        heading: "Termination and the post-termination exercise window",
+        file: "employee-option-termination-exercise-window.webp",
+        alt: "Timeline of the test case: a 48,000-option grant starts on 1 January 2024 with a one-year cliff; 12,000 options vest on 1 January 2025 and 1,000 more each month; the employee resigns on 15 July 2025 with 18,000 vested; the register cancels 30,000 unvested options and returns them to the plan pool; the three-month voluntary exercise window closes on 15 October 2025, after which an exercise is refused",
+      },
+      {
+        heading: "Reconciliation: Keeping the Records in Agreement",
+        file: "equity-register-three-way-reconciliation.webp",
+        alt: "Three-way reconciliation for a tokenized equity register: the HR system's employment status is checked against grants in the register, and the register's holdings per holder and stock class are checked against balances replayed from the share token; breaks are typed as missing on chain, quantity mismatch or unexpected on chain; on a break, transfers in that class are frozen, the cause is found in the event history, and a new approved event corrects it",
+      },
+    ],
+  },
+  {
+    key: "blog-agricultural-data-platform-sustainability",
+    source:
+      "blog-agricultural-data-platform-sustainability-seo/11-page-content.md",
+    h1: "Agricultural Data Platforms for Sustainability",
+    path: "/blogs/agricultural-data-platform-sustainability",
+    navLabel: "Agricultural Data Platforms for Sustainability",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Agricultural Data Platform for Sustainability",
+      description:
+        "Agricultural data platform design for farm sustainability data: producer consent under new ownership laws, comparable soil records and claims buyers trust.",
+    },
+    imageDir: "blogs/agricultural-data-platform-sustainability",
+    og: "og-agricultural-data-platform-sustainability.webp",
+    hero: {
+      file: "agricultural-data-platform-sustainability-hero.webp",
+      alt: "Agricultural data platform for sustainability: farm records such as practice logs, soil tests and field boundaries flow into the platform; a consent registry records which recipient may use which data for which purpose and whether sale is allowed; a release gate checks consent, aggregation rules and evidence before anything reaches a verifier, buyer or researcher",
+    },
+    images: [
+      {
+        heading: "Recording Data Is Not the Same as Proving It",
+        file: "farm-sustainability-evidence-levels.webp",
+        alt: "Four evidence levels for farm sustainability data: self-reported, where the farm states it; documented, supported by third-party records such as invoices or equipment logs; independently measured, such as a lab result from a sample taken under a committed sampling plan; independently verified, reviewed and accepted by a verifier or certifier; a blockchain record makes each level tamper-evident but does not raise its level",
+      },
+      {
+        heading:
+          "Aggregated Data Is Only Aggregated If No Farm Can Be Identified",
+        file: "farm-data-aggregation-release-gate.webp",
+        alt: "Aggregation release gate results from the article's tests: a two-farm total is withheld because either farm can subtract its own figure; a three-farm total where one farm supplies 81.8 percent is withheld because the total is effectively that farm's number; a three-farm total with no dominant farm is released; thresholds of three producers and a 60 percent maximum share are policy parameters",
+      },
+      {
+        heading: "Reference Architecture",
+        file: "agricultural-data-platform-reference-architecture.webp",
+        alt: "Reference architecture for an agricultural sustainability data platform: farm management software, labs, equipment and remote sensing feed records through APIs, file imports and oracles into encrypted off-chain storage; a permissioned ledger holds the evidence index of hashes and signers, the consent registry and credential status, with optional anchoring to a public chain; a release gate checks consent, aggregation rules and claim evidence before data or credentials reach verifiers, buyers and researchers",
+      },
+    ],
+  },
+  {
+    key: "blog-crypto-exchange-customer-risk-rating",
+    source: "blog-crypto-exchange-customer-risk-rating-seo/11-page-content.md",
+    h1: "Customer Risk Rating for Crypto Exchanges",
+    path: "/blogs/crypto-exchange-customer-risk-rating",
+    navLabel: "Customer Risk Rating for Crypto Exchanges",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Customer Risk Rating for Crypto Exchanges",
+      description:
+        "Customer risk rating for crypto exchanges: which KYC, wallet, monitoring and Travel Rule signals to score, how ratings drive controls, with tested code.",
+    },
+    imageDir: "blogs/crypto-exchange-customer-risk-rating",
+    og: "og-crypto-exchange-customer-risk-rating.webp",
+    hero: {
+      file: "crypto-exchange-customer-risk-rating-hero.webp",
+      alt: "Customer risk rating for a crypto exchange: KYC, wallet screening, transaction monitoring and Travel Rule results feed a rating service that stores a low, medium or high rating with reasons and a model version; the rating sets withdrawal limits, monitoring thresholds, enhanced due diligence and review dates; sanctions screening runs separately and blocks regardless of rating",
+    },
+    images: [
+      {
+        heading:
+          "Where the Rating Sits in an Exchange's Compliance Architecture",
+        file: "customer-risk-rating-architecture.webp",
+        alt: "Customer risk rating architecture: KYC and KYB, wallet screening, transaction monitoring, the Travel Rule gateway and case management publish events to a rating service, which applies each event once, re-rates the customer and writes an append-only history; it publishes ratings to a store that the withdrawal path reads by key lookup, and sets limits, monitoring multipliers, enhanced due diligence tasks and review dates; sanctions screening is a separate blocking control on the withdrawal path",
+      },
+      {
+        heading: "Risk Signals Are Not Findings",
+        file: "crypto-risk-signals-vs-findings.webp",
+        alt: "Risk signals are not findings: a wallet exposure score is a provider's assessment of where funds came from; a monitoring alert is a pattern worth reviewing; a customer risk rating decides how closely to watch a customer; only a person's investigation leads to a suspicious activity determination and a SAR filing decision",
+      },
+      {
+        heading: "Changing the Model Without Surprises",
+        file: "customer-risk-rating-model-migration.webp",
+        alt: "Migration matrix from the article's test on 10,000 synthetic customers when thresholds drop from 30 and 60 to 25 and 55: 8,612 stay low, 220 move from low to medium, 1,050 stay medium, 24 move from medium to high, 94 stay high, and no customer moves down",
+      },
+    ],
+  },
+  {
+    key: "blog-blockchain-loan-management-system",
+    source: "blog-blockchain-loan-management-system-seo/11-page-content.md",
+    h1: "Blockchain Loan Management System for P2P Lending",
+    path: "/blogs/blockchain-loan-management-system",
+    navLabel: "Blockchain Loan Management System for P2P Lending",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Blockchain Loan Management System Design",
+      description:
+        "Blockchain loan management system design for P2P lending: repayment schedules, payment allocation, exact lender splits, ACH returns and stablecoin payouts.",
+    },
+    imageDir: "blogs/blockchain-loan-management-system",
+    og: "og-blockchain-loan-management-system.webp",
+    hero: {
+      file: "blockchain-loan-management-system-hero.webp",
+      alt: "Blockchain loan management system for P2P lending: a borrower payment enters the off-chain servicing engine, which applies it to fees, interest and principal and splits the lender share to the cent; the payout contract holds each posting until the bank return window passes, then lenders claim",
+    },
+    images: [
+      {
+        heading: "What goes on-chain and what stays off-chain",
+        file: "p2p-lending-on-chain-off-chain-split.webp",
+        alt: "On-chain and off-chain split for a P2P lending platform: borrower identity, credit data, underwriting decisions and all schedule, interest and allocation calculations stay off-chain and encrypted; note ownership, payment events referenced by opaque IDs, lender payouts and a hash of each servicing period's ledger go on-chain",
+      },
+      {
+        heading: "Paying Lenders: Exact Pro-Rata Splits",
+        file: "p2p-lending-exact-lender-split.webp",
+        alt: "Splitting a $328.70 payment across seven notes: rounding each share separately pays out $328.71 because two shares of exactly 8,217.5 cents both round up; the largest remainder method gives each note the floor of its share and hands the leftover cents to the largest remainders, with ties broken by note ID, paying exactly $328.70",
+      },
+      {
+        heading: "When a Bank Payment Comes Back",
+        file: "p2p-lending-ach-return-payout-hold.webp",
+        alt: "Lender payouts and ACH returns: a posting is held until the short return window has passed; an R01 insufficient-funds return inside the window cancels the posting and refunds the servicer; after release lenders can claim; an unauthorized-debit return up to 60 days later takes back unclaimed amounts and records the rest as a debt netted from the lender's next payout",
+      },
+    ],
+  },
+  {
     key: "blog-medical-device-traceability-data-validation",
     source:
       "blog-medical-device-traceability-data-validation-seo/11-page-content.md",
@@ -7909,6 +8238,46 @@ export const PAGES = [
         heading: "How Stablecoins Have Lost Their Peg",
         file: "stablecoin-depeg-events-timeline.webp",
         alt: "Stablecoin failures by date and what each taught: March 2020, MakerDAO liquidation auctions cleared at zero bids during network congestion, so liquidations need to settle instantly and be tested under high gas; May 2022, UST and LUNA collapsed because the backing was the project's own token, so backing must be external; March 2023, USDC fell to about $0.88 while $3.3 billion of reserves sat at Silicon Valley Bank and DAI followed through its stability module, so reserves must be spread and module exposure capped; 2025, Liquity V2 Stability Pools were withdrawn and redeployed after a flaw was found, so launch with audits, caps and a pause path; October 2025, USDe traded at about $0.65 on one exchange while on-chain markets held near $1, so price from several sources",
+      },
+    ],
+  },
+  {
+    key: "defi-staking-distribution-architecture",
+    source: "defi-staking-distribution-architecture-seo/11-page-content.md",
+    h1: "Staking Smart Contracts",
+    path: "/services/defi-staking-distribution-architecture",
+    navLabel: "Staking Smart Contracts",
+    kicker: "DeFi Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/services" },
+    ],
+    meta: {
+      title: "Staking Smart Contracts: Reward Distribution",
+      description:
+        "Staking smart contracts that pay every staker correctly: reward-per-token, Merkle and push designs, measured gas costs and the accounting bugs we test.",
+    },
+    imageDir: "defi-staking-distribution-architecture",
+    og: "og-defi-staking-distribution-architecture.webp",
+    hero: {
+      file: "staking-smart-contract-reward-distribution.webp",
+      alt: "Staking smart contract reward distribution: users stake tokens into a pool; a single reward-per-token counter rises as rewards stream in, and each staker's reward is their balance times the change in that counter since their last action, so the contract pays everyone in proportion to stake and time without looping over stakers; measured gas for stake, claim and withdraw is the same at 100 and 1,000 stakers",
+    },
+    images: [
+      {
+        heading: "How the Reward-Per-Token Accumulator Works",
+        file: "reward-per-token-accumulator-example.webp",
+        alt: "Worked example of the reward-per-token accumulator from our test: a pool pays 1,000 tokens over 1,000 seconds; Alice stakes 100 and is alone for the first 500 seconds, earning 500; Bob stakes 300 at second 500, so for the last 500 seconds Alice holds a quarter of the pool and earns 125 more while Bob earns 375; final rewards are Alice 625 and Bob 375, computed without looping over stakers",
+      },
+      {
+        heading: "What Each Pattern Costs in Gas",
+        file: "staking-reward-distribution-gas-measured.webp",
+        alt: "Measured gas for staking reward designs on a local Hardhat network: an accumulator claim costs 92,309 gas at both 100 and 1,000 stakers; a Merkle claim costs 84,651 gas with 16 recipients, 89,197 with 1,024 and 92,193 with 16,384; a push distribution that pays every staker in one transaction costs 337,829 gas for 10 stakers, 2,910,796 for 100 and 13,570,945 for 500, about 27,000 gas per staker",
+      },
+      {
+        heading: "1. Rewards that round to zero",
+        file: "staking-rewards-precision-loss.webp",
+        alt: "Precision test result: a pool with 1 billion staked 18-decimal tokens paying 1,000 USDC over seven days, updated every 12 seconds; with the common 1e18 accumulator scaling the staker earned 0 over 1,300 seconds because every increment rounded to zero; with a 1e36 accumulator and a reward rate scaled by 1e18 the staker earned exactly the scheduled 2,149,470 units, about 2.15 USDC; the 1e18 version also strands 265,600 units, 0.2656 USDC, per period through integer division",
       },
     ],
   },

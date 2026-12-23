@@ -1,0 +1,10 @@
+// Worked example table for the article: a vault holding 100 ETH and 0 USDC
+// re-centres a ±5% range at a price of 3,000 in a 0.05% pool of varying depth.
+import { planRebalance, idleIfImpactIgnored } from "./planner.mjs";
+const s = Math.sqrt(3000), sa = Math.sqrt(2850), sb = Math.sqrt(3150);
+console.log("| Active liquidity L | ~ETH at current price | Planner swap (ETH) | No-impact swap (ETH) | Price impact | Idle if impact ignored |");
+for (const Lp of [4e4, 2e5, 2e6, 2e7]) {
+  const pos = { x0: 100, x1: 0, s, sa, sb, fee: 0.0005, Lp };
+  const p = planRebalance(pos);
+  console.log(`| ${Lp.toLocaleString("en-US")} | ${Math.round(Lp / s).toLocaleString("en-US")} | ${p.amountIn.toFixed(2)} | ${p.noImpactAmountIn.toFixed(2)} | ${(p.priceImpact * 100).toFixed(2)}% | ${(idleIfImpactIgnored(pos) * 100).toFixed(2)}% |`);
+}

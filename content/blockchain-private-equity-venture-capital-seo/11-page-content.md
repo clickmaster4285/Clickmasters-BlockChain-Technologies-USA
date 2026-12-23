@@ -358,6 +358,7 @@ Our [asset tokenization cost guide](/cost/asset-tokenization-cost) lists a singl
 - [Multi-tranche tokenization](/services/asset-tokenization-multi-tranche-architecture) for senior and junior classes and payment waterfalls in code.
 - [Tokenized fund distribution waterfalls](/blogs/tokenized-fund-distribution-waterfall) for whole-fund vs deal-by-deal carry, clawback reserves and paying token holders on the record date.
 - [Tokenized private equity architecture](/blogs/tokenized-private-equity-architecture) for how fund, SPV and portfolio company records fit together, from investor rights to an exit.
+- [Tokenized equity administration](/blogs/tokenized-equity-administration) for portfolio companies' employee equity: grants, leavers, splits and cap table reconciliation.
 - [REIT tokenization](/services/blockchain-reit-tokenization) for tokenized shares of private and non-traded REITs.
 - [Blockchain for financial services](/industries/blockchain-development-finance) for tokenized funds, settlement and bank use cases.
 - [Asset tokenization legal structure](/process/asset-tokenization-legal-structure) for how the entity and the token fit together.

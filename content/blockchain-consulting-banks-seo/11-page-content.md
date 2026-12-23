@@ -210,6 +210,7 @@ Use these to test any plan, ours included.
 
 - [Blockchain development for financial services](/industries/blockchain-development-finance), the hub for building tokenization, settlement and shared-ledger systems for banks, asset managers and capital markets.
 - [Enterprise blockchain for banking](/services/enterprise-blockchain-banking) for interbank use cases such as intraday liquidity and correspondent settlement.
+- [Interbank reconciliation on a permissioned blockchain](/blogs/interbank-reconciliation-permissioned-blockchain), a Hyperledger Fabric design that matches both banks' records without sharing them.
 - [Blockchain consulting services](/services/blockchain-consulting) for feasibility, platform and vendor decisions outside banking.
 - [Blockchain development for fintech](/industries/blockchain-development-fintech) if you are a bank partner to fintechs offering stablecoin payments.
 - [Crypto payment gateway development](/services/crypto-payment-gateway-development) for merchant stablecoin acceptance.

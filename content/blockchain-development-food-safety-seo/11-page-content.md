@@ -212,6 +212,7 @@ What moves the cost: the number of suppliers and customers and how they send dat
 - [Smart contract audit process](/process/smart-contract-audit-process) for how contracts and chaincode are reviewed before launch.
 - [Handling food cold chain temperature excursions](/blogs/food-cold-chain-temperature-excursions): monitoring, investigation and corrective-action records.
 - [Blockchain-based food traceability system design](/blogs/food-provenance-tracking-blockchain) for how lots, claims and recalls are traced through blending and transformation.
+- [Agricultural data platforms for sustainability](/blogs/agricultural-data-platform-sustainability) for how farm-level practice and soil evidence is consented, checked and shared before it supports a product claim.
 
 ## FAQ
 

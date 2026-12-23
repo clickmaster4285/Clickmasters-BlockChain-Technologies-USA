@@ -1,0 +1,46 @@
+{
+  "key": "defi-staking-distribution-architecture",
+  "source": "defi-staking-distribution-architecture-seo/11-page-content.md",
+  "h1": "Staking Smart Contracts",
+  "path": "/services/defi-staking-distribution-architecture",
+  "navLabel": "Staking Smart Contracts",
+  "kicker": "DeFi Development",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/services"
+    }
+  ],
+  "meta": {
+    "title": "Staking Smart Contracts: Reward Distribution",
+    "description": "Staking smart contracts that pay every staker correctly: reward-per-token, Merkle and push designs, measured gas costs and the accounting bugs we test."
+  },
+  "seoTitleWithSuffix": "Staking Smart Contracts: Reward Distribution | ClickMasters",
+  "imageDir": "defi-staking-distribution-architecture",
+  "og": "og-defi-staking-distribution-architecture.webp",
+  "hero": {
+    "file": "staking-smart-contract-reward-distribution.webp",
+    "alt": "Staking smart contract reward distribution: users stake tokens into a pool; a single reward-per-token counter rises as rewards stream in, and each staker's reward is their balance times the change in that counter since their last action, so the contract pays everyone in proportion to stake and time without looping over stakers; measured gas for stake, claim and withdraw is the same at 100 and 1,000 stakers"
+  },
+  "images": [
+    {
+      "heading": "How the Reward-Per-Token Accumulator Works",
+      "file": "reward-per-token-accumulator-example.webp",
+      "alt": "Worked example of the reward-per-token accumulator from our test: a pool pays 1,000 tokens over 1,000 seconds; Alice stakes 100 and is alone for the first 500 seconds, earning 500; Bob stakes 300 at second 500, so for the last 500 seconds Alice holds a quarter of the pool and earns 125 more while Bob earns 375; final rewards are Alice 625 and Bob 375, computed without looping over stakers"
+    },
+    {
+      "heading": "What Each Pattern Costs in Gas",
+      "file": "staking-reward-distribution-gas-measured.webp",
+      "alt": "Measured gas for staking reward designs on a local Hardhat network: an accumulator claim costs 92,309 gas at both 100 and 1,000 stakers; a Merkle claim costs 84,651 gas with 16 recipients, 89,197 with 1,024 and 92,193 with 16,384; a push distribution that pays every staker in one transaction costs 337,829 gas for 10 stakers, 2,910,796 for 100 and 13,570,945 for 500, about 27,000 gas per staker"
+    },
+    {
+      "heading": "1. Rewards that round to zero",
+      "file": "staking-rewards-precision-loss.webp",
+      "alt": "Precision test result: a pool with 1 billion staked 18-decimal tokens paying 1,000 USDC over seven days, updated every 12 seconds; with the common 1e18 accumulator scaling the staker earned 0 over 1,300 seconds because every increment rounded to zero; with a 1e36 accumulator and a reward rate scaled by 1e18 the staker earned exactly the scheduled 2,149,470 units, about 2.15 USDC; the 1e18 version also strands 265,600 units, 0.2656 USDC, per period through integer division"
+    }
+  ]
+}

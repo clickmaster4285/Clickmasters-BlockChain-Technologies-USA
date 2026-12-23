@@ -360,35 +360,30 @@ export const comparisons = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Arbitrum offers the strongest DeFi ecosystem and highest TVL ($15B+) — ideal for DeFi protocols. Optimism offers OP Stack compatibility and Retroactive Public Goods Funding — ideal for ecosystem-aligned projects. zkSync Era offers native account abstraction and ZK security — ideal for applications requiring fast finality and institutional-grade infrastructure.",
+        text: "Arbitrum One has an established DeFi ecosystem and $7.24B in value secured (ETHBEAT, 23 December 2026) — a strong fit for DeFi protocols. Optimism offers OP Stack compatibility and Retro Funding (formerly Retroactive Public Goods Funding) — a fit for Superchain-aligned projects. zkSync Era offers native account abstraction and validity proofs, which suit applications that need finality on Ethereum without a 7-day challenge window.",
       },
-      {
-        type: "heading",
-        text: "Reviewed December 2026",
-      },
+      { type: "heading", text: "Reviewed December 2026" },
       {
         type: "paragraph",
-        text: 'Fees and TVL on this page are indicative 2025 values. "Type 1–4" labels apply to ZK-EVMs only, so Arbitrum and OP Mainnet are described as EVM-equivalent.',
+        text: 'Value-secured and stage figures were updated from ETHBEAT (formerly L2BEAT) on 23 December 2026; the 2025 TVL and fee estimates were removed, so check each network\'s current fees for your transaction types. "Type 1–4" labels apply to ZK-EVMs only, so Arbitrum and OP Mainnet are described as EVM-equivalent.',
       },
       {
         type: "paragraph",
         text: "Changed since publication: Arbitrum One enabled permissionless validation with BoLD on 12 February 2025. ZKsync's Atlas upgrade (October 2025) introduced ZKsync OS and the Airbender prover, sharply reducing time to ZK finality.",
       },
-      {
-        type: "paragraph",
-        text: "Sources:",
-      },
+      { type: "paragraph", text: "Sources:" },
       {
         type: "list",
         items: [
           "The Block: Arbitrum BoLD goes live — https://www.theblock.co/post/340278",
+          "ETHBEAT: Arbitrum One — https://ethbeat.org/scaling/projects/arbitrum",
+          "ETHBEAT: OP Mainnet — https://ethbeat.org/scaling/projects/op-mainnet",
+          "ETHBEAT: ZKsync Era — https://ethbeat.org/scaling/projects/zksync-era",
+          "ZKsync docs: EVM instructions and the EVM bytecode interpreter — https://docs.zksync.io/zksync-protocol/differences/evm-instructions",
           "ZKsync docs: upgrades and migrations — https://docs.zksync.io/zksync-protocol/upgrades-and-migrations",
         ],
       },
-      {
-        type: "heading",
-        text: "Technical Comparison",
-      },
+      { type: "heading", text: "Technical Comparison" },
       {
         type: "table",
         columns: ["Factor", "Arbitrum One", "OP Mainnet", "zkSync Era"],
@@ -400,13 +395,18 @@ export const comparisons = [
             "7 days",
             "Fast ZK finality since the Oct 2025 Atlas upgrade",
           ],
-          ["Avg tx fee", "$0.01–$0.15", "$0.01–$0.10", "$0.01–$0.15"],
-          ["TVL", "$15B+", "$8B+", "$5B+"],
+          [
+            "Value secured (ETHBEAT, 23 Dec 2026)",
+            "$7.24B",
+            "$1.37B",
+            "$158.56M",
+          ],
+          ["ETHBEAT stage", "Stage 1", "Stage 1", "Stage 0"],
           [
             "EVM equivalence",
             "EVM-equivalent",
             "EVM-equivalent",
-            "Type 3 (small diffs)",
+            "EVM-compatible (own compilers or EVM bytecode interpreter; documented differences)",
           ],
           ["Custom precompiles", "Yes (Stylus)", "Limited", "Yes (native AA)"],
           [
@@ -417,26 +417,20 @@ export const comparisons = [
           ],
         ],
       },
+      { type: "heading", text: "Ecosystem Depth" },
       {
-        type: "heading",
-        text: "Ecosystem Depth",
+        type: "paragraph",
+        text: "Arbitrum: an established DeFi ecosystem, including GMX (perpetuals), Camelot (DEX), Pendle (yield) and Stryke (options, formerly Dopex). A good fit for DeFi protocols targeting experienced users.",
       },
       {
         type: "paragraph",
-        text: "Arbitrum: Strongest DeFi ecosystem. GMX (perpetuals), Camelot (DEX), Pendle (yield), Stryke (options, formerly Dopex). Most institutional DeFi volume. Best for DeFi protocols targeting sophisticated users.",
+        text: "Optimism/Base (Superchain): Base had the most user activity of these networks on ETHBEAT on 23 December 2026, helped by Coinbase distribution. OP Mainnet hosts protocols such as Velodrome and Synthetix. Optimism's Retro Funding rewards builders for impact they have already delivered.",
       },
       {
         type: "paragraph",
-        text: "Optimism/Base (Superchain): Base is dominant for consumer applications due to Coinbase distribution. OP Mainnet has Synthetix, Velodrome, Kwenta. Retroactive PGF incentivizes public goods builders.",
+        text: "zkSync Era: native account abstraction, with paymasters built into the protocol. Validity proofs mean no 7-day withdrawal delay for native bridging. Its value secured is far smaller than the two optimistic rollups', so check liquidity for the assets your application needs.",
       },
-      {
-        type: "paragraph",
-        text: "zkSync Era: Native account abstraction (Paymaster) is best-in-class. ZK security model means no 7-day withdrawal delay. Portal ecosystem growing. GRVT (institutional DEX) building on zkSync.",
-      },
-      {
-        type: "heading",
-        text: "When ZK Finality Matters",
-      },
+      { type: "heading", text: "When ZK Finality Matters" },
       {
         type: "paragraph",
         text: "For most dApps: 7-day L1 finality for optimistic rollups is irrelevant — users care about L2 finality (seconds). ZK finality matters when: you are building a bridge (faster finality = less capital tied up), running an exchange that settles back to L1, or building institutional infrastructure that requires L1 guarantees.",
@@ -446,7 +440,7 @@ export const comparisons = [
       {
         question: "Can we deploy on multiple L2s simultaneously?",
         answer:
-          "Yes. Arbitrum and Optimism run standard EVM bytecode, so the same compiled contracts deploy to both. zkSync Era compiles Solidity with its own compiler (zksolc) and has some behavioural differences, so contracts must be recompiled and retested there. Beyond that, the main work is managing multiple RPC endpoints, transaction monitoring and user routing.",
+          "Yes. Arbitrum and Optimism run standard EVM bytecode, so the same compiled contracts deploy to both (check chain-specific behaviour such as Arbitrum's block.number). On zkSync Era, contracts are either compiled with its own compilers (zksolc, zkvyper) or deployed as EVM bytecode through its EVM bytecode interpreter; both have documented differences, so retest there. Beyond that, the main work is managing multiple RPC endpoints, transaction monitoring and user routing.",
       },
     ],
     cta: {
@@ -456,7 +450,7 @@ export const comparisons = [
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Comparison PDF",
     },
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-23",
   },
   {
     id: 4,
@@ -861,7 +855,7 @@ export const comparisons = [
     slug: "arbitrum-vs-optimism-vs-base",
     title: "Arbitrum vs Optimism vs Base — Layer 2 Blockchain Comparison",
     excerpt:
-      "The three largest optimistic rollups — Arbitrum, Optimism, and Base — are the dominant Layer 2 choices for most DeFi and Web3 applications. Here is how they compare.",
+      "Arbitrum One, OP Mainnet and Base are the largest optimistic rollups on Ethereum. Here is how they compare on value secured, activity, proof systems and fit, with figures checked in December 2026.",
     category: "Blockchain Comparison",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -871,7 +865,7 @@ export const comparisons = [
       badge: "COMPARISON",
       title: "Arbitrum vs Optimism vs Base — Layer 2 Blockchain Comparison",
       description:
-        "The three largest optimistic rollups — Arbitrum, Optimism, and Base — are the dominant Layer 2 choices for most DeFi and Web3 applications. Here is how they compare.",
+        "Arbitrum One, OP Mainnet and Base are the largest optimistic rollups on Ethereum. Here is how they compare on value secured, activity, proof systems and fit, with figures checked in December 2026.",
     },
     credibility: [
       "Data-driven analysis",
@@ -881,86 +875,87 @@ export const comparisons = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Arbitrum offers the deepest DeFi liquidity ($15B+ TVL) and most mature rollup technology. Optimism offers the OP Stack Superchain ecosystem and Retroactive Public Goods Funding. Base offers Coinbase integration and maximum user growth potential. Choose Arbitrum for DeFi, Optimism for ecosystem alignment, Base for consumer applications.",
+        text: "Base secures the most value of the three ($12.68B on ETHBEAT, 23 December 2026), followed by Arbitrum One ($7.24B) and OP Mainnet ($1.37B), and all three are Stage 1 optimistic rollups. Choose Arbitrum for Stylus (Rust and C++ contracts) and Arbitrum-native DeFi, OP Mainnet or another OP Stack chain for Superchain alignment, and Base for consumer apps that benefit from Coinbase distribution.",
       },
-      {
-        type: "heading",
-        text: "Reviewed December 2026",
-      },
+      { type: "heading", text: "Reviewed December 2026" },
       {
         type: "paragraph",
-        text: "TVL, transaction counts and dApp counts are indicative 2025 values; check ETHBEAT (formerly L2BEAT) or each network's explorer for current figures.",
+        text: "Value secured, activity and stage figures below come from ETHBEAT (formerly L2BEAT) on 23 December 2026 and change daily. The 2025 TVL, daily-transaction and dApp counts in the original version were estimates and have been removed.",
       },
       {
         type: "paragraph",
         text: "Changed since publication: OP Mainnet has had permissionless fault proofs (Stage 1) since June 2024, Base reached Stage 1 in April 2025, and Arbitrum One enabled BoLD permissionless validation in February 2025. Base has no network token.",
       },
-      {
-        type: "paragraph",
-        text: "Sources:",
-      },
+      { type: "paragraph", text: "Sources:" },
       {
         type: "list",
         items: [
+          "ETHBEAT: Arbitrum One — https://ethbeat.org/scaling/projects/arbitrum",
+          "ETHBEAT: OP Mainnet — https://ethbeat.org/scaling/projects/op-mainnet",
+          "ETHBEAT: Base — https://ethbeat.org/scaling/projects/base",
           "Optimism: permissionless fault proofs and Stage 1 — https://optimism.io/blog/permissionless-fault-proofs-and-stage-1-arrive-to-the-op-stack",
           "The Block: Base reaches Stage 1 — https://www.theblock.co/post/352320/base-stage-1",
           "The Block: Arbitrum BoLD goes live — https://www.theblock.co/post/340278",
+          "Optimism: Retro Funding 2025 — https://www.optimism.io/blog/retro-funding-2025",
+          "Arbitrum docs: block numbers and time — https://docs.arbitrum.io/build-decentralized-apps/arbitrum-vs-ethereum/block-numbers-and-time",
         ],
       },
-      {
-        type: "heading",
-        text: "TVL and Ecosystem",
-      },
+      { type: "heading", text: "Value Secured and Activity" },
       {
         type: "table",
-        columns: ["Metric", "Arbitrum", "Optimism", "Base"],
+        columns: ["Metric", "Arbitrum One", "OP Mainnet", "Base"],
         rows: [
-          ["TVL (2025)", "$15B+", "$8B+", "$6B+"],
-          ["Daily transactions", "1.5M+", "1M+", "2M+"],
-          ["Number of dApps", "700+", "400+", "500+"],
-          ["Native DEX", "GMX, Camelot", "Velodrome", "Aerodrome"],
-          ["Tech stack", "Arbitrum Nitro", "OP Stack", "OP Stack (Coinbase)"],
-          ["Token", "ARB", "OP", "None (fees to Coinbase)"],
+          [
+            "Value secured (ETHBEAT (formerly L2BEAT), read 23 December 2026)",
+            "$7.24B",
+            "$1.37B",
+            "$12.68B",
+          ],
+          [
+            "User operations per second, past day (ETHBEAT)",
+            "20.35",
+            "40.46",
+            "156.55",
+          ],
+          ["ETHBEAT stage", "Stage 1", "Stage 1", "Stage 1"],
+          ["Ecosystem DEX examples", "GMX, Camelot", "Velodrome", "Aerodrome"],
+          ["Tech stack", "Arbitrum Nitro with BoLD", "OP Stack", "OP Stack"],
+          ["Gas paid in", "ETH", "ETH", "ETH"],
+          ["Governance token", "ARB", "OP", "None"],
         ],
       },
+      { type: "heading", text: "Technical Differences" },
       {
-        type: "heading",
-        text: "Technical Differences",
+        type: "paragraph",
+        text: "Arbitrum Nitro: interactive fraud proofs over WebAssembly-compiled execution. Since February 2025, BoLD lets anyone take part in validation. Arbitrum Stylus adds contracts written in Rust, C and C++ that run alongside Solidity.",
       },
       {
         type: "paragraph",
-        text: "Arbitrum Nitro: Custom fraud proof system (interactive fraud proofs — more efficient than Optimism's original system). WebAssembly-based proving means any programming language can be proven. Arbitrum Stylus adds native Rust/C/C++ support alongside Solidity.",
+        text: "Optimism (OP Stack): the open-source stack behind OP Mainnet, Base and the other chains in the Superchain. Its Bedrock redesign brought the implementation close to Ethereum's, and OP Mainnet has had permissionless fault proofs since June 2024.",
       },
       {
         type: "paragraph",
-        text: 'Optimism (OP Stack): Uses a "Bedrock" redesign making it much closer to Ethereum in implementation. Powers multiple chains (Optimism Mainnet, Base, Mode, Zora) through the "Superchain" vision.',
+        text: "Base: Coinbase-operated OP Stack chain. Reached L2BEAT Stage 1 in April 2025 (permissionless fault proofs and a Security Council), although Coinbase still operates the sequencer. Benefit: direct Coinbase integration (Coinbase accounts and wallets, Coinbase as fiat on-ramp). It was the most active of the three by user operations on ETHBEAT on 23 December 2026.",
+      },
+      { type: "heading", text: "Choosing Between Them" },
+      {
+        type: "paragraph",
+        text: "Choose Arbitrum when: you need Stylus (Rust or C++ contracts), your product depends on Arbitrum-native DeFi such as GMX, or you may later launch your own Arbitrum Orbit chain.",
       },
       {
         type: "paragraph",
-        text: "Base: Coinbase-operated OP Stack chain. Reached L2BEAT Stage 1 in April 2025 (permissionless fault proofs and a Security Council), although Coinbase still operates the sequencer. Benefit: direct Coinbase integration (free Base wallets for Coinbase users, Coinbase as fiat on-ramp). It is one of the most active L2s by transaction count.",
-      },
-      {
-        type: "heading",
-        text: "Choosing Between Them",
+        text: "Choose Optimism when: you want to build on OP Mainnet or another OP Stack chain in the Superchain, your project could qualify for Optimism's Retro Funding (formerly Retroactive Public Goods Funding), which rewards projects for impact they have already delivered, or you want direct compatibility with multiple OP Stack chains.",
       },
       {
         type: "paragraph",
-        text: "Choose Arbitrum when: Your dApp needs the deepest DeFi liquidity (GMX, Uniswap V3 has largest Arbitrum pools), you want the most battle-tested rollup with longest production history, or you need Stylus (Rust smart contracts).",
-      },
-      {
-        type: "paragraph",
-        text: "Choose Optimism when: You want to contribute to Retroactive Public Goods Funding (OP's unique mechanism), your project aligns with the Superchain ecosystem, or you want direct compatibility with multiple OP Stack chains.",
-      },
-      {
-        type: "paragraph",
-        text: "Choose Base when: Your users are likely Coinbase customers (direct Coinbase account and wallet integration), you want maximum user growth potential (Coinbase distribution), or you prioritize transaction throughput.",
+        text: "Choose Base when: your users are likely Coinbase customers (direct Coinbase account and wallet integration), you want Coinbase's distribution for user growth, or you want the most active of the three networks.",
       },
     ],
     faqs: [
       {
         question: "Is it easy to deploy the same contract to all three?",
         answer:
-          "Yes — Arbitrum, Optimism, and Base are all EVM-compatible. The same Solidity code deploys to all three without modification. The only changes needed: external contract addresses (Chainlink oracle addresses, Uniswap router addresses differ per chain) and gas estimates (vary by chain). Foundry's multi-chain deployment scripts handle all three with environment variables.",
+          "Mostly. Arbitrum, Optimism and Base are all EVM-compatible, so the same Solidity code compiles and deploys to all three. Check three things per chain: external contract addresses (Chainlink feeds and Uniswap routers differ per chain), gas estimates, and block-based logic. On Arbitrum, block.number returns the Ethereum block number rather than Arbitrum's own, so code that measures time in blocks needs reviewing. Foundry scripts can deploy to all three using per-chain environment variables.",
       },
     ],
     cta: {
@@ -970,7 +965,7 @@ export const comparisons = [
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Comparison PDF",
     },
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-23",
   },
   {
     id: 8,
@@ -1000,22 +995,16 @@ export const comparisons = [
         type: "featuredAnswer",
         text: "Polygon zkEVM is no longer an option for new deployments: Polygon announced its deprecation in June 2025 and sunset the sequencer in July 2026, with remaining assets recoverable through Polygon's claims process. Of the remaining two, zkSync Era offers native account abstraction and a Paymaster API and moved to ZKsync OS with the Airbender prover in its October 2025 Atlas upgrade; Scroll targets close Ethereum compatibility and replaced its halo2 circuits with an OpenVM-based prover in the April 2025 Euclid upgrade.",
       },
-      {
-        type: "heading",
-        text: "Reviewed December 2026",
-      },
+      { type: "heading", text: "Reviewed December 2026" },
       {
         type: "paragraph",
         text: "This comparison was first published in 2025, when all three networks were live. The technical comparison below is kept for teams migrating away from Polygon zkEVM; recommendations to choose Polygon zkEVM no longer apply.",
       },
       {
         type: "paragraph",
-        text: "Proof times, fees and TVL figures are indicative 2025 values.",
+        text: 'The 2025 TVL and proof-time estimates were removed. On 23 December 2026, ETHBEAT showed zkSync Era securing $158.56M and Scroll $22.39M, both at Stage 0. Scroll launched its SCR governance token in October 2024, so the earlier "no token" entry was wrong.',
       },
-      {
-        type: "paragraph",
-        text: "Sources:",
-      },
+      { type: "paragraph", text: "Sources:" },
       {
         type: "list",
         items: [
@@ -1023,12 +1012,12 @@ export const comparisons = [
           "Polygon forum: claim your funds — https://forum.polygon.technology/t/polygon-zkevm-mainnet-beta-sunset-claim-your-funds/21856",
           "Scroll docs: Euclid upgrade — https://docs.scroll.io/en/technology/overview/scroll-upgrades/euclid-upgrade",
           "ZKsync docs: upgrades and migrations — https://docs.zksync.io/zksync-protocol/upgrades-and-migrations",
+          "ETHBEAT: ZKsync Era — https://ethbeat.org/scaling/projects/zksync-era",
+          "ETHBEAT: Scroll — https://ethbeat.org/scaling/projects/scroll",
+          "The Block: Scroll SCR governance token — https://www.theblock.co/post/320060/zk-powered-ethereum-layer-2-scroll-debuts-plans-to-airdrop-scr-governance-token",
         ],
       },
-      {
-        type: "heading",
-        text: "ZK-EVM Type Classification",
-      },
+      { type: "heading", text: "ZK-EVM Type Classification" },
       {
         type: "paragraph",
         text: "Vitalik Buterin defined a ZK-EVM type spectrum based on EVM compatibility tradeoffs:",
@@ -1036,67 +1025,65 @@ export const comparisons = [
       {
         type: "list",
         items: [
-          "Type 1 (Ethereum-equivalent): Proves exactly the current Ethereum EVM. Hardest to build; perfectly compatible with all existing tools. Taiko.",
+          "Type 1 (Ethereum-equivalent): Proves exactly the current Ethereum EVM. Hardest to build; perfectly compatible with all existing tools. Taiko aims for this.",
           "Type 2 (EVM-equivalent): Minor differences from Ethereum but fully Solidity-compatible. Scroll targets this.",
-          "Type 2.5 (EVM-equivalent with gas differences): Polygon zkEVM. Gas costs differ from Ethereum.",
-          "Type 3 (EVM-compatible): Most Solidity works; some precompiles differ. zkSync Era is Type 3 moving toward Type 2.",
-          "Type 4 (Language-compatible): Compiles Solidity to a ZK-friendly virtual machine. StarkNet uses Cairo, not EVM.",
+          "Type 2.5 (EVM-equivalent with gas differences): Polygon zkEVM was in this group before its shutdown. Gas costs differ from Ethereum.",
+          "Type 3 (EVM-compatible): Most Solidity works; some precompiles differ.",
+          "Type 4 (Language-compatible): Compiles Solidity to a ZK-friendly virtual machine. zkSync Era historically compiled Solidity to its own VM; its 2025 ZKsync OS upgrade changed the execution environment, so check the current docs. StarkNet uses Cairo, not the EVM.",
         ],
       },
-      {
-        type: "heading",
-        text: "Comparison Matrix",
-      },
+      { type: "heading", text: "Comparison Matrix" },
       {
         type: "table",
         columns: ["Factor", "zkSync Era", "Polygon zkEVM", "Scroll"],
         rows: [
-          ["TVL (2025)", "$700M+", "$400M+", "$300M+"],
+          ["Status", "Live", "Shut down (sequencer sunset July 2026)", "Live"],
+          [
+            "Value secured (ETHBEAT (formerly L2BEAT), read 23 December 2026)",
+            "$158.56M",
+            "—",
+            "$22.39M",
+          ],
+          ["ETHBEAT stage", "Stage 0", "—", "Stage 0"],
           [
             "Proving system",
-            "Boojum (PLONK)",
-            "Plonky2",
-            "OpenVM (since Apr 2025; previously halo2)",
-          ],
-          ["EVM type", "Type 3→2", "Type 2.5", "Type 2"],
-          ["Proof generation", "~1 hour", "~30 min", "~15 min"],
-          ["Native token", "ZK", "POL", "None"],
-          [
-            "Developer experience",
-            "Good, some quirks",
-            "Good",
-            "Best (closest to Ethereum)",
+            "Airbender (since the October 2025 Atlas upgrade; previously Boojum)",
+            "Plonky2 (historical)",
+            "OpenVM (since April 2025; previously halo2)",
           ],
           [
-            "Unique feature",
-            "Paymaster native",
-            "Sunset July 2026 — not for new deployments",
-            "Type 2 compatibility",
+            "Governance token",
+            "ZK",
+            "POL (Polygon network token)",
+            "SCR (since October 2024)",
+          ],
+          [
+            "Distinctive feature",
+            "Native account abstraction and paymasters",
+            "Not for new deployments",
+            "Close Ethereum compatibility",
           ],
         ],
       },
+      { type: "heading", text: "Developer Experience Comparison" },
       {
-        type: "heading",
-        text: "Developer Experience Comparison",
+        type: "paragraph",
+        text: "zkSync Era quirks to know: `block.number` returns the L2 block number, not Ethereum's. Account abstraction is native, so every account can use paymasters without ERC-4337. The execution environment changed with the ZKsync OS upgrade, so re-run your full test suite against the current docs before deploying.",
       },
       {
         type: "paragraph",
-        text: "zkSync Era quirks to know: `block.number` returns L2 block number (not Ethereum's). `block.timestamp` is L1 timestamp (delayed). Some precompiles differ in gas cost. Account abstraction is native (no ERC-4337 needed). The zkSync team provides excellent developer documentation.",
+        text: "Polygon zkEVM (shut down): it worked with standard Ethereum tooling such as Hardhat and Foundry, but Polygon sunset the sequencer in July 2026. Teams still deployed there should follow the migration steps in the FAQ below.",
       },
       {
         type: "paragraph",
-        text: "Polygon zkEVM: Most compatible with existing Ethereum tooling — Hardhat, Foundry, web3.js all work without modification. The main limitation: not all Ethereum precompiles are implemented yet.",
-      },
-      {
-        type: "paragraph",
-        text: "Scroll: Prioritizes Ethereum compatibility above all else. Ethereum developers should feel at home. The tradeoff: slower proof generation than competitors.",
+        text: "Scroll: Prioritizes Ethereum compatibility above all else, so Hardhat and Foundry projects usually deploy with little or no change. Its April 2025 Euclid upgrade moved proving to an OpenVM-based prover.",
       },
     ],
     faqs: [
       {
         question: "When will ZK-rollup fees be lower than optimistic rollups?",
         answer:
-          "ZK proof generation is computationally expensive, creating higher fixed costs per batch. As hardware improves (FPGAs, ASICs for ZK proving) and proving costs drop: ZK-rollup user fees will fall below optimistic rollup fees. Timeline estimates: 2025–2026 for parity; 2027+ for clear ZK advantage. Currently: optimistic rollups (Arbitrum, Base) have lower fees than ZK-EVMs for most use cases.",
+          "There is no reliable date. Fees on both kinds of rollup depend mostly on Ethereum data costs, which fell for all rollups after blobs arrived with EIP-4844 in March 2024, and on each network's own pricing. ZK rollups also pay for proof generation, which keeps getting cheaper as provers improve. Compare current fees for your own transaction types on each network before choosing.",
       },
     ],
     cta: {
@@ -1106,14 +1093,14 @@ export const comparisons = [
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Comparison PDF",
     },
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-23",
   },
   {
     id: 9,
     slug: "blockchain-use-cases-proven-roi",
     title: "7 Blockchain Use Cases With Documented Results",
     excerpt:
-      "Cutting through the speculation: these eight use cases have published, verifiable results showing positive ROI from blockchain deployment.",
+      "Seven named blockchain deployments and what their operators have actually published, from J.P. Morgan's Kinexys to DTCC's Project Ion, including one documented failure. Reviewed December 2026.",
     category: "Blockchain Insights",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1124,7 +1111,7 @@ export const comparisons = [
       title:
         "7 Blockchain Use Cases With Documented ROI — Named Deployments and Results",
       description:
-        "Cutting through the speculation: these eight use cases have published, verifiable results showing positive ROI from blockchain deployment.",
+        "Seven named blockchain deployments and what their operators have actually published, from J.P. Morgan's Kinexys to DTCC's Project Ion, including one documented failure. Reviewed December 2026.",
     },
     credibility: [
       "Documented results",
@@ -1134,28 +1121,24 @@ export const comparisons = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Blockchain use cases with documented results include J.P. Morgan Kinexys (formerly Onyx) (intraday repo settlement), Walmart Food Trust (produce traceability), Circle CCTP (cross-chain USDC transfers), De Beers Tracr (diamond authentication), DTCC (securities settlement), and Aave DeFi lending. These demonstrate real-world value across finance, supply chain, and healthcare.",
+        text: "Blockchain deployments with published results include J.P. Morgan Kinexys (about $7 billion in average daily volume), Walmart's food traceability on Hyperledger Fabric (mango trace time cut from about 7 days to 2.2 seconds in its 2018 pilot), Circle's CCTP for moving native USDC between chains, De Beers' Tracr diamond registry, DTCC's Project Ion and Aave. TradeLens is included as a documented failure. Few operators publish audited ROI figures, so treat savings estimates with care.",
       },
-      {
-        type: "heading",
-        text: "Reviewed December 2026",
-      },
+      { type: "heading", text: "Reviewed December 2026" },
       {
         type: "paragraph",
-        text: "This page describes deployments and the results their operators published; dates are given where results come from earlier pilots. An unsourced clinical-trial example was removed, and several figures were corrected against primary sources.",
+        text: "This page describes deployments and the results their operators published; dates are given where results come from earlier pilots. Unsourced savings estimates and volume figures were removed in December 2026, and the remaining figures were checked against primary sources.",
       },
-      {
-        type: "paragraph",
-        text: "Sources:",
-      },
+      { type: "paragraph", text: "Sources:" },
       {
         type: "list",
         items: [
+          "J.P. Morgan: Kinexys — https://www.jpmorgan.com/kinexys/index",
           "LF Decentralized Trust: Walmart case study — https://lfdecentralizedtrust.org/case-studies/walmart-case-study",
           "Circle developer docs: CCTP — https://developers.circle.com/cctp",
+          "Circle developer docs: migration from V1 to V2 — https://developers.circle.com/cctp/migration-from-v1-to-v2",
           "Mining Weekly: De Beers traceability progress (2024) — https://www.miningweekly.com/article/de-beers-progresses-diamond-traceability-emissions-reduction-targets-2024-05-09",
           "Maersk: TradeLens discontinued — https://www.maersk.com/news/articles/2022/11/29/maersk-and-ibm-to-discontinue-tradelens",
-          "DTCC: Project Ion — https://www.dtcc.com/news/2022/august/22/project-ion",
+          "DTCC: Innovation insight, Project Ion — https://www.dtcc.com/insights/2022/innovation-insight-dtccs-project-ion",
         ],
       },
       {
@@ -1164,55 +1147,43 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "$1B+ processed daily. JPMorgan reports intraday settlement time reduced from hours to minutes, collateral efficiency improved significantly. Estimated annual savings: $100M+ in capital requirements through more efficient intraday liquidity.",
+        text: "J.P. Morgan reports about $7 billion in average daily transaction volume across Kinexys and $4 trillion since inception (Kinexys site, checked December 2026). Its repo application settles intraday repo between institutions on a permissioned ledger. J.P. Morgan publishes volume, not a savings figure, so the documented result is sustained use at scale rather than an audited ROI.",
+      },
+      { type: "heading", text: "2. Walmart Food Trust (Produce Traceability)" },
+      {
+        type: "paragraph",
+        text: "Mango traceability time: about 7 days → 2.2 seconds (Walmart's 2018 Hyperledger Fabric pilot). Faster tracing lets a retailer pull only the affected lots in a recall instead of a whole product line. Walmart has not published a savings total, and industry-wide savings estimates were removed from this page because no source supports them.",
+      },
+      { type: "heading", text: "3. Circle CCTP (Cross-Chain USDC Transfers)" },
+      {
+        type: "paragraph",
+        text: "CCTP is a burn-and-mint protocol that moves native USDC between blockchains without wrapped tokens or bridge liquidity pools. It is often part of stablecoin payout flows, but cost savings depend on the corridor and provider. Circle deprecated the original version (now called CCTP V1 Legacy) between 31 October and 1 December 2026; the current version, formerly V2, is now simply called CCTP.",
+      },
+      { type: "heading", text: "4. De Beers Tracr (Diamond Authentication)" },
+      {
+        type: "paragraph",
+        text: "By 2024 De Beers reported about 2.6 million rough and 370,000 polished diamonds registered on Tracr. Tracr records each diamond's journey from mine to polished stone, and De Beers presents it as provenance assurance for buyers rather than as a cost-saving system.",
       },
       {
         type: "heading",
-        text: "2. Walmart Food Trust (Produce Traceability)",
+        text: "5. Maersk / IBM TradeLens (discontinued — a documented failure)",
       },
       {
         type: "paragraph",
-        text: "Mango traceability time: about 7 days → 2.2 seconds (Walmart's 2018 Hyperledger Fabric pilot). Walmart reports: reduced waste from voluntary recalls (previously pulling all product; now targeting specific lots). Estimated annual waste reduction savings: $700M+ industry-wide (IBM estimate for full scale adoption).",
+        text: 'Maersk and IBM announced TradeLens\'s discontinuation in November 2022, and it went offline in early 2023. Maersk said that while the platform was viable, "the need for full global industry collaboration has not been achieved", so TradeLens had not reached commercial viability. The lesson: a shared ledger needs the whole network, including competitors, to join, and technology alone does not make that happen.',
       },
       {
         type: "heading",
-        text: "3. Circle CCTP (Cross-Chain USDC Transfers)",
+        text: "6. DTCC Project Ion (US Securities Settlement)",
       },
       {
         type: "paragraph",
-        text: "CCTP is a burn-and-mint protocol that moves native USDC between blockchains without wrapped tokens or bridge liquidity pools. It is often part of stablecoin payout flows, but cost savings depend on the corridor and provider. Circle began phasing out CCTP V1 on 31 July 2026 in favour of V2.",
+        text: "Project Ion went live in 2022 as a pilot, keeping a parallel distributed-ledger record of over 100,000 bilateral equity transactions a day, with about 160,000 on peak days, alongside DTC's existing settlement system, which remained the record of authority. DTCC described it as a minimum viable product; it has not published a cost-saving figure for it.",
       },
-      {
-        type: "heading",
-        text: "4. De Beers Tracr (Diamond Authentication)",
-      },
+      { type: "heading", text: "7. Aave (DeFi Lending)" },
       {
         type: "paragraph",
-        text: "By 2024 De Beers reported about 2.6 million rough and 370,000 polished diamonds registered on Tracr. De Beers reports: conflict diamond detection time reduced from weeks to seconds. Consumer confidence in Tracr-certified diamonds: measurably higher (brand survey data).",
-      },
-      {
-        type: "heading",
-        text: "5. Maersk / IBM TradeLens (now discontinued, but lessons matter)",
-      },
-      {
-        type: "paragraph",
-        text: "Maersk and IBM announced TradeLens's discontinuation in November 2022 and it went offline in early 2023. Before shutdown: 50+ shipping companies using it. 10-day average to share shipping documents → real-time. TradeLens struggled with industry adoption (network effects problem) but the technology worked. Successor initiatives are learning from this.",
-      },
-      {
-        type: "heading",
-        text: "6. DTCC (US Securities Settlement Pilot)",
-      },
-      {
-        type: "paragraph",
-        text: "Project Ion processed $3.6T in equities settlement in testing. While not yet production at full scale, DTCC has published cost reduction estimates of $3–5B annually from T+0 settlement for the broader US securities industry.",
-      },
-      {
-        type: "heading",
-        text: "7. Aave (DeFi Lending)",
-      },
-      {
-        type: "paragraph",
-        text: "$12B+ in peak TVL. Protocol revenue: $50M+ annually at peak. Loans issued: $20B+ cumulatively. Zero custodial defaults (all smart contract enforced). Demonstrates that decentralized lending works at scale.",
+        text: "Aave is one of the largest decentralized lending protocols. Loans are over-collateralised, and when a position's collateral falls below the required level, smart contracts let anyone liquidate it, without a credit desk. It shows that automated, rules-based lending can run at scale. Its value locked and revenue change daily, so check a live source such as DefiLlama rather than a fixed figure.",
       },
     ],
     faqs: [],
@@ -1223,7 +1194,7 @@ export const comparisons = [
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the ROI Case Study PDF",
     },
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-23",
   },
   {
     id: 10,
@@ -1361,73 +1332,53 @@ export const comparisons = [
       badge: "CAREER",
       title: "10 Best Blockchain Certifications — Courses That Actually Matter",
       description:
-        "A hand-picked list of the best blockchain certifications and courses that actually help your career, reviewed December 2026.",
+        "A hand-picked list of the best blockchain certifications and courses that actually help your career, with prices and availability checked in December 2026.",
     },
     credibility: ["Curated selection", "Career-focused", "Technical accuracy"],
     content: [
       {
         type: "featuredAnswer",
-        text: "The top blockchain certifications are Cyfrin Updraft (free Solidity and Foundry training), Secureum Bootcamp (smart contract security), Alchemy University (Ethereum basics), Hyperledger Fabric Certified Practitioner (enterprise blockchain) and MIT Sloan Blockchain for Business (strategy for executives). For technical roles, work you have published on-chain matters more than any certificate.",
+        text: "Top blockchain certifications and courses include Cyfrin Updraft (free Solidity and Foundry training), Secureum (smart contract security), Alchemy University (Ethereum basics), the Linux Foundation's Hyperledger Fabric Certified Practitioner (enterprise blockchain) and MIT Sloan's Blockchain Technologies course (strategy for executives). For technical roles, work you have published on-chain matters more than any certificate.",
       },
-      {
-        type: "heading",
-        text: "Reviewed December 2026",
-      },
+      { type: "heading", text: "Reviewed December 2026" },
       {
         type: "paragraph",
-        text: "Course formats, prices and availability change often, so check the details with each provider before you enroll. The Linux Foundation's Hyperledger Fabric Certified Practitioner (HFCP) replaced the older CHFA and CHFD exams.",
+        text: "Course formats, prices and availability change often, so check the details with each provider before you enroll. In December 2026 we replaced IBM's Coursera course, which is no longer reliably offered, with the Linux Foundation's Fabric course, replaced the Chainlink bootcamp with its Chainlink Fundamentals certification, and updated MIT and Oxford fees from their own pages.",
       },
-      {
-        type: "paragraph",
-        text: "Sources:",
-      },
+      { type: "paragraph", text: "Sources:" },
       {
         type: "list",
         items: [
           "Linux Foundation: HFCP certification — https://training.linuxfoundation.org/certification/hyperledger-fabric-certified-practitioner-hfcp/",
+          "Linux Foundation: LFS270 course — https://training.linuxfoundation.org/training/hyperledger-fabric-design-develop-and-deploy-lfs270/",
+          "Chainlink: Chainlink Fundamentals — https://dev.chain.link/certifications/chainlink-fundamentals",
+          "MIT Sloan Executive Education: Blockchain Technologies — https://executive.mit.edu/course/blockchain-technologies/a056g00000URaa7AAD.html",
+          "Oxford Saïd: Oxford Blockchain Strategy Programme — https://sbs.ox.ac.uk/programmes/executive-education/online-programmes/oxford-blockchain-strategy-programme",
           "Secureum — https://secureum.gitbook.io",
         ],
       },
-      {
-        type: "heading",
-        text: "For Solidity Developers",
-      },
-      {
-        type: "heading",
-        text: "1. Cyfrin Updraft (Free)",
-      },
+      { type: "heading", text: "For Solidity Developers" },
+      { type: "heading", text: "1. Cyfrin Updraft (Free)" },
       {
         type: "paragraph",
-        text: "Patrick Collins's full Foundry and Solidity course: 40+ hours of video with hands-on projects. It is the single best free resource for learning Solidity in 2025. It was previously known as Patrick Collins' FreeCodeCamp course.",
+        text: "Patrick Collins's free Foundry and Solidity courses, with video lessons and hands-on projects, from beginner to security. One of the most widely used free routes into Solidity. Patrick Collins's earlier free courses were published on freeCodeCamp.",
       },
-      {
-        type: "heading",
-        text: "2. Secureum (Self-Paced, Free)",
-      },
+      { type: "heading", text: "2. Secureum (Self-Paced, Free)" },
       {
         type: "paragraph",
         text: "A respected course in smart contract security. The original bootcamp ran in 2021 for a small, selected group. The material is now self-paced (Epoch ∞), with RACE quizzes held from time to time. Strong RACE scores are a useful signal when you apply for security roles.",
       },
-      {
-        type: "heading",
-        text: "3. Alchemy University (Free)",
-      },
+      { type: "heading", text: "3. Alchemy University (Free)" },
       {
         type: "paragraph",
         text: "Teaches Ethereum basics through JavaScript. It covers wallets, transactions, smart contracts and the basics of Solidity. A good starting point for JavaScript developers moving into Web3.",
       },
-      {
-        type: "heading",
-        text: "4. LearnWeb3 (Free + Paid)",
-      },
+      { type: "heading", text: "4. LearnWeb3 (Free)" },
       {
         type: "paragraph",
         text: "A full-stack Web3 course that covers the frontend, smart contracts, DeFi and NFTs. You learn by building projects, and there is an active Discord community.",
       },
-      {
-        type: "heading",
-        text: "For Enterprise Blockchain",
-      },
+      { type: "heading", text: "For Enterprise Blockchain" },
       {
         type: "heading",
         text: "5. Hyperledger Fabric Certified Practitioner (HFCP)",
@@ -1438,43 +1389,31 @@ export const comparisons = [
       },
       {
         type: "heading",
-        text: "6. IBM Blockchain Foundation Developer (Coursera)",
+        text: "6. Hyperledger Fabric: Design, Develop and Deploy (LFS270)",
       },
       {
         type: "paragraph",
-        text: "IBM's own Fabric course, focused on building blockchain applications. It suits beginners, and a certificate is included.",
+        text: "The Linux Foundation's own Fabric course, covering network design, chaincode and deployment. It is sold with the HFCP exam as a $299 bundle, which makes it the natural preparation route for the certification above.",
       },
+      { type: "heading", text: "For DeFi and Protocol Design" },
+      { type: "heading", text: "7. DeFi Protocol Design (Self-Study, Free)" },
+      {
+        type: "paragraph",
+        text: "Not a certification. Working through protocol documentation and papers, such as the Uniswap v3 whitepaper on concentrated liquidity (https://uniswap.org/whitepaper-v3.pdf), teaches more about DeFi design than most certificates do.",
+      },
+      { type: "heading", text: "8. Chainlink Fundamentals (Free)" },
+      {
+        type: "paragraph",
+        text: "Chainlink's free, self-paced certification course on how oracles bring outside data on-chain and how its services, including CCIP cross-chain messaging, are used in applications. You get a certificate when you pass. Recordings of Chainlink's earlier developer bootcamps are available on demand.",
+      },
+      { type: "heading", text: "For Business and Strategy" },
       {
         type: "heading",
-        text: "For DeFi and Protocol Design",
-      },
-      {
-        type: "heading",
-        text: "7. DeFi Protocol Design (Uniswap Foundation / a16z resources)",
+        text: "9. MIT Sloan Blockchain Technologies (Paid, $3,850)",
       },
       {
         type: "paragraph",
-        text: "This is not a formal certification, but a16z crypto has published thorough DeFi learning resources. A deep grasp of the math behind Uniswap V3 is worth more than most certificates.",
-      },
-      {
-        type: "heading",
-        text: "8. Chainlink Developer Bootcamp (Free)",
-      },
-      {
-        type: "paragraph",
-        text: "The official Chainlink developer course. It covers connecting oracles (services that bring outside data on-chain), VRF (verifiable random numbers), Automation (formerly Keepers) and CCIP (cross-chain messaging). It is technical and practical, and you get a certificate when you finish.",
-      },
-      {
-        type: "heading",
-        text: "For Business and Strategy",
-      },
-      {
-        type: "heading",
-        text: "9. MIT Sloan Blockchain for Business (Paid, ~$3,200)",
-      },
-      {
-        type: "paragraph",
-        text: "A 6-week executive education course. It covers blockchain strategy, how to judge a use case and how to plan a rollout. Best for executives who need to build a business case.",
+        text: "Blockchain Technologies: Business Innovation and Application, a 6-week self-paced online course (6–8 hours a week). It covers blockchain strategy, how to judge a use case and how to plan a rollout. MIT lists the next session as 20 January to 9 March 2027. Best for executives who need to build a business case.",
       },
       {
         type: "heading",
@@ -1482,12 +1421,9 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "Run by Oxford Saïd Business School, this 6-week online program covers blockchain strategy, tokenomics, regulation and implementation. You get a certificate when you finish, and the Oxford name carries weight with enterprise employers.",
+        text: "Run online by Oxford Saïd Business School: one orientation week plus six weeks of modules covering blockchain strategy and regulation. The last cohort listed on the school's page cost £2,350, so check the page for current dates and fees. You get a certificate of attendance when you finish.",
       },
-      {
-        type: "heading",
-        text: "What certifications actually signal",
-      },
+      { type: "heading", text: "What certifications actually signal" },
       {
         type: "paragraph",
         text: "For technical roles, work you have published on-chain (deployed contracts, GitHub contributions) matters far more than any certification. For business roles, an MIT or Oxford blockchain certificate means something when it comes with relevant industry experience.",
@@ -1501,7 +1437,7 @@ export const comparisons = [
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Career Guide PDF",
     },
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-23",
   },
   {
     id: 12,
@@ -1514,7 +1450,6 @@ export const comparisons = [
     date: "2025-06-23",
     readTime: "9 min read",
     image: "/assets/smart-contract-security.webp",
-
     hero: {
       badge: "SECURITY",
       title:
@@ -1522,30 +1457,22 @@ export const comparisons = [
       description:
         "A comprehensive guide to the most common smart contract vulnerabilities with code examples and prevention strategies.",
     },
-
     credibility: ["Security-focused", "Code examples", "Prevention strategies"],
-
     content: [
       {
         type: "featuredAnswer",
-        text: "The most common smart contract vulnerabilities include reentrancy, integer overflow/underflow, access control issues, oracle manipulation, flash loan attacks, unchecked external call returns, delegatecall to untrusted contracts, griefing (gas limit DoS), front-running, and price impact manipulation. Each vulnerability has specific prevention patterns.",
+        text: "The most common smart contract vulnerabilities include reentrancy, integer overflow/underflow, access control issues, oracle manipulation, flash loan attacks, unchecked external call returns, delegatecall to untrusted contracts, griefing (gas limit DoS), front-running, and reentrancy through token callbacks. Each vulnerability has specific prevention patterns.",
       },
-      {
-        type: "heading",
-        text: "1. Reentrancy",
-      },
+      { type: "heading", text: "1. Reentrancy" },
       {
         type: "paragraph",
-        text: "Before all state updates, an external call allows the callee to call back into the function. Classic: withdraw() calls the user before zeroing the balance — user re-enters withdraw() repeatedly.",
+        text: "An external call made before the contract updates its own state lets the callee call back in and act on the stale state. Classic case: withdraw() sends ETH before zeroing the balance, so the recipient re-enters withdraw() and is paid again.",
       },
       {
         type: "paragraph",
         text: "Prevention: OpenZeppelin ReentrancyGuard. CEI (Checks-Effects-Interactions) pattern.",
       },
-      {
-        type: "heading",
-        text: "2. Integer Overflow/Underflow",
-      },
+      { type: "heading", text: "2. Integer Overflow/Underflow" },
       {
         type: "paragraph",
         text: "Pre-Solidity 0.8: arithmetic wraps silently. 255 + 1 = 0 for uint8. `unchecked` blocks in 0.8+: still vulnerable.",
@@ -1554,10 +1481,7 @@ export const comparisons = [
         type: "paragraph",
         text: "Prevention: Use Solidity 0.8+. Avoid `unchecked` for user-controlled values.",
       },
-      {
-        type: "heading",
-        text: "3. Access Control (Missing Modifier)",
-      },
+      { type: "heading", text: "3. Access Control (Missing Modifier)" },
       {
         type: "paragraph",
         text: "`function mint(address to, uint256 amount) external { _mint(to, amount); }` — anyone can mint.",
@@ -1566,10 +1490,7 @@ export const comparisons = [
         type: "paragraph",
         text: "Prevention: OpenZeppelin Ownable, AccessControl. Every privileged function needs a modifier.",
       },
-      {
-        type: "heading",
-        text: "4. Oracle Manipulation",
-      },
+      { type: "heading", text: "4. Oracle Manipulation" },
       {
         type: "paragraph",
         text: "Reading spot price from a single DEX — flash loan can manipulate it within one transaction.",
@@ -1578,10 +1499,7 @@ export const comparisons = [
         type: "paragraph",
         text: "Prevention: TWAP oracles, Chainlink + TWAP dual-oracle.",
       },
-      {
-        type: "heading",
-        text: "5. Flash Loan Attacks",
-      },
+      { type: "heading", text: "5. Flash Loan Attacks" },
       {
         type: "paragraph",
         text: "Borrowing uncollateralized capital to amplify attack: manipulate oracle, exploit governance, drain lending pool.",
@@ -1590,10 +1508,7 @@ export const comparisons = [
         type: "paragraph",
         text: "Prevention: Require multi-block consistency for price-sensitive operations. Flash loan-proof design.",
       },
-      {
-        type: "heading",
-        text: "6. Unchecked External Call Returns",
-      },
+      { type: "heading", text: "6. Unchecked External Call Returns" },
       {
         type: "paragraph",
         text: '`addr.call{value: amount}(""); // Return value ignored`\nIf the call fails silently, the state has already been updated.',
@@ -1602,10 +1517,7 @@ export const comparisons = [
         type: "paragraph",
         text: "Prevention: Always check return value: `(bool success,) = addr.call{...}(...); require(success);`",
       },
-      {
-        type: "heading",
-        text: "7. Delegatecall to Untrusted Contract",
-      },
+      { type: "heading", text: "7. Delegatecall to Untrusted Contract" },
       {
         type: "paragraph",
         text: "In proxy patterns: if the implementation address can be set by untrusted parties, they can execute arbitrary code in the proxy's storage context.",
@@ -1614,10 +1526,7 @@ export const comparisons = [
         type: "paragraph",
         text: "Prevention: Strict access control on upgradeability. Never delegatecall to user-supplied addresses.",
       },
-      {
-        type: "heading",
-        text: "8. Griefing (Gas Limit DoS)",
-      },
+      { type: "heading", text: "8. Griefing (Gas Limit DoS)" },
       {
         type: "paragraph",
         text: "A function iterates over an unbounded array. Attacker fills the array with 10,000 elements. The function now costs more gas than the block limit: permanently unusable.",
@@ -1626,10 +1535,7 @@ export const comparisons = [
         type: "paragraph",
         text: "Prevention: Limit array growth. Use pagination for large iterations. Pull-over-push pattern.",
       },
-      {
-        type: "heading",
-        text: "9. Front-Running",
-      },
+      { type: "heading", text: "9. Front-Running" },
       {
         type: "paragraph",
         text: "Attacker observes pending transaction in mempool, inserts their own transaction with higher gas to execute first. DEX sandwich attacks are the canonical example.",
@@ -1640,20 +1546,30 @@ export const comparisons = [
       },
       {
         type: "heading",
-        text: "10. Price Impact Manipulation (ERC-777 / Callback Issues)",
+        text: "10. Token Callback Reentrancy (ERC-777 and Similar Hooks)",
       },
       {
         type: "paragraph",
-        text: "ERC-777 tokens have a transfer hook that calls the recipient before updating balances. Protocols that integrated ERC-777 as if it were ERC-20 were vulnerable to reentrancy via the hook.",
+        text: "Some token standards call the sender or recipient during a transfer: ERC-777 hooks, and the onERC721Received and onERC1155Received checks in safe transfers. Protocols that treated such tokens like plain ERC-20 transfers were exposed to reentrancy through the hook.",
       },
       {
         type: "paragraph",
-        text: "Prevention: Use ERC-20 only in DeFi. Treat any external call as a potential reentrancy vector.",
+        text: "Prevention: Treat every token transfer as an external call. Follow Checks-Effects-Interactions, add reentrancy guards to functions that move tokens, and decide explicitly which token behaviours your protocol accepts. OpenZeppelin deprecated its ERC-777 implementation in Contracts 4.9 and removed it in 5.0.",
+      },
+      { type: "heading", text: "Reviewed December 2026" },
+      {
+        type: "paragraph",
+        text: 'Item 10 was renamed and rewritten: it describes reentrancy through token transfer hooks, and it no longer advises using "ERC-20 only", since safe transfers of NFTs (ERC-721 and ERC-1155) call the recipient too.',
+      },
+      { type: "paragraph", text: "Sources:" },
+      {
+        type: "list",
+        items: [
+          "OpenZeppelin Contracts changelog (ERC-777 deprecated in 4.9, removed in 5.0) — https://github.com/OpenZeppelin/openzeppelin-contracts/blob/master/CHANGELOG.md",
+        ],
       },
     ],
-
     faqs: [],
-
     cta: {
       title: "Need Help Securing Your Smart Contracts?",
       description:
@@ -1661,6 +1577,7 @@ export const comparisons = [
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Security Checklist",
     },
+    dateModified: "2026-12-23",
   },
   {
     id: 13,
@@ -5212,8 +5129,7 @@ export const comparisons = [
   {
     id: 38,
     slug: "optimistic-rollup-vs-zk-rollup",
-    title:
-      "Optimistic Rollup vs ZK Rollup — L2 Architecture Comparison",
+    title: "Optimistic Rollup vs ZK Rollup — L2 Architecture Comparison",
     excerpt:
       "Optimistic rollups assume transactions are valid and use fraud proofs. ZK rollups use cryptographic validity proofs. The security model, finality time, and EVM compatibility differ significantly.",
     category: "Blockchain Comparison",
@@ -5221,33 +5137,27 @@ export const comparisons = [
     date: "2025-06-23",
     readTime: "7 min read",
     image: "/assets/optimistic-vs-zk.webp",
-
     hero: {
       badge: "COMPARISON",
       title: "Optimistic Rollup vs ZK Rollup — Layer 2 Architecture Comparison",
       description:
-        "Optimistic rollups (Arbitrum, Optimism, Base) assume transactions are valid and use fraud proofs. ZK rollups (zkSync, Starknet, Polygon zkEVM) use cryptographic validity proofs. The security model, finality time, and EVM compatibility differ significantly.",
+        "Optimistic rollups (Arbitrum, Optimism, Base) assume transactions are valid and use fraud proofs. ZK rollups (zkSync Era, Starknet, Scroll, Linea) use cryptographic validity proofs. The security model, finality time, and EVM compatibility differ significantly.",
     },
-
     credibility: [
       "Technical accuracy",
       "Security model analysis",
       "EVM compatibility comparison",
       "Decision guide included",
     ],
-
     content: [
       {
         type: "featuredAnswer",
-        text: "Optimistic rollups assume transactions are valid with a 7-day fraud proof window — offering full EVM compatibility and mature infrastructure (Arbitrum $15B+ TVL). ZK rollups use cryptographic validity proofs with near-instant finality — offering stronger security but historically less EVM compatibility (now largely solved). Choose optimistic for existing Solidity code; choose ZK for fast finality and mathematical certainty.",
+        text: "Optimistic rollups assume transactions are valid with a 7-day fraud proof window — offering full EVM compatibility and mature infrastructure (Base, Arbitrum One and OP Mainnet together secured over $21B on ETHBEAT, 23 December 2026). ZK rollups use cryptographic validity proofs and reach finality on Ethereum once a proof is verified, without a challenge window — but EVM compatibility varies by network. Choose optimistic for existing Solidity code; choose ZK for fast finality and mathematical certainty.",
       },
-      {
-        type: "heading",
-        text: "Optimistic Rollups",
-      },
+      { type: "heading", text: "Optimistic Rollups" },
       {
         type: "paragraph",
-        text: 'How they work: Transactions are processed off-chain and submitted to L1 as compressed calldata. The rollup "optimistically" assumes all transactions are valid. A 7-day challenge period allows anyone to submit a fraud proof if a transaction is invalid.',
+        text: 'How they work: Transactions are processed off-chain and their data is posted to L1 in compressed form, mostly as blobs since EIP-4844 (March 2024). The rollup "optimistically" assumes all transactions are valid. A 7-day challenge period allows anyone to submit a fraud proof if a transaction is invalid.',
       },
       {
         type: "paragraph",
@@ -5259,50 +5169,58 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "Leaders: Arbitrum One ($10B+ TVL), Optimism ($5B+ TVL), Base (Coinbase).",
+        text: "Leaders by value secured on ETHBEAT (23 December 2026): Base ($12.68B), Arbitrum One ($7.24B) and OP Mainnet ($1.37B).",
       },
-      {
-        type: "heading",
-        text: "ZK Rollups",
-      },
+      { type: "heading", text: "ZK Rollups" },
       {
         type: "paragraph",
         text: "How they work: Each batch of transactions generates a cryptographic ZK proof (zk-SNARK or zk-STARK) that is mathematically verified on L1. If the proof is valid, the L1 accepts the batch as correct — no challenge period needed.",
       },
       {
         type: "paragraph",
-        text: "Benefits: Near-instant finality (proof verified on L1 immediately). No 7-day withdrawal period. Cryptographically stronger security guarantee.",
+        text: "Benefits: Finality on Ethereum as soon as the validity proof is verified, which depends on how often the network generates and posts proofs, rather than after a 7-day challenge window. No 7-day withdrawal period for native bridging. Correctness rests on the proof, not on someone submitting a fraud proof.",
       },
       {
         type: "paragraph",
-        text: "Drawbacks: Full EVM compatibility has been technically challenging (ZK provers were historically not EVM-compatible). Now largely solved: zkSync Era, Scroll and Linea offer high EVM compatibility (Polygon has announced it is winding down Polygon zkEVM). Higher proof generation cost (being reduced rapidly with hardware acceleration and proof system improvements).",
+        text: "Drawbacks: Full EVM compatibility has been technically challenging (ZK provers were historically not EVM-compatible). Now largely solved: zkSync Era, Scroll and Linea offer high EVM compatibility (Polygon shut down the Polygon zkEVM sequencer in July 2026). Higher proof generation cost (being reduced rapidly with hardware acceleration and proof system improvements).",
       },
       {
         type: "paragraph",
         text: "Leaders: zkSync Era, Starknet, Scroll, Linea.",
       },
-      {
-        type: "heading",
-        text: "Development Decision",
-      },
+      { type: "heading", text: "Development Decision" },
       {
         type: "paragraph",
-        text: "Use optimistic rollup when: Deploying existing Solidity code without modification. Accessing the Arbitrum or Optimism DeFi ecosystem. Development team is optimistic-rollup native.",
+        text: "Use optimistic rollup when: Deploying existing Solidity code with minimal changes (check chain-specific behaviour, such as Arbitrum's block.number). Accessing the Arbitrum or Optimism DeFi ecosystem. Development team is optimistic-rollup native.",
       },
       {
         type: "paragraph",
         text: "Use ZK rollup when: Fast finality is required (bridging, high-frequency applications). Application requires the mathematical certainty of ZK proofs. Building on zkSync or Starknet's native toolchain.",
       },
+      { type: "heading", text: "Reviewed December 2026" },
+      {
+        type: "paragraph",
+        text: "Value-secured figures come from ETHBEAT (formerly L2BEAT) on 23 December 2026. The ZK finality and zkSync compatibility statements were corrected: ZK rollups finalize when a proof is verified on Ethereum, not instantly, and zkSync Era is EVM-compatible rather than EVM-equivalent.",
+      },
+      { type: "paragraph", text: "Sources:" },
+      {
+        type: "list",
+        items: [
+          "ETHBEAT: Base — https://ethbeat.org/scaling/projects/base",
+          "ETHBEAT: Arbitrum One — https://ethbeat.org/scaling/projects/arbitrum",
+          "ETHBEAT: OP Mainnet — https://ethbeat.org/scaling/projects/op-mainnet",
+          "EIP-4844: Shard Blob Transactions — https://eips.ethereum.org/EIPS/eip-4844",
+          "ZKsync docs: EVM instructions and the EVM bytecode interpreter — https://docs.zksync.io/zksync-protocol/differences/evm-instructions",
+        ],
+      },
     ],
-
     faqs: [
       {
         question: "Is zkSync EVM compatible?",
         answer:
-          "zkSync Era achieves EVM equivalence (solc-compiled Solidity works without modification). Some edge-case differences exist. Most Solidity contracts deploy to zkSync Era without code changes.",
+          "zkSync Era is EVM-compatible but not identical to Ethereum. Contracts can be compiled with its own compilers (zksolc, zkvyper) to run natively, or deployed as standard EVM bytecode through its EVM bytecode interpreter; both paths have documented differences from Ethereum, and the 2025 ZKsync OS upgrade changed the execution environment. Run your full test suite on its testnet before deploying.",
       },
     ],
-
     cta: {
       title: "Need Help Choosing Between Optimistic and ZK Rollups?",
       description:
@@ -5310,6 +5228,7 @@ export const comparisons = [
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Comparison PDF",
     },
+    dateModified: "2026-12-23",
   },
   {
     id: 39,

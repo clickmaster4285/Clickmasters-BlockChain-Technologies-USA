@@ -1,0 +1,76 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.24;
+
+interface IUniswapV3PoolMinimal {
+    function slot0()
+        external
+        view
+        returns (uint160 sqrtPriceX96, int24 tick, uint16, uint16, uint16, uint8, bool);
+    function observe(uint32[] calldata secondsAgos)
+        external
+        view
+        returns (int56[] memory tickCumulatives, uint160[] memory);
+}
+
+/// Limits the vault enforces on every keeper-driven rebalance, so a
+/// compromised or buggy keeper can only move the range within them.
+abstract contract KeeperBounds {
+    IUniswapV3PoolMinimal public immutable pool;
+    int24 public immutable tickSpacing;
+
+    address public keeper;
+    uint32 public twapWindow;          // seconds, e.g. 1800
+    int24 public maxTwapDeviation;     // ticks between spot and TWAP
+    int24 public maxCentreOffset;      // ticks between new centre and TWAP
+    int24 public minWidth;             // ticks
+    int24 public maxWidth;             // ticks
+    uint32 public cooldown;            // seconds between rebalances
+    uint64 public lastRebalance;
+
+    error NotKeeper();
+    error Cooldown();
+    error PriceMoved();
+    error BadRange();
+
+    constructor(IUniswapV3PoolMinimal _pool, int24 _tickSpacing) {
+        pool = _pool;
+        tickSpacing = _tickSpacing;
+    }
+
+    /// Arithmetic-mean tick over the window, rounded toward negative
+    /// infinity, as Uniswap's OracleLibrary.consult does.
+    function twapTick() public view returns (int24) {
+        uint32[] memory ago = new uint32[](2);
+        ago[0] = twapWindow;
+        ago[1] = 0;
+        (int56[] memory cum, ) = pool.observe(ago);
+        int56 delta = cum[1] - cum[0];
+        int24 t = int24(delta / int56(uint56(twapWindow)));
+        if (delta < 0 && (delta % int56(uint56(twapWindow)) != 0)) t--;
+        return t;
+    }
+
+    function _checkRebalance(int24 newLower, int24 newUpper) internal {
+        if (msg.sender != keeper) revert NotKeeper();
+        if (block.timestamp < lastRebalance + cooldown) revert Cooldown();
+
+        (, int24 spot, , , , , ) = pool.slot0();
+        int24 twap = twapTick();
+        if (_abs(spot - twap) > maxTwapDeviation) revert PriceMoved();
+
+        int24 width = newUpper - newLower;
+        if (
+            newLower % tickSpacing != 0 ||
+            newUpper % tickSpacing != 0 ||
+            width < minWidth ||
+            width > maxWidth ||
+            _abs((newLower + newUpper) / 2 - twap) > maxCentreOffset
+        ) revert BadRange();
+
+        lastRebalance = uint64(block.timestamp);
+    }
+
+    function _abs(int24 x) private pure returns (int24) {
+        return x < 0 ? -x : x;
+    }
+}

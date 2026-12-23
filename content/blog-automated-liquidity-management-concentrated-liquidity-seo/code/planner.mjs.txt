@@ -1,0 +1,98 @@
+// Rebalance planner: how much to swap so the new range uses (almost) all of
+// the inventory, with and without the price impact of the swap itself.
+import { amountsForLiquidity, liquidityForAmounts } from "./clmath.mjs";
+
+/** token1 needed per unit of token0 for a position over [sa,sb] at s. */
+export function targetRatio(s, sa, sb) {
+  if (s <= sa) return 0; // all token0
+  if (s >= sb) return Infinity; // all token1
+  const { x0, x1 } = amountsForLiquidity(1, s, sa, sb);
+  return x1 / x0;
+}
+
+/**
+ * Closed form, ignoring price impact. Swap d of token0 (zeroForOne) at
+ * price p = s^2 with fee f: (x1 + d·p(1−f)) = R(x0 − d)
+ *   → d = (R·x0 − x1) / (p(1−f) + R)
+ * or, if negative, swap e of token1: (x1 − e) = R(x0 + e(1−f)/p)
+ *   → e = (x1 − R·x0) / (1 + R(1−f)/p)
+ */
+export function swapToRatioNoImpact({ x0, x1, s, sa, sb, fee }) {
+  const p = s * s;
+  const R = targetRatio(s, sa, sb);
+  if (R === 0) return { zeroForOne: false, amountIn: x1 };
+  if (R === Infinity) return { zeroForOne: true, amountIn: x0 };
+  const d = (R * x0 - x1) / (p * (1 - fee) + R);
+  if (d >= 0) return { zeroForOne: true, amountIn: d };
+  return { zeroForOne: false, amountIn: (x1 - R * x0) / (1 + (R * (1 - fee)) / p) };
+}
+
+/**
+ * Exact-input swap against active liquidity Lp, assuming no tick is crossed
+ * (the planner rejects swaps that would cross the pool's current range).
+ */
+export function simulateSwap({ s, Lp, fee, zeroForOne, amountIn }) {
+  const inAfterFee = amountIn * (1 - fee);
+  if (zeroForOne) {
+    const s2 = (Lp * s) / (Lp + inAfterFee * s);
+    return { amountOut: Lp * (s - s2), sAfter: s2 };
+  }
+  const s2 = s + inAfterFee / Lp;
+  return { amountOut: Lp * (1 / s - 1 / s2), sAfter: s2 };
+}
+
+/**
+ * Plan with price impact: bisect on the swap size so that, at the pool
+ * price AFTER the swap, the balances match the new range's ratio.
+ */
+export function planRebalance({ x0, x1, s, sa, sb, fee, Lp, slippage = 0.003 }) {
+  const first = swapToRatioNoImpact({ x0, x1, s, sa, sb, fee });
+  const dir = first.zeroForOne;
+  const cap = dir ? x0 : x1;
+  const residual = (amt) => {
+    const { amountOut, sAfter } = simulateSwap({ s, Lp, fee, zeroForOne: dir, amountIn: amt });
+    const n0 = dir ? x0 - amt : x0 + amountOut;
+    const n1 = dir ? x1 + amountOut : x1 - amt;
+    const R = targetRatio(sAfter, sa, sb);
+    // Signed: positive means still too much of the token we are selling.
+    const r = dir ? n0 * R - n1 : n1 - n0 * R;
+    return { r, n0, n1, sAfter, amountOut };
+  };
+  let lo = 0;
+  let hi = cap;
+  for (let i = 0; i < 200; i++) {
+    const mid = (lo + hi) / 2;
+    if (residual(mid).r > 0) lo = mid;
+    else hi = mid;
+  }
+  const amountIn = (lo + hi) / 2;
+  const out = residual(amountIn);
+  const L = liquidityForAmounts(out.n0, out.n1, out.sAfter, sa, sb);
+  const used = amountsForLiquidity(L, out.sAfter, sa, sb);
+  const p = out.sAfter * out.sAfter;
+  const value = out.n0 * p + out.n1;
+  const idle = (out.n0 - used.x0) * p + (out.n1 - used.x1);
+  return {
+    zeroForOne: dir,
+    amountIn,
+    expectedOut: out.amountOut,
+    minOut: out.amountOut * (1 - slippage),
+    sqrtPriceLimit: dir ? out.sAfter * (1 - slippage) : out.sAfter * (1 + slippage),
+    noImpactAmountIn: first.amountIn,
+    liquidity: L,
+    idleFraction: value > 0 ? idle / value : 0,
+    priceImpact: Math.abs(out.sAfter * out.sAfter - s * s) / (s * s),
+  };
+}
+
+/** Idle share if you size the swap with the no-impact formula instead. */
+export function idleIfImpactIgnored({ x0, x1, s, sa, sb, fee, Lp }) {
+  const q = swapToRatioNoImpact({ x0, x1, s, sa, sb, fee });
+  const { amountOut, sAfter } = simulateSwap({ s, Lp, fee, ...q });
+  const n0 = q.zeroForOne ? x0 - q.amountIn : x0 + amountOut;
+  const n1 = q.zeroForOne ? x1 + amountOut : x1 - q.amountIn;
+  const L = liquidityForAmounts(n0, n1, sAfter, sa, sb);
+  const used = amountsForLiquidity(L, sAfter, sa, sb);
+  const p = sAfter * sAfter;
+  return ((n0 - used.x0) * p + (n1 - used.x1)) / (n0 * p + n1);
+}

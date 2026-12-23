@@ -1,0 +1,154 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.28;
+
+import {IERC20} from "@openzeppelin/contracts/token/ERC20/IERC20.sol";
+import {SafeERC20} from "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol";
+import {AccessControl} from "@openzeppelin/contracts/access/AccessControl.sol";
+import {Pausable} from "@openzeppelin/contracts/utils/Pausable.sol";
+import {ReentrancyGuard} from "@openzeppelin/contracts/utils/ReentrancyGuard.sol";
+
+/// Illustrative only: tested, not audited. One contract per funding program,
+/// holding a standard ERC-20 (for example a fiat-backed stablecoin).
+/// It enforces budget lines, award ceilings and payment approvals. It does
+/// not judge evidence: reviewers do that off-chain and the program team
+/// records the hash of what was reviewed with each payment request.
+contract GrantProgram is AccessControl, Pausable, ReentrancyGuard {
+    using SafeERC20 for IERC20;
+
+    bytes32 public constant PROGRAM_ROLE = keccak256("PROGRAM_ROLE"); // budgets, awards, requests
+    bytes32 public constant APPROVER_ROLE = keccak256("APPROVER_ROLE"); // finance or board approvers
+    bytes32 public constant TREASURY_ROLE = keccak256("TREASURY_ROLE"); // executes approved payments
+    bytes32 public constant GUARDIAN_ROLE = keccak256("GUARDIAN_ROLE"); // can pause, cannot unpause
+
+    IERC20 public immutable token;
+    bytes32 public immutable termsHash; // hash of the program terms and donor restrictions
+    uint256 public immutable largePayment; // at or above this, two approvals are required
+
+    struct Line { uint256 budget; uint256 committed; }
+    struct Award { address recipient; bytes32 line; uint256 amount; uint256 paid; uint256 pending; bytes32 agreementHash; bool closed; }
+    struct Payment { uint256 awardId; uint256 amount; bytes32 evidenceHash; address requester; uint8 approvals; bool done; }
+
+    mapping(bytes32 => Line) public lines;
+    mapping(uint256 => Award) public awards;
+    mapping(uint256 => Payment) public payments;
+    mapping(uint256 => mapping(address => bool)) public approvedBy;
+    uint256 public totalBudgeted;
+    uint256 public totalPaid;
+    uint256 public nextAwardId;
+    uint256 public nextPaymentId;
+
+    event BudgetSet(bytes32 indexed line, uint256 budget);
+    event AwardCreated(uint256 indexed awardId, address indexed recipient, bytes32 indexed line, uint256 amount, bytes32 agreementHash);
+    event PaymentRequested(uint256 indexed paymentId, uint256 indexed awardId, uint256 amount, bytes32 evidenceHash);
+    event PaymentApproved(uint256 indexed paymentId, address indexed approver, uint8 approvals);
+    event PaymentCancelled(uint256 indexed paymentId, bytes32 reasonHash);
+    event PaymentExecuted(uint256 indexed paymentId, uint256 indexed awardId, address recipient, uint256 amount, bytes32 evidenceHash);
+    event AwardClosed(uint256 indexed awardId, uint256 paid, uint256 released, bytes32 reasonHash);
+    event FundsReturned(address indexed to, uint256 amount, bytes32 reasonHash);
+
+    error Unfunded();
+    error OverBudget();
+    error OverAward();
+    error BadRecipient();
+    error BadState();
+    error SelfApproval();
+    error NotEnoughApprovals();
+
+    constructor(IERC20 token_, bytes32 termsHash_, uint256 largePayment_, address admin) {
+        token = token_;
+        termsHash = termsHash_;
+        largePayment = largePayment_;
+        _grantRole(DEFAULT_ADMIN_ROLE, admin); // the funder's or board's multisig
+    }
+
+    // Unpaid budget must always be covered by tokens actually held.
+    function _requireCovered() private view {
+        if (totalBudgeted - totalPaid > token.balanceOf(address(this))) revert Unfunded();
+    }
+
+    function setBudget(bytes32 line, uint256 budget) external onlyRole(PROGRAM_ROLE) {
+        Line storage l = lines[line];
+        if (budget < l.committed) revert OverBudget();
+        totalBudgeted = totalBudgeted - l.budget + budget;
+        l.budget = budget;
+        _requireCovered();
+        emit BudgetSet(line, budget);
+    }
+
+    function createAward(address recipient, bytes32 line, uint256 amount, bytes32 agreementHash)
+        external onlyRole(PROGRAM_ROLE) whenNotPaused returns (uint256 id)
+    {
+        // Staff who can create, approve or pay cannot also receive.
+        if (recipient == address(0) || hasRole(PROGRAM_ROLE, recipient) || hasRole(APPROVER_ROLE, recipient)
+            || hasRole(TREASURY_ROLE, recipient) || hasRole(DEFAULT_ADMIN_ROLE, recipient)) revert BadRecipient();
+        Line storage l = lines[line];
+        if (amount == 0 || l.committed + amount > l.budget) revert OverBudget();
+        l.committed += amount;
+        id = nextAwardId++;
+        awards[id] = Award(recipient, line, amount, 0, 0, agreementHash, false);
+        emit AwardCreated(id, recipient, line, amount, agreementHash);
+    }
+
+    function requestPayment(uint256 awardId, uint256 amount, bytes32 evidenceHash)
+        external onlyRole(PROGRAM_ROLE) whenNotPaused returns (uint256 id)
+    {
+        Award storage a = awards[awardId];
+        if (a.recipient == address(0) || a.closed) revert BadState();
+        if (amount == 0 || a.paid + a.pending + amount > a.amount) revert OverAward();
+        a.pending += amount;
+        id = nextPaymentId++;
+        payments[id] = Payment(awardId, amount, evidenceHash, msg.sender, 0, false);
+        emit PaymentRequested(id, awardId, amount, evidenceHash);
+    }
+
+    function approvePayment(uint256 id) external onlyRole(APPROVER_ROLE) whenNotPaused {
+        Payment storage p = payments[id];
+        if (p.requester == address(0) || p.done || approvedBy[id][msg.sender]) revert BadState();
+        if (msg.sender == p.requester) revert SelfApproval();
+        approvedBy[id][msg.sender] = true;
+        p.approvals += 1;
+        emit PaymentApproved(id, msg.sender, p.approvals);
+    }
+
+    function executePayment(uint256 id) external onlyRole(TREASURY_ROLE) whenNotPaused nonReentrant {
+        Payment storage p = payments[id];
+        if (p.requester == address(0) || p.done) revert BadState();
+        if (p.approvals < (p.amount >= largePayment ? 2 : 1)) revert NotEnoughApprovals();
+        Award storage a = awards[p.awardId];
+        p.done = true;
+        a.pending -= p.amount;
+        a.paid += p.amount;
+        totalPaid += p.amount;
+        token.safeTransfer(a.recipient, p.amount);
+        emit PaymentExecuted(id, p.awardId, a.recipient, p.amount, p.evidenceHash);
+    }
+
+    function cancelPayment(uint256 id, bytes32 reasonHash) external onlyRole(PROGRAM_ROLE) {
+        Payment storage p = payments[id];
+        if (p.requester == address(0) || p.done) revert BadState();
+        p.done = true;
+        awards[p.awardId].pending -= p.amount;
+        emit PaymentCancelled(id, reasonHash);
+    }
+
+    // Closeout: the unpaid part of the award goes back to its budget line.
+    function closeAward(uint256 awardId, bytes32 reasonHash) external onlyRole(PROGRAM_ROLE) {
+        Award storage a = awards[awardId];
+        if (a.recipient == address(0) || a.closed || a.pending != 0) revert BadState();
+        a.closed = true;
+        uint256 released = a.amount - a.paid;
+        lines[a.line].committed -= released;
+        emit AwardClosed(awardId, a.paid, released, reasonHash);
+    }
+
+    // Only funds no longer budgeted can leave, and only on the admin's decision
+    // (for example a return to the donor under the grant agreement).
+    function returnFunds(address to, uint256 amount, bytes32 reasonHash) external onlyRole(DEFAULT_ADMIN_ROLE) nonReentrant {
+        if (token.balanceOf(address(this)) < amount + (totalBudgeted - totalPaid)) revert Unfunded();
+        token.safeTransfer(to, amount);
+        emit FundsReturned(to, amount, reasonHash);
+    }
+
+    function pause() external onlyRole(GUARDIAN_ROLE) { _pause(); }
+    function unpause() external onlyRole(DEFAULT_ADMIN_ROLE) { _unpause(); }
+}

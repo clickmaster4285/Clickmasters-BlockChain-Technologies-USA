@@ -151,14 +151,12 @@ export function buildBreadcrumbs(pathname: string): BreadcrumbItem[] {
   return items;
 }
 
-// Content pages emit their own, hand-labelled BreadcrumbList (ContentPage).
-// Case studies and blog posts are registered content pages too, but render
-// through their own templates (case-file UI, /blogs UI) without one, so they
-// keep the generated BreadcrumbList.
+// Content pages emit their own, hand-labelled BreadcrumbList (ContentPage),
+// and so do blog posts (BlogPost). Case studies are registered content pages
+// too, but render through the case-file UI without one, so they keep the
+// generated BreadcrumbList.
 const OWN_BREADCRUMBS = new Set<string>(
-  contentPagePaths.filter(
-    (p: string) => !p.startsWith("/case-studies/") && !p.startsWith("/blogs/"),
-  ),
+  contentPagePaths.filter((p: string) => !p.startsWith("/case-studies/")),
 );
 
 export function BreadcrumbJsonLd() {

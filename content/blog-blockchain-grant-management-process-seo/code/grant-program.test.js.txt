@@ -1,0 +1,131 @@
+const { expect } = require("chai");
+const { ethers } = require("hardhat");
+
+const usd = (n) => ethers.parseUnits(String(n), 6);
+const id = (s) => ethers.id(s);
+const LINE = id("line:school-meals");
+const OTHER = id("line:teacher-training");
+
+describe("GrantProgram", () => {
+  let token, gp, admin, officer, approver1, approver2, treasury, guardian, school, other;
+
+  beforeEach(async () => {
+    [admin, officer, approver1, approver2, treasury, guardian, school, other] = await ethers.getSigners();
+    token = await (await ethers.getContractFactory("TestToken")).deploy();
+    gp = await (await ethers.getContractFactory("GrantProgram")).deploy(
+      await token.getAddress(), id("program-terms-v1"), usd(25_000), admin.address);
+    await gp.grantRole(await gp.PROGRAM_ROLE(), officer.address);
+    await gp.grantRole(await gp.APPROVER_ROLE(), approver1.address);
+    await gp.grantRole(await gp.APPROVER_ROLE(), approver2.address);
+    await gp.grantRole(await gp.TREASURY_ROLE(), treasury.address);
+    await gp.grantRole(await gp.GUARDIAN_ROLE(), guardian.address);
+    await token.mint(await gp.getAddress(), usd(100_000)); // donor deposit
+  });
+
+  it("refuses budgets the program cannot pay for", async () => {
+    await gp.connect(officer).setBudget(LINE, usd(80_000));
+    await expect(gp.connect(officer).setBudget(OTHER, usd(30_000))).to.be.revertedWithCustomError(gp, "Unfunded");
+    await gp.connect(officer).setBudget(OTHER, usd(20_000));
+    expect(await gp.totalBudgeted()).to.equal(usd(100_000));
+  });
+
+  it("keeps awards inside their restricted budget line", async () => {
+    await gp.connect(officer).setBudget(LINE, usd(60_000));
+    await gp.connect(officer).createAward(school.address, LINE, usd(40_000), id("agreement-1"));
+    await expect(gp.connect(officer).createAward(other.address, LINE, usd(30_000), id("agreement-2")))
+      .to.be.revertedWithCustomError(gp, "OverBudget");
+    await expect(gp.connect(officer).createAward(other.address, OTHER, usd(1), id("agreement-3")))
+      .to.be.revertedWithCustomError(gp, "OverBudget"); // no budget on that line
+    await expect(gp.connect(officer).setBudget(LINE, usd(39_000))).to.be.revertedWithCustomError(gp, "OverBudget");
+  });
+
+  it("will not award to staff who hold a role", async () => {
+    await gp.connect(officer).setBudget(LINE, usd(60_000));
+    for (const s of [officer, approver1, treasury, admin]) {
+      await expect(gp.connect(officer).createAward(s.address, LINE, usd(1_000), id("x")))
+        .to.be.revertedWithCustomError(gp, "BadRecipient");
+    }
+  });
+
+  it("pays a small tranche after one approval and logs the evidence hash", async () => {
+    await gp.connect(officer).setBudget(LINE, usd(60_000));
+    await gp.connect(officer).createAward(school.address, LINE, usd(40_000), id("agreement-1"));
+    await gp.connect(officer).requestPayment(0, usd(10_000), id("evidence-m1-v2"));
+    await expect(gp.connect(treasury).executePayment(0)).to.be.revertedWithCustomError(gp, "NotEnoughApprovals");
+    await gp.connect(approver1).approvePayment(0);
+    await expect(gp.connect(treasury).executePayment(0))
+      .to.emit(gp, "PaymentExecuted").withArgs(0, 0, school.address, usd(10_000), id("evidence-m1-v2"));
+    expect(await token.balanceOf(school.address)).to.equal(usd(10_000));
+    await expect(gp.connect(treasury).executePayment(0)).to.be.revertedWithCustomError(gp, "BadState");
+  });
+
+  it("needs two different approvers for a large payment, and no self-approval", async () => {
+    await gp.connect(officer).setBudget(LINE, usd(60_000));
+    await gp.connect(officer).createAward(school.address, LINE, usd(40_000), id("agreement-1"));
+    await gp.grantRole(await gp.APPROVER_ROLE(), officer.address);
+    await gp.connect(officer).requestPayment(0, usd(25_000), id("evidence-m2"));
+    await expect(gp.connect(officer).approvePayment(0)).to.be.revertedWithCustomError(gp, "SelfApproval");
+    await gp.connect(approver1).approvePayment(0);
+    await expect(gp.connect(approver1).approvePayment(0)).to.be.revertedWithCustomError(gp, "BadState");
+    await expect(gp.connect(treasury).executePayment(0)).to.be.revertedWithCustomError(gp, "NotEnoughApprovals");
+    await gp.connect(approver2).approvePayment(0);
+    await gp.connect(treasury).executePayment(0);
+    expect(await token.balanceOf(school.address)).to.equal(usd(25_000));
+  });
+
+  it("counts pending requests against the award ceiling", async () => {
+    await gp.connect(officer).setBudget(LINE, usd(60_000));
+    await gp.connect(officer).createAward(school.address, LINE, usd(40_000), id("agreement-1"));
+    await gp.connect(officer).requestPayment(0, usd(30_000), id("e1"));
+    await expect(gp.connect(officer).requestPayment(0, usd(10_001), id("e2"))).to.be.revertedWithCustomError(gp, "OverAward");
+    await gp.connect(officer).cancelPayment(0, id("duplicate invoice"));
+    await gp.connect(officer).requestPayment(0, usd(40_000), id("e3"));
+  });
+
+  it("restricts each action to its role", async () => {
+    await gp.connect(officer).setBudget(LINE, usd(60_000));
+    await gp.connect(officer).createAward(school.address, LINE, usd(40_000), id("agreement-1"));
+    await gp.connect(officer).requestPayment(0, usd(1_000), id("e1"));
+    await gp.connect(approver1).approvePayment(0);
+    await expect(gp.connect(approver1).executePayment(0)).to.be.revertedWithCustomError(gp, "AccessControlUnauthorizedAccount");
+    await expect(gp.connect(school).createAward(school.address, LINE, 1, id("x"))).to.be.revertedWithCustomError(gp, "AccessControlUnauthorizedAccount");
+    await expect(gp.connect(officer).returnFunds(officer.address, 1, id("x"))).to.be.revertedWithCustomError(gp, "AccessControlUnauthorizedAccount");
+  });
+
+  it("lets the guardian pause payments but only the admin resume", async () => {
+    await gp.connect(officer).setBudget(LINE, usd(60_000));
+    await gp.connect(officer).createAward(school.address, LINE, usd(40_000), id("agreement-1"));
+    await gp.connect(officer).requestPayment(0, usd(1_000), id("e1"));
+    await gp.connect(approver1).approvePayment(0);
+    await gp.connect(guardian).pause();
+    await expect(gp.connect(treasury).executePayment(0)).to.be.revertedWithCustomError(gp, "EnforcedPause");
+    await expect(gp.connect(guardian).unpause()).to.be.revertedWithCustomError(gp, "AccessControlUnauthorizedAccount");
+    await gp.connect(admin).unpause();
+    await gp.connect(treasury).executePayment(0);
+  });
+
+  it("closes an award and frees the unpaid balance for the same line", async () => {
+    await gp.connect(officer).setBudget(LINE, usd(60_000));
+    await gp.connect(officer).createAward(school.address, LINE, usd(40_000), id("agreement-1"));
+    await gp.connect(officer).requestPayment(0, usd(15_000), id("e1"));
+    await expect(gp.connect(officer).closeAward(0, id("closeout"))).to.be.revertedWithCustomError(gp, "BadState");
+    await gp.connect(approver1).approvePayment(0);
+    await gp.connect(treasury).executePayment(0);
+    await expect(gp.connect(officer).closeAward(0, id("closeout")))
+      .to.emit(gp, "AwardClosed").withArgs(0, usd(15_000), usd(25_000), id("closeout"));
+    expect((await gp.lines(LINE)).committed).to.equal(usd(15_000));
+    await expect(gp.connect(officer).requestPayment(0, 1, id("late"))).to.be.revertedWithCustomError(gp, "BadState");
+    await gp.connect(officer).createAward(other.address, LINE, usd(45_000), id("agreement-2"));
+  });
+
+  it("returns only funds that are no longer budgeted", async () => {
+    await gp.connect(officer).setBudget(LINE, usd(60_000));
+    await gp.connect(officer).createAward(school.address, LINE, usd(40_000), id("agreement-1"));
+    await expect(gp.connect(admin).returnFunds(admin.address, usd(40_001), id("return")))
+      .to.be.revertedWithCustomError(gp, "Unfunded");
+    await gp.connect(officer).setBudget(LINE, usd(40_000)); // reduce to what is committed
+    await gp.connect(admin).returnFunds(admin.address, usd(60_000), id("return to donor"));
+    expect(await token.balanceOf(await gp.getAddress())).to.equal(usd(40_000));
+    await expect(gp.connect(admin).returnFunds(admin.address, 1, id("return"))).to.be.revertedWithCustomError(gp, "Unfunded");
+  });
+});

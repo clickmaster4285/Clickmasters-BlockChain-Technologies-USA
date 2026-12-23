@@ -464,6 +464,8 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Blockchain Data Sharing for Marketplaces | ClickMasters",
   "/blogs/how-decentralized-identity-works":
     "How Decentralized Identity Works | ClickMasters",
+  "/blogs/blockchain-grant-management-process":
+    "Grant Management Process on Blockchain | ClickMasters",
   "/services/blockchain-development-for-businesses":
     "Blockchain Development for Businesses | ClickMasters",
   "/services/blockchain-project-planning":

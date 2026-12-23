@@ -1,0 +1,193 @@
+"use strict";
+// node --test reconciliation.test.js
+// The stub below mimics the Fabric peer behaviour the contract relies on:
+// per-org implicit collections, SHA-256 value hashes visible to every peer
+// (GetPrivateDataHash), transient data, composite keys and events.
+const test = require("node:test");
+const assert = require("node:assert/strict");
+const crypto = require("node:crypto");
+const { ReconciliationContract } = require("./reconciliation-contract");
+const { sideRecord, toMinorUnits, normBic } = require("./normalize");
+
+function network() {
+  const world = new Map(); // public world state
+  const priv = new Map(); // collection -> Map(key -> bytes)
+  const events = [];
+  const coll = (c) => priv.get(c) || priv.set(c, new Map()).get(c);
+  function ctx({ client, peer = client, transient = {} }) {
+    return {
+      clientIdentity: { getMSPID: () => client },
+      stub: {
+        getMspID: () => peer,
+        getTransient: () =>
+          new Map(
+            Object.entries(transient).map(([k, v]) => [
+              k,
+              Buffer.from(JSON.stringify(v)),
+            ]),
+          ),
+        createCompositeKey: (t, a) => `\u0000${t}\u0000${a.join("\u0000")}\u0000`,
+        getState: async (k) => world.get(k) || Buffer.alloc(0),
+        putState: async (k, v) => void world.set(k, Buffer.from(v)),
+        getPrivateData: async (c, k) => {
+          // Only members can read an implicit collection.
+          if (c !== `_implicit_org_${peer}`)
+            throw new Error(`${peer} peer cannot read ${c}`);
+          return coll(c).get(k) || Buffer.alloc(0);
+        },
+        putPrivateData: async (c, k, v) => void coll(c).set(k, Buffer.from(v)),
+        getPrivateDataHash: async (c, k) => {
+          const v = coll(c).get(k);
+          return v
+            ? crypto.createHash("sha256").update(v).digest()
+            : Buffer.alloc(0);
+        },
+        getTxTimestamp: () => ({ seconds: 1798000000, nanos: 0 }),
+        setEvent: (name, payload) =>
+          events.push({ name, payload: JSON.parse(payload.toString()) }),
+      },
+    };
+  }
+  return { world, priv, events, ctx };
+}
+
+const SECRET_AB = "pair-secret-agreed-by-bank-a-and-bank-b";
+const UETR = "8a562c67-ca16-48ba-b074-65581be6f001";
+const view = (o = {}) => ({
+  uetr: UETR,
+  amount: "1500000.00",
+  currency: "USD",
+  settlementDate: "2026-12-21",
+  instructingAgent: "AAAAUS33",
+  instructedAgent: "BBBBGB2LXXX",
+  ...o,
+});
+
+async function setup() {
+  const n = network();
+  const cc = new ReconciliationContract();
+  const op = n.ctx({ client: "OperatorMSP" });
+  await cc.RegisterParticipant(op, "BankAMSP", '["AAAAUS33XXX"]');
+  await cc.RegisterParticipant(op, "BankBMSP", '["BBBBGB2LXXX"]');
+  await cc.RegisterParticipant(op, "BankCMSP", '["CCCCDEFFXXX"]');
+  const post = (msp, v, secret = SECRET_AB) =>
+    cc.PostSide(
+      n.ctx({ client: msp, transient: { side: sideRecord(v, secret) } }),
+    );
+  const rec = async (caller, id) =>
+    JSON.parse(
+      await cc.Reconcile(n.ctx({ client: caller }), id, "BankAMSP", "BankBMSP"),
+    );
+  return { n, cc, post, rec };
+}
+
+test("normalizer: same payment, different formatting -> same bytes", () => {
+  const a = sideRecord(view({ amount: "1500000.5" }), SECRET_AB);
+  const b = sideRecord(
+    view({ amount: "1500000.50", instructedAgent: "bbbbgb2l" }),
+    SECRET_AB,
+  );
+  assert.deepEqual(a.fields, b.fields);
+  assert.equal(a.salt, b.salt);
+  assert.equal(toMinorUnits("1500000.5", "USD"), "150000050");
+  assert.equal(toMinorUnits("1000", "JPY"), "1000");
+  assert.throws(() => toMinorUnits("10.5", "JPY"), /0 decimals/);
+  assert.equal(normBic("AAAAUS33"), "AAAAUS33XXX");
+});
+
+test("both sides agree -> MATCHED", async () => {
+  const { post, rec } = await setup();
+  const id = await post("BankAMSP", view());
+  assert.equal(await post("BankBMSP", view()), id);
+  const r = await rec("BankAMSP", id);
+  assert.equal(r.status, "MATCHED");
+  assert.deepEqual(r.breaks, []);
+});
+
+test("amount differs -> BREAK names the field, not the values", async () => {
+  const { post, rec, n } = await setup();
+  const id = await post("BankAMSP", view());
+  await post("BankBMSP", view({ amount: "1499975.00" })); // charges deducted
+  const r = await rec("BankBMSP", id);
+  assert.equal(r.status, "BREAK");
+  assert.deepEqual(r.breaks, ["amount"]);
+  const publicBytes = [...n.world.values()].map(String).join("");
+  assert.ok(!publicBytes.includes("150000000"), "amount leaked to world state");
+  assert.ok(!publicBytes.includes("149997500"), "amount leaked to world state");
+});
+
+test("value date differs -> BREAK on settlementDate", async () => {
+  const { post, rec } = await setup();
+  const id = await post("BankAMSP", view());
+  await post("BankBMSP", view({ settlementDate: "2026-12-22" }));
+  assert.deepEqual((await rec("BankAMSP", id)).breaks, ["settlementDate"]);
+});
+
+test("only one side posted -> ONE_SIDED, waiting for the other bank", async () => {
+  const { post, rec } = await setup();
+  const id = await post("BankAMSP", view());
+  const r = await rec("BankAMSP", id);
+  assert.equal(r.status, "ONE_SIDED");
+  assert.equal(r.waitingFor, "BankBMSP");
+});
+
+test("wrong pair secret -> every field differs -> KEY_OR_SALT_MISMATCH", async () => {
+  const { post, rec } = await setup();
+  const id = await post("BankAMSP", view());
+  await post("BankBMSP", view(), "stale-secret-after-rotation");
+  assert.equal((await rec("BankAMSP", id)).status, "KEY_OR_SALT_MISMATCH");
+});
+
+test("correction: re-posting bumps the revision and clears the break", async () => {
+  const { post, rec, n } = await setup();
+  const id = await post("BankAMSP", view());
+  await post("BankBMSP", view({ amount: "1499975.00" }));
+  assert.equal((await rec("BankAMSP", id)).status, "BREAK");
+  await post("BankBMSP", view());
+  assert.equal((await rec("BankAMSP", id)).status, "MATCHED");
+  const last = n.events.filter((e) => e.name === "SidePosted").pop();
+  assert.equal(last.payload.revision, 2);
+});
+
+test("a third bank cannot reconcile someone else's payment", async () => {
+  const { post, cc, n } = await setup();
+  const id = await post("BankAMSP", view());
+  await assert.rejects(
+    cc.Reconcile(n.ctx({ client: "BankCMSP" }), id, "BankAMSP", "BankBMSP"),
+    /only a party/,
+  );
+});
+
+test("PostSide sent to another org's peer is refused", async () => {
+  const { cc, n } = await setup();
+  const c = n.ctx({
+    client: "BankAMSP",
+    peer: "OperatorMSP",
+    transient: { side: sideRecord(view(), SECRET_AB) },
+  });
+  await assert.rejects(cc.PostSide(c), /your own organization/);
+});
+
+test("a bank cannot post a payment it is not an agent on", async () => {
+  const { cc, n } = await setup();
+  const c = n.ctx({
+    client: "BankCMSP",
+    transient: { side: sideRecord(view(), SECRET_AB) },
+  });
+  await assert.rejects(cc.PostSide(c), /neither agent/);
+});
+
+test("events and public state carry no UETR or BIC", async () => {
+  const { post, rec, n } = await setup();
+  const id = await post("BankAMSP", view());
+  await post("BankBMSP", view());
+  await rec("BankAMSP", id);
+  const statusOnly = [...n.world.entries()]
+    .filter(([k]) => k.includes("recon~status"))
+    .map(([, v]) => String(v))
+    .join("");
+  const out = statusOnly + JSON.stringify(n.events);
+  assert.ok(!out.includes(UETR));
+  assert.ok(!out.includes("AAAAUS33"));
+  assert.ok(!out.includes("BBBBGB2L"));
+});

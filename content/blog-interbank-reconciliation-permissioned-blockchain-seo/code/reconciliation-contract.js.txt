@@ -1,0 +1,152 @@
+"use strict";
+// Interbank reconciliation chaincode (Hyperledger Fabric, Node.js).
+// Each bank writes its own side of a payment to its OWN implicit private
+// data collection. Only hashes reach the shared ledger. Matching compares
+// those hashes field by field, so no bank (or operator) sees another
+// bank's amounts, references or counterparties' details.
+const { Contract } = require("fabric-contract-api");
+const crypto = require("node:crypto");
+
+const FIELDS = [
+  "amount",
+  "currency",
+  "settlementDate",
+  "instructingAgent",
+  "instructedAgent",
+];
+const OPERATOR_MSP = "OperatorMSP";
+const implicit = (msp) => `_implicit_org_${msp}`;
+const sha256 = (s) => crypto.createHash("sha256").update(s).digest("hex");
+const hex = (u8) => Buffer.from(u8 || []).toString("hex");
+const enc = (o) => Buffer.from(JSON.stringify(o));
+
+/** Fixed key order: both banks must hash identical bytes. */
+const fieldValue = (field, uetr, salt, value) =>
+  JSON.stringify({ f: field, u: uetr, s: salt, v: value });
+
+class ReconciliationContract extends Contract {
+  constructor() {
+    super("interbank.reconciliation");
+  }
+
+  /** Operator records which BICs belong to which member MSP. */
+  async RegisterParticipant(ctx, msp, bicsJson) {
+    if (ctx.clientIdentity.getMSPID() !== OPERATOR_MSP)
+      throw new Error("only the network operator registers participants");
+    const bics = JSON.parse(bicsJson);
+    if (!Array.isArray(bics) || bics.length === 0)
+      throw new Error("bics must be a non-empty array");
+    await ctx.stub.putState(
+      ctx.stub.createCompositeKey("member", [msp]),
+      enc({ msp, bics }),
+    );
+  }
+
+  async _member(ctx, msp) {
+    const b = await ctx.stub.getState(
+      ctx.stub.createCompositeKey("member", [msp]),
+    );
+    if (!b || b.length === 0) throw new Error(`${msp} is not a participant`);
+    return JSON.parse(Buffer.from(b).toString());
+  }
+
+  /**
+   * Post this bank's side. The record travels in the transient map, so it
+   * is never written to a block. Submit it to your own peer only.
+   */
+  async PostSide(ctx) {
+    const msp = ctx.clientIdentity.getMSPID();
+    // The private record must only reach our own peer's transient store.
+    if (ctx.stub.getMspID() !== msp)
+      throw new Error("submit PostSide to a peer of your own organization");
+    const member = await this._member(ctx, msp);
+    const raw = ctx.stub.getTransient().get("side");
+    if (!raw) throw new Error("transient field 'side' is required");
+    const side = JSON.parse(Buffer.from(raw).toString());
+    const { uetr, salt, fields } = side;
+    if (!uetr || !salt || !fields) throw new Error("incomplete side record");
+    const ours = [fields.instructingAgent, fields.instructedAgent];
+    if (!ours.some((bic) => member.bics.includes(bic)))
+      throw new Error("neither agent on this payment belongs to the caller");
+
+    const matchId = sha256(`match:${uetr}`);
+    const recKey = ctx.stub.createCompositeKey("recon~rec", [matchId]);
+    const prev = await ctx.stub.getPrivateData(implicit(msp), recKey);
+    const revision =
+      prev && prev.length
+        ? JSON.parse(Buffer.from(prev).toString()).revision + 1
+        : 1;
+
+    for (const f of FIELDS) {
+      if (fields[f] === undefined) throw new Error(`missing field ${f}`);
+      await ctx.stub.putPrivateData(
+        implicit(msp),
+        ctx.stub.createCompositeKey("recon~f", [matchId, f]),
+        Buffer.from(fieldValue(f, uetr, salt, fields[f])),
+      );
+    }
+    await ctx.stub.putPrivateData(
+      implicit(msp),
+      recKey,
+      enc({ ...side, revision }),
+    );
+    // Event carries no payment data, only the opaque match id.
+    ctx.stub.setEvent("SidePosted", enc({ matchId, msp, revision }));
+    return matchId;
+  }
+
+  /**
+   * Compare both sides' hashes. Any party to the payment can call it; the
+   * result is deterministic from data every peer holds, so the chaincode
+   * endorsement policy (e.g. MAJORITY) can safely govern the status write.
+   */
+  async Reconcile(ctx, matchId, mspA, mspB) {
+    const caller = ctx.clientIdentity.getMSPID();
+    if (caller !== mspA && caller !== mspB)
+      throw new Error("only a party to the payment can reconcile it");
+    if (mspA === mspB) throw new Error("two different parties are required");
+    await this._member(ctx, mspA);
+    await this._member(ctx, mspB);
+
+    const present = {};
+    const breaks = [];
+    for (const msp of [mspA, mspB]) present[msp] = 0;
+    for (const f of FIELDS) {
+      const key = ctx.stub.createCompositeKey("recon~f", [matchId, f]);
+      const ha = hex(await ctx.stub.getPrivateDataHash(implicit(mspA), key));
+      const hb = hex(await ctx.stub.getPrivateDataHash(implicit(mspB), key));
+      if (ha) present[mspA]++;
+      if (hb) present[mspB]++;
+      if (ha && hb && ha !== hb) breaks.push(f);
+    }
+
+    let status;
+    if (present[mspA] === 0 && present[mspB] === 0) status = "NOT_FOUND";
+    else if (present[mspA] === 0 || present[mspB] === 0) status = "ONE_SIDED";
+    else if (breaks.length === FIELDS.length) status = "KEY_OR_SALT_MISMATCH";
+    else if (breaks.length) status = "BREAK";
+    else status = "MATCHED";
+
+    const parties = [mspA, mspB].sort();
+    const ts = ctx.stub.getTxTimestamp();
+    const result = {
+      matchId,
+      parties,
+      status,
+      breaks: status === "BREAK" ? breaks : [],
+      waitingFor:
+        status === "ONE_SIDED"
+          ? parties.find((m) => present[m] === 0)
+          : null,
+      checkedAt: new Date(Number(ts.seconds) * 1000).toISOString(),
+    };
+    await ctx.stub.putState(
+      ctx.stub.createCompositeKey("recon~status", [matchId]),
+      enc(result),
+    );
+    ctx.stub.setEvent("Reconciled", enc(result));
+    return JSON.stringify(result);
+  }
+}
+
+module.exports = { ReconciliationContract, FIELDS, fieldValue };

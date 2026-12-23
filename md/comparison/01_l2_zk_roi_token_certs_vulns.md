@@ -1,129 +1,136 @@
-## H1: Arbitrum vs Optimism vs Base — Layer 2 Blockchain Comparison 2025
+## H1: Arbitrum vs Optimism vs Base — Layer 2 Blockchain Comparison
 
 **URL:** /arbitrum-vs-optimism-vs-base/
 **Schema:** Article, FAQPage, BreadcrumbList
 **Internal Links:** /ethereum-layer2-development/, /web3-development-company/, /blockchain-chain-comparison/
 
-The three largest optimistic rollups — Arbitrum, Optimism, and Base — are the dominant Layer 2 choices for most DeFi and Web3 applications. Here is the 2025 comparison.
+> Reviewed 23 December 2026. The live page is `data/comparisons.js` (slug `arbitrum-vs-optimism-vs-base`); keep this draft in step with it. Figures come from ETHBEAT (formerly L2BEAT) and change daily. The 2025 TVL, daily-transaction and dApp counts were estimates and were removed.
 
-### TVL and Ecosystem
+Arbitrum One, OP Mainnet and Base are the largest optimistic rollups on Ethereum. Here is how they compare on value secured, activity, proof systems and fit.
 
-| Metric | Arbitrum | Optimism | Base |
+### Value Secured and Activity
+
+| Metric | Arbitrum One | OP Mainnet | Base |
 |---|---|---|---|
-| **TVL (2025)** | $15B+ | $8B+ | $6B+ |
-| **Daily transactions** | 1.5M+ | 1M+ | 2M+ |
-| **Number of dApps** | 700+ | 400+ | 500+ |
-| **Native DEX** | GMX, Camelot | Velodrome | Aerodrome |
-| **Tech stack** | Arbitrum Nitro | OP Stack | OP Stack (Coinbase) |
-| **Token** | ARB | OP | None (fees to Coinbase) |
+| **Value secured (ETHBEAT, 23 Dec 2026)** | $7.24B | $1.37B | $12.68B |
+| **User operations per second, past day** | 20.35 | 40.46 | 156.55 |
+| **ETHBEAT stage** | Stage 1 | Stage 1 | Stage 1 |
+| **Ecosystem DEX examples** | GMX, Camelot | Velodrome | Aerodrome |
+| **Tech stack** | Arbitrum Nitro with BoLD | OP Stack | OP Stack |
+| **Gas paid in** | ETH | ETH | ETH |
+| **Governance token** | ARB | OP | None |
+
+Sources: [ETHBEAT Arbitrum One](https://ethbeat.org/scaling/projects/arbitrum), [ETHBEAT OP Mainnet](https://ethbeat.org/scaling/projects/op-mainnet), [ETHBEAT Base](https://ethbeat.org/scaling/projects/base).
 
 ### Technical Differences
 
-**Arbitrum Nitro:** Custom fraud proof system (interactive fraud proofs — more efficient than Optimism's original system). WebAssembly-based proving means any programming language can be proven. Arbitrum Stylus adds native Rust/C/C++ support alongside Solidity.
+**Arbitrum Nitro:** Interactive fraud proofs over WebAssembly-compiled execution. Since February 2025, BoLD lets anyone take part in validation ([The Block](https://www.theblock.co/post/340278)). Arbitrum Stylus adds contracts written in Rust, C and C++ that run alongside Solidity.
 
-**Optimism (OP Stack):** Uses a "Bedrock" redesign making it much closer to Ethereum in implementation. Powers multiple chains (Optimism Mainnet, Base, Mode, Zora) through the "Superchain" vision.
+**Optimism (OP Stack):** The open-source stack behind OP Mainnet, Base and the other chains in the Superchain. Its Bedrock redesign brought the implementation close to Ethereum's. OP Mainnet has had permissionless fault proofs (Stage 1) since June 2024 ([Optimism](https://optimism.io/blog/permissionless-fault-proofs-and-stage-1-arrive-to-the-op-stack)).
 
-**Base:** Coinbase-operated OP Stack chain. Not decentralized (Coinbase controls the sequencer). Benefit: direct Coinbase integration (free Base wallets for Coinbase users, Coinbase as fiat on-ramp). 2M+ daily transactions makes it one of the highest-throughput L2s.
+**Base:** Coinbase-operated OP Stack chain. Reached Stage 1 in April 2025 (permissionless fault proofs and a Security Council), although Coinbase still operates the sequencer ([The Block](https://www.theblock.co/post/352320/base-stage-1)). Benefit: direct Coinbase integration (Coinbase accounts and wallets, Coinbase as fiat on-ramp). It was the most active of the three by user operations on ETHBEAT on 23 December 2026.
 
 ### Choosing Between Them
 
-**Choose Arbitrum when:** Your dApp needs the deepest DeFi liquidity (GMX, Uniswap V3 has largest Arbitrum pools), you want the most battle-tested rollup with longest production history, or you need Stylus (Rust smart contracts).
+**Choose Arbitrum when:** You need Stylus (Rust or C++ contracts), your product depends on Arbitrum-native DeFi such as GMX, or you may later launch your own Arbitrum Orbit chain.
 
-**Choose Optimism when:** You want to contribute to Retroactive Public Goods Funding (OP's unique mechanism), your project aligns with the Superchain ecosystem, or you want direct compatibility with multiple OP Stack chains.
+**Choose Optimism when:** You want to build on OP Mainnet or another OP Stack chain in the Superchain, your project could qualify for Optimism's [Retro Funding](https://www.optimism.io/blog/retro-funding-2025) (formerly Retroactive Public Goods Funding), which rewards projects for impact they have already delivered, or you want direct compatibility with multiple OP Stack chains.
 
-**Choose Base when:** Your users are likely Coinbase customers (seamless integration), you want maximum user growth potential (Coinbase distribution), or you prioritize transaction throughput.
+**Choose Base when:** Your users are likely Coinbase customers (direct Coinbase account and wallet integration), you want Coinbase's distribution for user growth, or you want the most active of the three networks.
 
 ### FAQ
 
 **Is it easy to deploy the same contract to all three?**
-Yes — Arbitrum, Optimism, and Base are all EVM-compatible. The same Solidity code deploys to all three without modification. The only changes needed: external contract addresses (Chainlink oracle addresses, Uniswap router addresses differ per chain) and gas estimates (vary by chain). Foundry's multi-chain deployment scripts handle all three with environment variables.
+Mostly. Arbitrum, Optimism and Base are all EVM-compatible, so the same Solidity code compiles and deploys to all three. Check three things per chain: external contract addresses (Chainlink feeds and Uniswap routers differ per chain), gas estimates, and block-based logic. On Arbitrum, `block.number` returns the Ethereum block number rather than Arbitrum's own ([Arbitrum docs](https://docs.arbitrum.io/build-decentralized-apps/arbitrum-vs-ethereum/block-numbers-and-time)), so code that measures time in blocks needs reviewing. Foundry scripts can deploy to all three using per-chain environment variables.
 
 **[BUTTON — PRIMARY] Book a Free Strategy Call →**
 
 ---
 
-## H1: zkSync vs Polygon zkEVM vs Scroll — ZK Rollup Comparison 2025
+## H1: zkSync vs Polygon zkEVM vs Scroll — ZK Rollup Comparison
 
 **URL:** /zksync-vs-polygon-zkevm-vs-scroll/
 **Schema:** Article, FAQPage, BreadcrumbList
 **Internal Links:** /ethereum-layer2-development/, /web3-development-company/, /zk-rollup-prover-architecture/
 
-ZK-rollups provide cryptographic validity proofs rather than optimistic fraud proof windows, achieving faster finality. Here is the 2025 comparison of the three leading ZK-EVMs.
+> Reviewed 23 December 2026. The live page is `data/comparisons.js` (slug `zksync-vs-polygon-zkevm-vs-scroll`). Polygon sunset the Polygon zkEVM sequencer in July 2026, so it is kept here only for teams migrating away. The 2025 TVL and proof-time estimates were removed.
+
+ZK rollups post cryptographic validity proofs instead of waiting out a fraud-proof window. Polygon zkEVM has been shut down, so for new deployments the choice in this group is zkSync Era or Scroll.
 
 ### ZK-EVM Type Classification
 
 Vitalik Buterin defined a ZK-EVM type spectrum based on EVM compatibility tradeoffs:
 
-**Type 1 (Ethereum-equivalent):** Proves exactly the current Ethereum EVM. Hardest to build; perfectly compatible with all existing tools. Taiko.
+**Type 1 (Ethereum-equivalent):** Proves exactly the current Ethereum EVM. Hardest to build; perfectly compatible with all existing tools. Taiko aims for this.
 
 **Type 2 (EVM-equivalent):** Minor differences from Ethereum but fully Solidity-compatible. Scroll targets this.
 
-**Type 2.5 (EVM-equivalent with gas differences):** Polygon zkEVM. Gas costs differ from Ethereum.
+**Type 2.5 (EVM-equivalent with gas differences):** Polygon zkEVM was in this group before its shutdown. Gas costs differ from Ethereum.
 
-**Type 3 (EVM-compatible):** Most Solidity works; some precompiles differ. zkSync Era is Type 3 moving toward Type 2.
+**Type 3 (EVM-compatible):** Most Solidity works; some precompiles differ.
 
-**Type 4 (Language-compatible):** Compiles Solidity to a ZK-friendly virtual machine. StarkNet uses Cairo, not EVM.
+**Type 4 (Language-compatible):** Compiles Solidity to a ZK-friendly virtual machine. zkSync Era historically compiled Solidity to its own VM; its 2025 ZKsync OS upgrade changed the execution environment, so check the current docs. StarkNet uses Cairo, not the EVM.
 
 ### Comparison Matrix
 
 | Factor | zkSync Era | Polygon zkEVM | Scroll |
 |---|---|---|---|
-| **TVL (2025)** | $700M+ | $400M+ | $300M+ |
-| **Proving system** | Boojum (PLONK) | Plonky2 | Halo2 |
-| **EVM type** | Type 3→2 | Type 2.5 | Type 2 |
-| **Proof generation** | ~1 hour | ~30 min | ~15 min |
-| **Native token** | ZK | POL | None |
-| **Developer experience** | Good, some quirks | Good | Best (closest to Ethereum) |
-| **Unique feature** | Paymaster native | Fastest proving | Type 2 compatibility |
+| **Status** | Live | Shut down (sequencer sunset July 2026) | Live |
+| **Value secured (ETHBEAT, 23 Dec 2026)** | $158.56M | — | $22.39M |
+| **ETHBEAT stage** | Stage 0 | — | Stage 0 |
+| **Proving system** | Airbender (since the October 2025 Atlas upgrade; previously Boojum) | Plonky2 (historical) | OpenVM (since April 2025; previously halo2) |
+| **Governance token** | ZK | POL (Polygon network token) | SCR (since October 2024) |
+| **Distinctive feature** | Native account abstraction and paymasters | Not for new deployments | Close Ethereum compatibility |
+
+Sources: [Polygon forum: sunsetting Polygon zkEVM](https://forum.polygon.technology/t/sunsetting-polygon-zkevm-mainnet-beta-in-2026/21020), [Polygon forum: claim your funds](https://forum.polygon.technology/t/polygon-zkevm-mainnet-beta-sunset-claim-your-funds/21856), [Scroll docs: Euclid upgrade](https://docs.scroll.io/en/technology/overview/scroll-upgrades/euclid-upgrade), [ZKsync docs: upgrades and migrations](https://docs.zksync.io/zksync-protocol/upgrades-and-migrations), [ETHBEAT ZKsync Era](https://ethbeat.org/scaling/projects/zksync-era), [ETHBEAT Scroll](https://ethbeat.org/scaling/projects/scroll), [The Block: Scroll SCR token](https://www.theblock.co/post/320060/zk-powered-ethereum-layer-2-scroll-debuts-plans-to-airdrop-scr-governance-token).
 
 ### Developer Experience Comparison
 
-**zkSync Era quirks to know:** `block.number` returns L2 block number (not Ethereum's). `block.timestamp` is L1 timestamp (delayed). Some precompiles differ in gas cost. Account abstraction is native (no ERC-4337 needed). The zkSync team provides excellent developer documentation.
+**zkSync Era quirks to know:** `block.number` returns the L2 block number, not Ethereum's. Account abstraction is native, so every account can use paymasters without ERC-4337. The execution environment changed with the ZKsync OS upgrade, so re-run your full test suite against the current docs before deploying.
 
-**Polygon zkEVM:** Most compatible with existing Ethereum tooling — Hardhat, Foundry, web3.js all work without modification. The main limitation: not all Ethereum precompiles are implemented yet.
+**Polygon zkEVM (shut down):** It worked with standard Ethereum tooling such as Hardhat and Foundry, but Polygon sunset the sequencer in July 2026. Teams still deployed there should snapshot state, redeploy to a live network and help users claim funds through Polygon's process.
 
-**Scroll:** Prioritizes Ethereum compatibility above all else. Ethereum developers should feel at home. The tradeoff: slower proof generation than competitors.
+**Scroll:** Prioritizes Ethereum compatibility above all else, so Hardhat and Foundry projects usually deploy with little or no change. Its April 2025 Euclid upgrade moved proving to an OpenVM-based prover.
 
 ### FAQ
 
 **When will ZK-rollup fees be lower than optimistic rollups?**
-ZK proof generation is computationally expensive, creating higher fixed costs per batch. As hardware improves (FPGAs, ASICs for ZK proving) and proving costs drop: ZK-rollup user fees will fall below optimistic rollup fees. Timeline estimates: 2025–2026 for parity; 2027+ for clear ZK advantage. Currently: optimistic rollups (Arbitrum, Base) have lower fees than ZK-EVMs for most use cases.
+There is no reliable date. Fees on both kinds of rollup depend mostly on Ethereum data costs, which fell for all rollups after blobs arrived with EIP-4844 in March 2024, and on each network's own pricing. ZK rollups also pay for proof generation, which keeps getting cheaper as provers improve. Compare current fees for your own transaction types on each network before choosing.
 
 **[BUTTON — PRIMARY] Book a Free Strategy Call →**
 
 ---
 
-## H1: 8 Blockchain Use Cases That Proved ROI in 2024 — Documented Results
+## H1: 7 Blockchain Use Cases With Documented Results
 
 **URL:** /blockchain-use-cases-proven-roi/
 **Schema:** Article, BreadcrumbList
 **Internal Links:** /enterprise-blockchain-solutions/, /blockchain-roi-calculator-tool/, /blockchain-consulting/
 
-Cutting through the speculation: these eight use cases have published, verifiable results showing positive ROI from blockchain deployment.
+> Reviewed 23 December 2026. The live page is `data/comparisons.js` (slug `blockchain-use-cases-proven-roi`). Unsourced savings estimates and volume figures were removed, an unsourced clinical-trial example was dropped, and the remaining figures were checked against primary sources. Few operators publish audited ROI, so this page reports what each one actually published.
 
-**1. JPMorgan Onyx (Intraday Repo Settlement):**
-$1B+ processed daily. JPMorgan reports intraday settlement time reduced from hours to minutes, collateral efficiency improved significantly. Estimated annual savings: $100M+ in capital requirements through more efficient intraday liquidity.
+Seven named blockchain deployments and what their operators have actually published, including one documented failure.
+
+**1. J.P. Morgan Kinexys, formerly Onyx (Intraday Repo Settlement):**
+J.P. Morgan reports about $7 billion in average daily transaction volume across Kinexys and $4 trillion since inception ([Kinexys](https://www.jpmorgan.com/kinexys/index), checked December 2026). Its repo application settles intraday repo between institutions on a permissioned ledger. J.P. Morgan publishes volume, not a savings figure.
 
 **2. Walmart Food Trust (Produce Traceability):**
-Romaine lettuce trace time: 3 weeks → 2.2 seconds. Walmart reports: reduced waste from voluntary recalls (previously pulling all product; now targeting specific lots). Estimated annual waste reduction savings: $700M+ industry-wide (IBM estimate for full scale adoption).
+Mango traceability time: about 7 days → 2.2 seconds in Walmart's 2018 Hyperledger Fabric pilot ([LF Decentralized Trust case study](https://lfdecentralizedtrust.org/case-studies/walmart-case-study)). Faster tracing lets a retailer pull only the affected lots in a recall. Walmart has not published a savings total.
 
-**3. Circle CCTP (Cross-Border Payment):**
-Per-transaction cost for cross-border USDC: $0.001 vs $25–$50 traditional wire. Businesses using CCTP for payroll (Philippines, India): 90%+ cost reduction confirmed by published case studies.
+**3. Circle CCTP (Cross-Chain USDC Transfers):**
+CCTP is a burn-and-mint protocol that moves native USDC between blockchains without wrapped tokens or bridge liquidity pools ([Circle docs](https://developers.circle.com/cctp)). It is often part of stablecoin payout flows, but cost savings depend on the corridor and provider. Circle deprecated the original version (now called CCTP V1 Legacy) between 31 October and 1 December 2026; the current version, formerly V2, is now simply called CCTP ([Circle migration guide](https://developers.circle.com/cctp/migration-from-v1-to-v2)).
 
 **4. De Beers Tracr (Diamond Authentication):**
-1M+ diamonds registered. De Beers reports: conflict diamond detection time reduced from weeks to seconds. Consumer confidence in Tracr-certified diamonds: measurably higher (brand survey data).
+By 2024 De Beers reported about 2.6 million rough and 370,000 polished diamonds registered on Tracr ([Mining Weekly](https://www.miningweekly.com/article/de-beers-progresses-diamond-traceability-emissions-reduction-targets-2024-05-09)). Tracr records each diamond's journey from mine to polished stone; De Beers presents it as provenance assurance rather than a cost-saving system.
 
-**5. Maersk / IBM TradeLens (now discontinued, but lessons matter):**
-Before shutdown: 50+ shipping companies using it. 10-day average to share shipping documents → real-time. TradeLens struggled with industry adoption (network effects problem) but the technology worked. Successor initiatives are learning from this.
+**5. Maersk / IBM TradeLens (discontinued — a documented failure):**
+Maersk and IBM announced TradeLens's discontinuation in November 2022, and it went offline in early 2023. Maersk said that while the platform was viable, "the need for full global industry collaboration has not been achieved" ([Maersk](https://www.maersk.com/news/articles/2022/11/29/maersk-and-ibm-to-discontinue-tradelens)). A shared ledger needs the whole network, including competitors, to join.
 
-**6. DTCC (US Securities Settlement Pilot):**
-Project Ion processed $3.6T in equities settlement in testing. While not yet production at full scale, DTCC has published cost reduction estimates of $3–5B annually from T+0 settlement for the broader US securities industry.
+**6. DTCC Project Ion (US Securities Settlement):**
+Project Ion went live in 2022 as a pilot, keeping a parallel distributed-ledger record of over 100,000 bilateral equity transactions a day, with about 160,000 on peak days, alongside DTC's existing settlement system, which remained the record of authority ([DTCC](https://www.dtcc.com/insights/2022/innovation-insight-dtccs-project-ion)). DTCC has not published a cost-saving figure for it.
 
-**7. Pfizer + IBM (Clinical Trial Data):**
-Pfizer pilot: clinical trial adverse event reporting time reduced 90%. Paper-based process: 3–7 days from occurrence to regulatory report. Blockchain: 4–8 hours.
-
-**8. Aave (DeFi Lending):**
-$12B+ in peak TVL. Protocol revenue: $50M+ annually at peak. Loans issued: $20B+ cumulatively. Zero custodial defaults (all smart contract enforced). Demonstrates that decentralized lending works at scale.
+**7. Aave (DeFi Lending):**
+One of the largest decentralized lending protocols. Loans are over-collateralised, and under-collateralised positions can be liquidated by anyone through smart contracts, without a credit desk. Its value locked and revenue change daily, so cite a live source such as DefiLlama rather than a fixed figure.
 
 **[BUTTON — PRIMARY] Book a Free Strategy Call →**
 
@@ -131,92 +138,48 @@ $12B+ in peak TVL. Protocol revenue: $50M+ annually at peak. Loans issued: $20B+
 
 ## H1: How to Launch a Token — From Design to Exchange Listing
 
-**URL:** /how-to-launch-a-token/
-**Schema:** HowTo, FAQPage, BreadcrumbList
-**Internal Links:** /token-launch-services/, /blockchain-tokenomics-design/, /tools/defi-protocol-term-sheet/
-
-### Step 1: Legal Framework (Months 1–2)
-
-Engage blockchain-specialized legal counsel before designing tokenomics. Key questions:
-1. Is this token a security under Howey? (If yes: Reg D/S/A+ compliance required)
-2. What is the legal entity issuing the token? (Wyoming LLC, Cayman Foundation, BVI Ltd)
-3. What are the transfer restrictions? (US persons allowed? Accredited only?)
-
-Do not design tokenomics without legal clarity. Redesigning after legal review is expensive; launching without it is existential.
-
-### Step 2: Tokenomics Design (Month 2)
-
-Document: max supply, initial distribution (percentages and amounts), vesting schedules, emission schedule (month-by-month for 48 months), sinks (what burns tokens or locks them out of circulation), governance rights, fee entitlements.
-
-Run the sustainability model at: current price, 50% price reduction, 70% price reduction. If your protocol fails at -70%: redesign.
-
-### Step 3: Smart Contract Development (Months 3–5)
-
-Core token contract: ERC-20 (Ethereum), SPL token (Solana), or CosmWasm CW20 (Cosmos).
-
-Add per your design: time-lock vesting contract, staking contract, governance contract (OpenZeppelin Governor), liquidity mining contract.
-
-Security: complete audit before any token holder can interact with contracts. Minimum audit timeline: 8 weeks from code freeze.
-
-### Step 4: Initial Liquidity (Launch Week)
-
-For a DEX launch: provide initial liquidity in both your token and a stablecoin (USDC). Typical initial liquidity: $250,000–$2,000,000+ depending on project scale.
-
-Lock the liquidity for 12–24 months via Unicrypt or Team Finance. Public lockup provides community assurance that you won't "rug pull" by withdrawing liquidity.
-
-### Step 5: Exchange Listing Strategy
-
-**DEX listing (Day 1):** Create the pool yourself. Uniswap, Camelot (Arbitrum), Aerodrome (Base). No approval needed; you just provide liquidity.
-
-**CoinGecko/CoinMarketCap listing (Week 1–2):** Submit via their listing form. Free. Takes 1–3 weeks for approval. Required for any serious project.
-
-**Centralized exchange (Month 3–12+):** Requires application, volume threshold ($1M+ daily DEX volume typically), legal review, and listing fee ($50,000–$500,000 for tier 1–2 exchanges). Start with Gate.io, KuCoin, then Kraken, and eventually Coinbase.
-
-### FAQ
-
-**How much initial liquidity is needed for a successful DEX launch?**
-Minimum for any credibility: $50,000 in paired liquidity. Functional without significant slippage on typical retail trades: $500,000. Institutional participation without visible impact: $2M+. The rule: your liquidity determines who can trade your token — if a $5,000 buy moves the price 10%, institutional traders will not participate.
-
-**[BUTTON — PRIMARY] Book a Free Strategy Call →**
+> Superseded draft. The live page, /howto/how-to-launch-a-token, is built from `content/how-to-launch-a-token-seo/07-new-how-to-launch-a-token-article.md` (registered in `scripts/content-pages/pages.mjs`); edit that file instead. This draft's unsourced figures (listing fees, liquidity sizes, timelines) were removed on 23 December 2026; the earlier text is in git history.
 
 ---
 
-## H1: 10 Best Blockchain Certifications for 2025 — Courses That Actually Matter
+## H1: 10 Best Blockchain Certifications — Courses That Actually Matter
 
 **URL:** /best-blockchain-certifications/
 **Schema:** Article, BreadcrumbList
 **Internal Links:** /hire-blockchain-developers/, /resources/blockchain-developer-learning-path/, /blockchain-development-services/
 
+> Reviewed 23 December 2026. The live page is `data/comparisons.js` (slug `best-blockchain-certifications`). IBM's Coursera course (no longer reliably offered) was replaced with the Linux Foundation's LFS270, the Chainlink bootcamp with Chainlink Fundamentals, and the MIT and Oxford fees were updated from their own pages. Prices and dates change; check each provider before enrolling.
+
 **For Solidity Developers:**
 
-**1. Cyfrin Updraft (Free):** Patrick Collins's comprehensive Foundry and Solidity course — 40+ hours of video with hands-on projects. The single best free resource for learning Solidity in 2025. Previously known as Patrick Collins' FreeCodeCamp course.
+**1. Cyfrin Updraft (Free):** Patrick Collins's free Foundry and Solidity courses, with video lessons and hands-on projects, from beginner to security. One of the most widely used free routes into Solidity. Patrick Collins's earlier free courses were published on freeCodeCamp.
 
-**2. Secureum Bootcamp (Competitive, Free):** The gold standard for smart contract security. 8-week intensive covering every security concept. Highly selective (application required). Completing Secureum is a strong hiring signal for security-focused roles.
+**2. Secureum (Self-Paced, Free):** A respected course in smart contract security. The original bootcamp ran in 2021 for a small, selected group. The material is now self-paced (Epoch ∞), with RACE quizzes held from time to time. Strong RACE scores are a useful signal when you apply for security roles. ([Secureum](https://secureum.gitbook.io))
 
-**3. Alchemy University (Free):** Ethereum fundamentals through JavaScript. Covers: wallets, transactions, smart contracts, Solidity basics. Good starting point for JavaScript developers entering Web3.
+**3. Alchemy University (Free):** Teaches Ethereum basics through JavaScript: wallets, transactions, smart contracts and the basics of Solidity. A good starting point for JavaScript developers moving into Web3.
 
-**4. LearnWeb3 (Free + Paid):** Full-stack Web3 curriculum: frontend, smart contracts, DeFi, NFTs. Project-based learning. Active Discord community.
+**4. LearnWeb3 (Free):** A full-stack Web3 course covering the frontend, smart contracts, DeFi and NFTs. You learn by building projects, and there is an active Discord community.
 
 **For Enterprise Blockchain:**
 
-**5. Hyperledger Fabric Certified Practitioner (HCP):** Official Linux Foundation certification for Hyperledger Fabric. Covers: network setup, chaincode development, peer and orderer management. $250 exam fee. Valuable for enterprise IT roles.
+**5. Hyperledger Fabric Certified Practitioner (HFCP):** The official Linux Foundation certification for Hyperledger Fabric: setting up a network, writing chaincode and managing peers and orderers. The exam costs $250 ([Linux Foundation](https://training.linuxfoundation.org/certification/hyperledger-fabric-certified-practitioner-hfcp/)). Valuable for enterprise IT roles.
 
-**6. IBM Blockchain Foundation Developer (Coursera):** IBM-specific Fabric course focused on blockchain application development. Beginner-friendly. Certificate included.
+**6. Hyperledger Fabric: Design, Develop and Deploy (LFS270):** The Linux Foundation's own Fabric course, covering network design, chaincode and deployment. It is sold with the HFCP exam as a $299 bundle ([Linux Foundation](https://training.linuxfoundation.org/training/hyperledger-fabric-design-develop-and-deploy-lfs270/)).
 
 **For DeFi and Protocol Design:**
 
-**7. DeFi Protocol Design (Uniswap Foundation / a16z resources):** Not a formal certification but a16z crypto has published comprehensive DeFi education resources. Understanding Uniswap V3 mathematics deeply is worth more than most certifications.
+**7. DeFi Protocol Design (Self-Study, Free):** Not a certification. Working through protocol documentation and papers, such as the [Uniswap v3 whitepaper](https://uniswap.org/whitepaper-v3.pdf) on concentrated liquidity, teaches more about DeFi design than most certificates do.
 
-**8. Chainlink Developer Bootcamp (Free):** Official Chainlink developer course: oracle integration, VRF, Automation (Keepers), CCIP. Technical and practical. Certificate upon completion.
+**8. Chainlink Fundamentals (Free):** Chainlink's free, self-paced certification course on how oracles bring outside data on-chain and how its services, including CCIP cross-chain messaging, are used in applications. You get a certificate when you pass ([Chainlink](https://dev.chain.link/certifications/chainlink-fundamentals)).
 
 **For Business and Strategy:**
 
-**9. MIT Sloan Blockchain for Business (Paid, ~$3,200):** 6-week executive education. Covers: blockchain strategy, use case evaluation, implementation planning. Best for executives building business cases.
+**9. MIT Sloan Blockchain Technologies (Paid, $3,850):** Blockchain Technologies: Business Innovation and Application, a 6-week self-paced online course (6–8 hours a week) on blockchain strategy, use-case evaluation and rollout planning. MIT lists the next session as 20 January to 9 March 2027 ([MIT Sloan](https://executive.mit.edu/course/blockchain-technologies/a056g00000URaa7AAD.html)).
 
-**10. Oxford Blockchain Strategy Programme (Paid):** Oxford Saïd Business School. 6-week online program covering: blockchain strategy, tokenomics, regulation, implementation. Certificate upon completion. Strong brand recognition for enterprise contexts.
+**10. Oxford Blockchain Strategy Programme (Paid):** Run online by Oxford Saïd Business School: one orientation week plus six weeks of modules on blockchain strategy and regulation. The last cohort listed on the school's page cost £2,350; check the page for current dates and fees ([Oxford Saïd](https://sbs.ox.ac.uk/programmes/executive-education/online-programmes/oxford-blockchain-strategy-programme)).
 
 **What certifications actually signal:**
-For technical roles: published on-chain work (deployed contracts, GitHub contributions) matters far more than any certification. For business roles: MIT or Oxford blockchain certificates combined with relevant industry experience are meaningful signals.
+For technical roles, work you have published on-chain (deployed contracts, GitHub contributions) matters far more than any certification. For business roles, an MIT or Oxford blockchain certificate means something when it comes with relevant industry experience.
 
 **[BUTTON — PRIMARY] Book a Free Strategy Call →**
 
@@ -228,8 +191,10 @@ For technical roles: published on-chain work (deployed contracts, GitHub contrib
 **Schema:** Article, BreadcrumbList
 **Internal Links:** /blockchain-security-audit/, /smart-contract-testing-best-practices/, /how-to-audit-smart-contract-yourself/
 
+> Reviewed 23 December 2026. The live page is `data/comparisons.js` (slug `smart-contract-vulnerabilities`). Item 1 was reworded and item 10 rewritten: it no longer advises "ERC-20 only", since NFT safe transfers call the recipient too.
+
 **1. Reentrancy**
-Before all state updates, an external call allows the callee to call back into the function. Classic: withdraw() calls the user before zeroing the balance — user re-enters withdraw() repeatedly.
+An external call made before the contract updates its own state lets the callee call back in and act on the stale state. Classic case: withdraw() sends ETH before zeroing the balance, so the recipient re-enters withdraw() and is paid again.
 Prevention: OpenZeppelin ReentrancyGuard. CEI (Checks-Effects-Interactions) pattern.
 
 **2. Integer Overflow/Underflow**
@@ -265,8 +230,8 @@ Prevention: Limit array growth. Use pagination for large iterations. Pull-over-p
 Attacker observes pending transaction in mempool, inserts their own transaction with higher gas to execute first. DEX sandwich attacks are the canonical example.
 Prevention: Commit-reveal scheme. Flashbots bundles. Slippage limits. Private mempool.
 
-**10. Price Impact Manipulation (ERC-777 / Callback Issues)**
-ERC-777 tokens have a transfer hook that calls the recipient before updating balances. Protocols that integrated ERC-777 as if it were ERC-20 were vulnerable to reentrancy via the hook.
-Prevention: Use ERC-20 only in DeFi. Treat any external call as a potential reentrancy vector.
+**10. Token Callback Reentrancy (ERC-777 and Similar Hooks)**
+Some token standards call the sender or recipient during a transfer: ERC-777 hooks, and the onERC721Received and onERC1155Received checks in safe transfers. Protocols that treated such tokens like plain ERC-20 transfers were exposed to reentrancy through the hook.
+Prevention: Treat every token transfer as an external call. Follow Checks-Effects-Interactions, add reentrancy guards to functions that move tokens, and decide explicitly which token behaviours your protocol accepts. OpenZeppelin deprecated its ERC-777 implementation in Contracts 4.9 and removed it in 5.0 ([changelog](https://github.com/OpenZeppelin/openzeppelin-contracts/blob/master/CHANGELOG.md)).
 
 **[BUTTON — PRIMARY] Book a Free Strategy Call →**

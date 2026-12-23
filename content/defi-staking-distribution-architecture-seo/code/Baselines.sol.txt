@@ -1,0 +1,134 @@
+// SPDX-License-Identifier: MIT
+pragma solidity 0.8.28;
+
+import {IERC20} from "@openzeppelin/contracts/token/ERC20/IERC20.sol";
+import {SafeERC20} from "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol";
+import {MerkleProof} from "@openzeppelin/contracts/utils/cryptography/MerkleProof.sol";
+import {Ownable} from "@openzeppelin/contracts/access/Ownable.sol";
+
+/// @notice The 1e18 / `reward / duration` arithmetic used by Synthetix
+/// StakingRewards, kept only to measure its rounding in the tests.
+contract LegacyPrecisionStaking {
+    using SafeERC20 for IERC20;
+    IERC20 public immutable stakingToken;
+    IERC20 public immutable rewardToken;
+    uint256 public periodFinish;
+    uint256 public rewardRate;
+    uint256 public rewardsDuration;
+    uint256 public lastUpdateTime;
+    uint256 public rewardPerTokenStored;
+    uint256 public totalSupply;
+    mapping(address => uint256) public balanceOf;
+    mapping(address => uint256) public userRewardPerTokenPaid;
+    mapping(address => uint256) public rewards;
+
+    constructor(IERC20 s, IERC20 r, uint256 d) {
+        stakingToken = s;
+        rewardToken = r;
+        rewardsDuration = d;
+    }
+
+    function lastTimeRewardApplicable() public view returns (uint256) {
+        return block.timestamp < periodFinish ? block.timestamp : periodFinish;
+    }
+
+    function rewardPerToken() public view returns (uint256) {
+        if (totalSupply == 0) return rewardPerTokenStored;
+        return rewardPerTokenStored + ((lastTimeRewardApplicable() - lastUpdateTime) * rewardRate * 1e18) / totalSupply;
+    }
+
+    function earned(address a) public view returns (uint256) {
+        return (balanceOf[a] * (rewardPerToken() - userRewardPerTokenPaid[a])) / 1e18 + rewards[a];
+    }
+
+    modifier updateReward(address a) {
+        rewardPerTokenStored = rewardPerToken();
+        lastUpdateTime = lastTimeRewardApplicable();
+        if (a != address(0)) {
+            rewards[a] = earned(a);
+            userRewardPerTokenPaid[a] = rewardPerTokenStored;
+        }
+        _;
+    }
+
+    function stake(uint256 amount) external updateReward(msg.sender) {
+        totalSupply += amount;
+        balanceOf[msg.sender] += amount;
+        stakingToken.safeTransferFrom(msg.sender, address(this), amount);
+    }
+
+    /// Anyone can poke the accumulator (any user action does the same).
+    function poke() external updateReward(address(0)) {}
+
+    function notifyRewardAmount(uint256 reward) external updateReward(address(0)) {
+        rewardRate = reward / rewardsDuration;
+        lastUpdateTime = block.timestamp;
+        periodFinish = block.timestamp + rewardsDuration;
+    }
+}
+
+/// @notice Push distribution: loops over every staker. Gas grows with the
+/// number of stakers, which is what the accumulator pattern avoids.
+contract NaivePushDistributor {
+    using SafeERC20 for IERC20;
+    IERC20 public immutable rewardToken;
+    address[] public stakers;
+    mapping(address => uint256) public stakeOf;
+    uint256 public totalStaked;
+
+    constructor(IERC20 r) {
+        rewardToken = r;
+    }
+
+    function setStake(address who, uint256 amount) external {
+        if (stakeOf[who] == 0) stakers.push(who);
+        totalStaked = totalStaked - stakeOf[who] + amount;
+        stakeOf[who] = amount;
+    }
+
+    function distribute(uint256 amount) external {
+        uint256 n = stakers.length;
+        for (uint256 i = 0; i < n; i++) {
+            address who = stakers[i];
+            rewardToken.safeTransfer(who, (amount * stakeOf[who]) / totalStaked);
+        }
+    }
+}
+
+/// @notice Cumulative Merkle rewards: rewards are computed off-chain each
+/// epoch, each leaf holds an account's total earned to date, and a claim pays
+/// the difference from what that account has already claimed.
+contract CumulativeMerkleRewards is Ownable {
+    using SafeERC20 for IERC20;
+    IERC20 public immutable rewardToken;
+    bytes32 public merkleRoot;
+    uint256 public rootEpoch;
+    mapping(address => uint256) public claimed;
+
+    event RootUpdated(uint256 epoch, bytes32 root);
+    event Claimed(address indexed account, uint256 amount);
+
+    error InvalidProof();
+    error NothingToClaim();
+
+    constructor(IERC20 r, address owner_) Ownable(owner_) {
+        rewardToken = r;
+    }
+
+    function setRoot(bytes32 root) external onlyOwner {
+        rootEpoch += 1;
+        merkleRoot = root;
+        emit RootUpdated(rootEpoch, root);
+    }
+
+    function claim(address account, uint256 cumulative, bytes32[] calldata proof) external {
+        // Same leaf encoding as OpenZeppelin's StandardMerkleTree (double hash).
+        bytes32 leaf = keccak256(bytes.concat(keccak256(abi.encode(account, cumulative))));
+        if (!MerkleProof.verifyCalldata(proof, merkleRoot, leaf)) revert InvalidProof();
+        uint256 amount = cumulative - claimed[account];
+        if (amount == 0) revert NothingToClaim();
+        claimed[account] = cumulative;
+        rewardToken.safeTransfer(account, amount);
+        emit Claimed(account, amount);
+    }
+}
