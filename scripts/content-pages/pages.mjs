@@ -885,43 +885,45 @@ export const PAGES = [
     breadcrumb: [
       {
         name: "Home",
-        path: "/"
-      }
+        path: "/",
+      },
     ],
     meta: {
       title: "Hire Blockchain Developers & Dedicated Teams",
-      description: "Hire blockchain developers through a dedicated team or a scoped project. See the roles we cover, how engagements work and what to send to get started."
+      description:
+        "Hire blockchain developers through a dedicated team or a scoped project. See the roles we cover, how engagements work and what to send to get started.",
     },
     imageDir: "hire-blockchain-developers",
     og: "og-hire-blockchain-developers.webp",
     hero: {
       file: "hire-blockchain-developers-engagement-models.webp",
-      alt: "Three ways to hire blockchain developers through ClickMasters: dedicated developer, dedicated team, scoped project"
+      alt: "Three ways to hire blockchain developers through ClickMasters: dedicated developer, dedicated team, scoped project",
     },
     slots: {
-      library: "Existing library grid"
+      library: "Existing library grid",
     },
     images: [
       {
         heading: "Roles and expertise",
         file: "blockchain-developer-roles-and-expertise-map.webp",
-        alt: "Map of blockchain developer roles: smart contracts, Web3 apps, Solana, Polkadot, Fabric, exchanges, startups, security"
+        alt: "Map of blockchain developer roles: smart contracts, Web3 apps, Solana, Polkadot, Fabric, exchanges, startups, security",
       },
       {
         heading: "How hiring with ClickMasters works",
         file: "how-hiring-blockchain-developers-works-four-steps.webp",
-        alt: "Four steps to hire blockchain developers: share requirements, receive a recommendation, review before committing, start work"
+        alt: "Four steps to hire blockchain developers: share requirements, receive a recommendation, review before committing, start work",
       },
       {
         heading: "In-house hire, freelancers or a delivery partner?",
         file: "in-house-vs-freelancer-vs-blockchain-delivery-partner.webp",
-        alt: "Comparison of an in-house blockchain hire, a freelancer and a delivery partner: when each works well and what to watch for"
-      }
-    ]
+        alt: "Comparison of an in-house blockchain hire, a freelancer and a delivery partner: when each works well and what to watch for",
+      },
+    ],
   },
   {
     key: "blockchain-consulting",
-    source: "blockchain-consulting-seo/08-new-blockchain-consulting-page-content.md",
+    source:
+      "blockchain-consulting-seo/08-new-blockchain-consulting-page-content.md",
     h1: "Blockchain Consulting Services for Feasibility",
     path: "/services/blockchain-consulting",
     navLabel: "Blockchain Consulting",
@@ -929,61 +931,65 @@ export const PAGES = [
     breadcrumb: [
       {
         name: "Home",
-        path: "/"
+        path: "/",
       },
       {
         name: "Services",
-        path: "/services"
-      }
+        path: "/services",
+      },
     ],
     meta: {
       title: "Blockchain Consulting Services: Feasibility, Platform & Vendor",
-      description: "Blockchain consulting services for feasibility, platform selection, architecture and vendor evaluation, with written deliverables your team can act on."
+      description:
+        "Blockchain consulting services for feasibility, platform selection, architecture and vendor evaluation, with written deliverables your team can act on.",
     },
     imageDir: "blockchain-consulting",
     og: "blockchain-consulting-services-og.webp",
     hero: {
       file: "blockchain-consulting-services-hero.webp",
-      alt: "Blockchain consulting: feasibility, platform and vendor questions leading to a written recommendation"
+      alt: "Blockchain consulting: feasibility, platform and vendor questions leading to a written recommendation",
     },
     faqHeading: "Questions before engaging",
     ctaLinks: {
-      "View the sample assessment": "#sample-feasibility-assessment-shared-supplier-traceability-records"
+      "View the sample assessment":
+        "#sample-feasibility-assessment-shared-supplier-traceability-records",
     },
     slots: {
-      form: "Existing form"
+      form: "Existing form",
     },
     images: [
       {
         heading: "Which decision are you facing?",
         file: "blockchain-consulting-decision-map.webp",
-        alt: "Decision map pairing five blockchain questions with the consulting deliverable that answers each one"
+        alt: "Decision map pairing five blockchain questions with the consulting deliverable that answers each one",
       },
       {
         heading: "Feasibility assessment",
         file: "blockchain-feasibility-assessment-checks.webp",
-        alt: "Feasibility checks on participants, intermediaries, data integrity, alternatives and adoption leading to a recommendation"
+        alt: "Feasibility checks on participants, intermediaries, data integrity, alternatives and adoption leading to a recommendation",
       },
       {
-        heading: "Sample feasibility assessment: shared supplier traceability records",
+        heading:
+          "Sample feasibility assessment: shared supplier traceability records",
         file: "sample-feasibility-assessment-supplier-traceability.webp",
-        alt: "Fictional supplier traceability assessment comparing central database, permissioned blockchain and hybrid options"
+        alt: "Fictional supplier traceability assessment comparing central database, permissioned blockchain and hybrid options",
       },
       {
         heading: "How an engagement works",
         file: "blockchain-consulting-engagement-process.webp",
-        alt: "Four-step consulting engagement: requirements discussion, agreed scope and terms, assessment, findings review"
+        alt: "Four-step consulting engagement: requirements discussion, agreed scope and terms, assessment, findings review",
       },
       {
         heading: "Consulting, implementation and specialist advice",
         file: "consulting-vs-development-vs-specialist-advice.webp",
-        alt: "Boundaries of blockchain consulting, separate development work, and legal, tax and independent audit specialists"
-      }
-    ]
+        alt: "Boundaries of blockchain consulting, separate development work, and legal, tax and independent audit specialists",
+      },
+    ],
   },
   {
     key: "blockchain-solutions",
-    source: "blockchain-solutions-hub-seo/08-new-blockchain-solutions-hub-content.md",
+    source:
+      "blockchain-solutions-hub-seo/08-new-blockchain-solutions-hub-content.md",
     h1: "Blockchain Solutions by Use Case",
     path: "/solution",
     navLabel: "Blockchain Solutions",
@@ -991,45 +997,47 @@ export const PAGES = [
     breadcrumb: [
       {
         name: "Home",
-        path: "/"
-      }
+        path: "/",
+      },
     ],
     meta: {
       title: "Blockchain Solutions by Use Case & Industry",
-      description: "Find the blockchain solution that fits your business need, industry or project stage, from smart contracts to tokenization, and see when blockchain isn't needed."
+      description:
+        "Find the blockchain solution that fits your business need, industry or project stage, from smart contracts to tokenization, and see when blockchain isn't needed.",
     },
     imageDir: "blockchain-solutions",
     og: "og-blockchain-solutions-by-use-case-industry.webp",
     hero: {
       file: "blockchain-solutions-by-need-industry-and-stage.webp",
-      alt: "Blockchain solutions hub: start from your problem, then browse by business need, industry or project stage"
+      alt: "Blockchain solutions hub: start from your problem, then browse by business need, industry or project stage",
     },
     images: [
       {
         heading: "Find a solution by business need",
         file: "blockchain-solutions-by-business-need-map.webp",
-        alt: "Nine blockchain solution areas by business need, from deciding whether blockchain fits to secure launch"
+        alt: "Nine blockchain solution areas by business need, from deciding whether blockchain fits to secure launch",
       },
       {
         heading: "Find a solution by industry",
         file: "blockchain-solutions-by-industry.webp",
-        alt: "Blockchain use cases by industry: finance, banks, supply chain, healthcare, real estate, insurance, energy, more"
+        alt: "Blockchain use cases by industry: finance, banks, supply chain, healthcare, real estate, insurance, energy, more",
       },
       {
         heading: "Find a solution by project stage",
         file: "blockchain-solutions-by-project-stage-timeline.webp",
-        alt: "Five project stages for blockchain solutions: still deciding, planning, ready to build, launch and production"
+        alt: "Five project stages for blockchain solutions: still deciding, planning, ready to build, launch and production",
       },
       {
         heading: "When blockchain isn't the right tool",
         file: "when-blockchain-isnt-the-right-tool-decision-flow.webp",
-        alt: "Decision flow: four checks showing when a conventional database fits better than a blockchain"
-      }
-    ]
+        alt: "Decision flow: four checks showing when a conventional database fits better than a blockchain",
+      },
+    ],
   },
   {
     key: "blockchain-technologies",
-    source: "blockchain-technologies-hub-seo/08-new-blockchain-technologies-hub-content.md",
+    source:
+      "blockchain-technologies-hub-seo/08-new-blockchain-technologies-hub-content.md",
     h1: "Blockchain Platforms: Compare",
     path: "/technologies",
     navLabel: "Technologies We Work With",
@@ -1037,45 +1045,47 @@ export const PAGES = [
     breadcrumb: [
       {
         name: "Home",
-        path: "/"
-      }
+        path: "/",
+      },
     ],
     meta: {
       title: "Blockchain Platforms Compared: How to Choose",
-      description: "Compare Ethereum, layer 2s, Solana, appchain frameworks and Hyperledger Fabric on security, finality, fees and tooling, and learn how to choose for your project."
+      description:
+        "Compare Ethereum, layer 2s, Solana, appchain frameworks and Hyperledger Fabric on security, finality, fees and tooling, and learn how to choose for your project.",
     },
     imageDir: "blockchain-technologies",
     og: "og-blockchain-platforms-compared.webp",
     hero: {
       file: "blockchain-platform-types-overview.webp",
-      alt: "Four blockchain platform types: Ethereum and layer 2s, other public networks, appchain frameworks, permissioned ledgers"
+      alt: "Four blockchain platform types: Ethereum and layer 2s, other public networks, appchain frameworks, permissioned ledgers",
     },
     images: [
       {
         heading: "Ethereum and Ethereum layer 2s",
         file: "ethereum-layer-2-rollup-settlement-finality.webp",
-        alt: "Base and Arbitrum rollups post data and proofs to Ethereum: soft confirmations, Ethereum finality and withdrawal delays"
+        alt: "Base and Arbitrum rollups post data and proofs to Ethereum: soft confirmations, Ethereum finality and withdrawal delays",
       },
       {
         heading: "Application-specific chain frameworks",
         file: "appchain-frameworks-cosmos-avalanche-polkadot.webp",
-        alt: "Appchain frameworks compared: Cosmos SDK, Avalanche L1s and Polkadot SDK on security source, languages and finality"
+        alt: "Appchain frameworks compared: Cosmos SDK, Avalanche L1s and Polkadot SDK on security source, languages and finality",
       },
       {
         heading: "How to choose a blockchain platform",
         file: "how-to-choose-a-blockchain-platform-seven-steps.webp",
-        alt: "Seven steps to choose a blockchain platform, from confirming you need one to prototyping and planning an exit"
+        alt: "Seven steps to choose a blockchain platform, from confirming you need one to prototyping and planning an exit",
       },
       {
         heading: "How to read throughput, fee and finality claims",
         file: "reading-blockchain-throughput-fee-finality-claims.webp",
-        alt: "How to read blockchain claims: advertised TPS, fee quotes, block time, value locked and platform status vs what to check"
-      }
-    ]
+        alt: "How to read blockchain claims: advertised TPS, fee quotes, block time, value locked and platform status vs what to check",
+      },
+    ],
   },
   {
     key: "smart-contract-audit-process",
-    source: "smart-contract-audit-process-seo/08-new-smart-contract-audit-process-content.md",
+    source:
+      "smart-contract-audit-process-seo/08-new-smart-contract-audit-process-content.md",
     h1: "Smart Contract Audit Process",
     path: "/process/smart-contract-audit-process",
     navLabel: "Blockchain Security Audits",
@@ -1083,53 +1093,52 @@ export const PAGES = [
     breadcrumb: [
       {
         name: "Home",
-        path: "/"
+        path: "/",
       },
       {
         name: "Development Process",
-        path: "/process"
-      }
+        path: "/process",
+      },
     ],
     meta: {
       title: "Smart Contract Audit Process: Steps, Findings & Launch",
-      description: "How the smart contract audit process works, from scope and preparation to manual review, findings, fix review and launch readiness — and what an audit cannot guarantee."
+      description:
+        "How the smart contract audit process works, from scope and preparation to manual review, findings, fix review and launch readiness — and what an audit cannot guarantee.",
     },
     imageDir: "smart-contract-audit-process",
     og: "og-smart-contract-audit-process.webp",
     hero: {
       file: "smart-contract-audit-process-ten-stages.webp",
-      alt: "Ten stages of the smart contract audit process, from scope definition and preparation to the final report and launch"
+      alt: "Ten stages of the smart contract audit process, from scope definition and preparation to the final report and launch",
     },
-    dropLines: [
-      "^[*]Process guide · Last reviewed"
-    ],
+    dropLines: ["^[*]Process guide · Last reviewed"],
     images: [
       {
         heading: "3. Defining the audit scope",
         file: "smart-contract-audit-scope-boundaries.webp",
-        alt: "Audit scope boundaries: reviewed contracts at a fixed commit, trusted dependencies assumed, off-chain systems not covered"
+        alt: "Audit scope boundaries: reviewed contracts at a fixed commit, trusted dependencies assumed, off-chain systems not covered",
       },
       {
         heading: "8. Automated and tool-assisted analysis",
         file: "smart-contract-audit-analysis-techniques-limits.webp",
-        alt: "Smart contract analysis techniques compared: static analysis, fuzzing, invariant testing, symbolic execution and more"
+        alt: "Smart contract analysis techniques compared: static analysis, fuzzing, invariant testing, symbolic execution and more",
       },
       {
         heading: "Factors that determine severity",
         file: "smart-contract-audit-finding-severity-factors.webp",
-        alt: "Factors that set audit finding severity: impact, likelihood, privileges, preconditions, funds at risk and reversibility"
+        alt: "Factors that set audit finding severity: impact, likelihood, privileges, preconditions, funds at risk and reversibility",
       },
       {
         heading: "12. Remediation",
         file: "smart-contract-audit-remediation-finding-status-flow.webp",
-        alt: "Audit finding flow: triage, then fix, mitigate, accept or dispute; fixes are regression-tested and verified in fix review"
+        alt: "Audit finding flow: triage, then fix, mitigate, accept or dispute; fixes are regression-tested and verified in fix review",
       },
       {
         heading: "15. Launch readiness: what must be true before deployment",
         file: "smart-contract-launch-readiness-checks.webp",
-        alt: "Smart contract launch readiness checks beyond the audit: code identity, configuration, keys, multisig, monitoring, response"
-      }
-    ]
+        alt: "Smart contract launch readiness checks beyond the audit: code identity, configuration, keys, multisig, monitoring, response",
+      },
+    ],
   },
   {
     key: "blockchain-development-finance",
@@ -2657,7 +2666,8 @@ export const PAGES = [
   },
   {
     key: "case-study-manufacturing-supply-chain-blockchain",
-    source: "case-study-manufacturing-supply-chain-blockchain-seo/11-page-content.md",
+    source:
+      "case-study-manufacturing-supply-chain-blockchain-seo/11-page-content.md",
     h1: "Automotive Parts Supply Chain: Supplier Traceability on Fabric",
     path: "/case-studies/case-study-manufacturing-supply-chain-blockchain",
     navLabel: "Auto Parts Supply Chain",
@@ -2687,7 +2697,8 @@ export const PAGES = [
   },
   {
     key: "case-study-supply-chain-transparency-coffee",
-    source: "case-study-supply-chain-transparency-coffee-seo/11-page-content.md",
+    source:
+      "case-study-supply-chain-transparency-coffee-seo/11-page-content.md",
     h1: "Specialty Coffee Supply Chain: Single-Origin Traceability on Polygon",
     path: "/case-studies/case-study-supply-chain-transparency-coffee",
     navLabel: "Specialty Coffee Traceability",
@@ -2782,7 +2793,8 @@ export const PAGES = [
   },
   {
     key: "case-study-smart-contract-escrow-real-estate",
-    source: "case-study-smart-contract-escrow-real-estate-seo/11-page-content.md",
+    source:
+      "case-study-smart-contract-escrow-real-estate-seo/11-page-content.md",
     h1: "Smart Contract Escrow for Commercial Real Estate Closings",
     path: "/case-studies/case-study-smart-contract-escrow-real-estate",
     navLabel: "Smart Contract Escrow",
@@ -2887,7 +2899,8 @@ export const PAGES = [
   },
   {
     key: "case-study-luxury-goods-authentication-blockchain",
-    source: "case-study-luxury-goods-authentication-blockchain-seo/11-page-content.md",
+    source:
+      "case-study-luxury-goods-authentication-blockchain-seo/11-page-content.md",
     h1: "Luxury Goods Authentication: Illustrative NFC and NFT Passport Build",
     path: "/case-studies/case-study-luxury-goods-authentication-blockchain",
     navLabel: "Luxury Goods Authentication",
@@ -2917,7 +2930,8 @@ export const PAGES = [
   },
   {
     key: "case-study-blockchain-government-procurement",
-    source: "case-study-blockchain-government-procurement-seo/11-page-content.md",
+    source:
+      "case-study-blockchain-government-procurement-seo/11-page-content.md",
     h1: "Government Procurement on Blockchain: Tamper-Evident Bid Records",
     path: "/case-studies/case-study-blockchain-government-procurement",
     navLabel: "Government Procurement",
@@ -3027,7 +3041,8 @@ export const PAGES = [
   },
   {
     key: "case-study-blockchain-settlement-financial-services",
-    source: "case-study-blockchain-settlement-financial-services-seo/11-page-content.md",
+    source:
+      "case-study-blockchain-settlement-financial-services-seo/11-page-content.md",
     h1: "Blockchain Settlement for Financial Services: Illustrative Case",
     path: "/case-studies/case-study-blockchain-settlement-financial-services",
     navLabel: "Blockchain Settlement (Financial Services)",
@@ -3572,7 +3587,8 @@ export const PAGES = [
   },
   {
     key: "blog-how-blockchain-is-transforming-industries",
-    source: "blog-how-blockchain-is-transforming-industries-seo/11-page-content.md",
+    source:
+      "blog-how-blockchain-is-transforming-industries-seo/11-page-content.md",
     h1: "How Blockchain Development Is Transforming Different Industries",
     path: "/blogs/how-blockchain-is-transforming-industries",
     navLabel: "Blockchain Across Industries",
@@ -3659,7 +3675,8 @@ export const PAGES = [
         alt: "Blockchain development cost factors with example add-ons from ClickMasters cost guides: on-chain logic from an ERC-20 with vesting at $20,000 to $40,000 to a lending protocol at $120,000 to $260,000; each extra chain $10,000 to $25,000; audit from $5,000 to $12,000 for a simple contract to $80,000 to $150,000 or more for a large protocol; SAP integration $40,000 to $100,000; mobile apps $60,000 to $140,000; social login $8,000 to $20,000; KYC compliance $20,000 to $50,000",
       },
       {
-        heading: "Pricing Models: Fixed Price, Time and Materials, Milestones or a Dedicated Team",
+        heading:
+          "Pricing Models: Fixed Price, Time and Materials, Milestones or a Dedicated Team",
         file: "blockchain-development-pricing-models.webp",
         alt: "Four blockchain development pricing models compared: fixed price, where the vendor carries scope risk and which suits a written specification; time and materials, where the client carries the risk and which suits discovery and research; milestone-based, where risk is shared phase by phase and which suits most production builds; and dedicated team, where the client carries the risk and which suits long programmes; recommended pattern is discovery first, then fixed milestones with the audit as its own milestone",
       },
@@ -3682,7 +3699,8 @@ export const PAGES = [
   },
   {
     key: "blog-blockchain-vs-traditional-software-development",
-    source: "blog-blockchain-vs-traditional-software-development-seo/11-page-content.md",
+    source:
+      "blog-blockchain-vs-traditional-software-development-seo/11-page-content.md",
     h1: "Blockchain vs. Traditional Software Development: Key Differences",
     path: "/blogs/blockchain-vs-traditional-software-development",
     navLabel: "Blockchain vs Traditional Development",
@@ -5409,7 +5427,8 @@ export const PAGES = [
         alt: "Crypto payment invoice state machine: awaiting payment moves to confirming when the full amount is seen and to paid when the confirmation rule is met and screening is clear, then the order is released and settled in a separate batch. Branches: partially paid, then underpaid if the window closes short; expired if nothing arrives, then late payment if funds arrive later; on hold when screening needs review, back to paid when cleared; reversed when a reorg drops a transaction counted as paid",
       },
       {
-        heading: "Who Does What: Gateway, Merchant, Exchange, Custodian and Compliance Provider",
+        heading:
+          "Who Does What: Gateway, Merchant, Exchange, Custodian and Compliance Provider",
         file: "crypto-payment-responsibility-split.webp",
         alt: "A typical, not universal, split of crypto payment responsibilities: gateway software quotes, invoices, watches chains and sends webhooks; the merchant sets prices and refund policy, fulfils and keeps books; the exchange or off-ramp converts and pays out and verifies its own customers; the custodian holds keys and signs under policy; the compliance provider supplies screening and identity tools while the obligation stays with the regulated party",
       },
@@ -6297,7 +6316,8 @@ export const PAGES = [
   },
   {
     key: "blog-blockchain-consortium-governance-for-banks",
-    source: "blog-blockchain-consortium-governance-for-banks-seo/11-page-content.md",
+    source:
+      "blog-blockchain-consortium-governance-for-banks-seo/11-page-content.md",
     h1: "Blockchain Consortium Governance for Banks: Operating Models",
     path: "/blogs/blockchain-consortium-governance-for-banks",
     navLabel: "Blockchain Consortium Governance for Banks",
@@ -6324,7 +6344,8 @@ export const PAGES = [
         alt: "Five operating models for bank blockchain networks: a single-bank network with clear accountability, a jointly governed consortium with shared control, a third-party operated network with specialist operations but vendor concentration risk, an industry utility with a neutral regulated operator, and hybrid models that combine elements and need precise role definitions",
       },
       {
-        heading: "Who Owns and Operates the Network: Allocating Responsibilities",
+        heading:
+          "Who Owns and Operates the Network: Allocating Responsibilities",
         file: "bank-consortium-responsibility-allocation.webp",
         alt: "Allocating responsibilities in a bank blockchain consortium across seven roles: the governing body, participating banks, the network operator, validator node operators, infrastructure providers, smart contract administrators, and security and audit, each with named duties written into the rulebook",
       },
@@ -6582,7 +6603,8 @@ export const PAGES = [
     },
     images: [
       {
-        heading: "The Five Exit Routes, in the Order Investors Actually Use Them",
+        heading:
+          "The Five Exit Routes, in the Order Investors Actually Use Them",
         file: "tokenized-real-estate-exit-routes.webp",
         alt: "Five exit routes for tokenized real estate: property sale or refinancing, sponsor buyback windows, transfers between eligible investors, broker-dealer matching and ATS trading, with who must be involved in each",
       },
@@ -6795,9 +6817,7 @@ export const PAGES = [
     path: "/industries",
     navLabel: "Industries",
     kicker: "Who We Serve",
-    breadcrumb: [
-      { name: "Home", path: "/" },
-    ],
+    breadcrumb: [{ name: "Home", path: "/" }],
     meta: {
       title: "Blockchain Solutions by Industry",
       description:
@@ -7249,7 +7269,8 @@ export const PAGES = [
     },
     images: [
       {
-        heading: "How the Checklist Maps to the OWASP Smart Contract Top 10: 2026",
+        heading:
+          "How the Checklist Maps to the OWASP Smart Contract Top 10: 2026",
         file: "security-checklist-owasp-2026-mapping.webp",
         alt: "The 60-point smart contract security checklist mapped to the OWASP Smart Contract Top 10 2026: SC01 access control, checks 1 to 8; SC02 business logic, 9 to 14; SC03 price oracle manipulation, 15 to 19; SC04 flash loan attacks, 20 to 23; SC05 input validation, 24 to 29; SC06 unchecked external calls, 30 to 35; SC07 arithmetic errors, 36 to 39; SC08 reentrancy, 30 to 31; SC09 integer overflow, 36 and 40; SC10 proxy and upgradeability, 41 to 45",
       },
@@ -7574,7 +7595,8 @@ export const PAGES = [
         alt: "US bank digital asset rule changes in 2025 and 2026: OCC Interpretive Letter 1183 removed the non-objection step on 7 March 2025; FDIC FIL-7-2025 removed prior approval on 28 March 2025; the Federal Reserve withdrew its crypto notice letters on 24 April 2025; the agencies issued a joint statement on crypto safekeeping on 14 July 2025; the GENIUS Act became law on 18 July 2025; the Fed sunset its novel activities program on 15 August 2025; OCC letters 1186 and 1188 covered network fees and riskless principal trades in November and December 2025; the FDIC proposed GENIUS standards with a technology-neutral deposit definition on 7 April 2026; the agencies proposed new third-party risk guidance on 11 September 2026; the OCC issued its final GENIUS rule on 21 October 2026; the Act takes effect on 18 January 2027",
       },
       {
-        heading: "Choose the Instrument: Tokenized Deposit, Stablecoin Subsidiary or Partner",
+        heading:
+          "Choose the Instrument: Tokenized Deposit, Stablecoin Subsidiary or Partner",
         file: "tokenized-deposit-vs-stablecoin-subsidiary-vs-partner.webp",
         alt: "Four options for a bank's on-chain dollar: a tokenized deposit stays an insured deposit on the bank's balance sheet, can pay interest and usually moves only among the bank's customers or network; a payment stablecoin needs an approved subsidiary, one-for-one reserves, redemption and AML programs, pays no yield and its reserves get no pass-through insurance; a partner's stablecoin or custody is the fastest route, with vendor risk instead of build risk; waiting keeps a permission map and vendor shortlist current until demand is clear",
       },
@@ -7699,7 +7721,8 @@ export const PAGES = [
         alt: "Critical Tracking Events past the farm gate: a packer assigns a traceability lot code at initial packing and ships it with seven Key Data Elements; the processor records receiving, then transformation, where input lot codes are linked to a new traceability lot code at a new lot code source; the distributor receives and ships without creating a new code; the grocer receives; FDA can ask any of them for records within 24 hours, with a sortable spreadsheet during an outbreak or recall",
       },
       {
-        heading: "What a Shared Ledger Adds to a Traceability Platform, and Where It Doesn't",
+        heading:
+          "What a Shared Ledger Adds to a Traceability Platform, and Where It Doesn't",
         file: "traceability-platform-vs-shared-ledger.webp",
         alt: "A traceability platform compared with a shared ledger: the baseline is ERP and warehouse data, a traceability platform or GS1 EDI and EPCIS exchange; a ledger can add signed proof of what each partner shipped and received, a lot graph that no single company controls, shared rules for corrections and access and one confirmed history for the FDA spreadsheet; it cannot fix wrong lot codes, relabelled cases or suppliers who send nothing, and it adds nothing when one company collects all the records",
       },
@@ -7787,7 +7810,8 @@ export const PAGES = [
   },
   {
     key: "asset-tokenization-multi-tranche-architecture",
-    source: "asset-tokenization-multi-tranche-architecture-seo/11-page-content.md",
+    source:
+      "asset-tokenization-multi-tranche-architecture-seo/11-page-content.md",
     h1: "Multi-Tranche Tokenization: Waterfall Smart Contract Architecture",
     path: "/services/asset-tokenization-multi-tranche-architecture",
     navLabel: "Multi-Tranche Tokenization",
@@ -7819,7 +7843,8 @@ export const PAGES = [
         alt: "Where the waterfall is calculated and paid: the servicer uploads a signed, versioned loan tape; the calculation agent or administrator runs a reproducible waterfall model off-chain and proposes the period's figures and holder entitlements as a hash; the trustee approves and funds exactly the proposed figures in stablecoin; the on-chain distribution contract rejects anything that differs from the proposal, pays principal beyond a class's balance, or writes down a class while a more junior class still has a balance; it stores arrears per class and holders pull their share with a Merkle proof; every step leaves an event log for auditors",
       },
       {
-        heading: "Representing Tranches On-Chain: Separate Tokens or Partitions",
+        heading:
+          "Representing Tranches On-Chain: Separate Tokens or Partitions",
         file: "tranche-token-representation-options.webp",
         alt: "Three ways to represent tranches on-chain, statuses checked 8 December 2026: one permissioned token per tranche using ERC-3643, a final standard, where each class has its own identity checks and transfer rules, our default; one token with partitions for each class following the ERC-1400 pattern, which was never finalized, where wallets may see only one balance; and one ERC-7540 asynchronous vault per tranche, a final standard, for subscriptions and redemptions with the class price set at fulfilment and senior redemptions met first",
       },
@@ -8094,7 +8119,8 @@ export const PAGES = [
         alt: "Faucets, sinks and the reward budget: game revenue from item sales, season passes, marketplace fees and sponsorships flows in, and a fixed share of net revenue becomes the next period's reward budget; the budget is split by the behaviour the game wants and paid out as capped emission per period and per account through faucets such as match rewards, prizes and events; currency leaves through sinks players choose, such as cosmetics, entry fees, seasonal crafting and marketplace fees; the gap between currency created and spent is measured daily. Illustrative example: $100,000 net revenue with 20% set aside funds a $20,000 budget, $2 average across 10,000 players or $0.50 across 40,000, with nothing minted to make up the difference",
       },
       {
-        heading: "Choosing a Currency Model: No Token, Dual Token or Single Token",
+        heading:
+          "Choosing a Currency Model: No Token, Dual Token or Single Token",
         file: "play-to-earn-currency-models-risk-ladder.webp",
         alt: "Four play-to-earn currency models from lowest to highest risk: no token, a soft currency that stays in the game plus tradeable items, which fits most games; an account-bound earned currency that cannot be transferred and is sold only through the game with a fee, the approach Axie announced for bAXS in January 2026; a dual token with a reward or utility token plus a capped governance or premium token, as in SLP and AXS or GST and GMT, where the reward token still inflates unless emission is capped and funded; and a single tradeable token for rewards, purchases and governance, where every reward is sell pressure on the only token",
       },
@@ -8129,7 +8155,8 @@ export const PAGES = [
     },
     images: [
       {
-        heading: "Checks-Effects-Interactions, Reentrancy Guards and Pull Payments",
+        heading:
+          "Checks-Effects-Interactions, Reentrancy Guards and Pull Payments",
         file: "checks-effects-interactions-pull-payments.webp",
         alt: "Checks-effects-interactions in a claim function: first check the amount owed and the caller's permissions, then update the contract's own state by zeroing the balance and reducing the total, and only last make the external token transfer; if the recipient's code calls back in, it finds a zero balance; a reentrancy guard blocks a second entry as the backup; with pull payments the contract records what each address is owed and each recipient claims it, so one reverting recipient only blocks itself instead of the whole payout",
       },
@@ -8209,12 +8236,14 @@ export const PAGES = [
     },
     images: [
       {
-        heading: "Choosing a Pattern: Immutable, UUPS, Transparent, Beacon or Diamond",
+        heading:
+          "Choosing a Pattern: Immutable, UUPS, Transparent, Beacon or Diamond",
         file: "choosing-a-smart-contract-upgrade-pattern.webp",
         alt: "Decision path for a smart contract upgrade pattern: if the logic never needs to change after launch, stay immutable and plan a migration; if many identical instances must upgrade together, use a beacon proxy; for a single upgradeable contract use UUPS by default, or a transparent proxy when upgrade code should live outside every implementation; use an ERC-2535 diamond only when the contract cannot fit under the 24KB size limit; then decide who can upgrade, the timelock delay and how users are told",
       },
       {
-        heading: "Storage Layout: Why Upgrades Corrupt State and How ERC-7201 Prevents It",
+        heading:
+          "Storage Layout: Why Upgrades Corrupt State and How ERC-7201 Prevents It",
         file: "upgradeable-storage-layout-erc7201.webp",
         alt: "Why upgrades corrupt state: with sequential storage, version 1 keeps feeBps in slot 0 and balances in slot 1; a version 2 that inserts a treasury address above them moves every later variable, so balances are read from the wrong slot; with ERC-7201 each module keeps a struct at a slot derived from its name, version 2 adds its withdrawal cap in a new namespace, and the OpenZeppelin validator rejects an inserted variable before deployment",
       },
@@ -8619,7 +8648,8 @@ export const PAGES = [
         alt: "What social recovery protects against: a lost, broken or reset phone and a lost seed phrase or backup, yes; colluding or hacked guardians, partly, because the delay and alerts give the owner time to cancel; a stolen signing key, not on its own, because a thief can drain the account at once and cancel the recovery, so spending limits and a delay on large transfers are needed; a transaction the owner was tricked into approving, no; and guardians who cannot be reached, no",
       },
       {
-        heading: "Recovery Architectures: Custom Account, Safe, ERC-7579 or EIP-7702",
+        heading:
+          "Recovery Architectures: Custom Account, Safe, ERC-7579 or EIP-7702",
         file: "social-recovery-wallet-architectures.webp",
         alt: "Four places social recovery logic can live: a custom ERC-4337 account with guardians written into its own contract, for flows no module offers, where all the code is new to audit; a Safe account with a recovery module such as Candide's module or Safe's recoverer with a delay, an existing audited path; an ERC-7579 modular account with an installed recovery module such as email recovery, so recovery methods can be swapped, though ERC-7579 is still a draft; and an EIP-7702 delegated address that keeps its existing address and gains guardians, but whose original private key keeps full control",
       },
@@ -8667,7 +8697,8 @@ export const PAGES = [
   },
   {
     key: "blockchain-development-company-fort-collins",
-    source: "blockchain-development-company-fort-collins-seo/11-page-content.md",
+    source:
+      "blockchain-development-company-fort-collins-seo/11-page-content.md",
     h1: "Blockchain Development Company for Fort Collins: Agtech Records",
     path: "/services/blockchain-development-company-fort-collins",
     navLabel: "Blockchain Development in Fort Collins",
@@ -8678,7 +8709,8 @@ export const PAGES = [
     ],
     meta: {
       title: "Fort Collins Blockchain Development Company",
-      description: "Remote blockchain development for Fort Collins research, manufacturing, agtech and clean energy teams: shared records, Colorado rules, no local office.",
+      description:
+        "Remote blockchain development for Fort Collins research, manufacturing, agtech and clean energy teams: shared records, Colorado rules, no local office.",
     },
     imageDir: "blockchain-development-company-fort-collins",
     og: "og-blockchain-development-company-fort-collins.webp",
@@ -8717,7 +8749,8 @@ export const PAGES = [
     ],
     meta: {
       title: "Huntsville Blockchain Development Company",
-      description: "Remote blockchain development for Huntsville aerospace, defense supplier and research teams: part traceability, CUI kept off-chain, no local office.",
+      description:
+        "Remote blockchain development for Huntsville aerospace, defense supplier and research teams: part traceability, CUI kept off-chain, no local office.",
     },
     imageDir: "blockchain-development-company-huntsville",
     og: "og-blockchain-development-company-huntsville.webp",
@@ -8756,7 +8789,8 @@ export const PAGES = [
     ],
     meta: {
       title: "Shreveport Blockchain Development Company",
-      description: "Remote blockchain development for Shreveport-Bossier gas, healthcare and freight teams: royalty records, PHI kept off-chain, no local office.",
+      description:
+        "Remote blockchain development for Shreveport-Bossier gas, healthcare and freight teams: royalty records, PHI kept off-chain, no local office.",
     },
     imageDir: "blockchain-development-company-shreveport",
     og: "og-blockchain-development-company-shreveport.webp",
@@ -8795,7 +8829,8 @@ export const PAGES = [
     ],
     meta: {
       title: "Laredo Blockchain Development Company",
-      description: "Remote blockchain development for Laredo importers, carriers and forwarders: shared cross-border shipment records, USMCA origin files, no local office.",
+      description:
+        "Remote blockchain development for Laredo importers, carriers and forwarders: shared cross-border shipment records, USMCA origin files, no local office.",
     },
     imageDir: "blockchain-development-company-laredo",
     og: "og-blockchain-development-company-laredo.webp",
@@ -8823,7 +8858,8 @@ export const PAGES = [
   },
   {
     key: "blockchain-development-company-corpus-christi",
-    source: "blockchain-development-company-corpus-christi-seo/11-page-content.md",
+    source:
+      "blockchain-development-company-corpus-christi-seo/11-page-content.md",
     h1: "Blockchain Development Company for Corpus Christi: Export Records",
     path: "/services/blockchain-development-company-corpus-christi",
     navLabel: "Blockchain Development in Corpus Christi",
@@ -8834,7 +8870,8 @@ export const PAGES = [
     ],
     meta: {
       title: "Corpus Christi Blockchain Development Company",
-      description: "Remote blockchain development for Corpus Christi crude and LNG exporters and terminals: shared cargo records, inspection evidence, no local office.",
+      description:
+        "Remote blockchain development for Corpus Christi crude and LNG exporters and terminals: shared cargo records, inspection evidence, no local office.",
     },
     imageDir: "blockchain-development-company-corpus-christi",
     og: "og-blockchain-development-company-corpus-christi.webp",
@@ -8844,7 +8881,8 @@ export const PAGES = [
     },
     images: [
       {
-        heading: "Where Blockchain Fits in the Corpus Christi Energy Port Economy",
+        heading:
+          "Where Blockchain Fits in the Corpus Christi Energy Port Economy",
         file: "corpus-christi-energy-port-blockchain-fit.webp",
         alt: "Corpus Christi energy port economy and where a shared ledger fits, from public data checked 10 December 2026: the Port of Corpus Christi reports 203.4 million tons moved through the ship channel in 2025, of which 127.4 million tons were crude oil, and LNG exports grew 15.4 percent to 18.6 million tons; BLS counts 26.7 thousand of the metro's 203.5 thousand nonfarm jobs in mining, logging and construction in October 2026 (preliminary); fits are crude export cargo records, LNG cargo records with methane evidence, refinery and petrochemical custody transfers and buyer emissions requests; an inspection portal or database is better when one company holds every record",
       },
@@ -8873,7 +8911,8 @@ export const PAGES = [
     ],
     meta: {
       title: "Knoxville Blockchain Development Company",
-      description: "Remote blockchain development for Knoxville nuclear suppliers and manufacturers: shared quality records, dedication evidence, no local office.",
+      description:
+        "Remote blockchain development for Knoxville nuclear suppliers and manufacturers: shared quality records, dedication evidence, no local office.",
     },
     imageDir: "blockchain-development-company-knoxville",
     og: "og-blockchain-development-company-knoxville.webp",
@@ -8912,7 +8951,8 @@ export const PAGES = [
     ],
     meta: {
       title: "Chattanooga Blockchain Development Company",
-      description: "Remote blockchain development for Chattanooga carriers, shippers and cargo insurers: shared freight claim records, salvage trails, no local office.",
+      description:
+        "Remote blockchain development for Chattanooga carriers, shippers and cargo insurers: shared freight claim records, salvage trails, no local office.",
     },
     imageDir: "blockchain-development-company-chattanooga",
     og: "og-blockchain-development-company-chattanooga.webp",
@@ -8951,7 +8991,8 @@ export const PAGES = [
     ],
     meta: {
       title: "Tallahassee Blockchain Development Company",
-      description: "Remote blockchain development for Tallahassee firms that act for Florida agencies: public records request and transfer trails, no local office.",
+      description:
+        "Remote blockchain development for Tallahassee firms that act for Florida agencies: public records request and transfer trails, no local office.",
     },
     imageDir: "blockchain-development-company-tallahassee",
     og: "og-blockchain-development-company-tallahassee.webp",
@@ -8979,7 +9020,8 @@ export const PAGES = [
   },
   {
     key: "blockchain-development-company-fort-lauderdale",
-    source: "blockchain-development-company-fort-lauderdale-seo/11-page-content.md",
+    source:
+      "blockchain-development-company-fort-lauderdale-seo/11-page-content.md",
     h1: "Blockchain Development Company for Fort Lauderdale: Vessel Records",
     path: "/services/blockchain-development-company-fort-lauderdale",
     navLabel: "Blockchain Development in Fort Lauderdale",
@@ -8987,40 +9029,41 @@ export const PAGES = [
     breadcrumb: [
       {
         name: "Home",
-        path: "/"
+        path: "/",
       },
       {
         name: "Services",
-        path: "/services"
-      }
+        path: "/services",
+      },
     ],
     meta: {
       title: "Blockchain Development in Fort Lauderdale, FL",
-      description: "Remote blockchain development for Fort Lauderdale yacht brokers, yards and lenders: one shared vessel record from listing to closing, no local office."
+      description:
+        "Remote blockchain development for Fort Lauderdale yacht brokers, yards and lenders: one shared vessel record from listing to closing, no local office.",
     },
     imageDir: "blockchain-development-company-fort-lauderdale",
     og: "og-blockchain-development-company-fort-lauderdale.webp",
     hero: {
       file: "blockchain-development-fort-lauderdale-overview.webp",
-      alt: "Blockchain development for Fort Lauderdale-area yacht brokers, boat dealers, yards, marine surveyors and marine lenders, delivered remotely by an engineering firm with no local office that is not a yacht broker, marine surveyor, documentation agent, escrow agent or law firm: one shared, tamper-evident record per vessel linking its documentation or title status, liens, survey, refit work and closing, signed by each party; documents, prices and owners' names stay in your systems"
+      alt: "Blockchain development for Fort Lauderdale-area yacht brokers, boat dealers, yards, marine surveyors and marine lenders, delivered remotely by an engineering firm with no local office that is not a yacht broker, marine surveyor, documentation agent, escrow agent or law firm: one shared, tamper-evident record per vessel linking its documentation or title status, liens, survey, refit work and closing, signed by each party; documents, prices and owners' names stay in your systems",
     },
     images: [
       {
         heading: "Where Blockchain Fits in the Fort Lauderdale Economy",
         file: "fort-lauderdale-economy-blockchain-fit.webp",
-        alt: "Fort Lauderdale economy and where a shared vessel record fits, from public data checked 10 December 2026: BLS counts 919.3 thousand nonfarm jobs in the Fort Lauderdale metropolitan division (Broward County) in October 2026 (preliminary), 200.7 thousand of them in trade, transportation and utilities, the largest supersector; Broward County boat dealers had 1,877 jobs in 2025 with a location quotient of 8.97; Port Everglades reports 5,383,972 cruise passengers in fiscal year 2026 (preliminary); fits are brokers and dealers, surveyors, yards and lenders; port, cruise and fuel records stay off this design; a single brokerage's own file is better when it holds every document"
+        alt: "Fort Lauderdale economy and where a shared vessel record fits, from public data checked 10 December 2026: BLS counts 919.3 thousand nonfarm jobs in the Fort Lauderdale metropolitan division (Broward County) in October 2026 (preliminary), 200.7 thousand of them in trade, transportation and utilities, the largest supersector; Broward County boat dealers had 1,877 jobs in 2025 with a location quotient of 8.97; Port Everglades reports 5,383,972 cruise passengers in fiscal year 2026 (preliminary); fits are brokers and dealers, surveyors, yards and lenders; port, cruise and fuel records stay off this design; a single brokerage's own file is better when it holds every document",
       },
       {
         heading: "One Vessel, One Record From Listing to Closing",
         file: "vessel-record-ledger-fort-lauderdale.webp",
-        alt: "How one shared record follows a used yacht through a sale in five steps: the listing broker opens a record with the official number or hull identification number; the party that orders the abstract of title or state title search records its fingerprint and the open liens, since only listed instruments are filed and recorded at the National Vessel Documentation Center under 46 CFR 67.200; the surveyor records a fingerprint of the report and who received it; yards sign work orders, invoices and releases; and the closing agent or broker records the bill of sale, closing statement, lien satisfactions and filing references; documents, prices and owners' names stay where they are, and a ledger does not decide whether a title is clear"
+        alt: "How one shared record follows a used yacht through a sale in five steps: the listing broker opens a record with the official number or hull identification number; the party that orders the abstract of title or state title search records its fingerprint and the open liens, since only listed instruments are filed and recorded at the National Vessel Documentation Center under 46 CFR 67.200; the surveyor records a fingerprint of the report and who received it; yards sign work orders, invoices and releases; and the closing agent or broker records the bill of sale, closing statement, lien satisfactions and filing references; documents, prices and owners' names stay where they are, and a ledger does not decide whether a title is clear",
       },
       {
         heading: "Federal and Florida Rules That Shape the Design",
         file: "fort-lauderdale-vessel-blockchain-rules-2026.webp",
-        alt: "Federal and Florida rules that shape a blockchain design for vessel records, checked 10 December 2026: 46 CFR part 67 sets Coast Guard documentation from five net tons, bills of sale on change of ownership and the instruments filed at the National Vessel Documentation Center, so the record keeps filing references and never replaces the Center's record; Florida Statutes chapter 328 titles undocumented vessels within 30 days of a transfer and gives marinas a possessory lien; the Yacht and Ship Brokers' Act, chapter 326, licenses brokers for yachts over 32 feet and requires a trust account and an itemized closing statement; Chapter 560 adds payment stablecoin issuer licensing from 1 October 2026, which matters only if a project adds token payments; not legal or maritime advice"
-      }
-    ]
+        alt: "Federal and Florida rules that shape a blockchain design for vessel records, checked 10 December 2026: 46 CFR part 67 sets Coast Guard documentation from five net tons, bills of sale on change of ownership and the instruments filed at the National Vessel Documentation Center, so the record keeps filing references and never replaces the Center's record; Florida Statutes chapter 328 titles undocumented vessels within 30 days of a transfer and gives marinas a possessory lien; the Yacht and Ship Brokers' Act, chapter 326, licenses brokers for yachts over 32 feet and requires a trust account and an itemized closing statement; Chapter 560 adds payment stablecoin issuer licensing from 1 October 2026, which matters only if a project adds token payments; not legal or maritime advice",
+      },
+    ],
   },
   {
     key: "blockchain-development-company-augusta",
@@ -9032,44 +9075,47 @@ export const PAGES = [
     breadcrumb: [
       {
         name: "Home",
-        path: "/"
+        path: "/",
       },
       {
         name: "Services",
-        path: "/services"
-      }
+        path: "/services",
+      },
     ],
     meta: {
       title: "Augusta Blockchain Development Company",
-      description: "Remote blockchain development for Augusta hospitals, clinics and firms: shared security incident and breach notice records, no local office."
+      description:
+        "Remote blockchain development for Augusta hospitals, clinics and firms: shared security incident and breach notice records, no local office.",
     },
     imageDir: "blockchain-development-company-augusta",
     og: "og-blockchain-development-company-augusta.webp",
     hero: {
       file: "blockchain-development-augusta-overview.webp",
-      alt: "Blockchain development for Augusta-area hospitals, physician practices, accounting and tax firms, manufacturers and their IT and security providers, delivered remotely by an engineering firm with no local office that is not an incident response firm, forensic examiner or breach counsel and holds no security clearances: one shared, tamper-evident record per security incident linking the first alert, each evidence hand-off, the discovery date, the risk assessment and every notice sent; logs, evidence and patient or customer data stay in your own systems"
+      alt: "Blockchain development for Augusta-area hospitals, physician practices, accounting and tax firms, manufacturers and their IT and security providers, delivered remotely by an engineering firm with no local office that is not an incident response firm, forensic examiner or breach counsel and holds no security clearances: one shared, tamper-evident record per security incident linking the first alert, each evidence hand-off, the discovery date, the risk assessment and every notice sent; logs, evidence and patient or customer data stay in your own systems",
     },
     images: [
       {
         heading: "Where Blockchain Fits in the Augusta Economy",
         file: "augusta-economy-blockchain-fit.webp",
-        alt: "Augusta economy and where a shared incident record fits, from public data checked 10 December 2026: BLS counts 255.2 thousand nonfarm jobs in the Augusta-Richmond County GA-SC metro area in October 2026 (preliminary), 41.4 thousand of them in education and health services; healthcare practitioner and technical occupations were 7.9 percent of local employment in May 2025 against 6.3 percent nationally; privately owned hospitals in Richmond County averaged 10,622 jobs in 2025 with a location quotient of 2.85; fits are hospitals, physician practices and their vendors, accounting and tax firms, and manufacturers; write-once storage is better when one organization runs the whole response"
+        alt: "Augusta economy and where a shared incident record fits, from public data checked 10 December 2026: BLS counts 255.2 thousand nonfarm jobs in the Augusta-Richmond County GA-SC metro area in October 2026 (preliminary), 41.4 thousand of them in education and health services; healthcare practitioner and technical occupations were 7.9 percent of local employment in May 2025 against 6.3 percent nationally; privately owned hospitals in Richmond County averaged 10,622 jobs in 2025 with a location quotient of 2.85; fits are hospitals, physician practices and their vendors, accounting and tax firms, and manufacturers; write-once storage is better when one organization runs the whole response",
       },
       {
         heading: "One Incident, One Record From First Alert to Notice",
         file: "security-incident-record-ledger-augusta.webp",
-        alt: "How one shared record follows a security incident in five steps: the security provider records a hash of the first alert and its time; each evidence hand-off is recorded with the evidence fingerprint, signed by sender and receiver; the privacy officer records the discovery date and a hash of the note explaining it; counsel records that the HIPAA risk assessment was completed and when; and each notice, from a business associate, to individuals, to HHS, to the media or to a state, is recorded with its date, within 60 calendar days of discovery under 45 CFR 164.404 and 164.410; logs, images and patient data stay where they are, and a ledger does not decide whether an incident is a breach"
+        alt: "How one shared record follows a security incident in five steps: the security provider records a hash of the first alert and its time; each evidence hand-off is recorded with the evidence fingerprint, signed by sender and receiver; the privacy officer records the discovery date and a hash of the note explaining it; counsel records that the HIPAA risk assessment was completed and when; and each notice, from a business associate, to individuals, to HHS, to the media or to a state, is recorded with its date, within 60 calendar days of discovery under 45 CFR 164.404 and 164.410; logs, images and patient data stay where they are, and a ledger does not decide whether an incident is a breach",
       },
       {
-        heading: "Federal, Georgia and South Carolina Rules That Shape the Design",
+        heading:
+          "Federal, Georgia and South Carolina Rules That Shape the Design",
         file: "augusta-incident-record-blockchain-rules-2026.webp",
-        alt: "Federal, Georgia and South Carolina rules that shape a blockchain design for security incident records, checked 10 December 2026: the HIPAA Breach Notification Rule, 45 CFR 164.400 to 164.414, sets notice within 60 calendar days of discovery; SEC Form 8-K Item 1.05 requires disclosure within four business days of a materiality determination; the FTC Safeguards Rule requires notice to the FTC within 30 days for events involving 500 or more consumers; CIRCIA reporting waits for a final rule; Georgia's breach statute, O.C.G.A. 10-1-912, covers information brokers and state and local agencies; South Carolina's, S.C. Code 39-1-90, covers persons conducting business in the state; not legal advice"
-      }
-    ]
+        alt: "Federal, Georgia and South Carolina rules that shape a blockchain design for security incident records, checked 10 December 2026: the HIPAA Breach Notification Rule, 45 CFR 164.400 to 164.414, sets notice within 60 calendar days of discovery; SEC Form 8-K Item 1.05 requires disclosure within four business days of a materiality determination; the FTC Safeguards Rule requires notice to the FTC within 30 days for events involving 500 or more consumers; CIRCIA reporting waits for a final rule; Georgia's breach statute, O.C.G.A. 10-1-912, covers information brokers and state and local agencies; South Carolina's, S.C. Code 39-1-90, covers persons conducting business in the state; not legal advice",
+      },
+    ],
   },
   {
     key: "blockchain-development-company-west-palm-beach",
-    source: "blockchain-development-company-west-palm-beach-seo/11-page-content.md",
+    source:
+      "blockchain-development-company-west-palm-beach-seo/11-page-content.md",
     h1: "Blockchain Development Company for West Palm Beach: Fund Records",
     path: "/services/blockchain-development-company-west-palm-beach",
     navLabel: "Blockchain Development in West Palm Beach",
@@ -9077,40 +9123,41 @@ export const PAGES = [
     breadcrumb: [
       {
         name: "Home",
-        path: "/"
+        path: "/",
       },
       {
         name: "Services",
-        path: "/services"
-      }
+        path: "/services",
+      },
     ],
     meta: {
       title: "Blockchain Development in West Palm Beach, FL",
-      description: "Remote blockchain development for West Palm Beach family offices, trustees and fund managers: one shared record per fund commitment, no local office."
+      description:
+        "Remote blockchain development for West Palm Beach family offices, trustees and fund managers: one shared record per fund commitment, no local office.",
     },
     imageDir: "blockchain-development-company-west-palm-beach",
     og: "og-blockchain-development-company-west-palm-beach.webp",
     hero: {
       file: "blockchain-development-west-palm-beach-overview.webp",
-      alt: "Blockchain development for West Palm Beach-area family offices, wealth managers, trustees and the fund managers they invest with, delivered remotely by an engineering firm with no local office that is not an investment adviser, fund administrator, trust company or custodian: one shared, tamper-evident record per fund commitment linking each capital call notice as sent and as received, the wire instruction check, the trustee's approval, the funding and the distributions and statements that follow; amounts, names and account details stay in your systems"
+      alt: "Blockchain development for West Palm Beach-area family offices, wealth managers, trustees and the fund managers they invest with, delivered remotely by an engineering firm with no local office that is not an investment adviser, fund administrator, trust company or custodian: one shared, tamper-evident record per fund commitment linking each capital call notice as sent and as received, the wire instruction check, the trustee's approval, the funding and the distributions and statements that follow; amounts, names and account details stay in your systems",
     },
     images: [
       {
         heading: "Where Blockchain Fits in the West Palm Beach Economy",
         file: "west-palm-beach-economy-blockchain-fit.webp",
-        alt: "West Palm Beach economy and where a shared commitment record fits, from public data checked 10 December 2026: BLS counts 708.9 thousand nonfarm jobs in the West Palm Beach metropolitan division (Palm Beach County) in October 2026 (preliminary), 139.5 thousand of them in professional and business services, the largest supersector; Palm Beach County's securities, commodity contracts and investments industry had a location quotient of 1.87 in 2025 and average annual pay of $410,105; fits are family offices and wealth managers, trustees and fund administrators; aerospace and healthcare records stay off this design; an administrator's portal is better when it is the only channel"
+        alt: "West Palm Beach economy and where a shared commitment record fits, from public data checked 10 December 2026: BLS counts 708.9 thousand nonfarm jobs in the West Palm Beach metropolitan division (Palm Beach County) in October 2026 (preliminary), 139.5 thousand of them in professional and business services, the largest supersector; Palm Beach County's securities, commodity contracts and investments industry had a location quotient of 1.87 in 2025 and average annual pay of $410,105; fits are family offices and wealth managers, trustees and fund administrators; aerospace and healthcare records stay off this design; an administrator's portal is better when it is the only channel",
       },
       {
         heading: "One Commitment, One Record From Capital Call to Distribution",
         file: "capital-call-commitment-record-west-palm-beach.webp",
-        alt: "How one shared record follows an investor's commitment to a private fund in six steps: the family office or trustee opens a record with a commitment reference; the fund manager or administrator records the fingerprint of each capital call notice as sent and the investor's side records the fingerprint as received, so a mismatch shows before anyone acts; the person who confirms the wire instructions by calling a number already on file records who checked and when; the trustee or committee signs an approval naming the notice; the bank payment reference and the fund's receipt are recorded; distributions, statements and tax documents are recorded by fingerprint and date; amounts, names, account details and money stay off the ledger, and a ledger does not decide whether a notice is genuine"
+        alt: "How one shared record follows an investor's commitment to a private fund in six steps: the family office or trustee opens a record with a commitment reference; the fund manager or administrator records the fingerprint of each capital call notice as sent and the investor's side records the fingerprint as received, so a mismatch shows before anyone acts; the person who confirms the wire instructions by calling a number already on file records who checked and when; the trustee or committee signs an approval naming the notice; the bank payment reference and the fund's receipt are recorded; distributions, statements and tax documents are recorded by fingerprint and date; amounts, names, account details and money stay off the ledger, and a ledger does not decide whether a notice is genuine",
       },
       {
         heading: "Federal and Florida Rules That Shape the Design",
         file: "west-palm-beach-family-office-blockchain-rules-2026.webp",
-        alt: "Federal and Florida rules that shape a blockchain design for fund commitment records, checked 10 December 2026: the SEC family office rule, 17 CFR 275.202(a)(11)(G)-1, says a family office with only family clients that does not hold itself out to the public is not an investment adviser; the SEC custody rule, 17 CFR 275.206(4)-2, keeps client funds with a qualified custodian and has audited pooled funds distribute statements within 120 days, so money stays with banks; the Florida Family Trust Company Act, chapter 662, requires fiduciary books kept separate and bars fiduciary services to the public; Chapter 560 adds payment stablecoin issuer licensing from 1 October 2026, which matters only if a project adds token payments; not legal, tax or investment advice"
-      }
-    ]
+        alt: "Federal and Florida rules that shape a blockchain design for fund commitment records, checked 10 December 2026: the SEC family office rule, 17 CFR 275.202(a)(11)(G)-1, says a family office with only family clients that does not hold itself out to the public is not an investment adviser; the SEC custody rule, 17 CFR 275.206(4)-2, keeps client funds with a qualified custodian and has audited pooled funds distribute statements within 120 days, so money stays with banks; the Florida Family Trust Company Act, chapter 662, requires fiduciary books kept separate and bars fiduciary services to the public; Chapter 560 adds payment stablecoin issuer licensing from 1 October 2026, which matters only if a project adds token payments; not legal, tax or investment advice",
+      },
+    ],
   },
   {
     key: "blockchain-private-equity-venture-capital",
@@ -9122,40 +9169,43 @@ export const PAGES = [
     breadcrumb: [
       {
         name: "Home",
-        path: "/"
+        path: "/",
       },
       {
         name: "Services",
-        path: "/services"
-      }
+        path: "/services",
+      },
     ],
     meta: {
       title: "Private Equity and VC Fund Tokenization",
-      description: "Private equity fund tokenization for PE and VC managers: feeder-fund tokens, an LP register your administrator keeps, holder caps and transfer rules."
+      description:
+        "Private equity fund tokenization for PE and VC managers: feeder-fund tokens, an LP register your administrator keeps, holder caps and transfer rules.",
     },
     imageDir: "blockchain-private-equity-venture-capital",
     og: "og-blockchain-private-equity-venture-capital.webp",
     hero: {
       file: "pe-vc-fund-tokenization-lp-register.webp",
-      alt: "Private equity and venture capital fund tokenization: LP interests in a fund, or in a feeder vehicle that invests in it, issued as tokens, with four parts around the fund interest token: the administrator's LP register that maps wallets to investors and stays the official record; eligibility checks for accredited investors and qualified purchasers with expiry dates; transfer rules where the GP approves each transfer between investors, investors are counted against the holder cap and counted transfers stay within an annual budget; and record-date snapshots for distributions, consents and K-1 data; the token changes how interests are recorded, not their legal or tax position"
+      alt: "Private equity and venture capital fund tokenization: LP interests in a fund, or in a feeder vehicle that invests in it, issued as tokens, with four parts around the fund interest token: the administrator's LP register that maps wallets to investors and stays the official record; eligibility checks for accredited investors and qualified purchasers with expiry dates; transfer rules where the GP approves each transfer between investors, investors are counted against the holder cap and counted transfers stay within an annual budget; and record-date snapshots for distributions, consents and K-1 data; the token changes how interests are recorded, not their legal or tax position",
     },
     images: [
       {
-        heading: "Fund Structures: Feeder Vehicle, Share Class or Direct Interests",
+        heading:
+          "Fund Structures: Feeder Vehicle, Share Class or Direct Interests",
         file: "pe-vc-fund-token-structures.webp",
-        alt: "Three ways to tokenize a private equity or venture capital fund: a tokenized feeder vehicle, where a separate feeder invests in the main fund, the main fund sees one investor and its documents and administrator stay as they are, while the feeder needs its own register, eligibility rules, holder count and tax reporting; a tokenized class of the main fund beside conventional classes, with one register for two record formats reconciled daily; and direct tokenization of every LP interest from the first close, where the ledger is part of the main record and every LP needs a wallet or a custodian; tokens work cleanly for fully funded interests, so unfunded commitments and capital calls stay with the administrator"
+        alt: "Three ways to tokenize a private equity or venture capital fund: a tokenized feeder vehicle, where a separate feeder invests in the main fund, the main fund sees one investor and its documents and administrator stay as they are, while the feeder needs its own register, eligibility rules, holder count and tax reporting; a tokenized class of the main fund beside conventional classes, with one register for two record formats reconciled daily; and direct tokenization of every LP interest from the first close, where the ledger is part of the main record and every LP needs a wallet or a custodian; tokens work cleanly for fully funded interests, so unfunded commitments and capital calls stay with the administrator",
       },
       {
-        heading: "Transfer Rules in the Token: Eligibility, Holder Counts and PTP Limits",
+        heading:
+          "Transfer Rules in the Token: Eligibility, Holder Counts and PTP Limits",
         file: "pe-vc-fund-token-transfer-rules.webp",
-        alt: "How a fund interest token checks a transfer between two investors in five steps: the seller requests the transfer; the GP approves it under the partnership agreement; the contract checks that the buyer's wallet is on the administrator's register with a current accredited investor or qualified purchaser check; it counts investors, not wallets, against the holder cap counsel set, 100 for a 3(c)(1) fund or 250 for a qualifying venture capital fund up to $12 million; and it counts the transfer against the annual budget for the 2% publicly traded partnership safe harbor unless it is excluded, such as a transfer at death or between family members, with the reason recorded by hash; look-through counts and the 25% plan asset test are run off-chain by the administrator and counsel"
+        alt: "How a fund interest token checks a transfer between two investors in five steps: the seller requests the transfer; the GP approves it under the partnership agreement; the contract checks that the buyer's wallet is on the administrator's register with a current accredited investor or qualified purchaser check; it counts investors, not wallets, against the holder cap counsel set, 100 for a 3(c)(1) fund or 250 for a qualifying venture capital fund up to $12 million; and it counts the transfer against the annual budget for the 2% publicly traded partnership safe harbor unless it is excluded, such as a transfer at death or between family members, with the reason recorded by hash; look-through counts and the 25% plan asset test are run off-chain by the administrator and counsel",
       },
       {
         heading: "LP Onboarding and the Fund Register",
         file: "pe-vc-lp-onboarding-fund-register.webp",
-        alt: "LP onboarding and the fund register in six steps: subscription documents, questionnaire and tax forms signed by the investor; KYC, AML and sanctions screening by the administrator or compliance team; eligibility evidence, or the Rule 506(c) minimum-investment representation and digital attestation kept as a record; a wallet linked by signature or held by a qualified custodian; units issued after funds clear on the GP's closing instruction; and the register of investor IDs, classes, units and tax data with personal data encrypted off-chain, reconciled daily against the chain with transfers stopped on any difference, and record-date snapshots for distributions, consents, LPAC votes and K-1 allocations"
-      }
-    ]
+        alt: "LP onboarding and the fund register in six steps: subscription documents, questionnaire and tax forms signed by the investor; KYC, AML and sanctions screening by the administrator or compliance team; eligibility evidence, or the Rule 506(c) minimum-investment representation and digital attestation kept as a record; a wallet linked by signature or held by a qualified custodian; units issued after funds clear on the GP's closing instruction; and the register of investor IDs, classes, units and tax data with personal data encrypted off-chain, reconciled daily against the chain with transfers stopped on any difference, and record-date snapshots for distributions, consents, LPAC votes and K-1 allocations",
+      },
+    ],
   },
   {
     key: "blockchain-data-marketplace-platform",
@@ -9167,40 +9217,43 @@ export const PAGES = [
     breadcrumb: [
       {
         name: "Home",
-        path: "/"
+        path: "/",
       },
       {
         name: "Services",
-        path: "/services"
-      }
+        path: "/services",
+      },
     ],
     meta: {
       title: "Blockchain Data Marketplace Development",
-      description: "Blockchain data marketplace development: dataset licences and stablecoin payments on-chain, compute-to-data access, personal data kept off the chain."
+      description:
+        "Blockchain data marketplace development: dataset licences and stablecoin payments on-chain, compute-to-data access, personal data kept off the chain.",
     },
     imageDir: "blockchain-data-marketplace-platform",
     og: "og-blockchain-data-marketplace-platform.webp",
     hero: {
       file: "blockchain-data-marketplace-licences-hub.webp",
-      alt: "Blockchain data marketplace development: a shared ledger records four things, listings with a dataset manifest hash and licence terms hash, time-limited licences paid in a stablecoin, key release or compute jobs that run only after a licence check, and revenue shares owed to each seller; the datasets stay encrypted off-chain or in the seller's environment and no personal data goes on the chain"
+      alt: "Blockchain data marketplace development: a shared ledger records four things, listings with a dataset manifest hash and licence terms hash, time-limited licences paid in a stablecoin, key release or compute jobs that run only after a licence check, and revenue shares owed to each seller; the datasets stay encrypted off-chain or in the seller's environment and no personal data goes on the chain",
     },
     images: [
       {
-        heading: "Architecture: Listings, Licences, Key Release and Compute-to-Data",
+        heading:
+          "Architecture: Listings, Licences, Key Release and Compute-to-Data",
         file: "data-marketplace-architecture-key-release.webp",
-        alt: "Blockchain data marketplace architecture in six parts: the seller is verified off-chain and lists a dataset with a manifest hash, licence terms hash, price and period; files are encrypted with a key per version and stored where the seller chooses, or stay with the seller for compute-only listings; the buyer pays in a stablecoin and confirms the terms hash, and the licence contract records the expiry and the amounts owed; a key service or compute gateway checks that the licence is valid, not revoked and not paused before releasing a short-lived key or running an approved job; the buyer checks the file against the manifest hash or receives only results; and an indexer builds seller reports while sellers withdraw what they are owed"
+        alt: "Blockchain data marketplace architecture in six parts: the seller is verified off-chain and lists a dataset with a manifest hash, licence terms hash, price and period; files are encrypted with a key per version and stored where the seller chooses, or stay with the seller for compute-only listings; the buyer pays in a stablecoin and confirms the terms hash, and the licence contract records the expiry and the amounts owed; a key service or compute gateway checks that the licence is valid, not revoked and not paused before releasing a short-lived key or running an approved job; the buyer checks the file against the manifest hash or receives only results; and an indexer builds seller reports while sellers withdraw what they are owed",
       },
       {
-        heading: "Three Access Models: Download, Compute-to-Data and Aggregated Results",
+        heading:
+          "Three Access Models: Download, Compute-to-Data and Aggregated Results",
         file: "data-marketplace-access-models.webp",
-        alt: "Three access models for a blockchain data marketplace: a licensed download, where the buyer gets an encrypted file and a short-lived key and checks it against the manifest hash, suited to non-personal data but unable to stop copying after decryption; compute-to-data, where an approved algorithm runs where the data sits and only checked results leave, suited to sensitive data; and aggregated or synthetic results prepared by the seller for wide distribution without record-level detail; the licence decides who may access a dataset and the access model decides what the buyer gets"
+        alt: "Three access models for a blockchain data marketplace: a licensed download, where the buyer gets an encrypted file and a short-lived key and checks it against the manifest hash, suited to non-personal data but unable to stop copying after decryption; compute-to-data, where an approved algorithm runs where the data sits and only checked results leave, suited to sensitive data; and aggregated or synthetic results prepared by the seller for wide distribution without record-level detail; the licence decides who may access a dataset and the access model decides what the buyer gets",
       },
       {
         heading: "Personal Data, GDPR and US Privacy Laws",
         file: "data-marketplace-personal-data-off-chain.webp",
-        alt: "How a blockchain data marketplace keeps personal data off the chain: the ledger holds only listing IDs, hashes of non-personal manifests and licence terms, prices and dates; identities, consent records and datasets live in stores that can delete; a deletion request leads the seller to remove the records, publish a new dataset version with a new manifest hash and destroy the old version's keys; rules checked on 10 December 2026 include the GDPR and EDPB Guidelines 02/2025 version 2.0, under which keyed or salted hashes of personal data are still personal data, the California Consumer Privacy Act, the California Delete Act DROP platform and the DOJ data brokerage rules at 28 CFR Part 202"
-      }
-    ]
+        alt: "How a blockchain data marketplace keeps personal data off the chain: the ledger holds only listing IDs, hashes of non-personal manifests and licence terms, prices and dates; identities, consent records and datasets live in stores that can delete; a deletion request leads the seller to remove the records, publish a new dataset version with a new manifest hash and destroy the old version's keys; rules checked on 10 December 2026 include the GDPR and EDPB Guidelines 02/2025 version 2.0, under which keyed or salted hashes of personal data are still personal data, the California Consumer Privacy Act, the California Delete Act DROP platform and the DOJ data brokerage rules at 28 CFR Part 202",
+      },
+    ],
   },
   {
     key: "blockchain-real-estate-crowdfunding",
@@ -9212,310 +9265,321 @@ export const PAGES = [
     breadcrumb: [
       {
         name: "Home",
-        path: "/"
+        path: "/",
       },
       {
         name: "Services",
-        path: "/services"
-      }
+        path: "/services",
+      },
     ],
     meta: {
       title: "Blockchain Real Estate Crowdfunding Platform",
-      description: "Blockchain real estate crowdfunding for Reg CF and Reg A+ raises: investment limits, a one-year resale lock in the token and on-chain investor records."
+      description:
+        "Blockchain real estate crowdfunding for Reg CF and Reg A+ raises: investment limits, a one-year resale lock in the token and on-chain investor records.",
     },
     imageDir: "blockchain-real-estate-crowdfunding",
     og: "og-blockchain-real-estate-crowdfunding.webp",
     hero: {
       file: "real-estate-crowdfunding-reg-cf-reg-a-records.webp",
-      alt: "Blockchain real estate crowdfunding: a property raise from the public under Regulation Crowdfunding or Regulation A+, with four parts around the property interest token: the offering run by one registered funding portal or broker-dealer, with investor funds held by a qualified third party until the close; investment limits per investor across all Reg CF offerings in 12 months; a one-year resale restriction enforced by the token with Rule 501 exceptions recorded; and an investor register kept by the issuer or a registered transfer agent for annual reports and holder counts; the ledger records the investment, it does not replace the intermediary"
+      alt: "Blockchain real estate crowdfunding: a property raise from the public under Regulation Crowdfunding or Regulation A+, with four parts around the property interest token: the offering run by one registered funding portal or broker-dealer, with investor funds held by a qualified third party until the close; investment limits per investor across all Reg CF offerings in 12 months; a one-year resale restriction enforced by the token with Rule 501 exceptions recorded; and an investor register kept by the issuer or a registered transfer agent for annual reports and holder counts; the ledger records the investment, it does not replace the intermediary",
     },
     images: [
       {
-        heading: "The Offering Flow on a Ledger: Commitments, Escrow and Closing",
+        heading:
+          "The Offering Flow on a Ledger: Commitments, Escrow and Closing",
         file: "reg-cf-offering-flow-commitments-escrow-close.webp",
-        alt: "A Regulation Crowdfunding property offering in six steps: the issuer's Form C information is listed on the platform and starts the 21-day clock; the investor gives income, net worth and other Reg CF purchases and the platform sets their limit; the investor commits and sends funds directly to a qualified third party, a bank, credit union or registered broker-dealer, and can cancel until 48 hours before the deadline; a material change needs reconfirmation within five business days; at the close the third party releases funds to the issuer, or refunds everyone if the target is missed; only then are tokens issued to registered wallets with the date their one-year restriction ends; before the close the ledger adds little, after it the ledger holds the record"
+        alt: "A Regulation Crowdfunding property offering in six steps: the issuer's Form C information is listed on the platform and starts the 21-day clock; the investor gives income, net worth and other Reg CF purchases and the platform sets their limit; the investor commits and sends funds directly to a qualified third party, a bank, credit union or registered broker-dealer, and can cancel until 48 hours before the deadline; a material change needs reconfirmation within five business days; at the close the third party releases funds to the issuer, or refunds everyone if the target is missed; only then are tokens issued to registered wallets with the date their one-year restriction ends; before the close the ledger adds little, after it the ledger holds the record",
       },
       {
         heading: "The One-Year Resale Restriction in the Token",
         file: "reg-cf-one-year-resale-restriction-token.webp",
-        alt: "How a Regulation Crowdfunding interest token enforces the Rule 501 resale restriction: for one year from issuance an ordinary transfer from the holder fails; a transfer inside the year goes through the issuer's record keeper only under one of the exceptions, to the issuer, to an accredited investor, as part of a registered offering, to a family member or a trust the purchaser controls, or on death or divorce, with the evidence referenced by hash; after the year transfers between registered investors are allowed, but matching buyers and sellers still needs a registered broker-dealer or ATS, because a funding portal may not run that market"
+        alt: "How a Regulation Crowdfunding interest token enforces the Rule 501 resale restriction: for one year from issuance an ordinary transfer from the holder fails; a transfer inside the year goes through the issuer's record keeper only under one of the exceptions, to the issuer, to an accredited investor, as part of a registered offering, to a family member or a trust the purchaser controls, or on death or divorce, with the evidence referenced by hash; after the year transfers between registered investors are allowed, but matching buyers and sellers still needs a registered broker-dealer or ATS, because a funding portal may not run that market",
       },
       {
-        heading: "Investor Records After the Raise: Register, Annual Reports and the 12(g) Count",
+        heading:
+          "Investor Records After the Raise: Register, Annual Reports and the 12(g) Count",
         file: "reg-cf-investor-register-annual-reports-12g.webp",
-        alt: "Investor records after a crowdfunding raise: a register of investor IDs, units, restriction dates and tax data kept by the issuer or a registered transfer agent, with personal data encrypted off-chain and a daily reconciliation that stops transfers on any difference; holders of record counted by investor, not wallet, for the 300-holder test that can end annual reports and for the Section 12(g) count; Form C annual report data within 120 days after year end; record-date snapshots for distributions; Rule 12g-6 leaves Reg CF holders out of the 12(g) count only if the issuer is current in annual reports, has total assets of 25 million dollars or less and uses a registered transfer agent"
-      }
-    ]
+        alt: "Investor records after a crowdfunding raise: a register of investor IDs, units, restriction dates and tax data kept by the issuer or a registered transfer agent, with personal data encrypted off-chain and a daily reconciliation that stops transfers on any difference; holders of record counted by investor, not wallet, for the 300-holder test that can end annual reports and for the Section 12(g) count; Form C annual report data within 120 days after year end; record-date snapshots for distributions; Rule 12g-6 leaves Reg CF holders out of the 12(g) count only if the issuer is current in annual reports, has total assets of 25 million dollars or less and uses a registered transfer agent",
+      },
+    ],
   },
   {
     key: "blockchain-development-company-greensboro",
     source: "blockchain-development-company-greensboro-seo/11-page-content.md",
-    "h1": "Blockchain Development Company for Greensboro: Fiber Claim Records",
+    h1: "Blockchain Development Company for Greensboro: Fiber Claim Records",
     path: "/services/blockchain-development-company-greensboro",
     navLabel: "Blockchain Development in Greensboro",
     kicker: "Greensboro, North Carolina",
     breadcrumb: [
       {
         name: "Home",
-        path: "/"
+        path: "/",
       },
       {
         name: "Services",
-        path: "/services"
-      }
+        path: "/services",
+      },
     ],
     meta: {
       title: "Greensboro Blockchain Development Company",
-      description: "Remote blockchain development for Greensboro yarn mills, finishers and apparel brands: one shared record per fiber claim, lot to label. No local office."
+      description:
+        "Remote blockchain development for Greensboro yarn mills, finishers and apparel brands: one shared record per fiber claim, lot to label. No local office.",
     },
     imageDir: "blockchain-development-company-greensboro",
     og: "og-blockchain-development-company-greensboro.webp",
     hero: {
       file: "blockchain-development-greensboro-overview.webp",
-      alt: "Blockchain development for Greensboro-area yarn spinners, textile mills, finishers and apparel brands, delivered remotely by an engineering firm with no local office that is not a testing lab, certification body or customs broker: one shared, tamper-evident record per fiber claim linking the yarn lot's fiber content declaration and recycled content evidence, the supplier's guaranty, the fabric and cut lots built from it and the label and marketing wording; documents, test reports and prices stay in your systems"
+      alt: "Blockchain development for Greensboro-area yarn spinners, textile mills, finishers and apparel brands, delivered remotely by an engineering firm with no local office that is not a testing lab, certification body or customs broker: one shared, tamper-evident record per fiber claim linking the yarn lot's fiber content declaration and recycled content evidence, the supplier's guaranty, the fabric and cut lots built from it and the label and marketing wording; documents, test reports and prices stay in your systems",
     },
     images: [
       {
         heading: "Where Blockchain Fits in the Greensboro Economy",
         file: "greensboro-economy-blockchain-fit.webp",
-        alt: "Greensboro economy and where a shared fiber claim record fits, from public data checked 10 December 2026: BLS counts 378.7 thousand nonfarm jobs in the Greensboro-High Point metro area in October 2026 (preliminary), 83.8 thousand of them in trade, transportation and utilities, the largest supersector; in 2025 Guilford County's textile mills had a location quotient of 7.23 and Rockingham County's fiber, yarn and thread mills a location quotient of 261; fits are yarn spinners, mills and finishers, and apparel brands; aviation, parcel and furniture records stay off this design; a supplier portal is better when suppliers will not sign"
+        alt: "Greensboro economy and where a shared fiber claim record fits, from public data checked 10 December 2026: BLS counts 378.7 thousand nonfarm jobs in the Greensboro-High Point metro area in October 2026 (preliminary), 83.8 thousand of them in trade, transportation and utilities, the largest supersector; in 2025 Guilford County's textile mills had a location quotient of 7.23 and Rockingham County's fiber, yarn and thread mills a location quotient of 261; fits are yarn spinners, mills and finishers, and apparel brands; aviation, parcel and furniture records stay off this design; a supplier portal is better when suppliers will not sign",
       },
       {
         heading: "One Fiber Claim, One Record From Yarn Lot to Garment Label",
         file: "fiber-claim-record-yarn-lot-to-label-greensboro.webp",
-        alt: "How one shared record follows a textile fiber claim in six steps: the yarn spinner records each lot's fiber content declaration and, for recycled fiber, fingerprints of the feedstock evidence; the supplier's Textile Act guaranty is linked to the lots it covers; the mill or finisher records which yarn lots went into each fabric lot, so a claim the inputs cannot support shows before shipping; the garment maker and brand tie the label text to the lots; the brand records the exact marketing claim; and the chain is exported when a retailer, certifier or regulator asks, with records kept at least three years; prices and reports stay off the ledger, and a ledger does not decide whether a fiber is recycled"
+        alt: "How one shared record follows a textile fiber claim in six steps: the yarn spinner records each lot's fiber content declaration and, for recycled fiber, fingerprints of the feedstock evidence; the supplier's Textile Act guaranty is linked to the lots it covers; the mill or finisher records which yarn lots went into each fabric lot, so a claim the inputs cannot support shows before shipping; the garment maker and brand tie the label text to the lots; the brand records the exact marketing claim; and the chain is exported when a retailer, certifier or regulator asks, with records kept at least three years; prices and reports stay off the ledger, and a ledger does not decide whether a fiber is recycled",
       },
       {
         heading: "Federal and North Carolina Rules That Shape the Design",
         file: "greensboro-textile-claim-blockchain-rules-2026.webp",
-        alt: "Federal and North Carolina rules that shape a blockchain design for textile fiber claim records, checked 10 December 2026: the FTC's Textile Act rules, 16 CFR part 303, require fiber content, maker and country of origin records kept at least three years and allow supplier guaranties; the FTC Green Guides, 16 CFR part 260, cover business-to-business recycled content claims and ask for qualified partial claims; North Carolina's G.S. 75-1.1 makes unfair or deceptive practices unlawful, and good faith is not a defense; North Carolina's Money Transmitters Act covers virtual currency, which a fiber claim record does not use; not legal advice"
-      }
-    ]
+        alt: "Federal and North Carolina rules that shape a blockchain design for textile fiber claim records, checked 10 December 2026: the FTC's Textile Act rules, 16 CFR part 303, require fiber content, maker and country of origin records kept at least three years and allow supplier guaranties; the FTC Green Guides, 16 CFR part 260, cover business-to-business recycled content claims and ask for qualified partial claims; North Carolina's G.S. 75-1.1 makes unfair or deceptive practices unlawful, and good faith is not a defense; North Carolina's Money Transmitters Act covers virtual currency, which a fiber claim record does not use; not legal advice",
+      },
+    ],
   },
   {
     key: "blockchain-development-company-winston-salem",
-    source: "blockchain-development-company-winston-salem-seo/11-page-content.md",
-    "h1": "Blockchain Development Company for Winston-Salem: Specimen Records",
+    source:
+      "blockchain-development-company-winston-salem-seo/11-page-content.md",
+    h1: "Blockchain Development Company for Winston-Salem: Specimen Records",
     path: "/services/blockchain-development-company-winston-salem",
     navLabel: "Blockchain Development in Winston-Salem",
     kicker: "Winston-Salem, North Carolina",
     breadcrumb: [
       {
         name: "Home",
-        path: "/"
+        path: "/",
       },
       {
         name: "Services",
-        path: "/services"
-      }
+        path: "/services",
+      },
     ],
     meta: {
       title: "Winston-Salem Blockchain Development Company",
-      description: "Remote blockchain development for Winston-Salem hospitals, biobanks and labs: one shared record per research specimen, consent to use. No local office."
+      description:
+        "Remote blockchain development for Winston-Salem hospitals, biobanks and labs: one shared record per research specimen, consent to use. No local office.",
     },
     imageDir: "blockchain-development-company-winston-salem",
     og: "og-blockchain-development-company-winston-salem.webp",
     hero: {
       file: "blockchain-development-winston-salem-overview.webp",
-      alt: "Blockchain development for Winston-Salem-area hospitals, biorepositories, research labs and life sciences companies, delivered remotely by an engineering firm with no local office that is not a CRO, IRB, biorepository or validation firm: one shared, tamper-evident record per research specimen linking the consent form version and choices the participant signed, the collection, every aliquot and derivative, each hand-off, each use checked against consent and any withdrawal; names, medical records and results stay in your systems"
+      alt: "Blockchain development for Winston-Salem-area hospitals, biorepositories, research labs and life sciences companies, delivered remotely by an engineering firm with no local office that is not a CRO, IRB, biorepository or validation firm: one shared, tamper-evident record per research specimen linking the consent form version and choices the participant signed, the collection, every aliquot and derivative, each hand-off, each use checked against consent and any withdrawal; names, medical records and results stay in your systems",
     },
     images: [
       {
         heading: "Where Blockchain Fits in the Winston-Salem Economy",
         file: "winston-salem-economy-blockchain-fit.webp",
-        alt: "Winston-Salem economy and where a shared research specimen record fits, from public data checked 10 December 2026: BLS counts 284.8 thousand nonfarm jobs in the Winston-Salem metro area in October 2026 (preliminary), 66.7 thousand of them in education and health services, the largest supersector; in 2025 Forsyth County's private hospitals had 25,208 jobs and a location quotient of 3.70, while scientific research and development services sat below the national share at 0.41; fits are collecting hospitals and clinics, biorepositories and core labs, and receiving labs and companies; banking, tobacco and apparel records stay off this design; a LIMS is better when one institution holds every specimen"
+        alt: "Winston-Salem economy and where a shared research specimen record fits, from public data checked 10 December 2026: BLS counts 284.8 thousand nonfarm jobs in the Winston-Salem metro area in October 2026 (preliminary), 66.7 thousand of them in education and health services, the largest supersector; in 2025 Forsyth County's private hospitals had 25,208 jobs and a location quotient of 3.70, while scientific research and development services sat below the national share at 0.41; fits are collecting hospitals and clinics, biorepositories and core labs, and receiving labs and companies; banking, tobacco and apparel records stay off this design; a LIMS is better when one institution holds every specimen",
       },
       {
         heading: "One Specimen, One Record From Signed Consent to Last Aliquot",
         file: "research-specimen-record-consent-to-aliquot-winston-salem.webp",
-        alt: "How one shared record follows a research specimen in six steps: the collecting site records a coded participant ID, the signed form's fingerprint, the IRB-approved version and the choices it offered, including refusals of broad consent; the specimen is collected and recorded; the biorepository records receipt and every aliquot and derivative with a link to its parent; a release request is checked against the consent choices for each aliquot and a mismatch goes to a person; a withdrawal or re-consent lists every affected aliquot and its holder, who records the disposition; and the chain is exported for an IRB, sponsor, auditor or inspector, with IRB records kept at least three years after the research; names and results stay off the ledger, and the ledger does not decide whether a use is allowed"
+        alt: "How one shared record follows a research specimen in six steps: the collecting site records a coded participant ID, the signed form's fingerprint, the IRB-approved version and the choices it offered, including refusals of broad consent; the specimen is collected and recorded; the biorepository records receipt and every aliquot and derivative with a link to its parent; a release request is checked against the consent choices for each aliquot and a mismatch goes to a person; a withdrawal or re-consent lists every affected aliquot and its holder, who records the disposition; and the chain is exported for an IRB, sponsor, auditor or inspector, with IRB records kept at least three years after the research; names and results stay off the ledger, and the ledger does not decide whether a use is allowed",
       },
       {
         heading: "Federal and North Carolina Rules That Shape the Design",
         file: "winston-salem-specimen-record-blockchain-rules-2026.webp",
-        alt: "Federal and North Carolina rules that shape a blockchain design for research specimen records, checked 10 December 2026: the Common Rule, 45 CFR part 46, asks consent forms to state future use, commercial and genome sequencing choices for identifiable biospecimens and bars an IRB from waiving consent after a refused broad consent; FDA's rules in 21 CFR parts 50, 56 and 312 require signed, IRB-approved consent and keep records for set periods; 21 CFR part 11 asks for time-stamped audit trails that do not obscure earlier entries, a design input only, with validation left to your quality team; North Carolina's G.S. 75-65 requires breach notice without unreasonable delay; not legal or regulatory advice"
-      }
-    ]
+        alt: "Federal and North Carolina rules that shape a blockchain design for research specimen records, checked 10 December 2026: the Common Rule, 45 CFR part 46, asks consent forms to state future use, commercial and genome sequencing choices for identifiable biospecimens and bars an IRB from waiving consent after a refused broad consent; FDA's rules in 21 CFR parts 50, 56 and 312 require signed, IRB-approved consent and keep records for set periods; 21 CFR part 11 asks for time-stamped audit trails that do not obscure earlier entries, a design input only, with validation left to your quality team; North Carolina's G.S. 75-65 requires breach notice without unreasonable delay; not legal or regulatory advice",
+      },
+    ],
   },
   {
     key: "blockchain-development-company-columbia-sc",
     source: "blockchain-development-company-columbia-sc-seo/11-page-content.md",
-    "h1": "Blockchain Development Company for Columbia, SC: Insurance TPA Records",
+    h1: "Blockchain Development Company for Columbia, SC: Insurance TPA Records",
     path: "/services/blockchain-development-company-columbia-sc",
     navLabel: "Blockchain Development in Columbia, SC",
     kicker: "Columbia, South Carolina",
     breadcrumb: [
       {
         name: "Home",
-        path: "/"
+        path: "/",
       },
       {
         name: "Services",
-        path: "/services"
-      }
+        path: "/services",
+      },
     ],
     meta: {
       title: "Columbia, SC Blockchain Development Company",
-      description: "Remote blockchain development for Columbia, SC insurers and third-party administrators: one shared record, premium in to claim paid. No local office."
+      description:
+        "Remote blockchain development for Columbia, SC insurers and third-party administrators: one shared record, premium in to claim paid. No local office.",
     },
     imageDir: "blockchain-development-company-columbia-sc",
     og: "og-blockchain-development-company-columbia-sc.webp",
     hero: {
       file: "blockchain-development-columbia-sc-overview.webp",
-      alt: "Blockchain development for Columbia, South Carolina-area insurers, third-party administrators and self-funded plan sponsors, delivered remotely by an engineering firm with no local office that is not an insurer, administrator, producer or law firm: one shared, tamper-evident record per administration account linking the written agreement, each premium received, each fiduciary account deposit and withdrawal with its permitted purpose, each claim batch the insurer or plan authorized, and the payment and remittance that settled it; member, claim and bank data stay in your systems"
+      alt: "Blockchain development for Columbia, South Carolina-area insurers, third-party administrators and self-funded plan sponsors, delivered remotely by an engineering firm with no local office that is not an insurer, administrator, producer or law firm: one shared, tamper-evident record per administration account linking the written agreement, each premium received, each fiduciary account deposit and withdrawal with its permitted purpose, each claim batch the insurer or plan authorized, and the payment and remittance that settled it; member, claim and bank data stay in your systems",
     },
     images: [
       {
         heading: "Where Blockchain Fits in the Columbia, SC Economy",
         file: "columbia-sc-economy-blockchain-fit.webp",
-        alt: "Columbia, South Carolina economy and where a shared administrator record fits, from public data checked 10 December 2026: BLS counts 443.1 thousand nonfarm jobs in the Columbia metro area in October 2026 (preliminary), 34.3 thousand of them in financial activities; in 2025 Richland County's insurance carriers had 13,342 jobs and a location quotient of 7.56, while Lexington County's sat below the national share at 0.45; fits are life and health insurers using outside administrators, third-party administrators and employers with self-funded plans; state agency, manufacturing and retail records stay off this design; the insurer's own systems are better when it administers its own business"
+        alt: "Columbia, South Carolina economy and where a shared administrator record fits, from public data checked 10 December 2026: BLS counts 443.1 thousand nonfarm jobs in the Columbia metro area in October 2026 (preliminary), 34.3 thousand of them in financial activities; in 2025 Richland County's insurance carriers had 13,342 jobs and a location quotient of 7.56, while Lexington County's sat below the national share at 0.45; fits are life and health insurers using outside administrators, third-party administrators and employers with self-funded plans; state agency, manufacturing and retail records stay off this design; the insurer's own systems are better when it administers its own business",
       },
       {
         heading: "One Account, One Record From Premium Received to Claim Paid",
         file: "administrator-record-premium-to-claim-paid-columbia-sc.webp",
-        alt: "How one shared record follows an administration account in six steps: the written agreement between the administrator and the insurer or plan sponsor is recorded as a fingerprint with its delegated functions; each premium received is recorded with its insurer or plan, period and total; each deposit to the fiduciary account is recorded with the bank reference and each insurer's share; each withdrawal carries one of the six purposes South Carolina law permits and a withdrawal without one is flagged; each claim batch is authorized by the insurer or funded by the plan sponsor before payment; and each payment trace number is matched to its remittance advice and batch, with agreements and books kept for the agreement's duration and five years after; member, claim and bank data stay off the ledger, and the ledger does not decide whether a payment was proper"
+        alt: "How one shared record follows an administration account in six steps: the written agreement between the administrator and the insurer or plan sponsor is recorded as a fingerprint with its delegated functions; each premium received is recorded with its insurer or plan, period and total; each deposit to the fiduciary account is recorded with the bank reference and each insurer's share; each withdrawal carries one of the six purposes South Carolina law permits and a withdrawal without one is flagged; each claim batch is authorized by the insurer or funded by the plan sponsor before payment; and each payment trace number is matched to its remittance advice and batch, with agreements and books kept for the agreement's duration and five years after; member, claim and bank data stay off the ledger, and the ledger does not decide whether a payment was proper",
       },
       {
         heading: "South Carolina and Federal Rules That Shape the Design",
         file: "columbia-sc-administrator-record-blockchain-rules-2026.webp",
-        alt: "South Carolina and federal rules that shape a blockchain design for third-party administrator records, checked 10 December 2026: South Carolina Code Title 38 Chapter 51 licenses administrators, requires premiums to be held in a fiduciary capacity with six permitted withdrawals, bars paying claims from the fiduciary account and requires claims to be paid as the insurer authorizes, with records kept for the agreement plus five years; the Insurance Data Security Act, Chapter 99, lists audit trails that can reconstruct material financial transactions and keeps cybersecurity event records five years, a design input only; S.C. Code 39-1-90 requires breach notice without unreasonable delay; HIPAA business associate rules and the 835 remittance standard apply to group health plan work; the Uniform Money Services Act does not reach a record that moves no money; not legal or regulatory advice"
-      }
-    ]
+        alt: "South Carolina and federal rules that shape a blockchain design for third-party administrator records, checked 10 December 2026: South Carolina Code Title 38 Chapter 51 licenses administrators, requires premiums to be held in a fiduciary capacity with six permitted withdrawals, bars paying claims from the fiduciary account and requires claims to be paid as the insurer authorizes, with records kept for the agreement plus five years; the Insurance Data Security Act, Chapter 99, lists audit trails that can reconstruct material financial transactions and keeps cybersecurity event records five years, a design input only; S.C. Code 39-1-90 requires breach notice without unreasonable delay; HIPAA business associate rules and the 835 remittance standard apply to group health plan work; the Uniform Money Services Act does not reach a record that moves no money; not legal or regulatory advice",
+      },
+    ],
   },
   {
     key: "blockchain-development-company-savannah",
     source: "blockchain-development-company-savannah-seo/11-page-content.md",
-    "h1": "Blockchain Development Company for Savannah: Demurrage Records",
+    h1: "Blockchain Development Company for Savannah: Demurrage Records",
     path: "/services/blockchain-development-company-savannah",
     navLabel: "Blockchain Development in Savannah",
     kicker: "Savannah, Georgia",
     breadcrumb: [
       {
         name: "Home",
-        path: "/"
+        path: "/",
       },
       {
         name: "Services",
-        path: "/services"
-      }
+        path: "/services",
+      },
     ],
     meta: {
       title: "Savannah Blockchain Development Company",
-      description: "Remote blockchain development for Savannah importers and port users: one shared record per container, free time to demurrage invoice. No local office."
+      description:
+        "Remote blockchain development for Savannah importers and port users: one shared record per container, free time to demurrage invoice. No local office.",
     },
     imageDir: "blockchain-development-company-savannah",
     og: "og-blockchain-development-company-savannah.webp",
     hero: {
       file: "blockchain-development-savannah-overview.webp",
-      alt: "Blockchain development for Savannah-area importers, exporters, distribution centers and truckers whose containers move through the Port of Savannah, delivered remotely by an engineering firm with no local office that is not an ocean carrier, terminal operator, forwarder, NVOCC, customs broker or law firm: one shared, tamper-evident record per container linking the free time and rate terms, the availability date and any holds, each gate move and refused empty return, the demurrage or detention invoice with each field federal rules require, and the dispute and outcome; contracts, rates and bank details stay in your systems"
+      alt: "Blockchain development for Savannah-area importers, exporters, distribution centers and truckers whose containers move through the Port of Savannah, delivered remotely by an engineering firm with no local office that is not an ocean carrier, terminal operator, forwarder, NVOCC, customs broker or law firm: one shared, tamper-evident record per container linking the free time and rate terms, the availability date and any holds, each gate move and refused empty return, the demurrage or detention invoice with each field federal rules require, and the dispute and outcome; contracts, rates and bank details stay in your systems",
     },
     images: [
       {
         heading: "Where Blockchain Fits in the Savannah Economy",
         file: "savannah-economy-blockchain-fit.webp",
-        alt: "Savannah economy and where a shared container charge record fits, from public data checked 10 December 2026: BLS counts 219.2 thousand nonfarm jobs in the Savannah metro area in October 2026 (preliminary); transportation and material moving occupations were 13.1 percent of local employment in May 2025 against 8.8 percent nationally; in 2025 Chatham County's marine cargo handling had 2,386 jobs and a location quotient of 34.92; the Georgia Ports Authority reports 5.67 million TEUs in fiscal year 2026; fits are importers and exporters, distribution centers and truckers, with billing parties invited to join; aircraft, vehicle, tourism and film records stay off this design; a freight audit tool is better when charges are rare"
+        alt: "Savannah economy and where a shared container charge record fits, from public data checked 10 December 2026: BLS counts 219.2 thousand nonfarm jobs in the Savannah metro area in October 2026 (preliminary); transportation and material moving occupations were 13.1 percent of local employment in May 2025 against 8.8 percent nationally; in 2025 Chatham County's marine cargo handling had 2,386 jobs and a location quotient of 34.92; the Georgia Ports Authority reports 5.67 million TEUs in fiscal year 2026; fits are importers and exporters, distribution centers and truckers, with billing parties invited to join; aircraft, vehicle, tourism and film records stay off this design; a freight audit tool is better when charges are rare",
       },
       {
         heading: "One Container, One Record From Free Time to Invoice",
         file: "container-charge-record-free-time-to-invoice-savannah.webp",
-        alt: "How one shared record follows a container in six steps: the free time and rate terms are recorded as a fingerprint of the tariff rule or contract section; the availability date or earliest return date is recorded with any customs or carrier hold and its source; each gate-out, refused empty return and gate-in is signed by the trucker; the demurrage or detention invoice is checked field by field against 46 CFR 541.6 and its date against the 30-day issuing clock; a mitigation, refund or waiver request is recorded inside the at-least-30-day window and the billing party's 30 days to respond are counted; and the outcome is recorded with its reference; contracts, rates and bank details stay off the ledger, and the ledger does not decide whether a charge is owed"
+        alt: "How one shared record follows a container in six steps: the free time and rate terms are recorded as a fingerprint of the tariff rule or contract section; the availability date or earliest return date is recorded with any customs or carrier hold and its source; each gate-out, refused empty return and gate-in is signed by the trucker; the demurrage or detention invoice is checked field by field against 46 CFR 541.6 and its date against the 30-day issuing clock; a mitigation, refund or waiver request is recorded inside the at-least-30-day window and the billing party's 30 days to respond are counted; and the outcome is recorded with its reference; contracts, rates and bank details stay off the ledger, and the ledger does not decide whether a charge is owed",
       },
       {
         heading: "Federal and Georgia Rules That Shape the Design",
         file: "savannah-container-charge-blockchain-rules-2026.webp",
-        alt: "Federal and Georgia rules that shape a blockchain design for container demurrage and detention records, checked 10 December 2026: the Federal Maritime Commission's billing rule, 46 CFR part 541, in effect since 28 May 2024, lists the information every invoice must carry, says a missing item ends the obligation to pay, and sets 30-day clocks for issuing and disputing invoices; section 541.4 on who may be billed was set aside by the D.C. Circuit and removed on 29 December 2025; the interpretive rule at 46 CFR 545.5 and charge complaints under 46 U.S.C. 41310 look at availability, empty returns and inspections; Georgia's electronic transactions act, breach statute, lack of a privacy law and money transmission rules sit last because the record holds no personal data and moves no money; not legal advice"
-      }
-    ]
+        alt: "Federal and Georgia rules that shape a blockchain design for container demurrage and detention records, checked 10 December 2026: the Federal Maritime Commission's billing rule, 46 CFR part 541, in effect since 28 May 2024, lists the information every invoice must carry, says a missing item ends the obligation to pay, and sets 30-day clocks for issuing and disputing invoices; section 541.4 on who may be billed was set aside by the D.C. Circuit and removed on 29 December 2025; the interpretive rule at 46 CFR 545.5 and charge complaints under 46 U.S.C. 41310 look at availability, empty returns and inspections; Georgia's electronic transactions act, breach statute, lack of a privacy law and money transmission rules sit last because the record holds no personal data and moves no money; not legal advice",
+      },
+    ],
   },
   {
     key: "blockchain-development-company-brownsville",
     source: "blockchain-development-company-brownsville-seo/11-page-content.md",
-    "h1": "Blockchain Development Company for Brownsville: Ship Recycling Records",
+    h1: "Blockchain Development Company for Brownsville: Ship Recycling Records",
     path: "/services/blockchain-development-company-brownsville",
     navLabel: "Blockchain Development in Brownsville",
     kicker: "Brownsville, Texas",
     breadcrumb: [
       {
         name: "Home",
-        path: "/"
+        path: "/",
       },
       {
         name: "Services",
-        path: "/services"
-      }
+        path: "/services",
+      },
     ],
     meta: {
       title: "Brownsville Blockchain Development Company",
-      description: "Remote blockchain development for Brownsville ship recyclers: one shared record per vessel, hazardous materials to scrap steel sale. No local office."
+      description:
+        "Remote blockchain development for Brownsville ship recyclers: one shared record per vessel, hazardous materials to scrap steel sale. No local office.",
     },
     imageDir: "blockchain-development-company-brownsville",
     og: "og-blockchain-development-company-brownsville.webp",
     hero: {
       file: "blockchain-development-brownsville-overview.webp",
-      alt: "Blockchain development for Brownsville-area ship recycling yards and the vessel sellers, marine chemists, surveyors, waste haulers and scrap metal buyers who work with them, delivered remotely by an engineering firm with no local office that is not a ship recycler, marine chemist, surveyor, environmental consultant, waste hauler, scrap dealer or law firm: one shared, tamper-evident record per end-of-life vessel linking its hazardous materials inventory, each removal and waste manifest, each hot work certificate and each scrap steel lot sold; prices, contracts and worker records stay in your systems"
+      alt: "Blockchain development for Brownsville-area ship recycling yards and the vessel sellers, marine chemists, surveyors, waste haulers and scrap metal buyers who work with them, delivered remotely by an engineering firm with no local office that is not a ship recycler, marine chemist, surveyor, environmental consultant, waste hauler, scrap dealer or law firm: one shared, tamper-evident record per end-of-life vessel linking its hazardous materials inventory, each removal and waste manifest, each hot work certificate and each scrap steel lot sold; prices, contracts and worker records stay in your systems",
     },
     images: [
       {
         heading: "Where Blockchain Fits in the Brownsville Economy",
         file: "brownsville-economy-blockchain-fit.webp",
-        alt: "Brownsville economy and where a shared ship recycling record fits, from public data checked 10 December 2026: BLS counts 159.7 thousand nonfarm jobs in the Brownsville-Harlingen metro area in October 2026 (preliminary); in 2025 Cameron County's ship and boat building had 749 jobs and a location quotient of 5.09, and recyclable material merchant wholesalers, which include scrap metal dealers, had 519 jobs and a location quotient of 5.21; the Texas Comptroller reports 22.7 billion dollars of trade through the Port of Brownsville in 2024; fits are recycling yards, vessel sellers, marine chemists and surveyors, waste haulers and scrap buyers; health care, space and defense records stay off this design; a yard system is better when vessels are few"
+        alt: "Brownsville economy and where a shared ship recycling record fits, from public data checked 10 December 2026: BLS counts 159.7 thousand nonfarm jobs in the Brownsville-Harlingen metro area in October 2026 (preliminary); in 2025 Cameron County's ship and boat building had 749 jobs and a location quotient of 5.09, and recyclable material merchant wholesalers, which include scrap metal dealers, had 519 jobs and a location quotient of 5.21; the Texas Comptroller reports 22.7 billion dollars of trade through the Port of Brownsville in 2024; fits are recycling yards, vessel sellers, marine chemists and surveyors, waste haulers and scrap buyers; health care, space and defense records stay off this design; a yard system is better when vessels are few",
       },
       {
         heading: "One Vessel, One Record From Arrival to Last Scrap Load",
         file: "ship-recycling-record-hazardous-materials-to-scrap-brownsville.webp",
-        alt: "How one shared record follows an end-of-life vessel in six steps: the vessel's identity, flag, sale reference and any hazardous materials inventory and recycling plan are recorded as fingerprints; survey findings are recorded by location and type and signed by the surveyor's organization; each removal of asbestos, PCBs, fuel or oil is recorded with its weight and manifest reference, signed by the hauler and the disposal facility; each space certified Safe for Hot Work is recorded with the certificate's fingerprint before cutting; steel lots are recorded by grade and scale ticket; and each lot sold is signed by the buyer before the vessel record closes; prices and worker records stay off the ledger, and the ledger does not decide whether a space is safe"
+        alt: "How one shared record follows an end-of-life vessel in six steps: the vessel's identity, flag, sale reference and any hazardous materials inventory and recycling plan are recorded as fingerprints; survey findings are recorded by location and type and signed by the surveyor's organization; each removal of asbestos, PCBs, fuel or oil is recorded with its weight and manifest reference, signed by the hauler and the disposal facility; each space certified Safe for Hot Work is recorded with the certificate's fingerprint before cutting; steel lots are recorded by grade and scale ticket; and each lot sold is signed by the buyer before the vessel record closes; prices and worker records stay off the ledger, and the ledger does not decide whether a space is safe",
       },
       {
         heading: "Federal, International and Texas Rules That Shape the Design",
         file: "brownsville-ship-recycling-blockchain-rules-2026.webp",
-        alt: "Federal, international and Texas rules that shape a blockchain design for ship recycling records, checked 10 December 2026: OSHA's shipyard standards in 29 CFR part 1915 cover shipbreaking and require Safe for Hot Work certificates kept at least three months, and asbestos exposure records with employee names kept at least 30 years; EPA's PCB rules bar export of PCBs for disposal without an exemption and require manifests with removal dates and weights; the Hong Kong Convention has been in force since 26 June 2025 but the United States is not listed as a Party, and EU-flagged ships use the European List, which has one US facility; Texas metal recycling, privacy and money transmission rows sit last because the record holds no personal data and moves no money; not legal advice"
-      }
-    ]
+        alt: "Federal, international and Texas rules that shape a blockchain design for ship recycling records, checked 10 December 2026: OSHA's shipyard standards in 29 CFR part 1915 cover shipbreaking and require Safe for Hot Work certificates kept at least three months, and asbestos exposure records with employee names kept at least 30 years; EPA's PCB rules bar export of PCBs for disposal without an exemption and require manifests with removal dates and weights; the Hong Kong Convention has been in force since 26 June 2025 but the United States is not listed as a Party, and EU-flagged ships use the European List, which has one US facility; Texas metal recycling, privacy and money transmission rows sit last because the record holds no personal data and moves no money; not legal advice",
+      },
+    ],
   },
   {
     key: "blockchain-development-company-huntington-beach",
-    source: "blockchain-development-company-huntington-beach-seo/11-page-content.md",
-    "h1": "Blockchain Development Company for Huntington Beach: Oil Well Records",
+    source:
+      "blockchain-development-company-huntington-beach-seo/11-page-content.md",
+    h1: "Blockchain Development Company for Huntington Beach: Oil Well Records",
     path: "/services/blockchain-development-company-huntington-beach",
     navLabel: "Blockchain Development in Huntington Beach",
     kicker: "Huntington Beach, California",
     breadcrumb: [
       {
         name: "Home",
-        path: "/"
+        path: "/",
       },
       {
         name: "Services",
-        path: "/services"
-      }
+        path: "/services",
+      },
     ],
     meta: {
       title: "Blockchain Development in Huntington Beach",
-      description: "Remote blockchain development for Huntington Beach: one shared record per old oil well, from plugging to leak tests and construction. No local office."
+      description:
+        "Remote blockchain development for Huntington Beach: one shared record per old oil well, from plugging to leak tests and construction. No local office.",
     },
     imageDir: "blockchain-development-company-huntington-beach",
     og: "og-blockchain-development-company-huntington-beach.webp",
     hero: {
       file: "blockchain-development-huntington-beach-overview.webp",
-      alt: "Blockchain development for the well operators, plugging contractors, environmental consultants, methane testing firms, developers and property owners who deal with Huntington Beach's old oil wells, delivered remotely by an engineering firm with no local office that is not a well operator, plugging contractor, petroleum engineer, environmental consultant, testing firm, title company or law firm and does no aerospace or defense work: one shared, tamper-evident record per well linking its abandonment history, any site review and re-abandonment, each leak test, the construction that followed and each change of owner; owner details, prices and reports stay in your systems"
+      alt: "Blockchain development for the well operators, plugging contractors, environmental consultants, methane testing firms, developers and property owners who deal with Huntington Beach's old oil wells, delivered remotely by an engineering firm with no local office that is not a well operator, plugging contractor, petroleum engineer, environmental consultant, testing firm, title company or law firm and does no aerospace or defense work: one shared, tamper-evident record per well linking its abandonment history, any site review and re-abandonment, each leak test, the construction that followed and each change of owner; owner details, prices and reports stay in your systems",
     },
     images: [
       {
         heading: "Where Blockchain Fits in the Huntington Beach Economy",
         file: "huntington-beach-economy-blockchain-fit.webp",
-        alt: "Huntington Beach economy and where a shared well site record fits, from public data checked 11 December 2026: BLS counts 1,708.7 thousand nonfarm jobs in the Anaheim-Santa Ana-Irvine metropolitan division, which is Orange County, in October 2026 (preliminary); in 2025 the county's private mining sector had a location quotient of 0.05, while environmental consulting services had a location quotient of 2.32 and remediation services 1.64; fits are well operators, plugging contractors, environmental consultants and testing firms, and developers and owners; aerospace, medical device and health care records stay off this design; a well file is better when one company holds everything"
+        alt: "Huntington Beach economy and where a shared well site record fits, from public data checked 11 December 2026: BLS counts 1,708.7 thousand nonfarm jobs in the Anaheim-Santa Ana-Irvine metropolitan division, which is Orange County, in October 2026 (preliminary); in 2025 the county's private mining sector had a location quotient of 0.05, while environmental consulting services had a location quotient of 2.32 and remediation services 1.64; fits are well operators, plugging contractors, environmental consultants and testing firms, and developers and owners; aerospace, medical device and health care records stay off this design; a well file is better when one company holds everything",
       },
       {
         heading: "One Well, One Record From Plugging to Building Permit",
         file: "oil-well-plugging-to-building-record-huntington-beach.webp",
-        alt: "How one shared record follows an old oil well in six steps: the well's identifier, location, operator of record and abandonment date are recorded with fingerprints of the state's file copies; any request for the state's opinion before construction and the opinion received are recorded with dates; a re-abandonment is recorded with the contractor's work report and the operator's filing reference; each leak test or methane survey is recorded with its date and the testing firm's signature; permit references, the site plan and as-built drawings are recorded by the developer; and each sale is recorded as a handover so the buyer receives the whole record; owner details and prices stay off the ledger, and the ledger does not decide who is responsible"
+        alt: "How one shared record follows an old oil well in six steps: the well's identifier, location, operator of record and abandonment date are recorded with fingerprints of the state's file copies; any request for the state's opinion before construction and the opinion received are recorded with dates; a re-abandonment is recorded with the contractor's work report and the operator's filing reference; each leak test or methane survey is recorded with its date and the testing firm's signature; permit references, the site plan and as-built drawings are recorded by the developer; and each sale is recorded as a handover so the buyer receives the whole record; owner details and prices stay off the ledger, and the ledger does not decide who is responsible",
       },
       {
         heading: "California and City Rules That Shape the Design",
         file: "huntington-beach-oil-well-blockchain-rules-2026.webp",
-        alt: "California and City rules that shape a blockchain design for old oil well records, checked 11 December 2026: Public Resources Code section 3208 sets when a well is properly abandoned; section 3208.1 lets the state order re-abandonment and shifts responsibility from the plugging operator to owners or developers in three cases, including construction from 1 January 1988 without the state's opinion; section 3215 requires well records filed within 60 days of abandonment; 14 CCR 1723 sets general plugging requirements; CalGEM's construction site well review and the City's oil code tie building permits to well review; privacy and digital asset licensing rows sit last because the record holds no personal data and moves no money; not legal advice"
-      }
-    ]
+        alt: "California and City rules that shape a blockchain design for old oil well records, checked 11 December 2026: Public Resources Code section 3208 sets when a well is properly abandoned; section 3208.1 lets the state order re-abandonment and shifts responsibility from the plugging operator to owners or developers in three cases, including construction from 1 January 1988 without the state's opinion; section 3215 requires well records filed within 60 days of abandonment; 14 CCR 1723 sets general plugging requirements; CalGEM's construction site well review and the City's oil code tie building permits to well review; privacy and digital asset licensing rows sit last because the record holds no personal data and moves no money; not legal advice",
+      },
+    ],
   },
   {
     key: "listicle-best-blockchain-platforms-enterprise",
