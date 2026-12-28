@@ -1,0 +1,134 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.28;
+
+import {ERC1155} from "@openzeppelin/contracts/token/ERC1155/ERC1155.sol";
+import {AccessControl} from "@openzeppelin/contracts/access/AccessControl.sol";
+
+/// Illustrative example, not audited. One token = one whole tonne.
+contract CreditMirror is ERC1155, AccessControl {
+    bytes32 public constant ISSUER_ROLE = keccak256("ISSUER_ROLE");
+    bytes32 public constant SETTLER_ROLE = keccak256("SETTLER_ROLE");
+    bytes32 public constant GUARDIAN_ROLE = keccak256("GUARDIAN_ROLE");
+    uint256 public constant REVIEW_PERIOD = 2 days;
+
+    enum State { None, Pending, Retired, Returned }
+
+    struct Range { uint64 first; uint64 last; }
+    struct Retirement {
+        address holder;
+        uint256 batchId;
+        uint256 amount;
+        uint256 requestedAt;
+        State state;
+    }
+
+    uint256 public batchCount;
+    uint256 public retirementCount;
+    mapping(bytes32 => Range[]) private _ranges; // registry block => ranges
+    mapping(uint256 => uint256) public backed; // batch => tokens not yet retired
+    mapping(uint256 => bool) public frozen;
+    mapping(uint256 => Retirement) public retirements;
+    mapping(bytes32 => bool) public usedReference;
+
+    event BatchMinted(uint256 indexed batchId, bytes32 indexed blockId, uint64 first, uint64 last, bytes32 lockProof);
+    event RetirementRequested(uint256 indexed id, address indexed holder, uint256 batchId, uint256 amount, bytes32 beneficiary);
+    event RetirementConfirmed(uint256 indexed id, bytes32 registryReference);
+    event RetirementReturned(uint256 indexed id);
+    event BatchFrozen(uint256 indexed batchId, bool frozen);
+
+    error BadRange();
+    error AlreadyTokenized(uint64 first, uint64 last);
+    error BatchIsFrozen(uint256 batchId);
+    error NotPending();
+    error ReferenceUsed();
+    error TooEarly();
+    error ZeroAmount();
+
+    constructor(address admin) ERC1155("") {
+        _grantRole(DEFAULT_ADMIN_ROLE, admin);
+    }
+
+    /// Call only after the registry shows these serials locked.
+    function mintLocked(bytes32 blockId, uint64 first, uint64 last, address to, bytes32 lockProof)
+        external
+        onlyRole(ISSUER_ROLE)
+        returns (uint256 batchId)
+    {
+        if (first == 0 || last < first) revert BadRange();
+        Range[] storage taken = _ranges[blockId];
+        for (uint256 i; i < taken.length; ++i) {
+            if (first <= taken[i].last && last >= taken[i].first) {
+                revert AlreadyTokenized(taken[i].first, taken[i].last);
+            }
+        }
+        taken.push(Range(first, last));
+        batchId = ++batchCount;
+        uint256 amount = uint256(last) - first + 1;
+        backed[batchId] = amount;
+        emit BatchMinted(batchId, blockId, first, last, lockProof);
+        _mint(to, batchId, amount, "");
+    }
+
+    /// Step 1: the holder's tokens move into escrow. Nothing is retired yet.
+    function requestRetirement(uint256 batchId, uint256 amount, bytes32 beneficiary)
+        external
+        returns (uint256 id)
+    {
+        if (amount == 0) revert ZeroAmount();
+        id = ++retirementCount;
+        retirements[id] = Retirement(msg.sender, batchId, amount, block.timestamp, State.Pending);
+        _move(msg.sender, address(this), batchId, amount);
+        emit RetirementRequested(id, msg.sender, batchId, amount, beneficiary);
+    }
+
+    /// Step 2: burn only when the registry has given a retirement reference.
+    function confirmRetirement(uint256 id, bytes32 registryReference) external onlyRole(SETTLER_ROLE) {
+        Retirement storage r = retirements[id];
+        if (r.state != State.Pending) revert NotPending();
+        if (registryReference == 0 || usedReference[registryReference]) revert ReferenceUsed();
+        usedReference[registryReference] = true;
+        r.state = State.Retired;
+        backed[r.batchId] -= r.amount;
+        _move(address(this), address(0), r.batchId, r.amount);
+        emit RetirementConfirmed(id, registryReference);
+    }
+
+    /// Only when the registry confirms that it did not retire the credits.
+    function returnTokens(uint256 id) external onlyRole(SETTLER_ROLE) {
+        Retirement storage r = retirements[id];
+        if (r.state != State.Pending) revert NotPending();
+        if (block.timestamp < r.requestedAt + REVIEW_PERIOD) revert TooEarly();
+        r.state = State.Returned;
+        _move(address(this), r.holder, r.batchId, r.amount);
+        emit RetirementReturned(id);
+    }
+
+    function setFrozen(uint256 batchId, bool value) external onlyRole(GUARDIAN_ROLE) {
+        frozen[batchId] = value;
+        emit BatchFrozen(batchId, value);
+    }
+
+    function _move(address from, address to, uint256 id, uint256 amount) private {
+        uint256[] memory ids = new uint256[](1);
+        uint256[] memory amounts = new uint256[](1);
+        (ids[0], amounts[0]) = (id, amount);
+        _update(from, to, ids, amounts);
+    }
+
+    /// A frozen batch cannot leave a holder. Escrow can still be settled.
+    function _update(address from, address to, uint256[] memory ids, uint256[] memory amounts)
+        internal
+        override
+    {
+        if (from != address(0) && from != address(this)) {
+            for (uint256 i; i < ids.length; ++i) {
+                if (frozen[ids[i]]) revert BatchIsFrozen(ids[i]);
+            }
+        }
+        super._update(from, to, ids, amounts);
+    }
+
+    function supportsInterface(bytes4 id) public view override(ERC1155, AccessControl) returns (bool) {
+        return super.supportsInterface(id);
+    }
+}

@@ -25,7 +25,7 @@ export function createOffering({ unitPriceCents, minUnits, maxUnits }) {
     minUnits,
     maxUnits,
     subs: new Map(), // subscriptionId -> subscription
-    byRequestKey: new Map(), // idempotency key -> subscriptionId
+    byRequestKey: new Map(), // investor ID + idempotency key -> subscriptionId
     seenEvents: new Set(), // escrow agent event ids already applied
     journal: [], // append-only audit trail
   };
@@ -42,8 +42,10 @@ function move(o, sub, to, why) {
 // A double-clicked button or a retried API call carries the same key and
 // gets the same subscription back instead of a second commitment.
 export function commit(o, { requestKey, investorId, units, at }) {
-  const existing = o.byRequestKey.get(requestKey);
-  if (existing) return o.subs.get(existing);
+  const key = `${investorId}:${requestKey}`; // never shared between investors
+  const existing = o.subs.get(o.byRequestKey.get(key));
+  if (existing && existing.units !== units) throw new Error("key already used");
+  if (existing) return existing; // a retry gets the same subscription
   if (!Number.isInteger(units) || units < o.minUnits) {
     throw new Error(`minimum is ${o.minUnits} units`);
   }
@@ -59,7 +61,7 @@ export function commit(o, { requestKey, investorId, units, at }) {
     state: S.PENDING_FUNDS,
   };
   o.subs.set(sub.id, sub);
-  o.byRequestKey.set(requestKey, sub.id);
+  o.byRequestKey.set(key, sub.id);
   o.journal.push({ sub: sub.id, from: null, to: sub.state, why: "commit" });
   return sub;
 }
@@ -78,12 +80,18 @@ export function applyFundsEvent(o, { eventId, subscriptionId, type, amountCents 
 
   if (sub.state === S.CANCELLED || sub.state === S.REFUNDED) {
     sub.refundDueCents = sub.receivedCents;
-    if (sub.state === S.CANCELLED && sub.receivedCents === 0 && type === "refunded") {
+    if (sub.state === S.CANCELLED && sub.receivedCents === 0) {
       move(o, sub, S.REFUNDED, eventId);
     }
     return "applied";
   }
   if (sub.state === S.RECONFIRM) return "applied"; // state waits for the investor
+  if (sub.state === S.ALLOCATED) {
+    // after the close, compare with the cost of the units actually allocated
+    const owed = sub.allocatedUnits * o.unitPriceCents;
+    sub.refundDueCents = Math.max(0, sub.receivedCents - owed);
+    return sub.receivedCents < owed ? "shortfall" : "applied"; // shortfall: operations
+  }
   const funded = sub.receivedCents >= sub.amountDueCents;
   if (funded && sub.state === S.PENDING_FUNDS) move(o, sub, S.FUNDED, eventId);
   if (!funded && sub.state === S.FUNDED) move(o, sub, S.PENDING_FUNDS, eventId);

@@ -10,14 +10,14 @@ Company claims: none beyond the approved ones (since 2022, 1,000+ projects, clie
 
 # How to Build a Real Estate Crowdfunding Platform: Subscriptions, Payments and Allocation
 
-Most guides on how to build a real estate crowdfunding platform list the same features: registration, KYC, property listings, a payment gateway, a dashboard. The list is right and it is the easy part. Platforms rarely fail at the listing page. They fail when:
+Most guides on how to build a real estate crowdfunding platform list the same features: registration, KYC, property listings, a payment gateway, a dashboard. The list is right, and it is the easy part. The harder problems start after an investor clicks "Invest":
 
 - an investor double-clicks "Invest" and is charged twice;
 - an ACH debit comes back after the subscription showed as funded;
 - an offering is oversubscribed and nobody decided how units are cut back;
 - the investor dashboard says one thing and the escrow agent's statement says another.
 
-This guide is about the investment workflow underneath the features: who holds the money, how a subscription moves from commitment to allocated units, how payments are matched and reconciled, how an oversubscribed close is calculated in whole units, and which records belong on a blockchain at all. It is written for real estate sponsors, crowdfunding operators, fintech founders and CTOs who are scoping a build.
+This guide covers the investment workflow underneath the features. It explains who holds the money and how a subscription moves from commitment to allocated units. It then covers matching payments, closing an oversubscribed offering, and which records belong on a blockchain at all. It is written for real estate sponsors, crowdfunding operators, fintech founders and CTOs who are scoping a build.
 
 It does not repeat what our service pages cover. The Regulation Crowdfunding and Regulation A+ rules a platform must enforce, and the one-year resale lock in the token, are on our [blockchain real estate crowdfunding](/services/blockchain-real-estate-crowdfunding) page. Property vehicles, rent distributions and token standards are on our [real estate tokenization platform](/services/real-estate-tokenization-platform) page. Nothing here is legal, tax or investment advice. US rules quoted below were checked against the regulation text on 28 December 2026; your securities counsel decides how they apply to your offering.
 
@@ -32,7 +32,7 @@ It does not repeat what our service pages cover. The Regulation Crowdfunding and
 | Where money waits | Set by the offering documents; a broker-dealer in a contingent offering follows Rule 15c2-4 | A qualified third party (bank, credit union or broker-dealer); never the funding portal | Set by the offering documents; Rule 15c2-4 if a broker-dealer runs a contingent offering |
 | Platform's hardest job | Verification evidence and its age | Limit checks, cancellations, the 21-day and 48-hour clocks | Per-offering limit checks and ongoing reporting data |
 
-Two consequences shape everything below. First, under Regulation Crowdfunding a funding portal may not hold, manage, possess or otherwise handle investor funds or securities, so the platform's "wallet" or "balance" is a mirror of money held elsewhere, not the money itself. Second, a platform that supports more than one structure needs the structure as a property of each offering, not a global setting: limits, clocks, documents and money flows all branch on it. Our [Reg D vs Reg A+ vs Reg CF comparison](/comparison/regulation-d-vs-regulation-a-plus-vs-cf) sets the exemptions side by side.
+Two consequences shape everything below. First, under Regulation Crowdfunding a funding portal may not hold, manage, possess or otherwise handle investor funds or securities. The platform's "wallet" or "balance" is therefore a mirror of money held elsewhere. Second, a platform that supports more than one structure must store the structure on each offering, not as a global setting. Limits, clocks, documents and money flows all depend on it. Our [Reg D vs Reg A+ vs Reg CF comparison](/comparison/regulation-d-vs-regulation-a-plus-vs-cf) sets the exemptions side by side.
 
 ### Participant roles
 
@@ -41,8 +41,8 @@ Two consequences shape everything below. First, under Regulation Crowdfunding a 
 | Investor | Onboard, commit, sign, fund, track holdings and documents | Change their own eligibility result or allocation |
 | Sponsor or issuer | Set up offerings, upload documents, post updates, accept the close | Release escrowed funds or edit investor commitments |
 | Intermediary (portal or broker-dealer) | Run the offering, review investors, direct the escrow agent | Hold investor money, if it is a funding portal |
-| Escrow agent or qualified third party | Hold funds, report receipts, release or refund on instruction | — (outside the platform; integrated by API or file) |
-| Record keeper or transfer agent | Keep the official register of who owns what | — (outside, or a separate permissioned role) |
+| Escrow agent or qualified third party | Hold funds, report receipts, release or refund on instruction | Outside the platform; connected by API or file |
+| Record keeper or transfer agent | Keep the official register of who owns what | Outside the platform, or a separate permissioned role |
 | Compliance and operations staff | Review queues, exceptions, reconciliation breaks | Approve their own changes; every action needs a second person |
 
 ## Platform Architecture: Services and Systems of Record
@@ -65,9 +65,9 @@ Each service writes its changes to an append-only journal with who acted, when a
 Onboarding turns a sign-up into an investor who may commit to a specific offering. Build it as a pipeline of checks with stored results, not as a form:
 
 1. **Account and consent.** Under Regulation Crowdfunding the investor must open an account with the intermediary and consent to electronic delivery before any commitment, and the intermediary must deliver educational materials when the account is opened ([17 CFR 227.302](https://www.law.cornell.edu/cfr/text/17/227.302)).
-2. **Identity and screening.** A KYC provider verifies identity and screens sanctions lists. Registered broker-dealers are subject to Bank Secrecy Act AML program and customer identification rules. FinCEN proposed in 2016 to extend those rules explicitly to funding portals ([81 FR 19086](https://www.federalregister.gov/documents/2016/04/04/2016-07345/amendments-to-the-definition-of-broker-or-dealer-in-securities)); that proposal has not been finalized, but many portals run KYC and AML screening anyway because their banks and escrow agents require it. Counsel decides what your program must contain.
+2. **Identity and screening.** A KYC provider verifies identity and screens sanctions lists. Registered broker-dealers are subject to Bank Secrecy Act AML program and customer identification rules. FinCEN proposed in 2016 to extend those rules explicitly to funding portals ([81 FR 19086](https://www.federalregister.gov/documents/2016/04/04/2016-07345/amendments-to-the-definition-of-broker-or-dealer-in-securities)); that proposal has not been finalized. Banks and escrow agents may still ask a portal for KYC and AML screening. Counsel decides what your program must contain.
 3. **Classification.** Individual or entity; accredited or not; for entities, who the beneficial owners and signers are.
-4. **Eligibility per offering.** The check depends on the offering's structure. Under Regulation Crowdfunding the intermediary must, before accepting each commitment, have a reasonable basis for believing the investor is within their limit, and may rely on the investor's representations unless it has reason to question them ([17 CFR 227.303(b)](https://www.law.cornell.edu/cfr/text/17/227.303)). The limit itself (currently based on a $124,000 threshold, across all Reg CF offerings in 12 months) is set out with worked examples on our [crowdfunding service page](/services/blockchain-real-estate-crowdfunding). Under Rule 506(c) the issuer must take reasonable steps to verify accredited status ([17 CFR 230.506(c)](https://www.law.cornell.edu/cfr/text/17/230.506)); in a March 2025 no-action letter the SEC staff agreed that a high minimum investment is a relevant factor in that verification ([Latham & Watkins letter](https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/latham-watkins-503c-031225)).
+4. **Eligibility per offering.** The check depends on the offering's structure. Under Regulation Crowdfunding the intermediary must have a reasonable basis for believing the investor is within their limit before it accepts each commitment. It may rely on the investor's representations unless it has reason to question them ([17 CFR 227.303(b)](https://www.law.cornell.edu/cfr/text/17/227.303)). The limit itself (currently based on a $124,000 threshold, across all Reg CF offerings in 12 months) is set out with worked examples on our [crowdfunding service page](/services/blockchain-real-estate-crowdfunding). Under Rule 506(c) the issuer must take reasonable steps to verify accredited status ([17 CFR 230.506(c)](https://www.law.cornell.edu/cfr/text/17/230.506)); in a March 2025 no-action letter the SEC staff agreed that a high minimum investment is a relevant factor in that verification ([Latham & Watkins letter](https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/latham-watkins-503c-031225)).
 5. **Disclosures and documents.** Risk disclosures acknowledged, offering documents presented, subscription agreement signed by e-signature. Store the exact document version and its hash with the signature.
 6. **Bank account and, if used, wallet.** Link a bank account through the payment provider (store its token, not the account number). A wallet is optional; if the offering uses a token, the record keeper links the wallet to the investor ID.
 
@@ -94,13 +94,17 @@ For a Regulation Crowdfunding offering, the clocks come from the rule ([17 CFR 2
 
 ### Duplicate submissions and retries
 
-The double-click problem is solved with an idempotency key: the client generates a key when the investor opens the commitment form, and every retry of that request carries the same key. The server returns the existing subscription instead of creating a second one. The same rule applies to every incoming event from the escrow agent: each event has an ID, and an ID that has already been applied is ignored. Decide separately whether one investor may hold two subscriptions to the same offering. Many platforms allow an increase as a new commitment, which under Regulation Crowdfunding needs its own limit check.
+An idempotency key solves the double-click problem. The client creates a key when the investor opens the commitment form, and every retry of that request carries the same key. The server returns the existing subscription instead of creating a second one.
+
+Two details matter. **Tie each key to the signed-in investor**, or one investor's request could return another's record. And refuse a key that comes back with a different amount, because that is a new request, not a retry. The same rule applies to every incoming event from the escrow agent: each event has an ID, and an ID that has already been applied is ignored. Decide separately whether one investor may hold two subscriptions to the same offering. Many platforms allow an increase as a new commitment, which under Regulation Crowdfunding needs its own limit check.
 
 ```js
 // Excerpt. The full module and its tests are in the article's code package.
 export function commit(o, { requestKey, investorId, units, at }) {
-  const existing = o.byRequestKey.get(requestKey);
-  if (existing) return o.subs.get(existing); // a retry gets the same subscription
+  const key = `${investorId}:${requestKey}`; // never shared between investors
+  const existing = o.subs.get(o.byRequestKey.get(key));
+  if (existing && existing.units !== units) throw new Error("key already used");
+  if (existing) return existing; // a retry gets the same subscription
   if (!Number.isInteger(units) || units < o.minUnits) {
     throw new Error(`minimum is ${o.minUnits} units`);
   }
@@ -111,7 +115,7 @@ export function commit(o, { requestKey, investorId, units, at }) {
     at, state: S.PENDING_FUNDS,
   };
   o.subs.set(sub.id, sub);
-  o.byRequestKey.set(requestKey, sub.id);
+  o.byRequestKey.set(key, sub.id);
   return sub;
 }
 ```
@@ -120,7 +124,7 @@ Money is held in integer cents and investments in whole units. Floating-point do
 
 ## Payments: Escrow, ACH, Wires and the Funds Ledger
 
-The platform never holds investor money in a Regulation Crowdfunding offering. A funding portal must direct investors to send funds to a qualified third party that has agreed in writing to hold them for the persons entitled and to promptly transmit or return them: a registered broker-dealer that carries customer accounts, or a bank or credit union holding the funds in escrow or in an account for the exclusive benefit of investors and the issuer ([17 CFR 227.303(e)](https://www.law.cornell.edu/cfr/text/17/227.303)). Funds go to the issuer only when commitments reach the target, the cancellation period has passed, and at least 21 days have run since the offering information was posted. A broker-dealer running an all-or-none or other contingent offering follows [Rule 15c2-4](https://www.law.cornell.edu/cfr/text/17/240.15c2-4): a separate bank account as agent or trustee, or a bank escrow, until the contingency is met.
+The platform never holds investor money in a Regulation Crowdfunding offering. A funding portal must direct investors to send funds to a qualified third party, which agrees in writing to hold them for the persons entitled and to transmit or return them promptly. That party is either a registered broker-dealer that carries customer accounts, or a bank or credit union. A bank or credit union holds the funds in escrow, or in an account for the exclusive benefit of investors and the issuer ([17 CFR 227.303(e)](https://www.law.cornell.edu/cfr/text/17/227.303)). Funds go to the issuer only when commitments reach the target, the cancellation period has passed, and at least 21 days have run since the offering information was posted. A broker-dealer running an all-or-none or other contingent offering follows [Rule 15c2-4](https://www.law.cornell.edu/cfr/text/17/240.15c2-4): a separate bank account as agent or trustee, or a bank escrow, until the contingency is met.
 
 So the platform's job is to mirror the escrow agent's books precisely: a funds ledger with one entry per receipt, return and refund, each tied to the agent's own transaction reference.
 
@@ -143,7 +147,7 @@ So the platform's job is to mirror the escrow agent's books precisely: a funds l
 | A refund fails (closed account) | Refund stays open with the failure reason; operations contacts the investor |
 | Money arrives after the deadline | Not applied to the offering; returned |
 
-The core rule: **the balance decides the state, not the event.** On every receipt or return, recompute what the escrow agent holds for the subscription and derive FUNDED or PENDING_FUNDS from it.
+The core rule: **the balance decides the state, not the event.** On every receipt or return, recompute what the escrow agent holds for the subscription and derive FUNDED or PENDING_FUNDS from it. After the close the comparison changes: check the balance against the units actually allocated, and report a returned payment as a shortfall for operations to resolve.
 
 ```js
 export function applyFundsEvent(o, { eventId, subscriptionId, type, amountCents }) {
@@ -153,7 +157,7 @@ export function applyFundsEvent(o, { eventId, subscriptionId, type, amountCents 
   o.seenEvents.add(eventId);
   if (type === "received") sub.receivedCents += amountCents;
   else sub.receivedCents -= amountCents; // "returned" (e.g. an ACH return) or "refunded"
-  // ...cancelled and reconfirm states handled here (see full module)
+  // ...cancelled, reconfirm and allocated states handled here (see full module)
   const funded = sub.receivedCents >= sub.amountDueCents;
   if (funded && sub.state === S.PENDING_FUNDS) move(o, sub, S.FUNDED, eventId);
   if (!funded && sub.state === S.FUNDED) move(o, sub, S.PENDING_FUNDS, eventId);
@@ -174,7 +178,7 @@ If the issuer accepts more than its target, the Form C must state the maximum it
 - **Pro rata** needs a rounding method, because proportional shares of whole units leave remainders.
 - **Issuer discretion** needs an approval workflow and an audit trail of who chose what.
 
-A worked example with a fictional offering: units of $100, a 5-unit ($500) minimum, a 1,000-unit ($100,000) maximum, and six fully funded investors asking for 1,268 units. The policy in this example is pro rata in whole units by the largest-remainder method (ties to the earlier commitment), and any investor who would fall below the minimum is dropped and refunded, with the units re-run among the rest.
+A worked example with a fictional offering: units of $100, a 5-unit ($500) minimum, a 1,000-unit ($100,000) maximum, and six fully funded investors asking for 1,268 units. The policy in this example is pro rata in whole units by the largest-remainder method, with ties going to the earlier commitment. Any investor who would fall below the minimum is dropped and refunded, and the units are shared again among the rest.
 
 | Investor | Asked | Allocated | Refund owed |
 |---|---|---|---|
@@ -204,7 +208,7 @@ shares
 // then: drop anyone below the minimum, re-run, and record refunds owed
 ```
 
-Dropping below-minimum investors is one policy; a platform could instead allocate them the minimum first, or fill in commitment order. Whatever the documents say, produce the result as an **allocation file** (subscription ID, investor ID, units, amount applied, refund owed), have the issuer and intermediary approve it, record its hash, and only then instruct the escrow agent to release funds and issue refunds. The file is the bridge between the money and the ownership record.
+Dropping below-minimum investors is one policy; a platform could instead allocate them the minimum first, or fill in commitment order. Whatever the documents say, produce the result as an **allocation file** with the subscription ID, investor ID, units, amount applied and refund owed. Have the issuer and intermediary approve it and record its hash. Only then instruct the escrow agent to release funds and issue refunds. The file is the bridge between the money and the ownership record.
 
 ## Ownership Records: Economic Interest, Contract Rights and Legal Title
 
@@ -216,7 +220,7 @@ After the close, the platform records what each investor owns. Be precise about 
 | The investor's rights | Membership interests, shares or notes in the vehicle; contractual rights to distributions, information and votes under the operating agreement | The vehicle's governing documents and its register |
 | The record of the investor's position | Units held by each investor ID | The issuer's register or its transfer agent; a token if one is used |
 
-A token does not give an investor legal title to the building, and owning a token does not by itself establish ownership of real estate. It can record the investor's interest in the vehicle. The SEC staff's statement of 28 January 2026 describes two models: in one, the issuer or its agent keeps the master securityholder file on a blockchain, so the on-chain record is the register; in the other, the token sits beside an off-chain register and "does not convey any rights, obligations, or benefits of the security" ([SEC staff statement on tokenized securities](https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities)). Either can work. A platform with two records and no decision about which one counts cannot.
+A token does not give an investor legal title to the building, and owning a token does not by itself establish ownership of real estate. It can record the investor's interest in the vehicle. The SEC staff's statement of 28 January 2026 describes two models. In one, the issuer or its agent keeps the master securityholder file on a blockchain, so the on-chain record is the register. In the other, the token sits beside an off-chain register and "does not convey any rights, obligations, or benefits of the security" ([SEC staff statement on tokenized securities](https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities)). Either can work. A platform with two records and no decision about which one counts cannot.
 
 Positions on the investor dashboard are a read model of the register. Transfers after the close follow the register's rules: the one-year Regulation Crowdfunding restriction, Rule 144 for Regulation D securities, and the offering documents. How those rules go into a token is covered on our [blockchain real estate crowdfunding](/services/blockchain-real-estate-crowdfunding) page; the separate question of whether investors can actually sell is in our guide to [tokenized real estate liquidity](/blogs/tokenized-real-estate-liquidity).
 
@@ -234,7 +238,7 @@ Most of the investment workflow belongs off-chain. Commitments are cancellable, 
 | Issuance and the ownership record | On-chain or off-chain register | Shared record; transfer rules enforced on every move |
 | Distributions | Calculated off-chain, paid by bank or on-chain claim | Covered in our guide to [distribution waterfalls](/blogs/tokenized-fund-distribution-waterfall) |
 
-If you use a token, the issuance step should be as strict as the funds ledger. This sketch records the approved allocation file's hash first, then mints each line once, keyed by subscription ID, so a retried batch cannot issue units twice. It assumes a permissioned token (such as one built on [ERC-3643](https://eips.ethereum.org/EIPS/eip-3643)) that refuses wallets not on the register.
+If you use a token, the issuance step should be as strict as the funds ledger. This sketch records the approved allocation file's hash first, then mints each line once, keyed by subscription ID, so a retried batch cannot issue units twice. Issuance stops at the total that was approved, even if the offering maximum is higher. It assumes a permissioned token (such as one built on [ERC-3643](https://eips.ethereum.org/EIPS/eip-3643)) that refuses wallets not on the register.
 
 ```solidity
 // SPDX-License-Identifier: MIT
@@ -254,16 +258,17 @@ contract IssuanceFromAllocation is AccessControl {
     IPermissionedUnits public immutable units;
     bytes32 public allocationFileHash;
     uint256 public immutable maxUnits;
+    uint256 public approvedUnits; // total in the approved file
     uint256 public issuedUnits;
     mapping(bytes32 => bool) public issued; // subscription ID -> already minted
 
     event AllocationApproved(bytes32 fileHash, uint256 totalUnits);
     event Issued(bytes32 indexed subscriptionId, address indexed wallet, uint256 units);
 
-    constructor(IPermissionedUnits units_, uint256 maxUnits_, address approver, address issuer) {
+    constructor(IPermissionedUnits units_, uint256 maxUnits_, address admin, address approver, address issuer) {
         units = units_;
         maxUnits = maxUnits_;
-        _grantRole(DEFAULT_ADMIN_ROLE, approver);
+        _grantRole(DEFAULT_ADMIN_ROLE, admin);
         _grantRole(APPROVER_ROLE, approver);
         _grantRole(ISSUER_ROLE, issuer);
     }
@@ -272,6 +277,7 @@ contract IssuanceFromAllocation is AccessControl {
         require(allocationFileHash == bytes32(0), "already approved");
         require(fileHash != bytes32(0) && totalUnits <= maxUnits, "bad allocation");
         allocationFileHash = fileHash;
+        approvedUnits = totalUnits;
         emit AllocationApproved(fileHash, totalUnits);
     }
 
@@ -285,7 +291,7 @@ contract IssuanceFromAllocation is AccessControl {
             if (issued[subscriptionIds[i]]) continue; // retried batch: skip, do not fail
             issued[subscriptionIds[i]] = true;
             issuedUnits += amounts[i];
-            require(issuedUnits <= maxUnits, "over offering maximum");
+            require(issuedUnits <= approvedUnits, "over approved total");
             units.mint(wallets[i], amounts[i]);
             emit Issued(subscriptionIds[i], wallets[i], amounts[i]);
         }
@@ -293,9 +299,13 @@ contract IssuanceFromAllocation is AccessControl {
 }
 ```
 
-The sketch compiles with Solidity 0.8.28 and OpenZeppelin Contracts 5.4.0; it is illustrative and has not been tested or audited. A production version also needs:
+We compiled the sketch with Solidity 0.8.28 and OpenZeppelin Contracts 5.6.1. Four tests cover approval, the approved total, a retried batch and the separation of roles. It has not been audited.
 
-- **Separated roles.** The approver and the issuer are different keys, ideally multisignature wallets. See our guide to [admin keys and multisig governance](/blogs/smart-contract-admin-keys-multisig-governance).
+It has one important limit: **the contract cannot check that a batch matches the approved file.** It stores only the file's hash and total, so the issuer could still send units to the wrong wallet. Compare every Issued event with the file, or store a Merkle root of the lines and make each batch prove its entries.
+
+A production version also needs:
+
+- **Separated roles.** The admin, the approver and the issuer are three different keys, ideally multisignature wallets. An approver who is also the role admin could make itself an issuer. See our guide to [admin keys and multisig governance](/blogs/smart-contract-admin-keys-multisig-governance).
 - **An upgrade decision.** Either an immutable issuance contract per offering, or an upgradeable proxy with a timelock. The register must survive a contract migration either way.
 - **Events the register can consume.** Every Issued event is matched back to the allocation file and the register.
 - **Testing and an independent audit** on a frozen commit before launch. Our guide to [smart contract testing before deployment](/blogs/smart-contract-testing-before-deployment) lists what to cover.
@@ -320,13 +330,13 @@ Dashboard errors damage investor trust faster than any other bug. Three rules ke
 
 A crowdfunding platform holds identity documents, bank details, tax IDs and income figures. Treat it as a financial system from the first sprint:
 
-- **Investor data.** Keep personal data in an encrypted store with field-level encryption for tax IDs and bank tokens; never put it on-chain. Broker-dealers, funding portals and transfer agents are covered by the SEC's amended Regulation S-P, which requires an incident response program and notice to affected individuals no later than 30 days after becoming aware of unauthorized access to sensitive customer information. Compliance dates were 3 December 2025 for larger entities and 3 June 2026 for smaller ones ([89 FR 47688](https://www.federalregister.gov/documents/2024/06/03/2024-11116/regulation-s-p-privacy-of-consumer-financial-information-and-safeguarding-customer-information)).
+- **Investor data.** Keep personal data in an encrypted store with field-level encryption for tax IDs and bank tokens; never put it on-chain. Broker-dealers, funding portals and transfer agents are covered by the SEC's amended Regulation S-P. It requires an incident response program. Affected individuals must be told within 30 days of the firm becoming aware of unauthorized access to sensitive customer information. Compliance dates were 3 December 2025 for larger entities and 3 June 2026 for smaller ones ([89 FR 47688](https://www.federalregister.gov/documents/2024/06/03/2024-11116/regulation-s-p-privacy-of-consumer-financial-information-and-safeguarding-customer-information)).
 - **Access control.** Role-based access per the roles table above, with maker-checker approval for releases, refunds, allocation files and eligibility overrides.
 - **API security.** Authenticated, signed webhooks from the escrow agent and KYC provider; idempotency keys on every write; rate limits on commitment endpoints. The [OWASP API Security Top 10](https://owasp.org/API-Security/) is a practical checklist.
 - **Payment security.** Use the payment provider's tokens for bank accounts so raw account numbers never touch your servers.
 - **Keys.** Contract admin keys in multisignature wallets or hardware security modules, with a documented recovery and rotation procedure.
 - **Audit logging.** The journal is append-only and exported to storage the operators cannot edit.
-- **Availability and recovery.** Define recovery point and time objectives for each service, back up the register and journal separately from the application, and rehearse rebuilding the read models and any token state from the register.
+- **Availability and recovery.** Define recovery point and time objectives for each service. Back up the register and journal separately from the application, and rehearse rebuilding dashboards and token state from the register.
 
 ## Implementation Roadmap
 
@@ -347,23 +357,24 @@ White-label crowdfunding software can cover steps 2 and 3 quickly. Before choosi
 
 ### Scenarios to pass before launch
 
-- A double-submitted commitment creates one subscription.
+- A double-submitted commitment creates one subscription, and the same key from another investor never returns it.
 - A partial payment, then the balance, moves the subscription to FUNDED once.
 - An ACH return after FUNDED moves it back and notifies the investor.
 - A cancellation 49 hours before the deadline succeeds; one at 47 hours is refused (for a Reg CF offering).
 - A material change sends every open commitment to RECONFIRM; non-reconfirmed commitments are cancelled and refunds are directed in time.
 - A missed target cancels everything and refunds every investor.
 - An oversubscribed close produces an allocation file whose units equal the maximum and whose money balances to the cent.
-- A retried issuance batch mints nothing twice.
+- An ACH return after the close is reported as a shortfall.
+- A retried issuance batch mints nothing twice, and no batch exceeds the approved total.
 - A reconciliation break blocks the close.
 
-The JavaScript examples in this guide come from a small module whose tests cover the state changes in the first three scenarios, the overpayment and unmatched-payment cases, reconfirmation and the allocation example above (11 tests, Node.js 24).
+The JavaScript examples in this guide come from a small module with 16 tests (Node.js 24). They cover retries, partial and returned payments, overpayment, unmatched money, reconfirmation, cancellation, refunds and the allocation example above.
 
 ## Frequently Asked Questions
 
 ### What do you need to build a real estate crowdfunding platform?
 
-An offering structure decided with securities counsel, an intermediary if the structure needs one, an escrow agent or qualified third party to hold funds, a KYC provider, e-signature, and a record keeper or transfer agent. The software then needs onboarding and eligibility checks, a subscription state machine, a funds ledger reconciled to the escrow agent, an allocation process for the close, an ownership register and investor dashboards.
+Start with an offering structure agreed with securities counsel, plus an intermediary if that structure needs one. You also need an escrow agent or qualified third party, a KYC provider, e-signature, and a record keeper or transfer agent. The software covers eligibility checks, subscriptions, a funds ledger, allocation, an ownership register and dashboards.
 
 ### Can a real estate crowdfunding platform hold investors' money?
 
@@ -396,7 +407,7 @@ It depends on the structures supported, the integrations and whether you start f
 
 ## Where ClickMasters Fits
 
-We have been building blockchain systems since 2022 and have delivered more than 1,000 projects. For crowdfunding platforms we build the investment workflow described here: onboarding and eligibility, subscriptions and the funds ledger, escrow and transfer agent integrations, allocation, and, where it adds value, the token and register on our [asset tokenization platform](/services/asset-tokenization-platform) stack. Contracts are independently audited on a frozen commit before launch, and you own the code, contracts, keys and investor data.
+We have been building blockchain systems since 2022 and have delivered more than 1,000 projects. For crowdfunding platforms we build the investment workflow described here: onboarding, eligibility, subscriptions, the funds ledger, allocation, and escrow and transfer agent integrations. Where a token adds value, we build it and the register on our [asset tokenization platform](/services/asset-tokenization-platform) stack. We recommend an independent audit of the final contracts before launch, and you own the code, contracts, keys and investor data.
 
 We are an engineering firm, not a funding portal, broker-dealer, transfer agent, escrow agent or law firm, and we do not offer or sell securities.
 

@@ -12,7 +12,7 @@ Company claims: approved only ("since 2022", "1,000+ projects", client owns code
 
 "We burn tokens" can describe three different things on-chain, and only one of them changes the number a token contract reports as its supply. A token burn smart contract has to say which one it does, who may trigger it, how much it can destroy, who can change those limits, and how anyone outside the team can check the result.
 
-This guide is for DeFi founders, token issuers and Web3 engineering teams who are adding a burn to a new token or reviewing one that already exists. It covers the difference between burning, sending to a dead address and taking tokens out of circulation; the four common burn architectures; ERC-20 burn functions and access control; supply accounting; governance; events and monitoring; security failures; and testing. The contracts shown were compiled with Solidity 0.8.28 and OpenZeppelin Contracts 5.4.0 and pass 25 tests on a local Hardhat network. They are examples to learn from, not audited code.
+This guide is for DeFi founders, token issuers and Web3 engineering teams who are adding a burn to a new token or reviewing one that already exists. It covers what counts as a burn, the four common burn architectures, ERC-20 burn functions and access control. It then covers supply accounting, governance, monitoring, security failures and testing. The contracts shown were compiled with Solidity 0.8.28 and OpenZeppelin Contracts 5.4.0 and pass 25 tests on a local Hardhat network. They are examples to learn from, not audited code.
 
 If you want the overview of burn mechanisms, how Ethereum, BNB and Uniswap burns work, and the US legal and tax questions, read our [token burn mechanisms](/services/token-burn-mechanisms) page first. This guide is the engineering layer underneath it. Nothing here is financial, investment, legal or tax advice, and nothing here suggests that a burn will change a token's price.
 
@@ -61,7 +61,7 @@ Every burn design answers four questions: where the tokens come from, what trigg
 
 A **manual burn** is a transaction someone decides to send. It is simple and auditable, and it depends on people: the multisig has to sign, and the amount is whatever they choose. Publish when and why manual burns happen, and keep the treasury's burn authority limited to its own balance.
 
-An **automated burn** runs from code: a fee is burned when it is collected, or a keeper calls a function on a schedule. Automation removes discretion from each burn but moves the risk into the code and its parameters. Most failures in burn contracts come from automated burns that were too easy to trigger, priced themselves from a spot pool, or burned from the wrong balance (see the security section below).
+An **automated burn** runs from code: a fee is burned when it is collected, or a keeper calls a function on a schedule. Automation removes discretion from each burn but moves the risk into the code and its parameters. The incidents in the security section below involved burns that anyone could trigger, that were priced from a spot pool, or that took tokens from the wrong balance.
 
 ### Fee burns
 
@@ -69,7 +69,7 @@ The protocol collects a fee in its own token and burns some or all of it. Burn i
 
 ### Buyback-and-burn
 
-Revenue earned in another asset, often a stablecoin, buys the token on a market, and the bought tokens are burned. This is the architecture with the most moving parts: a swap, a price check, a keeper and a treasury. Uniswap's own route avoids the swap entirely: fees accumulate in an immutable `TokenJar` and can only be withdrawn by someone who sends a governance-set `threshold` of UNI to the Firepit, so the market, not a keeper, decides when the exchange happens. Where a protocol does run swaps, Sky's Smart Burn Engine source shows the controls to look for: a `hop` (minimum time between runs) and a minimum output derived from an oracle price, with a code comment warning that low minimums "increase the susceptibility to oracle manipulation attacks".
+Revenue earned in another asset, often a stablecoin, buys the token on a market, and the bought tokens are burned. This is the architecture with the most moving parts: a swap, a price check, a keeper and a treasury. Uniswap's own route avoids the swap entirely. Fees collect in an immutable `TokenJar`, and only someone who sends a governance-set `threshold` of UNI to the Firepit can withdraw them. The market, not a keeper, decides when that happens. Where a protocol does run swaps, Sky's Smart Burn Engine source shows the controls to look for: a `hop` (minimum time between runs) and a minimum output derived from an oracle price, with a code comment warning that low minimums "increase the susceptibility to oracle manipulation attacks".
 
 Sky also shows why the name of a mechanism is not an accounting fact. Despite being called a burn engine, its deployed flapper contract (`MCD_FLAP` in Sky's chainlog) sends the SKY it buys to an immutable `receiver`, and that receiver is the protocol's Pause Proxy, the governance treasury (`MCD_PAUSE_PROXY`). The swap itself burns nothing, so these purchases do not lower SKY's `totalSupply()`, even though the SKY token contract has a burn function. If your buyback holds tokens rather than burning them, say so in your supply reporting.
 
@@ -328,7 +328,7 @@ Inherit `ERC20Burnable`. Holders call `burn(amount)` for their own tokens, or `b
 
 ### Who should be allowed to trigger a burn?
 
-The holder for their own tokens; anyone for a capped fee burn; a keeper role for buybacks, within size, cooldown and price limits the contract enforces; and governance, through a timelock, for budgets and parameters. No one should be able to burn another account's tokens without its allowance.
+Holders can burn their own tokens, and anyone can trigger a capped fee burn. Buybacks need a keeper role, within size, cooldown and price limits the contract enforces. Governance sets budgets and parameters through a timelock. No one should be able to burn another account's tokens without its allowance.
 
 ### How do I test a token burn contract?
 

@@ -45,6 +45,7 @@ contract ExpiryPriceOracle {
         // the previous round must be from before expiry, so this is the first
         // price after it (round IDs are only consecutive within one phase)
         (,,, uint256 prevUpdatedAt,) = feed.getRoundData(roundId - 1);
+        require(prevUpdatedAt != 0, "no previous round"); // e.g. the first round of a phase
         require(prevUpdatedAt < expiry, "not the first round after expiry");
 
         expiryPrice[expiry] = ExpiryPrice(uint256(answer), block.timestamp, false);

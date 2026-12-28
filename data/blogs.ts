@@ -1335,7 +1335,7 @@ export const blogs: BlogMeta[] = [
     category: "Guides",
     author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-28",
-    readMinutes: 17,
+    readMinutes: 24,
     excerpt:
       "How to build a real estate crowdfunding platform: onboarding and eligibility, a subscription state machine, escrow payments and ACH returns, oversubscribed closes and ownership records.",
     services: [
@@ -1439,7 +1439,7 @@ export const blogs: BlogMeta[] = [
     category: "Guides",
     author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-28",
-    readMinutes: 15,
+    readMinutes: 17,
     excerpt:
       "How a blockchain ticketing system for sports works after the sale: season tickets, resale rules that differ by state, chargebacks after a resale, fan identity and account recovery.",
     services: [
@@ -1457,6 +1457,32 @@ export const blogs: BlogMeta[] = [
         label: "Web3 and Digital Assets",
         href: "/services/web3-digital-assets",
         desc: "Wallets, payments and tokens in one product.",
+      },
+    ],
+  },
+  {
+    slug: "tokenized-carbon-credits",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-28",
+    readMinutes: 16,
+    excerpt:
+      "How to connect tokenized carbon credits to MRV evidence and registries: permission, serial number ranges, two-step retirement, lost replies, daily reconciliation and what a token cannot prove.",
+    services: [
+      {
+        label: "Asset Tokenization Platform",
+        href: "/services/asset-tokenization-platform",
+        desc: "Issuance, transfer rules, custody and admin tools.",
+      },
+      {
+        label: "Blockchain for Regenerative Agriculture",
+        href: "/services/blockchain-regenerative-agriculture",
+        desc: "Practice records and soil carbon evidence.",
+      },
+      {
+        label: "Blockchain Data Marketplace Platform",
+        href: "/services/blockchain-data-marketplace-platform",
+        desc: "Dataset licensing and controlled access.",
       },
     ],
   },

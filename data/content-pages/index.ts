@@ -250,6 +250,7 @@ const pages: ContentPageData[] = [
   require("./blog-token-burn-smart-contract-design.json"),
   require("./blog-on-chain-options-protocol-design.json"),
   require("./blog-blockchain-ticketing-system-sports.json"),
+  require("./blog-tokenized-carbon-credits.json"),
   require("./blog-crypto-market-surveillance.json"),
   require("./blog-solidity-access-control.json"),
   require("./blog-seedless-crypto-wallet-architecture.json"),

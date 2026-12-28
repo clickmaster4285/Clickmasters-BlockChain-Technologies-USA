@@ -1,0 +1,4 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.28;
+/// The common check: remember a hash of the serial text.
+contract Naive { mapping(bytes32=>bool) public seen; function mintLocked(string calldata serial) external { bytes32 h=keccak256(bytes(serial)); require(!seen[h],"seen"); seen[h]=true; } }

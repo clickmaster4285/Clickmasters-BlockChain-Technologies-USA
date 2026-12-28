@@ -95,7 +95,7 @@ The third row has a money problem that no contract can solve. If the seller has 
 
 ## The Ticket Contract: Settling a Resale and Cancelling Safely
 
-These are the two functions that carry the logic above. The buyer pays by card, and the platform calls `settleResale` once the payment is captured.
+These are the two functions that carry the logic above. The buyer pays by card. Once the payment is captured, the platform calls `settleResale`. That call can still be refused, for example because the seller cancelled the listing or transfers have closed. The platform must then refund the buyer straight away, so treat a refused settlement as a refund job, not as an error to log.
 
 ```solidity
 struct Ticket {

@@ -93,3 +93,4 @@ https://clickmastersblockchaintechnologies.com/blogs/pharmaceutical-serializatio
 https://clickmastersblockchaintechnologies.com/blogs/blockchain-ticketing-system-sports
 https://clickmastersblockchaintechnologies.com/blogs/solidity-access-control
 https://clickmastersblockchaintechnologies.com/blogs/crypto-market-surveillance
+https://clickmastersblockchaintechnologies.com/blogs/tokenized-carbon-credits

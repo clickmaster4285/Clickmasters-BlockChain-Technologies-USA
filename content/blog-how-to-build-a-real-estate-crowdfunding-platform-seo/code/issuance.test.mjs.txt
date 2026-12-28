@@ -1,0 +1,64 @@
+// Run in a folder with hardhat, solc, ethers and @openzeppelin/contracts 5.6.1.
+import { createRequire } from "node:module";
+import fs from "node:fs";
+import { test } from "node:test";
+import assert from "node:assert/strict";
+const require = createRequire(import.meta.url);
+const solc = require("solc");
+const hre = require("hardhat");
+const { ethers } = require("ethers");
+
+const TOKEN = `// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.28;
+contract Units { mapping(address => uint256) public balanceOf;
+  function mint(address to, uint256 n) external { balanceOf[to] += n; } }`;
+const out = JSON.parse(solc.compile(JSON.stringify({
+  language: "Solidity",
+  sources: {
+    I: { content: fs.readFileSync(process.env.SOL ?? "IssuanceFromAllocation.sol", "utf8") },
+    T: { content: TOKEN },
+  },
+  settings: { evmVersion: "cancun", outputSelection: { "*": { "*": ["abi", "evm.bytecode.object"] } } },
+}), { import: (p) => ({ contents: fs.readFileSync("node_modules/" + p, "utf8") }) }));
+const provider = new ethers.BrowserProvider(hre.network.provider, undefined, { cacheTimeout: -1 });
+const [admin, approver, issuer, a, b] = await Promise.all([0, 1, 2, 3, 4].map((i) => provider.getSigner(i)));
+const id = ethers.id;
+async function fresh() {
+  const make = async (c, ...args) =>
+    (await new ethers.ContractFactory(c.abi, c.evm.bytecode.object, admin).deploy(...args)).waitForDeployment();
+  const units = await make(out.contracts.T.Units);
+  const c = await make(out.contracts.I.IssuanceFromAllocation, await units.getAddress(), 1000,
+    admin.address, approver.address, issuer.address);
+  return { units, c, I: c.connect(issuer), P: c.connect(approver) };
+}
+const fails = (p, text) => assert.rejects(p, (e) => `${e.message} ${e.reason} ${e.revert?.name}`.includes(text));
+
+test("nothing is issued before approval, and approval happens once", async () => {
+  const { I, P } = await fresh();
+  await fails(I.issueBatch.staticCall([id("1")], [a.address], [5]), "no approved allocation");
+  await fails(P.approveAllocation.staticCall(id("f"), 1001), "bad allocation");
+  await (await P.approveAllocation(id("f"), 900)).wait();
+  await fails(P.approveAllocation.staticCall(id("g"), 900), "already approved");
+});
+test("issuance stops at the approved total, not the offering maximum", async () => {
+  const { c, I, P, units } = await fresh();
+  await (await P.approveAllocation(id("f"), 900)).wait();
+  await (await I.issueBatch([id("1"), id("2")], [a.address, b.address], [500, 400])).wait();
+  await fails(I.issueBatch.staticCall([id("3")], [a.address], [1]), "over approved total");
+  assert.equal(await units.balanceOf(a.address), 500n);
+  assert.equal(await c.issuedUnits(), 900n);
+});
+test("a retried batch issues nothing twice", async () => {
+  const { c, I, P, units } = await fresh();
+  await (await P.approveAllocation(id("f"), 900)).wait();
+  for (let i = 0; i < 2; i++) await (await I.issueBatch([id("1")], [a.address], [500])).wait();
+  assert.equal(await units.balanceOf(a.address), 500n);
+  assert.equal(await c.issuedUnits(), 500n);
+});
+test("the approver cannot issue or give itself the issuer role", async () => {
+  const { c, P, I } = await fresh();
+  const E = "AccessControlUnauthorizedAccount";
+  await fails(P.issueBatch.staticCall([id("1")], [a.address], [5]), E);
+  await fails(P.grantRole.staticCall(await c.ISSUER_ROLE(), approver.address), E);
+  await fails(I.approveAllocation.staticCall(id("f"), 5), E);
+});

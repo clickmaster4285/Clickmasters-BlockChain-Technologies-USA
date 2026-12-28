@@ -27,3 +27,6 @@ data/*.js
 public/sitemap*.xml
 # Per-URL sitemap <lastmod> dates, generated from git history by scripts/sitemap-lastmod.cjs at prebuild.
 data/sitemap-lastmod.generated.json
+
+# Real settings and keys stay on each machine; see .env.example
+.env.local

@@ -46,3 +46,9 @@ Known simplifications, stated on the page: the test fingerprint is not the GS1 e
 - No claim that aggregation is mandated.
 - No DSCSA dates on this page (the service page holds them, verified there).
 - No client names, deployments or results. Company claims: approved only.
+
+## Review, 28 December 2026 (second pass)
+
+- Exemption wording updated: only small dispensers remain exempt, until 27 November 2027 (FDA exemptions page, seen through search; also on our pharmaceutical service page).
+- Anchors do reveal who anchored and how often. The earlier text said members learn nothing.
+- "Most common data fault" had no source. Reworded.

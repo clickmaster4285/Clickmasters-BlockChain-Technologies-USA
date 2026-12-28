@@ -19,3 +19,8 @@ Checked 28 December 2026.
 **Code:** `code/` holds the full contract, the entry-code module and the tests. 15 of 15 pass; each of 10 deliberate mutations makes at least one test fail. Not audited, and no static analyser was run.
 
 **Left out:** any claim that blockchain ends fraud; FIFA volume figures (sources conflict); search metrics; client claims.
+
+## Review, 28 December 2026 (second pass)
+
+- Added what to do when `settleResale` is refused after the card payment was captured: refund the buyer.
+- Reading time corrected to 17 minutes.

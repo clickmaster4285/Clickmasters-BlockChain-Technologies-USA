@@ -63,7 +63,7 @@ Exercise style is usually presented as a product feature. For the engineer it de
 | Margin | Checked against one known date | Must also cover early exercise |
 | Manipulation surface | One moment, and it is known in advance | Every block in which the spot price can be pushed |
 
-A European option needs exactly one price per series, which can be checked, delayed and disputed before anyone is paid. An American option needs a price whenever a holder chooses, so a single manipulated block can be enough. That is why every recent design in the table above chose European exercise, and why Hegic v8888 and Premia v2 are the older American examples. Perpetual options such as Panoptic's remove the expiry altogether and replace a settlement price with a continuous premium stream, which removes one oracle dependency and adds others: the protocol now relies on the underlying pool's own price and activity.
+A European option needs exactly one price per series, which can be checked, delayed and disputed before anyone is paid. An American option needs a price whenever a holder chooses, so a single manipulated block can be enough. Every design with an expiry in the table above uses European exercise. Hegic v8888 and Premia v2 are the older American examples. Perpetual options such as Panoptic's have no expiry and replace the settlement price with a continuous premium stream. That removes one oracle dependency and adds another: the protocol now relies on the underlying pool's own price and activity.
 
 Choose American exercise only if the product needs it and you can afford a per-exercise oracle check, with a maximum age and deviation, at every exercise.
 
@@ -180,6 +180,7 @@ contract ExpiryPriceOracle {
         require(updatedAt >= expiry && updatedAt <= expiry + MAX_ROUND_DELAY, "round not at expiry");
         // the previous round must be from before expiry (IDs are consecutive only within one phase)
         (,,, uint256 prevUpdatedAt,) = feed.getRoundData(roundId - 1);
+        require(prevUpdatedAt != 0, "no previous round"); // e.g. the first round of a phase
         require(prevUpdatedAt < expiry, "not the first round after expiry");
         expiryPrice[expiry] = ExpiryPrice(uint256(answer), block.timestamp, false);
     }
@@ -203,14 +204,25 @@ contract ExpiryPriceOracle {
 }
 ```
 
-Ten tests run it against a mock feed on a local Hardhat network: a price cannot be set before expiry, rounds from before expiry or hours after it are rejected, a later round is rejected when an earlier post-expiry round exists, the price is set once, settlement is blocked during the window, only the disputer can dispute and only once, and the final price reflects the dispute. It compiles with Solidity 0.8.28; it has not been audited, and the full version (with events) is in the code package. Two limits to design around: Chainlink round IDs are not consecutive across feed phases ([Chainlink historical data](https://docs.chain.link/data-feeds/historical-data)), and the disputer is a trusted role whose keys need the same care as any admin key.
+Eleven tests run it against a mock feed on a local Hardhat network. They confirm that:
+
+- a price cannot be set before expiry, and is set only once;
+- rounds from before expiry, or long after it, are rejected, and so is any round that is not the first after expiry;
+- settlement is blocked during the dispute window;
+- only the disputer can dispute, once, and the final price reflects it.
+
+It compiles with Solidity 0.8.28 and has not been audited. Design around three limits:
+
+- **It can fail to set a price.** If no round lands within an hour of expiry, nobody can submit one and settlement waits. Set the delay from the feed's own heartbeat, and add a slow, timelocked route for this case that is published in advance.
+- **Feed upgrades break the round check.** Chainlink round IDs are not consecutive across feed phases ([Chainlink historical data](https://docs.chain.link/data-feeds/historical-data)). The sketch refuses a round with no earlier round to compare, so it needs the same slow route.
+- **The disputer is trusted.** Its keys need the same care as any admin key.
 
 Other settlement designs average instead of sampling. Hypercall's documentation describes a 30-minute window ending at expiry, at least 500 samples, the top and bottom 5% trimmed, and a median of bucket means; it does not settle on a partial window ([Hypercall settlement docs](https://docs.hypercall.xyz/docs/margining/settlement/)). Averaging makes a last-minute push on the spot price far more expensive. It also means the settlement price can differ from the spot price at the exact expiry time, which the product documentation must say plainly.
 
 Whatever the method, three rules hold:
 
 1. **Settlement is idempotent.** Each holder redeems once and each writer's vault settles once, enforced by state, not by off-chain bookkeeping.
-2. **Settlement never uses a fallback price.** Margin checks and liquidations may switch to a secondary source when the primary feed is stale; settlement waits for a final expiry price, however long that takes.
+2. **Settlement never uses a fallback price.** Margin checks and liquidations may switch to a secondary source when the primary feed is stale; settlement waits for a final expiry price. If the feed never supplies one, use only the slow route described above.
 3. **Expired series stop trading.** No new positions after expiry, and no transfers that let someone sell an option whose value is already known.
 
 ## Oracle Failures and Manipulation
@@ -255,6 +267,7 @@ Scenarios to run before launch:
 - A series expiring at the exact boundary second, and one whose first post-expiry oracle round arrives late.
 - A disputed price, and a dispute attempted after the window.
 - A feed phase change between expiry and price submission.
+- A feed that publishes no round in the hour after expiry.
 - A volatility spike with no spot move, for partial and portfolio margin.
 - A spread settled above both strikes, between them and below both.
 - Fork tests against the real feed you will use, at a historical expiry.
@@ -306,7 +319,7 @@ The settlement price at expiry, followed by double exercise or double settlement
 
 ## Where ClickMasters Fits
 
-We have been building blockchain systems since 2022 and have delivered more than 1,000 projects. For options protocols we design and build the parts this guide covers: series and position tokens, pricing modules or quote verification, margin and collateral vaults, expiry oracles with dispute windows, settlement, and the pause, timelock and upgrade controls around them. Contracts are independently audited on a frozen commit before launch, and you own the code, contracts and keys.
+We have been building blockchain systems since 2022 and have delivered more than 1,000 projects. For options protocols we design and build the parts this guide covers: series and position tokens, pricing modules or quote verification, margin and collateral vaults, expiry oracles with dispute windows, settlement, and the pause, timelock and upgrade controls around them. We recommend an independent audit of the final contracts before launch, and you own the code, contracts and keys.
 
 ## Plan Your Options Protocol
 

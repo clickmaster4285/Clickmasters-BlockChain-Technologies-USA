@@ -38,3 +38,10 @@ Checked 28 December 2026 against protocol source code, documentation and news re
 2. "Approach 2: Binary options (Premia, Hegic) … priced by utilization" → "Pool pricing adjusted for utilization (Hegic, Premia v2)", vanilla options; Premia v3 moved to concentrated liquidity.
 
 No other live source repeated either claim (checked data/*, data/content-pages/*.json, config).
+
+## Review, 28 December 2026 (second pass)
+
+- The expiry oracle accepted a round whose previous round did not exist (timestamp 0), as can happen at the start of a feed phase. Reproduced, then refused with "no previous round". 11 of 11 tests pass.
+- The article now says that the sketch can fail to set any price and needs a slow, timelocked route for that case.
+- "Every recent design chose European" was wrong for Panoptic (perpetual). Reworded.
+- Audit wording changed to "recommended".
