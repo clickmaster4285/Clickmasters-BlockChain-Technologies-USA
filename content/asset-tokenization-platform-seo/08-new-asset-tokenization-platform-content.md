@@ -148,7 +148,7 @@ Whether a commodity token is a security, a commodity or a payment instrument dep
 
 Project-finance tokenization funds a project SPV through revenue-share, equity or debt tokens. The platform links **distributions to project revenue**, such as power-purchase agreement income. It takes **production data from meters, SCADA or IoT systems** through an oracle, and reports performance to investors.
 
-Keep the **financial claim** (a security in the project) separate from **environmental attributes** such as renewable energy certificates and carbon credits. Those are instruments in separate registries with their own rules, and counting the same attribute twice is a real risk.
+Keep the **financial claim** (a security in the project) separate from **environmental attributes** such as renewable energy certificates and carbon credits. Those are instruments in separate registries with their own rules, and counting the same attribute twice is a real risk. Our guide to [tokenized carbon credits](/blogs/tokenized-carbon-credits) shows how to keep tokens matched to registry serial numbers and retirements.
 
 ---
 

@@ -4571,6 +4571,41 @@ export const PAGES = [
     ],
   },
   {
+    key: "blog-tokenized-carbon-credits",
+    source: "blog-tokenized-carbon-credits-seo/11-page-content.md",
+    h1: "Tokenized Carbon Credits",
+    path: "/blogs/tokenized-carbon-credits",
+    navLabel: "Tokenized Carbon Credits",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Tokenized Carbon Credits: Design Guide",
+      description:
+        "How tokenized carbon credits work with MRV and registries: serial numbers, locking, two-step retirement, safe retries and daily checks, with tested code.",
+    },
+    imageDir: "blogs/tokenized-carbon-credits",
+    og: "og-tokenized-carbon-credits.webp",
+    hero: {
+      file: "tokenized-carbon-credits-hero.webp",
+      alt: "Tokenized carbon credits: evidence, registry lock, tokens, and two-step retirement, with a daily check between the registry and the blockchain",
+    },
+    images: [
+      {
+        heading: "An Illustrative Architecture for Tokenized Carbon Credits",
+        file: "tokenized-carbon-credits-architecture.webp",
+        alt: "Illustrative architecture for tokenized carbon credits: an evidence store feeds verifiers and the registry, a registry connector reads serial numbers and sends requests, a token contract mints against locked serials and burns against a registry reference, a reconciler compares both records, and a marketplace shows project details and status; the registry stays the source of truth",
+      },
+      {
+        heading: "What Happens When the Registry's Reply Is Lost",
+        file: "carbon-credit-retirement-lost-reply.webp",
+        alt: "Two-step carbon credit retirement: tokens move to escrow, the registry retires the credits, then the contract burns the tokens; if the reply is lost, sending again at once risks retiring twice, while waiting longer than the search delay, searching and then sending again does not",
+      },
+    ],
+  },
+  {
     key: "blog-crypto-market-surveillance",
     source: "blog-crypto-market-surveillance-seo/11-page-content.md",
     h1: "Crypto Market Surveillance",

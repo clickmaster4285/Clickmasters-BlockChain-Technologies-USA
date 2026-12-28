@@ -243,6 +243,7 @@ Our [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) lists a
 - [Blockchain for food and beverage companies](/services/blockchain-development-food-safety) for FSMA traceability and product claims.
 - [Blockchain-based food traceability system design](/blogs/food-provenance-tracking-blockchain) for carrying regenerative claims through processing under each chain-of-custody model.
 - [Agricultural data platforms for sustainability](/blogs/agricultural-data-platform-sustainability) for producer consent, evidence levels, comparable soil records and safe aggregates behind farm claims.
+- [Tokenized carbon credits](/blogs/tokenized-carbon-credits) for registry permission, serial number checks and two-step retirement when a credit is linked to a token.
 - [Blockchain development for supply chain](/industries/blockchain-development-supply-chain) for multi-tier supplier records.
 - [Blockchain oracle integration](/process/blockchain-oracle-integration) for lab, sensor and satellite data feeds.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned ledgers shared between companies.

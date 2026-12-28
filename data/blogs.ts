@@ -1461,6 +1461,32 @@ export const blogs: BlogMeta[] = [
     ],
   },
   {
+    slug: "tokenized-carbon-credits",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-28",
+    readMinutes: 16,
+    excerpt:
+      "How to connect tokenized carbon credits to MRV evidence and registries: permission, serial number ranges, two-step retirement, lost replies, daily reconciliation and what a token cannot prove.",
+    services: [
+      {
+        label: "Asset Tokenization Platform",
+        href: "/services/asset-tokenization-platform",
+        desc: "Issuance, transfer rules, custody and admin tools.",
+      },
+      {
+        label: "Blockchain for Regenerative Agriculture",
+        href: "/services/blockchain-regenerative-agriculture",
+        desc: "Practice records and soil carbon evidence.",
+      },
+      {
+        label: "Blockchain Data Marketplace Platform",
+        href: "/services/blockchain-data-marketplace-platform",
+        desc: "Dataset licensing and controlled access.",
+      },
+    ],
+  },
+  {
     slug: "crypto-market-surveillance",
     category: "Guides",
     author: "ClickMasters Blockchain Team",

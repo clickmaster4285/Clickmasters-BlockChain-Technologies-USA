@@ -1,0 +1,8 @@
+// Simulated registry: some requests are lost, some succeed but the reply times out, and new records take time to appear in search.
+function rng(s){return()=>{s=(s+0x6D2B79F5)|0;let z=Math.imul(s^(s>>>15),1|s);z=(z+Math.imul(z^(z>>>7),61|z))^z;return((z^(z>>>14))>>>0)/4294967296}}
+export function run(strategy,{n=10000,seed=1,lost=.02,silent=.02,maxLag=600,wait=0,keys=false}={}){const r=rng(seed);let twice=0,never=0,manual=0,done=0;
+ for(let i=0;i<n;i++){let t=0;const records=[];const send=()=>{const x=r();if(x<lost)return false;if(!(keys&&records.length))records.push(t+r()*maxLag);return x>=lost+silent};const visible=()=>records.some(v=>v<=t);
+  let ok=send(),tries=1;while(!ok&&tries<6){t+=30;if(strategy==="retry")ok=send();else{if(strategy==="search-wait")t+=wait;if(visible())ok=true;else ok=send()}tries++}
+  if(!ok)manual++;if(records.length>1)twice++;if(!records.length)never++;else done++}
+ return{twice,never,manual,done}}
+if(process.argv[2]==="go"){for(const[n,s,o]of[["resend at once","retry",{}],["search then resend","search",{}],["wait 15 min, search, resend","search-wait",{wait:900}],["wait 5 min (too short)","search-wait",{wait:300}],["resend, registry honours request key","retry",{keys:true}]]){const x=[1,2,3,4,5].map(seed=>run(s,{seed,...o}));console.log(n.padEnd(40),"double per 10,000:",x.map(y=>y.twice).join(" "),"| never",x.map(y=>y.never).join(" "),"| manual",x.map(y=>y.manual).join(" "))}}

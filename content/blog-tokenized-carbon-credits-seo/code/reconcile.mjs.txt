@@ -1,0 +1,40 @@
+// registry: { asOf, locked, retired: [{ ref, requestId, amount }] }
+// chain:    { supply, pending: [{ id, amount, since }],
+//             confirmed: [{ id, ref, amount }] }   times in seconds
+export function reconcile(registry, chain, now, opts = {}) {
+  const { maxAge = 3_600, maxPending = 86_400 } = opts;
+  if (now - registry.asOf > maxAge)
+    return [{ action: "wait", why: "registry data is out of date" }];
+
+  const out = [];
+  const freeze = (why) => out.push({ action: "freeze", why });
+  const pending = new Map(chain.pending.map((p) => [p.id, p]));
+  const confirmed = new Map(chain.confirmed.map((c) => [c.ref, c]));
+  let inFlight = 0; // retired in the registry, not yet burned on-chain
+
+  for (const r of registry.retired) {
+    const done = confirmed.get(r.ref);
+    const open = pending.get(r.requestId);
+    confirmed.delete(r.ref);
+    if (done) {
+      if (done.amount !== r.amount) freeze(`${r.ref}: amounts differ`);
+    } else if (open && open.amount === r.amount) {
+      out.push({ action: "confirm", id: open.id, ref: r.ref });
+      pending.delete(open.id);
+      inFlight += r.amount;
+    } else {
+      freeze(`${r.ref}: registry retirement with no matching request`);
+      inFlight += r.amount;
+    }
+  }
+  for (const ref of confirmed.keys())
+    freeze(`${ref}: burned on-chain but not retired in the registry`);
+  for (const p of pending.values())
+    if (now - p.since > maxPending)
+      out.push({ action: "investigate", id: p.id, why: "no registry record" });
+
+  const expected = registry.locked + inFlight;
+  if (chain.supply !== expected)
+    freeze(`supply is ${chain.supply}, registry supports ${expected}`);
+  return out;
+}
