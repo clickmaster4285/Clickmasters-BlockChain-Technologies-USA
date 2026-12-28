@@ -1,0 +1,108 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.28;
+
+import {IAccessControl} from "@openzeppelin/contracts/access/IAccessControl.sol";
+import {AccessControl} from "@openzeppelin/contracts/access/AccessControl.sol";
+import {AccessControlDefaultAdminRules} from "@openzeppelin/contracts/access/extensions/AccessControlDefaultAdminRules.sol";
+import {IERC20} from "@openzeppelin/contracts/token/ERC20/IERC20.sol";
+import {SafeERC20} from "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol";
+import {Pausable} from "@openzeppelin/contracts/utils/Pausable.sol";
+
+/// Illustrative example, not audited.
+contract PayoutVault is AccessControlDefaultAdminRules, Pausable {
+    using SafeERC20 for IERC20;
+
+    bytes32 public constant OPERATOR_ROLE = keccak256("OPERATOR_ROLE");
+    bytes32 public constant LIMIT_ROLE = keccak256("LIMIT_ROLE");
+    bytes32 public constant PAUSER_ROLE = keccak256("PAUSER_ROLE");
+    bytes32 public constant SECURITY_ROLE = keccak256("SECURITY_ROLE");
+
+    IERC20 public immutable token;
+    uint256 public immutable limitCeiling; // nobody can raise the limit past this
+
+    uint256 public dailyLimit;
+    mapping(uint256 => uint256) public spentOnDay;
+    mapping(address => bool) public isPayee;
+    mapping(bytes32 => mapping(address => uint48)) public roleExpiry; // 0 = none
+
+    event Paid(address indexed operator, address indexed payee, uint256 amount);
+    event DailyLimitSet(uint256 limit);
+    event PayeeSet(address indexed payee, bool allowed);
+    event RoleExpirySet(bytes32 indexed role, address indexed account, uint48 expiry);
+
+    error NotAPayee(address to);
+    error OverDailyLimit(uint256 remaining);
+    error OverCeiling();
+    error BadExpiry();
+
+    constructor(IERC20 token_, address admin, uint256 ceiling)
+        AccessControlDefaultAdminRules(2 days, admin)
+    {
+        token = token_;
+        limitCeiling = ceiling;
+    }
+
+    /// Who: an operator. Where to: approved payees. How much: the daily limit.
+    function pay(address to, uint256 amount) external onlyRole(OPERATOR_ROLE) whenNotPaused {
+        if (!isPayee[to]) revert NotAPayee(to);
+        uint256 day = block.timestamp / 1 days;
+        uint256 spent = spentOnDay[day];
+        uint256 remaining = dailyLimit > spent ? dailyLimit - spent : 0;
+        if (amount > remaining) revert OverDailyLimit(remaining);
+        spentOnDay[day] = spent + amount;
+        token.safeTransfer(to, amount);
+        emit Paid(msg.sender, to, amount);
+    }
+
+    function setDailyLimit(uint256 limit) external onlyRole(LIMIT_ROLE) {
+        if (limit > limitCeiling) revert OverCeiling();
+        dailyLimit = limit;
+        emit DailyLimitSet(limit);
+    }
+
+    function setPayee(address payee, bool allowed) external onlyRole(DEFAULT_ADMIN_ROLE) {
+        isPayee[payee] = allowed;
+        emit PayeeSet(payee, allowed);
+    }
+
+    function pause() external onlyRole(PAUSER_ROLE) { _pause(); }
+    function unpause() external onlyRole(DEFAULT_ADMIN_ROLE) { _unpause(); }
+
+    /// Security can remove a role quickly but can never grant one.
+    function emergencyRevoke(bytes32 role, address account) external onlyRole(SECURITY_ROLE) {
+        if (role == DEFAULT_ADMIN_ROLE) revert AccessControlEnforcedDefaultAdminRules();
+        _revokeRole(role, account);
+    }
+
+    /// Temporary access that ends without anyone remembering to revoke it.
+    function grantRoleUntil(bytes32 role, address account, uint48 expiry)
+        external onlyRole(getRoleAdmin(role))
+    {
+        if (expiry <= block.timestamp) revert BadExpiry();
+        _grantRole(role, account);
+        roleExpiry[role][account] = expiry;
+        emit RoleExpirySet(role, account, expiry);
+    }
+
+    function hasRole(bytes32 role, address account) public view override(AccessControl, IAccessControl) returns (bool) {
+        uint48 expiry = roleExpiry[role][account];
+        return (expiry == 0 || block.timestamp < expiry) && super.hasRole(role, account);
+    }
+
+    function _grantRole(bytes32 role, address account) internal override returns (bool) {
+        _clearIfExpired(role, account);
+        delete roleExpiry[role][account]; // a plain grant is permanent
+        return super._grantRole(role, account);
+    }
+
+    function _revokeRole(bytes32 role, address account) internal override returns (bool) {
+        delete roleExpiry[role][account];
+        return super._revokeRole(role, account);
+    }
+
+    /// Removes the stale record, so a new grant emits RoleGranted again.
+    function _clearIfExpired(bytes32 role, address account) private {
+        uint48 expiry = roleExpiry[role][account];
+        if (expiry != 0 && block.timestamp >= expiry) _revokeRole(role, account);
+    }
+}

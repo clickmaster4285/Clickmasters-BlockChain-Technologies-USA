@@ -1,0 +1,33 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.28;
+import {ERC20} from "@openzeppelin/contracts/token/ERC20/ERC20.sol";
+import {IERC20} from "@openzeppelin/contracts/token/ERC20/IERC20.sol";
+
+contract MockUSD is ERC20 {
+    constructor(address to, uint256 amt) ERC20("Mock USD", "mUSD") { _mint(to, amt); }
+}
+
+contract MockOracle {
+    uint256 public tokensPerRevenueUnit;
+    function set(uint256 v) external { tokensPerRevenueUnit = v; }
+}
+
+/// Pays out at a configurable rate from its own inventory; ignores minOut
+/// unless told to honour it, so the burner's own check can be tested.
+contract MockRouter {
+    uint256 public rate; // tokens out per 1e18 in
+    bool public honourMinOut;
+    function set(uint256 r, bool h) external { rate = r; honourMinOut = h; }
+    function swapExactIn(address tokenIn, address tokenOut, uint256 amountIn, uint256 minOut, address to) external returns (uint256 out) {
+        IERC20(tokenIn).transferFrom(msg.sender, address(this), amountIn);
+        out = amountIn * rate / 1e18;
+        if (honourMinOut) require(out >= minOut, "router: minOut");
+        IERC20(tokenOut).transfer(to, out);
+    }
+}
+
+/// What not to write: a public burn that takes any address (the SafeMoon bug class).
+contract UnsafeBurnToken is ERC20 {
+    constructor(address to, uint256 amt) ERC20("Unsafe", "UNS") { _mint(to, amt); }
+    function burn(address from, uint256 amount) external { _burn(from, amount); }
+}

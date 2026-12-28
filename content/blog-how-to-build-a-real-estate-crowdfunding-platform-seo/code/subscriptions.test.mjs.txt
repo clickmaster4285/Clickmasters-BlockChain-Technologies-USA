@@ -1,0 +1,133 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import {
+  S, createOffering, commit, applyFundsEvent, cancel,
+  materialChange, reconfirm, allocate, reconcile,
+} from "./subscriptions.mjs";
+
+// $100 units, 5-unit ($500) minimum, 1,000 units ($100,000) maximum.
+const offering = () =>
+  createOffering({ unitPriceCents: 10_000, minUnits: 5, maxUnits: 1_000 });
+
+test("a retried request returns the same subscription", () => {
+  const o = offering();
+  const a = commit(o, { requestKey: "k1", investorId: "inv-1", units: 10, at: 1 });
+  const b = commit(o, { requestKey: "k1", investorId: "inv-1", units: 10, at: 2 });
+  assert.equal(a, b);
+  assert.equal(o.subs.size, 1);
+});
+
+test("below the minimum is rejected", () => {
+  assert.throws(() =>
+    commit(offering(), { requestKey: "k", investorId: "i", units: 4, at: 1 }),
+  );
+});
+
+test("partial payment stays pending; a duplicate event is ignored", () => {
+  const o = offering();
+  const s = commit(o, { requestKey: "k", investorId: "i", units: 10, at: 1 });
+  applyFundsEvent(o, { eventId: "e1", subscriptionId: s.id, type: "received", amountCents: 60_000 });
+  assert.equal(s.state, S.PENDING_FUNDS);
+  assert.equal(
+    applyFundsEvent(o, { eventId: "e1", subscriptionId: s.id, type: "received", amountCents: 60_000 }),
+    "duplicate",
+  );
+  assert.equal(s.receivedCents, 60_000);
+  applyFundsEvent(o, { eventId: "e2", subscriptionId: s.id, type: "received", amountCents: 40_000 });
+  assert.equal(s.state, S.FUNDED);
+});
+
+test("an ACH return after funding moves the subscription back to pending", () => {
+  const o = offering();
+  const s = commit(o, { requestKey: "k", investorId: "i", units: 10, at: 1 });
+  applyFundsEvent(o, { eventId: "e1", subscriptionId: s.id, type: "received", amountCents: 100_000 });
+  applyFundsEvent(o, { eventId: "e2", subscriptionId: s.id, type: "returned", amountCents: 100_000 });
+  assert.equal(s.state, S.PENDING_FUNDS);
+  assert.equal(s.receivedCents, 0);
+});
+
+test("overpayment is recorded as a refund due", () => {
+  const o = offering();
+  const s = commit(o, { requestKey: "k", investorId: "i", units: 10, at: 1 });
+  applyFundsEvent(o, { eventId: "e1", subscriptionId: s.id, type: "received", amountCents: 100_500 });
+  assert.equal(s.state, S.FUNDED);
+  assert.equal(s.refundDueCents, 500);
+});
+
+test("unmatched money is not applied to anyone", () => {
+  const o = offering();
+  assert.equal(
+    applyFundsEvent(o, { eventId: "e9", subscriptionId: "sub-404", type: "received", amountCents: 5_000 }),
+    "unmatched",
+  );
+});
+
+test("cancellation makes the whole amount refundable, then refunded", () => {
+  const o = offering();
+  const s = commit(o, { requestKey: "k", investorId: "i", units: 10, at: 1 });
+  applyFundsEvent(o, { eventId: "e1", subscriptionId: s.id, type: "received", amountCents: 100_000 });
+  cancel(o, s.id, "investor cancelled");
+  assert.equal(s.refundDueCents, 100_000);
+  applyFundsEvent(o, { eventId: "e2", subscriptionId: s.id, type: "refunded", amountCents: 100_000 });
+  assert.equal(s.state, S.REFUNDED);
+  assert.equal(s.refundDueCents, 0);
+});
+
+test("a material change holds everyone until they reconfirm", () => {
+  const o = offering();
+  const s = commit(o, { requestKey: "k", investorId: "i", units: 10, at: 1 });
+  applyFundsEvent(o, { eventId: "e1", subscriptionId: s.id, type: "received", amountCents: 100_000 });
+  materialChange(o, "sponsor changed the target");
+  assert.equal(s.state, S.RECONFIRM);
+  allocate(o); // a subscription waiting for reconfirmation takes no part
+  assert.equal(s.state, S.RECONFIRM);
+  assert.equal(s.allocatedUnits, 0);
+  reconfirm(o, s.id);
+  assert.equal(s.state, S.FUNDED);
+});
+
+test("oversubscription: pro rata, whole units, minimum respected, sums exact", () => {
+  const o = offering();
+  const asks = [700, 400, 150, 8, 5, 5]; // 1,268 units asked for 1,000 available
+  const subs = asks.map((units, i) =>
+    commit(o, { requestKey: `k${i}`, investorId: `inv-${i}`, units, at: i + 1 }),
+  );
+  subs.forEach((s, i) =>
+    applyFundsEvent(o, { eventId: `e${i}`, subscriptionId: s.id, type: "received", amountCents: s.amountDueCents }),
+  );
+  const result = allocate(o);
+  assert.equal(result.allocatedUnits, 1_000);
+  // both 5-unit investors would be scaled to 3 units, below the minimum: dropped
+  assert.deepEqual(result.dropped, ["sub-6", "sub-5"]);
+  for (const s of subs.slice(4)) {
+    assert.equal(s.state, S.CANCELLED);
+    assert.equal(s.refundDueCents, 50_000);
+  }
+  assert.deepEqual(subs.slice(0, 4).map((s) => s.allocatedUnits), [557, 318, 119, 6]);
+  for (const s of subs.slice(0, 4)) {
+    assert.equal(s.state, S.ALLOCATED);
+    assert.equal(s.refundDueCents, s.receivedCents - s.allocatedUnits * 10_000);
+  }
+  // money in = money allocated + money owed back
+  const received = subs.reduce((n, s) => n + s.receivedCents, 0);
+  const allocated = subs.reduce((n, s) => n + s.allocatedUnits * 10_000, 0);
+  const refunds = subs.reduce((n, s) => n + s.refundDueCents, 0);
+  assert.equal(received, allocated + refunds);
+});
+
+test("undersubscribed: everyone gets what they asked for", () => {
+  const o = offering();
+  const s = commit(o, { requestKey: "k", investorId: "i", units: 40, at: 1 });
+  applyFundsEvent(o, { eventId: "e1", subscriptionId: s.id, type: "received", amountCents: 400_000 });
+  allocate(o);
+  assert.equal(s.allocatedUnits, 40);
+  assert.equal(s.refundDueCents, 0);
+});
+
+test("reconciliation flags a difference with the escrow agent's balance", () => {
+  const o = offering();
+  const s = commit(o, { requestKey: "k", investorId: "i", units: 10, at: 1 });
+  applyFundsEvent(o, { eventId: "e1", subscriptionId: s.id, type: "received", amountCents: 100_000 });
+  assert.equal(reconcile(o, 100_000).ok, true);
+  assert.equal(reconcile(o, 90_000).ok, false);
+});

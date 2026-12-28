@@ -1,0 +1,11 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.28;
+contract MockFeed {
+    struct R { int256 answer; uint256 updatedAt; }
+    mapping(uint80 => R) public rounds;
+    function setRound(uint80 id, int256 answer, uint256 updatedAt) external { rounds[id] = R(answer, updatedAt); }
+    function getRoundData(uint80 id) external view returns (uint80, int256, uint256, uint256, uint80) {
+        R memory r = rounds[id];
+        return (id, r.answer, r.updatedAt, r.updatedAt, id);
+    }
+}

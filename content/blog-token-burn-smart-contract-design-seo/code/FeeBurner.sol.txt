@@ -1,0 +1,58 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.28;
+
+import {ERC20Burnable} from "@openzeppelin/contracts/token/ERC20/extensions/ERC20Burnable.sol";
+import {AccessControl} from "@openzeppelin/contracts/access/AccessControl.sol";
+
+/// Burns fees that the protocol has collected in its own token.
+/// Anyone may trigger a burn; how much can be burned per epoch is a
+/// governance parameter with a hard ceiling fixed at deployment.
+contract FeeBurner is AccessControl {
+    bytes32 public constant GOVERNOR_ROLE = keccak256("GOVERNOR_ROLE"); // give to a timelock
+
+    ERC20Burnable public immutable token;
+    uint256 public immutable epochLength;
+    uint256 public immutable maxPerEpochCeiling;
+
+    uint256 public maxPerEpoch;
+    uint256 public burnedThisEpoch;
+    uint256 public currentEpoch;
+    uint256 public totalBurned;
+
+    event FeesBurned(address indexed caller, uint256 indexed epoch, uint256 amount, uint256 totalSupplyAfter);
+    event MaxPerEpochChanged(uint256 oldValue, uint256 newValue);
+
+    constructor(ERC20Burnable token_, address timelock, uint256 epochLength_, uint256 ceiling, uint256 initialMax) {
+        require(initialMax <= ceiling, "max above ceiling");
+        token = token_;
+        epochLength = epochLength_;
+        maxPerEpochCeiling = ceiling;
+        maxPerEpoch = initialMax;
+        _grantRole(DEFAULT_ADMIN_ROLE, timelock);
+        _grantRole(GOVERNOR_ROLE, timelock);
+    }
+
+    function setMaxPerEpoch(uint256 newMax) external onlyRole(GOVERNOR_ROLE) {
+        require(newMax <= maxPerEpochCeiling, "max above ceiling");
+        emit MaxPerEpochChanged(maxPerEpoch, newMax);
+        maxPerEpoch = newMax;
+    }
+
+    /// Burns as much of the collected balance as this epoch's limit allows.
+    function burnAccrued() external returns (uint256 amount) {
+        uint256 epoch = block.timestamp / epochLength;
+        if (epoch != currentEpoch) {
+            currentEpoch = epoch;
+            burnedThisEpoch = 0;
+        }
+        uint256 room = burnedThisEpoch >= maxPerEpoch ? 0 : maxPerEpoch - burnedThisEpoch; // cap may have been lowered mid-epoch
+        uint256 balance = token.balanceOf(address(this));
+        amount = balance < room ? balance : room;
+        require(amount > 0, "nothing to burn");
+
+        burnedThisEpoch += amount;          // effects before the external call
+        totalBurned += amount;
+        token.burn(amount);                 // totalSupply() falls by amount
+        emit FeesBurned(msg.sender, epoch, amount, token.totalSupply());
+    }
+}

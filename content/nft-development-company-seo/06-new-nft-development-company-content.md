@@ -322,7 +322,7 @@ We don't build on retired tools. Truffle, Ganache and OpenZeppelin's hosted Defe
 
 NFTs are useful when ownership, access or authenticity needs to be provable and portable. These are the uses that hold up beyond hype:
 
-**Ticketing.** Counterfeit tickets and secondary sales the organiser can't see are long-standing problems. NFT tickets are verifiable at the door. They can carry transfer rules such as resale price caps, and they can route a share of resales back to the organiser on platforms you control. *Watch for:* local consumer-protection and resale laws. [Example scenario: NFT ticketing for a music festival](/case-studies/case-study-nft-ticketing-music-festival).
+**Ticketing.** Counterfeit tickets and secondary sales the organiser can't see are long-standing problems. NFT tickets are verifiable at the door. They can carry transfer rules such as resale price caps, and they can route a share of resales back to the organiser on platforms you control. Our guide to a [blockchain ticketing system for sports](/blogs/blockchain-ticketing-system-sports) covers season tickets, resale rules and refunds. *Watch for:* local consumer-protection and resale laws. [Example scenario: NFT ticketing for a music festival](/case-studies/case-study-nft-ticketing-music-festival).
 
 **Loyalty and rewards.** Points programs often see rewards expire unused, and customers can't move them. NFT loyalty tiers are held by the customer, can unlock perks with partners, and can be claimed with an email login. [Example scenario: NFT loyalty for retail](/case-studies/case-study-nft-loyalty-program-retail).
 

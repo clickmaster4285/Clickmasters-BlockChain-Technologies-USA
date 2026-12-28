@@ -1,0 +1,26 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.28;
+import {ERC20} from "@openzeppelin/contracts/token/ERC20/ERC20.sol";
+import {AccessControl} from "@openzeppelin/contracts/access/AccessControl.sol";
+import {Ownable, Ownable2Step} from "@openzeppelin/contracts/access/Ownable2Step.sol";
+import {AccessManager} from "@openzeppelin/contracts/access/manager/AccessManager.sol";
+import {AccessManaged} from "@openzeppelin/contracts/access/manager/AccessManaged.sol";
+contract Tok is ERC20 { constructor() ERC20("T","T") { _mint(msg.sender, 1e24); } }
+contract Own is Ownable2Step { constructor() Ownable(msg.sender) {} }
+/// The escalation: SECURITY administers MINTER, so SECURITY can become MINTER.
+contract Leaky is AccessControl {
+    bytes32 public constant MINTER_ROLE = keccak256("MINTER_ROLE");
+    bytes32 public constant SECURITY_ROLE = keccak256("SECURITY_ROLE");
+    uint256 public minted;
+    constructor(address sec) { _grantRole(DEFAULT_ADMIN_ROLE, msg.sender); _grantRole(SECURITY_ROLE, sec); _setRoleAdmin(MINTER_ROLE, SECURITY_ROLE); }
+    function mint(uint256 n) external onlyRole(MINTER_ROLE) { minted += n; }
+}
+/// Confused deputy: holds a role, forwards anyone's call.
+contract Router { function execute(address t, bytes calldata d) external { (bool ok,) = t.call(d); require(ok); } }
+contract Managed is AccessManaged {
+    uint256 public fee; uint256 public open;
+    constructor(address m) AccessManaged(m) {}
+    function setFee(uint256 f) external restricted { fee = f; }
+    function forgot(uint256 f) external { open = f; }
+}
+contract Mgr is AccessManager { constructor(address a) AccessManager(a) {} }

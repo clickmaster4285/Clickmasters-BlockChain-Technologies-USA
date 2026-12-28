@@ -1,0 +1,77 @@
+// Illustrative option math for a cash-settled, European-style options
+// protocol. Plain floating point for readability; a contract uses
+// fixed-point integers. Not production code.
+
+// Standard normal CDF (Abramowitz and Stegun 26.2.17, |error| < 7.5e-8).
+export function normCdf(x) {
+  const t = 1 / (1 + 0.2316419 * Math.abs(x));
+  const d = 0.3989422804014327 * Math.exp((-x * x) / 2);
+  const p =
+    d *
+    t *
+    (0.31938153 +
+      t * (-0.356563782 + t * (1.781477937 + t * (-1.821255978 + t * 1.330274429))));
+  return x >= 0 ? 1 - p : p;
+}
+
+// Black-Scholes price of a European call or put.
+// spot, strike in quote units; years to expiry; vol and rate annualised.
+export function blackScholes({ type, spot, strike, years, vol, rate = 0 }) {
+  if (years <= 0) return payoff({ type, strike, price: spot });
+  const sd = vol * Math.sqrt(years);
+  const d1 = (Math.log(spot / strike) + (rate + (vol * vol) / 2) * years) / sd;
+  const d2 = d1 - sd;
+  const df = Math.exp(-rate * years);
+  if (type === "call") return spot * normCdf(d1) - strike * df * normCdf(d2);
+  return strike * df * normCdf(-d2) - spot * normCdf(-d1);
+}
+
+export function delta({ type, spot, strike, years, vol, rate = 0 }) {
+  const sd = vol * Math.sqrt(years);
+  const d1 = (Math.log(spot / strike) + (rate + (vol * vol) / 2) * years) / sd;
+  return type === "call" ? normCdf(d1) : normCdf(d1) - 1;
+}
+
+// Intrinsic value at expiry, per option, in quote units.
+export function payoff({ type, strike, price }) {
+  return type === "call" ? Math.max(price - strike, 0) : Math.max(strike - price, 0);
+}
+
+// Collateral a writer must lock so every outcome is paid in full.
+// - Put: the strike, in the quote asset (worst case: price goes to zero).
+// - Call: one unit of the underlying (a covered call); a call's loss in
+//   quote units has no upper bound, so it cannot be fully collateralised
+//   in the quote asset.
+// - Short call spread (write the lower strike, deposit a long call at a
+//   higher strike): cash equal to the width between the strikes, plus the
+//   long option itself. The long option pays everything above its strike.
+export function fullCollateral(position) {
+  if (position.kind === "put") return { asset: "quote", amount: position.strike };
+  if (position.kind === "call") return { asset: "underlying", amount: 1 };
+  if (position.kind === "callSpread") {
+    if (position.longStrike <= position.shortStrike) throw new Error("long strike must be higher");
+    return { asset: "quote", amount: position.longStrike - position.shortStrike, longStrike: position.longStrike };
+  }
+  throw new Error("unknown position");
+}
+
+// Cash settlement of one written option at the expiry price.
+// Returns what the holder receives and what goes back to the writer, in the
+// collateral asset. The holder can never receive more than the collateral.
+export function settle({ type, strike, expiryPrice, collateral }) {
+  const intrinsic = payoff({ type, strike, price: expiryPrice });
+  let toHolder;
+  if (collateral.asset === "underlying") {
+    // a covered call pays its value in units of the underlying
+    toHolder = intrinsic / expiryPrice;
+  } else {
+    toHolder = intrinsic;
+  }
+  // a deposited long call adds its own payoff to what the writer can pay
+  const longLeg = collateral.longStrike
+    ? payoff({ type: "call", strike: collateral.longStrike, price: expiryPrice })
+    : 0;
+  const available = collateral.amount + longLeg;
+  toHolder = Math.min(toHolder, available);
+  return { toHolder, toWriter: available - toHolder };
+}

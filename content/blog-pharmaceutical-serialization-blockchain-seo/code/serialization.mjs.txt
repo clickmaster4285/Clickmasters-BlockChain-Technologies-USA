@@ -1,0 +1,168 @@
+// Reference model for pharmaceutical serialization events anchored on a shared ledger.
+// Proposed design for illustration; not a deployed system and not a compliance tool.
+import { createHash, sign, verify } from "node:crypto";
+
+const GS = "\x1d"; // ASCII group separator (FNC1 in a GS1 DataMatrix)
+
+/** GS1 mod-10 check digit over all digits except the last. */
+export function gtinCheckDigitOk(gtin) {
+  if (!/^\d{14}$/.test(gtin)) return false;
+  const d = gtin.split("").map(Number);
+  let sum = 0;
+  for (let i = 0; i < 13; i++) sum += d[i] * (i % 2 === 0 ? 3 : 1);
+  return (10 - (sum % 10)) % 10 === d[13];
+}
+
+const CSET82 = /^[!"%&'()*+,\-./0-9:;<=>?A-Z_a-z]{1,20}$/;
+
+/** Parse the data in a GS1 DataMatrix: (01) GTIN, (17) expiry, (10) lot, (21) serial. */
+export function parseGs1(data) {
+  let s = data.startsWith("]d2") ? data.slice(3) : data;
+  const out = {};
+  while (s.length) {
+    if (s[0] === GS) { s = s.slice(1); continue; }
+    const ai = s.slice(0, 2);
+    s = s.slice(2);
+    if (ai === "01" || ai === "17") {
+      const len = ai === "01" ? 14 : 6;
+      out[ai] = s.slice(0, len);
+      s = s.slice(len);
+    } else if (ai === "10" || ai === "21") {
+      const end = s.indexOf(GS);
+      out[ai] = end < 0 ? s : s.slice(0, end);
+      s = end < 0 ? "" : s.slice(end);
+    } else throw new Error(`unsupported AI ${ai}`);
+  }
+  const { "01": gtin, "21": serial, "10": lot, "17": expiry } = out;
+  if (!gtin || !gtinCheckDigitOk(gtin)) throw new Error("bad GTIN");
+  if (!serial || !CSET82.test(serial)) throw new Error("bad serial");
+  if (!lot || !CSET82.test(lot)) throw new Error("bad lot");
+  if (!/^\d{2}(0[1-9]|1[0-2])\d{2}$/.test(expiry ?? "")) throw new Error("bad expiry");
+  return { gtin, serial, lot, expiry };
+}
+
+/** US NDC embedded in a GTIN-14: indicator, "03", 10-digit NDC, check digit.
+ *  The hyphen pattern (4-4-2, 5-3-2, 5-4-1) cannot be recovered from the digits alone. */
+export function ndc10FromGtin(gtin) {
+  if (!gtinCheckDigitOk(gtin) || gtin.slice(1, 3) !== "03") return null;
+  return gtin.slice(3, 13);
+}
+
+/** SGTIN EPC URI. The company prefix length comes from GS1 data, not from the GTIN. */
+export function sgtinUri(gtin, serial, companyPrefixLength) {
+  const cp = gtin.slice(1, 1 + companyPrefixLength);
+  const itemRef = gtin[0] + gtin.slice(1 + companyPrefixLength, 13);
+  const esc = serial.replace(/[%"&/<>?#]/g, (c) => "%" + c.charCodeAt(0).toString(16).toUpperCase());
+  return `urn:epc:id:sgtin:${cp}.${itemRef}.${esc}`;
+}
+export const digitalLink = (gtin, serial) => `https://id.gs1.org/01/${gtin}/21/${encodeURIComponent(serial)}`;
+
+/** Deterministic fingerprint of an event: sorted keys, recordTime excluded.
+ *  Illustrative; in production use the GS1 event hash algorithm so every partner gets the same value. */
+const canon = (v) => Array.isArray(v) ? `[${v.map(canon).join(",")}]`
+  : v && typeof v === "object" ? `{${Object.keys(v).sort().filter((k) => k !== "recordTime").map((k) => JSON.stringify(k) + ":" + canon(v[k])).join(",")}}`
+  : JSON.stringify(v);
+export const sha256 = (s) => createHash("sha256").update(s).digest("hex");
+export const eventHash = (e) => sha256(canon(e));
+/** Ledger leaf: a random salt kept off-chain with the event stops anyone guessing serials from a hash. */
+export const leafHash = (e, salt) => sha256(salt + eventHash(e));
+
+/** Merkle tree over event hashes, so one event can be proven without revealing the others. */
+export function merkle(leaves) {
+  const levels = [leaves.slice()];
+  while (levels.at(-1).length > 1) {
+    const prev = levels.at(-1), next = [];
+    for (let i = 0; i < prev.length; i += 2) next.push(sha256(prev[i] + (prev[i + 1] ?? prev[i])));
+    levels.push(next);
+  }
+  const proof = (idx) => {
+    const path = [];
+    for (let l = 0; l < levels.length - 1; l++) {
+      const sib = idx ^ 1, row = levels[l];
+      path.push({ hash: row[sib] ?? row[idx], left: sib < idx });
+      idx >>= 1;
+    }
+    return path;
+  };
+  return { root: levels.at(-1)[0], proof };
+}
+export const verifyProof = (leaf, path, root) =>
+  path.reduce((h, p) => (p.left ? sha256(p.hash + h) : sha256(h + p.hash)), leaf) === root;
+
+/** The shared ledger holds only anchors: who submitted which root, when, signed. */
+export class Ledger {
+  constructor(members) { this.members = members; this.anchors = []; } // members: { orgId: { publicKey, roles } }
+  anchor(orgId, privateKey, root, time) {
+    const m = this.members[orgId];
+    if (!m) throw new Error("not a member");
+    const msg = Buffer.from(`${orgId}|${root}|${time}`);
+    const sig = sign(null, msg, privateKey);
+    if (!verify(null, msg, m.publicKey, sig)) throw new Error("bad signature");
+    if (this.anchors.some((a) => a.root === root)) throw new Error("root already anchored");
+    this.anchors.push({ orgId, root, time, sig: sig.toString("base64") });
+    return this.anchors.length - 1;
+  }
+  find(root) { return this.anchors.find((a) => a.root === root); }
+}
+
+/** Which business steps each role may record (a network rule, not a DSCSA rule). */
+const MAY_RECORD = {
+  commissioning: ["manufacturer"], packing: ["manufacturer", "distributor"], unpacking: ["distributor", "dispenser"],
+  shipping: ["manufacturer", "distributor"], receiving: ["distributor", "dispenser"], dispensing: ["dispenser"],
+  decommissioning: ["manufacturer", "distributor", "dispenser"],
+};
+
+/**
+ * Verify one package's history from events held off-chain by each partner, each with a
+ * Merkle proof to an anchored root. Returns the custody chain and any problems found.
+ * records: [{ event, salt, proof, root }]
+ */
+export function verifyHistory(epc, records, ledger) {
+  const problems = [];
+  const ok = [];
+  for (const r of records) {
+    const a = ledger.find(r.root);
+    const h = leafHash(r.event, r.salt);
+    if (!a) { problems.push(`event ${r.event.eventID}: root not anchored`); continue; }
+    if (!verifyProof(h, r.proof, r.root)) { problems.push(`event ${r.event.eventID}: does not match anchored fingerprint`); continue; }
+    const roles = ledger.members[a.orgId].roles;
+    if (!(MAY_RECORD[r.event.bizStep] ?? []).some((x) => roles.includes(x)))
+      { problems.push(`event ${r.event.eventID}: ${a.orgId} may not record ${r.event.bizStep}`); continue; }
+    if (r.event.recordedBy !== a.orgId) { problems.push(`event ${r.event.eventID}: anchored by ${a.orgId}, claims ${r.event.recordedBy}`); continue; }
+    ok.push(r.event);
+  }
+  // corrections: an error declaration retires an event; corrective events replace it
+  const retired = new Set(ok.filter((e) => e.errorDeclaration).map((e) => e.eventID));
+  const live = ok.filter((e) => !retired.has(e.eventID)).sort((x, y) => x.eventTime.localeCompare(y.eventTime));
+
+  // which parent container holds the package at each point (aggregation inference)
+  let parent = null, holder = null, commissioned = false, done = false;
+  const chain = [];
+  const touches = (e) => (e.epcList ?? []).includes(epc) || (e.childEPCs ?? []).includes(epc) || (parent && (e.epcList ?? []).includes(parent)) || (parent && e.parentID === parent);
+  let inTransit = null;
+  for (const e of live) {
+    if (!touches(e)) continue;
+    if (done) { problems.push(`${e.eventID}: ${e.bizStep} after package was ${done}`); continue; }
+    switch (e.bizStep) {
+      case "commissioning":
+        if (commissioned) problems.push(`${e.eventID}: serial commissioned twice`);
+        commissioned = true; holder = e.recordedBy; break;
+      case "packing": parent = e.parentID; break;
+      case "unpacking": if (e.parentID === parent) parent = null; break;
+      case "shipping":
+        if (!commissioned) problems.push(`${e.eventID}: shipped before commissioning`);
+        if (e.source !== holder) problems.push(`${e.eventID}: shipped by ${e.source}, holder is ${holder}`);
+        inTransit = e; break;
+      case "receiving":
+        if (!inTransit || inTransit.destination !== e.recordedBy) problems.push(`${e.eventID}: received by ${e.recordedBy} without a matching shipment`);
+        else holder = e.recordedBy;
+        inTransit = null; break;
+      case "dispensing": case "decommissioning":
+        if (e.recordedBy !== holder) problems.push(`${e.eventID}: ${e.bizStep} by ${e.recordedBy}, holder is ${holder}`);
+        done = e.bizStep === "dispensing" ? "dispensed" : "decommissioned"; break;
+    }
+    chain.push(`${e.bizStep}:${e.recordedBy}${parent && e.bizStep !== "commissioning" ? " (in " + parent + ")" : ""}`);
+  }
+  if (!commissioned) problems.push("no commissioning event found");
+  return { chain, holder, problems };
+}

@@ -1,0 +1,49 @@
+const sum = (list, field) => list.reduce((n, x) => n + x[field], 0);
+
+export function findLayering(events, ownerOf, opts = {}) {
+  const { ratio = 5, before = 10_000, after = 3_000, episodes = 3 } = opts;
+  const orders = new Map();
+  const bySide = new Map(); // "owner|market|side" -> orders
+  const sideKey = (o, side) => `${ownerOf(o.account)}|${o.market}|${side}`;
+  const end = (o, e) => Object.assign(o, { endSeq: e.seq, endTs: e.ts });
+
+  // First pass: when did each order start and stop resting?
+  for (const e of events) {
+    if (e.type === "open") {
+      const o = { ...e, left: e.qty, endSeq: Infinity, endTs: Infinity };
+      orders.set(e.orderId, o);
+      const key = sideKey(o, o.side);
+      bySide.set(key, [...(bySide.get(key) ?? []), o]);
+    }
+    if (e.type === "cancel") end(orders.get(e.orderId), e);
+    if (e.type === "fill")
+      for (const id of [e.buyOrderId, e.sellOrderId]) {
+        const o = orders.get(id);
+        o.left -= e.qty;
+        if (o.left === 0) end(o, e);
+      }
+  }
+
+  // Second pass: which fills had a large, short-lived wall opposite them?
+  const found = new Map(); // "owner|market" -> fill sequence numbers
+  const used = new Set(); // count each wall once
+  for (const e of events.filter((x) => x.type === "fill"))
+    for (const id of [e.buyOrderId, e.sellOrderId]) {
+      const mine = orders.get(id);
+      const other = mine.side === "buy" ? "sell" : "buy";
+      const resting = (side) =>
+        (bySide.get(sideKey(mine, side)) ?? []).filter(
+          (o) => o.seq < e.seq && o.endSeq > e.seq && o.ts >= e.ts - before,
+        );
+      const wall = resting(other);
+      const size = sum(wall, "qty");
+      const real = Math.max(e.qty, sum(resting(mine.side), "qty"));
+      const pulled = wall.filter((o) => o.endTs <= e.ts + after);
+      if (size < ratio * real || sum(pulled, "left") < 0.9 * size) continue;
+      if (wall.some((o) => used.has(o))) continue;
+      wall.forEach((o) => used.add(o));
+      const key = `${ownerOf(mine.account)}|${mine.market}`;
+      found.set(key, [...(found.get(key) ?? []), e.seq]);
+    }
+  return [...found].filter(([, fills]) => fills.length >= episodes);
+}

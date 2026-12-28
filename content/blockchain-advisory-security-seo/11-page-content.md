@@ -287,6 +287,7 @@ Costs rise with the value at risk, the number of chains and integrations, custod
 - [The ClickMasters difference](/services/clickmasters-difference) for what to expect from a blockchain development partner and how to check any partner's claims.
 - [Blockchain quality and outcomes](/services/blockchain-quality-outcomes) for the quality gates, outcome measures and post-launch support we work to.
 - [Smart contract audit process](/process/smart-contract-audit-process) for each stage of an audit.
+- [Solidity access control](/blogs/solidity-access-control) for working out what each admin account can really reach.
 - [Blockchain consulting](/services/blockchain-consulting) for feasibility, platform and vendor decisions.
 - [Blockchain solutions by use case](/solution) and [blockchain platforms compared](/technologies) to explore your options.
 - [Hire blockchain developers](/hire) for dedicated engineers and teams.

@@ -1331,6 +1331,188 @@ export const blogs: BlogMeta[] = [
     ],
   },
   {
+    slug: "how-to-build-a-real-estate-crowdfunding-platform",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-28",
+    readMinutes: 17,
+    excerpt:
+      "How to build a real estate crowdfunding platform: onboarding and eligibility, a subscription state machine, escrow payments and ACH returns, oversubscribed closes and ownership records.",
+    services: [
+      {
+        label: "Real Estate Crowdfunding on Blockchain",
+        href: "/services/blockchain-real-estate-crowdfunding",
+        desc: "Reg CF and Reg A+ offerings, limits and the one-year resale lock.",
+      },
+      {
+        label: "Real Estate Tokenization Platform",
+        href: "/services/real-estate-tokenization-platform",
+        desc: "Property vehicles, rent distributions and investor records.",
+      },
+      {
+        label: "Asset Tokenization Platform",
+        href: "/services/asset-tokenization-platform",
+        desc: "Issuance, permissioned transfers and registers for any asset.",
+      },
+    ],
+  },
+  {
+    slug: "pharmaceutical-serialization-blockchain",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-28",
+    readMinutes: 19,
+    excerpt:
+      "How pharmaceutical serialization and traceability data fit a shared ledger: GS1 identifiers and the DataMatrix, aggregation, EPCIS events, signed anchors that keep data private, corrections, recalls and a tested verification of one package's history.",
+    services: [
+      {
+        label: "Pharmaceutical Blockchain Development",
+        href: "/services/blockchain-development-pharmaceutical",
+        desc: "DSCSA tracing, product verification and GMP records.",
+      },
+      {
+        label: "Enterprise Blockchain Solutions",
+        href: "/services/enterprise-blockchain-solutions",
+        desc: "Permissioned networks, identity and consortium governance.",
+      },
+      {
+        label: "Food Safety Blockchain Development",
+        href: "/services/blockchain-development-food-safety",
+        desc: "FSMA 204 traceability records on the same event model.",
+      },
+    ],
+  },
+  {
+    slug: "token-burn-smart-contract-design",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-28",
+    readMinutes: 19,
+    excerpt:
+      "How to design a token burn smart contract: burning vs dead-address transfers vs circulating supply, fee burns, buyback-and-burn with enforced limits, ERC-20 access control, governance, monitoring and tests.",
+    services: [
+      {
+        label: "Token Burn Mechanisms",
+        href: "/services/token-burn-mechanisms",
+        desc: "Fee burns, buyback-and-burn and burn contracts.",
+      },
+      {
+        label: "Smart Contract Design Patterns",
+        href: "/services/smart-contract-design-patterns",
+        desc: "Access control, timelocks and oracle guards.",
+      },
+      {
+        label: "DeFi Protocol Revenue Models",
+        href: "/services/defi-protocol-revenue-models",
+        desc: "Fee architecture and sustainable protocol revenue.",
+      },
+    ],
+  },
+  {
+    slug: "on-chain-options-protocol-design",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-28",
+    readMinutes: 18,
+    excerpt:
+      "How on-chain options protocols are designed: European vs American exercise, on-chain and off-chain pricing, collateral models, expiry settlement with a dispute window, oracle failures and emergency controls.",
+    services: [
+      {
+        label: "DeFi Options Protocol Architecture",
+        href: "/services/defi-options-protocol-architecture",
+        desc: "Options vaults, covered-call rounds and LP risk.",
+      },
+      {
+        label: "DeFi Protocol Upgradeability",
+        href: "/services/defi-protocol-upgradeability",
+        desc: "Proxies, timelocks and governance-controlled upgrades.",
+      },
+      {
+        label: "DeFi Protocol Revenue Models",
+        href: "/services/defi-protocol-revenue-models",
+        desc: "Fee architecture and sustainable protocol revenue.",
+      },
+    ],
+  },
+  {
+    slug: "blockchain-ticketing-system-sports",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-28",
+    readMinutes: 15,
+    excerpt:
+      "How a blockchain ticketing system for sports works after the sale: season tickets, resale rules that differ by state, chargebacks after a resale, fan identity and account recovery.",
+    services: [
+      {
+        label: "Blockchain for Sports",
+        href: "/services/blockchain-development-sports",
+        desc: "Fan tokens, digital tickets, transfer rules and collectibles.",
+      },
+      {
+        label: "NFT Development",
+        href: "/services/nft-development-company",
+        desc: "Contracts and marketplaces for tickets and passes.",
+      },
+      {
+        label: "Web3 and Digital Assets",
+        href: "/services/web3-digital-assets",
+        desc: "Wallets, payments and tokens in one product.",
+      },
+    ],
+  },
+  {
+    slug: "crypto-market-surveillance",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-28",
+    readMinutes: 18,
+    excerpt:
+      "How to design crypto market surveillance for an exchange: event feeds, tested rules for spoofing and wash trading, account linking, false alarms, analyst review and regulatory expectations.",
+    services: [
+      {
+        label: "Crypto Exchange Development",
+        href: "/services/crypto-exchange-development",
+        desc: "Matching engine, ledger, wallets and monitoring.",
+      },
+      {
+        label: "Crypto Exchange Market Microstructure",
+        href: "/services/crypto-exchange-market-microstructure",
+        desc: "Spreads, depth, fee tiers and order types.",
+      },
+      {
+        label: "Crypto Exchange Regulatory Strategy",
+        href: "/services/crypto-exchange-regulatory-strategy",
+        desc: "The US licensing path, year by year.",
+      },
+    ],
+  },
+  {
+    slug: "solidity-access-control",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-28",
+    readMinutes: 15,
+    excerpt:
+      "How to design Solidity access control: Ownable vs AccessControl vs AccessManager, hidden privilege escalation, limits on each role, expiring access and a permission matrix test.",
+    services: [
+      {
+        label: "Smart Contract Development",
+        href: "/services/smart-contract-development",
+        desc: "Contract design, build and testing.",
+      },
+      {
+        label: "Smart Contract Design Patterns",
+        href: "/services/smart-contract-design-patterns",
+        desc: "Roles, pausing, payments, oracles and upgrades.",
+      },
+      {
+        label: "Blockchain Advisory and Security",
+        href: "/services/blockchain-advisory-security",
+        desc: "Architecture, key management and permission reviews.",
+      },
+    ],
+  },
+  {
     slug: "seedless-crypto-wallet-architecture",
     category: "Guides",
     author: "ClickMasters Blockchain Team",

@@ -195,6 +195,7 @@ What moves the cost: the number of trading partners and their EPCIS versions, ho
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks outside life sciences.
 - [Smart contract audit process](/process/smart-contract-audit-process) for how contracts and chaincode are reviewed before launch.
 - [Connecting medication lots to patient records](/blogs/blockchain-electronic-health-records) for linking DSCSA product identifiers to administration records during a recall.
+- [Pharmaceutical serialization and traceability on blockchain](/blogs/pharmaceutical-serialization-blockchain) for the GS1 identifiers, aggregation, EPCIS events and signed anchors behind a package-level traceability ledger.
 
 ## FAQ
 

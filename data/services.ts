@@ -6260,6 +6260,11 @@ const rawServices: RawService[] = [
         href: "/blogs/institutional-crypto-exchange-architecture",
         desc: "Execution models, liquidity programmes and the metrics used to measure execution quality.",
       },
+      {
+        label: "Crypto market surveillance",
+        href: "/blogs/crypto-market-surveillance",
+        desc: "How to tell spoofing and wash trading from honest market making in order book data.",
+      },
     ],
     cta: {
       text: "Book a Free Strategy Call →",
@@ -6502,6 +6507,11 @@ const rawServices: RawService[] = [
         label: "Customer risk rating for crypto exchanges",
         href: "/blogs/crypto-exchange-customer-risk-rating",
         desc: "What US rules say about rating customers, and how an exchange builds an explainable, versioned rating service.",
+      },
+      {
+        label: "Crypto market surveillance",
+        href: "/blogs/crypto-market-surveillance",
+        desc: "What regulators expect exchanges to monitor, and how to build the feeds, rules and review process.",
       },
     ],
     cta: {
@@ -7221,6 +7231,13 @@ const rawServices: RawService[] = [
           "Not from day one — but protocol sustainability requires a path to fee revenue. Early-stage protocols subsidize growth with token emissions; mature protocols should have fee revenue covering operational costs. Any protocol that cannot model a path to fee sustainability before token emissions end is running a Ponzi growth model.",
       },
     ],
+    relatedGuides: [
+      {
+        label: "Token burn smart contract design",
+        href: "/blogs/token-burn-smart-contract-design",
+        desc: "Fee burns and buyback-and-burn funded by protocol revenue, with limits the contract enforces, governance and supply accounting.",
+      },
+    ],
     cta: {
       text: "Book a Free Strategy Call →",
       type: "primary",
@@ -7284,6 +7301,11 @@ const rawServices: RawService[] = [
         label: "Shipping DeFi protocol upgrades safely",
         href: "/blogs/defi-protocol-upgrades",
         desc: "Upgrade vs migrate vs fork, integrator impact, storage checks, governance, fork simulation, monitoring and rollback limits.",
+      },
+      {
+        label: "On-chain options protocol design",
+        href: "/blogs/on-chain-options-protocol-design",
+        desc: "Why pauses must never block redemption after expiry, timelocked pricer changes and upgrades with open series.",
       },
     ],
     cta: {
@@ -7427,7 +7449,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "The Options Liquidity Problem",
         content:
-          "On-chain options require liquidity vaults to act as option sellers and pricing models that can be computed in the EVM. Here is how DeFi options protocols such as Lyra, Dopex and Hegic approached this problem. Several early leaders have since changed: Lyra is now Derive, Dopex rebranded as Stryke in 2024, and Ribbon Finance was merged into Aevo, so check each protocol's current product before using it as a reference.\n\nIn traditional options markets, market makers provide bid and ask prices for every strike and expiry. They hedge their exposure dynamically across thousands of positions. Implementing this in a smart contract is computationally prohibitive (Black-Scholes with delta hedging requires continuous recalculation).\n\nDeFi options protocols solve this three ways:\n\n**Approach 1: Liquidity vaults (historically Lyra and Dopex)**\nLPs deposit to a vault. The vault automatically sells options (acts as the options seller). Options buyers pay premiums; LPs earn premiums. LPs bear the risk of large directional moves.\n\n**Approach 2: Binary options (Premia, Hegic)**\nOptions priced by utilization of the pool rather than Black-Scholes. When more buyers than sellers: premiums rise automatically. Simpler to compute on-chain.\n\n**Approach 3: Structured products (historically Ribbon Finance, now part of Aevo; Opyn)**\nDOVs (DeFi Options Vaults) execute specific strategies automatically — e.g., covered call vault that sells OTM weekly calls and keeps premiums. User deposits ETH; vault sells covered calls; user earns yield.",
+          "On-chain options require liquidity vaults to act as option sellers and pricing models that can be computed in the EVM. Here is how DeFi options protocols such as Lyra, Dopex and Hegic approached this problem. Several early leaders have since changed: Lyra is now Derive, Dopex rebranded as Stryke in 2024, and Ribbon Finance was merged into Aevo, so check each protocol's current product before using it as a reference.\n\nIn traditional options markets, market makers provide bid and ask prices for every strike and expiry. They hedge their exposure dynamically across thousands of positions. Black-Scholes itself can run on-chain: Lyra v1 priced every trade with a fixed-point implementation on Optimism and Arbitrum. The hard parts are a trusted implied-volatility input, keeping spot and volatility fresh, and hedging the pool's exposure, which a contract cannot do continuously.\n\nDeFi options protocols solve this three ways:\n\n**Approach 1: Liquidity vaults (historically Lyra and Dopex)**\nLPs deposit to a vault. The vault automatically sells options (acts as the options seller). Options buyers pay premiums; LPs earn premiums. LPs bear the risk of large directional moves.\n\n**Approach 2: Pool pricing adjusted for utilization (Hegic, Premia v2)**\nVanilla calls and puts sold from a pool, priced from a volatility input with a surcharge or multiplier that rises as more of the pool is committed. When demand rises, premiums rise automatically. Premia v3 later moved to concentrated-liquidity pools for European options.\n\n**Approach 3: Structured products (historically Ribbon Finance, now part of Aevo; Opyn)**\nDOVs (DeFi Options Vaults) execute specific strategies automatically — e.g., covered call vault that sells OTM weekly calls and keeps premiums. User deposits ETH; vault sells covered calls; user earns yield.",
       },
       {
         type: "code",
@@ -7442,6 +7464,13 @@ const rawServices: RawService[] = [
         question: "What are the risks for LPs in a covered call DOV?",
         answer:
           "LPs give up upside above the strike price (the call buyer exercises and takes the ETH at below-market price) while retaining the downside (if ETH falls, LP loses ETH value). The premium earned partially offsets this. Best strategy: high-implied-volatility environments where premiums are high relative to actual realized volatility.",
+      },
+    ],
+    relatedGuides: [
+      {
+        label: "On-chain options protocol design",
+        href: "/blogs/on-chain-options-protocol-design",
+        desc: "Exercise style, pricing and oracles, collateral models, expiry settlement with a dispute window, and emergency controls.",
       },
     ],
     cta: {

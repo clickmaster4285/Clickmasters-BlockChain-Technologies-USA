@@ -1,0 +1,171 @@
+// Illustrative subscription ledger for one crowdfunding offering.
+// Money is integer cents. Units are whole units. Not production code.
+
+export const S = Object.freeze({
+  PENDING_FUNDS: "PENDING_FUNDS", // committed, waiting for money at the escrow agent
+  FUNDED: "FUNDED", // escrow agent confirmed the full amount
+  RECONFIRM: "RECONFIRM", // material change: investor must reconfirm
+  CANCELLED: "CANCELLED", // investor cancelled, or did not reconfirm
+  ALLOCATED: "ALLOCATED", // units allocated at the close
+  REFUNDED: "REFUNDED", // all money returned
+});
+
+const ALLOWED = {
+  PENDING_FUNDS: ["FUNDED", "CANCELLED", "RECONFIRM"],
+  FUNDED: ["PENDING_FUNDS", "CANCELLED", "RECONFIRM", "ALLOCATED"],
+  RECONFIRM: ["FUNDED", "PENDING_FUNDS", "CANCELLED"],
+  CANCELLED: ["REFUNDED"],
+  ALLOCATED: [],
+  REFUNDED: [],
+};
+
+export function createOffering({ unitPriceCents, minUnits, maxUnits }) {
+  return {
+    unitPriceCents,
+    minUnits,
+    maxUnits,
+    subs: new Map(), // subscriptionId -> subscription
+    byRequestKey: new Map(), // idempotency key -> subscriptionId
+    seenEvents: new Set(), // escrow agent event ids already applied
+    journal: [], // append-only audit trail
+  };
+}
+
+function move(o, sub, to, why) {
+  if (!ALLOWED[sub.state].includes(to)) {
+    throw new Error(`illegal transition ${sub.state} -> ${to} (${sub.id})`);
+  }
+  o.journal.push({ sub: sub.id, from: sub.state, to, why });
+  sub.state = to;
+}
+
+// A double-clicked button or a retried API call carries the same key and
+// gets the same subscription back instead of a second commitment.
+export function commit(o, { requestKey, investorId, units, at }) {
+  const existing = o.byRequestKey.get(requestKey);
+  if (existing) return o.subs.get(existing);
+  if (!Number.isInteger(units) || units < o.minUnits) {
+    throw new Error(`minimum is ${o.minUnits} units`);
+  }
+  const sub = {
+    id: `sub-${o.subs.size + 1}`,
+    investorId,
+    units,
+    amountDueCents: units * o.unitPriceCents,
+    receivedCents: 0,
+    refundDueCents: 0,
+    allocatedUnits: 0,
+    at,
+    state: S.PENDING_FUNDS,
+  };
+  o.subs.set(sub.id, sub);
+  o.byRequestKey.set(requestKey, sub.id);
+  o.journal.push({ sub: sub.id, from: null, to: sub.state, why: "commit" });
+  return sub;
+}
+
+// Events come from the escrow agent or bank (webhook or statement file).
+// Each event is applied once; the balance, not the event, decides the state.
+export function applyFundsEvent(o, { eventId, subscriptionId, type, amountCents }) {
+  if (o.seenEvents.has(eventId)) return "duplicate";
+  const sub = o.subs.get(subscriptionId);
+  if (!sub) return "unmatched"; // goes to a manual reconciliation queue
+  o.seenEvents.add(eventId);
+  if (type === "received") sub.receivedCents += amountCents;
+  else if (type === "returned") sub.receivedCents -= amountCents; // e.g. an ACH return
+  else if (type === "refunded") sub.receivedCents -= amountCents;
+  else throw new Error(`unknown event type ${type}`);
+
+  if (sub.state === S.CANCELLED || sub.state === S.REFUNDED) {
+    sub.refundDueCents = sub.receivedCents;
+    if (sub.state === S.CANCELLED && sub.receivedCents === 0 && type === "refunded") {
+      move(o, sub, S.REFUNDED, eventId);
+    }
+    return "applied";
+  }
+  if (sub.state === S.RECONFIRM) return "applied"; // state waits for the investor
+  const funded = sub.receivedCents >= sub.amountDueCents;
+  if (funded && sub.state === S.PENDING_FUNDS) move(o, sub, S.FUNDED, eventId);
+  if (!funded && sub.state === S.FUNDED) move(o, sub, S.PENDING_FUNDS, eventId);
+  // anything above the amount due is owed back to the investor
+  sub.refundDueCents = Math.max(0, sub.receivedCents - sub.amountDueCents);
+  return "applied";
+}
+
+export function cancel(o, subscriptionId, why) {
+  const sub = o.subs.get(subscriptionId);
+  move(o, sub, S.CANCELLED, why);
+  sub.refundDueCents = sub.receivedCents;
+  if (sub.receivedCents === 0) move(o, sub, S.REFUNDED, "nothing received");
+}
+
+export function materialChange(o, why) {
+  for (const sub of o.subs.values()) {
+    if (sub.state === S.PENDING_FUNDS || sub.state === S.FUNDED) {
+      move(o, sub, S.RECONFIRM, why);
+    }
+  }
+}
+
+export function reconfirm(o, subscriptionId) {
+  const sub = o.subs.get(subscriptionId);
+  const funded = sub.receivedCents >= sub.amountDueCents;
+  move(o, sub, funded ? S.FUNDED : S.PENDING_FUNDS, "reconfirmed");
+}
+
+// At the close: only fully funded subscriptions take part. If they ask for
+// more units than the offering has, allocate pro rata in whole units with the
+// largest-remainder method (ties go to the earlier commitment), then make sure
+// nobody ends up below the minimum: those investors are dropped and the units
+// re-run among the rest. Everyone gets back what they paid for units they did
+// not receive.
+export function allocate(o) {
+  let pool = [...o.subs.values()]
+    .filter((s) => s.state === S.FUNDED)
+    .sort((a, b) => a.at - b.at);
+  const dropped = [];
+  for (;;) {
+    const demand = pool.reduce((n, s) => n + s.units, 0);
+    const supply = Math.min(o.maxUnits, demand);
+    const shares = pool.map((s) => {
+      const exact = (s.units * supply) / demand;
+      return { s, units: Math.floor(exact), rem: exact - Math.floor(exact) };
+    });
+    let left = supply - shares.reduce((n, x) => n + x.units, 0);
+    shares
+    .slice()
+      .sort((a, b) => b.rem - a.rem || a.s.at - b.s.at)
+      .forEach((x) => {
+        if (left > 0) {
+          x.units += 1;
+          left -= 1;
+        }
+      });
+    const below = shares.filter((x) => x.units < o.minUnits);
+    if (below.length === 0) {
+      for (const x of shares) {
+        x.s.allocatedUnits = x.units;
+        x.s.refundDueCents =
+          x.s.receivedCents - x.units * o.unitPriceCents;
+        move(o, x.s, S.ALLOCATED, "close");
+      }
+      break;
+    }
+    // drop the latest commitment that fell below the minimum and re-run
+    const drop = below[below.length - 1].s;
+    dropped.push(drop);
+    pool = pool.filter((s) => s !== drop);
+  }
+  for (const s of dropped) cancel(o, s.id, "below minimum after scale-back");
+  return {
+    allocatedUnits: pool.reduce((n, s) => n + s.allocatedUnits, 0),
+    dropped: dropped.map((s) => s.id),
+  };
+}
+
+// Reconciliation: what the platform thinks the escrow agent holds must equal
+// the agent's own balance for the offering. Any difference stops the close.
+export function reconcile(o, escrowBalanceCents) {
+  const ledger = [...o.subs.values()].reduce((n, s) => n + s.receivedCents, 0);
+  return { ledger, escrow: escrowBalanceCents, ok: ledger === escrowBalanceCents };
+}

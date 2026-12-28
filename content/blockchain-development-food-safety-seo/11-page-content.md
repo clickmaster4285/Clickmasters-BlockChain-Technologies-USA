@@ -208,6 +208,7 @@ What moves the cost: the number of suppliers and customers and how they send dat
 - [Blockchain development for retail](/industries/blockchain-development-retail) for the store's side of recalls, product authentication and consumer-facing product information.
 - [Blockchain development for logistics](/industries/blockchain-development-logistics) for shipment tracking and transport temperature records.
 - [Pharmaceutical blockchain](/services/blockchain-development-pharmaceutical) for DSCSA tracing and verification records.
+- [Pharmaceutical serialization on blockchain](/blogs/pharmaceutical-serialization-blockchain) for the same event-and-anchor model applied to serialized drug packages.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks in other sectors.
 - [Smart contract audit process](/process/smart-contract-audit-process) for how contracts and chaincode are reviewed before launch.
 - [Handling food cold chain temperature excursions](/blogs/food-cold-chain-temperature-excursions): monitoring, investigation and corrective-action records.

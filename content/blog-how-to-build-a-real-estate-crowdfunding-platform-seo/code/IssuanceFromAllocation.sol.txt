@@ -1,0 +1,58 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.28;
+
+import {AccessControl} from "@openzeppelin/contracts/access/AccessControl.sol";
+
+interface IPermissionedUnits {
+    function mint(address to, uint256 units) external;
+}
+
+/// Illustrative sketch, not audited. Turns a signed-off allocation file into
+/// token issuance. The file is approved off-chain; its hash is recorded first,
+/// then each line is minted once, keyed by the subscription ID, so a retried
+/// batch cannot issue the same units twice.
+contract IssuanceFromAllocation is AccessControl {
+    bytes32 public constant APPROVER_ROLE = keccak256("APPROVER_ROLE");
+    bytes32 public constant ISSUER_ROLE = keccak256("ISSUER_ROLE");
+
+    IPermissionedUnits public immutable units;
+    bytes32 public allocationFileHash; // hash of the approved allocation file
+    uint256 public immutable maxUnits; // offering maximum, from the offering documents
+    uint256 public issuedUnits;
+    mapping(bytes32 => bool) public issued; // subscription ID -> already minted
+
+    event AllocationApproved(bytes32 fileHash, uint256 totalUnits);
+    event Issued(bytes32 indexed subscriptionId, address indexed wallet, uint256 units);
+
+    constructor(IPermissionedUnits units_, uint256 maxUnits_, address approver, address issuer) {
+        units = units_;
+        maxUnits = maxUnits_;
+        _grantRole(DEFAULT_ADMIN_ROLE, approver);
+        _grantRole(APPROVER_ROLE, approver);
+        _grantRole(ISSUER_ROLE, issuer);
+    }
+
+    /// Recorded once, after reconciliation with the escrow agent has passed.
+    function approveAllocation(bytes32 fileHash, uint256 totalUnits) external onlyRole(APPROVER_ROLE) {
+        require(allocationFileHash == bytes32(0), "already approved");
+        require(fileHash != bytes32(0) && totalUnits <= maxUnits, "bad allocation");
+        allocationFileHash = fileHash;
+        emit AllocationApproved(fileHash, totalUnits);
+    }
+
+    function issueBatch(bytes32[] calldata subscriptionIds, address[] calldata wallets, uint256[] calldata amounts)
+        external
+        onlyRole(ISSUER_ROLE)
+    {
+        require(allocationFileHash != bytes32(0), "no approved allocation");
+        require(subscriptionIds.length == wallets.length && wallets.length == amounts.length, "length mismatch");
+        for (uint256 i = 0; i < subscriptionIds.length; i++) {
+            if (issued[subscriptionIds[i]]) continue; // retried batch: skip, do not fail
+            issued[subscriptionIds[i]] = true;
+            issuedUnits += amounts[i];
+            require(issuedUnits <= maxUnits, "over offering maximum");
+            units.mint(wallets[i], amounts[i]); // the token checks the wallet is on the register
+            emit Issued(subscriptionIds[i], wallets[i], amounts[i]);
+        }
+    }
+}

@@ -1,0 +1,182 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.28;
+
+import {ERC721} from "@openzeppelin/contracts/token/ERC721/ERC721.sol";
+import {AccessControl} from "@openzeppelin/contracts/access/AccessControl.sol";
+
+/// Illustrative example, not audited. One contract per club and season.
+contract MatchTicket is ERC721, AccessControl {
+    bytes32 public constant ISSUER_ROLE = keccak256("ISSUER_ROLE");
+    bytes32 public constant SETTLER_ROLE = keccak256("SETTLER_ROLE");
+    bytes32 public constant RECOVERY_ROLE = keccak256("RECOVERY_ROLE");
+    bytes32 public constant FIXTURE_ROLE = keccak256("FIXTURE_ROLE");
+    bytes32 public constant GATE_ROLE = keccak256("GATE_ROLE");
+
+    enum Status { Unset, Scheduled, Postponed, Cancelled }
+    enum State { None, Active, Void, Admitted }
+
+    struct Fixture {
+        Status status;
+        bool giftsAllowed;     // fan-to-fan transfer without a sale
+        uint16 resaleCapBps;   // 11000 = 110% of face value, 0 = no cap
+        uint64 transferCutoff; // no transfers or resales from this time
+    }
+
+    struct Ticket {
+        uint64 fixtureId;
+        uint32 epoch;      // rises on every change of holder
+        State state;
+        uint128 faceValue; // cents
+        bytes32 seatRef;   // salted hash, no personal data
+        bytes32 paymentRef; // the payment that funds the current entitlement
+    }
+
+    mapping(uint256 => Fixture) public fixtures;
+    mapping(uint256 => Ticket) public tickets;
+    mapping(uint256 => uint256) public listingPrice; // 0 = not listed
+    mapping(uint256 => mapping(bytes32 => uint256)) public seatTicket;
+    mapping(bytes32 => bool) public paymentUsed;
+    uint256 public nextId = 1;
+    bool private _recovering;
+
+    event FixtureSet(uint256 indexed fixtureId, Fixture fixture);
+    event Listed(uint256 indexed id, uint256 price);
+    event Resold(uint256 indexed id, address indexed from, address indexed to, uint256 price, bytes32 paymentRef);
+    event Voided(uint256 indexed id, bytes32 paymentRef, bytes32 reason);
+    event Recovered(uint256 indexed id, address indexed from, address indexed to);
+    event Admitted(uint256 indexed id);
+    event AdmissionConflict(uint256 indexed id, State state);
+
+    error NotTransferable();
+    error GiftsDisabled();
+    error ApprovalsDisabled();
+    error SeatTaken();
+    error PaymentAlreadyUsed();
+    error PaymentMismatch();
+    error AboveCap(uint256 maxPrice);
+    error NotListedAtPrice();
+    error NotHolder();
+
+    constructor(address admin) ERC721("Match Ticket", "MATCH") {
+        _grantRole(DEFAULT_ADMIN_ROLE, admin);
+    }
+
+    function setFixture(uint256 fixtureId, Fixture calldata f) external onlyRole(FIXTURE_ROLE) {
+        fixtures[fixtureId] = f;
+        emit FixtureSet(fixtureId, f);
+    }
+
+    function issue(address to, uint64 fixtureId, bytes32 seatRef, uint128 faceValue, bytes32 paymentRef)
+        public onlyRole(ISSUER_ROLE) returns (uint256 id)
+    {
+        if (fixtures[fixtureId].status != Status.Scheduled) revert NotTransferable();
+        if (seatTicket[fixtureId][seatRef] != 0) revert SeatTaken();
+        _usePayment(paymentRef);
+        id = nextId++;
+        seatTicket[fixtureId][seatRef] = id;
+        tickets[id] = Ticket(fixtureId, 1, State.Active, faceValue, seatRef, paymentRef);
+        _mint(to, id);
+    }
+
+    function list(uint256 id, uint256 price) external {
+        if (ownerOf(id) != msg.sender) revert NotHolder();
+        _requireMovable(id);
+        _requireWithinCap(id, price);
+        listingPrice[id] = price; // price 0 removes the listing
+        emit Listed(id, price);
+    }
+
+    /// Called by the platform once the buyer's card payment is captured.
+    function settleResale(uint256 id, address buyer, uint256 price, bytes32 paymentRef)
+        external onlyRole(SETTLER_ROLE)
+    {
+        if (price == 0 || listingPrice[id] != price) revert NotListedAtPrice();
+        _requireMovable(id);
+        _requireWithinCap(id, price); // the cap may have changed since listing
+        _usePayment(paymentRef);
+        address seller = ownerOf(id);
+        tickets[id].paymentRef = paymentRef;
+        _transfer(seller, buyer, id);
+        emit Resold(id, seller, buyer, price, paymentRef);
+    }
+
+    /// Refund or chargeback. Works only while the reversed payment is still
+    /// the one that funds the ticket, so a later resale buyer is protected.
+    function voidForPayment(uint256 id, bytes32 paymentRef, bytes32 reason)
+        external onlyRole(SETTLER_ROLE)
+    {
+        Ticket storage t = tickets[id];
+        if (t.state != State.Active) revert NotTransferable();
+        if (t.paymentRef != paymentRef) revert PaymentMismatch();
+        t.state = State.Void;
+        delete listingPrice[id];
+        delete seatTicket[t.fixtureId][t.seatRef]; // seat can be sold again
+        emit Voided(id, paymentRef, reason);
+    }
+
+    /// Lost phone or wallet, after an off-chain identity check.
+    function recover(uint256 id, address to) external onlyRole(RECOVERY_ROLE) {
+        address from = ownerOf(id);
+        _recovering = true;
+        _transfer(from, to, id);
+        _recovering = false;
+        emit Recovered(id, from, to);
+    }
+
+    /// Written after gate scans are reconciled. Safe to retry.
+    function admitBatch(uint256[] calldata ids) external onlyRole(GATE_ROLE) {
+        for (uint256 i; i < ids.length; ++i) {
+            Ticket storage t = tickets[ids[i]];
+            if (t.state == State.Active) {
+                t.state = State.Admitted;
+                delete listingPrice[ids[i]];
+                emit Admitted(ids[i]);
+            } else if (t.state != State.Admitted) {
+                emit AdmissionConflict(ids[i], t.state);
+            }
+        }
+    }
+
+    function _update(address to, uint256 id, address auth) internal override returns (address) {
+        address from = _ownerOf(id);
+        if (from != address(0)) {
+            Ticket storage t = tickets[id];
+            if (_recovering) {
+                if (t.state != State.Active) revert NotTransferable();
+            } else {
+                _requireMovable(id);
+                // auth is zero for a settled resale, the caller for a gift
+                if (auth != address(0) && !fixtures[t.fixtureId].giftsAllowed) revert GiftsDisabled();
+            }
+            t.epoch++;
+            delete listingPrice[id];
+        }
+        return super._update(to, id, auth);
+    }
+
+    function _requireMovable(uint256 id) private view {
+        Ticket storage t = tickets[id];
+        Fixture storage f = fixtures[t.fixtureId];
+        bool open = f.status == Status.Scheduled || f.status == Status.Postponed;
+        if (t.state != State.Active || !open || block.timestamp >= f.transferCutoff) revert NotTransferable();
+    }
+
+    function _requireWithinCap(uint256 id, uint256 price) private view {
+        Ticket storage t = tickets[id];
+        uint256 cap = fixtures[t.fixtureId].resaleCapBps;
+        uint256 maxPrice = (uint256(t.faceValue) * cap) / 10_000;
+        if (cap != 0 && price > maxPrice) revert AboveCap(maxPrice);
+    }
+
+    function _usePayment(bytes32 ref) private {
+        if (paymentUsed[ref]) revert PaymentAlreadyUsed();
+        paymentUsed[ref] = true;
+    }
+
+    function approve(address, uint256) public pure override { revert ApprovalsDisabled(); }
+    function setApprovalForAll(address, bool) public pure override { revert ApprovalsDisabled(); }
+
+    function supportsInterface(bytes4 id) public view override(ERC721, AccessControl) returns (bool) {
+        return super.supportsInterface(id);
+    }
+}

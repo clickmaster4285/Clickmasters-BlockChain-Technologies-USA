@@ -1,0 +1,72 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.28;
+
+import {IERC20} from "@openzeppelin/contracts/token/ERC20/IERC20.sol";
+import {SafeERC20} from "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol";
+import {ERC20Burnable} from "@openzeppelin/contracts/token/ERC20/extensions/ERC20Burnable.sol";
+import {AccessControl} from "@openzeppelin/contracts/access/AccessControl.sol";
+
+interface ISwapRouter {
+    function swapExactIn(address tokenIn, address tokenOut, uint256 amountIn, uint256 minOut, address to)
+        external returns (uint256 amountOut);
+}
+
+interface IPriceOracle {
+    /// Tokens received per unit of revenue asset, 18 decimals, from a source
+    /// one transaction cannot move (a feed or a time-weighted average).
+    function tokensPerRevenueUnit() external view returns (uint256);
+}
+
+/// Spends protocol revenue (e.g. a stablecoin) on the token and burns what it buys.
+/// The keeper decides when; the contract decides how much and at what price.
+contract BuybackBurner is AccessControl {
+    using SafeERC20 for IERC20;
+
+    bytes32 public constant KEEPER_ROLE = keccak256("KEEPER_ROLE");
+    bytes32 public constant GOVERNOR_ROLE = keccak256("GOVERNOR_ROLE");
+
+    IERC20 public immutable revenueAsset;
+    ERC20Burnable public immutable token;
+    ISwapRouter public immutable router;
+    IPriceOracle public immutable oracle;
+
+    uint256 public maxPerRun;
+    uint256 public cooldown;
+    uint256 public maxSlippageBps;
+    uint256 public lastRun;
+
+    event BuybackBurned(uint256 amountIn, uint256 tokensBurned, uint256 totalSupplyAfter);
+    event ParamsChanged(uint256 maxPerRun, uint256 cooldown, uint256 maxSlippageBps);
+
+    constructor(IERC20 revenue, ERC20Burnable token_, ISwapRouter router_, IPriceOracle oracle_, address timelock, address keeper) {
+        revenueAsset = revenue;
+        token = token_;
+        router = router_;
+        oracle = oracle_;
+        _grantRole(DEFAULT_ADMIN_ROLE, timelock);
+        _grantRole(GOVERNOR_ROLE, timelock);
+        _grantRole(KEEPER_ROLE, keeper);
+    }
+
+    function setParams(uint256 maxPerRun_, uint256 cooldown_, uint256 maxSlippageBps_) external onlyRole(GOVERNOR_ROLE) {
+        require(maxSlippageBps_ <= 500, "slippage too wide");
+        maxPerRun = maxPerRun_;
+        cooldown = cooldown_;
+        maxSlippageBps = maxSlippageBps_;
+        emit ParamsChanged(maxPerRun_, cooldown_, maxSlippageBps_);
+    }
+
+    function buybackAndBurn(uint256 amountIn) external onlyRole(KEEPER_ROLE) returns (uint256 bought) {
+        require(block.timestamp >= lastRun + cooldown, "cooldown");
+        require(amountIn > 0 && amountIn <= maxPerRun, "size");
+        uint256 fairOut = amountIn * oracle.tokensPerRevenueUnit() / 1e18;
+        uint256 minOut = fairOut * (10_000 - maxSlippageBps) / 10_000;
+        lastRun = block.timestamp;
+
+        revenueAsset.forceApprove(address(router), amountIn);
+        bought = router.swapExactIn(address(revenueAsset), address(token), amountIn, minOut, address(this));
+        require(bought >= minOut, "minOut");          // do not trust the router alone
+        token.burn(bought);
+        emit BuybackBurned(amountIn, bought, token.totalSupply());
+    }
+}

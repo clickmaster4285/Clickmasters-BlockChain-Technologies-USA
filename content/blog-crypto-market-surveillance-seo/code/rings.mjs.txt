@@ -1,0 +1,40 @@
+export function findRings(trades, ownerOf, opts = {}) {
+  const { share = 0.25, maxNet = 0.05, minVolume = 1_000 } = opts;
+  const total = new Map(); // owner -> volume
+  const pairs = new Map(); // "a|b" -> volume between two owners
+  const add = (map, key, n) => map.set(key, (map.get(key) ?? 0) + n);
+  const pairKey = (t) => [ownerOf(t.buyer), ownerOf(t.seller)].sort().join("|");
+  for (const t of trades) {
+    for (const owner of new Set([ownerOf(t.buyer), ownerOf(t.seller)]))
+      add(total, owner, t.qty);
+    add(pairs, pairKey(t), t.qty);
+  }
+
+  // Join two owners only if each does much of its volume with the other.
+  const group = new Map([...total.keys()].map((owner) => [owner, owner]));
+  const root = (x) => (group.get(x) === x ? x : root(group.get(x)));
+  const strong = ([pair, volume]) =>
+    pair.split("|").every((owner) => volume >= share * total.get(owner));
+  const links = new Set([...pairs].filter(strong).map(([pair]) => pair));
+  for (const pair of links) {
+    const [a, b] = pair.split("|");
+    group.set(root(a), root(b));
+  }
+
+  // Flag groups that traded a lot and ended up where they started.
+  const result = new Map();
+  for (const t of trades.filter((x) => links.has(pairKey(x)))) {
+    const id = root(ownerOf(t.buyer));
+    if (!result.has(id)) result.set(id, { volume: 0, net: new Map() });
+    const g = result.get(id);
+    g.volume += t.qty;
+    add(g.net, ownerOf(t.buyer), t.qty);
+    add(g.net, ownerOf(t.seller), -t.qty);
+  }
+  return [...result.values()]
+    .map(({ volume, net }) => {
+      const moved = [...net.values()].reduce((n, x) => n + Math.abs(x), 0) / 2;
+      return { owners: [...net.keys()].sort(), volume, moved };
+    })
+    .filter((g) => g.volume >= minVolume && g.moved <= maxNet * g.volume);
+}
