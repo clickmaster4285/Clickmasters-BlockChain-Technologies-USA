@@ -6260,6 +6260,11 @@ const rawServices: RawService[] = [
         href: "/blogs/institutional-crypto-exchange-architecture",
         desc: "Execution models, liquidity programmes and the metrics used to measure execution quality.",
       },
+      {
+        label: "Crypto market surveillance",
+        href: "/blogs/crypto-market-surveillance",
+        desc: "How to tell spoofing and wash trading from honest market making in order book data.",
+      },
     ],
     cta: {
       text: "Book a Free Strategy Call →",
@@ -6502,6 +6507,11 @@ const rawServices: RawService[] = [
         label: "Customer risk rating for crypto exchanges",
         href: "/blogs/crypto-exchange-customer-risk-rating",
         desc: "What US rules say about rating customers, and how an exchange builds an explainable, versioned rating service.",
+      },
+      {
+        label: "Crypto market surveillance",
+        href: "/blogs/crypto-market-surveillance",
+        desc: "What regulators expect exchanges to monitor, and how to build the feeds, rules and review process.",
       },
     ],
     cta: {

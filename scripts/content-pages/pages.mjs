@@ -4571,6 +4571,41 @@ export const PAGES = [
     ],
   },
   {
+    key: "blog-crypto-market-surveillance",
+    source: "blog-crypto-market-surveillance-seo/11-page-content.md",
+    h1: "Crypto Market Surveillance",
+    path: "/blogs/crypto-market-surveillance",
+    navLabel: "Crypto Market Surveillance",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Crypto Market Surveillance: System Design",
+      description:
+        "How crypto market surveillance works inside an exchange: event feeds, tested spoofing and wash trading rules, account links, false alarms and review.",
+    },
+    imageDir: "blogs/crypto-market-surveillance",
+    og: "og-crypto-market-surveillance.webp",
+    hero: {
+      file: "crypto-market-surveillance-hero.webp",
+      alt: "Crypto market surveillance: capture every order event, link accounts to owners, detect patterns, and let an analyst decide",
+    },
+    images: [
+      {
+        heading: "A Reference Architecture for Exchange Surveillance",
+        file: "crypto-market-surveillance-architecture.webp",
+        alt: "Illustrative market surveillance architecture for a crypto exchange: the matching engine writes order events to an append-only log, a completeness check runs, events are enriched with owners and book state, live and full-day rules detect patterns, alerts are grouped into cases, and an analyst closes, watches or escalates; replay feeds past days back through new rule versions",
+      },
+      {
+        heading: "How to Detect Spoofing and Layering",
+        file: "spoofing-detection-sequence.webp",
+        alt: "Spoofing sequence compared with honest market making: a spoofer places large sell orders, gets a small buy filled, then cancels the sell orders and repeats; a market maker quotes similar sizes on both sides and replaces both when the price moves",
+      },
+    ],
+  },
+  {
     key: "blog-solidity-access-control",
     source: "blog-solidity-access-control-seo/11-page-content.md",
     h1: "Solidity Access Control",

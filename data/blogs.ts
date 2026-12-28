@@ -1461,6 +1461,32 @@ export const blogs: BlogMeta[] = [
     ],
   },
   {
+    slug: "crypto-market-surveillance",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-28",
+    readMinutes: 18,
+    excerpt:
+      "How to design crypto market surveillance for an exchange: event feeds, tested rules for spoofing and wash trading, account linking, false alarms, analyst review and regulatory expectations.",
+    services: [
+      {
+        label: "Crypto Exchange Development",
+        href: "/services/crypto-exchange-development",
+        desc: "Matching engine, ledger, wallets and monitoring.",
+      },
+      {
+        label: "Crypto Exchange Market Microstructure",
+        href: "/services/crypto-exchange-market-microstructure",
+        desc: "Spreads, depth, fee tiers and order types.",
+      },
+      {
+        label: "Crypto Exchange Regulatory Strategy",
+        href: "/services/crypto-exchange-regulatory-strategy",
+        desc: "The US licensing path, year by year.",
+      },
+    ],
+  },
+  {
     slug: "solidity-access-control",
     category: "Guides",
     author: "ClickMasters Blockchain Team",

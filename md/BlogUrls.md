@@ -92,3 +92,4 @@ https://clickmastersblockchaintechnologies.com/blogs/token-burn-smart-contract-d
 https://clickmastersblockchaintechnologies.com/blogs/pharmaceutical-serialization-blockchain
 https://clickmastersblockchaintechnologies.com/blogs/blockchain-ticketing-system-sports
 https://clickmastersblockchaintechnologies.com/blogs/solidity-access-control
+https://clickmastersblockchaintechnologies.com/blogs/crypto-market-surveillance

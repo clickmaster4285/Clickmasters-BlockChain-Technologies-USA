@@ -1,0 +1,7 @@
+import {simulate,byAccount,byOwner,cancelRatio} from"./sim.mjs";import{findLayering}from"./layering.mjs";import{findLayering as v1}from"./layering_v1.mjs";import{findRings}from"./rings.mjs";import{checkStream}from"./stream.mjs";
+const N=20,T={};const hit=(rule,who)=>{(T[rule]??={})[who]=(T[rule][who]??0)+1};let ev=0,tr=0,bad=0,t0=Date.now();
+const[A,B]=process.argv.slice(2).map(Number);for(let s=A;s<=B;s++){const{events,trades}=simulate(s);ev+=events.length;tr+=trades.length;bad+=checkStream(events).length;
+v1(events,byOwner).forEach(([k])=>hit('v1/owner',k.split('|')[0]));cancelRatio(events).forEach(a=>hit("cancel",a));findLayering(events,byAccount).forEach(([k])=>hit("layer/account",k.split("|")[0]));findLayering(events,byOwner).forEach(([k])=>hit("layer/owner",k.split("|")[0]));
+findRings(trades,byAccount).forEach(g=>hit("ring/account",g.owners.join("+")));findRings(trades,byOwner).forEach(g=>hit("ring/owner",g.owners.join("+")));
+const st={};for(const t of trades)if(byOwner(t.buyer)===byOwner(t.seller)){const k=byOwner(t.buyer);st[k]=(st[k]||0)+1}const o=Object.entries(st).sort((a,b)=>b[1]-a[1]);(T.self??=[]).push(o.slice(0,4).join(" ")+" | owners "+o.length)}
+console.log(JSON.stringify({ev,tr,bad,ms:Date.now()-t0,T}));

@@ -269,7 +269,7 @@ These products also raise significant regulatory questions (see below). For on-c
 
 ### Market Surveillance
 
-We build monitoring that helps your team detect wash trading, spoofing and layering, linked accounts trading against each other, and abnormal price or volume patterns. It produces alerts and case records for review.
+We build monitoring that helps your team detect wash trading, spoofing and layering, linked accounts trading against each other, and abnormal price or volume patterns. It produces alerts and case records for review. Our guide to [crypto market surveillance](/blogs/crypto-market-surveillance) explains the design.
 
 ---
 

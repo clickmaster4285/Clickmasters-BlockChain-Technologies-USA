@@ -1,0 +1,22 @@
+export function checkStream(events) {
+  const problems = [];
+  const left = new Map();
+  let last = null;
+  for (const e of events) {
+    if (last !== null && e.seq !== last + 1)
+      problems.push(`gap: ${last} to ${e.seq}`);
+    last = e.seq;
+    if (e.type === "open") left.set(e.orderId, e.qty);
+    if (e.type === "fill")
+      for (const id of [e.buyOrderId, e.sellOrderId])
+        left.set(id, (left.get(id) ?? NaN) - e.qty);
+    if (e.type === "cancel") {
+      if (left.get(e.orderId) !== e.qty)
+        problems.push(`order ${e.orderId} does not add up`);
+      left.delete(e.orderId);
+    }
+  }
+  for (const [id, qty] of left)
+    if (!(qty >= 0)) problems.push(`order ${id} does not add up`);
+  return problems;
+}
