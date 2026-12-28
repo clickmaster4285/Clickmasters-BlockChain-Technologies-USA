@@ -110,7 +110,7 @@ Lock-ups and investor-type rules mirror the offering exemption. In the US, for e
 
 Remember that a token can't fix problems with the building itself. Property management, title and local code compliance still decide investor outcomes.
 
-Platforms for REIT structures and crowdfunded property offerings have their own variants; see [REIT tokenization](/services/blockchain-reit-tokenization) and [real estate crowdfunding on blockchain](/services/blockchain-real-estate-crowdfunding). For property-specific architecture, see our [real estate tokenization platform](/services/real-estate-tokenization-platform) page.
+Platforms for REIT structures and crowdfunded property offerings have their own variants; see [REIT tokenization](/services/blockchain-reit-tokenization) and [real estate crowdfunding on blockchain](/services/blockchain-real-estate-crowdfunding). For property-specific architecture, see our [real estate tokenization platform](/services/real-estate-tokenization-platform) page, and for the investment workflow of a public property raise, our guide on [how to build a real estate crowdfunding platform](/blogs/how-to-build-a-real-estate-crowdfunding-platform).
 
 ### Private Equity, Venture and Fund Interests
 

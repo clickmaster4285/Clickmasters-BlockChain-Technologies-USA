@@ -210,6 +210,7 @@ You own the code, the contracts, the keys and the vendor accounts throughout. Fo
 - [DAO governance design](/process/dao-governance-design) if burns or buybacks are set by token holder vote.
 - [Hire a smart contract developer](/hire/hire-smart-contract-developer) if you need engineers for an in-house team.
 - [Token launch readiness checklist](/tools/token-launch-checklist) to check supply controls before launch.
+- [Token burn smart contract design](/blogs/token-burn-smart-contract-design) for tested burn contracts, supply accounting, governance limits and monitoring.
 
 ## FAQ
 

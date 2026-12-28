@@ -1,0 +1,26 @@
+import assert from "node:assert/strict";
+
+const DENIED = new Set([
+  "AccessControlUnauthorizedAccount",
+  "AccessControlInvalidDefaultAdmin",
+]);
+
+// expected: { "pause()": { args: [], allowed: ["pauser"] }, … }
+export async function checkMatrix(contract, accounts, expected) {
+  const writes = contract.interface.fragments
+    .filter((f) => f.type === "function" && !f.constant)
+    .map((f) => f.format("sighash"));
+
+  // A new function fails here until someone decides who may call it.
+  assert.deepEqual(writes.sort(), Object.keys(expected).sort());
+
+  for (const [fn, { args, allowed }] of Object.entries(expected)) {
+    for (const [name, signer] of Object.entries(accounts)) {
+      const call = contract.connect(signer)[fn];
+      const error = await call.staticCall(...args)
+        .then(() => null, (e) => e.revert?.name ?? e.message);
+      const denied = DENIED.has(error);
+      assert.equal(denied, !allowed.includes(name), `${name} ${fn} ${error}`);
+    }
+  }
+}

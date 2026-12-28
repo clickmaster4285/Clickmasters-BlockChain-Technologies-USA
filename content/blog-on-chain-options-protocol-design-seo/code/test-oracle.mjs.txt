@@ -1,0 +1,53 @@
+import solc from "solc";
+import fs from "node:fs";
+import hre from "hardhat";
+import { ethers } from "ethers";
+import assert from "node:assert/strict";
+
+const src = (f) => ({ content: fs.readFileSync(f, "utf8") });
+const out = JSON.parse(solc.compile(JSON.stringify({
+  language: "Solidity",
+  sources: { "E.sol": src("ExpiryPriceOracle.sol"), "M.sol": src("MockFeed.sol") },
+  settings: { outputSelection: { "*": { "*": ["abi", "evm.bytecode.object"] } } },
+})));
+const art = (f, n) => out.contracts[f][n];
+const provider = new ethers.BrowserProvider(hre.network.provider);
+const [deployer, disputer, anyone] = await Promise.all([0, 1, 2].map((i) => provider.getSigner(i)));
+const deploy = async (a, signer, ...args) => {
+  const c = await new ethers.ContractFactory(a.abi, a.evm.bytecode.object, signer).deploy(...args);
+  await c.waitForDeployment(); return c;
+};
+const now = async () => (await provider.getBlock("latest")).timestamp;
+const warp = async (s) => { await provider.send("evm_increaseTime", [s]); await provider.send("evm_mine", []); };
+const reverts = async (p, msg) => { await assert.rejects(p, (e) => (String(e.message) + JSON.stringify(e.info ?? {})).includes(msg), msg); };
+let passed = 0; const ok = (name) => { passed++; console.log("✔", name); };
+
+const feed = await deploy(art("M.sol", "MockFeed"), deployer);
+const oracle = await deploy(art("E.sol", "ExpiryPriceOracle"), deployer, await feed.getAddress(), await disputer.getAddress());
+const expiry = (await now()) + 3600;
+// rounds: 10 before expiry, 11 at expiry + 30s, 12 much later
+await (await feed.setRound(10, 3000_00000000n, expiry - 120)).wait();
+await (await feed.setRound(11, 3150_00000000n, expiry + 30)).wait();
+await (await feed.setRound(12, 3300_00000000n, expiry + 5400)).wait();
+
+await reverts(oracle.connect(anyone).setExpiryPrice.staticCall(expiry, 11), "not expired"); ok("cannot set before expiry");
+await warp(3700);
+await reverts(oracle.connect(anyone).setExpiryPrice.staticCall(expiry, 10), "round not at expiry"); ok("rejects a round from before expiry");
+await reverts(oracle.connect(anyone).setExpiryPrice.staticCall(expiry, 12), "round not at expiry"); ok("rejects a round long after expiry");
+await (await oracle.connect(anyone).setExpiryPrice(expiry, 11)).wait();
+assert.equal((await oracle.expiryPrice(expiry)).price, 3150_00000000n); ok("anyone can set the first round after expiry");
+await reverts(oracle.connect(anyone).setExpiryPrice.staticCall(expiry, 11), "already set"); ok("price is set once");
+await reverts(oracle.finalPrice(expiry), "dispute window open"); ok("settlement blocked during dispute window");
+await reverts(oracle.connect(anyone).dispute.staticCall(expiry, 1n), "not disputer"); ok("only the disputer can dispute");
+await (await oracle.connect(disputer).dispute(expiry, 3140_00000000n)).wait();
+await reverts(oracle.connect(disputer).dispute.staticCall(expiry, 3141_00000000n), "nothing to dispute"); ok("one dispute only");
+await warp(7200);
+assert.equal(await oracle.finalPrice(expiry), 3140_00000000n); ok("final price after window reflects the dispute");
+
+// a second expiry where the round right after is not the first one after expiry
+const expiry2 = (await now()) + 600;
+await (await feed.setRound(20, 3000_00000000n, expiry2 + 10)).wait();
+await (await feed.setRound(21, 3010_00000000n, expiry2 + 20)).wait();
+await warp(700);
+await reverts(oracle.connect(anyone).setExpiryPrice.staticCall(expiry2, 21), "not the first round after expiry"); ok("rejects a later round when an earlier one exists");
+console.log(`pass ${passed}`);

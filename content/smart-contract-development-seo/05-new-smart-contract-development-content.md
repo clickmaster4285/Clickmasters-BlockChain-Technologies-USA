@@ -199,7 +199,7 @@ Compromised or misused privileged access causes a large share of losses: Chainal
 - **Admin keys in a multisig wallet.** Sensitive changes go through a **timelock**, so users can see a pending change before it takes effect.
 - **An admin powers table.** We document every privileged function in a table you can publish for users and auditors.
 
-The right signer threshold, timelock delay and emergency powers depend on your threat model and how fast your team must be able to act. Our guide to [smart contract admin keys and multisig governance](/blogs/smart-contract-admin-keys-multisig-governance) walks through the trade-offs, and the [multisig vs MPC vs hardware wallet](/comparison/multisig-vs-hardware-vs-mpc-wallet) comparison covers custody of the keys themselves.
+The right signer threshold, timelock delay and emergency powers depend on your threat model and how fast your team must be able to act. Our guide to [smart contract admin keys and multisig governance](/blogs/smart-contract-admin-keys-multisig-governance) walks through the trade-offs, and the [multisig vs MPC vs hardware wallet](/comparison/multisig-vs-hardware-vs-mpc-wallet) comparison covers custody of the keys themselves. For the code side, see how we design and test [Solidity access control](/blogs/solidity-access-control).
 
 ### Upgradeable or Immutable: Choosing Deliberately
 

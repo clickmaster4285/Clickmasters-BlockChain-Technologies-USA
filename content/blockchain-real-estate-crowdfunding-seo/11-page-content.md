@@ -325,6 +325,7 @@ Our [asset tokenization cost guide](/cost/asset-tokenization-cost) lists a singl
 - [Blockchain development for real estate](/industries/blockchain-development-real-estate) for title, closings and the wider industry.
 - [Reg D vs Reg A+ vs Reg CF](/comparison/regulation-d-vs-regulation-a-plus-vs-cf) for the offering exemptions side by side.
 - [Asset tokenization legal structure](/process/asset-tokenization-legal-structure) for how the entity and the token fit together.
+- [How to build a real estate crowdfunding platform](/blogs/how-to-build-a-real-estate-crowdfunding-platform) for the subscription states, escrow payments, ACH returns and oversubscribed closes behind these rules.
 - [Hire a security token developer](/hire/hire-security-token-developer) if you need engineers on your own team.
 
 ## FAQ

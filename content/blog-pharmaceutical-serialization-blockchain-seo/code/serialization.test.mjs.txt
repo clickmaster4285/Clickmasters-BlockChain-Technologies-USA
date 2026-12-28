@@ -1,0 +1,154 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { generateKeyPairSync, randomBytes } from "node:crypto";
+import { parseGs1, gtinCheckDigitOk, ndc10FromGtin, sgtinUri, digitalLink, eventHash, leafHash, merkle, verifyProof, Ledger, verifyHistory } from "./serialization.mjs";
+
+// Fictional identifiers for illustration only.
+const withCheck = (d13) => { let s = 0; for (let i = 0; i < 13; i++) s += +d13[i] * (i % 2 === 0 ? 3 : 1); return d13 + ((10 - (s % 10)) % 10); };
+const GTIN = withCheck("0" + "03" + "1234567890"); // indicator 0, US prefix 03, 10-digit NDC
+const GS = "\x1d";
+const SERIAL = "7Q2LX9K4T8";
+const DM = `]d201${GTIN}17280531` + `10A123B${GS}21${SERIAL}`;
+
+test("parses a GS1 DataMatrix element string", () => {
+  assert.deepEqual(parseGs1(DM), { gtin: GTIN, serial: SERIAL, lot: "A123B", expiry: "280531" });
+});
+test("order of AIs does not matter; group separator ends variable fields", () => {
+  const alt = `01${GTIN}21${SERIAL}${GS}17280531` + `10A123B`;
+  assert.equal(parseGs1(alt).serial, SERIAL);
+});
+test("rejects a wrong GTIN check digit, a 21-char serial and a bad month", () => {
+  const badGtin = GTIN.slice(0, 13) + ((+GTIN[13] + 1) % 10);
+  assert.equal(gtinCheckDigitOk(badGtin), false);
+  assert.throws(() => parseGs1(`01${badGtin}17280531` + `10A${GS}21X`), /bad GTIN/);
+  assert.throws(() => parseGs1(`01${GTIN}17280531` + `10A${GS}21${"X".repeat(21)}`), /bad serial/);
+  assert.throws(() => parseGs1(`01${GTIN}17281331` + `10A${GS}21X`), /bad expiry/);
+});
+test("NDC is the ten digits after the 03 prefix; non-US GTINs return null", () => {
+  assert.equal(ndc10FromGtin(GTIN), "1234567890");
+  assert.equal(ndc10FromGtin(withCheck("0400638133393")), null);
+});
+test("SGTIN URI and GS1 Digital Link", () => {
+  assert.equal(sgtinUri(GTIN, SERIAL, 7), `urn:epc:id:sgtin:0312345.067890.${SERIAL}`);
+  assert.equal(sgtinUri(GTIN, "A/B", 7), "urn:epc:id:sgtin:0312345.067890.A%2FB");
+  assert.equal(digitalLink(GTIN, SERIAL), `https://id.gs1.org/01/${GTIN}/21/${SERIAL}`);
+});
+
+// ---- network: a manufacturer, a distributor, a pharmacy ----
+const keys = Object.fromEntries(["mfr", "dist", "pharm", "rogue"].map((k) => [k, generateKeyPairSync("ed25519")]));
+const members = {
+  mfr: { publicKey: keys.mfr.publicKey, roles: ["manufacturer"] },
+  dist: { publicKey: keys.dist.publicKey, roles: ["distributor"] },
+  pharm: { publicKey: keys.pharm.publicKey, roles: ["dispenser"] },
+};
+const EPC = sgtinUri(GTIN, SERIAL, 7);
+const CASE = "urn:epc:id:sscc:0312345.0000000001";
+const ev = (id, bizStep, by, t, extra) => ({ type: extra.parentID ? "AggregationEvent" : "ObjectEvent", eventID: id, eventTime: t, bizStep, recordedBy: by, ...extra });
+const E = {
+  c: ev("e1", "commissioning", "mfr", "2026-12-01T08:00:00Z", { action: "ADD", epcList: [EPC], ilmd: { lotNumber: "A123B", itemExpirationDate: "2028-05-31" } }),
+  p: ev("e2", "packing", "mfr", "2026-12-01T09:00:00Z", { action: "ADD", parentID: CASE, childEPCs: [EPC] }),
+  s1: ev("e3", "shipping", "mfr", "2026-12-02T10:00:00Z", { action: "OBSERVE", epcList: [CASE], source: "mfr", destination: "dist" }),
+  r1: ev("e4", "receiving", "dist", "2026-12-03T11:00:00Z", { action: "OBSERVE", epcList: [CASE], source: "mfr", destination: "dist" }),
+  u: ev("e5", "unpacking", "dist", "2026-12-03T12:00:00Z", { action: "DELETE", parentID: CASE, childEPCs: [EPC] }),
+  s2: ev("e6", "shipping", "dist", "2026-12-04T09:00:00Z", { action: "OBSERVE", epcList: [EPC], source: "dist", destination: "pharm" }),
+  r2: ev("e7", "receiving", "pharm", "2026-12-05T09:00:00Z", { action: "OBSERVE", epcList: [EPC], source: "dist", destination: "pharm" }),
+  d: ev("e8", "dispensing", "pharm", "2026-12-06T15:00:00Z", { action: "DELETE", epcList: [EPC] }),
+};
+// each partner anchors a batch of its own events (one root per batch)
+function anchorBatch(ledger, org, events, t) {
+  const salts = events.map(() => randomBytes(16).toString("hex"));
+  const m = merkle(events.map((e, i) => leafHash(e, salts[i])));
+  ledger.anchor(org, keys[org].privateKey, m.root, t);
+  return events.map((event, i) => ({ event, salt: salts[i], proof: m.proof(i), root: m.root }));
+}
+function network(extra = {}) {
+  const ledger = new Ledger(members);
+  const recs = [
+    ...anchorBatch(ledger, "mfr", [E.c, E.p, E.s1, ...(extra.mfr ?? [])], "2026-12-02T12:00:00Z"),
+    ...anchorBatch(ledger, "dist", extra.dist ?? [E.r1, E.u, E.s2], "2026-12-04T12:00:00Z"),
+    ...anchorBatch(ledger, "pharm", extra.pharm ?? [E.r2, E.d], "2026-12-06T18:00:00Z"),
+  ];
+  return { ledger, recs };
+}
+
+test("a clean history verifies, with custody inferred through the case", () => {
+  const { ledger, recs } = network();
+  const r = verifyHistory(EPC, recs, ledger);
+  assert.deepEqual(r.problems, []);
+  assert.deepEqual(r.chain, ["commissioning:mfr", `packing:mfr (in ${CASE})`, `shipping:mfr (in ${CASE})`, `receiving:dist (in ${CASE})`, "unpacking:dist", "shipping:dist", "receiving:pharm", "dispensing:pharm"]);
+  assert.equal(r.holder, "pharm");
+});
+test("a partner can prove one event without revealing the rest of its batch", () => {
+  const { recs } = network();
+  const r = recs.find((x) => x.event.eventID === "e4");
+  assert.equal(verifyProof(leafHash(r.event, r.salt), r.proof, r.root), true);
+  assert.equal(r.proof.every((p) => typeof p.hash === "string" && p.hash.length === 64), true);
+});
+test("an edited off-chain event no longer matches its anchored fingerprint", () => {
+  const { ledger, recs } = network();
+  const tampered = recs.map((r) => r.event.eventID === "e6" ? { ...r, event: { ...r.event, destination: "rogue" } } : r);
+  assert.match(verifyHistory(EPC, tampered, ledger).problems.join(), /e6: does not match/);
+});
+test("only members can anchor, and a signature must match the member key", () => {
+  const ledger = new Ledger(members);
+  assert.throws(() => ledger.anchor("rogue", keys.rogue.privateKey, "ab", "t"), /not a member/);
+  assert.throws(() => ledger.anchor("dist", keys.rogue.privateKey, "ab", "t"), /bad signature/);
+});
+test("a distributor cannot record commissioning (network rule)", () => {
+  const fake = ev("x1", "commissioning", "dist", "2026-12-03T13:00:00Z", { action: "ADD", epcList: [EPC] });
+  const { ledger, recs } = network({ dist: [E.r1, E.u, fake, E.s2] });
+  const p = verifyHistory(EPC, recs, ledger).problems.join();
+  assert.match(p, /x1: dist may not record commissioning/);
+});
+test("a cloned serial commissioned twice is flagged", () => {
+  const clone = ev("e1b", "commissioning", "mfr", "2026-12-01T08:30:00Z", { action: "ADD", epcList: [EPC] });
+  const { ledger, recs } = network({ mfr: [clone] });
+  assert.match(verifyHistory(EPC, recs, ledger).problems.join(), /commissioned twice/);
+});
+test("receipt without a matching shipment is flagged", () => {
+  const { ledger, recs } = network({ dist: [E.r1, E.u] }); // distributor never ships to the pharmacy
+  assert.match(verifyHistory(EPC, recs, ledger).problems.join(), /e7: received by pharm without a matching shipment/);
+});
+test("events after dispensing are flagged (a dispensed serial reappearing)", () => {
+  const again = ev("e9", "shipping", "pharm", "2026-12-07T09:00:00Z", { action: "OBSERVE", epcList: [EPC], source: "pharm", destination: "dist" });
+  const pharmRole = { ...members, pharm: { ...members.pharm, roles: ["dispenser", "distributor"] } };
+  const ledger = new Ledger(pharmRole);
+  const recs = [
+    ...anchorBatch(ledger, "mfr", [E.c, E.p, E.s1], "a"), ...anchorBatch(ledger, "dist", [E.r1, E.u, E.s2], "b"),
+    ...anchorBatch(ledger, "pharm", [E.r2, E.d, again], "c"),
+  ];
+  assert.match(verifyHistory(EPC, recs, ledger).problems.join(), /e9: shipping after package was dispensed/);
+});
+test("an error declaration retires a wrong event; the corrective event replaces it", () => {
+  const wrong = ev("e6", "shipping", "dist", "2026-12-04T09:00:00Z", { action: "OBSERVE", epcList: [EPC], source: "dist", destination: "pharm-other" });
+  const declared = { ...wrong, errorDeclaration: { declarationTime: "2026-12-04T10:00:00Z", reason: "incorrect_data", correctiveEventIDs: ["e6c"] } };
+  const fixed = { ...E.s2, eventID: "e6c", eventTime: "2026-12-04T09:00:01Z" };
+  const before = network({ dist: [E.r1, E.u, wrong] });
+  assert.match(verifyHistory(EPC, before.recs, before.ledger).problems.join(), /e7: received by pharm without a matching shipment/);
+  const after = network({ dist: [E.r1, E.u, wrong, declared, fixed] });
+  const r = verifyHistory(EPC, after.recs, after.ledger);
+  assert.deepEqual(r.problems, []);
+  assert.equal(r.holder, "pharm");
+});
+test("the original wrong event stays anchored: corrections add records, they do not erase them", () => {
+  const wrong = ev("e6", "shipping", "dist", "2026-12-04T09:00:00Z", { action: "OBSERVE", epcList: [EPC], source: "dist", destination: "pharm-other" });
+  const declared = { ...wrong, errorDeclaration: { declarationTime: "2026-12-04T10:00:00Z", reason: "incorrect_data", correctiveEventIDs: ["e6c"] } };
+  const { recs } = network({ dist: [E.r1, E.u, wrong, declared, { ...E.s2, eventID: "e6c" }] });
+  const w = recs.find((r) => r.event === wrong);
+  assert.equal(verifyProof(leafHash(w.event, w.salt), w.proof, w.root), true);
+});
+test("a root can be anchored once", () => {
+  const ledger = new Ledger(members);
+  ledger.anchor("mfr", keys.mfr.privateKey, "r", "t");
+  assert.throws(() => ledger.anchor("mfr", keys.mfr.privateKey, "r", "t2"), /already anchored/);
+});
+test("without the salt, a guessed event cannot be matched to the anchored leaf", () => {
+  const { recs } = network();
+  const r = recs.find((x) => x.event.eventID === "e1");
+  assert.equal(verifyProof(eventHash(r.event), r.proof, r.root), false);
+  assert.equal(verifyProof(leafHash(r.event, r.salt), r.proof, r.root), true);
+});
+test("record time does not change the fingerprint; any business field does", () => {
+  assert.equal(eventHash({ ...E.c, recordTime: "2026-12-09T00:00:00Z" }), eventHash(E.c));
+  assert.notEqual(eventHash({ ...E.c, ilmd: { lotNumber: "A123C", itemExpirationDate: "2028-05-31" } }), eventHash(E.c));
+});

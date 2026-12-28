@@ -1,0 +1,33 @@
+/**
+ * Works out what each account can end up doing, not only what it can do now.
+ * roles:   { ROLE: { admin: "ADMIN_ROLE", members: ["0x…"] } }
+ * gates:   { "mint(uint256)": "MINTER_ROLE" }
+ */
+export function reach(roles, gates) {
+  const accounts = new Set(Object.values(roles).flatMap((r) => r.members));
+  const report = {};
+  for (const account of accounts) {
+    const direct = Object.keys(roles).filter((r) =>
+      roles[r].members.includes(account),
+    );
+    const held = new Set(direct);
+    let grew = true;
+    while (grew) {
+      grew = false;
+      for (const [role, { admin }] of Object.entries(roles)) {
+        if (!held.has(role) && held.has(admin)) {
+          held.add(role); // it can grant itself this role
+          grew = true;
+        }
+      }
+    }
+    const can = (set) =>
+      Object.keys(gates).filter((fn) => set.includes(gates[fn]));
+    const now = can(direct);
+    report[account] = {
+      now,
+      afterSelfGrant: can([...held]).filter((fn) => !now.includes(fn)),
+    };
+  }
+  return report;
+}

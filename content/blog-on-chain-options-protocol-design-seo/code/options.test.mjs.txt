@@ -1,0 +1,69 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { normCdf, blackScholes, delta, payoff, fullCollateral, settle } from "./options.mjs";
+
+const close = (a, b, eps = 1e-4) => assert.ok(Math.abs(a - b) < eps, `${a} vs ${b}`);
+
+test("normal CDF matches known values", () => {
+  close(normCdf(0), 0.5, 1e-7);
+  close(normCdf(1.96), 0.9750021, 1e-6);
+  close(normCdf(-1), 0.1586553, 1e-6);
+});
+
+test("Black-Scholes matches the textbook case", () => {
+  // S=100, K=100, T=1, vol=20%, r=5%: call 10.4506, put 5.5735
+  close(blackScholes({ type: "call", spot: 100, strike: 100, years: 1, vol: 0.2, rate: 0.05 }), 10.4506, 1e-3);
+  close(blackScholes({ type: "put", spot: 100, strike: 100, years: 1, vol: 0.2, rate: 0.05 }), 5.5735, 1e-3);
+});
+
+test("put-call parity holds at r = 0", () => {
+  const p = { spot: 3000, strike: 3200, years: 7 / 365, vol: 0.6 };
+  const c = blackScholes({ ...p, type: "call" });
+  const q = blackScholes({ ...p, type: "put" });
+  close(c - q, 3000 - 3200, 1e-6);
+});
+
+test("worked example in the article", () => {
+  const p = { type: "call", spot: 3000, strike: 3200, years: 7 / 365, vol: 0.6 };
+  assert.equal(blackScholes(p).toFixed(2), "32.22");
+  assert.equal(delta(p).toFixed(2), "0.23");
+  assert.equal(blackScholes({ ...p, spot: 3060 }).toFixed(2), "48.39"); // stale-oracle case
+  assert.equal(blackScholes({ ...p, vol: 0.8 }).toFixed(2), "59.51"); // stale-IV case
+  assert.equal(blackScholes({ ...p, years: 1 / 365 }).toFixed(2), "0.71");
+});
+
+test("payoffs at expiry", () => {
+  assert.equal(payoff({ type: "call", strike: 3200, price: 3500 }), 300);
+  assert.equal(payoff({ type: "call", strike: 3200, price: 3100 }), 0);
+  assert.equal(payoff({ type: "put", strike: 2800, price: 2500 }), 300);
+});
+
+test("covered call pays its value in the underlying", () => {
+  const r = settle({ type: "call", strike: 3200, expiryPrice: 3500, collateral: fullCollateral({ kind: "call" }) });
+  close(r.toHolder, 300 / 3500, 1e-12); // 0.0857 ETH, worth $300 at expiry
+  close(r.toHolder + r.toWriter, 1, 1e-12);
+});
+
+test("cash-secured put pays intrinsic and returns the rest", () => {
+  const r = settle({ type: "put", strike: 2800, expiryPrice: 2500, collateral: fullCollateral({ kind: "put", strike: 2800 }) });
+  assert.deepEqual(r, { toHolder: 300, toWriter: 2500 });
+});
+
+test("put collateral covers a price of zero", () => {
+  const r = settle({ type: "put", strike: 2800, expiryPrice: 0.000001, collateral: fullCollateral({ kind: "put", strike: 2800 }) });
+  close(r.toHolder, 2800, 1e-5);
+});
+
+test("call spread: width plus the long call pays the holder in full", () => {
+  const col = fullCollateral({ kind: "callSpread", shortStrike: 3200, longStrike: 3400 });
+  assert.equal(col.amount, 200);
+  const r = settle({ type: "call", strike: 3200, expiryPrice: 3600, collateral: col });
+  assert.deepEqual(r, { toHolder: 400, toWriter: 0 }); // 200 cash + 200 from the long 3400 call
+  const mid = settle({ type: "call", strike: 3200, expiryPrice: 3300, collateral: col });
+  assert.deepEqual(mid, { toHolder: 100, toWriter: 100 });
+});
+
+test("out of the money: everything returns to the writer", () => {
+  const r = settle({ type: "put", strike: 2800, expiryPrice: 3000, collateral: fullCollateral({ kind: "put", strike: 2800 }) });
+  assert.deepEqual(r, { toHolder: 0, toWriter: 2800 });
+});

@@ -1,0 +1,73 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.28;
+
+interface AggregatorV3Interface {
+    function getRoundData(uint80 roundId)
+        external
+        view
+        returns (uint80, int256 answer, uint256 startedAt, uint256 updatedAt, uint80);
+}
+
+/// Illustrative sketch, not audited. Fixes one settlement price per expiry
+/// from a Chainlink feed round, then holds it for a dispute window before
+/// options can settle against it. Anyone can submit the round; the contract
+/// checks it is the first round published at or after expiry.
+contract ExpiryPriceOracle {
+    AggregatorV3Interface public immutable feed;
+    address public immutable disputer; // e.g. a security council multisig
+    uint256 public constant DISPUTE_WINDOW = 2 hours;
+    uint256 public constant MAX_ROUND_DELAY = 1 hours; // round must land soon after expiry
+
+    struct ExpiryPrice {
+        uint256 price;
+        uint256 setAt;
+        bool disputed;
+    }
+
+    mapping(uint256 => ExpiryPrice) public expiryPrice; // expiry timestamp -> price
+
+    event ExpiryPriceSet(uint256 indexed expiry, uint256 price, uint80 roundId);
+    event ExpiryPriceDisputed(uint256 indexed expiry, uint256 oldPrice, uint256 newPrice);
+
+    constructor(AggregatorV3Interface feed_, address disputer_) {
+        feed = feed_;
+        disputer = disputer_;
+    }
+
+    function setExpiryPrice(uint256 expiry, uint80 roundId) external {
+        require(block.timestamp >= expiry, "not expired");
+        require(expiryPrice[expiry].setAt == 0, "already set");
+
+        (, int256 answer,, uint256 updatedAt,) = feed.getRoundData(roundId);
+        require(answer > 0, "bad answer");
+        require(updatedAt >= expiry && updatedAt <= expiry + MAX_ROUND_DELAY, "round not at expiry");
+
+        // the previous round must be from before expiry, so this is the first
+        // price after it (round IDs are only consecutive within one phase)
+        (,,, uint256 prevUpdatedAt,) = feed.getRoundData(roundId - 1);
+        require(prevUpdatedAt < expiry, "not the first round after expiry");
+
+        expiryPrice[expiry] = ExpiryPrice(uint256(answer), block.timestamp, false);
+        emit ExpiryPriceSet(expiry, uint256(answer), roundId);
+    }
+
+    /// Inside the window, the disputer can correct a price once.
+    function dispute(uint256 expiry, uint256 newPrice) external {
+        require(msg.sender == disputer, "not disputer");
+        ExpiryPrice storage p = expiryPrice[expiry];
+        require(p.setAt != 0 && !p.disputed, "nothing to dispute");
+        require(block.timestamp < p.setAt + DISPUTE_WINDOW, "window closed");
+        require(newPrice > 0, "bad price");
+        emit ExpiryPriceDisputed(expiry, p.price, newPrice);
+        p.price = newPrice;
+        p.disputed = true;
+    }
+
+    /// Settlement contracts call this; it reverts until the price is final.
+    function finalPrice(uint256 expiry) external view returns (uint256) {
+        ExpiryPrice memory p = expiryPrice[expiry];
+        require(p.setAt != 0, "price not set");
+        require(block.timestamp >= p.setAt + DISPUTE_WINDOW, "dispute window open");
+        return p.price;
+    }
+}

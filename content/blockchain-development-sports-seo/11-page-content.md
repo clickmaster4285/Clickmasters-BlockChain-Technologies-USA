@@ -237,6 +237,7 @@ Our [NFT development cost guide](/cost/nft-development-cost) lists a single audi
 - [How to build a blockchain loyalty program](/howto/how-to-build-blockchain-loyalty-program) for points and rewards.
 - [Asset tokenization platform](/services/asset-tokenization-platform) for regulated team equity or revenue tokens.
 - [Offline blockchain ticketing for stadiums](/blogs/offline-blockchain-ticketing) for how scanners keep working, and stop duplicate entry, when the venue network drops.
+- [Blockchain ticketing system for sports](/blogs/blockchain-ticketing-system-sports) for season tickets, resale rules by state, and refunds after a ticket has been resold.
 
 ## FAQ
 

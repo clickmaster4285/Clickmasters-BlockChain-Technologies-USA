@@ -4453,6 +4453,240 @@ export const PAGES = [
     ],
   },
   {
+    key: "blog-how-to-build-a-real-estate-crowdfunding-platform",
+    source:
+      "blog-how-to-build-a-real-estate-crowdfunding-platform-seo/11-page-content.md",
+    h1: "How to Build a Real Estate Crowdfunding Platform",
+    path: "/blogs/how-to-build-a-real-estate-crowdfunding-platform",
+    navLabel: "How to Build a Real Estate Crowdfunding Platform",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "How to Build a Real Estate Crowdfunding Platform",
+      description:
+        "How to build a real estate crowdfunding platform: onboarding, a subscription state machine, escrow payments, ACH returns, oversubscription and records.",
+    },
+    imageDir: "blogs/how-to-build-a-real-estate-crowdfunding-platform",
+    og: "og-how-to-build-a-real-estate-crowdfunding-platform.webp",
+    hero: {
+      file: "how-to-build-a-real-estate-crowdfunding-platform-hero.webp",
+      alt: "How to build a real estate crowdfunding platform: an investor is onboarded and checked for eligibility, commits to an offering, sends money to an escrow agent rather than the platform, is allocated whole units at the close, and the issuer's register records the interest, with tokens as an optional record of it",
+    },
+    images: [
+      {
+        heading: "Platform Architecture: Services and Systems of Record",
+        file: "crowdfunding-platform-architecture.webp",
+        alt: "Real estate crowdfunding platform architecture in three layers: investor app, sponsor portal and compliance console call one API; behind it, identity and eligibility, offerings, subscriptions, funds ledger, allocation and issuance, register and positions, documents and reporting services write to an append-only journal; outside the platform sit the KYC provider, e-signature, the escrow agent or qualified third party that holds the money, the transfer agent or record keeper, and an optional permissioned token on a blockchain",
+      },
+      {
+        heading: "The Subscription State Machine",
+        file: "crowdfunding-subscription-state-machine.webp",
+        alt: "Subscription state machine for a crowdfunding offering: a commitment starts as pending funds and becomes funded only when the escrow agent's balance covers the amount due; an ACH return moves it back to pending; a material change moves pending and funded subscriptions to reconfirm, from which the investor reconfirms or the commitment is cancelled; cancelled subscriptions are refunded; at the close only funded subscriptions are allocated",
+      },
+      {
+        heading:
+          "Closing an Oversubscribed Offering: Allocation in Whole Units",
+        file: "crowdfunding-oversubscription-allocation.webp",
+        alt: "Worked oversubscription example: six funded investors ask for 1,268 units of $100 against a 1,000-unit maximum with a 5-unit minimum; pro rata allocation would leave the two 5-unit investors with fewer than 5 units each, so they are dropped and refunded $500 each; the remaining four receive 557, 318, 119 and 6 units by the largest-remainder method, totalling exactly 1,000 units, and each is refunded the difference",
+      },
+    ],
+  },
+  {
+    key: "blog-pharmaceutical-serialization-blockchain",
+    source:
+      "blog-pharmaceutical-serialization-blockchain-seo/11-page-content.md",
+    h1: "Pharmaceutical Serialization and Traceability on Blockchain",
+    path: "/blogs/pharmaceutical-serialization-blockchain",
+    navLabel: "Pharmaceutical Serialization on Blockchain",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Pharmaceutical Serialization on Blockchain",
+      description:
+        "How pharmaceutical serialization and traceability data fit a blockchain: GS1 identifiers, aggregation, EPCIS events, anchoring, corrections and privacy.",
+    },
+    imageDir: "blogs/pharmaceutical-serialization-blockchain",
+    og: "og-pharmaceutical-serialization-blockchain.webp",
+    hero: {
+      file: "pharmaceutical-serialization-blockchain-hero.webp",
+      alt: "Pharmaceutical serialization and traceability on a shared ledger: each package carries a product identifier in a GS1 DataMatrix; manufacturers, distributors and dispensers record EPCIS events in their own systems; the ledger holds only signed fingerprints of those events, which any partner can use to verify a package's history",
+    },
+    images: [
+      {
+        heading: "What Serialization Puts on Each Package",
+        file: "pharma-datamatrix-to-identifiers.webp",
+        alt: "Decoding a pharmaceutical GS1 DataMatrix: the element string is split by application identifier into (01) GTIN 00312345678906, (17) expiry 280531, (10) lot A123B and (21) serial 7Q2LX9K4T8; the GTIN contains the 10-digit NDC after the 03 prefix; GTIN plus serial form the standardized numerical identifier, written for systems as an SGTIN EPC URI or a GS1 Digital Link",
+      },
+      {
+        heading: "The Event Lifecycle of a Serialized Package",
+        file: "pharma-serialized-package-event-lifecycle.webp",
+        alt: "Event lifecycle of one serialized package: the manufacturer commissions the serial and packs the package into a case; the case is shipped to a distributor, which receives it, unpacks it and ships the single package to a pharmacy, which receives and dispenses it; while the package is inside the case, shipping and receiving events name only the case and the package's custody is inferred through aggregation",
+      },
+      {
+        heading: "Reference Architecture: Anchor Events, Do Not Share Them",
+        file: "pharma-serialization-ledger-architecture.webp",
+        alt: "Proposed reference architecture: packaging lines and site serialization systems feed each company's enterprise serialization and EPCIS repository; EPCIS documents still move directly between trading partners as today; a ledger adapter at each company salts and hashes its events into a batch, signs the batch root and anchors it on a permissioned ledger run by the network members; a verifier collects events and proofs from partners and checks them against the anchored roots",
+      },
+    ],
+  },
+  {
+    key: "blog-blockchain-ticketing-system-sports",
+    source: "blog-blockchain-ticketing-system-sports-seo/11-page-content.md",
+    h1: "Blockchain Ticketing System for Sports",
+    path: "/blogs/blockchain-ticketing-system-sports",
+    navLabel: "Blockchain Ticketing System for Sports",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Blockchain Ticketing System for Sports",
+      description:
+        "How a blockchain ticketing system for sports works: season tickets, resale rules by state, refunds and chargebacks, fan identity and a tested contract.",
+    },
+    imageDir: "blogs/blockchain-ticketing-system-sports",
+    og: "og-blockchain-ticketing-system-sports.webp",
+    hero: {
+      file: "blockchain-ticketing-system-sports-hero.webp",
+      alt: "Blockchain ticketing system for sports: the chain records the holder, status and rules of each ticket; conventional systems keep seat maps, payments and personal data; the venue decides entry",
+    },
+    images: [
+      {
+        heading: "Refunds and Chargebacks After a Ticket Is Resold",
+        file: "ticket-chargeback-after-resale.webp",
+        alt: "What happens to a ticket when the original payment is charged back: after a gift the payment reference is unchanged, so the ticket is cancelled; after a settled resale the reference has been replaced, so the new holder keeps the ticket and the loss is recovered from the seller's payout",
+      },
+      {
+        heading: "Worked Example: One Ticket From Issue to Final Whistle",
+        file: "sports-ticket-lifecycle.webp",
+        alt: "Lifecycle of one sports ticket: issued at epoch 1 when the season holder lists it, resold at epoch 2 with a new payment reference, kept valid through a postponement, recovered to a new phone at epoch 3, admitted at the gate, then closed after reconciliation. Codes from earlier epochs are rejected",
+      },
+    ],
+  },
+  {
+    key: "blog-solidity-access-control",
+    source: "blog-solidity-access-control-seo/11-page-content.md",
+    h1: "Solidity Access Control",
+    path: "/blogs/solidity-access-control",
+    navLabel: "Solidity Access Control",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Solidity Access Control Design and Testing",
+      description:
+        "Solidity access control beyond onlyOwner: choose Ownable, AccessControl or AccessManager, find privilege escalation, limit each role and test permissions.",
+    },
+    imageDir: "blogs/solidity-access-control",
+    og: "og-solidity-access-control.webp",
+    hero: {
+      file: "solidity-access-control-hero.webp",
+      alt: "Solidity access control: four questions for every privileged function, who may call it, with what values, when, and for how long",
+    },
+    images: [
+      {
+        heading: "Role Hierarchies and Hidden Privilege Escalation",
+        file: "role-admin-privilege-escalation.webp",
+        alt: "Role admin privilege escalation compared with a revoke-only design: when the security role is the admin of the minter role, a stolen security key can grant itself the minter role and mint; when security only has an emergency revoke function, the same key can remove roles but its attempt to grant one is refused",
+      },
+      {
+        heading: "Limiting What a Valid Role Can Do",
+        file: "payout-vault-role-limits.webp",
+        alt: "Role limits in a payout vault: the operator pays approved payees up to the daily limit, the limit manager sets that limit below a fixed ceiling, the pauser can only pause, security can only revoke roles, and the default admin approves payees, grants roles and unpauses behind a multisig and delay",
+      },
+    ],
+  },
+  {
+    key: "blog-token-burn-smart-contract-design",
+    source: "blog-token-burn-smart-contract-design-seo/11-page-content.md",
+    h1: "Token Burn Smart Contract Design",
+    path: "/blogs/token-burn-smart-contract-design",
+    navLabel: "Token Burn Smart Contract Design",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Token Burn Smart Contract Design",
+      description:
+        "Token burn smart contract design: burn vs dead address vs totalSupply, fee burns, buyback-and-burn, access control, governance limits, events and tests.",
+    },
+    imageDir: "blogs/token-burn-smart-contract-design",
+    og: "og-token-burn-smart-contract-design.webp",
+    hero: {
+      file: "token-burn-smart-contract-design-hero.webp",
+      alt: "Token burn smart contract design: a burn source, a trigger, limits the contract enforces, the burn itself and an event, with three outcomes compared: burn() lowers totalSupply, a dead-address transfer leaves totalSupply unchanged, and a locked treasury only changes how circulating supply is defined",
+    },
+    images: [
+      {
+        heading: "Burned, Sent to a Dead Address, or Out of Circulation",
+        file: "burn-vs-dead-address-vs-circulating.webp",
+        alt: "Worked example on a 1,000,000-token fixed supply: after 100 tokens go to the dead address, totalSupply is still 1,000,000 and the dead address holds 100; after a holder burns 100, totalSupply is 999,900; circulating supply of 800 is an off-chain figure, totalSupply minus the dead-address and treasury balances",
+      },
+      {
+        heading:
+          "Burn Architectures: Who Triggers the Burn and What Pays for It",
+        file: "token-burn-architectures.webp",
+        alt: "Four burn architectures compared by source, trigger and the limit the contract should enforce: manual burns by a holder or treasury multisig; fee burns from fees collected in the token, triggered by anyone and capped per epoch; buyback-and-burn spending revenue in another asset, triggered by a keeper with size, cooldown and oracle-based minimum output limits; and revenue-funded burns set by a governance vote through a timelock",
+      },
+      {
+        heading: "Governance: Who Can Change the Burn",
+        file: "token-burn-governance-and-monitoring.webp",
+        alt: "Control and monitoring of a burn system: a governance vote queues a change in a timelock, which alone holds the governor role and can change parameters within ceilings fixed at deployment; a keeper role can only trigger buybacks inside those limits; anyone can trigger fee burns; every burn emits an event with the amount and the supply after it, which an indexer reconciles against totalSupply and publishes on a supply page with alerts for mismatches",
+      },
+    ],
+  },
+  {
+    key: "blog-on-chain-options-protocol-design",
+    source: "blog-on-chain-options-protocol-design-seo/11-page-content.md",
+    h1: "On-Chain Options Protocol Design",
+    path: "/blogs/on-chain-options-protocol-design",
+    navLabel: "On-Chain Options Protocol Design",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "On-Chain Options Protocol Design",
+      description:
+        "On-chain options protocol design: exercise style, pricing and oracles, collateral and margin, expiry settlement, emergency controls and testing.",
+    },
+    imageDir: "blogs/on-chain-options-protocol-design",
+    og: "og-on-chain-options-protocol-design.webp",
+    hero: {
+      file: "on-chain-options-protocol-design-hero.webp",
+      alt: "On-chain options protocol design in five decisions: exercise style, where pricing runs, how writers are collateralised, how the expiry price is fixed, and who can pause or upgrade what, around a series that moves from open to expired, price pending, final and settled",
+    },
+    images: [
+      {
+        heading: "The Components of an On-Chain Options Protocol",
+        file: "options-protocol-components.webp",
+        alt: "Components of an on-chain options protocol: traders and liquidity providers reach a trading layer that is an order book, a request-for-quote system or a pool; it creates positions in a series registry of underlying, strike, expiry and type; a margin engine and a collateral vault hold writers' assets; a pricing module reads spot and implied volatility; an expiry oracle fixes the settlement price; a settlement module pays holders and returns collateral; an admin layer of timelock, guardian and pauser controls parameters and upgrades",
+      },
+      {
+        heading: "Expiry and Settlement: Fixing One Price",
+        file: "options-expiry-settlement-pipeline.webp",
+        alt: "Expiry settlement pipeline for cash-settled European options: at expiry trading stops; a keeper submits the first oracle round published at or after expiry, and the contract checks the previous round is from before expiry; the price then sits in a dispute window in which a designated disputer can correct it once; after the window the price is final and holders redeem their payoff while writers withdraw the remaining collateral, each exactly once; margin checks may use a fallback price, settlement never does",
+      },
+      {
+        heading: "Collateral and Margin: From Fully Backed to Portfolio Margin",
+        file: "options-collateral-models.webp",
+        alt: "Collateral models for option writers from safest to most capital-efficient: fully collateralised, where a put locks its strike and a call locks one unit of the underlying; spreads, where the width plus the long option backs the short; partial collateral, where a formula with a price shock and time to expiry sets the margin and undercollateralised writers are liquidated; and portfolio margin, where an account's whole book is stress-tested together and a backstop covers shortfalls",
+      },
+    ],
+  },
+  {
     key: "blog-seedless-crypto-wallet-architecture",
     source: "blog-seedless-crypto-wallet-architecture-seo/11-page-content.md",
     h1: "Seedless Crypto Wallet Architecture",

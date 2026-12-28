@@ -1,0 +1,112 @@
+import solc from "solc";
+import fs from "node:fs";
+import hre from "hardhat";
+import { ethers } from "ethers";
+import assert from "node:assert/strict";
+
+const files = ["BurnToken.sol", "FeeBurner.sol", "BuybackBurner.sol", "Mocks.sol"];
+const sources = Object.fromEntries(files.map((f) => [f, { content: fs.readFileSync(f, "utf8") }]));
+const findImports = (p) => ({ contents: fs.readFileSync("node_modules/" + p, "utf8") });
+const out = JSON.parse(solc.compile(JSON.stringify({
+  language: "Solidity", sources,
+  settings: { optimizer: { enabled: true, runs: 200 }, outputSelection: { "*": { "*": ["abi", "evm.bytecode.object"] } } },
+}), { import: findImports }));
+const errs = (out.errors ?? []).filter((e) => e.severity === "error");
+if (errs.length) { console.error(errs.map((e) => e.formattedMessage).join("\n")); process.exit(1); }
+const warns = (out.errors ?? []).filter((e) => e.severity === "warning" && !e.sourceLocation?.file?.startsWith("@openzeppelin"));
+console.log("compiled; own-file warnings:", warns.length);
+
+const art = (f, n) => out.contracts[f][n];
+const provider = new ethers.BrowserProvider(hre.network.provider);
+const [timelock, treasury, alice, bob, keeper, attacker] = await Promise.all([0, 1, 2, 3, 4, 5].map((i) => provider.getSigner(i)));
+const addr = (s) => s.getAddress();
+const deploy = async (a, signer, ...args) => {
+  const c = await new ethers.ContractFactory(a.abi, a.evm.bytecode.object, signer).deploy(...args);
+  await c.waitForDeployment(); return c;
+};
+const warp = async (s) => { await provider.send("evm_increaseTime", [s]); await provider.send("evm_mine", []); };
+const reverts = async (p, msg) => { await assert.rejects(p, (e) => (String(e.message) + JSON.stringify(e.info ?? {}, (k, v) => typeof v === "bigint" ? String(v) : v) + String(e.revert?.name ?? "") + String(e.revert?.args ?? "")).includes(msg), msg); };
+let passed = 0; const ok = (n) => { passed++; console.log("✔", n); };
+const E = (n) => ethers.parseEther(String(n));
+const DEAD = "0x000000000000000000000000000000000000dEaD";
+
+// ---- 1. three kinds of "burn" ----
+const token = await deploy(art("BurnToken.sol", "BurnToken"), timelock, await addr(treasury), E(1_000_000));
+const t = (s) => token.connect(s);
+await (await t(treasury).transfer(await addr(alice), E(1000))).wait();
+
+await (await t(alice).transfer(DEAD, E(100))).wait();
+assert.equal(await token.totalSupply(), E(1_000_000)); ok("dead-address transfer leaves totalSupply unchanged");
+assert.equal(await token.balanceOf(DEAD), E(100)); ok("the 'burned' tokens still sit in the dead address balance");
+
+await reverts(t(alice).transfer.staticCall(ethers.ZeroAddress, E(1)), "ERC20InvalidReceiver"); ok("transfer to address(0) reverts in OpenZeppelin 5");
+
+const rc = await (await t(alice).burn(E(100))).wait();
+assert.equal(await token.totalSupply(), E(999_900)); ok("burn() lowers totalSupply");
+const log = token.interface.parseLog(rc.logs[0]);
+assert.equal(log.name, "Transfer"); assert.equal(log.args.to, ethers.ZeroAddress); assert.equal(log.args.value, E(100)); ok("burn emits Transfer(from, address(0), value)");
+
+// circulating supply is an off-chain definition: totalSupply minus excluded balances
+const excluded = [DEAD, await addr(treasury)];
+const balances = await Promise.all(excluded.map((a) => token.balanceOf(a)));
+const circulating = (await token.totalSupply()) - balances.reduce((a, b) => a + b, 0n);
+assert.equal(circulating, E(800)); ok("circulating = totalSupply - dead - treasury = 800");
+
+// ---- 2. access control on burns ----
+await reverts(t(bob).burnFrom.staticCall(await addr(alice), E(1)), "ERC20InsufficientAllowance"); ok("burnFrom without allowance reverts");
+await (await t(alice).approve(await addr(bob), E(50))).wait();
+await (await t(bob).burnFrom(await addr(alice), E(50))).wait();
+assert.equal(await token.allowance(await addr(alice), await addr(bob)), 0n); ok("burnFrom spends the allowance");
+assert.equal(await token.balanceOf(await addr(alice)), E(750)); ok("burnFrom burns only the approved amount");
+
+const unsafe = await deploy(art("Mocks.sol", "UnsafeBurnToken"), timelock, await addr(alice), E(1000));
+await (await unsafe.connect(attacker).burn(await addr(alice), E(1000))).wait();
+assert.equal(await unsafe.balanceOf(await addr(alice)), 0n); ok("counter-example: a public burn(from, amount) lets anyone wipe a balance");
+
+// ---- 3. fee burner: permissionless trigger, governed cap ----
+const EPOCH = 86400;
+const burner = await deploy(art("FeeBurner.sol", "FeeBurner"), timelock, await token.getAddress(), await addr(timelock), EPOCH, E(10_000), E(1_000));
+const fb = (s) => burner.connect(s);
+await (await t(treasury).transfer(await burner.getAddress(), E(2_500))).wait(); // fees collected
+const supply0 = await token.totalSupply();
+await (await fb(attacker).burnAccrued()).wait();
+assert.equal(await token.totalSupply(), supply0 - E(1_000)); ok("anyone can trigger; burn limited to maxPerEpoch");
+await reverts(fb(attacker).burnAccrued.staticCall(), "nothing to burn"); ok("second call in same epoch burns nothing");
+await reverts(fb(attacker).setMaxPerEpoch.staticCall(E(5_000)), "AccessControlUnauthorizedAccount"); ok("only governance can change the cap");
+await reverts(fb(timelock).setMaxPerEpoch.staticCall(E(20_000)), "max above ceiling"); ok("governance cannot exceed the deployed ceiling");
+await warp(EPOCH);
+const rc2 = await (await fb(alice).burnAccrued()).wait();
+const ev = burner.interface.parseLog(rc2.logs.find((l) => l.address === burner.target));
+assert.equal(ev.name, "FeesBurned"); assert.equal(ev.args.amount, E(1_000)); assert.equal(ev.args.totalSupplyAfter, await token.totalSupply()); ok("new epoch: burns again, event reports supply after");
+assert.equal(await burner.totalBurned(), E(2_000)); ok("totalBurned matches the sum of FeesBurned events");
+await (await t(treasury).transfer(await burner.getAddress(), E(500))).wait();
+await (await fb(timelock).setMaxPerEpoch(E(500))).wait(); // lowered below what this epoch already burned
+await reverts(fb(alice).burnAccrued.staticCall(), "nothing to burn"); ok("lowering the cap mid-epoch does not underflow");
+
+// ---- 4. buyback-and-burn: keeper triggers, contract bounds ----
+const usd = await deploy(art("Mocks.sol", "MockUSD"), timelock, await addr(timelock), E(1_000_000));
+const oracle = await deploy(art("Mocks.sol", "MockOracle"), timelock);
+const router = await deploy(art("Mocks.sol", "MockRouter"), timelock);
+await (await t(treasury).transfer(await router.getAddress(), E(100_000))).wait(); // router inventory
+const bb = await deploy(art("BuybackBurner.sol", "BuybackBurner"), timelock, await usd.getAddress(), await token.getAddress(), await router.getAddress(), await oracle.getAddress(), await addr(timelock), await addr(keeper));
+await (await usd.transfer(await bb.getAddress(), E(50_000))).wait(); // revenue
+await (await oracle.set(E(2))).wait();        // fair price: 2 tokens per 1 USD
+await (await router.set(E(2), false)).wait(); // router pays fair price, ignores minOut
+await (await bb.connect(timelock).setParams(E(1_000), 3600, 100)).wait();
+const k = bb.connect(keeper);
+
+await reverts(bb.connect(attacker).buybackAndBurn.staticCall(E(100)), "AccessControlUnauthorizedAccount"); ok("only the keeper can run a buyback");
+await reverts(k.buybackAndBurn.staticCall(E(1_001)), "size"); ok("size above maxPerRun reverts");
+const s1 = await token.totalSupply();
+await (await k.buybackAndBurn(E(1_000))).wait();
+assert.equal(await token.totalSupply(), s1 - E(2_000)); ok("bought tokens are burned in the same call");
+await reverts(k.buybackAndBurn.staticCall(E(10)), "cooldown"); ok("cooldown blocks a second run");
+await warp(3600);
+await (await router.set(E("1.9"), false)).wait(); // price moved 5% against us (e.g. sandwich)
+await reverts(k.buybackAndBurn.staticCall(E(1_000)), "minOut"); ok("contract's own minOut check catches a bad fill even if the router ignores it");
+await (await router.set(E("1.99"), false)).wait(); // within 1%
+await (await k.buybackAndBurn(E(1_000))).wait(); ok("fill within slippage bound succeeds");
+await reverts(bb.connect(timelock).setParams.staticCall(E(1_000), 3600, 600), "slippage too wide"); ok("governance cannot set slippage above 5%");
+assert.equal(await usd.allowance(await bb.getAddress(), await router.getAddress()), 0n); ok("no leftover router allowance");
+
+console.log(`pass ${passed}`);

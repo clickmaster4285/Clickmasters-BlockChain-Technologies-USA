@@ -441,6 +441,7 @@ Our [smart contract development cost guide](/cost/smart-contract-development-cos
 - [Upgradeable vs immutable smart contracts](/comparison/upgradeable-vs-immutable-smart-contracts) for the trust trade-off.
 - [Smart contract security checklist](/tools/smart-contract-security-checklist) for 60 checks mapped to the OWASP Smart Contract Top 10.
 - [Smart contract audit process](/process/smart-contract-audit-process) for what happens in an audit.
+- [Solidity access control](/blogs/solidity-access-control) for role hierarchies, privilege escalation and permission tests in more depth.
 - [DeFi protocol security](/process/defi-protocol-security) for protocol-level risks such as liquidations and flash loans.
 - [DeFi development company](/services/defi-development-company) for lending, AMM and vault products.
 

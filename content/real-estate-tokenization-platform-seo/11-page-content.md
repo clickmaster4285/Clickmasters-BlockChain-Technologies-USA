@@ -192,6 +192,7 @@ You own the code, the contracts, the admin keys and the vendor accounts througho
 - [REIT tokenization](/services/blockchain-reit-tokenization) and [real estate crowdfunding on blockchain](/services/blockchain-real-estate-crowdfunding) for those structures.
 - [Hire a security token developer](/hire/hire-security-token-developer) if you need engineers for an in-house team.
 - [Illustrative real estate tokenization case](/case-studies/case-study-real-estate-tokenization) for a worked scenario.
+- [How to build a real estate crowdfunding platform](/blogs/how-to-build-a-real-estate-crowdfunding-platform) for investor subscriptions, payments and allocation when the raise is from the public.
 
 ## FAQ
 

@@ -86,3 +86,9 @@ https://clickmastersblockchaintechnologies.com/blogs/tokenized-equity-administra
 https://clickmastersblockchaintechnologies.com/blogs/agricultural-data-platform-sustainability
 https://clickmastersblockchaintechnologies.com/blogs/crypto-exchange-customer-risk-rating
 https://clickmastersblockchaintechnologies.com/blogs/blockchain-loan-management-system
+https://clickmastersblockchaintechnologies.com/blogs/how-to-build-a-real-estate-crowdfunding-platform
+https://clickmastersblockchaintechnologies.com/blogs/on-chain-options-protocol-design
+https://clickmastersblockchaintechnologies.com/blogs/token-burn-smart-contract-design
+https://clickmastersblockchaintechnologies.com/blogs/pharmaceutical-serialization-blockchain
+https://clickmastersblockchaintechnologies.com/blogs/blockchain-ticketing-system-sports
+https://clickmastersblockchaintechnologies.com/blogs/solidity-access-control
