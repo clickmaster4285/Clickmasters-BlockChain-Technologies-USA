@@ -22,8 +22,8 @@ Checked 28 December 2026. CFR text read on Cornell LII; current eCFR (Title 17 u
 
 ## Code
 
-- `code/subscriptions.mjs.txt` and `code/subscriptions.test.mjs.txt`: 11 tests pass on Node.js 24.21.0 (`node --test`). The worked allocation example (1,268 units asked, 1,000 available, 5-unit minimum → 557/318/119/6, two investors dropped, $26,800 refunds) is asserted by the test "oversubscription: pro rata, whole units, minimum respected, sums exact".
-- `code/IssuanceFromAllocation.sol.txt`: compiles with solc 0.8.28 and OpenZeppelin Contracts 5.4.0 (no errors or warnings). Not tested or audited; the article says so.
+- `code/subscriptions.mjs.txt` and `code/subscriptions.test.mjs.txt`: 11 tests passed at first; 16 pass after the second-pass review below (Node.js 24.21.0, `node --test`). The worked allocation example (1,268 units asked, 1,000 available, 5-unit minimum → 557/318/119/6, two investors dropped, $26,800 refunds) is asserted by the test "oversubscription: pro rata, whole units, minimum respected, sums exact".
+- `code/IssuanceFromAllocation.sol.txt`: first compiled with OpenZeppelin 5.4.0 and untested; now compiled with solc 0.8.28 and OpenZeppelin 5.6.1 and tested by `code/issuance.test.mjs.txt` (4 tests). Not audited; the article says so.
 - Build gotcha found: `[...shares]` at the start of a code line was turned into a /contact link by build.mjs; the code uses `shares.slice()` instead.
 
 ## Deliberately not claimed
@@ -34,3 +34,15 @@ Checked 28 December 2026. CFR text read on Cornell LII; current eCFR (Title 17 u
 - No claim that a token conveys legal title, or that software makes an offering compliant.
 - No Reg D 506(c) minimum amounts (staff did not state them).
 - Merehead's "February 2026 SEC C&DI" claim was not verified and is not used.
+
+## Review, 28 December 2026 (second pass)
+
+Defects reproduced with new tests, then fixed in the code package and the article:
+
+- An idempotency key was not tied to the investor, so a second investor using the same key received the first investor's subscription.
+- A reused key with a different amount was silently ignored.
+- An ACH return after the close was not reported; a part refund after the close cleared the rest of the refund due.
+- A cancelled subscription never closed if the bank took the money back.
+- The issuance contract checked the offering maximum, not the approved total, and made the approver the role admin.
+
+Now 16 of 16 module tests and 4 of 4 contract tests pass (Solidity 0.8.28, OpenZeppelin 5.6.1). The article now states that the contract cannot match a batch to the file hash. Audit wording changed to "recommended". Two unsourced statements were reworded: where platforms fail, and how many portals run KYC.

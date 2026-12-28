@@ -18,16 +18,17 @@ contract IssuanceFromAllocation is AccessControl {
     IPermissionedUnits public immutable units;
     bytes32 public allocationFileHash; // hash of the approved allocation file
     uint256 public immutable maxUnits; // offering maximum, from the offering documents
+    uint256 public approvedUnits; // total in the approved file
     uint256 public issuedUnits;
     mapping(bytes32 => bool) public issued; // subscription ID -> already minted
 
     event AllocationApproved(bytes32 fileHash, uint256 totalUnits);
     event Issued(bytes32 indexed subscriptionId, address indexed wallet, uint256 units);
 
-    constructor(IPermissionedUnits units_, uint256 maxUnits_, address approver, address issuer) {
+    constructor(IPermissionedUnits units_, uint256 maxUnits_, address admin, address approver, address issuer) {
         units = units_;
         maxUnits = maxUnits_;
-        _grantRole(DEFAULT_ADMIN_ROLE, approver);
+        _grantRole(DEFAULT_ADMIN_ROLE, admin);
         _grantRole(APPROVER_ROLE, approver);
         _grantRole(ISSUER_ROLE, issuer);
     }
@@ -37,6 +38,7 @@ contract IssuanceFromAllocation is AccessControl {
         require(allocationFileHash == bytes32(0), "already approved");
         require(fileHash != bytes32(0) && totalUnits <= maxUnits, "bad allocation");
         allocationFileHash = fileHash;
+        approvedUnits = totalUnits;
         emit AllocationApproved(fileHash, totalUnits);
     }
 
@@ -50,7 +52,7 @@ contract IssuanceFromAllocation is AccessControl {
             if (issued[subscriptionIds[i]]) continue; // retried batch: skip, do not fail
             issued[subscriptionIds[i]] = true;
             issuedUnits += amounts[i];
-            require(issuedUnits <= maxUnits, "over offering maximum");
+            require(issuedUnits <= approvedUnits, "over approved total");
             units.mint(wallets[i], amounts[i]); // the token checks the wallet is on the register
             emit Issued(subscriptionIds[i], wallets[i], amounts[i]);
         }

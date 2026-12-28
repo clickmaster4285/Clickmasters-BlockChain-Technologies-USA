@@ -59,3 +59,7 @@ Compiled with solc 0.8.28 and OpenZeppelin Contracts 5.4.0 (optimizer on, 200 ru
 - No search volumes, keyword difficulty or traffic estimates.
 - No legal, tax or accounting conclusions (referred to the service page and counsel).
 - Company claims: only the approved ones (since 2022, 1,000+ projects, client owns code and keys, independent audit recommended, free strategy call).
+
+## Review, 28 December 2026 (second pass)
+
+- "Most failures come from automated burns" had no source. Reworded to describe only the incidents cited.

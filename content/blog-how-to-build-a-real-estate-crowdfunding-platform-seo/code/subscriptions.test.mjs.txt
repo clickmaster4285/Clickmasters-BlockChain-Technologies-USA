@@ -131,3 +131,53 @@ test("reconciliation flags a difference with the escrow agent's balance", () => 
   assert.equal(reconcile(o, 100_000).ok, true);
   assert.equal(reconcile(o, 90_000).ok, false);
 });
+
+test("the same key from another investor never returns someone else's record", () => {
+  const o = offering();
+  const a = commit(o, { requestKey: "k", investorId: "inv-1", units: 10, at: 1 });
+  const b = commit(o, { requestKey: "k", investorId: "inv-2", units: 10, at: 2 });
+  assert.notEqual(a.id, b.id);
+  assert.equal(b.investorId, "inv-2");
+});
+
+test("a reused key with a different amount is refused, not silently ignored", () => {
+  const o = offering();
+  commit(o, { requestKey: "k", investorId: "i", units: 10, at: 1 });
+  assert.throws(
+    () => commit(o, { requestKey: "k", investorId: "i", units: 20, at: 2 }),
+    /key already used/,
+  );
+});
+
+test("an ACH return after the close is reported as a shortfall", () => {
+  const o = offering();
+  const s = commit(o, { requestKey: "k", investorId: "i", units: 10, at: 1 });
+  applyFundsEvent(o, { eventId: "e1", subscriptionId: s.id, type: "received", amountCents: 100_000 });
+  allocate(o);
+  assert.equal(
+    applyFundsEvent(o, { eventId: "e2", subscriptionId: s.id, type: "returned", amountCents: 100_000 }),
+    "shortfall",
+  );
+  assert.equal(s.state, S.ALLOCATED);
+});
+
+test("a part refund after the close leaves the rest still owed", () => {
+  const o = offering();
+  const s = commit(o, { requestKey: "a", investorId: "a", units: 1_000, at: 1 });
+  const t = commit(o, { requestKey: "b", investorId: "b", units: 1_000, at: 2 });
+  for (const x of [s, t])
+    applyFundsEvent(o, { eventId: "r" + x.id, subscriptionId: x.id, type: "received", amountCents: x.amountDueCents });
+  allocate(o);
+  assert.equal(s.refundDueCents, 5_000_000);
+  applyFundsEvent(o, { eventId: "p", subscriptionId: s.id, type: "refunded", amountCents: 2_000_000 });
+  assert.equal(s.refundDueCents, 3_000_000);
+});
+
+test("a cancelled subscription closes when the bank takes the money back", () => {
+  const o = offering();
+  const s = commit(o, { requestKey: "k", investorId: "i", units: 10, at: 1 });
+  applyFundsEvent(o, { eventId: "e1", subscriptionId: s.id, type: "received", amountCents: 100_000 });
+  cancel(o, s.id, "investor cancelled");
+  applyFundsEvent(o, { eventId: "e2", subscriptionId: s.id, type: "returned", amountCents: 100_000 });
+  assert.equal(s.state, S.REFUNDED);
+});

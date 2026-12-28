@@ -50,4 +50,10 @@ await (await feed.setRound(20, 3000_00000000n, expiry2 + 10)).wait();
 await (await feed.setRound(21, 3010_00000000n, expiry2 + 20)).wait();
 await warp(700);
 await reverts(oracle.connect(anyone).setExpiryPrice.staticCall(expiry2, 21), "not the first round after expiry"); ok("rejects a later round when an earlier one exists");
+
+// first round of a new feed phase: the proxy has no earlier round to compare with
+const expiry3 = (await now()) + 600;
+await (await feed.setRound(31, 2900_00000000n, expiry3 + 40)).wait(); // round 30 does not exist
+await warp(700);
+await reverts(oracle.connect(anyone).setExpiryPrice.staticCall(expiry3, 31), "no previous round"); ok("refuses a round it cannot check against an earlier one");
 console.log(`pass ${passed}`);
