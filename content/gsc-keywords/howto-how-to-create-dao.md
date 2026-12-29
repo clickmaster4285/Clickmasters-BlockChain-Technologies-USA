@@ -41,11 +41,11 @@ Once the structure is clear, the technical side of how to form a DAO is mostly a
 |---|---|---|
 | Treasury | Safe (formerly Gnosis Safe) | Multi-sig first; later owned by the timelock |
 | On-chain voting | OpenZeppelin Governor + TimelockController | Audited, widely integrated, configurable quorum and delays |
-| Off-chain voting | Snapshot | Gasless signaling; can be connected to a Safe for execution through optimistic modules |
-| Voting front end | Tally or a custom interface | Check that any hosted tool is maintained before you depend on it |
+| Off-chain voting | Snapshot | Gasless signaling; can be connected to a Safe for execution through an oracle module (UMA ended oSnap execution in December 2025) |
+| Voting front end | Cactus (formerly Tally) or a custom interface | Check that any hosted tool is maintained before you depend on it |
 | Full framework | Aragon OSx | Plugin-based DAO framework if you prefer not to assemble parts |
 
-Our default for protocol DAOs is Governor plus timelock plus Safe, with Snapshot for temperature checks. Smaller groups such as investment clubs or grant committees often do well with a Safe and Snapshot alone, and add on-chain voting only when the DAO grows.
+Our default for protocol DAOs is Governor plus timelock plus Safe, with Snapshot for temperature checks. Smaller groups such as investment clubs or grant committees often do well with a Safe and Snapshot alone, and add on-chain voting only when the DAO grows. To see how these parts behave once connected, follow [one proposal from submission to execution](/blogs/dao-governance-platform-architecture).
 
 ## Timeline for forming a DAO
 

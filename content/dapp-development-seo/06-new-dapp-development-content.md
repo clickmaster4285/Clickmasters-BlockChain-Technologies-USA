@@ -124,7 +124,7 @@ We build minting sites, NFT marketplaces and utility-NFT applications using ERC-
 
 ### DAO and Governance Applications
 
-We build governance contracts with token-weighted voting, quorum rules and timelocks, and the voting interfaces members actually use. Proposals and voting power are shown clearly, and votes are signed with readable messages.
+We build governance contracts with token-weighted voting, quorum rules and timelocks, and the voting interfaces members actually use. Proposals and voting power are shown clearly, and votes are signed with readable messages. Our [DAO governance platform architecture](/blogs/dao-governance-platform-architecture) guide shows what the indexer and voting screens have to handle.
 
 ### Enterprise DApp Development
 

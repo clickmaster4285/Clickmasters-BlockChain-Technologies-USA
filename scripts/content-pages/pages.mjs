@@ -4659,6 +4659,41 @@ export const PAGES = [
     ],
   },
   {
+    key: "blog-dao-governance-platform-architecture",
+    source: "blog-dao-governance-platform-architecture-seo/11-page-content.md",
+    h1: "DAO Governance Platform Architecture",
+    path: "/blogs/dao-governance-platform-architecture",
+    navLabel: "DAO Governance Platform Architecture",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "DAO Governance Platform Architecture Guide",
+      description:
+        "How a DAO governance platform works: voting power, delegation, timelock execution, indexing and security, with one proposal traced from start to finish.",
+    },
+    imageDir: "blogs/dao-governance-platform-architecture",
+    og: "og-dao-governance-platform-architecture.webp",
+    hero: {
+      file: "dao-governance-platform-architecture-hero.webp",
+      alt: "DAO governance platform architecture in five layers: voting power, Governor, and timelock with treasury on-chain, then the indexer and the interface off-chain",
+    },
+    images: [
+      {
+        heading: "Smart Contract Architecture: Token, Governor and Timelock",
+        file: "governor-timelock-treasury-roles.webp",
+        alt: "DAO smart contract architecture: members delegate votes in the voting token, the Governor reads past votes and is the timelock's only proposer, anyone can execute after the delay, a guardian can cancel, and the timelock holds the treasury and owns the protocol contracts",
+      },
+      {
+        heading: "One Proposal, From Submission to Execution",
+        file: "dao-proposal-lifecycle-timeline.webp",
+        alt: "DAO proposal lifecycle over nine days in the example: a two-day voting delay ending at the snapshot, a five-day vote, then queueing and a two-day timelock before execution; the steps where the state changes with time emit no event",
+      },
+    ],
+  },
+  {
     key: "blog-solidity-access-control",
     source: "blog-solidity-access-control-seo/11-page-content.md",
     h1: "Solidity Access Control",

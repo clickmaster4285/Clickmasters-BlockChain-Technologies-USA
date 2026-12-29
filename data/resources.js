@@ -874,7 +874,7 @@ const resources = [
       },
       {
         type: "paragraph",
-        text: "Grant amounts: $5,000–$2,000,000 depending on program track. Application via Arbitrum DAO Snapshot and Tally governance. Funded categories: DeFi infrastructure, developer tooling, gaming, and Arbitrum ecosystem growth. Website: arbitrum.foundation/grants",
+        text: "Grant amounts: $5,000–$2,000,000 depending on program track. Application via Arbitrum DAO governance (Snapshot and Cactus, formerly Tally). Funded categories: DeFi infrastructure, developer tooling, gaming, and Arbitrum ecosystem growth. Website: arbitrum.foundation/grants",
       },
       {
         type: "heading",

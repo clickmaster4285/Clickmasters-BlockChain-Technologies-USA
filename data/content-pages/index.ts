@@ -253,6 +253,7 @@ const pages: ContentPageData[] = [
   require("./blog-tokenized-carbon-credits.json"),
   require("./blog-crypto-market-surveillance.json"),
   require("./blog-solidity-access-control.json"),
+  require("./blog-dao-governance-platform-architecture.json"),
   require("./blog-seedless-crypto-wallet-architecture.json"),
   require("./blog-nft-royalty-smart-contracts.json"),
   require("./blog-cross-chain-yield-aggregator-architecture.json"),

@@ -7742,6 +7742,11 @@ const rawServices: RawService[] = [
         href: "/blogs/permissioned-blockchain-governance-hyperledger-fabric",
         desc: "Who must sign each channel change, onboarding, certificate revocation, removal, chaincode upgrades and ordering-service governance.",
       },
+      {
+        label: "DAO governance platform architecture",
+        href: "/blogs/dao-governance-platform-architecture",
+        desc: "For groups that vote through smart contracts: membership tokens, a Governor, a timelock and how approved actions run.",
+      },
     ],
     cta: {
       text: "Book a Free Strategy Call →",

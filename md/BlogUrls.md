@@ -94,3 +94,4 @@ https://clickmastersblockchaintechnologies.com/blogs/blockchain-ticketing-system
 https://clickmastersblockchaintechnologies.com/blogs/solidity-access-control
 https://clickmastersblockchaintechnologies.com/blogs/crypto-market-surveillance
 https://clickmastersblockchaintechnologies.com/blogs/tokenized-carbon-credits
+https://clickmastersblockchaintechnologies.com/blogs/dao-governance-platform-architecture

@@ -1565,6 +1565,39 @@ export const blogs: BlogMeta[] = [
     ],
   },
   {
+    slug: "dao-governance-platform-architecture",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-29",
+    readMinutes: 16,
+    excerpt:
+      "How a DAO governance platform fits together: voting power, delegation, Governor, timelock, indexer and interface, with one proposal traced to execution.",
+    related: [
+      "solidity-access-control",
+      "smart-contract-admin-keys-multisig-governance",
+      "blockchain-indexer-testing",
+    ],
+    editorialNote:
+      "How this guide was checked: on 29 December 2026 we compiled the example contracts with Solidity 0.8.28 and OpenZeppelin Contracts 5.6.1 and ran 25 behaviour tests on a local network. Statements about other protocols and tools were compared with their documentation. The worked proposal is illustrative.",
+    services: [
+      {
+        label: "Smart Contract Development",
+        href: "/services/smart-contract-development",
+        desc: "Governance, treasury and token contracts.",
+      },
+      {
+        label: "DApp Development",
+        href: "/services/dapp-development",
+        desc: "Voting interfaces, wallets and data services.",
+      },
+      {
+        label: "Enterprise Blockchain Governance",
+        href: "/services/enterprise-blockchain-governance",
+        desc: "Rules for networks shared by known organizations.",
+      },
+    ],
+  },
+  {
     slug: "solidity-access-control",
     category: "Guides",
     author: "ClickMasters Blockchain Team",

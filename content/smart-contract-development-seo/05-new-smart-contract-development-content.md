@@ -109,7 +109,7 @@ For marketplace platforms and full NFT product builds, see our [NFT development 
 
 ### DAO Governance Contracts
 
-Governance contracts decide who controls the treasury and the protocol's upgrade keys, so a design flaw here can hand over everything at once. We implement token-weighted governance with proposal thresholds, quorum, voting periods and a timelock between a vote passing and its execution. That delay gives token holders time to react to a malicious proposal. We also design the transition from a founding team's multisig to community control, so decentralization happens in planned stages. Our [DAO governance design](/process/dao-governance-design) page covers voting models and treasury controls.
+Governance contracts decide who controls the treasury and the protocol's upgrade keys, so a design flaw here can hand over everything at once. We implement token-weighted governance with proposal thresholds, quorum, voting periods and a timelock between a vote passing and its execution. That delay gives token holders time to react to a malicious proposal. We also design the transition from a founding team's multisig to community control, so decentralization happens in planned stages. Our [DAO governance design](/process/dao-governance-design) page covers voting models and treasury controls, and a separate guide shows [how a Governor, timelock and treasury work together](/blogs/dao-governance-platform-architecture).
 
 > Editor: Link "governance design" to `/process/dao-governance-design`. No DAO service page exists (`/services/dao-development` returns 404).
 
