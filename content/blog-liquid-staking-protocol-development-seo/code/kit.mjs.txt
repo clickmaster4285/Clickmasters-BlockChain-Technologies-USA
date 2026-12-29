@@ -1,0 +1,15 @@
+import {createRequire} from "module";const require=createRequire(import.meta.url);import fs from"fs";import assert from"node:assert/strict";
+const ganache=require("ganache"),{ethers}=require("ethers");export{ethers,assert};
+const O=JSON.parse(fs.readFileSync("out.json","utf8"));
+export const E=x=>ethers.parseEther(String(x)),F=x=>Number(ethers.formatEther(x)),DAY=86400,go=async p=>(await p).wait();
+export async function world(){const g=ganache.provider({logging:{quiet:true},chain:{hardfork:"shanghai"},wallet:{totalAccounts:10,defaultBalance:10000000},miner:{blockGasLimit:30000000}});
+ const P=new ethers.BrowserProvider(g,undefined,{cacheTimeout:-1});const S=[];for(let i=0;i<10;i++)S.push(await P.getSigner(i));
+ const dpl=async(n,v,...a)=>(await new ethers.ContractFactory(O[n].abi,O[n].evm.bytecode.object,S[0]).deploy(...a,{value:v,gasLimit:9000000})).waitForDeployment();
+ const warp=async s=>{await g.request({method:"evm_increaseTime",params:[s]});await g.request({method:"evm_mine",params:[]})};
+ const mk=async()=>{const dc=await dpl("MockDeposit",0),p=await dpl("StakePool",1000,dc.target,S[9].address,[S[6],S[7],S[8]].map(s=>s.address),2);await go(p.setOperator(1,10000));return{dc,p,cred:await p.credentials()}};
+ const rep=async(x,v,w=0n,n=2)=>{const id=(await x.p.reportId())+1n,nonce=await x.p.allocationNonce();let r;for(let i=0;i<n;i++)r=await go(x.p.connect(S[6+i]).report(id,v,w,nonce));return r};
+ const pay=(to,v)=>go(S[5].sendTransaction({to,value:v}));
+ const val=async(x,k,amt,op=1)=>{const key=ethers.id(k);await go(x.p.predeposit(op,key));await go(x.p.activate(key,await x.dc.credentialsOf(key),amt-E(1)));return key};
+ return{P,S,dpl,warp,mk,rep,pay,val,close:()=>g.disconnect()}}
+const I=new ethers.Interface(O.StakePool.abi);
+export async function rev(p,n){try{await p}catch(e){const d=e.data??e.info?.error?.data?.result??e.info?.error?.data;const got=typeof d=="string"&&d.length>=10?I.parseError(d)?.name:undefined;if(n)assert.equal(got,n,`wanted ${n}: ${e.shortMessage} ${JSON.stringify(d)}`);return}assert.fail("no revert "+n)}

@@ -63,6 +63,8 @@ Incidents are decided in the first hour, so the plan is written and rehearsed be
 5. **Fix and review:** correct the cause; any change to contract code is independently reviewed before it is deployed.
 6. **Report:** a written post-incident report covering timeline, cause, impact and what changes.
 
+Some systems need the containment step to come before any restart. If you run Ethereum validators, a spare server started too early can get the validator slashed, so the old one has to be proven off first. Our guide to [recovering a failed validator safely](/blogs/ethereum-validator-disaster-recovery) sets out those checks.
+
 If an attack is in progress, the Security Alliance's [SEAL 911](https://securityalliance.org/seal-911) is a free emergency channel to vetted security researchers. It never asks for seed phrases, private keys or payment.
 
 The best containment options are decided at design time: a pause function, rate limits and timelocks only help if they exist. See [DeFi protocol security](/process/defi-protocol-security) for how they are built in.

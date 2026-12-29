@@ -25,3 +25,11 @@
 1. DR page, "Key and Signer Recovery" table row "Validator keys" → add "Our guide to [Ethereum validator disaster recovery](/blogs/ethereum-validator-disaster-recovery) covers safe failover and EIP-3076 in detail."
 2. DR page, "Mistakes We Correct" bullet "Hot standby validators with live keys" → link the same article.
 3. QA page, recovery-drill or test-matrix context, if one exists → link the test matrix section.
+
+## Update, 29 December 2026 (replaces the title, meta, H1 and inbound notes above)
+
+- **Title and H1:** Ethereum Validator Disaster Recovery Without Slashing (52 characters)
+- **Meta (151):** Recover a failed Ethereum validator safely: quick checklist, 13-step failover, client commands, a tested EIP-3076 history check and 18 drill scenarios.
+- **Inbound links added:** QA and testing, post-launch support, monitoring how-to, wallet key management, permissioned recovery post (in the text; its Related list already linked here).
+- **Keep reading:** set by `related` in data/blogs.ts.
+- **Editorial note:** `editorialNote` in data/blogs.ts. Add a named reviewer only when one is confirmed.

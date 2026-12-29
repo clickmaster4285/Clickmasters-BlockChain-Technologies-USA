@@ -125,7 +125,7 @@ Restoring consensus nodes from backups is the last resort, and it has to be coor
 
 ### Never run two copies of one identity
 
-A standby node restored from a backup holds the same keys as the original. If both run, the network sees one identity behaving twice. For a Besu validator, whose "node addresses are validator addresses" ([Besu QBFT](https://besu.hyperledger.org/private-networks/how-to/configure/consensus/qbft)), two processes can send conflicting consensus messages under one vote. Before a standby node starts, fence the original: confirm it is powered off, its volumes detached or its network access removed. If you cannot confirm that, treat the original as possibly running and wait, or recover with a new identity through a governed change instead.
+A standby node restored from a backup holds the same keys as the original. If both run, the network sees one identity behaving twice. For a Besu validator, whose "node addresses are validator addresses" ([Besu QBFT](https://besu.hyperledger.org/private-networks/how-to/configure/consensus/qbft)), two processes can send conflicting consensus messages under one vote. Before a standby node starts, fence the original: confirm it is powered off, its volumes detached or its network access removed. If you cannot confirm that, treat the original as possibly running and wait, or recover with a new identity through a governed change instead. On public Ethereum the same mistake can also cost stake; [moving an Ethereum validator without double signing](/blogs/ethereum-validator-disaster-recovery) covers that case.
 
 ## Ledger Integrity and Off-Chain Data Recovery
 

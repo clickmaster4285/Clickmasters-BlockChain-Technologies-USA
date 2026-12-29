@@ -1,0 +1,25 @@
+const STATES = ["Pending", "Active", "Canceled", "Defeated",
+  "Succeeded", "Queued", "Expired", "Executed"];
+
+/** Reads one proposal from the chain at a single block. */
+export async function proposalView(governor, id, block) {
+  const at = { blockTag: block };
+  const [state, votes, snapshot, deadline, eta] = await Promise.all([
+    governor.state(id, at),
+    governor.proposalVotes(id, at),
+    governor.proposalSnapshot(id, at),
+    governor.proposalDeadline(id, at),
+    governor.proposalEta(id, at),
+  ]);
+  const status = STATES[Number(state)];
+  // Quorum is only fixed once the snapshot time has passed.
+  const quorum =
+    status === "Pending" ? null : await governor.quorum(snapshot, at);
+  return {
+    status, snapshot, deadline, eta, quorum,
+    against: votes.againstVotes,
+    for: votes.forVotes,
+    abstain: votes.abstainVotes,
+    towardQuorum: votes.forVotes + votes.abstainVotes,
+  };
+}

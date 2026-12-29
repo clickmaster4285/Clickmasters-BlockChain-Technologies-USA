@@ -64,7 +64,7 @@ const nextConfig = {
       // names are not content-hashed, so cache for a week (not "immutable") and
       // allow serving a stale copy while revalidating in the background.
       {
-        source: "/:dir(media|assets)/:path*",
+        source: "/:dir(media|assets|images|og)/:path*",
         headers: [
           {
             key: "Cache-Control",

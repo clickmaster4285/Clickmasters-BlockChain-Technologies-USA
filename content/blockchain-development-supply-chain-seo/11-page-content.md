@@ -97,7 +97,7 @@ Mechanism: each unit gets a serialized identifier on a secure tag or label, and 
 
 ### Digital product passports for EU exports
 
-Mechanism: material, origin, carbon and repair data for each product model or unit is collected from suppliers and published through a passport identifier, with access levels for the public, repairers and authorities. Outcome: US exporters of EV and industrial batteries can prepare for the EU battery passport, and other product groups for the passports that later ESPR rules will require. A ledger is optional here; the requirement is the data.
+Mechanism: material, origin, carbon and repair data for each product model or unit is collected from suppliers and published through a passport identifier, with access levels for the public, repairers and authorities. Outcome: US exporters of EV and industrial batteries can prepare for the EU battery passport, and other product groups for the passports that later ESPR rules will require. A ledger is optional here; the requirement is the data. Our guide explains [how to build a product passport platform](/blogs/blockchain-digital-product-passport-development).
 
 ### Recall scoping
 
@@ -118,7 +118,7 @@ A supply chain ledger should be small. Partners will not put prices, volumes or 
 | Sensor data | Signed summaries and excursion alerts | Raw readings | Data loggers, IoT gateway, device keys, oracle |
 | Integration and reporting | Events emitted for each state change | ERP, WMS and MES records, regulatory reports | APIs, ERP connectors, FDA spreadsheet export |
 
-Three rules shape every design. No personal data goes on an immutable ledger. Commercially sensitive data stays in private channels or off-chain stores, with only a fingerprint shared. And every on-chain record must point to a business document an auditor can open.
+Three rules shape every design. No personal data goes on an immutable ledger. Commercially sensitive data stays in private channels or off-chain stores, with only a fingerprint shared. And every on-chain record must point to a business document an auditor can open. Those records also need checking before they are anchored; our [UDI data validation guide](/blogs/medical-device-traceability-data-validation) shows how that works for medical devices.
 
 ## Data Standards and System Integration
 
@@ -241,6 +241,7 @@ We recommend against a ledger in these situations, and we say so in the Fit Asse
 
 ## Related Services for Supply Chain Teams
 
+- [Digital Product Passport software](/services/digital-product-passport-software): custom platforms and ERP connections for product records.
 - [Blockchain consulting](/services/blockchain-consulting): use-case selection, business cases and partner workshops before any build.
 - [Enterprise blockchain vendor evaluation](/resources/enterprise-blockchain-vendor-evaluation): questions to ask any traceability vendor, including us.
 - [Food cold chain temperature excursions](/blogs/food-cold-chain-temperature-excursions) for a step-by-step guide to excursion records in food logistics.

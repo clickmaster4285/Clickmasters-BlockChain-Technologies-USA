@@ -328,6 +328,7 @@ We design and build the risk, liquidation and execution layers of perpetual exch
 
 - [DeFi perpetuals protocol architecture](/services/defi-perpetuals-architecture) for pool-based and order-book perpetual designs and their trade-offs.
 - [Liquidation bot architecture](/services/defi-liquidation-bot-architecture) for keeper nodes, private submission, simulation and latency.
+- [How to build a liquidation bot for DeFi lending](/blogs/how-to-build-a-liquidation-bot) if your users borrow against collateral instead of trading with leverage.
 - [MEV protection architecture](/services/defi-mev-protection) for commit-reveal, private routing and slippage controls.
 - [Blockchain oracle integration](/process/blockchain-oracle-integration) for price feed selection and integration.
 - [DeFi development company](/services/defi-development-company) for the wider DeFi build, from lending markets to vaults.

@@ -13,6 +13,16 @@ export type BlogServiceLink = {
   desc: string;
 };
 
+export type BlogReviewer = {
+  name: string;
+  role: string;
+  bio: string;
+  /** Public profile, e.g. LinkedIn. */
+  profileUrl?: string;
+  /** Layout sample: shown by `next dev` only, never in a production build. */
+  sample?: boolean;
+};
+
 export type BlogMeta = {
   slug: string;
   category: string;
@@ -24,6 +34,17 @@ export type BlogMeta = {
   /** Card / listing summary, ≤ 160 characters. */
   excerpt: string;
   services: BlogServiceLink[];
+  /** Heading of the summary card built from the hero quote. Default "Key takeaways". */
+  summaryTitle?: string;
+  /** Posts for "Keep reading", in order. Without it the first posts in this file are used. */
+  related?: string[];
+  /**
+   * How the article was checked, shown under the byline. State only checks that
+   * were really done, and name a reviewer only when a real one is confirmed.
+   */
+  editorialNote?: string;
+  /** The person who reviewed the article. Real, confirmed people only, unless `sample`. */
+  reviewer?: BlogReviewer;
 };
 
 export const blogs: BlogMeta[] = [
@@ -960,9 +981,26 @@ export const blogs: BlogMeta[] = [
     category: "Guides",
     author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-16",
-    readMinutes: 34,
+    dateModified: "2026-12-29",
+    readMinutes: 40,
     excerpt:
-      "How to recover an Ethereum validator without slashing: one active signer, EIP-3076 signing history, client migration, backups and an 18-scenario test matrix.",
+      "How to recover a failed Ethereum validator safely: one active signer, a tested EIP-3076 history check, client commands and an 18-scenario test matrix.",
+    summaryTitle: "Quick answer",
+    related: [
+      "permissioned-blockchain-disaster-recovery",
+      "crypto-exchange-custody-architecture",
+      "ibc-relayer-troubleshooting",
+    ],
+    editorialNote:
+      "How this guide was checked: on 29 December 2026 we compared the client commands and quotations with each project's official documentation, ran the Beacon API calls against a public mainnet node, and ran the signing-history tests with Prysm v7.5.0 and synthetic data. The worked example is hypothetical, and the published incidents belong to other operators.",
+    // Layout sample. Replace with a confirmed reviewer and delete `sample`.
+    reviewer: {
+      name: "Sample Reviewer",
+      role: "Job title goes here",
+      bio: "Short bio goes here: the reviewer's relevant experience in one or two sentences.",
+      profileUrl: "#sample-profile",
+      sample: true,
+    },
     services: [
       {
         label: "Blockchain Disaster Recovery Planning",
@@ -973,6 +1011,11 @@ export const blogs: BlogMeta[] = [
         label: "Blockchain QA and Testing",
         href: "/services/blockchain-qa-testing-strategy",
         desc: "Recovery test matrices with defined checks and retained evidence.",
+      },
+      {
+        label: "Blockchain Maintenance and Support",
+        href: "/services/blockchain-post-launch-support",
+        desc: "Monitoring, client upgrades and incident response.",
       },
     ],
   },
@@ -1002,9 +1045,18 @@ export const blogs: BlogMeta[] = [
     category: "Guides",
     author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-16",
-    readMinutes: 24,
+    dateModified: "2026-12-29",
+    readMinutes: 28,
     excerpt:
-      "How to validate UDI, supplier lot, genealogy and distribution records before anchoring them on a ledger, with a validation matrix, exception handling and a gate checklist.",
+      "How to validate UDI, supplier lot, genealogy and distribution records before anchoring them on a ledger, with a tested UDI script, a validation matrix and a gate checklist.",
+    summaryTitle: "Quick answer",
+    related: [
+      "pharmaceutical-traceability-drill",
+      "pharmaceutical-serialization-blockchain",
+      "food-cold-chain-temperature-excursions",
+    ],
+    editorialNote:
+      "How this guide was checked: regulatory statements were compared with FDA pages and the text of 21 CFR in December 2026. On 29 December 2026 we ran the UDI script on the strings shown and compared the results with the public AccessGUDID parser. The worked example is hypothetical.",
     services: [
       {
         label: "Blockchain for Medical Device Manufacturers",
@@ -1513,6 +1565,171 @@ export const blogs: BlogMeta[] = [
     ],
   },
   {
+    slug: "blockchain-digital-product-passport-development",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-29",
+    readMinutes: 20,
+    excerpt:
+      "How to design a Digital Product Passport platform: identifiers, versions, access, ERP links and when a blockchain helps, with tested examples.",
+    related: [
+      "enterprise-blockchain-integration",
+      "how-decentralized-identity-works",
+      "pharmaceutical-serialization-blockchain",
+    ],
+    editorialNote:
+      "How this guide was checked: on 29 December 2026 we ran 17 tests on the example passport code (Node.js 24) and anchoring contract (Solidity 0.8.28) on a local network. Statements about EU rules were compared with the published legal texts and the European Commission's timeline. The worked product is fictional, the code is not audited, and this is not legal advice.",
+    services: [
+      {
+        label: "Digital Product Passport Software",
+        href: "/services/digital-product-passport-software",
+        desc: "Custom platforms, integrations and build-or-buy advice.",
+      },
+      {
+        label: "Enterprise Blockchain Solutions",
+        href: "/services/enterprise-blockchain-solutions",
+        desc: "Permissioned networks, identity and ERP integration.",
+      },
+      {
+        label: "Blockchain Engineering",
+        href: "/services/blockchain-engineering",
+        desc: "Contracts, infrastructure and operations.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-build-a-liquidation-bot",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-29",
+    readMinutes: 16,
+    excerpt:
+      "How to build a liquidation bot for DeFi lending: protocol rules, health tracking, repayment size, flash loans and failed transactions, with tests.",
+    related: [
+      "perpetual-dex-liquidation-engine",
+      "blockchain-indexer-testing",
+      "smart-contract-testing-before-deployment",
+    ],
+    editorialNote:
+      "How this guide was checked: on 29 December 2026 we compiled the example contracts with Solidity 0.8.28 and OpenZeppelin Contracts 5.6.1 and ran 18 tests on a local network. Statements about Aave, Morpho, Compound and Sky were compared with the linked sources. The worked loans are illustrative, and the code is not audited.",
+    services: [
+      {
+        label: "Liquidation Bot Infrastructure",
+        href: "/services/defi-liquidation-bot-architecture",
+        desc: "Nodes, transaction routing, response times and keys.",
+      },
+      {
+        label: "DeFi Development",
+        href: "/services/defi-development-company",
+        desc: "Lending markets, risk settings and protocol builds.",
+      },
+      {
+        label: "Smart Contract Development",
+        href: "/services/smart-contract-development",
+        desc: "Executor contracts and test suites.",
+      },
+    ],
+  },
+  {
+    slug: "liquid-staking-protocol-development",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-29",
+    readMinutes: 20,
+    excerpt:
+      "How to build a liquid staking protocol: share accounting, validator limits, oracle reports, slashing and exit queues, with tested numbers.",
+    related: [
+      "ethereum-validator-disaster-recovery",
+      "defi-protocol-upgrades",
+      "smart-contract-testing-before-deployment",
+    ],
+    editorialNote:
+      "How this guide was checked: on 29 December 2026 we compiled the example pool with Solidity 0.8.28 and OpenZeppelin Contracts 5.6.1 and ran 14 tests on a local network. Statements about Ethereum, Lido, Rocket Pool and StakeWise were compared with the linked sources. The worked pool is illustrative, and the code is not audited.",
+    services: [
+      {
+        label: "DeFi Development",
+        href: "/services/defi-development-company",
+        desc: "Protocol economics, liquidity and full builds.",
+      },
+      {
+        label: "Smart Contract Development",
+        href: "/services/smart-contract-development",
+        desc: "Specification, contracts and test suites.",
+      },
+      {
+        label: "Staking Reward Distribution",
+        href: "/services/defi-staking-distribution-architecture",
+        desc: "Rewards for staking a project's own token.",
+      },
+    ],
+  },
+  {
+    slug: "decentralized-prediction-market-development",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-29",
+    readMinutes: 19,
+    excerpt:
+      "How to design a decentralized prediction market: outcome tokens, collateral, liquidity, oracle disputes and voided events, with tested numbers.",
+    related: [
+      "on-chain-options-protocol-design",
+      "crypto-market-surveillance",
+      "smart-contract-testing-before-deployment",
+    ],
+    editorialNote:
+      "How this guide was checked: on 29 December 2026 we compiled the example market with Solidity 0.8.28 and OpenZeppelin Contracts 5.6.1 and ran 21 tests on a local network. Statements about other platforms and US rules were compared with the linked sources. The worked market is illustrative, and the code is not audited.",
+    services: [
+      {
+        label: "DeFi Development",
+        href: "/services/defi-development-company",
+        desc: "Pool design, economic modeling and protocol builds.",
+      },
+      {
+        label: "Smart Contract Development",
+        href: "/services/smart-contract-development",
+        desc: "Specification, contracts and test suites.",
+      },
+      {
+        label: "DApp Development",
+        href: "/services/dapp-development",
+        desc: "Trading screens, wallets and data services.",
+      },
+    ],
+  },
+  {
+    slug: "dao-governance-platform-architecture",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-29",
+    readMinutes: 16,
+    excerpt:
+      "How a DAO governance platform fits together: voting power, delegation, Governor, timelock, indexer and interface, with one proposal traced to execution.",
+    related: [
+      "solidity-access-control",
+      "smart-contract-admin-keys-multisig-governance",
+      "blockchain-indexer-testing",
+    ],
+    editorialNote:
+      "How this guide was checked: on 29 December 2026 we compiled the example contracts with Solidity 0.8.28 and OpenZeppelin Contracts 5.6.1 and ran 25 behaviour tests on a local network. Statements about other protocols and tools were compared with their documentation. The worked proposal is illustrative.",
+    services: [
+      {
+        label: "Smart Contract Development",
+        href: "/services/smart-contract-development",
+        desc: "Governance, treasury and token contracts.",
+      },
+      {
+        label: "DApp Development",
+        href: "/services/dapp-development",
+        desc: "Voting interfaces, wallets and data services.",
+      },
+      {
+        label: "Enterprise Blockchain Governance",
+        href: "/services/enterprise-blockchain-governance",
+        desc: "Rules for networks shared by known organizations.",
+      },
+    ],
+  },
+  {
     slug: "solidity-access-control",
     category: "Guides",
     author: "ClickMasters Blockchain Team",
@@ -1780,6 +1997,11 @@ export const blogs: BlogMeta[] = [
     readMinutes: 24,
     excerpt:
       "How to recover a Fabric or Besu network after node, region or credential failure without forking the ledger: backups, quorum, key revocation and drills.",
+    related: [
+      "ethereum-validator-disaster-recovery",
+      "permissioned-blockchain-governance-hyperledger-fabric",
+      "hyperledger-fabric-endorsement-policy-design",
+    ],
     services: [
       {
         label: "Blockchain Disaster Recovery Planning",

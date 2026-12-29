@@ -1,0 +1,22 @@
+import {createRequire} from "module";const require=createRequire(import.meta.url);import fs from"fs";import{test}from"node:test";import assert from"node:assert/strict";
+const hre=require("hardhat"),{ethers}=require("ethers");
+const O=JSON.parse(fs.readFileSync("out.json","utf8")),C=n=>O.V[n]||O.H[n],P=new ethers.BrowserProvider(hre.network.provider,undefined,{cacheTimeout:-1});
+const S=await Promise.all([0,1,2,3,4,5,6].map(i=>P.getSigner(i)));const[dep,lp,bea,cy,prop,disp,arb]=S;
+const a=x=>x.address??x.target,go=async p=>(await p).wait(),U=n=>ethers.parseUnits(String(n),6),F=x=>Number(ethers.formatUnits(x,6)),DAY=86400,H=3600;
+const dpl=async(n,...x)=>(await new ethers.ContractFactory(C(n).abi,C(n).evm.bytecode.object,dep).deploy(...x)).waitForDeployment();
+const warp=async s=>{await hre.network.provider.send("evm_increaseTime",[s]);await hre.network.provider.send("evm_mine")};const now=async()=>(await P.getBlock("latest")).timestamp;
+const sel=n=>{for(const c of [...Object.values(O.V),...Object.values(O.H)])for(const f of c.abi)if(f.type=="error"&&f.name==n)return new ethers.Interface([f]).getError(n).selector};
+async function rev(p,n){try{await p}catch(e){const d=e.data??e.info?.error?.data?.data??e.info?.error?.data;if(n)assert.equal(String(d).slice(0,10),sel(n),n+" vs "+d+" "+e.shortMessage);return}assert.fail("no revert, wanted "+n)}
+const ST=["Open","AwaitingResult","Proposed","Disputed","Resolved"];
+async function fresh(usd="TestUsd"){const u=await dpl(usd),m=await dpl("EventMarket",a(u),a(arb));for(const s of S){await go(u.mint(a(s),U(1000000)));await go(u.connect(s).approve(a(m),ethers.MaxUint256))}
+ const t=await now();await go(m.create(ethers.id("rules"),t+30*DAY,t+60*DAY));return{u,m}}
+async function pool(x,amt,check=true){const p=await dpl("OutcomePool",a(x.m),0,a(lp),check);for(const s of S)await go(x.u.connect(s).approve(a(p),ethers.MaxUint256));await go(p.connect(lp).fund(U(amt)));return p}
+const st=async x=>ST[Number(await x.m.status(0))];const price=async p=>{const[y,n]=await p.reserves();return F(n)/(F(n)+F(y))};
+const near=(x,y,e=0.01)=>assert.ok(Math.abs(x-y)<=e,`${x} vs ${y}`);const bal=async(x,s)=>F(await x.u.balanceOf(a(s)));
+const outcome=async(x,bps)=>{await warp(30*DAY+1);await go(x.m.connect(prop).propose(0,bps));await warp(2*H+1);await go(x.m.connect(cy).finalize(0))};
+
+test("random sequences stay solvent for payouts 0,3701",async()=>{let seed=1234;const R=n=>{seed=(seed*48271)%2147483647;return seed%n};let ops=0,maxDust=0;
+ for(const bps of [0,3701])for(let r=0;r<3;r++){const x=await fresh();const T=[bea,cy,prop,disp];for(let i=0;i<40;i++){const s=T[R(4)],o=T[R(4)],k=R(3);const y=await x.m.balanceOf(a(s),0),n=await x.m.balanceOf(a(s),1);
+  if(k==0)await go(x.m.connect(s).split(0,BigInt(1+R(5e8))));else if(k==1){const mn=y<n?y:n;if(mn>0n)await go(x.m.connect(s).merge(0,mn/2n+1n>mn?mn:mn/2n+1n))}else{const id=R(2),v=id?n:y;if(v>0n&&o!==s)await go(x.m.connect(s).safeTransferFrom(a(s),a(o),id,v/3n+1n>v?v:v/3n+1n,"0x"))}ops++;
+  const sum=async id=>(await Promise.all(T.map(t=>x.m.balanceOf(a(t),id)))).reduce((p,c)=>p+c,0n);const l=await x.m.locked(0);assert.equal(await sum(0),l);assert.equal(await sum(1),l);assert.equal(await x.u.balanceOf(a(x.m)),l)}
+  await warp(30*DAY+1);await go(x.m.connect(prop).propose(0,0));await go(x.m.connect(disp).dispute(0));await go(x.m.connect(arb).rule(0,bps));for(const t of T)await go(x.m.connect(t).redeem(0));const d=Number(await x.m.locked(0));assert.ok(d>=0&&d<4);maxDust=Math.max(maxDust,d)}console.log("ops",ops,"max dust units",maxDust)});

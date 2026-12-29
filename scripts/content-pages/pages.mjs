@@ -4659,6 +4659,183 @@ export const PAGES = [
     ],
   },
   {
+    key: "blog-blockchain-digital-product-passport-development",
+    source:
+      "blog-blockchain-digital-product-passport-development-seo/11-page-content.md",
+    h1: "Blockchain Digital Product Passport Development",
+    path: "/blogs/blockchain-digital-product-passport-development",
+    navLabel: "Digital Product Passport Development",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Blockchain Digital Product Passport Guide",
+      description:
+        "How to build a blockchain Digital Product Passport: identifiers, QR codes, data model, ERP links, access control and EU rules, with tested examples.",
+    },
+    imageDir: "blogs/blockchain-digital-product-passport-development",
+    og: "og-blockchain-digital-product-passport-development.webp",
+    hero: {
+      file: "blockchain-digital-product-passport-development-hero.webp",
+      alt: "Digital Product Passport platform in seven parts: identity service, data carrier and resolver, intake and validation, passport store, access gateway, integrity layer, and registry and backup connectors",
+    },
+    images: [
+      {
+        heading: "On-Chain and Off-Chain Data",
+        file: "product-passport-on-chain-off-chain.webp",
+        alt: "How passport data stays off-chain: each field gets a salted fingerprint, the fingerprints combine into one root, the maker signs the version, and only a batch root or version pointer is written to the ledger; a public reader receives public fields with proofs and checks them against the signed version",
+      },
+      {
+        heading: "One Product Passport From Factory to Recycling",
+        file: "product-passport-lifecycle.webp",
+        alt: "Lifecycle of two linked passports: the first passport is created as version 1, corrected as version 2 and gains a repair event; when the battery is repurposed, a second passport signed by the new company links back to the first and ends at recycling",
+      },
+    ],
+  },
+  {
+    key: "blog-how-to-build-a-liquidation-bot",
+    source: "blog-how-to-build-a-liquidation-bot-seo/11-page-content.md",
+    h1: "How to Build a Liquidation Bot",
+    path: "/blogs/how-to-build-a-liquidation-bot",
+    navLabel: "How to Build a Liquidation Bot",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "How to Build a Liquidation Bot",
+      description:
+        "How to build a liquidation bot for DeFi lending: Aave and Morpho rules, health factors, repayment size, flash loans and failures, with tested code.",
+    },
+    imageDir: "blogs/how-to-build-a-liquidation-bot",
+    og: "og-how-to-build-a-liquidation-bot.webp",
+    hero: {
+      file: "how-to-build-a-liquidation-bot-hero.webp",
+      alt: "DeFi liquidation bot pipeline in seven stages: discover, track, detect, size, simulate, execute and reconcile",
+    },
+    images: [
+      {
+        heading: "Flash Loan Liquidation in One Transaction",
+        file: "flash-loan-liquidation-flow.webp",
+        alt: "Flash loan liquidation in one transaction: borrow the debt asset, repay the borrower's debt, receive collateral, sell it, return the flash loan with its fee, then check the profit; a good result is sent to the owner and a poor one cancels every step",
+      },
+      {
+        heading: "Where the Bonus Goes",
+        file: "liquidation-bonus-breakdown.webp",
+        alt: "What happens to a 4,000 dollar liquidation bonus on an 80,000 dollar repayment: 400 to the protocol, 40 flash loan fee, 251 exchange fee and 689 price movement, leaving 2,620 dollars before gas and bidding",
+      },
+    ],
+  },
+  {
+    key: "blog-liquid-staking-protocol-development",
+    source: "blog-liquid-staking-protocol-development-seo/11-page-content.md",
+    h1: "Liquid Staking Protocol Development",
+    path: "/blogs/liquid-staking-protocol-development",
+    navLabel: "Liquid Staking Protocol Development",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Liquid Staking Protocol Development",
+      description:
+        "How a liquid staking protocol works and how to build one: token accounting, validators, slashing, exit queues and redemption, with tested examples.",
+    },
+    imageDir: "blogs/liquid-staking-protocol-development",
+    og: "og-liquid-staking-protocol-development.webp",
+    hero: {
+      file: "liquid-staking-protocol-development-hero.webp",
+      alt: "Liquid staking protocol architecture in six parts: governance, deposit pool, token and share ledger, operator registry, accounting oracle and withdrawal queue",
+    },
+    images: [
+      {
+        heading: "Liquid Staking Architecture: Six Parts",
+        file: "liquid-staking-eth-flow.webp",
+        alt: "How ETH moves through a liquid staking protocol: holders deposit into the pool and receive tokens, the pool sends ETH to validators, exits and rewards return to the pool, an oracle reports validator balances, and the withdrawal queue pays holders from the buffer",
+      },
+      {
+        heading: "Pricing a Redemption Fairly",
+        file: "liquid-staking-redemption-pricing.webp",
+        alt: "Two ways to price a redemption when validators have lost 80 of 1,000 ETH: at the last reported rate the early leaver takes 100 ETH and everyone else holds 820, while pricing by the next report gives the leaver 92 ETH and everyone else 828, so all lose 8 percent",
+      },
+    ],
+  },
+  {
+    key: "blog-decentralized-prediction-market-development",
+    source:
+      "blog-decentralized-prediction-market-development-seo/11-page-content.md",
+    h1: "Decentralized Prediction Market Development",
+    path: "/blogs/decentralized-prediction-market-development",
+    navLabel: "Decentralized Prediction Market Development",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Decentralized Prediction Market Development",
+      description:
+        "How to build a prediction market: collateral, outcome tokens, liquidity, oracle disputes and voided events, with results from a tested example contract.",
+    },
+    imageDir: "blogs/decentralized-prediction-market-development",
+    og: "og-decentralized-prediction-market-development.webp",
+    hero: {
+      file: "decentralized-prediction-market-development-hero.webp",
+      alt: "Decentralized prediction market platform in five layers: market rules, positions and collateral, trading, resolution, and data and interface",
+    },
+    images: [
+      {
+        heading: "Smart Contracts: Collateral, Positions and Market States",
+        file: "prediction-market-collateral-flow.webp",
+        alt: "How prediction market collateral moves: one dollar is split into a YES and a NO token, the tokens trade in a pool or order book, and after the result the winning token redeems for one dollar while the losing token pays nothing; a full pair can be merged back at any time before the result",
+      },
+      {
+        heading: "Oracle Integration and Outcome Resolution",
+        file: "prediction-market-resolution-paths.webp",
+        alt: "Prediction market resolution paths: after closing, an undisputed proposal is finalized, a disputed proposal goes to a ruling, and a market with no result is voided after a deadline at 50 cents for each side; all paths lead to redemption",
+      },
+    ],
+  },
+  {
+    key: "blog-dao-governance-platform-architecture",
+    source: "blog-dao-governance-platform-architecture-seo/11-page-content.md",
+    h1: "DAO Governance Platform Architecture",
+    path: "/blogs/dao-governance-platform-architecture",
+    navLabel: "DAO Governance Platform Architecture",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "DAO Governance Platform Architecture Guide",
+      description:
+        "How a DAO governance platform works: voting power, delegation, timelock execution, indexing and security, with one proposal traced from start to finish.",
+    },
+    imageDir: "blogs/dao-governance-platform-architecture",
+    og: "og-dao-governance-platform-architecture.webp",
+    hero: {
+      file: "dao-governance-platform-architecture-hero.webp",
+      alt: "DAO governance platform architecture in five layers: voting power, Governor, and timelock with treasury on-chain, then the indexer and the interface off-chain",
+    },
+    images: [
+      {
+        heading: "Smart Contract Architecture: Token, Governor and Timelock",
+        file: "governor-timelock-treasury-roles.webp",
+        alt: "DAO smart contract architecture: members delegate votes in the voting token, the Governor reads past votes and is the timelock's only proposer, anyone can execute after the delay, a guardian can cancel, and the timelock holds the treasury and owns the protocol contracts",
+      },
+      {
+        heading: "One Proposal, From Submission to Execution",
+        file: "dao-proposal-lifecycle-timeline.webp",
+        alt: "DAO proposal lifecycle over nine days in the example: a two-day voting delay ending at the snapshot, a five-day vote, then queueing and a two-day timelock before execution; the steps where the state changes with time emit no event",
+      },
+    ],
+  },
+  {
     key: "blog-solidity-access-control",
     source: "blog-solidity-access-control-seo/11-page-content.md",
     h1: "Solidity Access Control",
@@ -5852,7 +6029,7 @@ export const PAGES = [
     key: "blog-medical-device-traceability-data-validation",
     source:
       "blog-medical-device-traceability-data-validation-seo/11-page-content.md",
-    h1: "How to Validate Medical Device Traceability Data for Blockchain",
+    h1: "Medical Device Traceability: UDI Data Validation Guide",
     path: "/blogs/medical-device-traceability-data-validation",
     navLabel: "Medical Device Traceability Data Validation",
     kicker: "Guide",
@@ -5861,9 +6038,9 @@ export const PAGES = [
       { name: "Blog", path: "/blogs" },
     ],
     meta: {
-      title: "Medical Device Traceability Data Validation",
+      title: "Medical Device Traceability: UDI Data Validation Guide",
       description:
-        "How to validate medical device traceability data before blockchain integration: UDI checks, supplier lots, genealogy, distribution and exception handling.",
+        "Validate medical device traceability data before a recall or blockchain project: tested UDI script, supplier lots, genealogy and a rule matrix.",
     },
     imageDir: "blogs/medical-device-traceability-data-validation",
     og: "og-medical-device-traceability-data-validation.webp",
@@ -5912,7 +6089,7 @@ export const PAGES = [
   {
     key: "blog-ethereum-validator-disaster-recovery",
     source: "blog-ethereum-validator-disaster-recovery-seo/11-page-content.md",
-    h1: "Ethereum Validator Disaster Recovery: Safe Failover and Key Recovery",
+    h1: "Ethereum Validator Disaster Recovery Without Slashing",
     path: "/blogs/ethereum-validator-disaster-recovery",
     navLabel: "Ethereum Validator Disaster Recovery",
     kicker: "Guide",
@@ -5921,9 +6098,9 @@ export const PAGES = [
       { name: "Blog", path: "/blogs" },
     ],
     meta: {
-      title: "Ethereum Validator Disaster Recovery",
+      title: "Ethereum Validator Disaster Recovery Without Slashing",
       description:
-        "How to recover an Ethereum validator without slashing: safe failover, EIP-3076 signing history, client migration, backups and an 18-scenario test matrix.",
+        "Recover a failed Ethereum validator safely: quick checklist, 13-step failover, client commands, a tested EIP-3076 history check and 18 drill scenarios.",
     },
     imageDir: "blogs/ethereum-validator-disaster-recovery",
     og: "og-ethereum-validator-disaster-recovery.webp",
@@ -9204,6 +9381,36 @@ export const PAGES = [
         heading: "LP Onboarding and the Fund Register",
         file: "pe-vc-lp-onboarding-fund-register.webp",
         alt: "LP onboarding and the fund register in six steps: subscription documents, questionnaire and tax forms signed by the investor; KYC, AML and sanctions screening by the administrator or compliance team; eligibility evidence, or the Rule 506(c) minimum-investment representation and digital attestation kept as a record; a wallet linked by signature or held by a qualified custodian; units issued after funds clear on the GP's closing instruction; and the register of investor IDs, classes, units and tax data with personal data encrypted off-chain, reconciled daily against the chain with transfers stopped on any difference, and record-date snapshots for distributions, consents, LPAC votes and K-1 allocations",
+      },
+    ],
+  },
+  {
+    key: "digital-product-passport-software",
+    source: "digital-product-passport-software-seo/11-page-content.md",
+    h1: "Digital Product Passport Software Development",
+    path: "/services/digital-product-passport-software",
+    navLabel: "Digital Product Passport Software",
+    kicker: "Enterprise Blockchain",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/services" },
+    ],
+    meta: {
+      title: "Digital Product Passport Software",
+      description:
+        "Digital Product Passport software for manufacturers and brands: custom platforms, ERP and supplier data links, access control, and when to buy instead.",
+    },
+    imageDir: "digital-product-passport-software",
+    og: "og-digital-product-passport-software.webp",
+    hero: {
+      file: "digital-product-passport-software-hero.webp",
+      alt: "Digital Product Passport software in three steps: ERP, PLM and supplier data goes in, the passport service checks, versions and signs it, and customers, partners and authorities each see their own view",
+    },
+    images: [
+      {
+        heading: "Build, Integrate or Buy?",
+        file: "passport-software-build-integrate-buy.webp",
+        alt: "Three routes to Digital Product Passport software: buy when one brand sells a standard product, integrate when the data sits in several systems, and build when the passport is part of what you sell or many partners write to it; in every route keep your own domain, signing keys and tested export",
       },
     ],
   },

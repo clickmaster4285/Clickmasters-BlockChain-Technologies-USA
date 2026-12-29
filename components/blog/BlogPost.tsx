@@ -23,7 +23,7 @@ import {
   faqPageSchema,
 } from "@/lib/structured-data";
 import type { Block, ContentPageData, Inline } from "@/data/content-pages";
-import type { BlogMeta } from "@/data/blogs";
+import type { BlogMeta, BlogReviewer } from "@/data/blogs";
 import { Blocks, CtaButtons, Figure, Inlines } from "@/components/content-page/Blocks";
 import ScrollReveal from "@/components/content-page/ScrollReveal";
 import TableOfContents from "@/components/content-page/TableOfContents";
@@ -118,6 +118,12 @@ function Hero({
               <CalendarDays className="h-4 w-4 text-amber-light" aria-hidden="true" />
               <time dateTime={meta.datePublished}>{formatBlogDate(meta.datePublished)}</time>
             </span>
+            {meta.dateModified && meta.dateModified > meta.datePublished && (
+              <span>
+                Updated{" "}
+                <time dateTime={meta.dateModified}>{formatBlogDate(meta.dateModified)}</time>
+              </span>
+            )}
             <span className="flex items-center gap-1.5">
               <Clock3 className="h-4 w-4 text-amber-light" aria-hidden="true" />
               {meta.readMinutes} min read
@@ -130,6 +136,58 @@ function Hero({
         </div>
       </div>
     </section>
+  );
+}
+
+/** The reviewer to show, if any. Sample entries appear in `next dev` only. */
+function visibleReviewer(meta: BlogMeta) {
+  const r = meta.reviewer;
+  return r && (!r.sample || process.env.NODE_ENV === "development") ? r : undefined;
+}
+
+function ReviewerCard({ reviewer }: { reviewer: BlogReviewer }) {
+  const initials = reviewer.name
+    .split(/\s+/)
+    .map((w) => w[0])
+    .join("")
+    .slice(0, 2)
+    .toUpperCase();
+  return (
+    <div
+      id="reviewer"
+      className="flex scroll-mt-28 items-start gap-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
+    >
+      <span
+        aria-hidden="true"
+        className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-amber-50 font-mono text-sm font-bold text-amber-700 ring-1 ring-amber-base/25"
+      >
+        {initials}
+      </span>
+      <div className="min-w-0">
+        <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-amber-700">
+          Reviewed by
+        </p>
+        <p className="mt-1 font-bold text-text-primary">{reviewer.name}</p>
+        <p className="mt-0.5 text-sm text-text-secondary">
+          {reviewer.role}
+          {reviewer.profileUrl && (
+            <>
+              {" · "}
+              <a
+                href={reviewer.profileUrl}
+                className="font-semibold text-amber-700 hover:text-amber-800"
+                {...(reviewer.profileUrl.startsWith("http")
+                  ? { target: "_blank", rel: "noopener" }
+                  : {})}
+              >
+                Profile
+              </a>
+            </>
+          )}
+        </p>
+        <p className="mt-2 text-sm leading-6 text-text-secondary">{reviewer.bio}</p>
+      </div>
+    </div>
   );
 }
 
@@ -183,6 +241,7 @@ export default function BlogPost({
   /** Other posts for "Keep reading". */
   more: { meta: BlogMeta; title: string; image: string }[];
 }) {
+  const reviewer = visibleReviewer(meta);
   const main = page.sections.filter((s) => !s.kind);
   const faq = page.sections.find((s) => s.kind === "faq");
   const cta = page.sections.find((s) => s.kind === "cta");
@@ -258,9 +317,12 @@ export default function BlogPost({
                     </div>
                   )}
                   {glance && glance.t === "quote" && (
-                    <aside className="rounded-2xl border border-amber-base/25 bg-gradient-to-br from-amber-50 via-white to-white p-5 shadow-sm md:p-8">
+                    <aside
+                      id="summary"
+                      className="scroll-mt-28 rounded-2xl border border-amber-base/25 bg-gradient-to-br from-amber-50 via-white to-white p-5 shadow-sm md:p-8"
+                    >
                       <h2 className="text-xl font-extrabold tracking-tight text-text-primary md:text-2xl">
-                        Key takeaways
+                        {meta.summaryTitle ?? "Key takeaways"}
                       </h2>
                       <div className="[&>*:first-child]:mt-4">
                         <Blocks blocks={glance.blocks} />
@@ -290,12 +352,12 @@ export default function BlogPost({
                   <ScrollReveal
                     key={s.id}
                     id={s.id}
-                    className="relative scroll-mt-28 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-[border-color,box-shadow] duration-300 hover:border-amber-base/35 hover:shadow-md md:p-8"
+                    className="cp-sec"
                   >
-                    <p className="inline-flex h-8 min-w-8 items-center justify-center rounded-full bg-amber-50 px-2 font-mono text-xs font-bold text-amber-700 ring-1 ring-amber-base/15">
+                    <p className="cp-num">
                       {String(i + 1).padStart(2, "0")}
                     </p>
-                    <h2 className="mt-4 text-2xl font-extrabold leading-tight tracking-tight text-text-primary md:text-3xl">
+                    <h2 className="cp-h2">
                       <Inlines nodes={s.title} />
                     </h2>
                     <div className="[&>*:first-child]:mt-4">
@@ -363,8 +425,22 @@ export default function BlogPost({
                       </Link>
                       .
                     </p>
+                    {meta.editorialNote && (
+                      <p className="mt-3 text-sm leading-6 text-text-secondary">
+                        {meta.editorialNote}
+                        {!reviewer && " No individual reviewer is credited."} Found something out of date?{" "}
+                        <Link
+                          href="/contact"
+                          className="font-semibold text-amber-700 hover:text-amber-800"
+                        >
+                          Tell us
+                        </Link>{" "}
+                        and we will check it.
+                      </p>
+                    )}
                   </div>
                 </div>
+                {reviewer && <ReviewerCard reviewer={reviewer} />}
               </article>
             </div>
 

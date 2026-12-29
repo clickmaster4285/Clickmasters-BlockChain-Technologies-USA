@@ -1,0 +1,64 @@
+// Example, ethers v6. `executor` is the flash-loan contract shown in the next section.
+class LiquidationKeeper {
+  constructor({ provider, pool, executor, deployBlock, sizesFor, gasInDebtAsset, minProfit }) {
+    Object.assign(this, { provider, pool, executor, sizesFor, gasInDebtAsset, minProfit });
+    this.nextBlock = deployBlock; // start at the pool's first block, not at a recent one
+    this.borrowers = new Set();
+  }
+
+  // Read every Borrow event once, in chunks, then only the new blocks.
+  // Production code also tracks collateral transfers and undoes reorganized blocks.
+  async syncBorrowers(chunk = 5000) {
+    const latest = await this.provider.getBlockNumber();
+    while (this.nextBlock <= latest) {
+      const to = Math.min(this.nextBlock + chunk - 1, latest);
+      const events = await this.pool.queryFilter(this.pool.filters.Borrow(), this.nextBlock, to);
+      for (const e of events) this.borrowers.add(e.args.onBehalfOf);
+      this.nextBlock = to + 1;
+    }
+  }
+
+  // Aave returns the health factor with 18 decimals. Compare integers, not floats.
+  async findUnhealthy() {
+    const found = [];
+    for (const borrower of this.borrowers) {
+      const account = await this.pool.getUserAccountData(borrower);
+      if (account.at(-1) < 10n ** 18n) found.push(borrower);
+    }
+    return found;
+  }
+
+  // Simulate several repayment sizes. The largest one allowed is often not the best.
+  async bestPlan(borrower) {
+    let best = null;
+    for (const { collateral, debt, repay } of await this.sizesFor(borrower)) {
+      const args = [collateral, debt, borrower, repay];
+      try {
+        const gross = await this.executor.liquidate.staticCall(...args, 0n);
+        const gas = await this.executor.liquidate.estimateGas(...args, 0n);
+        const net = gross - (await this.gasInDebtAsset(gas));
+        if (net >= this.minProfit && (!best || net > best.net)) best = { args, gross, net };
+      } catch {
+        // Healthy again, too little left over, or not enough liquidity: skip this size.
+      }
+    }
+    return best;
+  }
+
+  // One pass. Repayment, sale and profit check all happen in a single transaction.
+  async runOnce() {
+    await this.syncBorrowers();
+    for (const borrower of await this.findUnhealthy()) {
+      const plan = await this.bestPlan(borrower);
+      if (!plan) continue;
+      const floor = plan.gross - plan.net + this.minProfit; // gas plus the minimum profit
+      try {
+        const tx = await this.executor.liquidate(...plan.args, floor);
+        const receipt = await tx.wait();
+        console.log('liquidated', borrower, receipt.hash);
+      } catch (error) {
+        console.warn('not executed', borrower, error.shortMessage); // often a lost race
+      }
+    }
+  }
+}

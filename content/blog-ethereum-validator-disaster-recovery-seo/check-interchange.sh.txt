@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+# Read-only pre-import check for an EIP-3076 file. Needs bash, curl and jq 1.6+.
+# Usage: ./check.sh <interchange.json> <inventory.txt> <last_attested_epoch>
+set -euo pipefail
+BEACON=${BEACON:-http://localhost:5052}   # your own synced beacon node
+FILE=$1 INVENTORY=$2 LAST=$3              # inventory: one 0x public key per line
+
+ROOT=$(curl -fsS "$BEACON/eth/v1/beacon/genesis" | jq -r .data.genesis_validators_root | tr -d '\r')
+HEAD=$(curl -fsS "$BEACON/eth/v1/node/syncing" | jq -r .data.head_slot | tr -d '\r')
+
+RESULT=$(jq -r --arg root "$ROOT" --argjson last "$LAST" --argjson now "$((HEAD / 32))" \
+  --rawfile inv "$INVENTORY" '
+  ($inv | ascii_downcase | [scan("0x[0-9a-f]{96}")]) as $want
+  | [.data[].pubkey | ascii_downcase] as $have
+  | (if .metadata.interchange_format_version != "5" then "FAIL version" else empty end),
+    (if .metadata.genesis_validators_root != $root then "FAIL wrong network" else empty end),
+    ($want - $have | .[] | "FAIL no history for \(.[0:12])"),
+    ($have - $want | .[] | "FAIL not in inventory \(.[0:12])"),
+    (.data[] | .pubkey[0:12] as $k
+      | ([.signed_attestations[].target_epoch | tonumber] | max // -1) as $t
+      | if $t < $last then "FAIL stale \($k): newest target \($t), last on chain \($last)"
+        elif $t > $now then "FAIL future epoch \($k): \($t)" else empty end)
+  ' "$FILE")
+
+if [ -n "$RESULT" ]; then echo "$RESULT"; exit 1; fi
+echo "PASS: version, network, inventory and freshness"

@@ -191,6 +191,7 @@ What moves the cost: the number of trading partners and their EPCIS versions, ho
 - [Blockchain development for healthcare](/industries/blockchain-development-healthcare) for consent, access audit trails, clinical trial data and pharmaceutical chargebacks.
 - [Healthcare data exchange blockchain](/services/healthcare-data-exchange-blockchain) for consent and audit records alongside FHIR and TEFCA exchange.
 - [Blockchain for medical device manufacturers](/services/blockchain-medical-device-manufacturer) for UDI and device quality records.
+- [Medical device traceability guide](/blogs/medical-device-traceability-data-validation) for checking UDI and lot data before a shared ledger.
 - [Blockchain for food safety](/services/blockchain-development-food-safety) for FSMA 204 traceability records.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks outside life sciences.
 - [Smart contract audit process](/process/smart-contract-audit-process) for how contracts and chaincode are reviewed before launch.

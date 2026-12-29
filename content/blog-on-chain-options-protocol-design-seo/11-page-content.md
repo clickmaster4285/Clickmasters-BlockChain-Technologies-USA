@@ -219,6 +219,8 @@ It compiles with Solidity 0.8.28 and has not been audited. Design around three l
 
 Other settlement designs average instead of sampling. Hypercall's documentation describes a 30-minute window ending at expiry, at least 500 samples, the top and bottom 5% trimmed, and a median of bucket means; it does not settle on a partial window ([Hypercall settlement docs](https://docs.hypercall.xyz/docs/margining/settlement/)). Averaging makes a last-minute push on the spot price far more expensive. It also means the settlement price can differ from the spot price at the exact expiry time, which the product documentation must say plainly.
 
+If a contract settles on a real-world event with no price feed, someone has to report the result and others need a way to challenge it. Our [prediction market architecture](/blogs/decentralized-prediction-market-development) guide covers that case.
+
 Whatever the method, three rules hold:
 
 1. **Settlement is idempotent.** Each holder redeems once and each writer's vault settles once, enforced by state, not by off-chain bookkeeping.

@@ -1,0 +1,61 @@
+import test, { before, after } from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import { generateKeyPairSync, createHmac, randomBytes } from "node:crypto";
+import { createRequire } from "node:module";
+import { ethers } from "ethers";
+import { issue, disclose, check, merkle, climb } from "./passport.mjs";
+const require = createRequire(import.meta.url); const solc = require("solc"), ganache = require("ganache");
+const out = JSON.parse(solc.compile(JSON.stringify({ language: "Solidity", sources: { A: { content: fs.readFileSync("PassportAnchor.sol", "utf8") } }, settings: { evmVersion: "shanghai", optimizer: { enabled: true, runs: 200 }, outputSelection: { "*": { "*": ["abi", "evm.bytecode.object"] } } } })));
+assert.equal((out.errors ?? []).length, 0, JSON.stringify(out.errors));
+const art = out.contracts.A.PassportAnchor;
+const g = ganache.provider({ logging: { quiet: true }, chain: { hardfork: "shanghai" } });
+const provider = new ethers.BrowserProvider(g); let c, admin, pub, other;
+const gas = async (tx) => Number((await (await tx).wait()).gasUsed); const hex = (b) => "0x" + b.toString("hex");
+const k = generateKeyPairSync("ed25519");
+const v = (n, prev) => issue({ passportId: "p-731", version: n, prev, fields: { recalled: { value: n > 1, access: "public" } }, issuer: "m", key: k.privateKey, reason: "r", issuedAt: "2027-03-02T09:00:00Z" });
+before(async () => {
+  [admin, pub, other] = await Promise.all([0, 1, 2].map((i) => provider.getSigner(i)));
+  c = await new ethers.ContractFactory(art.abi, art.evm.bytecode.object, admin).deploy(); await c.waitForDeployment();
+  await (await c.setPublisher(pub.address, true)).wait();
+});
+after(() => g.disconnect());
+test("13 batch root: member proves inclusion, outsider cannot anchor", async () => {
+  const items = Array.from({ length: 10000 }, (_, i) => randomBytes(32)); const t = merkle(items);
+  const used = await gas(c.connect(pub).anchorBatch(hex(t.root)));
+  assert.ok((await c.anchoredAt(pub.address, hex(climb(items[731], t.proof(731))))) > 0n);
+  await assert.rejects(c.connect(other).anchorBatch.staticCall(hex(randomBytes(32))));
+  await assert.rejects(c.connect(pub).anchorBatch.staticCall(hex(t.root)));
+  console.log("  batch gas:", used, "per passport:", used / 10000);
+});
+test("14 rollback: old version passes signature and batch check, fails head check", async () => {
+  const v1 = v(1), v2 = v(2, v1.hash.toString("hex")); const key = hex(createHmac("sha256", "index-secret").update("p-731").digest());
+  for (const x of [v1, v2]) await (await c.connect(pub).anchorBatch(hex(merkle([x.hash, randomBytes(32)]).root))).wait();
+  const b = merkle([v1.hash]); await (await c.connect(pub).anchorBatch(hex(b.root))).wait();
+  const g1 = await gas(c.connect(pub).moveHead(key, 1, hex(v1.hash))), g2 = await gas(c.connect(pub).moveHead(key, 2, hex(v2.hash)));
+  // The server hides the recall and serves version 1.
+  assert.ok(check(disclose(v1, ["public"]), k.publicKey));
+  assert.ok((await c.anchoredAt(pub.address, hex(b.root))) > 0n);
+  const h = await c.heads(pub.address, key);
+  assert.equal(h.version, 2n); assert.notEqual(h.versionHash, hex(v1.hash)); assert.equal(h.versionHash, hex(v2.hash));
+  console.log("  head gas: first", g1, "update", g2);
+});
+test("15 head cannot skip, repeat or go back", async () => {
+  const key = hex(randomBytes(32)), h = hex(randomBytes(32));
+  await assert.rejects(c.connect(pub).moveHead.staticCall(key, 2, h));
+  await (await c.connect(pub).moveHead(key, 1, h)).wait();
+  await assert.rejects(c.connect(pub).moveHead.staticCall(key, 1, h));
+  await assert.rejects(c.connect(other).moveHead.staticCall(key, 2, h));
+});
+test("16 backdated claim is exposed by the anchor time", async () => {
+  const x = issue({ passportId: "p-9", version: 1, fields: { a: { value: 1, access: "public" } }, issuer: "m", key: k.privateKey, reason: "r", issuedAt: "2020-01-01T00:00:00Z" });
+  assert.ok(check(disclose(x, ["public"]), k.publicKey)); // the signature is happy with a false date
+  const t = merkle([x.hash]); await (await c.connect(pub).anchorBatch(hex(t.root))).wait();
+  assert.ok(Number(await c.anchoredAt(pub.address, hex(t.root))) > Date.parse("2026-01-01") / 1000);
+});
+test("17 removed publisher cannot write, old anchors stay readable", async () => {
+  const r = hex(randomBytes(32)); await (await c.connect(pub).anchorBatch(r)).wait();
+  await (await c.setPublisher(pub.address, false)).wait();
+  await assert.rejects(c.connect(pub).anchorBatch.staticCall(hex(randomBytes(32))));
+  assert.ok((await c.anchoredAt(pub.address, r)) > 0n);
+});

@@ -2867,7 +2867,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
     content: [
       {
         type: "featuredAnswer",
-        text: "Creating a DAO requires: Legal structure (Wyoming DAO LLC recommended, $2,000–$8,000), Governance token (ERC-20 with ERC20Votes, 15-25% core team, 30-50% treasury), OpenZeppelin Governor contracts, Safe treasury, and governance interface (Tally or custom). Total cost: $80,000–$174,000. Quorum should be set at 4-6% of total supply.",
+        text: "Creating a DAO requires: Legal structure (Wyoming DAO LLC recommended, $2,000–$8,000), Governance token (ERC-20 with ERC20Votes, 15-25% core team, 30-50% treasury), OpenZeppelin Governor contracts, Safe treasury, and governance interface (Cactus, formerly Tally, or custom). Total cost: $80,000–$174,000. Quorum should be set at 4-6% of total supply.",
       },
       {
         type: "heading",
@@ -3006,7 +3006,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       },
       {
         type: "paragraph",
-        text: "Tally.xyz or Snapshot: Tally provides a full on-chain governance interface (proposals, voting, delegation) that integrates with OpenZeppelin Governor. Free to use. Snapshot provides off-chain gasless voting (for signaling, not binding execution).",
+        text: "Cactus (formerly Tally) or Snapshot: Cactus provides a full on-chain governance interface (proposals, voting, delegation) that integrates with OpenZeppelin Governor. Check its current terms before you commit. Snapshot provides off-chain gasless voting (for signaling, not binding execution).",
       },
       {
         type: "paragraph",

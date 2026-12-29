@@ -39,7 +39,11 @@ export default async function BlogPostPage({ params }: Props) {
   const meta = getBlogBySlug(slug);
   if (!page || !meta) return notFound();
 
-  const more = getAllBlogs()
+  // Hand-picked related posts when the entry lists them, else the first posts.
+  const candidates = meta.related
+    ? meta.related.flatMap((s) => getBlogBySlug(s) ?? [])
+    : getAllBlogs();
+  const more = candidates
     .filter((b) => b.slug !== slug)
     .flatMap((b) => {
       const p = getContentPage(`/blogs/${b.slug}`);

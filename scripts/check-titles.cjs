@@ -22,6 +22,17 @@ const MAX_LENGTH = 60;
 /** Search results truncate titles wider than ~561px (Arial 20px). */
 const MAX_PIXELS = 561;
 const BRAND = /\| ClickMasters$/;
+/** Exact titles the owner chose without the brand (29 Dec 2026). */
+const BRANDLESS_OK = new Map([
+  [
+    "/blogs/ethereum-validator-disaster-recovery",
+    "Ethereum Validator Disaster Recovery Without Slashing",
+  ],
+  [
+    "/blogs/medical-device-traceability-data-validation",
+    "Medical Device Traceability: UDI Data Validation Guide",
+  ],
+]);
 
 // Arial glyph widths (1/1000 em) used to estimate rendered title width.
 const GLYPH = {
@@ -131,7 +142,8 @@ for (const file of htmlFiles(APP_DIR)) {
   if (title.includes("…")) ellipsis.push(`${title}  (${url})`);
   const pixels = titlePixels(title);
   if (pixels > MAX_PIXELS) tooWide.push(`${pixels}px  ${title}  (${url})`);
-  if (!BRAND.test(title)) noBrand.push(`${title}  (${url})`);
+  if (!BRAND.test(title) && BRANDLESS_OK.get(url) !== title)
+    noBrand.push(`${title}  (${url})`);
 }
 
 const duplicates = [...byTitle].filter(([, urls]) => urls.length > 1);
