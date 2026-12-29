@@ -256,6 +256,7 @@ That is a starting point, not a quote. A Merkle distribution system, a vote-escr
 - [DeFi vesting attack vectors](/services/defi-vesting-attack-vectors) for vesting schedules and their failure modes.
 - [DeFi yield strategy optimization](/services/defi-yield-strategy-optimization) for allocating capital across protocols.
 - [Smart contract design patterns](/services/smart-contract-design-patterns) for the access control and pull-payment patterns used here.
+- [How to build a liquid staking protocol](/blogs/liquid-staking-protocol-development) if users stake a network's own asset, such as ETH, through validators instead of your project's token.
 - [How to scope a DeFi protocol MVP](/blogs/how-to-scope-a-defi-protocol-mvp) for deciding whether a staking program belongs in version one.
 
 ## FAQ

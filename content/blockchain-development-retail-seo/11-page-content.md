@@ -81,7 +81,7 @@ Taking a crypto payment is the easy part. Refunds, partial returns, sales tax, p
 
 ### Product authentication and digital product passports
 
-Each item, or each batch for lower-value goods, carries a tag or 2D code linked to a brand-signed record: model, materials, production date and site, and any repair or ownership events. A customer, reseller or marketplace taps or scans to check it. The ledger lets parties outside the brand check the record without access to its systems; the brand keeps the master data. Where the EU Digital Product Passport applies, the same identity can carry the required data, but the regulation does not require a blockchain. See our [illustrative luxury goods authentication case study](/case-studies/case-study-luxury-goods-authentication-blockchain).
+Each item, or each batch for lower-value goods, carries a tag or 2D code linked to a brand-signed record: model, materials, production date and site, and any repair or ownership events. A customer, reseller or marketplace taps or scans to check it. The ledger lets parties outside the brand check the record without access to its systems; the brand keeps the master data. Where the EU Digital Product Passport applies, the same identity can carry the required data, but the regulation does not require a blockchain. See our [illustrative luxury goods authentication case study](/case-studies/case-study-luxury-goods-authentication-blockchain), and our guide to [Digital Product Passport architecture](/blogs/blockchain-digital-product-passport-development) for the data model, access rules and versioning.
 
 ### Authenticated resale and ownership transfer
 
@@ -241,6 +241,7 @@ Running costs are separate: tags (per item), network fees, node or API services,
 
 ## Related Services for Retail Teams
 
+- [Digital Product Passport software](/services/digital-product-passport-software) for product data, access rules and the build-or-buy decision.
 - [Crypto payment gateway development](/services/crypto-payment-gateway-development) for custom checkout and settlement.
 - [NFT development](/services/nft-development-company) for passport and loyalty token contracts.
 - [Crypto wallet development](/services/crypto-wallet-development) for customer wallets behind a normal login.

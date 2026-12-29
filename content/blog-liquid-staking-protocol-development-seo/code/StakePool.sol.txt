@@ -1,0 +1,175 @@
+// SPDX-License-Identifier: MIT
+pragma solidity 0.8.28;
+import {ERC20} from "@openzeppelin/contracts/token/ERC20/ERC20.sol";
+import {ReentrancyGuard} from "@openzeppelin/contracts/utils/ReentrancyGuard.sol";
+
+interface IDepositContract {
+    function deposit(bytes32 pubkey, bytes32 credentials) external payable;
+}
+
+/// Teaching example, not audited. A value-accruing liquid staking token:
+/// balances stay fixed and the ETH behind each share moves with oracle reports.
+contract StakePool is ERC20, ReentrancyGuard {
+    struct Request { address owner; uint128 shares; uint128 maxEth; uint64 reportId; uint128 eth; bool claimed; }
+    struct Operator { uint16 capBps; uint256 staked; }
+    enum KeyState { None, Predeposited, Active }
+
+    uint256 public constant FEE_BPS = 1_000;          // 10% of rewards
+    uint256 public constant MAX_UP_BPS_PER_DAY = 10;  // 0.10% a day
+    uint256 public constant MAX_DOWN_BPS = 100;       // 1% per report
+    uint256 public constant DEAD_SHARES = 1_000;
+
+    IDepositContract public immutable depositContract;
+    address public immutable admin;
+    address public immutable treasury;
+    bytes32 public immutable credentials;
+    uint256 public immutable quorum;
+
+    uint256 public buffer;       // ETH in this contract that belongs to holders
+    uint256 public validatorEth; // last reported, plus ETH sent since
+    uint256 public reserved;     // ETH set aside for finalized requests
+    uint256 public allocationNonce;
+    uint64 public reportId;
+    uint256 public lastReportAt;
+    bool public lossMode;        // deposits and finalization stop
+
+    mapping(address => bool) public isOracle;
+    mapping(bytes32 => mapping(address => bool)) public voted;
+    mapping(bytes32 => uint256) public votes;
+    mapping(uint256 => Operator) public operators;
+    mapping(bytes32 => KeyState) public keyState;
+    mapping(bytes32 => uint256) public keyOperator;
+    Request[] public requests;
+    uint256 public nextToFinalize;
+
+    error NotAllowed(); error LossMode(); error StaleReport(); error AlreadyVoted(); error TooHigh();
+    error OverCap(); error BadKey(); error LowBuffer(); error Unfunded(); error NotReady(); error ZeroShares();
+    event Reported(uint64 indexed id, uint256 pooled, uint256 supply);
+    event LossModeSet(bool on);
+    event WithdrawalRequested(uint256 indexed id, address indexed owner, uint256 shares, uint256 maxEth);
+    event WithdrawalFinalized(uint256 indexed id, uint256 eth);
+
+    modifier onlyAdmin() { if (msg.sender != admin) revert NotAllowed(); _; }
+
+    constructor(address dc, address treasury_, address[] memory oracles, uint256 quorum_)
+        payable ERC20("Example staked ETH", "exETH")
+    {
+        depositContract = IDepositContract(dc);
+        admin = msg.sender; treasury = treasury_; quorum = quorum_;
+        credentials = bytes32(uint256(uint160(address(this))) | (uint256(2) << 248)); // 0x02 type
+        for (uint256 i; i < oracles.length; ++i) isOracle[oracles[i]] = true;
+        require(msg.value == DEAD_SHARES);
+        buffer = msg.value; lastReportAt = block.timestamp;
+        _mint(address(0xdead), DEAD_SHARES);
+    }
+
+    // Skimmed rewards and exited stake arrive here. They count only after a report.
+    receive() external payable {}
+
+    function pooled() public view returns (uint256) { return buffer + validatorEth; }
+    function ethFor(uint256 shares) public view returns (uint256) { return shares * pooled() / totalSupply(); }
+    function sharesFor(uint256 eth) public view returns (uint256) { return eth * totalSupply() / pooled(); }
+
+    function deposit(uint256 minShares) external payable returns (uint256 shares) {
+        if (lossMode) revert LossMode();
+        shares = sharesFor(msg.value);
+        if (shares == 0 || shares < minShares) revert ZeroShares();
+        buffer += msg.value;
+        _mint(msg.sender, shares);
+    }
+
+    // ---- validators -------------------------------------------------------
+    function setOperator(uint256 id, uint16 capBps) external onlyAdmin { operators[id].capBps = capBps; }
+
+    /// Exits must free up an operator's allowance, or the cap slowly blocks all new stake.
+    function recordExit(uint256 id, uint256 amount) external onlyAdmin { operators[id].staked -= amount; }
+
+    function _send(uint256 op, bytes32 key, uint256 amount) private {
+        if (lossMode) revert LossMode();
+        Operator storage o = operators[op];
+        if ((o.staked + amount) * 10_000 > pooled() * o.capBps) revert OverCap();
+        if (amount > buffer) revert LowBuffer();
+        o.staked += amount; buffer -= amount; validatorEth += amount; ++allocationNonce;
+        depositContract.deposit{value: amount}(key, credentials);
+    }
+    /// Step 1: 1 ETH fixes the key's withdrawal credentials, or shows they were already taken.
+    function predeposit(uint256 op, bytes32 key) external onlyAdmin {
+        if (keyState[key] != KeyState.None) revert BadKey();
+        keyState[key] = KeyState.Predeposited; keyOperator[key] = op;
+        _send(op, key, 1 ether);
+    }
+    /// Step 2: `seen` stands in for credentials proven from beacon state.
+    function activate(bytes32 key, bytes32 seen, uint256 amount) external onlyAdmin {
+        if (keyState[key] != KeyState.Predeposited || seen != credentials) revert BadKey();
+        keyState[key] = KeyState.Active;
+        _send(keyOperator[key], key, amount);
+    }
+
+    // ---- accounting report ------------------------------------------------
+    /// `nonce` ties a report to the allocations it saw, so ETH in transit is never missed.
+    function report(uint64 id, uint256 newValidatorEth, uint256 withdrawn, uint256 nonce) external {
+        if (!isOracle[msg.sender]) revert NotAllowed();
+        if (id != reportId + 1 || nonce != allocationNonce) revert StaleReport();
+        bytes32 h = keccak256(abi.encode(id, newValidatorEth, withdrawn, nonce));
+        if (voted[h][msg.sender]) revert AlreadyVoted();
+        voted[h][msg.sender] = true;
+        if (++votes[h] < quorum) return;
+
+        uint256 before = pooled();
+        uint256 afterEth = buffer + withdrawn + newValidatorEth;
+        if (afterEth * 10_000 < before * (10_000 - MAX_DOWN_BPS)) {
+            lossMode = true; emit LossModeSet(true); return; // a person has to look first
+        }
+        _apply(newValidatorEth, withdrawn, before, afterEth);
+    }
+    function acceptLoss(uint256 newValidatorEth, uint256 withdrawn) external onlyAdmin {
+        if (!lossMode) revert NotAllowed();
+        _apply(newValidatorEth, withdrawn, pooled(), buffer + withdrawn + newValidatorEth);
+        lossMode = false; emit LossModeSet(false);
+    }
+    function setLossMode(bool on) external onlyAdmin { lossMode = on; emit LossModeSet(on); }
+
+    function _apply(uint256 newValidatorEth, uint256 withdrawn, uint256 before, uint256 afterEth) private {
+        if (address(this).balance < buffer + reserved + withdrawn) revert Unfunded();
+        if (afterEth > before) {
+            uint256 gain = afterEth - before;
+            if (gain * 10_000 * 1 days > before * MAX_UP_BPS_PER_DAY * (block.timestamp - lastReportAt)) revert TooHigh();
+            uint256 fee = gain * FEE_BPS / 10_000;
+            _mint(treasury, fee * totalSupply() / (afterEth - fee));
+        }
+        buffer += withdrawn; validatorEth = newValidatorEth;
+        ++reportId; lastReportAt = block.timestamp;
+        emit Reported(reportId, afterEth, totalSupply());
+    }
+
+    // ---- redemption -------------------------------------------------------
+    function requestWithdrawal(uint128 shares) external returns (uint256 id) {
+        uint256 maxEth = ethFor(shares);
+        _transfer(msg.sender, address(this), shares);
+        id = requests.length;
+        requests.push(Request(msg.sender, shares, uint128(maxEth), reportId, 0, false));
+        emit WithdrawalRequested(id, msg.sender, shares, maxEth);
+    }
+    /// First in, first out. A request is priced by a report made after it.
+    function finalize(uint256 count) external {
+        if (lossMode) revert LossMode();
+        for (uint256 i; i < count && nextToFinalize < requests.length; ++i) {
+            Request storage r = requests[nextToFinalize];
+            if (r.reportId >= reportId) break;
+            uint256 eth = ethFor(r.shares);
+            if (eth > r.maxEth) eth = r.maxEth; // queued holders share losses, not gains
+            if (eth > buffer) break;            // no partial fills, no overtaking
+            _burn(address(this), r.shares);
+            buffer -= eth; reserved += eth; r.eth = uint128(eth);
+            emit WithdrawalFinalized(nextToFinalize++, eth);
+        }
+    }
+    function claim(uint256 id) external nonReentrant returns (uint256 eth) {
+        Request storage r = requests[id];
+        if (r.owner != msg.sender) revert NotAllowed();
+        if (id >= nextToFinalize || r.claimed) revert NotReady();
+        r.claimed = true; eth = r.eth; reserved -= eth;
+        (bool ok,) = msg.sender.call{value: eth}(""); require(ok);
+    }
+    function requestCount() external view returns (uint256) { return requests.length; }
+}

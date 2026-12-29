@@ -97,7 +97,7 @@ Mechanism: each unit gets a serialized identifier on a secure tag or label, and 
 
 ### Digital product passports for EU exports
 
-Mechanism: material, origin, carbon and repair data for each product model or unit is collected from suppliers and published through a passport identifier, with access levels for the public, repairers and authorities. Outcome: US exporters of EV and industrial batteries can prepare for the EU battery passport, and other product groups for the passports that later ESPR rules will require. A ledger is optional here; the requirement is the data.
+Mechanism: material, origin, carbon and repair data for each product model or unit is collected from suppliers and published through a passport identifier, with access levels for the public, repairers and authorities. Outcome: US exporters of EV and industrial batteries can prepare for the EU battery passport, and other product groups for the passports that later ESPR rules will require. A ledger is optional here; the requirement is the data. Our guide explains [how to build a product passport platform](/blogs/blockchain-digital-product-passport-development).
 
 ### Recall scoping
 
@@ -241,6 +241,7 @@ We recommend against a ledger in these situations, and we say so in the Fit Asse
 
 ## Related Services for Supply Chain Teams
 
+- [Digital Product Passport software](/services/digital-product-passport-software): custom platforms and ERP connections for product records.
 - [Blockchain consulting](/services/blockchain-consulting): use-case selection, business cases and partner workshops before any build.
 - [Enterprise blockchain vendor evaluation](/resources/enterprise-blockchain-vendor-evaluation): questions to ask any traceability vendor, including us.
 - [Food cold chain temperature excursions](/blogs/food-cold-chain-temperature-excursions) for a step-by-step guide to excursion records in food logistics.

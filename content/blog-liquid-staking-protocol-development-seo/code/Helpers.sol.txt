@@ -1,0 +1,20 @@
+// SPDX-License-Identifier: MIT
+pragma solidity 0.8.28;
+import {ERC20} from "@openzeppelin/contracts/token/ERC20/ERC20.sol";
+/// Like the real contract in one way that matters: the first deposit for a key fixes its credentials.
+contract MockDeposit {
+    mapping(bytes32 => bytes32) public credentialsOf; mapping(bytes32 => uint256) public balanceOfKey;
+    function deposit(bytes32 k, bytes32 c) external payable { if (credentialsOf[k] == 0) credentialsOf[k] = c; balanceOfKey[k] += msg.value; }
+}
+interface ID { function deposit(bytes32, bytes32) external payable; }
+/// Three shortcuts: instant exits at the last reported rate, balance-based accounting, 32 ETH in one step.
+contract NaivePool is ERC20("Naive", "N") {
+    uint256 public validatorEth;
+    receive() external payable {}
+    function pooled() public view returns (uint256) { return address(this).balance + validatorEth; }
+    function deposit() external payable { uint256 b = pooled() - msg.value; _mint(msg.sender, totalSupply() == 0 ? msg.value : msg.value * totalSupply() / b); }
+    function redeem(uint256 s) external { uint256 e = s * pooled() / totalSupply(); _burn(msg.sender, s); (bool ok,) = msg.sender.call{value: e}(""); require(ok); }
+    function stake(uint256 amount) external { validatorEth += amount; (bool ok,) = address(0xBEAC0).call{value: amount}(""); require(ok); }
+    function stakeKey(address d, bytes32 k) external { validatorEth += 32 ether; ID(d).deposit{value: 32 ether}(k, bytes32(uint256(uint160(address(this))))); }
+    function report(uint256 v) external { validatorEth = v; }
+}

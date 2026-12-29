@@ -1565,6 +1565,138 @@ export const blogs: BlogMeta[] = [
     ],
   },
   {
+    slug: "blockchain-digital-product-passport-development",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-29",
+    readMinutes: 20,
+    excerpt:
+      "How to design a Digital Product Passport platform: identifiers, versions, access, ERP links and when a blockchain helps, with tested examples.",
+    related: [
+      "enterprise-blockchain-integration",
+      "how-decentralized-identity-works",
+      "pharmaceutical-serialization-blockchain",
+    ],
+    editorialNote:
+      "How this guide was checked: on 29 December 2026 we ran 17 tests on the example passport code (Node.js 24) and anchoring contract (Solidity 0.8.28) on a local network. Statements about EU rules were compared with the published legal texts and the European Commission's timeline. The worked product is fictional, the code is not audited, and this is not legal advice.",
+    services: [
+      {
+        label: "Digital Product Passport Software",
+        href: "/services/digital-product-passport-software",
+        desc: "Custom platforms, integrations and build-or-buy advice.",
+      },
+      {
+        label: "Enterprise Blockchain Solutions",
+        href: "/services/enterprise-blockchain-solutions",
+        desc: "Permissioned networks, identity and ERP integration.",
+      },
+      {
+        label: "Blockchain Engineering",
+        href: "/services/blockchain-engineering",
+        desc: "Contracts, infrastructure and operations.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-build-a-liquidation-bot",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-29",
+    readMinutes: 16,
+    excerpt:
+      "How to build a liquidation bot for DeFi lending: protocol rules, health tracking, repayment size, flash loans and failed transactions, with tests.",
+    related: [
+      "perpetual-dex-liquidation-engine",
+      "blockchain-indexer-testing",
+      "smart-contract-testing-before-deployment",
+    ],
+    editorialNote:
+      "How this guide was checked: on 29 December 2026 we compiled the example contracts with Solidity 0.8.28 and OpenZeppelin Contracts 5.6.1 and ran 18 tests on a local network. Statements about Aave, Morpho, Compound and Sky were compared with the linked sources. The worked loans are illustrative, and the code is not audited.",
+    services: [
+      {
+        label: "Liquidation Bot Infrastructure",
+        href: "/services/defi-liquidation-bot-architecture",
+        desc: "Nodes, transaction routing, response times and keys.",
+      },
+      {
+        label: "DeFi Development",
+        href: "/services/defi-development-company",
+        desc: "Lending markets, risk settings and protocol builds.",
+      },
+      {
+        label: "Smart Contract Development",
+        href: "/services/smart-contract-development",
+        desc: "Executor contracts and test suites.",
+      },
+    ],
+  },
+  {
+    slug: "liquid-staking-protocol-development",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-29",
+    readMinutes: 20,
+    excerpt:
+      "How to build a liquid staking protocol: share accounting, validator limits, oracle reports, slashing and exit queues, with tested numbers.",
+    related: [
+      "ethereum-validator-disaster-recovery",
+      "defi-protocol-upgrades",
+      "smart-contract-testing-before-deployment",
+    ],
+    editorialNote:
+      "How this guide was checked: on 29 December 2026 we compiled the example pool with Solidity 0.8.28 and OpenZeppelin Contracts 5.6.1 and ran 14 tests on a local network. Statements about Ethereum, Lido, Rocket Pool and StakeWise were compared with the linked sources. The worked pool is illustrative, and the code is not audited.",
+    services: [
+      {
+        label: "DeFi Development",
+        href: "/services/defi-development-company",
+        desc: "Protocol economics, liquidity and full builds.",
+      },
+      {
+        label: "Smart Contract Development",
+        href: "/services/smart-contract-development",
+        desc: "Specification, contracts and test suites.",
+      },
+      {
+        label: "Staking Reward Distribution",
+        href: "/services/defi-staking-distribution-architecture",
+        desc: "Rewards for staking a project's own token.",
+      },
+    ],
+  },
+  {
+    slug: "decentralized-prediction-market-development",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-29",
+    readMinutes: 19,
+    excerpt:
+      "How to design a decentralized prediction market: outcome tokens, collateral, liquidity, oracle disputes and voided events, with tested numbers.",
+    related: [
+      "on-chain-options-protocol-design",
+      "crypto-market-surveillance",
+      "smart-contract-testing-before-deployment",
+    ],
+    editorialNote:
+      "How this guide was checked: on 29 December 2026 we compiled the example market with Solidity 0.8.28 and OpenZeppelin Contracts 5.6.1 and ran 21 tests on a local network. Statements about other platforms and US rules were compared with the linked sources. The worked market is illustrative, and the code is not audited.",
+    services: [
+      {
+        label: "DeFi Development",
+        href: "/services/defi-development-company",
+        desc: "Pool design, economic modeling and protocol builds.",
+      },
+      {
+        label: "Smart Contract Development",
+        href: "/services/smart-contract-development",
+        desc: "Specification, contracts and test suites.",
+      },
+      {
+        label: "DApp Development",
+        href: "/services/dapp-development",
+        desc: "Trading screens, wallets and data services.",
+      },
+    ],
+  },
+  {
     slug: "dao-governance-platform-architecture",
     category: "Guides",
     author: "ClickMasters Blockchain Team",

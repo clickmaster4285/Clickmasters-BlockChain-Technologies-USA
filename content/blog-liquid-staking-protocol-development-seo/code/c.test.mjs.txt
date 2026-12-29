@@ -1,0 +1,12 @@
+import{test,after}from"node:test";import{world,E,DAY,go,assert}from"./kit.mjs";const w=await world(),{S,mk,rep,pay,val,warp,P}=w;after(w.close);
+const SEED=Number(process.env.SEED||1);let s=SEED*2654435761>>>0;const rnd=n=>{s=(s+0x6D2B79F5)>>>0;let t=s;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)%n};
+test("random sequence keeps the pool solvent, seed "+SEED,async()=>{const x=await mk(),{p}=x,U=S.slice(1,5);let cl=0n,n=0,next=0,c={};const open=[],owners=[];const hit=k=>c[k]=(c[k]||0)+1;let last=10n**27n;
+ await go(p.setOperator(1,20000));await go(p.connect(U[0]).deposit(0,{value:E(500)}));
+ for(let i=0;i<130;i++){const u=U[rnd(4)],k=rnd(100);let loss=false;
+  if(k<25){await go(p.connect(u).deposit(0,{value:BigInt(1+rnd(1e9))*BigInt(1+rnd(1e9))*17n}));hit("deposit")}
+  else if(k<45){const b=await p.balanceOf(u.address);if(b>100n){await go(p.connect(u).requestWithdrawal(b*BigInt(1+rnd(60))/100n));owners.push(u);hit("request")}}
+  else if(k<53){const b=await p.buffer();if(b>E(4)){const a=b*6n/10n;await val(x,"r"+n++,a);cl+=a;hit("stake")}}
+  else if(k<82){await warp(DAY);const t=await p.pooled();let v=cl,wd=0n;if(rnd(3)==0){const d=t*BigInt(1+rnd(90))/10000n;if(d<v){v-=d;loss=true}}else v+=t*BigInt(rnd(9))/20000n;if(rnd(2)&&v>0n){wd=v*BigInt(rnd(80))/100n;v-=wd;await pay(p.target,wd)}await rep(x,v,wd);cl=v;if(wd>0n){const st=(await p.operators(1)).staked;await go(p.recordExit(1,wd<st?wd:st))}hit(loss?"loss":"gain");assert.equal(await p.lossMode(),false)}
+  else{await go(p.finalize(10));const f=Number(await p.nextToFinalize());while(next<f)open.push(next++);hit("finalize");for(let j=open.length-1;j>=0;j--)if(rnd(3)){const id=open.splice(j,1)[0];await go(p.connect(owners[id]).claim(id));hit("claim")}}
+  const[bal,buf,rs,pool,sup]=await Promise.all([P.getBalance(p.target),p.buffer(),p.reserved(),p.pooled(),p.totalSupply()]);assert.equal(bal,buf+rs,"cash");const r=pool*10n**27n/sup;if(!loss)assert.ok(r>=last,"rate fell without a loss at "+i);last=r}
+ for(const id of open)await go(p.connect(owners[id]).claim(id));assert.equal(await p.reserved(),0n);console.log(JSON.stringify(c))});

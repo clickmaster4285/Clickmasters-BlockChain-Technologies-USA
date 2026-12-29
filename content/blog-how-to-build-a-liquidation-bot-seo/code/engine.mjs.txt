@@ -1,0 +1,14 @@
+// Off-chain half of the example: health, candidate filter, sizing and expected value. No dependencies.
+export const health=(p,px,lt)=>{let c=0,d=0;for(const a in p.coll)c+=p.coll[a]*px[a]*lt[a];for(const a in p.debt)d+=p.debt[a]*px[a];return d?c/d:Infinity};
+/** Keeps a cached health per account. After a price update, only accounts that could have crossed 1 are recalculated. */
+export class Watcher{constructor(ps,px,lt){this.lt=lt;this.px={...px};this.ps=ps;this.by={};this.work=0;this.ref=[];ps.forEach((p,i)=>{for(const a of new Set([...Object.keys(p.coll),...Object.keys(p.debt)]))(this.by[a]??=[]).push(i);this.set(i)})}
+ set(i){this.work++;this.ref[i]={h:health(this.ps[i],this.px,this.lt),px:{...this.px}}}
+ // Worst case since the last full calculation: every collateral fell by its own move and every debt rose by its own move.
+ floor(i){const p=this.ps[i],r=this.ref[i];let lo=1,hi=1;for(const a in p.coll)lo=Math.min(lo,this.px[a]/r.px[a]);for(const a in p.debt)hi=Math.max(hi,this.px[a]/r.px[a]);return r.h*lo/hi}
+ update(a,v){this.px[a]=v;const hit=[];for(const i of this.by[a]??[])if(this.floor(i)<1){this.set(i);if(this.ref[i].h<1)hit.push(i)}return hit}}
+/** Cash left after flash fee, protocol fee and a constant-product swap, before gas. */
+export const net=(repay,{price,bonus,protocolFee,flashFee,poolEth,poolUsd,swapFee})=>{const eth=repay/price*(1+bonus*(1-protocolFee)),e=eth*(1-swapFee);return e*poolUsd/(poolEth+e)-repay*(1+flashFee)};
+export const best=(max,m)=>{let lo=0,hi=max;for(let i=0;i<200;i++){const a=lo+(hi-lo)/3,b=hi-(hi-lo)/3;net(a,m)<net(b,m)?lo=a:hi=b}return(lo+hi)/2};
+/** win: chance of landing first. lost: cost of an attempt that does not land. */
+export const expected=(profit,win,lost)=>win*profit-(1-win)*lost;
+export const breakEven=(profit,lost)=>lost/(profit+lost);

@@ -1,0 +1,78 @@
+// Example only, not audited. Node 24, no framework.
+import { createHash, randomBytes, sign, verify } from "node:crypto";
+import canonicalize from "canonicalize"; // RFC 8785 (JCS)
+
+export const sha = (...parts) =>
+  createHash("sha256").update(Buffer.concat(parts.map((p) => Buffer.from(p)))).digest();
+const LEAF = Buffer.from([0]);
+const NODE = Buffer.from([1]);
+
+/** One field becomes one salted fingerprint, so fields can be shown separately. */
+export const leaf = (path, value, salt) =>
+  sha(LEAF, Buffer.from(salt, "hex"), canonicalize([path, value]));
+
+export function merkle(leaves) {
+  const levels = [leaves];
+  while (levels.at(-1).length > 1) {
+    const cur = levels.at(-1);
+    const next = [];
+    for (let i = 0; i < cur.length; i += 2)
+      next.push(i + 1 < cur.length ? sha(NODE, cur[i], cur[i + 1]) : cur[i]);
+    levels.push(next);
+  }
+  const proof = (i) => {
+    const out = [];
+    for (const level of levels.slice(0, -1)) {
+      const sib = i ^ 1;
+      if (sib < level.length) out.push([sib < i ? "L" : "R", level[sib]]);
+      i >>= 1;
+    }
+    return out;
+  };
+  return { root: levels.at(-1)[0], proof };
+}
+export const climb = (node, proof) =>
+  proof.reduce((n, [side, s]) => (side === "L" ? sha(NODE, s, n) : sha(NODE, n, s)), node);
+
+/** fields: { path: { value, access } } → a signed version plus its private salts. */
+export function issue({ passportId, version, prev, fields, issuer, key, reason, issuedAt, replaces }) {
+  const paths = Object.keys(fields).sort();
+  const salts = Object.fromEntries(paths.map((p) => [p, randomBytes(16).toString("hex")]));
+  const tree = merkle(paths.map((p) => leaf(p, fields[p].value, salts[p])));
+  const header = {
+    passportId, version, prev: prev ?? null, root: tree.root.toString("hex"),
+    issuer, reason, issuedAt, replaces: replaces ?? [],
+  };
+  const bytes = Buffer.from(canonicalize(header));
+  return { header, hash: sha(bytes), signature: sign(null, bytes, key), fields, salts, paths, tree };
+}
+
+/** What a reader with the given access levels receives. */
+export const disclose = (v, levels) => ({
+  header: v.header,
+  signature: v.signature,
+  fields: v.paths.flatMap((p, i) =>
+    levels.includes(v.fields[p].access)
+      ? [{ path: p, value: v.fields[p].value, salt: v.salts[p], proof: v.tree.proof(i) }]
+      : []),
+});
+
+export function check(view, publicKey) {
+  const bytes = Buffer.from(canonicalize(view.header));
+  return (
+    verify(null, bytes, publicKey, view.signature) &&
+    view.fields.every((f) =>
+      climb(leaf(f.path, f.value, f.salt), f.proof).toString("hex") === view.header.root)
+  );
+}
+
+/** Who may change what. Everything else is refused before signing. */
+const POLICY = {
+  manufacturer: ["model.", "origin.", "composition.", "status"],
+  repairer: ["events.repair."],
+  secondLife: ["status", "events.repurpose."],
+};
+export const mayChange = (role, before, after) =>
+  [...new Set([...Object.keys(before), ...Object.keys(after)])]
+    .filter((p) => canonicalize(before[p] ?? null) !== canonicalize(after[p] ?? null))
+    .every((p) => (POLICY[role] ?? []).some((prefix) => p.startsWith(prefix)));

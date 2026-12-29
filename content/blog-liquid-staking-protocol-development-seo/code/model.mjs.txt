@@ -1,0 +1,9 @@
+const perDay=225,staked=44.5e6,q=1.45e6;const now=256*perDay,later=Math.floor(staked/32768)*perDay;
+console.log("exit/day now",now,"after 8061",later,"| queue days",(q/now).toFixed(1),(q/later).toFixed(1));
+for(const b of [0.01,0.03,0.05,0.10])console.log("pool 1M, buffer",b,"instant ETH",1e6*b,"needs exits for 10% run",Math.max(0,1e5-1e6*b),"days alone",(Math.max(0,1e5-1e6*b)/now).toFixed(1),"days behind queue",((q+Math.max(0,1e5-1e6*b))/now).toFixed(1));
+// buffer drag at 3% gross
+for(const b of [0.01,0.05,0.10])console.log("drag at 3% gross",b,(3*(1-b)).toFixed(2));
+// slashing: initial 1/4096 + correlation 3*slashed/total, both on effective balance (offline penalties left out)
+for(const sl of [32,2048,20000,200000,1000000]){const corr=Math.min(1,3*sl/staked);const loss=sl*(1/4096+corr);console.log("slashed",sl,"initial%",(100/4096).toFixed(3),"corr%",(corr*100).toFixed(3),"loss ETH",loss.toFixed(2),"of 1M pool %",(loss/1e4).toFixed(4))}
+for(const n of [5,10,20,50])console.log("1M pool,",n,"equal operators; one fails:",1e6/n,"loss",((1e6/n)*(1/4096+3*(1e6/n)/staked)).toFixed(0),"ETH;",((1/n)*(1/4096+3*(1e6/n)/staked)*100).toFixed(4),"% | days of rewards at 3%",((1/n)*(1/4096+3*(1e6/n)/staked)/(0.03/365)).toFixed(1));
+console.log("validators for 1M ETH: 32 =>",1e6/32,"2048 =>",Math.ceil(1e6/2048));

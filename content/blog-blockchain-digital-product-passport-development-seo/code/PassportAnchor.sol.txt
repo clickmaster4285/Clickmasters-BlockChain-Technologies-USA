@@ -1,0 +1,51 @@
+// SPDX-License-Identifier: MIT
+pragma solidity 0.8.28;
+
+/// Example, not audited. Stores fingerprints only, never passport data.
+contract PassportAnchor {
+    struct Head {
+        bytes32 versionHash;
+        uint64 version;
+        uint64 updatedAt;
+    }
+
+    address public immutable admin;
+    mapping(address => bool) public publisher;
+    mapping(address => mapping(bytes32 => uint256)) public anchoredAt;
+    mapping(address => mapping(bytes32 => Head)) public heads;
+
+    error NotAllowed();
+    error AlreadyAnchored();
+    error WrongVersion(uint64 expected);
+
+    event BatchAnchored(address indexed by, bytes32 indexed root);
+    event HeadMoved(address indexed by, bytes32 indexed key, uint64 version, bytes32 versionHash);
+
+    constructor() {
+        admin = msg.sender;
+    }
+
+    function setPublisher(address who, bool allowed) external {
+        if (msg.sender != admin) revert NotAllowed();
+        publisher[who] = allowed;
+    }
+
+    /// One root for many versions: cheap, proves "existed by this time".
+    function anchorBatch(bytes32 root) external {
+        if (!publisher[msg.sender]) revert NotAllowed();
+        if (anchoredAt[msg.sender][root] != 0) revert AlreadyAnchored();
+        anchoredAt[msg.sender][root] = block.timestamp;
+        emit BatchAnchored(msg.sender, root);
+    }
+
+    /// One slot per passport: costs more, proves "this is the latest version".
+    function moveHead(bytes32 key, uint64 version, bytes32 versionHash) external {
+        if (!publisher[msg.sender]) revert NotAllowed();
+        Head storage h = heads[msg.sender][key];
+        if (version != h.version + 1) revert WrongVersion(h.version + 1);
+        h.versionHash = versionHash;
+        h.version = version;
+        h.updatedAt = uint64(block.timestamp);
+        emit HeadMoved(msg.sender, key, version, versionHash);
+    }
+}

@@ -1,0 +1,86 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { generateKeyPairSync, createHash } from "node:crypto";
+import canonicalize from "canonicalize";
+import { issue, disclose, check, mayChange, merkle, climb, leaf, sha } from "./passport.mjs";
+
+const maker = generateKeyPairSync("ed25519"), shop = generateKeyPairSync("ed25519"), second = generateKeyPairSync("ed25519");
+const f = (value, access) => ({ value, access });
+const v1Fields = () => ({
+  "model.name": f("CP-48 pack", "public"),
+  "model.ratedCapacityAh": f(14.5, "public"),
+  "composition.recycledCobaltPct": f(16, "public"),
+  "composition.cathode": f("NMC 622", "legitimate-interest"),
+  "origin.cellSupplier": f("Supplier 114", "authority"),
+  status: f("original", "legitimate-interest"),
+});
+const base = { passportId: "https://id.example.com/01/09506000134352/21/CP48-000731", issuer: "maker-key-1" };
+const make = (o = {}) => issue({ ...base, version: 1, fields: v1Fields(), key: maker.privateKey, reason: "created", issuedAt: "2027-03-02T09:00:00Z", ...o });
+
+test("01 same data, different key order: plain hash differs, canonical hash matches", () => {
+  const a = { serial: "731", weight: { unit: "kg", value: 3.1 } }, b = { weight: { value: 3.1, unit: "kg" }, serial: "731" };
+  assert.notDeepEqual(sha(JSON.stringify(a)), sha(JSON.stringify(b)));
+  assert.deepEqual(sha(canonicalize(a)), sha(canonicalize(b)));
+});
+test("02 canonical form does not fix units or types", () => {
+  assert.notDeepEqual(sha(canonicalize({ kg: 3.1 })), sha(canonicalize({ g: 3100 })));
+  assert.notDeepEqual(sha(canonicalize({ kg: 3.1 })), sha(canonicalize({ kg: "3.1" })));
+});
+test("03 public view verifies and leaks no restricted value or path", () => {
+  const view = disclose(make(), ["public"]);
+  assert.equal(view.fields.length, 3);
+  assert.ok(check(view, maker.publicKey));
+  assert.doesNotMatch(JSON.stringify(view), /NMC|Supplier 114|cathode|cellSupplier/);
+});
+test("04 edited database value is detected", () => {
+  const view = disclose(make(), ["public"]);
+  view.fields.find((x) => x.path.includes("Cobalt")).value = 26;
+  assert.equal(check(view, maker.publicKey), false);
+});
+test("05 a false value signed by the right party verifies", () => {
+  const fields = v1Fields(); fields["composition.recycledCobaltPct"].value = 60; // real figure is 16
+  assert.ok(check(disclose(make({ fields }), ["public"]), maker.publicKey));
+});
+test("06 unsalted percentage is recovered by guessing, salted is not", () => {
+  const h = (v) => createHash("sha256").update(canonicalize(["composition.recycledCobaltPct", v])).digest("hex");
+  const target = h(16.4); let tries = 0, found;
+  for (let i = 0; i <= 1000 && found === undefined; i++) { tries++; if (h(i / 10) === target) found = i / 10; }
+  assert.equal(found, 16.4); console.log("  guesses needed:", tries, "of 1001");
+  const salted = leaf("composition.recycledCobaltPct", 16.4, make().salts["composition.recycledCobaltPct"]).toString("hex");
+  for (let i = 0; i <= 1000; i++) assert.notEqual(h(i / 10), salted);
+});
+test("07 correction makes version 2, version 1 stays verifiable, history links", () => {
+  const v1 = make(); const fields = v1Fields(); fields["composition.recycledCobaltPct"].value = 12;
+  const v2 = make({ version: 2, prev: v1.hash.toString("hex"), fields, reason: "supplier corrected certificate" });
+  assert.ok(check(disclose(v1, ["public"]), maker.publicKey) && check(disclose(v2, ["public"]), maker.publicKey));
+  assert.equal(v2.header.prev, v1.hash.toString("hex"));
+});
+test("08 repairer can add a repair, cannot touch composition", () => {
+  const a = v1Fields(), ok = { ...a, "events.repair.1": f("cell module replaced", "legitimate-interest") }, bad = v1Fields();
+  bad["composition.recycledCobaltPct"].value = 50;
+  assert.equal(mayChange("repairer", a, ok), true);
+  assert.equal(mayChange("repairer", a, bad), false);
+  const gone = { ...ok }; delete gone["composition.cathode"];
+  assert.equal(mayChange("repairer", a, gone), false);
+  assert.equal(mayChange("stranger", a, ok), false);
+});
+test("09 signature from another key is refused", () => {
+  assert.equal(check(disclose(make({ key: shop.privateKey }), ["public"]), maker.publicKey), false);
+});
+test("10 second-life passport is new, signed by the new operator, and points back", () => {
+  const v1 = make();
+  const n = issue({ passportId: "https://id.example.net/01/09506000134369/21/ESS-0042", version: 1, fields: { status: f("repurposed", "legitimate-interest"), "model.name": f("Home storage unit", "public") }, issuer: "second-life-key-1", key: second.privateKey, reason: "repurposed", issuedAt: "2034-05-01T00:00:00Z", replaces: [{ id: v1.header.passportId, hash: v1.hash.toString("hex") }] });
+  assert.ok(check(disclose(n, ["public"]), second.publicKey));
+  assert.equal(n.header.replaces[0].hash, v1.hash.toString("hex"));
+});
+test("11 backup without salts cannot be verified, with salts it can", () => {
+  const v = make(); const full = JSON.parse(JSON.stringify({ fields: v.fields, salts: v.salts }));
+  const root = (s) => merkle(v.paths.map((p) => leaf(p, full.fields[p].value, s[p] ?? ""))).root.toString("hex");
+  assert.equal(root(full.salts), v.header.root);
+  assert.notEqual(root({}), v.header.root);
+});
+test("12 proof size for a 10,000-passport batch", () => {
+  const leaves = Array.from({ length: 10000 }, (_, i) => sha(`v${i}`)); const t = merkle(leaves);
+  for (const i of [0, 4999, 9999]) assert.deepEqual(climb(leaves[i], t.proof(i)), t.root);
+  console.log("  hashes in proof:", t.proof(0).length, "bytes:", t.proof(0).length * 32);
+});

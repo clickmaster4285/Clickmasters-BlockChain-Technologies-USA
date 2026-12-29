@@ -1,0 +1,222 @@
+// SPDX-License-Identifier: MIT
+pragma solidity 0.8.28;
+// Teaching example for a blog post. Not audited. Do not deploy with real funds.
+import {ERC1155} from "@openzeppelin/contracts/token/ERC1155/ERC1155.sol";
+import {IERC20} from "@openzeppelin/contracts/token/ERC20/IERC20.sol";
+import {SafeERC20} from "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol";
+import {ReentrancyGuard} from "@openzeppelin/contracts/utils/ReentrancyGuard.sol";
+
+contract EventMarket is ERC1155, ReentrancyGuard {
+    using SafeERC20 for IERC20;
+
+    enum Status { Open, AwaitingResult, Proposed, Disputed, Resolved }
+
+    struct Market {
+        bytes32 rulesHash;   // hash of the full question and resolution rules
+        uint64 closeTime;    // no splits or pool trades from here on
+        uint64 voidAfter;    // if nothing is final by then, anyone can void
+        uint64 challengeEnd;
+        uint16 proposedYesBps;
+        uint16 yesBps;       // payout of one YES token, in basis points
+        bool resolved;
+        address proposer;
+        address disputer;
+    }
+
+    uint256 public constant BOND = 750e6;
+    uint64 public constant CHALLENGE = 2 hours;
+    IERC20 public immutable collateral;
+    address public immutable arbiter;
+    Market[] private _markets;
+    mapping(uint256 => uint256) public locked;
+
+    error WrongStatus(Status current);
+    error BadPayout();
+    error BadTimes();
+    error NotArbiter();
+    error TooEarly();
+    error UnsupportedToken();
+
+    event MarketCreated(uint256 indexed id, bytes32 rulesHash, uint64 closeTime, uint64 voidAfter);
+    event Split(uint256 indexed id, address indexed account, uint256 amount);
+    event Merged(uint256 indexed id, address indexed account, uint256 amount);
+    event ResultProposed(uint256 indexed id, address indexed proposer, uint16 yesBps);
+    event ResultDisputed(uint256 indexed id, address indexed disputer);
+    event Resolved(uint256 indexed id, uint16 yesBps);
+    event Redeemed(uint256 indexed id, address indexed account, uint256 payout);
+
+    constructor(IERC20 collateral_, address arbiter_) ERC1155("") {
+        collateral = collateral_;
+        arbiter = arbiter_;
+    }
+
+    function yesId(uint256 id) public pure returns (uint256) { return id * 2; }
+    function noId(uint256 id) public pure returns (uint256) { return id * 2 + 1; }
+    function market(uint256 id) external view returns (Market memory) { return _markets[id]; }
+
+    function status(uint256 id) public view returns (Status) {
+        Market storage m = _markets[id];
+        if (m.resolved) return Status.Resolved;
+        if (m.disputer != address(0)) return Status.Disputed;
+        if (m.proposer != address(0)) return Status.Proposed;
+        return block.timestamp < m.closeTime ? Status.Open : Status.AwaitingResult;
+    }
+
+    function create(bytes32 rulesHash, uint64 closeTime, uint64 voidAfter) external returns (uint256 id) {
+        if (closeTime <= block.timestamp || voidAfter <= closeTime + CHALLENGE) revert BadTimes();
+        id = _markets.length;
+        Market storage m = _markets.push();
+        (m.rulesHash, m.closeTime, m.voidAfter) = (rulesHash, closeTime, voidAfter);
+        emit MarketCreated(id, rulesHash, closeTime, voidAfter);
+    }
+
+    /// Lock collateral and receive the same amount of YES and NO.
+    function split(uint256 id, uint256 amount) external nonReentrant {
+        _require(id, Status.Open);
+        uint256 before = collateral.balanceOf(address(this));
+        collateral.safeTransferFrom(msg.sender, address(this), amount);
+        if (collateral.balanceOf(address(this)) - before != amount) revert UnsupportedToken();
+        locked[id] += amount;
+        emit Split(id, msg.sender, amount);
+        _mintBatch(msg.sender, _pair(id), _same(amount), "");
+    }
+
+    /// Return equal YES and NO for collateral. Allowed until the result is final.
+    function merge(uint256 id, uint256 amount) external nonReentrant {
+        if (_markets[id].resolved) revert WrongStatus(Status.Resolved);
+        _burnBatch(msg.sender, _pair(id), _same(amount));
+        locked[id] -= amount;
+        emit Merged(id, msg.sender, amount);
+        collateral.safeTransfer(msg.sender, amount);
+    }
+
+    function propose(uint256 id, uint16 yesBps) external nonReentrant {
+        _require(id, Status.AwaitingResult);
+        if (yesBps != 0 && yesBps != 5_000 && yesBps != 10_000) revert BadPayout();
+        Market storage m = _markets[id];
+        (m.proposer, m.proposedYesBps) = (msg.sender, yesBps);
+        m.challengeEnd = uint64(block.timestamp) + CHALLENGE;
+        emit ResultProposed(id, msg.sender, yesBps);
+        collateral.safeTransferFrom(msg.sender, address(this), BOND);
+    }
+
+    function dispute(uint256 id) external nonReentrant {
+        _require(id, Status.Proposed);
+        Market storage m = _markets[id];
+        if (block.timestamp >= m.challengeEnd) revert TooEarly();
+        m.disputer = msg.sender;
+        emit ResultDisputed(id, msg.sender);
+        collateral.safeTransferFrom(msg.sender, address(this), BOND);
+    }
+
+    /// Nobody disputed in time: the proposal becomes the result, right or wrong.
+    function finalize(uint256 id) external nonReentrant {
+        _require(id, Status.Proposed);
+        Market storage m = _markets[id];
+        if (block.timestamp < m.challengeEnd) revert TooEarly();
+        _resolve(id, m.proposedYesBps);
+        collateral.safeTransfer(m.proposer, BOND);
+    }
+
+    /// Stands in for a token-holder vote, a committee or a court.
+    function rule(uint256 id, uint16 yesBps) external nonReentrant {
+        if (msg.sender != arbiter) revert NotArbiter();
+        _require(id, Status.Disputed);
+        if (yesBps > 10_000) revert BadPayout();
+        Market storage m = _markets[id];
+        _resolve(id, yesBps);
+        address winner = yesBps == m.proposedYesBps ? m.proposer : m.disputer;
+        collateral.safeTransfer(winner, BOND + BOND / 2);
+        collateral.safeTransfer(arbiter, BOND / 2);
+    }
+
+    /// Way out if no result ever arrives: both sides are worth one half.
+    function voidMarket(uint256 id) external nonReentrant {
+        Market storage m = _markets[id];
+        Status s = status(id);
+        // A live or unchallenged proposal must finish first; anyone can finalize it.
+        if (s != Status.AwaitingResult && s != Status.Disputed) revert WrongStatus(s);
+        if (block.timestamp < m.voidAfter) revert TooEarly();
+        _resolve(id, 5_000);
+        if (m.proposer != address(0)) collateral.safeTransfer(m.proposer, BOND);
+        if (m.disputer != address(0)) collateral.safeTransfer(m.disputer, BOND);
+    }
+
+    function redeem(uint256 id) external nonReentrant returns (uint256 payout) {
+        _require(id, Status.Resolved);
+        uint256 yes = balanceOf(msg.sender, yesId(id));
+        uint256 no = balanceOf(msg.sender, noId(id));
+        uint256 yesBps = _markets[id].yesBps;
+        payout = (yes * yesBps + no * (10_000 - yesBps)) / 10_000; // rounds down
+        if (yes != 0) _burn(msg.sender, yesId(id), yes);
+        if (no != 0) _burn(msg.sender, noId(id), no);
+        locked[id] -= payout;
+        emit Redeemed(id, msg.sender, payout);
+        collateral.safeTransfer(msg.sender, payout);
+    }
+
+    function _resolve(uint256 id, uint16 yesBps) private {
+        (_markets[id].resolved, _markets[id].yesBps) = (true, yesBps);
+        emit Resolved(id, yesBps);
+    }
+    function _require(uint256 id, Status wanted) private view {
+        Status s = status(id);
+        if (s != wanted) revert WrongStatus(s);
+    }
+    function _pair(uint256 id) private pure returns (uint256[] memory a) {
+        a = new uint256[](2);
+        (a[0], a[1]) = (yesId(id), noId(id));
+    }
+    function _same(uint256 x) private pure returns (uint256[] memory a) {
+        a = new uint256[](2);
+        (a[0], a[1]) = (x, x);
+    }
+}
+
+/// Two-outcome constant-product pool, no fee, one provider. Teaching example.
+contract OutcomePool is ReentrancyGuard {
+    using SafeERC20 for IERC20;
+    EventMarket public immutable em;
+    uint256 public immutable id;
+    address public immutable provider;
+    bool public immutable checkClose;
+    error Slippage();
+    error Closed();
+    error NotProvider();
+
+    constructor(EventMarket em_, uint256 id_, address provider_, bool checkClose_) {
+        (em, id, provider, checkClose) = (em_, id_, provider_, checkClose_);
+        em_.collateral().approve(address(em_), type(uint256).max);
+    }
+    function reserves() public view returns (uint256 yes, uint256 no) {
+        yes = em.balanceOf(address(this), em.yesId(id));
+        no = em.balanceOf(address(this), em.noId(id));
+    }
+    function fund(uint256 amount) external nonReentrant {
+        if (msg.sender != provider) revert NotProvider();
+        em.collateral().safeTransferFrom(msg.sender, address(this), amount);
+        em.split(id, amount);
+    }
+    function quote(bool yes, uint256 spend) public view returns (uint256 out) {
+        (uint256 y, uint256 n) = reserves();
+        (uint256 want, uint256 other) = yes ? (y, n) : (n, y);
+        uint256 k = want * other;
+        uint256 left = (k + other + spend - 1) / (other + spend); // round up
+        out = want + spend - left;
+    }
+    function buy(bool yes, uint256 spend, uint256 minOut) external nonReentrant returns (uint256 out) {
+        if (checkClose && em.status(id) != EventMarket.Status.Open) revert Closed();
+        out = quote(yes, spend);
+        if (out < minOut) revert Slippage();
+        em.collateral().safeTransferFrom(msg.sender, address(this), spend);
+        em.split(id, spend);
+        em.safeTransferFrom(address(this), msg.sender, yes ? em.yesId(id) : em.noId(id), out, "");
+    }
+    function withdraw() external nonReentrant returns (uint256 paid) {
+        if (msg.sender != provider) revert NotProvider();
+        paid = em.redeem(id);
+        em.collateral().safeTransfer(provider, paid);
+    }
+    function onERC1155Received(address, address, uint256, uint256, bytes calldata) external pure returns (bytes4) { return this.onERC1155Received.selector; }
+    function onERC1155BatchReceived(address, address, uint256[] calldata, uint256[] calldata, bytes calldata) external pure returns (bytes4) { return this.onERC1155BatchReceived.selector; }
+}
