@@ -98,6 +98,12 @@ if(d.readyState==='complete')later();else w.addEventListener('load',later);
 })(window,document);`,
           }}
         />
+        {/* The font files come from a second host: open that connection early. */}
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
         <link
           rel="stylesheet"
           href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"

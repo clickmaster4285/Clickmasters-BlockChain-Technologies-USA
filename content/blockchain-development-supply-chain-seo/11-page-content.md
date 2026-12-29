@@ -118,7 +118,7 @@ A supply chain ledger should be small. Partners will not put prices, volumes or 
 | Sensor data | Signed summaries and excursion alerts | Raw readings | Data loggers, IoT gateway, device keys, oracle |
 | Integration and reporting | Events emitted for each state change | ERP, WMS and MES records, regulatory reports | APIs, ERP connectors, FDA spreadsheet export |
 
-Three rules shape every design. No personal data goes on an immutable ledger. Commercially sensitive data stays in private channels or off-chain stores, with only a fingerprint shared. And every on-chain record must point to a business document an auditor can open.
+Three rules shape every design. No personal data goes on an immutable ledger. Commercially sensitive data stays in private channels or off-chain stores, with only a fingerprint shared. And every on-chain record must point to a business document an auditor can open. Those records also need checking before they are anchored; our [UDI data validation guide](/blogs/medical-device-traceability-data-validation) shows how that works for medical devices.
 
 ## Data Standards and System Integration
 

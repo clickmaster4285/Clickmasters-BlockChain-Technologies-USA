@@ -1,10 +1,37 @@
-# Ethereum Validator Disaster Recovery: Safe Failover and Key Recovery
+# Ethereum Validator Disaster Recovery Without Slashing
 
-A validator server fails at 3 a.m. The keystores are backed up and a spare machine is ready. Importing the keys and starting the spare takes ten minutes. It is also the most common way to get a validator slashed. If the original machine is still running somewhere, or the spare starts without the original's signing history, the same key can sign two conflicting messages. The protocol treats that as an attack.
+A validator server fails at 3 a.m. The keystores are backed up and a spare machine is ready. Importing the keys and starting the spare is quick, and it can get the validator slashed. On starting a new validator before the old one has stopped, or running a failover copy, Prysm's [migration guide](https://prysm.offchainlabs.com/docs/operate/move-to-new-machine/) says: "Most slashings happen exactly this way."
 
-Ethereum validator disaster recovery is the discipline of getting a validator signing again without that happening. The key is only part of the job. You also have to prove the old signer is stopped, move its signing history with it, and bring up exactly one replacement under controls that refuse to sign when something is wrong.
+The danger is two signers, or one signer with no memory. If the original machine is still running somewhere, or the spare starts without the original's signing history, the same key can sign two conflicting messages, and the protocol cannot tell that apart from an attack.
 
-This guide covers the architecture, the slashing rules, the EIP-3076 interchange format, a 13-step failover workflow, backups, client migration, an 18-scenario test matrix and post-recovery monitoring. It is written for staking operators, infrastructure and SRE teams, validator service providers and the CTOs who own the risk. Client behaviour is taken from each client's official documentation, checked on 16 December 2026. On that date the latest releases were Lighthouse v8.3.3, Prysm v7.4.0, Teku 26.12.0, Nimbus v26.12.0, Lodestar v2.0.0 and Web3Signer 26.12.0. Commands change between releases: check them against the documentation for the version you run before you rely on them.
+This guide is for staking operators, infrastructure and SRE teams, validator service providers and the CTOs who own the risk. It covers Ethereum's public proof-of-stake network; for Fabric and Besu consortium networks, see our guide to [recovering a permissioned network](/blogs/permissioned-blockchain-disaster-recovery).
+
+Client behaviour comes from each client's official documentation, checked on 29 December 2026, when the latest stable releases were Lighthouse v9.0.0, Prysm v7.5.0, Teku 26.12.1, Nimbus v26.12.1, Lodestar v2.1.1 and Web3Signer 26.12.0. Commands change between releases, so check them against the documentation for the version you run.
+
+> **Ethereum validator disaster recovery** means getting a failed validator signing again with the same keys, its full signing history and only one active signer. Staying offline is cheap. Two signers are not, so when in doubt, keep the validator offline.
+>
+> ### What leads to slashing
+>
+> - The old machine is still running, or restarts by itself, after the replacement goes live.
+> - The replacement starts with missing, stale or wrong-network signing history.
+> - A standby with live keys promotes itself when a health check fails.
+>
+> ### What to do first
+>
+> 1. **Do not start a second validator client.** Missed duties cost little.
+> 2. **Find out what failed.** If only the execution client or beacon node is down, repair that and leave the keys where they are.
+> 3. **If the host is lost, make sure it cannot return.** Power it off from the provider's console, detach its disk and disable anything that restarts it.
+>
+> ### Recovery checklist
+>
+> - Old signer proven stopped, by a check that does not depend on the old host
+> - At least two epochs (about 13 minutes) of missed attestations confirmed on chain for every key
+> - Signing history exported after the stop, and checked for network, version, inventory and freshness
+> - History imported first and keys second, with the new validator client stopped
+> - One signer started, with doppelganger protection on
+> - Duties, slashing-protection errors and the old host watched afterwards
+>
+> If you cannot prove the old signer is stopped, or have no trusted history, do not improvise: follow the [missing or stale history](#when-signing-history-is-missing-or-stale) path.
 
 ## Why Ethereum Validator Recovery Requires More Than Restoring a Private Key
 
@@ -63,15 +90,25 @@ The record is client-specific. The [Lighthouse book](https://github.com/sigp/lig
 
 ### What the protocol punishes
 
-The consensus specification defines two kinds of slashable behaviour, and [ethereum.org](https://ethereum.org/en/developers/docs/consensus-mechanisms/pos/rewards-and-penalties/) describes three ways to commit them:
+The consensus specification defines two kinds of slashable behaviour, and [ethereum.org](https://ethereum.org/developers/docs/consensus-mechanisms/pos/rewards-and-penalties/) describes three ways to commit them:
 
 - **Double proposal:** signing two different blocks for the same slot. The specification's `process_proposer_slashing` accepts two block headers with the same slot and proposer index that differ.
 - **Double vote:** signing two different attestations with the same target epoch.
 - **Surround vote:** signing an attestation whose source and target checkpoints surround those of another attestation, or are surrounded by them. The specification checks both cases in `is_slashable_attestation_data`.
 
-The penalty is not small. ethereum.org describes an immediate burn (0.0078125 ETH for a 32 ETH validator, scaled with balance), forced removal over a 36-day period, and a "correlation penalty" at the midpoint that grows with the total stake slashed in the surrounding period. When many validators are slashed together, as happens when one operator's failover goes wrong across a fleet, that penalty can reach their full balance.
+The penalty is not small. ethereum.org describes an immediate burn (0.0078125 ETH for a 32 ETH validator, scaled with balance), forced removal over a 36-day period, and a "correlation penalty" at the midpoint that grows with the total stake slashed in the surrounding period. An isolated slashing burns a small part of the stake. If a very large share of all stake is slashed in the same period, the penalty can reach the full balance.
 
 Being offline, by comparison, costs little. The Lighthouse book puts it this way: "the inactivity penalty for being offline for even a day or so is approximately equal to the rewards earned in a day". Prysm's migration guide is blunter: "A few missed attestations cost very little; a slashing costs far more." That asymmetry should shape every recovery decision. When in doubt, stay offline. The exception is an inactivity leak: if the chain has gone more than four epochs without finalizing, ethereum.org explains that the stake of offline validators gradually bleeds away. Even then, the answer is a faster *safe* recovery, not a second signer.
+
+### What changes on 7 January 2027
+
+[EIP-8560](https://eips.ethereum.org/EIPS/eip-8560) temporarily disables attester slashings. On mainnet it applies from epoch 501248, at 06:27:35 UTC on 7 January 2027, and lasts until the Izar upgrade. During that time a block that contains an attester slashing is invalid, so double votes and surround votes will not be slashed. The EIP was in Last Call when we checked, and the current [Lighthouse](https://github.com/sigp/lighthouse/releases/tag/v9.0.0), [Prysm](https://github.com/OffchainLabs/prysm/releases/tag/v7.5.0) and [Nimbus](https://github.com/status-im/nimbus-eth2/releases/tag/v26.12.1) releases all schedule it.
+
+It is not a reason to relax a recovery procedure:
+
+- **Double proposals are still slashable.** The EIP states that "Proposer slashings are not affected". Two signers with one key can still propose two blocks for the same slot.
+- **It is temporary.** At Izar, attester slashings "are accepted again as that upgrade defines".
+- **It adds a version check.** A replacement host built from an old image may run a release that does not know the rule. Lighthouse and Prysm both tell operators to upgrade the beacon node and the validator client before the date.
 
 ### How a failover produces two signers
 
@@ -82,7 +119,17 @@ Two signers rarely come from a deliberate decision. They come from a failover th
 - A VM snapshot or disk image that contains the keystores is restored later by someone fixing an unrelated problem.
 - An "active/standby" pair was set up so that the standby promotes itself when health checks fail. A health-check failure is not proof of death.
 
-Terminating a process is not enough when the host is unreachable. A machine you cannot reach is a machine you cannot prove is off. Prysm's guide puts it as a rule: "If in doubt, unplug it."
+Terminating a process is not enough when the host is unreachable. Prysm's guide puts it as a rule: "If in doubt, unplug it. A machine you can't reach is a machine you can't prove is off."
+
+### What published incidents show
+
+These incidents happened to other operators and are described in public reports. None of them involved ClickMasters.
+
+| Incident | What went wrong | Lesson for recovery |
+|---|---|---|
+| Launchnodes, October 2023: 20 validators slashed ([Lido post-mortem](https://blog.lido.fi/post-mortem-launchnodes-slashing-incident/)) | During a data centre connectivity problem, a fallback validator client was started against a Web3Signer that had slashing protection turned off. The original client was never blocked from the signer | Isolate the old client at the signer or firewall, and keep protection on in the signer itself |
+| Ankr-operated validators on SSV, September 2025: a cluster of 39 affected ([The Block](https://www.theblock.co/news/ecosystems/2025-09-11-ssv-labs-ceo-protocol-not-compromised-validator-slashing-incidents-370299)) | A maintenance misconfiguration left keys active in two infrastructures at once | Distributed validators do not help if the full key also runs somewhere else |
+| InfStones, May 2026: a cluster offline for more than nine hours ([Lido research forum](https://research.lido.fi/t/post-mortem-execution-layer-data-corruption-incident-april-28-2026/11694)) | A bare metal server was terminated by mistake. Migration then waited hours for the key management system to become available | Test access to keys as part of recovery, not only the spare server |
 
 ### Infrastructure redundancy is not validator redundancy
 
@@ -92,7 +139,7 @@ Safe redundancy keeps the parts that hold no keys redundant, and keeps exactly o
 
 - **Redundant:** execution clients, beacon nodes, network links, power and monitoring.
 - **Single:** one active signer per key, with one slashing-protection database. A remote signer such as Web3Signer can serve several validator clients, but its documentation requires that instances signing for the same validators share one database.
-- **Designed for it:** Distributed validator technology (DVT) is the protocol-aware way to spread one validator across machines. [ethereum.org](https://ethereum.org/en/staking/dvt/) describes splitting the key so that a threshold of operators must cooperate to sign. It is a different architecture with its own recovery procedures, not a way to run a standby copy of an ordinary key.
+- **Designed for it:** Distributed validator technology (DVT) is the protocol-aware way to spread one validator across machines. [ethereum.org](https://ethereum.org/staking/dvt/) describes splitting the key so that a threshold of operators must cooperate to sign. It is a different architecture with its own recovery procedures, not a way to run a standby copy of an ordinary key.
 
 ### Doppelganger protection is a last line of defence
 
@@ -124,7 +171,7 @@ EIP-3076 sets five conditions on the importing signer. It must refuse to sign:
 4. An attestation whose source epoch is lower than the lowest imported source epoch.
 5. An attestation whose target epoch is at or below the lowest imported target epoch, unless it is a repeat.
 
-Conditions 2, 4 and 5 act as low watermarks. They let a client import a "minimal" history and still be safe, as long as it never signs below the line.
+Conditions 2, 4 and 5 act as low watermarks. They let a client import a "minimal" history and still be safe, as long as it never signs below the line. They protect you only from what is in the file: a stale file sets the line too low.
 
 ### Complete and minimal histories
 
@@ -139,13 +186,13 @@ A file that parses is not a file you can trust. Before import, check:
 
 - **Source:** it was exported from the signer that last ran these keys, after that signer stopped, by someone on your team, and it reached you over an encrypted channel. A file from an unknown source can be crafted to look complete.
 - **Integrity:** a checksum taken at export matches the file you are importing.
-- **Network:** `genesis_validators_root` matches the network you are restoring on. Teku's repair documentation shows what happens otherwise: it stops when it finds a `genesisValidatorsRoot` from another network.
+- **Network:** `genesis_validators_root` matches the network you are restoring on. Do not count on the client to catch this on a new host: in [our test](#what-the-client-did-not-catch), Prysm accepted a testnet file into an empty mainnet database.
 - **Version:** `interchange_format_version` is `"5"`.
 - **Inventory:** the set of `pubkey` values matches your validator inventory exactly. A missing key will start with no history.
 - **Freshness:** for each key, the latest signed block and attestation are close to the time the old signer stopped. A file whose newest attestation is days old is stale.
 - **Plausibility:** no slot or epoch is in the future relative to the chain. A future entry suggests the old host's clock was wrong.
 
-EIP-3076 defines the format and the conditions. It does not define how each client imports it, where it stores the result or what it does with conflicts. Those details come from each client's documentation, and they differ.
+EIP-3076 defines the format and the conditions. It does not define how each client imports it, where it stores the result or what it does with conflicts. The worked example below includes a script that runs these checks before import.
 
 ## When Signing History Is Missing or Stale
 
@@ -189,29 +236,131 @@ The workflow below is a sequence of gates, not a script. The order depends on th
 
 ## Client Commands for Signing-History Export and Import
 
-These commands come from each client's official documentation as published on 16 December 2026. Paths in angle brackets are placeholders. Run export only on a stopped signer, and import only into a stopped signer.
+These commands come from each client's official documentation as published on 29 December 2026. Paths in angle brackets are placeholders. Run export only on a stopped signer, and import only into a stopped signer.
 
 | Client (release checked) | Export | Import | Doppelganger protection |
 |---|---|---|---|
-| Lighthouse v8.3.3 | `lighthouse account validator slashing-protection export <FILE>` | `lighthouse account validator slashing-protection import <FILE>` | `--enable-doppelganger-protection`; needs a Lighthouse beacon node |
-| Prysm v7.4.0 | `validator slashing-protection-history export --datadir=<DATADIR> --slashing-protection-export-dir=<DIR>` | `validator slashing-protection-history import --datadir=<DATADIR> --slashing-protection-json-file=<FILE>` | `--enable-doppelganger` |
-| Teku 26.12.0 | `teku slashing-protection export --data-path=<DATA_PATH> --to=<FILE>` | `teku slashing-protection import --data-path=<DATA_PATH> --from=<FILE>` | `--doppelganger-detection-enabled=true`; the beacon node needs `--beacon-liveness-tracking-enabled=true` |
-| Nimbus v26.12.0 | `build/nimbus_beacon_node slashingdb export <FILE>` | `build/nimbus_beacon_node slashingdb import <FILE>` | On by default; `--doppelganger-detection=off` turns it off |
+| Lighthouse v9.0.0 | `lighthouse account validator slashing-protection export <FILE>` | `lighthouse account validator slashing-protection import <FILE>` | `--enable-doppelganger-protection`; needs a Lighthouse beacon node |
+| Prysm v7.5.0 | `validator slashing-protection-history export --datadir=<DATADIR> --slashing-protection-export-dir=<DIR>` | `validator slashing-protection-history import --datadir=<DATADIR> --slashing-protection-json-file=<FILE>` | `--enable-doppelganger` |
+| Teku 26.12.1 | `teku slashing-protection export --data-path=<DATA_PATH> --to=<FILE>` | `teku slashing-protection import --data-path=<DATA_PATH> --from=<FILE>` | `--doppelganger-detection-enabled=true`; the beacon node needs `--beacon-liveness-tracking-enabled=true` |
+| Nimbus v26.12.1 | `build/nimbus_beacon_node slashingdb export <FILE>` | `build/nimbus_beacon_node slashingdb import <FILE>` | On by default; `--doppelganger-detection=off` turns it off |
+| Lodestar v2.1.1 | `./lodestar validator slashing-protection export --file <FILE>` | `./lodestar validator slashing-protection import --file <FILE>` | `--doppelgangerProtection` |
 
 Notes on the table:
 
 - **Lighthouse** imports keystores separately from history; importing an interchange file does not import keys. Its documentation says the validator client "needs to be stopped in order to export".
 - **Prysm** runs the commands through its `validator` binary, or as `./prysm.sh validator` when installed with the script. Its doppelganger check runs once at startup, looks back about two epochs, and exits if it finds attestations that are not in its own history.
-- **Teku** writes imported history to `<data-path>/validator/slashprotection/`. Its documentation warns that a key with no slashing-protection file is treated as "never having signed anything". When doppelganger detection finds the key active at startup, Teku exits with code 2.
+- **Teku** publishes these commands in its 26.12.0 documentation, the newest version online when we checked. It writes imported history to `<data-path>/validator/slashprotection/`. Its documentation warns that a key with no slashing-protection file is treated as "never having signed anything". When doppelganger detection finds the key active at startup, Teku exits with code 2.
 - **Nimbus** shows these commands for validators running in the beacon node process. Doppelganger detection shuts the node down with exit code 129 if it finds activity.
-- **Lodestar** documents slashing-protection export and import in its own CLI reference. We did not verify that syntax for v2.0.0, so it is not shown here.
+- **Lodestar** takes its commands from its [validator CLI reference](https://chainsafe.github.io/lodestar/run/validator-management/validator-cli/). Add `--network` if you are not on mainnet.
 
 To check a Teku database without changing it, its documentation provides a dry run:
 
 ```bash
-# Teku 26.12.0: report damaged or missing slashing-protection files without changing them
+# Teku: report damaged or missing slashing-protection files without changing them
 teku slashing-protection repair --config-file=<CONFIG_FILE> --check-only-enabled
 ```
+
+## Worked Example: Recovering From a Lost Validator Host
+
+This scenario is hypothetical. The commands are real: on 29 December 2026 we ran the read-only checks against a public mainnet beacon node running Lighthouse v9.0.0, and the import tests with Prysm v7.5.0 and made-up signing histories. No real validator keys were used.
+
+**The situation:** host A runs a Prysm validator client with two validators. At 03:10 it stops answering SSH and both validators miss attestations. Host B is synced, with no keys on it. The last signing-history export is three weeks old.
+
+### Step 1: Diagnose before moving any keys
+
+Ask a beacon node you control, not host A, what the network sees. These are standard [Beacon API](https://github.com/ethereum/beacon-APIs) calls, so they work with any consensus client:
+
+```bash
+BEACON=http://localhost:5052      # host B's synced beacon node
+IDS='["<INDEX_1>","<INDEX_2>"]'   # your validator indices
+
+# Is this node healthy? Expect is_syncing, is_optimistic and el_offline to be false
+curl -s "$BEACON/eth/v1/node/syncing" | jq .data
+
+# Are the validators active and not slashed?
+curl -s "$BEACON/eth/v1/beacon/states/head/validators?id=<INDEX_1>,<INDEX_2>" |
+  jq -r '.data[] | [.index, .status, .validator.slashed] | @tsv'
+
+# Has anything signed with these keys in the previous or current epoch?
+EPOCH=$(( $(curl -s "$BEACON/eth/v1/node/syncing" | jq -r .data.head_slot) / 32 ))
+for e in $((EPOCH - 1)) $EPOCH; do
+  curl -s -X POST -H 'Content-Type: application/json' -d "$IDS" \
+    "$BEACON/eth/v1/validator/liveness/$e" | jq -c .data
+done
+```
+
+Read the answers one way only. Any `"is_live": true` for an epoch after the failure means something is still signing. A `false` is supporting evidence, not proof. When we ran this, one healthy validator showed `false` for the current epoch and `true` for the previous one, most likely because it had not attested yet. The [API specification](https://github.com/ethereum/beacon-APIs/blob/master/apis/validator/liveness.yaml) also calls the values "best-effort", and a recently started node can miss a live validator. Wait for completed epochs and confirm on a block explorer too.
+
+### Step 2: Decide what kind of recovery this is
+
+| What you find | What it means | Decision |
+|---|---|---|
+| Host A answers; its beacon node or execution client is down | Node failure | Repair the node. Do not move keys |
+| `is_live` is `true` after the failure | Host A, or something else, is still signing | Stop. Find and isolate it before anything else |
+| Host A is unreachable, validators are silent, and you can control its power or disk | Host lost, isolation possible | Power it off, detach the disk, then recover the history from that disk |
+| Host A is unreachable and you cannot control it | Host state unknown | Stay offline and escalate to the provider |
+
+In this example the provider's console works. The team powers host A off, detaches its disk and attaches it to an isolated machine without network access. Prysm's database is on that disk, so they export the history from there. The three-week-old export is set aside: it ends long before the last signature.
+
+### Step 3: Check the history file before importing it
+
+This script reads the file, your key inventory and your beacon node. It changes nothing. The third argument is the last epoch in which a block explorer shows an attestation from these keys. If your validators stopped at different times, run it per group.
+
+```bash
+#!/usr/bin/env bash
+# Read-only pre-import check for an EIP-3076 file. Needs bash, curl and jq 1.6+.
+# Usage: ./check.sh <interchange.json> <inventory.txt> <last_attested_epoch>
+set -euo pipefail
+BEACON=${BEACON:-http://localhost:5052}   # your own synced beacon node
+FILE=$1 INVENTORY=$2 LAST=$3              # inventory: one 0x public key per line
+
+ROOT=$(curl -fsS "$BEACON/eth/v1/beacon/genesis" | jq -r .data.genesis_validators_root | tr -d '\r')
+HEAD=$(curl -fsS "$BEACON/eth/v1/node/syncing" | jq -r .data.head_slot | tr -d '\r')
+
+RESULT=$(jq -r --arg root "$ROOT" --argjson last "$LAST" --argjson now "$((HEAD / 32))" \
+  --rawfile inv "$INVENTORY" '
+  ($inv | ascii_downcase | [scan("0x[0-9a-f]{96}")]) as $want
+  | [.data[].pubkey | ascii_downcase] as $have
+  | (if .metadata.interchange_format_version != "5" then "FAIL version" else empty end),
+    (if .metadata.genesis_validators_root != $root then "FAIL wrong network" else empty end),
+    ($want - $have | .[] | "FAIL no history for \(.[0:12])"),
+    ($have - $want | .[] | "FAIL not in inventory \(.[0:12])"),
+    (.data[] | .pubkey[0:12] as $k
+      | ([.signed_attestations[].target_epoch | tonumber] | max // -1) as $t
+      | if $t < $last then "FAIL stale \($k): newest target \($t), last on chain \($last)"
+        elif $t > $now then "FAIL future epoch \($k): \($t)" else empty end)
+  ' "$FILE")
+
+if [ -n "$RESULT" ]; then echo "$RESULT"; exit 1; fi
+echo "PASS: version, network, inventory and freshness"
+```
+
+A pass means the file is for this network, covers exactly your keys and reaches the last attestation you saw on chain. It does not prove that host A is off. That gate is separate.
+
+### What the client did not catch
+
+We gave Prysm v7.5.0 six synthetic files to see which mistakes the import command stops by itself, using a new, empty data directory each time:
+
+| History file | Prysm import, empty database | Our script |
+|---|---|---|
+| Correct file | Imported | Pass |
+| Format version "4" | Rejected | Fail: version |
+| Truncated JSON | Rejected | Fail: parse error |
+| Hoodi testnet file, imported with mainnet settings | **Imported** | Fail: wrong network |
+| One key more than 2,000 epochs out of date | **Imported** | Fail: stale |
+| One of the two keys missing | **Imported** | Fail: no history for that key |
+
+Prysm did reject the Hoodi file when the database already held mainnet history. A replacement host starts with an empty database, so that check has nothing to compare against. This is one client, one version and a small test, not a survey. It does show why "import successful" is not evidence that a history is safe.
+
+### Step 4: Activate one signer and verify
+
+1. Confirm at least two epochs of missed attestations for both validators.
+2. On host B, with the validator client stopped, import the checked history and then the keys, into the data directory the validator will use.
+3. Start the validator client with doppelganger protection.
+4. Watch the logs. Prysm's guide lists `Doppelganger check done`, then `Validator activated` and `Submitted new attestations`. If it reports `Duplicate instances exists in the network for validator keys`, do not restart it: the keys are active elsewhere.
+5. Repeat the Step 1 checks. Expect `is_live` to be `true` for the previous epoch, the status to be `active_ongoing` and `slashed` to be `false`.
+6. Destroy the keystores on host A's disk, and any snapshots of it, before the disk is reused.
 
 ## Migrating Between Validator Clients, Hosts and Remote Signers
 
@@ -240,8 +389,9 @@ A remote signer holds the keys and the slashing-protection database, and validat
 
 ### Compatibility, configuration drift and rollback
 
-- **Versions:** every client on the new host must support the network's current fork. A client that is a release behind may sync, then fail at the next upgrade.
-- **Network settings:** a validator configured for the wrong network either fails to start or signs nothing useful. The `genesis_validators_root` check catches history for the wrong network. It does not catch a wrong network flag.
+- **Versions:** every client on the new host must support the network's current rules and its next upgrade. Two dates matter now: EIP-8560 on 7 January 2027, and the Glamsterdam upgrade, which the [Nimbus v26.12.1 release notes](https://github.com/status-im/nimbus-eth2/releases/tag/v26.12.1) schedule for mainnet on 26 January 2027.
+- **Old keystores and passwords:** test that your backups import into the version you would recover on. The [Prysm v7.5.0 notes](https://github.com/OffchainLabs/prysm/releases/tag/v7.5.0) say keystores that use the `xor` cipher can no longer be imported, and that a wallet with a non-ASCII password may not open in earlier versions once v7.5.0 has saved it.
+- **Network settings:** a validator configured for the wrong network either fails to start or signs nothing useful. Comparing `genesis_validators_root` catches history for the wrong network. It does not catch a wrong network flag.
 - **Configuration drift:** fee recipient, builder settings, graffiti, data paths and service definitions should come from version-controlled configuration, not from a copy of the failed host.
 - **Rollback:** going back to the old host is another migration, with the same gates. There is no "quick revert" for a validator.
 
@@ -379,8 +529,8 @@ Test each scenario on a testnet or in a drill environment first. Passing there s
 
 - **Initial condition:** an export from a testnet signer is mixed up with the mainnet one.
 - **Failure simulated:** import of the wrong file.
-- **Expected safe behaviour:** `genesis_validators_root` does not match the target network; import stops.
-- **Required checks:** compare the file's root with the network's.
+- **Expected safe behaviour:** your pre-import check finds that `genesis_validators_root` does not match the target network and stops the procedure. The client may not: Prysm v7.5.0 imported such a file into an empty database in our test.
+- **Required checks:** compare the file's root with the one your beacon node reports.
 - **Recovery decision:** locate the correct file.
 - **Evidence to retain:** both values and the source of each file.
 - **Must prevent signing:** a root mismatch.
@@ -490,16 +640,15 @@ Our guide to [setting up blockchain monitoring](/howto/how-to-set-up-blockchain-
 
 ## Common Validator Recovery Mistakes
 
-- **Treating a keystore backup as a validator backup.** Without history, the restored key is a new signer with no memory.
 - **Running a hot standby with live keys.** Automatic promotion turns a network partition into two signers.
 - **Exporting history from a running client.** The file is out of date before it is written.
-- **Importing a stale or unverified interchange file.** A file that parses can still be from the wrong time, the wrong network or the wrong source.
-- **Starting the new validator "just before" stopping the old one.** Prysm's guide says most slashings happen exactly this way.
+- **Overlapping the old and new validators to save a few minutes.** The missed duties you avoid are worth far less than the risk.
 - **Relying on doppelganger protection as the safety mechanism.** It is a last check, not a lock.
 - **Forgetting snapshots and images.** A restored VM image can bring the old signer back months later.
 - **Using a new data directory by accident.** The client finds an empty database and, depending on the client, may start signing.
 - **Copying configuration from the failed host.** The failure may be in the configuration.
 - **Never rehearsing.** A runbook nobody has run will be followed differently under pressure.
+- **Trusting "import successful".** Clients check that a file is valid. You have to check that it is the right one.
 
 ## Common Questions About Validator Recovery
 
@@ -510,6 +659,10 @@ No. Two validator clients with the same key and separate slashing-protection dat
 ### Is restoring my keystores from backup enough to recover a validator?
 
 No. The keystores restore the validator's identity. You also need trusted slashing-protection history, imported before the validator starts, and proof that the old signer is stopped.
+
+### Can a validator still be slashed after EIP-8560?
+
+Yes. From 7 January 2027 until the Izar upgrade, double votes and surround votes are not slashed on mainnet, but signing two different blocks for the same slot still is. Keep one signer per key and keep slashing protection on.
 
 ### What is EIP-3076 used for?
 
@@ -527,6 +680,14 @@ Try to recover the database from the old disk first. If that fails, make sure th
 
 Validator recovery is one part of a wider recovery plan, alongside keys and signers, contracts, nodes, RPC providers and custodians. Our [blockchain disaster recovery planning](/services/blockchain-disaster-recovery-planning) work starts with what you run and who holds the keys. It produces per-component runbooks with named roles, sets up signer and key backups and failover, and ends with tabletop and functional drills, each written up with owners and dates for every fix. We can deliver the whole plan, extend your team for parts such as signer recovery procedures, design the architecture for your team to implement, or review an existing plan and close its gaps. You keep ownership of the plan, the runbooks, the keys, the backups and every account throughout.
 
+## Related Guides and Services
+
+- [Recovering Fabric and Besu networks](/blogs/permissioned-blockchain-disaster-recovery) for consortium chains, where members agree on the ledger and validator set.
+- [Monitoring and alerting setup](/howto/how-to-set-up-blockchain-monitoring) for alert design.
+- [Testing recovery procedures](/services/blockchain-qa-testing-strategy) as part of a QA plan.
+- [Support after launch](/services/blockchain-post-launch-support) for client upgrades and incident response.
+- [Key custody with HSM, MPC and multisig](/process/crypto-wallet-key-management) for keys that hold funds.
+
 ## Plan Your Validator Recovery Before You Need It
 
 Tell us which networks you validate on, which clients and signers you run, and how your keys and backups are held. A solution architect will show you where a single failure would stop you today, and what your first recovery drill should test. **[Plan your recovery with our blockchain disaster recovery team](/services/blockchain-disaster-recovery-planning)**
@@ -534,10 +695,12 @@ Tell us which networks you validate on, which clients and signers you run, and h
 ## Sources
 
 - Ethereum consensus specifications: [Phase 0 validator guide](https://github.com/ethereum/consensus-specs/blob/master/specs/phase0/validator.md) and [beacon chain specification](https://github.com/ethereum/consensus-specs/blob/master/specs/phase0/beacon-chain.md).
-- [EIP-3076: Slashing Protection Interchange Format](https://eips.ethereum.org/EIPS/eip-3076).
-- ethereum.org: [Proof-of-stake rewards and penalties](https://ethereum.org/en/developers/docs/consensus-mechanisms/pos/rewards-and-penalties/), [Proof-of-stake keys](https://ethereum.org/developers/docs/consensus-mechanisms/pos/keys/) and [Distributed validator technology](https://ethereum.org/en/staking/dvt/).
+- [EIP-3076: Slashing Protection Interchange Format](https://eips.ethereum.org/EIPS/eip-3076) and [EIP-8560: Temporarily Disable Attester Slashings](https://eips.ethereum.org/EIPS/eip-8560).
+- [Ethereum Beacon APIs](https://github.com/ethereum/beacon-APIs).
+- ethereum.org: [Proof-of-stake rewards and penalties](https://ethereum.org/developers/docs/consensus-mechanisms/pos/rewards-and-penalties/), [Proof-of-stake keys](https://ethereum.org/developers/docs/consensus-mechanisms/pos/keys/) and [Distributed validator technology](https://ethereum.org/staking/dvt/).
 - Lighthouse book: [Slashing protection](https://github.com/sigp/lighthouse/blob/stable/book/src/validator_slashing_protection.md), [Doppelganger protection](https://github.com/sigp/lighthouse/blob/stable/book/src/validator_doppelganger.md) and [Moving validators](https://github.com/sigp/lighthouse/blob/stable/book/src/validator_manager_move.md).
 - Prysm: [Move validators to a new machine](https://prysm.offchainlabs.com/docs/operate/move-to-new-machine/).
 - Teku: [Use a slashing protection file](https://docs.teku.consensys.io/how-to/prevent-slashing/use-a-slashing-protection-file), [Repair slashing protection](https://docs.teku.consensys.io/how-to/prevent-slashing/repair-slashing-protection) and [Detect doppelgangers](https://docs.teku.consensys.io/how-to/prevent-slashing/detect-doppelgangers).
+- Lodestar: [Validator CLI](https://chainsafe.github.io/lodestar/run/validator-management/validator-cli/).
 - Nimbus: [Migrate from another client](https://nimbus.guide/migration.html) and [Doppelganger detection](https://nimbus.guide/doppelganger-detection.html).
 - Web3Signer: [Slashing protection](https://docs.web3signer.consensys.com/concepts/slashing-protection).

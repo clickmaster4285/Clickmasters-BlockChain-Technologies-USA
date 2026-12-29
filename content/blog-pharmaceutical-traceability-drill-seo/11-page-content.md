@@ -140,7 +140,7 @@ A permissioned ledger shared by trading partners can add:
 
 Its limits are as important:
 
-- It **does not correct inaccurate source data**. A wrong serial number is recorded as faithfully as a right one.
+- It **does not correct inaccurate source data**. A wrong serial number is recorded as faithfully as a right one. Device makers face the same problem, and our guide to [validating medical device traceability data](/blogs/medical-device-traceability-data-validation) shows the checks to run first.
 - It **does not replace EPCIS exchange**; it can only reference or fingerprint it.
 - It **does not make a company DSCSA compliant**. The law requires secure, interoperable, electronic exchange and specific behaviours, not a technology.
 - It **does not replace your quality system**, recall procedures or regulatory responsibilities.

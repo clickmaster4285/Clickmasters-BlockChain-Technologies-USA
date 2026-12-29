@@ -131,7 +131,7 @@ Trail of Bits makes the same argument in its guidance on invariant-driven develo
 
 **Upgrade rehearsals.** For upgradeable contracts we check storage layouts in CI, then run the real upgrade on a fork with the real admin path: multisig proposal, timelock delay and execution. See [smart contract upgrade patterns](/services/smart-contract-upgrade-patterns).
 
-**Testnet rehearsals.** Deployment scripts, keepers, oracle updates and admin actions run on a public testnet for days, not minutes. On Ethereum, Sepolia is the default testnet for applications and Hoodi is the testnet for validators and staking; Holesky was retired in 2025 ([ethereum.org](https://ethereum.org/developers/docs/networks/)). We rehearse each network upgrade early. Glamsterdam has run on Sepolia since October 2026 and raises the contract size limit and reprices state creation, which changes deployment and gas tests ([ethereum.org](https://ethereum.org/roadmap/glamsterdam/)).
+**Testnet rehearsals.** Deployment scripts, keepers, oracle updates and admin actions run on a public testnet for days, not minutes. On Ethereum, Sepolia is the default testnet for applications and Hoodi is the testnet for validators and staking; Holesky was retired in 2025 ([ethereum.org](https://ethereum.org/developers/docs/networks/)). We rehearse each network upgrade early. Glamsterdam has run on Sepolia since October 2026 and raises the contract size limit and reprices state creation, which changes deployment and gas tests ([ethereum.org](https://ethereum.org/roadmap/glamsterdam/)). If you run validators as well as contracts, rehearse losing one: our [validator failover test matrix](/blogs/ethereum-validator-disaster-recovery) lists 18 scenarios, each with the condition that must block signing.
 
 **Chain changes that break old tests.** Since Pectra (May 2025), EIP-7702 lets ordinary accounts run code, so guards that assume `tx.origin == msg.sender` means "not a contract" no longer hold ([EIP-7702](https://eips.ethereum.org/EIPS/eip-7702); see our [Pectra upgrade explainer](/news/ethereum-pectra-upgrade)). Since Fusaka (December 2025), a single transaction is capped at 16,777,216 gas, which large deployments and batch scripts must fit under ([Ethereum Foundation](https://blog.ethereum.org/2025/11/06/fusaka-mainnet-announcement)). Our suites include delegated-account actors and gas-cap checks.
 
@@ -224,6 +224,7 @@ Costs grow with the amount of value-moving code, the number of chains and integr
 - [Smart contract development](/services/smart-contract-development) for contracts built with this testing from the start.
 - [DeFi development](/services/defi-development-company) for protocols where economic invariants matter most.
 - [DeFi protocol security](/process/defi-protocol-security) for attack categories to test against.
+- [How to test device traceability data](/blogs/medical-device-traceability-data-validation) for source-data rules and a tested UDI script.
 - [Blockchain oracle integration](/process/blockchain-oracle-integration) and [cross-chain bridge architecture](/process/cross-chain-bridge-architecture) for integration risks.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks that need test evidence for risk reviews.
 - [Hardhat vs Foundry](/comparison/hardhat-vs-foundry) for choosing a test framework.

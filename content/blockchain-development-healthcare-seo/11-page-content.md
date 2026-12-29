@@ -99,7 +99,7 @@ Mechanism: product identifiers, verification responses and changes of ownership 
 
 ### Medical device and manufacturing quality records
 
-Mechanism: device identifiers, lot records, batch release decisions and quality certificates are fingerprinted and shared with distributors, contract manufacturers or notified parties. Outcome: a partner can confirm that a batch record or certificate has not changed since release. See [blockchain for medical device manufacturers](/services/blockchain-medical-device-manufacturer) and [blockchain for pharmaceutical manufacturers](/services/blockchain-development-pharmaceutical) for the manufacturing detail.
+Mechanism: device identifiers, lot records, batch release decisions and quality certificates are fingerprinted and shared with distributors, contract manufacturers or notified parties. Outcome: a partner can confirm that a batch record or certificate has not changed since release. See [blockchain for medical device manufacturers](/services/blockchain-medical-device-manufacturer) and [blockchain for pharmaceutical manufacturers](/services/blockchain-development-pharmaceutical) for the manufacturing detail, and [medical device traceability data validation](/blogs/medical-device-traceability-data-validation) for the checks to run before any record is shared.
 
 ## Reference Architecture: What Goes On-Chain and What Stays Off-Chain
 

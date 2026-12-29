@@ -17,3 +17,20 @@
 | GS1 check digit; GS1 expiry six-digit date; "00" day = end of month; HIBCC begins with "+" | General issuing-agency format knowledge; described at a general level only, standards not reproduced |
 
 Not claimed: any FDA blockchain requirement, statistics, ClickMasters device clients, legal advice. The worked example is labelled hypothetical with fictional identifiers.
+
+## Update, 29 December 2026
+
+| Claim | Source |
+|---|---|
+| Life-supporting or life-sustaining devices: clause 7.5.9.2 also applies | 21 CFR 820.10(d) |
+| GS1 elements, lengths and the FDA sample UDI | FDA, UDI formats by issuing agency, v1.4 (fda.gov/media/96648) |
+| Check digit method | GS1, How to calculate a check digit manually |
+| Four EUDAMED modules mandatory from 28 May 2026 | European Commission, EUDAMED overview |
+| Vigilance module mandatory use planned for Q2 2028 | European Commission roadmap PDF, 8 December 2026 (marked "Under validation") |
+| Day "00" in a UDI date is rejected | AccessGUDID parse_udi API: "'00' not a valid day for GS1 date value in a UDI" |
+| Wrong check digit, expiry before manufacture and an absorbed date are parsed without error | AccessGUDID parse_udi API, HTTP 200 for each |
+| Day "00" not allowed for regulated healthcare products from 1 January 2025 | GS1 General Specifications, release 26.0, date element strings |
+| Prefix 952 is for demonstrations and examples | GS1 company prefix list |
+| Label date format; UDI forms and PI content; labeling examination | 21 CFR 801.18, 801.40(b), 820.45(a), eCFR text as of 23 December 2026 |
+
+The script in the article is saved here as udi-check.mjs.txt. Recheck the EUDAMED timeline when the Commission publishes a new one.

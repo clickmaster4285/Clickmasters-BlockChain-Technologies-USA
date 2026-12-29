@@ -25,6 +25,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { faqPageSchema } from "@/lib/structured-data";
 import ContentPage from "@/components/content-page/ContentPage";
 import { getContentPage } from "@/data/content-pages";
+import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
 
 type ProcessSlugPageProps = {
   params: Promise<{
@@ -104,10 +105,13 @@ export default async function ProcessSlugPage({
 
         <section className="py-12 lg:py-16">
           <div className="site-container relative grid gap-10 px-6 lg:grid-cols-[minmax(0,1fr)_320px] lg:items-start">
-            <ProcessArticleContent
-              content={process.content}
-              className="rounded-[2rem] border border-white/[0.08] bg-surface/70 p-6 sm:p-8 lg:p-10"
-            />
+            <div className="min-w-0 space-y-8">
+              <ProcessArticleContent
+                content={process.content}
+                className="rounded-[2rem] border border-white/[0.08] bg-surface/70 p-6 sm:p-8 lg:p-10"
+              />
+              <KeywordSupplement path={`/process/${slug}`} />
+            </div>
 
             <aside className="space-y-5 lg:sticky lg:top-28">
               <div className="rounded-[1.5rem] border border-white/[0.08] bg-surface p-6">

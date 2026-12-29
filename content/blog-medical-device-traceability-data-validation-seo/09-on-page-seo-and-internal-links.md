@@ -11,3 +11,10 @@ Internal links out (body):
 - Listing card services: medical device service page, pharmaceutical blockchain.
 
 Inbound links: added later at the owner's request, from the service page's "When Blockchain Is Not the Right Fit" data-quality bullet and its Related list.
+
+## Update, 29 December 2026 (replaces the title, meta and H1 above)
+
+- **Title and H1:** Medical Device Traceability: UDI Data Validation Guide (54 characters, no brand suffix, approved by the owner)
+- **Meta:** Validate medical device traceability data before a recall or blockchain project: tested UDI script, supplier lots, genealogy and a rule matrix.
+- **Inbound links added:** traceability drill post, supply chain and healthcare industry pages, QA and testing, pharmaceutical service page.
+- **Keep reading:** set by `related` in data/blogs.ts.

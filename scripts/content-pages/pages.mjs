@@ -5852,7 +5852,7 @@ export const PAGES = [
     key: "blog-medical-device-traceability-data-validation",
     source:
       "blog-medical-device-traceability-data-validation-seo/11-page-content.md",
-    h1: "How to Validate Medical Device Traceability Data for Blockchain",
+    h1: "Medical Device Traceability: UDI Data Validation Guide",
     path: "/blogs/medical-device-traceability-data-validation",
     navLabel: "Medical Device Traceability Data Validation",
     kicker: "Guide",
@@ -5861,9 +5861,9 @@ export const PAGES = [
       { name: "Blog", path: "/blogs" },
     ],
     meta: {
-      title: "Medical Device Traceability Data Validation",
+      title: "Medical Device Traceability: UDI Data Validation Guide",
       description:
-        "How to validate medical device traceability data before blockchain integration: UDI checks, supplier lots, genealogy, distribution and exception handling.",
+        "Validate medical device traceability data before a recall or blockchain project: tested UDI script, supplier lots, genealogy and a rule matrix.",
     },
     imageDir: "blogs/medical-device-traceability-data-validation",
     og: "og-medical-device-traceability-data-validation.webp",
@@ -5912,7 +5912,7 @@ export const PAGES = [
   {
     key: "blog-ethereum-validator-disaster-recovery",
     source: "blog-ethereum-validator-disaster-recovery-seo/11-page-content.md",
-    h1: "Ethereum Validator Disaster Recovery: Safe Failover and Key Recovery",
+    h1: "Ethereum Validator Disaster Recovery Without Slashing",
     path: "/blogs/ethereum-validator-disaster-recovery",
     navLabel: "Ethereum Validator Disaster Recovery",
     kicker: "Guide",
@@ -5921,9 +5921,9 @@ export const PAGES = [
       { name: "Blog", path: "/blogs" },
     ],
     meta: {
-      title: "Ethereum Validator Disaster Recovery",
+      title: "Ethereum Validator Disaster Recovery Without Slashing",
       description:
-        "How to recover an Ethereum validator without slashing: safe failover, EIP-3076 signing history, client migration, backups and an 18-scenario test matrix.",
+        "Recover a failed Ethereum validator safely: quick checklist, 13-step failover, client commands, a tested EIP-3076 history check and 18 drill scenarios.",
     },
     imageDir: "blogs/ethereum-validator-disaster-recovery",
     og: "og-ethereum-validator-disaster-recovery.webp",

@@ -21,3 +21,24 @@ All sources read on 16 Dec 2026. Client releases from GitHub `releases/latest`: 
 | DVT splits the key; threshold e.g. 3 of 4 | ethereum.org/staking/dvt |
 
 Not claimed: any incident, statistic, performance figure or customer project. Lodestar commands not shown (not verified for v2.0.0). No Beacon API endpoint paths are given.
+
+## Update, 29 December 2026
+
+Releases rechecked on GitHub: Lighthouse v9.0.0, Prysm v7.5.0, Teku 26.12.1, Nimbus v26.12.1, Lodestar v2.1.1, Web3Signer 26.12.0 (26.12.1 is a release candidate).
+
+| Claim | Source |
+|---|---|
+| "Most slashings happen exactly this way" (starting the new validator just before stopping the old one, or running a failover copy) | Prysm move-to-new-machine |
+| EIP-8560: attester slashings disabled from epoch 501248 (7 Jan 2027, 06:27:35 UTC) until Izar; proposer slashings unaffected; status Last Call, deadline 6 Jan 2027 | EIP-8560; Lighthouse v9.0.0, Prysm v7.5.0 and Nimbus v26.12.1 release notes |
+| Glamsterdam scheduled for mainnet on 26 Jan 2027 | Nimbus v26.12.1 release notes |
+| xor-cipher keystores no longer importable; non-ASCII wallet password downgrade issue | Prysm v7.5.0 release notes |
+| Launchnodes (20 validators), Ankr/SSV (39-validator cluster), InfStones (2 May 2026, 05:28 to 14:50 UTC) | Lido blog, The Block, Lido research forum |
+| Lodestar import/export flags | Lodestar validator CLI reference |
+
+### Tests we ran (synthetic keys and histories only)
+
+- Beacon API calls (syncing, genesis, validators, liveness) against ethereum-beacon-api.publicnode.com, Lighthouse v9.0.0.
+- Prysm v7.5.0 validator binary for Windows, SHA-256 checked. `slashing-protection-history import --mainnet` into empty data directories: correct, stale, missing-key and Hoodi-root files imported with exit code 0; version "4" and truncated files rejected. The Hoodi file was rejected when the database already held mainnet history.
+- check-interchange.sh.txt with jq 1.7.1: passes the correct file and fails the stale, wrong-network, old-version, missing-key, truncated and future-epoch files.
+
+Recheck after 7 January 2027: change the EIP-8560 section from future to present tense, and check its final status.

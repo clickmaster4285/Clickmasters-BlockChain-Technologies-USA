@@ -13,6 +13,16 @@ export type BlogServiceLink = {
   desc: string;
 };
 
+export type BlogReviewer = {
+  name: string;
+  role: string;
+  bio: string;
+  /** Public profile, e.g. LinkedIn. */
+  profileUrl?: string;
+  /** Layout sample: shown by `next dev` only, never in a production build. */
+  sample?: boolean;
+};
+
 export type BlogMeta = {
   slug: string;
   category: string;
@@ -24,6 +34,17 @@ export type BlogMeta = {
   /** Card / listing summary, ≤ 160 characters. */
   excerpt: string;
   services: BlogServiceLink[];
+  /** Heading of the summary card built from the hero quote. Default "Key takeaways". */
+  summaryTitle?: string;
+  /** Posts for "Keep reading", in order. Without it the first posts in this file are used. */
+  related?: string[];
+  /**
+   * How the article was checked, shown under the byline. State only checks that
+   * were really done, and name a reviewer only when a real one is confirmed.
+   */
+  editorialNote?: string;
+  /** The person who reviewed the article. Real, confirmed people only, unless `sample`. */
+  reviewer?: BlogReviewer;
 };
 
 export const blogs: BlogMeta[] = [
@@ -960,9 +981,26 @@ export const blogs: BlogMeta[] = [
     category: "Guides",
     author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-16",
-    readMinutes: 34,
+    dateModified: "2026-12-29",
+    readMinutes: 40,
     excerpt:
-      "How to recover an Ethereum validator without slashing: one active signer, EIP-3076 signing history, client migration, backups and an 18-scenario test matrix.",
+      "How to recover a failed Ethereum validator safely: one active signer, a tested EIP-3076 history check, client commands and an 18-scenario test matrix.",
+    summaryTitle: "Quick answer",
+    related: [
+      "permissioned-blockchain-disaster-recovery",
+      "crypto-exchange-custody-architecture",
+      "ibc-relayer-troubleshooting",
+    ],
+    editorialNote:
+      "How this guide was checked: on 29 December 2026 we compared the client commands and quotations with each project's official documentation, ran the Beacon API calls against a public mainnet node, and ran the signing-history tests with Prysm v7.5.0 and synthetic data. The worked example is hypothetical, and the published incidents belong to other operators.",
+    // Layout sample. Replace with a confirmed reviewer and delete `sample`.
+    reviewer: {
+      name: "Sample Reviewer",
+      role: "Job title goes here",
+      bio: "Short bio goes here: the reviewer's relevant experience in one or two sentences.",
+      profileUrl: "#sample-profile",
+      sample: true,
+    },
     services: [
       {
         label: "Blockchain Disaster Recovery Planning",
@@ -973,6 +1011,11 @@ export const blogs: BlogMeta[] = [
         label: "Blockchain QA and Testing",
         href: "/services/blockchain-qa-testing-strategy",
         desc: "Recovery test matrices with defined checks and retained evidence.",
+      },
+      {
+        label: "Blockchain Maintenance and Support",
+        href: "/services/blockchain-post-launch-support",
+        desc: "Monitoring, client upgrades and incident response.",
       },
     ],
   },
@@ -1002,9 +1045,18 @@ export const blogs: BlogMeta[] = [
     category: "Guides",
     author: "ClickMasters Blockchain Team",
     datePublished: "2026-12-16",
-    readMinutes: 24,
+    dateModified: "2026-12-29",
+    readMinutes: 28,
     excerpt:
-      "How to validate UDI, supplier lot, genealogy and distribution records before anchoring them on a ledger, with a validation matrix, exception handling and a gate checklist.",
+      "How to validate UDI, supplier lot, genealogy and distribution records before anchoring them on a ledger, with a tested UDI script, a validation matrix and a gate checklist.",
+    summaryTitle: "Quick answer",
+    related: [
+      "pharmaceutical-traceability-drill",
+      "pharmaceutical-serialization-blockchain",
+      "food-cold-chain-temperature-excursions",
+    ],
+    editorialNote:
+      "How this guide was checked: regulatory statements were compared with FDA pages and the text of 21 CFR in December 2026. On 29 December 2026 we ran the UDI script on the strings shown and compared the results with the public AccessGUDID parser. The worked example is hypothetical.",
     services: [
       {
         label: "Blockchain for Medical Device Manufacturers",
@@ -1780,6 +1832,11 @@ export const blogs: BlogMeta[] = [
     readMinutes: 24,
     excerpt:
       "How to recover a Fabric or Besu network after node, region or credential failure without forking the ledger: backups, quorum, key revocation and drills.",
+    related: [
+      "ethereum-validator-disaster-recovery",
+      "permissioned-blockchain-governance-hyperledger-fabric",
+      "hyperledger-fabric-endorsement-policy-design",
+    ],
     services: [
       {
         label: "Blockchain Disaster Recovery Planning",
