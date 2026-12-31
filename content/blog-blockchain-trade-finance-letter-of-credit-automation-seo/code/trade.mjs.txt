@@ -1,0 +1,44 @@
+// Teaching tools for the trade finance guide. NOT AUDITED. They sort facts for an examiner; they do not decide compliance.
+import { createHash, createHmac } from "node:crypto";
+const DAY = 864e5;
+const iso = (t) => new Date(t).toISOString().slice(0, 10);
+
+/** Day on which `count` banking days have passed after `from`. weekend: 0 = Sunday ... 6 = Saturday. */
+export function addBankingDays(from, count, { weekend = [0, 6], holidays = [] } = {}) {
+  let t = Date.parse(from + "T00:00:00Z");
+  while (count > 0) {
+    t += DAY;
+    if (!weekend.includes(new Date(t).getUTCDay()) && !holidays.includes(iso(t))) count--;
+  }
+  return iso(t);
+}
+
+/** Last day to present: shipment + days, but never after expiry. */
+export function lastPresentationDay(shipped, days, expiry) {
+  const t = iso(Date.parse(shipped + "T00:00:00Z") + days * DAY);
+  return t < expiry ? t : expiry;
+}
+
+const plain = (v) => String(v).normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+
+/**
+ * Compares the same field across documents. Result per field:
+ *  same    every document shows the same text
+ *  wording differs only in case, accents, punctuation or spacing
+ *  review  values differ and a person must decide whether they conflict
+ */
+export function compareFields(docs) {
+  const fields = {};
+  for (const [doc, data] of Object.entries(docs)) for (const [k, v] of Object.entries(data)) (fields[k] ??= []).push([doc, v]);
+  return Object.fromEntries(Object.entries(fields).filter(([, l]) => l.length > 1).map(([k, l]) => {
+    const raw = new Set(l.map(([, v]) => String(v))), norm = new Set(l.map(([, v]) => plain(v)));
+    return [k, { result: raw.size === 1 ? "same" : norm.size === 1 ? "wording" : "review", values: Object.fromEntries(l) }];
+  }));
+}
+
+/** Fingerprint of a file. A random salt stops outsiders from guessing short, predictable content. */
+export const fingerprint = (bytes, salt = "") => createHash("sha256").update(salt).update(bytes).digest("hex");
+
+/** Keyed fingerprint of an invoice, so banks can compare without publishing it. */
+export const invoiceKey = (secret, i) =>
+  createHmac("sha256", secret).update([plain(i.seller).replaceAll(" ", ""), plain(i.number).replaceAll(" ", ""), i.currency.toUpperCase(), Math.round(i.amount * 100)].join("|")).digest("hex");

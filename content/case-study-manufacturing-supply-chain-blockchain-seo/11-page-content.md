@@ -96,6 +96,7 @@ You would expect to see traceability time fall from days toward a single query i
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions): how we build permissioned networks.
 - [Supply chain blockchain development](/industries/blockchain-development-supply-chain): traceability use cases.
 - [Blockchain for logistics](/industries/blockchain-development-logistics): custody and shipment records.
+- [Shared vehicle service history](/blogs/blockchain-automotive-vehicle-history-management): repair and mileage records after the car leaves the factory.
 - [Pharma DSCSA traceability case study](/case-studies/case-study-supply-chain-blockchain-pharma): lot-level drug tracing on Fabric.
 - [Specialty coffee traceability case study](/case-studies/case-study-supply-chain-transparency-coffee): consumer-facing origin records.
 - [All case studies](/case-studies)

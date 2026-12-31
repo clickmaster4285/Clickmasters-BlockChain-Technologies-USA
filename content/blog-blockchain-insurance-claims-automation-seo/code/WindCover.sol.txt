@@ -1,0 +1,224 @@
+// SPDX-License-Identifier: MIT
+pragma solidity 0.8.28;
+
+import {AccessControl} from "@openzeppelin/contracts/access/AccessControl.sol";
+import {EIP712} from "@openzeppelin/contracts/utils/cryptography/EIP712.sol";
+import {ECDSA} from "@openzeppelin/contracts/utils/cryptography/ECDSA.sol";
+
+/// Teaching example, not audited. Holds no money and no personal data.
+/// It records what a parametric wind policy owes and who approved each step.
+contract WindCover is AccessControl, EIP712 {
+    bytes32 public constant POLICY_ADMIN = keccak256("POLICY_ADMIN");
+    bytes32 public constant REPORTER = keccak256("REPORTER");
+    bytes32 public constant ADJUSTER = keccak256("ADJUSTER");
+    bytes32 public constant COMPLIANCE = keccak256("COMPLIANCE");
+    bytes32 public constant PAYMENTS = keccak256("PAYMENTS");
+
+    bytes32 private constant READING_TYPE =
+        keccak256("Reading(bytes32 station,bytes32 eventId,uint32 gust,uint64 observedAt)");
+
+    uint256 public constant QUORUM = 2;
+    uint32 public constant TOLERANCE = 50; // 5.0 mph, in tenths
+    uint64 public constant REVIEW_WINDOW = 3 days;
+    uint64 public constant CLEARANCE_LIFE = 1 days;
+
+    enum Status { None, Review, Payable, NotTriggered, Denied, Instructed, Paid }
+
+    struct Policy {
+        bytes32 station;
+        bytes32 termsHash; // hash of the filed wording and schedule
+        uint64 start;
+        uint64 end; // moved earlier on cancellation
+        uint32 lowTrigger; // tenths of mph
+        uint32 highTrigger;
+        uint128 lowPayout; // US cents
+        uint128 highPayout;
+        uint128 limitLeft;
+    }
+
+    struct Claim {
+        Status status;
+        uint128 amount;
+        uint64 openUntil;
+        uint64 clearedAt;
+        uint64 observedAt;
+        bytes32 policyId;
+        bytes32 lossStatement;
+        bytes32 reason;
+    }
+
+    mapping(bytes32 => Policy) public policies;
+    mapping(bytes32 => Claim) public claims;
+
+    event PolicyRegistered(bytes32 indexed policyId, bytes32 termsHash);
+    event Evaluated(bytes32 indexed claimId, Status status, uint32 low, uint32 high, uint128 amount);
+    event Escalated(bytes32 indexed claimId, bytes32 reason, address by);
+    event Decided(bytes32 indexed claimId, bool approved, uint128 amount, bytes32 reason, address by);
+    event PaymentInstructed(bytes32 indexed claimId, uint128 amount);
+    event PaymentConfirmed(bytes32 indexed claimId, bytes32 bankReference);
+
+    error AlreadyExists();
+    error BadPolicy();
+    error BadReading();
+    error BadSigners();
+    error NotCovered();
+    error WrongStatus();
+    error WindowOpen();
+    error WindowClosed();
+    error NoLossStatement();
+    error ClearanceStale();
+    error OverLimit();
+
+    constructor(address admin) EIP712("WindCover", "1") {
+        _grantRole(DEFAULT_ADMIN_ROLE, admin);
+    }
+
+    function registerPolicy(bytes32 id, Policy calldata p) external onlyRole(POLICY_ADMIN) {
+        if (policies[id].end != 0) revert AlreadyExists();
+        if (
+            p.end <= p.start || p.lowTrigger == 0 || p.highTrigger <= p.lowTrigger ||
+            p.highPayout < p.lowPayout || p.limitLeft < p.highPayout
+        ) revert BadPolicy();
+        policies[id] = p;
+        emit PolicyRegistered(id, p.termsHash);
+    }
+
+    /// Cancellation ends future cover. Events before `newEnd` stay covered.
+    function cancel(bytes32 id, uint64 newEnd) external onlyRole(POLICY_ADMIN) {
+        Policy storage p = policies[id];
+        if (newEnd < block.timestamp || newEnd >= p.end) revert BadPolicy();
+        p.end = newEnd;
+    }
+
+    function claimIdOf(bytes32 policyId, bytes32 eventId) public pure returns (bytes32) {
+        return keccak256(abi.encode(policyId, eventId));
+    }
+
+    /// Anyone may submit readings. Only approved reporters' signatures count.
+    /// `sigs` must be ordered by signer address, which also blocks duplicates.
+    function evaluate(
+        bytes32 policyId,
+        bytes32 eventId,
+        uint32[] calldata gusts,
+        uint64 observedAt,
+        bytes[] calldata sigs
+    ) external returns (bytes32 claimId) {
+        Policy storage p = policies[policyId];
+        claimId = claimIdOf(policyId, eventId);
+        Claim storage c = claims[claimId];
+        if (c.status != Status.None) revert AlreadyExists();
+        if (observedAt < p.start || observedAt >= p.end) revert NotCovered();
+        if (observedAt > block.timestamp) revert BadReading();
+        (uint32 low, uint32 high) = _check(p.station, eventId, gusts, observedAt, sigs);
+
+        c.policyId = policyId;
+        c.observedAt = observedAt;
+        c.openUntil = uint64(block.timestamp) + REVIEW_WINDOW;
+        uint128 lowOwed = owed(policyId, low);
+        // Sources too far apart, or on two sides of a trigger: a person decides.
+        if (high - low > TOLERANCE || lowOwed != owed(policyId, high)) {
+            c.status = Status.Review;
+            c.reason = "SOURCES_DISAGREE";
+        } else if (lowOwed == 0) {
+            c.status = Status.NotTriggered;
+        } else {
+            _reserve(c, lowOwed);
+        }
+        emit Evaluated(claimId, c.status, low, high, c.amount);
+    }
+
+    /// Returns the lowest and highest reading after checking every signature.
+    function _check(
+        bytes32 station,
+        bytes32 eventId,
+        uint32[] calldata gusts,
+        uint64 observedAt,
+        bytes[] calldata sigs
+    ) private view returns (uint32 low, uint32 high) {
+        if (gusts.length != sigs.length || sigs.length < QUORUM) revert BadSigners();
+        address last;
+        low = type(uint32).max;
+        for (uint256 i; i < sigs.length; ++i) {
+            uint32 gust = gusts[i];
+            bytes32 digest = _hashTypedDataV4(
+                keccak256(abi.encode(READING_TYPE, station, eventId, gust, observedAt))
+            );
+            address signer = ECDSA.recover(digest, sigs[i]);
+            if (signer <= last || !hasRole(REPORTER, signer)) revert BadSigners();
+            last = signer;
+            if (gust < low) low = gust;
+            if (gust > high) high = gust;
+        }
+    }
+
+    function owed(bytes32 policyId, uint32 gust) public view returns (uint128) {
+        Policy storage p = policies[policyId];
+        if (gust >= p.highTrigger) return p.highPayout;
+        return gust >= p.lowTrigger ? p.lowPayout : 0;
+    }
+
+    /// During the window, an adjuster can stop a result, including "not triggered".
+    function escalate(bytes32 claimId, bytes32 reason) external onlyRole(ADJUSTER) {
+        Claim storage c = claims[claimId];
+        if (c.status != Status.Payable && c.status != Status.NotTriggered) revert WrongStatus();
+        if (block.timestamp >= c.openUntil) revert WindowClosed();
+        policies[c.policyId].limitLeft += c.amount;
+        c.amount = 0;
+        c.status = Status.Review;
+        c.reason = reason;
+        emit Escalated(claimId, reason, msg.sender);
+    }
+
+    /// Only a person can deny. Every decision needs a reason.
+    function decide(bytes32 claimId, bool approve, uint128 amount, bytes32 reason)
+        external
+        onlyRole(ADJUSTER)
+    {
+        Claim storage c = claims[claimId];
+        if (c.status != Status.Review || reason == 0) revert WrongStatus();
+        c.reason = reason;
+        if (approve) _reserve(c, amount);
+        else c.status = Status.Denied;
+        emit Decided(claimId, approve, c.amount, reason, msg.sender);
+    }
+
+    function recordLossStatement(bytes32 claimId, bytes32 statement) external onlyRole(POLICY_ADMIN) {
+        if (claims[claimId].status == Status.None) revert WrongStatus();
+        claims[claimId].lossStatement = statement;
+    }
+
+    function recordClearance(bytes32 claimId) external onlyRole(COMPLIANCE) {
+        claims[claimId].clearedAt = uint64(block.timestamp);
+    }
+
+    function instructPayment(bytes32 claimId) external onlyRole(PAYMENTS) {
+        Claim storage c = claims[claimId];
+        if (c.status != Status.Payable) revert WrongStatus();
+        if (block.timestamp < c.openUntil) revert WindowOpen();
+        if (c.lossStatement == 0) revert NoLossStatement();
+        if (block.timestamp > c.clearedAt + CLEARANCE_LIFE) revert ClearanceStale();
+        c.status = Status.Instructed;
+        emit PaymentInstructed(claimId, c.amount);
+    }
+
+    function confirmPayment(bytes32 claimId, bytes32 bankReference) external onlyRole(PAYMENTS) {
+        Claim storage c = claims[claimId];
+        if (c.status != Status.Instructed) revert WrongStatus();
+        c.status = Status.Paid;
+        emit PaymentConfirmed(claimId, bankReference);
+    }
+
+    function _reserve(Claim storage c, uint128 amount) private {
+        Policy storage p = policies[c.policyId];
+        if (amount == 0 || amount > p.limitLeft) {
+            // Not enough limit left: never pay silently short.
+            if (c.status == Status.Review) revert OverLimit();
+            c.status = Status.Review;
+            c.reason = "LIMIT";
+            return;
+        }
+        p.limitLeft -= amount;
+        c.amount = amount;
+        c.status = Status.Payable;
+    }
+}

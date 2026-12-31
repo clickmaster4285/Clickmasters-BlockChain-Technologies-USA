@@ -1,0 +1,278 @@
+// SPDX-License-Identifier: MIT
+// Teaching example for /blogs/blockchain-intellectual-property-patent-management. NOT AUDITED.
+// The ledger tracks claims and documents. Patent offices, contracts and courts decide legal rights.
+pragma solidity 0.8.28;
+
+import {AccessControl} from "@openzeppelin/contracts/access/AccessControl.sol";
+
+contract PatentLedger is AccessControl {
+    bytes32 public constant IP_OFFICE = keccak256("IP_OFFICE"); // a member company's IP department
+    bytes32 public constant REGISTRY = keccak256("REGISTRY"); // reports what the official register shows
+
+    uint16 public constant WHOLE = 10_000; // ownership shares in basis points
+    uint16 public constant WORLD = 0; // territory code for a worldwide grant
+
+    enum AssignState { None, Proposed, Signed, Recorded, Rejected }
+
+    struct Asset { bytes32 disclosure; uint64 registeredAt; uint32 version; uint32 openAssignments; uint32 unconfirmed; bool allMustConsent; }
+    struct Assignment {
+        bytes32 asset; bytes32 from; bytes32 to; uint16 share; bytes32 document;
+        uint64 effectiveDate; uint64 signedAt; AssignState state;
+    }
+    struct License {
+        bytes32 asset; bytes32 licensor; bytes32 licensee; uint256 parent; uint16 territory; bytes32 field;
+        uint64 from; uint64 to; bool exclusive; bool mayPassOn; bool accepted; uint64 endedAt;
+        bytes32 agreement;
+    }
+
+    mapping(address => bytes32) public organization;
+    mapping(bytes32 => Asset) public assets;
+    mapping(bytes32 => mapping(bytes32 => uint16)) public share; // asset => organization => basis points
+    mapping(bytes32 => mapping(bytes32 => bool)) public shareConfirmed;
+    mapping(uint256 => bytes32) public noticeFrom; // license => party that gave notice
+    mapping(uint256 => Assignment) public assignments;
+    mapping(uint256 => License) public licenses;
+    mapping(bytes32 => uint256[]) private _assetLicenses;
+    mapping(bytes32 => mapping(bytes32 => bool)) public inventorConfirmed;
+    mapping(uint256 => mapping(bytes32 => bool)) public consented; // license => co-owner
+    uint256 public assignmentCount;
+    uint256 public licenseCount;
+    uint64 public immutable noticePeriod;
+
+    error Exists(); error Missing(); error Empty(); error BadState(); error BadShares(); error NotOwner();
+    error NotParty(); error BadDates(); error Conflict(uint256 license); error NotAllowed(); error TooBroad();
+
+    event Registered(bytes32 indexed asset, bytes32 indexed by, bytes32 disclosure);
+    event ShareConfirmed(bytes32 indexed asset, bytes32 indexed owner);
+    event VersionAdded(bytes32 indexed asset, uint32 version, bytes32 document, bytes32 reason);
+    event InventorSigned(bytes32 indexed asset, bytes32 indexed inventor, bytes32 statement);
+    event Corrected(bytes32 indexed asset, bytes32 indexed by, bytes32 entry, bytes32 correction);
+    event AssignmentProposed(uint256 indexed id, bytes32 indexed asset, bytes32 from, bytes32 to, uint16 share, bytes32 document);
+    event AssignmentSigned(uint256 indexed id, uint64 effectiveDate);
+    event AssignmentRecorded(uint256 indexed id, bytes32 officeReference);
+    event AssignmentRejected(uint256 indexed id, bytes32 reason);
+    event RegisterMismatch(bytes32 indexed asset, bytes32 registerOwner, bytes32 note);
+    event LicenseProposed(uint256 indexed id, bytes32 indexed asset, bytes32 licensor, bytes32 licensee, uint256 parent);
+    event LicenseConsent(uint256 indexed id, bytes32 indexed owner);
+    event LicenseAccepted(uint256 indexed id);
+    event NoticeGiven(uint256 indexed id, bytes32 indexed by, uint64 endsAt, bytes32 reason);
+    event NoticeWithdrawn(uint256 indexed id);
+    event LicenseEnded(uint256 indexed id, bytes32 reason);
+
+    constructor(address admin, uint64 notice) { _grantRole(DEFAULT_ADMIN_ROLE, admin); noticePeriod = notice; }
+
+    function setOrganization(address who, bytes32 org) external onlyRole(DEFAULT_ADMIN_ROLE) { organization[who] = org; }
+
+    function _me() private view returns (bytes32 o) {
+        _checkRole(IP_OFFICE);
+        o = organization[msg.sender];
+        if (o == 0) revert Empty();
+    }
+
+    // allMustConsent comes from the ownership agreement: may one co-owner license alone?
+    // "disclosure" is a salted fingerprint. No title, inventor name or description goes on the ledger.
+    function register(bytes32 id, bytes32 disclosure, bytes32[] calldata owners, uint16[] calldata shares, bool allMustConsent) external {
+        bytes32 me = _me();
+        if (assets[id].registeredAt != 0) revert Exists();
+        if (id == 0 || disclosure == 0) revert Empty();
+        if (owners.length != shares.length) revert BadShares();
+        uint256 total; bool mine;
+        for (uint256 i; i < owners.length; ++i) {
+            if (owners[i] == 0 || shares[i] == 0 || share[id][owners[i]] != 0) revert BadShares();
+            share[id][owners[i]] = shares[i]; total += shares[i];
+            if (owners[i] == me) mine = true;
+        }
+        if (total != WHOLE) revert BadShares();
+        if (!mine) revert NotOwner();
+        assets[id] = Asset(disclosure, uint64(block.timestamp), 1, 0, uint32(owners.length - 1), allMustConsent);
+        shareConfirmed[id][me] = true;
+        emit Registered(id, me, disclosure);
+    }
+
+    // Every named co-owner must agree before the asset can be sold or licensed.
+    function confirmShare(bytes32 id) external {
+        bytes32 me = _me();
+        Asset storage a = _owned(id, me);
+        if (a.unconfirmed == 0 || shareConfirmed[id][me]) revert Exists();
+        shareConfirmed[id][me] = true; --a.unconfirmed;
+        emit ShareConfirmed(id, me);
+    }
+
+    function addVersion(bytes32 id, bytes32 document, bytes32 reason) external {
+        Asset storage a = _owned(id, _me());
+        if (document == 0 || reason == 0) revert Empty();
+        emit VersionAdded(id, ++a.version, document, reason);
+    }
+
+    // The inventor key is a pseudonym. The name behind it stays off the ledger.
+    function signAsInventor(bytes32 id, bytes32 statement) external {
+        if (assets[id].registeredAt == 0) revert Missing();
+        bytes32 who = keccak256(abi.encode(msg.sender));
+        if (inventorConfirmed[id][who]) revert Exists();
+        inventorConfirmed[id][who] = true;
+        emit InventorSigned(id, who, statement);
+    }
+
+    // Corrections add an entry. Nothing is overwritten.
+    function correct(bytes32 id, bytes32 entry, bytes32 correction) external {
+        bytes32 me = _me(); _owned(id, me);
+        if (entry == 0 || correction == 0) revert Empty();
+        emit Corrected(id, me, entry, correction);
+    }
+
+    function proposeAssignment(bytes32 id, bytes32 to, uint16 part, bytes32 document, uint64 effectiveDate) external returns (uint256 n) {
+        bytes32 me = _me();
+        if (_owned(id, me).unconfirmed != 0) revert NotAllowed();
+        if (to == 0 || document == 0) revert Empty();
+        if (part == 0 || part > share[id][me] || to == me) revert BadShares();
+        n = ++assignmentCount;
+        assignments[n] = Assignment(id, me, to, part, document, effectiveDate, 0, AssignState.Proposed);
+        emit AssignmentProposed(n, id, me, to, part, document);
+    }
+
+    // The buyer signs the same document. The share moves on this ledger, still marked unrecorded.
+    function signAssignment(uint256 n, bytes32 document) external {
+        Assignment storage a = assignments[n];
+        if (_me() != a.to) revert NotParty();
+        if (a.state != AssignState.Proposed || a.document != document) revert BadState();
+        if (a.effectiveDate > block.timestamp) revert BadDates(); // not in force yet
+        if (share[a.asset][a.from] < a.share) revert BadShares(); // sold to someone else meanwhile
+        share[a.asset][a.from] -= a.share; share[a.asset][a.to] += a.share;
+        a.state = AssignState.Signed; a.signedAt = uint64(block.timestamp);
+        ++assets[a.asset].openAssignments;
+        emit AssignmentSigned(n, a.effectiveDate);
+    }
+
+    function confirmRecorded(uint256 n, bytes32 officeReference) external onlyRole(REGISTRY) {
+        Assignment storage a = assignments[n];
+        if (a.state != AssignState.Signed) revert BadState();
+        if (officeReference == 0) revert Empty();
+        a.state = AssignState.Recorded; --assets[a.asset].openAssignments;
+        emit AssignmentRecorded(n, officeReference);
+    }
+
+    function rejectAssignment(uint256 n, bytes32 reason) external {
+        Assignment storage a = assignments[n];
+        bytes32 me = _me();
+        if (me != a.from && me != a.to) revert NotParty();
+        if (a.state != AssignState.Proposed) revert BadState();
+        a.state = AssignState.Rejected;
+        emit AssignmentRejected(n, reason);
+    }
+
+    function reportMismatch(bytes32 id, bytes32 registerOwner, bytes32 note) external onlyRole(REGISTRY) {
+        if (assets[id].registeredAt == 0) revert Missing();
+        emit RegisterMismatch(id, registerOwner, note);
+    }
+
+    function daysUnrecorded(uint256 n) external view returns (uint256) {
+        Assignment storage a = assignments[n];
+        return a.state == AssignState.Signed ? (block.timestamp - a.signedAt) / 1 days : 0;
+    }
+
+    // parent = 0 for a license from an owner, or the license that a sublicense depends on.
+    function proposeLicense(
+        bytes32 id, bytes32 licensee, uint256 parent, uint16 territory, bytes32 field,
+        uint64 from, uint64 to, bool exclusive, bool mayPassOn, bytes32 agreement
+    ) external returns (uint256 n) {
+        bytes32 me = _me();
+        if (licensee == 0 || agreement == 0 || field == 0) revert Empty();
+        if (to <= from || to <= block.timestamp) revert BadDates();
+        if (parent == 0) {
+            if (_owned(id, me).unconfirmed != 0) revert NotAllowed();
+        } else {
+            License storage p = licenses[parent];
+            if (p.asset != id || p.licensee != me) revert NotParty();
+            if (!p.mayPassOn || !isActive(parent)) revert NotAllowed();
+            if ((p.territory != WORLD && p.territory != territory) || p.field != field || from < p.from || to > p.to || (exclusive && !p.exclusive)) revert TooBroad();
+        }
+        n = ++licenseCount;
+        licenses[n] = License(id, me, licensee, parent, territory, field, from, to, exclusive, mayPassOn, false, 0, agreement);
+        emit LicenseProposed(n, id, me, licensee, parent);
+    }
+
+    function consentToLicense(uint256 n) external {
+        bytes32 me = _me();
+        License storage l = licenses[n];
+        if (l.parent != 0 || l.accepted) revert BadState();
+        uint16 mine = share[l.asset][me];
+        if (mine == 0 || me == l.licensor) revert NotOwner();
+        if (consented[n][me]) revert Exists();
+        consented[n][me] = true;
+        emit LicenseConsent(n, me);
+    }
+
+    // "owners" lists the consenting co-owners. Shares are read now, so a sale after consent counts.
+    function acceptLicense(uint256 n, bytes32 agreement, bytes32[] calldata owners) external {
+        License storage l = licenses[n];
+        if (_me() != l.licensee) revert NotParty();
+        if (l.accepted || l.endedAt != 0 || l.agreement != agreement) revert BadState();
+        if (l.parent == 0 ? share[l.asset][l.licensor] == 0 : !isActive(l.parent)) revert NotAllowed();
+        if (l.parent == 0 && assets[l.asset].allMustConsent) {
+            uint256 total = share[l.asset][l.licensor];
+            for (uint256 i; i < owners.length; ++i) {
+                if (!consented[n][owners[i]] || (i > 0 && owners[i] <= owners[i - 1])) revert NotAllowed();
+                total += share[l.asset][owners[i]];
+            }
+            if (total != WHOLE) revert NotAllowed();
+        }
+        uint256[] storage all = _assetLicenses[l.asset];
+        for (uint256 i; i < all.length; ++i) if (_clash(l, licenses[all[i]], all[i])) revert Conflict(all[i]);
+        l.accepted = true; all.push(n);
+        emit LicenseAccepted(n);
+    }
+
+    // One party alone can only give notice. A second signature, or the notice period, ends the license.
+    function endLicense(uint256 n, bytes32 reason) external {
+        License storage l = licenses[n];
+        bytes32 me = _me();
+        if (me != l.licensor && me != l.licensee) revert NotParty();
+        if (l.endedAt != 0 && l.endedAt <= block.timestamp) revert BadState();
+        if (reason == 0) revert Empty();
+        if (l.accepted && noticeFrom[n] == 0) {
+            noticeFrom[n] = me; l.endedAt = uint64(block.timestamp) + noticePeriod;
+            emit NoticeGiven(n, me, l.endedAt, reason);
+            return;
+        }
+        if (l.accepted && noticeFrom[n] == me) revert BadState();
+        l.endedAt = uint64(block.timestamp);
+        emit LicenseEnded(n, reason);
+    }
+
+    function withdrawNotice(uint256 n) external {
+        License storage l = licenses[n];
+        if (noticeFrom[n] == 0 || _me() != noticeFrom[n]) revert NotParty();
+        if (l.endedAt <= block.timestamp) revert BadState();
+        delete noticeFrom[n]; l.endedAt = 0;
+        emit NoticeWithdrawn(n);
+    }
+
+    // A sublicense stops when any license above it stops.
+    function isActive(uint256 n) public view returns (bool) {
+        while (n != 0) {
+            License storage l = licenses[n];
+            if (!l.accepted || (l.endedAt != 0 && l.endedAt <= block.timestamp) || block.timestamp >= l.to) return false;
+            n = l.parent;
+        }
+        return true;
+    }
+
+    function _clash(License storage a, License storage b, uint256 bId) private view returns (bool) {
+        if (!a.exclusive && !b.exclusive) return false;
+        if (a.field != b.field || _ended(b)) return false;
+        for (uint256 up = a.parent; up != 0; up = licenses[up].parent) if (up == bId) return false; // inside its own chain
+        if (a.territory != b.territory && a.territory != WORLD && b.territory != WORLD) return false;
+        return a.from < b.to && b.from < a.to;
+    }
+
+    function _ended(License storage l) private view returns (bool) {
+        if (l.endedAt != 0 && l.endedAt <= block.timestamp) return true;
+        return l.parent != 0 && _ended(licenses[l.parent]);
+    }
+
+    function _owned(bytes32 id, bytes32 org) private view returns (Asset storage a) {
+        a = assets[id];
+        if (a.registeredAt == 0) revert Missing();
+        if (share[id][org] == 0) revert NotOwner();
+    }
+}

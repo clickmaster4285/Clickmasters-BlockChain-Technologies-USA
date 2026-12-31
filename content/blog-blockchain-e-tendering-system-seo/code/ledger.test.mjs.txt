@@ -1,0 +1,45 @@
+import test from "node:test"; import assert from "node:assert/strict"; import fs from "node:fs"; import { createRequire } from "node:module"; import { ethers } from "ethers";
+const ganache = createRequire(import.meta.url)("ganache"); const art = JSON.parse(fs.readFileSync("SealedTender.json")); const id = ethers.id;
+const T1 = id("tender-1"), DOC = id("documents v1"), HOUR = 3600, DAY = 86400, NOTICE = 5 * DAY, WAIT = 10 * DAY;
+async function setup() {
+  const g = ganache.provider({ logging: { quiet: true }, chain: { hardfork: "shanghai" }, wallet: { seed: "tender", totalAccounts: 12 } });
+  const p = new ethers.BrowserProvider(g, undefined, { cacheTimeout: -1 });
+  const w = Object.values(g.getInitialAccounts()).map((a) => new ethers.NonceManager(new ethers.Wallet(a.secretKey, p)));
+  const [gov, officer, app1, app2, ev1, ev2, review, registrar, aldo, birch, cedar] = w; const adr = (x) => x.signer.address;
+  const c = await new ethers.ContractFactory(art.abi, art.bytecode, gov).deploy(adr(gov), NOTICE, WAIT); await c.waitForDeployment();
+  // A fixed gas limit: an estimate made in the same second as an old timestamp can be too low.
+  const tx = async (who, f, ...a) => (await c.connect(who)[f](...a, { gasLimit: 1000000 })).wait();
+  const err = async (who, f, a, name) => { try { await c.connect(who)[f].staticCall(...a); } catch (e) { assert.equal(e.revert?.name, name); return; } assert.fail("expected " + name); };
+  const now = async () => (await p.getBlock("latest")).timestamp;
+  const skip = async (s) => { await g.request({ method: "evm_increaseTime", params: [s] }); await g.request({ method: "evm_mine", params: [] }); };
+  for (const [x, r] of [[officer, 1], [app1, 2], [app2, 2], [ev1, 3], [ev2, 3], [review, 4], [registrar, 5]]) await tx(gov, "setRole", adr(x), r);
+  const end = (await now()) + 6 * DAY;
+  for (const s of [aldo, birch]) await tx(registrar, "setEligible", adr(s), end + 90 * DAY);
+  await tx(officer, "publish", T1, DOC, end, 2);
+  const seal = (s, bundle, v = 1, salt = id("salt" + adr(s))) => c.sealFor(T1, adr(s), v, id(bundle), salt);
+  const bid = async (s, bundle, v = 1) => tx(s, "submit", T1, await seal(s, bundle, v), v);
+  const open = (s, bundle) => tx(officer, "openBid", T1, adr(s), id(bundle), id("salt" + adr(s)));
+  const toEval = async () => { await bid(aldo, "A"); await bid(birch, "B"); await skip(6 * DAY + 1); await open(aldo, "A"); await open(birch, "B"); await tx(officer, "startEvaluation", T1); };
+  const toStandstill = async (r = "report") => { await tx(ev1, "score", T1, id("s1" + r)); await tx(ev2, "score", T1, id("s2" + r)); await tx(app1, "approve", T1, id(r)); await tx(app2, "approve", T1, id(r)); };
+  return { g, p, c, tx, err, now, skip, seal, bid, open, toEval, toStandstill, adr, end, gov, officer, app1, app2, ev1, ev2, review, registrar, aldo, birch, cedar };
+}
+const T = (n, f) => test(n, async () => { const x = await setup(); try { await f(x); } finally { await x.g.disconnect(); } });
+const G = process.env.GROUP;
+if (G === "a") {
+  T("T1 full path from publication to signature", async (x) => { await x.toEval(); await x.toStandstill(); await x.err(x.officer, "sign", [T1, id("contract")], "TooEarly"); await x.skip(WAIT + 1); await x.tx(x.officer, "sign", T1, id("contract")); assert.equal((await x.c.tenders(T1)).stage, 4n); });
+  T("T2 nobody can open a bid before the deadline", async (x) => { await x.bid(x.aldo, "A"); await x.err(x.officer, "openBid", [T1, x.adr(x.aldo), id("A"), id("salt" + x.adr(x.aldo))], "TooEarly"); await x.err(x.officer, "startEvaluation", [T1], "TooEarly"); });
+  T("T3 a supplier can replace or withdraw a bid, but only before the deadline", async (x) => { await x.bid(x.aldo, "A"); await x.bid(x.aldo, "A2"); assert.equal((await x.c.tenders(T1)).bids, 1n); await x.bid(x.birch, "B"); await x.tx(x.birch, "withdraw", T1); assert.equal((await x.c.tenders(T1)).bids, 1n); await x.skip(6 * DAY + 1); await x.err(x.aldo, "withdraw", [T1], "TooLate"); await x.err(x.birch, "submit", [T1, id("z"), 1], "TooLate"); await x.open(x.aldo, "A2"); });
+  T("T4 a bid sent before the deadline but recorded after it is refused", async (x) => { const s = await x.seal(x.aldo, "A"); const left = x.end - (await x.now()); await x.skip(left - 60); await x.g.request({ method: "miner_stop", params: [] }); const sent = await x.now(); assert.ok(sent < x.end); const t = await x.c.connect(x.aldo).submit(T1, s, 1, { gasLimit: 300000 }); await x.g.request({ method: "evm_increaseTime", params: [120] }); await x.g.request({ method: "miner_start", params: [] }); await assert.rejects(t.wait()); assert.equal((await x.c.tenders(T1)).bids, 0n); });
+}
+if (G === "b") {
+  T("T5 a copied seal cannot be opened by the copier", async (x) => { await x.bid(x.aldo, "A"); await x.tx(x.birch, "submit", T1, await x.seal(x.aldo, "A"), 1); await x.skip(6 * DAY + 1); await x.open(x.aldo, "A"); await x.err(x.officer, "openBid", [T1, x.adr(x.birch), id("A"), id("salt" + x.adr(x.aldo))], "SealMismatch"); });
+  T("T6 evaluation cannot start while a bid is unexplained", async (x) => { await x.bid(x.aldo, "A"); await x.bid(x.birch, "B"); await x.skip(6 * DAY + 1); await x.open(x.aldo, "A"); await x.err(x.officer, "startEvaluation", [T1], "BidsNotHandled"); await x.tx(x.officer, "markUnreadable", T1, x.adr(x.birch), id("file cannot be decrypted, minutes 4")); await x.tx(x.officer, "startEvaluation", T1); });
+  T("T7 an amendment makes old bids count for the old version and gives more time", async (x) => { await x.skip(3 * DAY); await x.err(x.officer, "amend", [T1, id("v2"), x.end], "BadInput"); const later = (await x.now()) + NOTICE + HOUR; await x.tx(x.officer, "amend", T1, id("v2"), later); await x.err(x.aldo, "submit", [T1, id("s"), 1], "OldDocuments"); await x.bid(x.aldo, "A", 2); assert.equal((await x.c.bids(T1, x.adr(x.aldo))).version, 2n); });
+  T("T8 eligibility must last until the deadline and can be revoked", async (x) => { await x.err(x.cedar, "submit", [T1, id("s"), 1], "NotEligible"); await x.tx(x.registrar, "setEligible", x.adr(x.cedar), x.end - DAY); await x.err(x.cedar, "submit", [T1, id("s"), 1], "NotEligible"); await x.tx(x.registrar, "setEligible", x.adr(x.aldo), 0); await x.err(x.aldo, "submit", [T1, id("s"), 1], "NotEligible"); });
+}
+if (G === "c") {
+  T("T9 approval needs every score and two different people on the same report", async (x) => { await x.toEval(); await x.tx(x.ev1, "score", T1, id("s1")); await x.err(x.ev1, "score", [T1, id("s1b")], "BadInput"); await x.err(x.app1, "approve", [T1, id("r")], "ScoresMissing"); await x.tx(x.ev2, "score", T1, id("s2")); await x.tx(x.app1, "approve", T1, id("r")); await x.err(x.app1, "approve", [T1, id("r")], "SamePerson"); await x.err(x.app2, "approve", [T1, id("other")], "BadInput"); });
+  T("T10 a complaint stops the signature even after the waiting time", async (x) => { await x.toEval(); await x.toStandstill(); await x.tx(x.review, "setHold", T1, true, id("case 7")); await x.skip(WAIT + 1); await x.err(x.officer, "sign", [T1, id("c")], "OnHold"); await x.err(x.officer, "setHold", [T1, false, id("x")], "NotAllowed"); await x.tx(x.review, "setHold", T1, false, id("case 7 closed")); await x.tx(x.officer, "sign", T1, id("c")); });
+  T("T11 a new evaluation keeps the first round readable", async (x) => { await x.toEval(); await x.toStandstill(); await x.tx(x.review, "newRound", T1, id("criterion 3 applied wrongly")); assert.equal(await x.c.scoreOf(T1, 1, x.adr(x.ev1)), id("s1report")); await x.err(x.app1, "approve", [T1, id("r2")], "ScoresMissing"); await x.toStandstill("r2"); assert.equal((await x.c.tenders(T1)).round, 2n); });
+  T("T12 officers, evaluators and outsiders cannot take each other's role", async (x) => { await x.toEval(); await x.err(x.officer, "score", [T1, id("s")], "NotAllowed"); await x.err(x.ev1, "approve", [T1, id("r")], "NotAllowed"); await x.err(x.officer, "newRound", [T1, id("r")], "NotAllowed"); await x.err(x.aldo, "cancel", [T1, id("r")], "NotAllowed"); });
+}

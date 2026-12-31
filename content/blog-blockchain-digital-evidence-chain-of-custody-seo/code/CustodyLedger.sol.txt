@@ -1,0 +1,165 @@
+// SPDX-License-Identifier: MIT
+// Teaching example for /blogs/blockchain-digital-evidence-chain-of-custody. NOT AUDITED.
+pragma solidity 0.8.28;
+
+import {AccessControl} from "@openzeppelin/contracts/access/AccessControl.sol";
+
+contract CustodyLedger is AccessControl {
+    bytes32 public constant MEMBERSHIP = keccak256("MEMBERSHIP"); // adds and suspends people
+    bytes32 public constant COLLECTOR = keccak256("COLLECTOR");
+    bytes32 public constant EXAMINER = keccak256("EXAMINER");
+    bytes32 public constant COUNSEL = keccak256("COUNSEL"); // legal holds and disposal approval
+    bytes32 public constant REVIEWER = keccak256("REVIEWER"); // closes disputes
+
+    enum State { None, Held, Offered, Disputed, Disposed }
+
+    struct Item {
+        bytes32 caseKey; bytes32 commitment; bytes32 parent;
+        uint64 collectedAt; uint64 registeredAt; uint64 offeredAt;
+        address custodian; address offeredTo; State state; bool hold; bool disposalRequested;
+    }
+    struct Person { bytes32 organization; bool active; uint64 suspectFrom; }
+
+    mapping(bytes32 => Item) public items;
+    mapping(address => Person) public people;
+
+    error NotActive(); error Exists(); error NoItem(); error Empty(); error BadDate();
+    error NotCustodian(); error NotRecipient(); error BadState(); error OnHold(); error SamePerson();
+
+    event PersonSet(address indexed who, bytes32 organization, bool active, uint64 suspectFrom);
+    event Registered(bytes32 indexed id, bytes32 indexed caseKey, address indexed by, bytes32 commitment, bytes32 parent, bytes32 method, uint64 collectedAt);
+    event Offered(bytes32 indexed id, address indexed from, address indexed to, bytes32 purpose);
+    event Received(bytes32 indexed id, address indexed from, address indexed to);
+    event Mismatch(bytes32 indexed id, address indexed reportedBy, bytes32 observed);
+    event Withdrawn(bytes32 indexed id, address indexed by, bytes32 reason);
+    event Logged(bytes32 indexed id, address indexed by, bytes32 action, bytes32 detail);
+    event DisputeClosed(bytes32 indexed id, address indexed by, bytes32 decision);
+    event HoldSet(bytes32 indexed id, bool hold, bytes32 reason);
+    event DisposalRequested(bytes32 indexed id, address indexed by);
+    event Disposed(bytes32 indexed id, address indexed approvedBy, bytes32 authority);
+
+    constructor(address admin) { _grantRole(DEFAULT_ADMIN_ROLE, admin); }
+
+    modifier active() { if (!people[msg.sender].active) revert NotActive(); _; }
+
+    // suspectFrom marks actions signed after a key may have been stolen. It deletes nothing.
+    function setPerson(address who, bytes32 organization, bool isActive, uint64 suspectFrom) external onlyRole(MEMBERSHIP) {
+        if (organization == 0) revert Empty();
+        people[who] = Person(organization, isActive, suspectFrom);
+        emit PersonSet(who, organization, isActive, suspectFrom);
+    }
+
+    function needsReview(address who, uint64 at) external view returns (bool) {
+        uint64 s = people[who].suspectFrom;
+        return s != 0 && at >= s;
+    }
+
+    function register(bytes32 id, bytes32 caseKey, bytes32 commitment, uint64 collectedAt) external active onlyRole(COLLECTOR) {
+        _create(id, caseKey, commitment, collectedAt, 0, 0);
+    }
+
+    // Converted files, clips, redactions and extracts become new items linked to their source.
+    function registerDerived(bytes32 id, bytes32 parent, bytes32 commitment, bytes32 method) external active onlyRole(EXAMINER) {
+        Item storage p = _item(parent);
+        if (p.custodian != msg.sender) revert NotCustodian();
+        if (p.state != State.Held) revert BadState();
+        if (method == 0) revert Empty();
+        _create(id, p.caseKey, commitment, uint64(block.timestamp), parent, method);
+    }
+
+    function _create(bytes32 id, bytes32 caseKey, bytes32 commitment, uint64 collectedAt, bytes32 parent, bytes32 method) private {
+        if (items[id].state != State.None) revert Exists();
+        if (id == 0 || caseKey == 0 || commitment == 0) revert Empty();
+        if (collectedAt == 0 || collectedAt > block.timestamp) revert BadDate();
+        Item storage i = items[id];
+        i.caseKey = caseKey; i.commitment = commitment; i.parent = parent;
+        i.collectedAt = collectedAt; i.registeredAt = uint64(block.timestamp);
+        i.custodian = msg.sender; i.state = State.Held;
+        emit Registered(id, caseKey, msg.sender, commitment, parent, method, collectedAt);
+    }
+
+    function offer(bytes32 id, address to, bytes32 purpose) external active {
+        Item storage i = _held(id);
+        if (!people[to].active) revert NotActive();
+        if (to == msg.sender) revert SamePerson();
+        if (purpose == 0) revert Empty();
+        i.offeredTo = to; i.offeredAt = uint64(block.timestamp); i.state = State.Offered;
+        emit Offered(id, msg.sender, to, purpose);
+    }
+
+    // The recipient recomputes the fingerprint. A mismatch is recorded, not rolled back.
+    function confirmReceipt(bytes32 id, bytes32 observed) external active {
+        Item storage i = _item(id);
+        if (i.state != State.Offered) revert BadState();
+        if (i.offeredTo != msg.sender) revert NotRecipient();
+        delete i.offeredTo; delete i.offeredAt;
+        if (observed != i.commitment) {
+            i.state = State.Disputed;
+            emit Mismatch(id, msg.sender, observed);
+            return;
+        }
+        address from = i.custodian;
+        i.custodian = msg.sender; i.state = State.Held;
+        emit Received(id, from, msg.sender);
+    }
+
+    function withdraw(bytes32 id, bytes32 reason) external active {
+        Item storage i = _item(id);
+        if (i.state != State.Offered) revert BadState();
+        if (msg.sender != i.custodian && msg.sender != i.offeredTo) revert NotCustodian();
+        if (reason == 0) revert Empty();
+        delete i.offeredTo; delete i.offeredAt; i.state = State.Held;
+        emit Withdrawn(id, msg.sender, reason);
+    }
+
+    function log(bytes32 id, bytes32 action, bytes32 detail) external active {
+        Item storage i = _item(id);
+        if (i.custodian != msg.sender) revert NotCustodian();
+        if (action == 0) revert Empty();
+        emit Logged(id, msg.sender, action, detail);
+    }
+
+    function closeDispute(bytes32 id, bytes32 decision) external active onlyRole(REVIEWER) {
+        Item storage i = _item(id);
+        if (i.state != State.Disputed) revert BadState();
+        if (decision == 0) revert Empty();
+        if (i.custodian == msg.sender) revert SamePerson();
+        i.state = State.Held;
+        emit DisputeClosed(id, msg.sender, decision);
+    }
+
+    function setHold(bytes32 id, bool hold, bytes32 reason) external active onlyRole(COUNSEL) {
+        Item storage i = _item(id);
+        if (reason == 0) revert Empty();
+        i.hold = hold;
+        emit HoldSet(id, hold, reason);
+    }
+
+    function requestDisposal(bytes32 id) external active {
+        Item storage i = _held(id);
+        if (i.hold) revert OnHold();
+        i.disposalRequested = true;
+        emit DisposalRequested(id, msg.sender);
+    }
+
+    function approveDisposal(bytes32 id, bytes32 authority) external active onlyRole(COUNSEL) {
+        Item storage i = _item(id);
+        if (i.state != State.Held || !i.disposalRequested) revert BadState();
+        if (i.hold) revert OnHold();
+        if (i.custodian == msg.sender) revert SamePerson();
+        if (authority == 0) revert Empty();
+        i.state = State.Disposed;
+        emit Disposed(id, msg.sender, authority);
+    }
+
+    function _item(bytes32 id) private view returns (Item storage i) {
+        i = items[id];
+        if (i.state == State.None) revert NoItem();
+    }
+
+    function _held(bytes32 id) private view returns (Item storage i) {
+        i = _item(id);
+        if (i.custodian != msg.sender) revert NotCustodian();
+        if (i.state != State.Held) revert BadState();
+    }
+}

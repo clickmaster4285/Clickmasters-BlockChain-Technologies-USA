@@ -86,7 +86,7 @@ A token can distribute rent automatically. It cannot fix a roof, pay property ta
 
 ### Title transfer and deed records
 
-Title transfer is a core use, with the county in the loop. A recorder or title plant can write a hash, instrument number and timestamp of each recorded document to a ledger so that later changes or forged copies are detectable, as Bergen County's agreement describes. Title companies can share a ledger of document and payoff status across agent, underwriter and lender. Electronic recording through a PRIA-standard submission channel still files the deed; the ledger proves what was recorded and when.
+Title transfer is a core use, with the county in the loop. A recorder or title plant can write a hash, instrument number and timestamp of each recorded document to a ledger so that later changes or forged copies are detectable, as Bergen County's agreement describes. Title companies can share a ledger of document and payoff status across agent, underwriter and lender. Electronic recording through a PRIA-standard submission channel still files the deed; the ledger proves what was recorded and when. For the registry's own side of the work, see our guide to [building a blockchain land registry](/blogs/blockchain-land-registry-development).
 
 ### Property tokenization and fractional ownership
 
@@ -261,6 +261,7 @@ Running costs are separate: the cost guide lists securities counsel retainers of
 - [How to tokenize real estate](/howto/how-to-tokenize-real-estate): a step-by-step guide to structuring and launching a property offering.
 - [Smart contract audit process](/process/smart-contract-audit-process): how token and escrow contracts are reviewed before launch.
 - [Blockchain development for proptech](/industries/blockchain-development-proptech): smart building data, tenant credentials and property data networks. That page covers buildings and tenants; this one covers transactions, title and tokenization.
+- [Blockchain in construction project management](/blogs/blockchain-construction-project-management): progress claims, change orders and subcontractor payments while the building goes up.
 - [Blockchain development for financial services](/industries/blockchain-development-finance): settlement, tokenized funds and deposit tokens for lenders and asset managers.
 - Our [illustrative real estate tokenization case study](/case-studies/case-study-real-estate-tokenization) shows a sample structure and is labelled as an example, not a client result.
 

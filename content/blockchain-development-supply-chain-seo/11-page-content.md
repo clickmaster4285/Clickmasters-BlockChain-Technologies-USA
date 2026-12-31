@@ -245,6 +245,7 @@ We recommend against a ledger in these situations, and we say so in the Fit Asse
 - [Blockchain consulting](/services/blockchain-consulting): use-case selection, business cases and partner workshops before any build.
 - [Enterprise blockchain vendor evaluation](/resources/enterprise-blockchain-vendor-evaluation): questions to ask any traceability vendor, including us.
 - [Food cold chain temperature excursions](/blogs/food-cold-chain-temperature-excursions) for a step-by-step guide to excursion records in food logistics.
+- [Aircraft component histories and MRO records](/blogs/blockchain-aviation-maintenance-records-mro): life-limited parts, release certificates and repair events shared between airlines and shops.
 
 ## Frequently Asked Questions
 

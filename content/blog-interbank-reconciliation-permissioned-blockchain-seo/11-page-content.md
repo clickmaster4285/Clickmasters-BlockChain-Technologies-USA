@@ -363,6 +363,7 @@ No. A reconciliation ledger records information about payments. A stablecoin or 
 - [Blockchain consortium governance for banks](/blogs/blockchain-consortium-governance-for-banks): operating models, membership and accountability
 - [Hyperledger Fabric endorsement policy design](/blogs/hyperledger-fabric-endorsement-policy-design): who must approve each transaction
 - [Hyperledger Fabric governance](/blogs/permissioned-blockchain-governance-hyperledger-fabric): membership, identity and change control
+- [Roaming settlement between mobile operators](/blogs/blockchain-telecom-roaming-settlement): the same matching problem in telecom billing
 
 ## Plan Your Reconciliation Network
 

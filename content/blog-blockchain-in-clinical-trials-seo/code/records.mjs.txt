@@ -1,0 +1,41 @@
+// Teaching example. Fingerprints for clinical records and a three-way comparison.
+import { createHash, createHmac, randomBytes } from "node:crypto";
+
+// The same facts must always produce the same text, whatever system exported them.
+export function canonical(r) {
+  const clean = { participant: String(r.participant).trim(), visit: String(r.visit).trim(), test: String(r.test).trim().toLowerCase(), value: Number(r.value), unit: String(r.unit).trim(), taken: new Date(r.taken).toISOString() };
+  if (!Number.isFinite(clean.value)) throw new Error("value is not a number");
+  return JSON.stringify(clean);
+}
+export const plain = (r) => createHash("sha256").update(canonical(r)).digest("hex");
+// One secret key per participant. Keys stay with the hospital, never on the ledger.
+// Deleting a key means the fingerprints of that person can no longer be matched to any record.
+export function keyStore() {
+  const keys = new Map();
+  return {
+    add: (participant) => { if (!keys.has(participant)) keys.set(participant, randomBytes(32)); },
+    get: (participant) => { const k = keys.get(participant); if (!k) throw new Error("no key for this participant"); return k; },
+    has: (participant) => keys.has(participant),
+    remove: (participant) => keys.delete(participant),
+  };
+}
+export const fingerprint = (key, r) => createHmac("sha256", key).update(canonical(r)).digest("hex");
+
+const keyOf = (r) => r.participant + "|" + r.visit + "|" + r.test;
+// ledger: Map of record key => list of fingerprints, oldest first.
+export function compare(keys, ledger, copy) {
+  const out = { same: [], old: [], changed: [], missing: [], extra: [], noKey: [] };
+  const seen = new Set();
+  for (const r of copy) {
+    const k = keyOf(r), history = ledger.get(k);
+    seen.add(k);
+    if (!keys.has(r.participant)) { out.noKey.push(k); continue; }
+    const f = fingerprint(keys.get(r.participant), r);
+    if (!history) out.extra.push(k);
+    else if (history.at(-1) === f) out.same.push(k);
+    else if (history.includes(f)) out.old.push(k);
+    else out.changed.push(k);
+  }
+  for (const k of ledger.keys()) if (!seen.has(k)) out.missing.push(k);
+  return out;
+}

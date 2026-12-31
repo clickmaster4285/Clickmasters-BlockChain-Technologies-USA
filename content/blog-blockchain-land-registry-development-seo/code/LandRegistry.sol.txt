@@ -1,0 +1,217 @@
+// SPDX-License-Identifier: MIT
+pragma solidity 0.8.28;
+
+/// Teaching example. Not audited. Not legal advice.
+/// It records decisions that registry staff make. It does not decide who owns land.
+contract LandRegistry {
+    enum Role { None, Intake, Examiner, Registrar, Surveyor, Lender, CourtLiaison }
+    enum Kind { FirstRegistration, Transfer, Charge, Release, Boundary, Correction }
+    enum Status { None, Lodged, Reviewed, Approved, Refused }
+
+    struct Parcel {
+        bool exists;
+        bool held;
+        bytes32 boundary;    // fingerprint of the approved survey file
+        bytes32 owner;       // salted reference, never a name
+        uint32 openCharges;
+    }
+    struct Application {
+        Kind kind;
+        Status status;
+        bytes32 parcel;
+        bytes32 value;       // new owner, new boundary, or charge reference
+        bytes32 documents;   // fingerprint of the private file bundle
+        bytes32 ownerExpected; // owner the register must show at approval
+        address reviewer;
+        address counterparty; // lender or surveyor who must confirm
+        bool confirmed;
+        bool subjectToCharges; // the buyer accepts existing charges
+        uint32 replaces;       // entry number a correction replaces, plus one
+    }
+    struct Request {
+        Kind kind;
+        bytes32 parcel;
+        bytes32 value;
+        bytes32 documents;
+        bytes32 ownerExpected;
+        address counterparty;
+        bool subjectToCharges;
+        uint32 replaces;
+    }
+    struct Entry {
+        Kind kind;
+        uint256 application;
+        bytes32 ownerAfter;
+        bytes32 boundaryAfter;
+        bytes32 documents;
+        uint32 replaces;     // zero, or the replaced entry number plus one
+        address reviewedBy;
+        address approvedBy;
+        uint64 at;
+    }
+
+    address public immutable governance;
+    mapping(address => Role) public roleOf;
+    mapping(bytes32 => Parcel) public parcels;
+    mapping(bytes32 => Entry[]) private history;
+    mapping(bytes32 => uint256[]) private queue;
+    mapping(bytes32 => mapping(bytes32 => address)) public chargeHolder;
+    Application[] public applications;
+
+    event RoleSet(address indexed who, Role role);
+    event Lodged(uint256 indexed id, bytes32 indexed parcel, Kind kind);
+    event Refused(uint256 indexed id, bytes32 reason);
+    event Registered(bytes32 indexed parcel, uint256 entry, Kind kind);
+    event HoldChanged(bytes32 indexed parcel, bool held, bytes32 order);
+
+    error NotAllowed();
+    error WrongStatus();
+    error EarlierApplicationWaiting();
+    error RegisterChanged();
+    error ParcelOnHold();
+    error OpenCharges();
+    error NotConfirmed();
+    error SamePerson();
+    error BadInput();
+
+    constructor(address _governance) {
+        governance = _governance;
+    }
+
+    modifier only(Role r) {
+        if (roleOf[msg.sender] != r) revert NotAllowed();
+        _;
+    }
+
+    function setRole(address who, Role role) external {
+        if (msg.sender != governance) revert NotAllowed();
+        roleOf[who] = role;
+        emit RoleSet(who, role);
+    }
+
+    function lodge(Request calldata r) external only(Role.Intake) returns (uint256 id) {
+        bool first = r.kind == Kind.FirstRegistration;
+        address other = r.counterparty;
+        if (r.parcel == 0 || r.value == 0 || r.documents == 0) revert BadInput();
+        if (parcels[r.parcel].exists == first) revert BadInput();
+        if (first != (r.ownerExpected == 0)) revert BadInput();
+        if (r.kind == Kind.Charge && roleOf[other] != Role.Lender) revert BadInput();
+        if (r.kind == Kind.Release) {
+            other = chargeHolder[r.parcel][r.value];
+            if (other == address(0)) revert BadInput();
+        }
+        bool survey = first || r.kind == Kind.Boundary;
+        if (survey && roleOf[other] != Role.Surveyor) revert BadInput();
+        if (r.kind == Kind.Correction) {
+            if (r.replaces == 0 || r.replaces > history[r.parcel].length) revert BadInput();
+        } else if (r.replaces != 0) revert BadInput();
+
+        id = applications.length;
+        applications.push(
+            Application(
+                r.kind, Status.Lodged, r.parcel, r.value, r.documents, r.ownerExpected,
+                address(0), other, false, r.subjectToCharges, r.replaces
+            )
+        );
+        queue[r.parcel].push(id);
+        emit Lodged(id, r.parcel, r.kind);
+    }
+
+    /// The lender confirms a release or a charge. The surveyor confirms a boundary.
+    /// For a first registration the surveyor also supplies the boundary fingerprint.
+    mapping(uint256 => bytes32) public surveyFor;
+
+    function confirm(uint256 id, bytes32 survey) external {
+        Application storage a = applications[id];
+        if (a.counterparty != msg.sender || roleOf[msg.sender] == Role.None) revert NotAllowed();
+        if (a.status != Status.Lodged) revert WrongStatus();
+        if (a.kind == Kind.FirstRegistration) {
+            if (survey == 0) revert BadInput();
+            surveyFor[id] = survey;
+        }
+        a.confirmed = true;
+    }
+
+    function review(uint256 id) external only(Role.Examiner) {
+        Application storage a = applications[id];
+        if (a.status != Status.Lodged) revert WrongStatus();
+        if (a.counterparty != address(0) && !a.confirmed) revert NotConfirmed();
+        a.status = Status.Reviewed;
+        a.reviewer = msg.sender;
+    }
+
+    function refuse(uint256 id, bytes32 reason) external {
+        Role r = roleOf[msg.sender];
+        if (r != Role.Examiner && r != Role.Registrar) revert NotAllowed();
+        Application storage a = applications[id];
+        if (a.status != Status.Lodged && a.status != Status.Reviewed) revert WrongStatus();
+        a.status = Status.Refused;
+        emit Refused(id, reason);
+    }
+
+    function approve(uint256 id) external only(Role.Registrar) {
+        Application storage a = applications[id];
+        Parcel storage p = parcels[a.parcel];
+        if (a.status != Status.Reviewed) revert WrongStatus();
+        if (a.reviewer == msg.sender) revert SamePerson();
+        if (a.kind != Kind.Correction) {
+            if (p.held) revert ParcelOnHold();
+            if (nextInQueue(a.parcel) != id) revert EarlierApplicationWaiting();
+        }
+        if (a.ownerExpected != p.owner) revert RegisterChanged();
+
+        if (a.kind == Kind.FirstRegistration) {
+            if (p.exists) revert RegisterChanged();
+            p.exists = true;
+            p.owner = a.value;
+            p.boundary = surveyFor[id];
+        } else if (a.kind == Kind.Transfer) {
+            if (p.openCharges > 0 && !a.subjectToCharges) revert OpenCharges();
+            p.owner = a.value;
+        } else if (a.kind == Kind.Charge) {
+            if (chargeHolder[a.parcel][a.value] != address(0)) revert BadInput();
+            chargeHolder[a.parcel][a.value] = a.counterparty;
+            p.openCharges++;
+        } else if (a.kind == Kind.Release) {
+            if (chargeHolder[a.parcel][a.value] == address(0)) revert BadInput();
+            delete chargeHolder[a.parcel][a.value];
+            p.openCharges--;
+        } else if (a.kind == Kind.Boundary) {
+            p.boundary = a.value;
+        } else {
+            p.owner = a.value;
+        }
+        a.status = Status.Approved;
+        history[a.parcel].push(
+            Entry(
+                a.kind, id, p.owner, p.boundary, a.documents, a.replaces,
+                a.reviewer, msg.sender, uint64(block.timestamp)
+            )
+        );
+        emit Registered(a.parcel, history[a.parcel].length - 1, a.kind);
+    }
+
+    function setHold(bytes32 parcel, bool held, bytes32 order) external only(Role.CourtLiaison) {
+        if (!parcels[parcel].exists || order == 0) revert BadInput();
+        parcels[parcel].held = held;
+        emit HoldChanged(parcel, held, order);
+    }
+
+    /// Lowest open application for a parcel. Decided applications are skipped.
+    function nextInQueue(bytes32 parcel) public view returns (uint256) {
+        uint256[] storage q = queue[parcel];
+        for (uint256 i = 0; i < q.length; i++) {
+            Status s = applications[q[i]].status;
+            if (s == Status.Lodged || s == Status.Reviewed) return q[i];
+        }
+        return type(uint256).max;
+    }
+
+    function entryCount(bytes32 parcel) external view returns (uint256) {
+        return history[parcel].length;
+    }
+
+    function entryAt(bytes32 parcel, uint256 i) external view returns (Entry memory) {
+        return history[parcel][i];
+    }
+}

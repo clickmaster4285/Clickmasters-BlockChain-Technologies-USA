@@ -27,17 +27,12 @@ import type { BlogMeta, BlogReviewer } from "@/data/blogs";
 import { Blocks, CtaButtons, Figure, Inlines } from "@/components/content-page/Blocks";
 import ScrollReveal from "@/components/content-page/ScrollReveal";
 import TableOfContents from "@/components/content-page/TableOfContents";
+import { tocLabels } from "@/lib/toc-labels";
 import { titleAlt } from "@/lib/alt-text";
 import { company } from "@/config/company";
 
 const plain = (nodes: Inline[]): string =>
   nodes.map((n) => ("v" in n ? n.v : plain(n.c))).join("");
-
-/** Shortens long H2s for the table of contents ("A: B" → "A"). */
-const tocLabel = (title: string) => {
-  const short = title.split(/:\s|\s—\s/)[0];
-  return short.length > 12 ? short : title;
-};
 
 export function formatBlogDate(iso: string) {
   return new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-US", {
@@ -262,8 +257,9 @@ export default function BlogPost({
       !(b.t === "ul" && b.items.every((it) => plain(it.c).length <= 40)),
   );
 
+  const labels = tocLabels(main.map((s) => plain(s.title)));
   const toc = [
-    ...main.map((s) => ({ id: s.id, label: tocLabel(plain(s.title)) })),
+    ...main.map((s, i) => ({ id: s.id, label: labels[i] })),
     ...(faq ? [{ id: faq.id, label: "FAQ" }] : []),
   ];
 

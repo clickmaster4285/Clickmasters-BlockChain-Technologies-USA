@@ -193,6 +193,7 @@ Our [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) lists a
 
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks in depth.
 - [Blockchain development for supply chain](/industries/blockchain-development-supply-chain) for supplier networks beyond aerospace and defense.
+- [Blockchain in aviation maintenance](/blogs/blockchain-aviation-maintenance-records-mro) for aircraft part histories and release certificates after delivery.
 - [Blockchain development for government](/industries/blockchain-development-government) for public-sector records.
 - [Blockchain advisory and security](/services/blockchain-advisory-security) for key handling and security reviews.
 - [Blockchain consulting](/services/blockchain-consulting) for a use case assessment on its own.

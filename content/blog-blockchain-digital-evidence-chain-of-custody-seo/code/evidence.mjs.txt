@@ -1,0 +1,50 @@
+// Off-chain fingerprint rules for digital evidence. Teaching example, not audited.
+import { createHash } from "node:crypto";
+
+const sha = (...parts) => {
+  const h = createHash("sha256");
+  for (const p of parts) h.update(p);
+  return h.digest();
+};
+export const fileHash = (bytes) => sha(bytes).toString("hex");
+
+// What goes on the ledger: a salted fingerprint. The salt travels with the evidence.
+export const commitment = (salt, bytes) => sha("evidence:v1", salt, sha(bytes)).toString("hex");
+
+// One root for many files. Leaves and branches are hashed differently on purpose.
+const leaf = (f) => sha(Buffer.from([0]), sha(f.path), sha(f.salt), sha(f.bytes));
+const node = (a, b) => sha(Buffer.from([1]), a, b);
+export function manifest(files) {
+  const levels = [files.map(leaf)];
+  while (levels.at(-1).length > 1) {
+    const l = levels.at(-1), up = [];
+    for (let i = 0; i < l.length; i += 2) up.push(i + 1 < l.length ? node(l[i], l[i + 1]) : l[i]);
+    levels.push(up);
+  }
+  return {
+    count: files.length,
+    root: sha("manifest:v1", String(files.length), levels.at(-1)[0]).toString("hex"),
+    proof(i) {
+      const p = [];
+      for (const l of levels.slice(0, -1)) {
+        if ((i ^ 1) < l.length) p.push({ left: (i & 1) === 1, hash: l[i ^ 1] });
+        i >>= 1;
+      }
+      return p;
+    },
+  };
+}
+export function verify(file, proof, count, root) {
+  const top = proof.reduce((h, s) => (s.left ? node(s.hash, h) : node(h, s.hash)), leaf(file));
+  return sha("manifest:v1", String(count), top).toString("hex") === root;
+}
+
+// Late registration and silent handoffs are findings for a person, not automatic failures.
+export function findings(items, now, { registerWithin, receiveWithin }) {
+  const out = [];
+  for (const i of items) {
+    if (i.registeredAt - i.collectedAt > registerWithin) out.push([i.id, "registered late"]);
+    if (i.offeredAt && now - i.offeredAt > receiveWithin) out.push([i.id, "receipt missing"]);
+  }
+  return out;
+}

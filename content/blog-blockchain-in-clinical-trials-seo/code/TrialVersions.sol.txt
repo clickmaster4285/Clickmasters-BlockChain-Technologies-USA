@@ -1,0 +1,190 @@
+// SPDX-License-Identifier: MIT
+pragma solidity 0.8.28;
+
+/// Teaching example, not audited and not validated for clinical use.
+/// One contract per trial. It holds fingerprints and version history, never participant data.
+contract TrialVersions {
+    enum Role { None, Sponsor, EthicsBoard, Site }
+
+    // Flags on a record. A record is never refused because something went wrong in real life.
+    uint8 public constant WRONG_VERSION = 1;
+    uint8 public constant NO_VALID_CONSENT = 2;
+    uint8 public constant AFTER_WITHDRAWAL = 4;
+
+    struct Version {
+        bytes32 protocol;      // fingerprint of the protocol file
+        bytes32 consentForm;   // fingerprint of the consent form file
+        bool newConsentNeeded; // people already in the trial must consent again
+        bool urgent;           // removes an immediate hazard, may start before board approval
+        uint64 publishedAt;
+    }
+    struct Activation {
+        uint32 version;
+        uint64 from;
+        bytes32 training;
+    }
+    struct Consent {
+        uint32 version;
+        uint64 signedAt;
+    }
+    struct Entry {
+        address site;
+        bytes32 participant;   // salted fingerprint, not a name or a trial number
+        bytes32 data;          // salted fingerprint of the record in the clinical system
+        bytes32 reason;        // why it was corrected
+        uint64 happenedAt;     // time stated by the site
+        uint64 recordedAt;     // time set by the ledger
+        uint32 usedVersion;
+        uint8 flags;
+        uint256 corrects;      // earlier entry, 0 for a first entry
+        uint256 correctedBy;   // later entry, 0 while this one is current
+    }
+
+    address public immutable governance;
+    mapping(address => Role) public roleOf;
+    mapping(address => address) public boardOf;       // site => ethics board
+    Version[] private versions;                       // index 0 is unused
+    mapping(address => mapping(uint32 => bytes32)) public approvalOf;
+    mapping(address => Activation[]) private activations;
+    mapping(address => mapping(bytes32 => Consent[])) private consents;
+    mapping(address => mapping(bytes32 => uint64)) public withdrawnAt;
+    Entry[] private entries;                          // index 0 is unused
+
+    event Published(uint32 indexed version, bytes32 protocol, bytes32 consentForm, bool newConsentNeeded, bool urgent);
+    event Approved(address indexed site, uint32 indexed version, bytes32 decision);
+    event Activated(address indexed site, uint32 indexed version, bytes32 training, bool beforeApproval);
+    event Consented(address indexed site, bytes32 indexed participant, uint32 version);
+    event Withdrawn(address indexed site, bytes32 indexed participant, uint64 at);
+    event Recorded(uint256 indexed id, address indexed site, uint8 flags, uint256 corrects);
+
+    error NotAllowed();
+    error BadInput();
+    error NotApproved();
+    error NotTheActiveVersion();
+    error AlreadyCorrected();
+    error SameData();
+
+    constructor(address _governance) {
+        governance = _governance;
+        versions.push();
+        entries.push();
+    }
+
+    modifier only(Role r) {
+        if (roleOf[msg.sender] != r) revert NotAllowed();
+        _;
+    }
+
+    function setRole(address who, Role r) external {
+        if (msg.sender != governance) revert NotAllowed();
+        roleOf[who] = r;
+    }
+
+    function setBoard(address site, address board) external {
+        if (msg.sender != governance) revert NotAllowed();
+        if (roleOf[site] != Role.Site || roleOf[board] != Role.EthicsBoard) revert BadInput();
+        boardOf[site] = board;
+    }
+
+    // ---- versions -------------------------------------------------------
+
+    function publish(bytes32 protocol, bytes32 consentForm, bool newConsentNeeded, bool urgent) external only(Role.Sponsor) returns (uint32 v) {
+        if (protocol == 0 || consentForm == 0) revert BadInput();
+        v = uint32(versions.length);
+        versions.push(Version(protocol, consentForm, newConsentNeeded, urgent, uint64(block.timestamp)));
+        emit Published(v, protocol, consentForm, newConsentNeeded, urgent);
+    }
+
+    /// The board records its decision for one site and one version.
+    function approve(address site, uint32 v, bytes32 decision) external {
+        if (boardOf[site] != msg.sender) revert NotAllowed();
+        if (v == 0 || v >= versions.length || decision == 0 || approvalOf[site][v] != 0) revert BadInput();
+        approvalOf[site][v] = decision;
+        emit Approved(site, v, decision);
+    }
+
+    /// The site starts using a version after approval and training.
+    function activate(uint32 v, bytes32 training) external only(Role.Site) {
+        if (v <= activeVersion(msg.sender) || v >= versions.length || training == 0) revert BadInput();
+        bool approved = approvalOf[msg.sender][v] != 0;
+        if (!approved && !versions[v].urgent) revert NotApproved();
+        activations[msg.sender].push(Activation(v, uint64(block.timestamp), training));
+        emit Activated(msg.sender, v, training, !approved);
+    }
+
+    function activeVersion(address site) public view returns (uint32) {
+        uint256 n = activations[site].length;
+        return n == 0 ? 0 : activations[site][n - 1].version;
+    }
+
+    /// Which version was in force at this site at a given time?
+    function versionAt(address site, uint64 time) public view returns (uint32) {
+        for (uint256 i = activations[site].length; i > 0; i--) {
+            if (activations[site][i - 1].from <= time) return activations[site][i - 1].version;
+        }
+        return 0;
+    }
+
+    // ---- consent --------------------------------------------------------
+
+    /// A new consent can only use the form that is active at the site today.
+    function recordConsent(bytes32 participant, uint32 v) external only(Role.Site) {
+        if (participant == 0 || withdrawnAt[msg.sender][participant] != 0) revert BadInput();
+        if (v == 0 || v != activeVersion(msg.sender)) revert NotTheActiveVersion();
+        consents[msg.sender][participant].push(Consent(v, uint64(block.timestamp)));
+        emit Consented(msg.sender, participant, v);
+    }
+
+    function recordWithdrawal(bytes32 participant) external only(Role.Site) {
+        if (consents[msg.sender][participant].length == 0 || withdrawnAt[msg.sender][participant] != 0) revert BadInput();
+        withdrawnAt[msg.sender][participant] = uint64(block.timestamp);
+        emit Withdrawn(msg.sender, participant, uint64(block.timestamp));
+    }
+
+    /// Did this person have a consent that covers the version in force at that time?
+    function consentCovers(address site, bytes32 participant, uint64 time) public view returns (bool) {
+        uint32 inForce = versionAt(site, time);
+        uint32 needed = 1;
+        for (uint32 v = inForce; v > 0; v--) {
+            if (versions[v].newConsentNeeded) { needed = v; break; }
+        }
+        Consent[] storage list = consents[site][participant];
+        for (uint256 i = list.length; i > 0; i--) {
+            if (list[i - 1].signedAt <= time) return list[i - 1].version >= needed;
+        }
+        return false;
+    }
+
+    // ---- records --------------------------------------------------------
+
+    function record(bytes32 participant, bytes32 data, uint64 happenedAt, uint32 usedVersion) external only(Role.Site) returns (uint256) {
+        if (participant == 0 || data == 0 || happenedAt > block.timestamp) revert BadInput();
+        return _add(participant, data, happenedAt, usedVersion, 0, 0);
+    }
+
+    /// A correction is a new entry with a reason. The first entry stays readable.
+    function correct(uint256 id, bytes32 data, bytes32 reason) external only(Role.Site) returns (uint256 next) {
+        if (id == 0 || id >= entries.length || data == 0 || reason == 0) revert BadInput();
+        Entry storage old = entries[id];
+        if (old.site != msg.sender) revert NotAllowed();
+        if (old.correctedBy != 0) revert AlreadyCorrected();
+        if (old.data == data) revert SameData();
+        next = _add(old.participant, data, old.happenedAt, old.usedVersion, id, reason);
+        old.correctedBy = next;
+    }
+
+    function _add(bytes32 participant, bytes32 data, uint64 happenedAt, uint32 used, uint256 corrects, bytes32 reason) private returns (uint256 id) {
+        uint8 flags;
+        if (used == 0 || used != versionAt(msg.sender, happenedAt)) flags |= WRONG_VERSION;
+        if (!consentCovers(msg.sender, participant, happenedAt)) flags |= NO_VALID_CONSENT;
+        uint64 left = withdrawnAt[msg.sender][participant];
+        if (left != 0 && happenedAt >= left) flags |= AFTER_WITHDRAWAL;
+        id = entries.length;
+        entries.push(Entry(msg.sender, participant, data, reason, happenedAt, uint64(block.timestamp), used, flags, corrects, 0));
+        emit Recorded(id, msg.sender, flags, corrects);
+    }
+
+    function getVersion(uint32 v) external view returns (Version memory) { return versions[v]; }
+    function getEntry(uint256 id) external view returns (Entry memory) { return entries[id]; }
+    function getActivations(address site) external view returns (Activation[] memory) { return activations[site]; }
+}

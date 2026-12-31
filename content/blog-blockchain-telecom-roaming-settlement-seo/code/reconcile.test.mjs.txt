@@ -1,0 +1,54 @@
+import test from "node:test"; import assert from "node:assert/strict";
+import { aggregate, billingMonth, localMonth, reconcile, daysThatDiffer, payable, fingerprint, plainHash, euros } from "./reconcile.mjs";
+// Alba = home operator, Borea = visited operator. Rates in ten-thousandths of a euro.
+const albaR1 = { data: { units: 40_380_000, rate: 20 }, voice: { units: 610_000, rate: 280 }, sms: { units: 96_250, rate: 100 } };
+const boreaR1 = { data: { units: 41_200_000, rate: 20 }, voice: { units: 610_000, rate: 300 }, sms: { units: 96_400, rate: 100 } };
+const sum = (l, k) => l.reduce((s, x) => s + x[k], 0n);
+test("E1 round 1: data gap and rate conflict go to review, SMS is within tolerance", () => {
+  const l = reconcile(albaR1, boreaR1, 50); const g = Object.fromEntries(l.map((x) => [x.line, x]));
+  assert.deepEqual(g.data.reasons, ["usage"]); assert.deepEqual(g.voice.reasons, ["rate"]); assert.equal(g.sms.status, "within tolerance");
+  assert.equal(euros(sum(l, "claimed")), "101,664.00"); assert.equal(euros(sum(l, "expected")), "98,802.50");
+  assert.equal(euros(g.data.difference), "1,640.00"); assert.equal(euros(g.voice.difference), "1,220.00"); assert.equal(euros(g.sms.difference), "1.50");
+  assert.throws(() => payable(l), /open exceptions/);
+});
+test("E2 round 2 after one correction on each side: 100,444.00, less 50,000.00 the other way = 50,444.00", () => {
+  const l = reconcile({ ...albaR1, data: { units: 41_200_000, rate: 20 } }, { ...boreaR1, voice: { units: 610_000, rate: 280 } }, 50);
+  const back = reconcile({ data: { units: 25_000_000, rate: 20 } }, { data: { units: 25_000_000, rate: 20 } }, 50);
+  assert.equal(euros(payable(l)), "100,444.00"); assert.equal(euros(payable(back)), "50,000.00"); assert.equal(euros(payable(l) - payable(back)), "50,444.00");
+});
+test("E3 daily totals point to the missing file of 18 March", () => {
+  const rec = (d, u) => ({ id: "r" + d, service: "data", start: `2027-03-${d}T10:00:00+02:00`, units: u });
+  const v = aggregate([rec(17, 800), rec(18, 820), rec(19, 790)], "2027-03"), h = aggregate([rec(17, 800), rec(19, 790)], "2027-03");
+  assert.deepEqual(daysThatDiffer(h.days, v.days), ["data|2027-03-18"]);
+});
+test("E4 a session at 00:30 on 1 April local time belongs to March in UTC", () => {
+  const s = "2027-04-01T00:30:00+02:00"; assert.equal(localMonth(s), "2027-04"); assert.equal(billingMonth(s), "2027-03");
+});
+test("E5 a repeated record is reported and counted once", () => {
+  const r = { id: "x1", service: "data", start: "2027-03-05T10:00:00+02:00", units: 500 }; const a = aggregate([r, r], "2027-03");
+  assert.deepEqual(a.duplicates, ["x1"]); assert.equal(a.days.get("data|2027-03-05"), 500);
+});
+test("E6 a service only one side has is reviewed, never treated as zero", () => {
+  assert.deepEqual(reconcile({}, { sms: { units: 5, rate: 1 } }, 50)[0].reasons, ["missing at home"]);
+});
+test("E7 tolerance edge: 0.50% passes, one unit more does not", () => {
+  assert.equal(reconcile({ d: { units: 99_500, rate: 1 } }, { d: { units: 100_000, rate: 1 } }, 50)[0].status, "within tolerance");
+  assert.equal(reconcile({ d: { units: 99_499, rate: 1 } }, { d: { units: 100_000, rate: 1 } }, 50)[0].status, "review");
+});
+test("E8 a rate conflict is reviewed even when usage matches exactly", () => {
+  assert.equal(reconcile({ d: { units: 10, rate: 1 } }, { d: { units: 10, rate: 2 } }, 10000)[0].status, "review");
+});
+test("E9 FALSE BUT ACCEPTED: usage inflated by 10% matches when the home side only copies the visited file", () => {
+  const inflated = { data: { units: 45_320_000, rate: 20 } }; const copied = structuredClone(inflated);
+  const l = reconcile(copied, inflated, 50); assert.equal(l[0].status, "match"); assert.equal(euros(payable(l)), "90,640.00");
+});
+test("E10 the same inflation is caught when the home side measured for itself", () => {
+  assert.deepEqual(reconcile({ data: { units: 41_200_000, rate: 20 } }, { data: { units: 45_320_000, rate: 20 } }, 50)[0].reasons, ["usage"]);
+});
+test("E11 an unsalted total can be guessed; a salted one cannot be checked without the salt", () => {
+  const target = plainHash({ sms: 96400 }); let found; for (let i = 0; i < 200_000 && !found; i++) if (plainHash({ sms: i }) === target) found = i;
+  assert.equal(found, 96400); assert.notEqual(fingerprint({ sms: 96400 }, "salt-a"), fingerprint({ sms: 96400 }, "salt-b"));
+});
+test("E12 field order does not change a fingerprint, one unit does", () => {
+  assert.equal(fingerprint({ a: 1, b: 2 }, "s"), fingerprint({ b: 2, a: 1 }, "s")); assert.notEqual(fingerprint({ a: 1 }, "s"), fingerprint({ a: 2 }, "s"));
+});

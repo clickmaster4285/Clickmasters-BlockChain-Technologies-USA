@@ -1565,6 +1565,435 @@ export const blogs: BlogMeta[] = [
     ],
   },
   {
+    slug: "blockchain-academic-credential-verification",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-30",
+    readMinutes: 15,
+    excerpt:
+      "How universities can issue, check, correct and revoke digital diplomas, and keep them verifiable after a stolen key or a school closure.",
+    related: [
+      "enterprise-blockchain-integration",
+      "how-decentralized-identity-works",
+      "blockchain-digital-evidence-chain-of-custody",
+    ],
+    editorialNote:
+      "How this guide was checked: on 30 December 2026 we ran 21 tests on the example award registry (Solidity 0.8.28) and the credential tools (Node.js) on a local network. Statements about standards and rules were compared with the sources listed at the end. The university and graduates are fictional, the code is not audited or a conformant W3C implementation, and this is not legal advice.",
+    services: [
+      {
+        label: "Smart Contract Development",
+        href: "/services/smart-contract-development",
+        desc: "Contract design, testing and deployment.",
+      },
+      {
+        label: "Enterprise Blockchain Solutions",
+        href: "/services/enterprise-blockchain-solutions",
+        desc: "Permissioned networks, private data and integration.",
+      },
+      {
+        label: "Blockchain Consulting",
+        href: "/services/blockchain-consulting",
+        desc: "Deciding whether a shared ledger is worth its cost.",
+      },
+    ],
+  },
+  {
+    slug: "blockchain-in-clinical-trials",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-30",
+    readMinutes: 16,
+    excerpt:
+      "How sponsors, CROs and research sites can prove which protocol and consent version applied on any day, and why an unchanged record can still be wrong.",
+    related: [
+      "patient-consent-management-blockchain",
+      "permissioned-blockchain-governance-hyperledger-fabric",
+      "enterprise-blockchain-integration",
+    ],
+    editorialNote:
+      "How this guide was checked: on 30 December 2026 we ran 24 tests on the example trial contract (Solidity 0.8.28) and the record comparison tool (Node.js) on a local network. Statements about clinical trial rules and pilots were compared with the sources listed at the end; for the Tufts study we read the free preprint in full and the abstract of the final version. The trial, sites and readings are fictional, the code is not audited or validated for clinical use, and this is not legal or regulatory advice.",
+    services: [
+      {
+        label: "Pharmaceutical Blockchain Development",
+        href: "/services/blockchain-development-pharmaceutical",
+        desc: "Shared records for pharmaceutical companies.",
+      },
+      {
+        label: "Healthcare Data Exchange",
+        href: "/services/healthcare-data-exchange-blockchain",
+        desc: "Consent and audit records between organizations.",
+      },
+      {
+        label: "Enterprise Blockchain Solutions",
+        href: "/services/enterprise-blockchain-solutions",
+        desc: "Permissioned networks, private data and integration.",
+      },
+    ],
+  },
+  {
+    slug: "blockchain-e-tendering-system",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-30",
+    readMinutes: 14,
+    excerpt:
+      "How to design an e-tendering platform where nobody can open bids early, every bid is accounted for, and people still make the award decision.",
+    related: [
+      "blockchain-grant-milestone-verification",
+      "permissioned-blockchain-governance-hyperledger-fabric",
+      "how-decentralized-identity-works",
+    ],
+    editorialNote:
+      "How this guide was checked: on 30 December 2026 we ran 22 tests on the example tender contract (Solidity 0.8.28) and the bid-sealing tool (Node.js) on a local network. Statements about tender rules and the Colombia, Peru and India projects were compared with the sources listed at the end. The suppliers and prices are fictional, the code is not audited, and this is not legal advice.",
+    services: [
+      {
+        label: "Enterprise Blockchain Solutions",
+        href: "/services/enterprise-blockchain-solutions",
+        desc: "Permissioned networks, private data and integration.",
+      },
+      {
+        label: "Hyperledger Fabric Network Setup",
+        href: "/services/hyperledger-fabric-network-setup",
+        desc: "Certificate authorities, peers, ordering and channels.",
+      },
+      {
+        label: "Smart Contract Development",
+        href: "/services/smart-contract-development",
+        desc: "Tender rules, approvals and tests.",
+      },
+    ],
+  },
+  {
+    slug: "blockchain-land-registry-development",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-30",
+    readMinutes: 15,
+    excerpt:
+      "How land registries can modernize deeds, parcels, transfers and corrections with a shared ledger, and why a valid record is not the same as legal ownership.",
+    related: [
+      "blockchain-property-records",
+      "enterprise-blockchain-integration",
+      "how-decentralized-identity-works",
+    ],
+    editorialNote:
+      "How this guide was checked: on 30 December 2026 we ran 21 tests on the example registry contract (Solidity 0.8.28) and the record checker (Node.js) on a local network. Statements about registry projects, land law and privacy were compared with the sources listed at the end; for ISO 19152-2 we used the published summary, because the full standard is sold by ISO. The parcels and records are fictional, the code is not audited, and this is not legal advice.",
+    services: [
+      {
+        label: "Enterprise Blockchain Solutions",
+        href: "/services/enterprise-blockchain-solutions",
+        desc: "Permissioned networks, private data and integration.",
+      },
+      {
+        label: "Enterprise Blockchain Governance",
+        href: "/services/enterprise-blockchain-governance",
+        desc: "Membership, approval rights and change control.",
+      },
+      {
+        label: "Blockchain Consulting",
+        href: "/services/blockchain-consulting",
+        desc: "Deciding whether a shared ledger is worth its cost.",
+      },
+    ],
+  },
+  {
+    slug: "blockchain-telecom-roaming-settlement",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-30",
+    readMinutes: 15,
+    excerpt:
+      "How mobile operators can match roaming usage, fix billing differences and approve wholesale payments with a shared ledger, and what a ledger cannot prove.",
+    related: [
+      "interbank-reconciliation-permissioned-blockchain",
+      "enterprise-blockchain-integration",
+      "permissioned-blockchain-governance-hyperledger-fabric",
+    ],
+    editorialNote:
+      "How this guide was checked: on 30 December 2026 we ran 25 tests on the example settlement ledger (Solidity 0.8.28) and the reconciliation tool (Node.js) on a local network. Statements about TAP, 5G charging and GSMA's blockchain work were compared with the sources listed at the end; BCE points come from published summaries, because we could not open the full GSMA specifications. The operators are fictional, the code is not audited, and this is not legal advice.",
+    services: [
+      {
+        label: "Enterprise Blockchain Solutions",
+        href: "/services/enterprise-blockchain-solutions",
+        desc: "Permissioned networks, private data and integration.",
+      },
+      {
+        label: "Hyperledger Fabric Network Setup",
+        href: "/services/hyperledger-fabric-network-setup",
+        desc: "Certificate authorities, peers, ordering and channels.",
+      },
+      {
+        label: "Blockchain Consulting",
+        href: "/services/blockchain-consulting",
+        desc: "Deciding whether a shared ledger is worth its cost.",
+      },
+    ],
+  },
+  {
+    slug: "blockchain-trade-finance-letter-of-credit-automation",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-30",
+    readMinutes: 15,
+    excerpt:
+      "Which letter of credit steps software can automate, how digital trade documents are checked, and which decisions must stay with the bank.",
+    related: [
+      "enterprise-blockchain-integration",
+      "blockchain-consortium-governance-for-banks",
+      "interbank-reconciliation-permissioned-blockchain",
+    ],
+    editorialNote:
+      "How this guide was checked: on 30 December 2026 we ran 27 tests on the example letter of credit ledger (Solidity 0.8.28) and the document tools (Node.js) on a local network. Statements about rules and laws were compared with the sources listed at the end; UCP 600 points come from published summaries, because the full text is sold by the ICC. The shipment and companies are fictional, the code is not audited, and this is not legal advice.",
+    services: [
+      {
+        label: "Smart Contract Development",
+        href: "/services/smart-contract-development",
+        desc: "Contract design, testing and deployment.",
+      },
+      {
+        label: "Enterprise Blockchain Solutions",
+        href: "/services/enterprise-blockchain-solutions",
+        desc: "Permissioned networks, private data and integration.",
+      },
+      {
+        label: "Blockchain for Banks",
+        href: "/services/enterprise-blockchain-banking",
+        desc: "Settlement, reconciliation and integration projects.",
+      },
+    ],
+  },
+  {
+    slug: "blockchain-aviation-maintenance-records-mro",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-30",
+    readMinutes: 15,
+    excerpt:
+      "How a shared ledger can keep aircraft part histories, life cycles and release certificates consistent, with a tested example and its limits.",
+    related: [
+      "enterprise-blockchain-integration",
+      "permissioned-blockchain-governance-hyperledger-fabric",
+      "medical-device-traceability-data-validation",
+    ],
+    editorialNote:
+      "How this guide was checked: on 30 December 2026 we ran 27 tests on the example component ledger (Solidity 0.8.28) and the record-checking tools (Node.js) on a local network. Statements about aviation rules were compared with the official sources listed at the end. The example part and companies are fictional, the code is not audited or approved for aviation use, and this is not airworthiness advice.",
+    services: [
+      {
+        label: "Smart Contract Development",
+        href: "/services/smart-contract-development",
+        desc: "Contract design, testing and deployment.",
+      },
+      {
+        label: "Enterprise Blockchain Solutions",
+        href: "/services/enterprise-blockchain-solutions",
+        desc: "Permissioned networks, private data and integration.",
+      },
+      {
+        label: "Blockchain Consulting",
+        href: "/services/blockchain-consulting",
+        desc: "Deciding whether a shared ledger is worth its cost.",
+      },
+    ],
+  },
+  {
+    slug: "blockchain-intellectual-property-patent-management",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-30",
+    readMinutes: 15,
+    excerpt:
+      "How a shared ledger can track invention records, patent assignments and license conflicts, with a tested example and clear legal limits.",
+    related: [
+      "blockchain-digital-evidence-chain-of-custody",
+      "how-decentralized-identity-works",
+      "nft-royalty-smart-contracts",
+    ],
+    editorialNote:
+      "How this guide was checked: on 30 December 2026 we ran 26 tests on the example patent ledger (Solidity 0.8.28) and the comparison and royalty tools (Node.js) on a local network. Statements about patent law and registers were compared with the official sources listed at the end. The example companies and licenses are fictional, the code is not audited, and this is not legal advice.",
+    services: [
+      {
+        label: "Smart Contract Development",
+        href: "/services/smart-contract-development",
+        desc: "Contract design, testing and deployment.",
+      },
+      {
+        label: "Enterprise Blockchain Solutions",
+        href: "/services/enterprise-blockchain-solutions",
+        desc: "Permissioned networks, private data and integration.",
+      },
+      {
+        label: "Blockchain Consulting",
+        href: "/services/blockchain-consulting",
+        desc: "Deciding whether a shared ledger is worth its cost.",
+      },
+    ],
+  },
+  {
+    slug: "blockchain-construction-project-management",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-30",
+    readMinutes: 15,
+    excerpt:
+      "How a shared ledger can track milestone approvals, retainage, change orders and subcontractor payments, with a tested example and its limits.",
+    related: [
+      "blockchain-grant-milestone-verification",
+      "enterprise-blockchain-integration",
+      "smart-contract-testing-before-deployment",
+    ],
+    editorialNote:
+      "How this guide was checked: on 30 December 2026 we ran 24 tests on the example progress and payment contract (Solidity 0.8.28) and the payment calculations (Node.js) on a local network. Statements about payment rules, change orders and standards were compared with the sources listed at the end. The example project is fictional, the code is not audited, and this is not legal advice.",
+    services: [
+      {
+        label: "Smart Contract Development",
+        href: "/services/smart-contract-development",
+        desc: "Contract design, testing and deployment.",
+      },
+      {
+        label: "Enterprise Blockchain Solutions",
+        href: "/services/enterprise-blockchain-solutions",
+        desc: "Permissioned networks, private data and integration.",
+      },
+      {
+        label: "Blockchain Consulting",
+        href: "/services/blockchain-consulting",
+        desc: "Deciding whether a shared ledger is worth its cost.",
+      },
+    ],
+  },
+  {
+    slug: "blockchain-digital-evidence-chain-of-custody",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-30",
+    readMinutes: 15,
+    excerpt:
+      "How to design a blockchain digital evidence system: fingerprints, custody transfers, access, storage and verification, with tested examples.",
+    related: [
+      "how-decentralized-identity-works",
+      "break-glass-access-healthcare-data-exchange",
+      "smart-contract-testing-before-deployment",
+    ],
+    editorialNote:
+      "How this guide was checked: on 30 December 2026 we ran 19 tests on the example custody contract (Solidity 0.8.28) and the fingerprint rules (Node.js 24) on a local network. Statements about forensic practice were compared with the NIST, SWGDE and court rule sources listed at the end. The example cases are fictional, the code is not audited, and this is not legal advice.",
+    services: [
+      {
+        label: "Smart Contract Development",
+        href: "/services/smart-contract-development",
+        desc: "Contract design, testing and deployment.",
+      },
+      {
+        label: "Enterprise Blockchain Solutions",
+        href: "/services/enterprise-blockchain-solutions",
+        desc: "Permissioned networks, private data and integration.",
+      },
+      {
+        label: "Blockchain Advisory and Security",
+        href: "/services/blockchain-advisory-security",
+        desc: "Design review, threat models and audit readiness.",
+      },
+    ],
+  },
+  {
+    slug: "blockchain-automotive-vehicle-history-management",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-30",
+    readMinutes: 15,
+    excerpt:
+      "How to design a blockchain vehicle history: signed repairs, VIN limits, odometer conflicts, ownership transfers and privacy, with tested examples.",
+    related: [
+      "blockchain-digital-product-passport-development",
+      "how-decentralized-identity-works",
+      "enterprise-blockchain-integration",
+    ],
+    editorialNote:
+      "How this guide was checked: on 30 December 2026 we ran 19 tests on the example contract (Solidity 0.8.28) and the VIN and mileage rules (Node.js 24) on a local network. Statements about US and EU rules were compared with the sources listed at the end. The example cars are fictional, the code is not audited, and this is not legal advice.",
+    services: [
+      {
+        label: "Smart Contract Development",
+        href: "/services/smart-contract-development",
+        desc: "Contract design, testing and deployment.",
+      },
+      {
+        label: "Enterprise Blockchain Solutions",
+        href: "/services/enterprise-blockchain-solutions",
+        desc: "Permissioned networks, private data and integration.",
+      },
+      {
+        label: "Blockchain Engineering",
+        href: "/services/blockchain-engineering",
+        desc: "Contracts, integrations and operations.",
+      },
+    ],
+  },
+  {
+    slug: "blockchain-renewable-energy-trading-certificates",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-30",
+    readMinutes: 15,
+    excerpt:
+      "How to design a blockchain energy trading platform: meter data, local trades, settlement and renewable certificates, with a tested example.",
+    related: [
+      "tokenized-carbon-credits",
+      "permissioned-blockchain-governance-hyperledger-fabric",
+      "enterprise-blockchain-integration",
+    ],
+    editorialNote:
+      "How this guide was checked: on 30 December 2026 we ran 14 tests on the example market engine (Node.js 24) and certificate contract (Solidity 0.8.28) on a local network. Statements about certificates, meter data and tracking systems were compared with the EPA, FTC, California, PJM and GHG Protocol sources listed at the end. The four-member market is fictional, the code is not audited, and this is not legal advice.",
+    services: [
+      {
+        label: "Smart Contract Development",
+        href: "/services/smart-contract-development",
+        desc: "Contract design, testing and deployment.",
+      },
+      {
+        label: "Enterprise Blockchain Solutions",
+        href: "/services/enterprise-blockchain-solutions",
+        desc: "Permissioned networks, private data and integration.",
+      },
+      {
+        label: "Blockchain Consulting",
+        href: "/services/blockchain-consulting",
+        desc: "Feasibility checks before you build.",
+      },
+    ],
+  },
+  {
+    slug: "blockchain-insurance-claims-automation",
+    category: "Guides",
+    author: "ClickMasters Blockchain Team",
+    datePublished: "2026-12-30",
+    readMinutes: 19,
+    excerpt:
+      "How to design blockchain insurance claims automation: policy contracts, evidence, oracles, human review and safe payouts, with a tested example.",
+    related: [
+      "enterprise-blockchain-integration",
+      "how-decentralized-identity-works",
+      "solidity-access-control",
+    ],
+    editorialNote:
+      "How this guide was checked: on 30 December 2026 we ran 24 tests on the example contract (Solidity 0.8.28) and intake rules (Node.js 24) on a local network. Statements about US rules were compared with the published California regulations, OFAC guidance and a law firm's November 2026 summary. The worked example is fictional, the code is not audited, and this is not legal advice.",
+    services: [
+      {
+        label: "Smart Contract Development",
+        href: "/services/smart-contract-development",
+        desc: "Contract design, testing and deployment.",
+      },
+      {
+        label: "Enterprise Blockchain Solutions",
+        href: "/services/enterprise-blockchain-solutions",
+        desc: "Permissioned networks, private data and integration.",
+      },
+      {
+        label: "Blockchain Consulting",
+        href: "/services/blockchain-consulting",
+        desc: "Feasibility checks before you build.",
+      },
+    ],
+  },
+  {
     slug: "blockchain-digital-product-passport-development",
     category: "Guides",
     author: "ClickMasters Blockchain Team",

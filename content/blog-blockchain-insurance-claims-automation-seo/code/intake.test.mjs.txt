@@ -1,0 +1,9 @@
+import test from 'node:test';import assert from 'node:assert/strict';import{plain,lossFingerprint as f,candidateFingerprints as cf,triage}from'./intake.mjs';
+const loss={vin:'1HGCM82633A004352',lossDate:'2026-09-14',peril:'collision'};
+test('18 plain hash of a 7-digit policy number is recovered by counting',()=>{const t=plain('PN-0482913');let i=0;while(plain('PN-'+String(i).padStart(7,'0'))!==t)i++;console.log('GUESSES',i+1);assert.equal(i,482913)});
+test('19 formatting differences still match; a different key does not',()=>{assert.equal(f(loss,'k'),f({...loss,vin:'1hgcm-82633 a004352',peril:'Collision'},'k'));assert.notEqual(f(loss,'k'),f(loss,'k2'))});
+test('20 one day apart: exact fingerprint misses, neighbouring dates match',()=>{const o={...loss,lossDate:'2026-09-15'};assert.notEqual(f(loss,'k'),f(o,'k'));assert.ok(cf(o,'k').includes(f(loss,'k')))});
+test('21 a member with the shared key can test guesses about another member',()=>{const seen=new Set([f(loss,'shared')]);let hit;for(let d=0;d<365&&!hit;d++){const x=new Date(Date.UTC(2026,0,1+d)).toISOString().slice(0,10);if(seen.has(f({...loss,lossDate:x},'shared')))hit=x}assert.equal(hit,'2026-09-14')});
+const pol={start:'2026-01-01',end:'2027-01-01',perils:['glass'],deductible:100},r={requiredDocuments:['PHOTO','INVOICE'],autoApproveLimit:1500},c={lossDate:'2026-09-14',peril:'glass',documents:['PHOTO','INVOICE'],amount:640,injury:false};
+test('22 routine glass claim approved net of deductible',()=>assert.deepEqual(triage(c,pol,r),{route:'approve',amount:540,reasons:[]}));
+test('23 every failed rule escalates with reasons and none denies',()=>{const x=triage({...c,lossDate:'2027-02-01',documents:[],amount:9000,injury:true,duplicateFlag:true},pol,r);assert.equal(x.route,'review');assert.equal(x.reasons.length,6);for(const y of [{amount:50},{peril:'theft'}])assert.equal(triage({...c,...y},pol,r).route,'review')});

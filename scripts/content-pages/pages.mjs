@@ -4659,6 +4659,473 @@ export const PAGES = [
     ],
   },
   {
+    key: "blog-blockchain-academic-credential-verification",
+    source:
+      "blog-blockchain-academic-credential-verification-seo/11-page-content.md",
+    h1: "Blockchain Credential Verification",
+    path: "/blogs/blockchain-academic-credential-verification",
+    navLabel: "Blockchain Credential Verification",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Blockchain Credential Verification: Diplomas",
+      description:
+        "How blockchain credential verification works for digital diplomas and transcripts: issuing, checking, correcting, revoking, and handling a stolen key.",
+    },
+    imageDir: "blogs/blockchain-academic-credential-verification",
+    og: "og-blockchain-academic-credential-verification.webp",
+    hero: {
+      file: "academic-credential-verification-architecture.webp",
+      alt: "Blockchain credential verification architecture: a university approves and signs awards, a shared registry stores issuer facts and dates, the graduate holds the diploma, and an employer checks it while records stay in the student system",
+    },
+    images: [
+      {
+        heading: "How Digital Diploma Verification Works",
+        file: "digital-diploma-verification-workflow.webp",
+        alt: "Digital diploma verification workflow in six steps: employer request, graduate consent, holder check, signature and issuer check, issue date and status check, then a decision by a person",
+      },
+      {
+        heading: "What Happens When a Signing Key Is Stolen?",
+        file: "stolen-diploma-signing-key-timeline.webp",
+        alt: "Timeline of a stolen diploma signing key: the June 2027 group stays good, the key is stolen on 1 February 2028, the June 2028 group is flagged for review, and a backdated fake fails because it is in no recorded group",
+      },
+    ],
+  },
+  {
+    key: "blog-blockchain-in-clinical-trials",
+    source: "blog-blockchain-in-clinical-trials-seo/11-page-content.md",
+    h1: "Blockchain in Clinical Trials",
+    path: "/blogs/blockchain-in-clinical-trials",
+    navLabel: "Blockchain in Clinical Trials",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Blockchain in Clinical Trials: Protocol Guide",
+      description:
+        "How blockchain in clinical trials can track protocol versions, consent forms and data corrections across sites, with tested examples and clear limits.",
+    },
+    imageDir: "blogs/blockchain-in-clinical-trials",
+    og: "og-blockchain-in-clinical-trials.webp",
+    hero: {
+      file: "blockchain-in-clinical-trials-overview.webp",
+      alt: "Blockchain in clinical trials: sponsor, ethics board, research sites and CRO share a permissioned ledger with protocol versions, approvals and keyed fingerprints, while clinical data and signed forms stay in private systems",
+    },
+    images: [
+      {
+        heading: "Architecture: What Goes on the Ledger?",
+        file: "clinical-trial-ledger-architecture.webp",
+        alt: "Clinical trial architecture: sponsor, ethics board, research sites and CRO connect to private clinical systems that hold patient data, signed forms and keys; only version numbers, decisions, dates and keyed fingerprints pass to the permissioned blockchain, which feeds a read-only audit view",
+      },
+      {
+        heading: "How a Protocol Amendment Moves Through the System",
+        file: "protocol-amendment-three-sites-timeline.webp",
+        alt: "Timeline of one protocol amendment at three fictional sites over 50 days: site A starts version 2 on day 12, site B on day 40, and site C is approved on day 20 but stays on version 1 because staff are not trained",
+      },
+    ],
+  },
+  {
+    key: "blog-blockchain-e-tendering-system",
+    source: "blog-blockchain-e-tendering-system-seo/11-page-content.md",
+    h1: "Blockchain E-Tendering System",
+    path: "/blogs/blockchain-e-tendering-system",
+    navLabel: "Blockchain E-Tendering System",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Blockchain E-Tendering System: Sealed Bids",
+      description:
+        "How a blockchain e-tendering system keeps bids sealed: split keys, late and copied bids, supplier checks, evaluation and complaints, with tested examples.",
+    },
+    imageDir: "blogs/blockchain-e-tendering-system",
+    og: "og-blockchain-e-tendering-system.webp",
+    hero: {
+      file: "blockchain-e-tendering-system-architecture.webp",
+      alt: "Blockchain e-tendering system architecture: supplier portal, identity and eligibility, sealing service, private storage for encrypted bids, smart contract tender rules, a permissioned ledger with fingerprints and decisions, and audit and reporting",
+    },
+    images: [
+      {
+        heading:
+          "Fingerprint, Encryption or Split Key: What Really Seals a Bid?",
+        file: "sealed-bid-split-key-opening.webp",
+        alt: "How a split key protects sealed bids: the tender opening key is divided between procurement, legal, audit, a second department and an outside observer; any two shares cannot open the bids, any three shares can",
+      },
+      {
+        heading: "The Bid Submission and Opening Process, Step by Step",
+        file: "e-tendering-bid-workflow.webp",
+        alt: "Electronic bid submission and opening workflow: publish the tender, seal the bid, submit and get a receipt, deadline passes, three key holders open the bids, each bid is compared with its fingerprint, and evaluation starts only when every bid is opened or explained",
+      },
+    ],
+  },
+  {
+    key: "blog-blockchain-land-registry-development",
+    source: "blog-blockchain-land-registry-development-seo/11-page-content.md",
+    h1: "Blockchain Land Registry Development",
+    path: "/blogs/blockchain-land-registry-development",
+    navLabel: "Blockchain Land Registry",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Blockchain Land Registry Development Guide",
+      description:
+        "How a blockchain land registry works: deeds, parcels, transfers, mortgages, corrections and data migration, with tested examples and clear legal limits.",
+    },
+    imageDir: "blogs/blockchain-land-registry-development",
+    og: "og-blockchain-land-registry-development.webp",
+    hero: {
+      file: "blockchain-land-registry-architecture.webp",
+      alt: "Blockchain land registry architecture in seven layers: users and institutions, applications, identity and permission, land and map records, a permissioned ledger with fingerprints and approvals, private document storage, and integration with outside systems",
+    },
+    images: [
+      {
+        heading: "Maps, Surveys and Parcel Numbers",
+        file: "overlapping-parcels-valid-fingerprints.webp",
+        alt: "Two neighboring land parcels, HR-1042 and HR-1043, overlap by 90 square meters although each survey file has a valid fingerprint; only a map comparison finds the conflict and sends it to a surveyor",
+      },
+      {
+        heading: "How a Property Transfer Works, Step by Step",
+        file: "land-ownership-transfer-workflow.webp",
+        alt: "Land ownership transfer workflow: the owner and buyer apply, an examiner reviews identity, mortgages and holds, a different registrar approves, the register changes, and the ledger adds a new entry while the old entry stays",
+      },
+    ],
+  },
+  {
+    key: "blog-blockchain-telecom-roaming-settlement",
+    source: "blog-blockchain-telecom-roaming-settlement-seo/11-page-content.md",
+    h1: "Blockchain Telecom Roaming Settlement",
+    path: "/blogs/blockchain-telecom-roaming-settlement",
+    navLabel: "Blockchain Roaming Settlement",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Blockchain Roaming Settlement for Telecoms",
+      description:
+        "How blockchain roaming settlement works: TAP and BCE, matching usage and rates, disputes, approvals, privacy, and a tested two-operator example.",
+    },
+    imageDir: "blogs/blockchain-telecom-roaming-settlement",
+    og: "og-blockchain-telecom-roaming-settlement.webp",
+    hero: {
+      file: "blockchain-roaming-settlement-architecture.webp",
+      alt: "Blockchain roaming settlement architecture: operator systems feed an integration layer and a reconciliation engine, a shared ledger holds fingerprints and approvals, usage files stay in private storage, and finance systems make the payment",
+    },
+    images: [
+      {
+        heading: "Five Checks That People Often Mix Up",
+        file: "roaming-usage-independent-measurement.webp",
+        alt: "Why a match is not proof of real usage: when the home operator measures usage itself, a bill inflated by 10% is flagged; when it only copies the visited operator's file, the same inflated bill matches",
+      },
+      {
+        heading:
+          "How Automated Telecom Billing Reconciliation Works, Step by Step",
+        file: "roaming-reconciliation-workflow.webp",
+        alt: "Roaming reconciliation workflow between two operators: both confirm terms, submit statement fingerprints and compare results; a match goes to two approvals and a payment instruction, while a difference becomes an exception that both sides must resolve before a new round",
+      },
+    ],
+  },
+  {
+    key: "blog-blockchain-trade-finance-letter-of-credit-automation",
+    source:
+      "blog-blockchain-trade-finance-letter-of-credit-automation-seo/11-page-content.md",
+    h1: "Blockchain Trade Finance",
+    path: "/blogs/blockchain-trade-finance-letter-of-credit-automation",
+    navLabel: "Blockchain Trade Finance",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Blockchain Trade Finance: Letters of Credit",
+      description:
+        "How blockchain trade finance can automate letter of credit steps and trade document checks, and which decisions must stay with the bank. Tested examples.",
+    },
+    imageDir: "blogs/blockchain-trade-finance-letter-of-credit-automation",
+    og: "og-blockchain-trade-finance-letter-of-credit-automation.webp",
+    hero: {
+      file: "blockchain-trade-finance-architecture.webp",
+      alt: "Blockchain trade finance architecture: exporter, importer, banks and carrier connect through an integration layer to a shared credit ledger, while documents stay in private storage and payment stays in the bank's own system",
+    },
+    images: [
+      {
+        heading: "What Smart Contracts Should Do in Trade Finance",
+        file: "blockchain-letter-of-credit-workflow.webp",
+        alt: "Blockchain letter of credit workflow: two officers issue the credit, the exporter presents documents, the ledger lists warnings and counts days, a bank examiner decides, and two officers approve the payment instruction",
+      },
+      {
+        heading: "Digital Trade Documents: What Needs to Be Checked",
+        file: "digital-trade-document-verification.webp",
+        alt: "Digital trade document verification in five separate questions: is it digital, is it unchanged, who issued it, who controls it, and has the bank authorized payment",
+      },
+    ],
+  },
+  {
+    key: "blog-blockchain-aviation-maintenance-records-mro",
+    source:
+      "blog-blockchain-aviation-maintenance-records-mro-seo/11-page-content.md",
+    h1: "Blockchain in Aviation Maintenance",
+    path: "/blogs/blockchain-aviation-maintenance-records-mro",
+    navLabel: "Blockchain in Aviation Maintenance",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Blockchain in Aviation Maintenance Records",
+      description:
+        "How blockchain in aviation supports aircraft maintenance records, FAA Form 8130-3 checks and life-limited part histories, with tested examples.",
+    },
+    imageDir: "blogs/blockchain-aviation-maintenance-records-mro",
+    og: "og-blockchain-aviation-maintenance-records-mro.webp",
+    hero: {
+      file: "blockchain-aviation-maintenance-architecture.webp",
+      alt: "Blockchain in aviation maintenance architecture in seven parts: manufacturer, airline, repair shop and supplier feed events through an integration layer to a shared component ledger, while certificates and task cards stay in document storage",
+    },
+    images: [
+      {
+        heading: "Following One Component Through Its Life",
+        file: "aircraft-component-history-cycle-count.webp",
+        alt: "Aircraft component history example: a disk starts at 0 cycles, gains 6,210 on engine A, is released by a repair shop, gains 4,985 on engine B and totals 11,195, while its paperwork says 10,195, so a query opens",
+      },
+      {
+        heading: "FAA Form 8130-3: How to Check a Release Certificate",
+        file: "aircraft-release-certificate-check.webp",
+        alt: "Aircraft release certificate check in four questions: did the issuer record it, do the fields match, is quantity left, and is it still valid; any no sends the part to quarantine and a person contacts the issuer",
+      },
+    ],
+  },
+  {
+    key: "blog-blockchain-intellectual-property-patent-management",
+    source:
+      "blog-blockchain-intellectual-property-patent-management-seo/11-page-content.md",
+    h1: "Blockchain Intellectual Property Management",
+    path: "/blogs/blockchain-intellectual-property-patent-management",
+    navLabel: "Blockchain Intellectual Property",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Blockchain Intellectual Property Management",
+      description:
+        "How blockchain intellectual property systems track invention records, patent ownership and licenses, with tested examples and clear legal limits.",
+    },
+    imageDir: "blogs/blockchain-intellectual-property-patent-management",
+    og: "og-blockchain-intellectual-property-patent-management.webp",
+    hero: {
+      file: "blockchain-ip-management-architecture.webp",
+      alt: "Blockchain intellectual property management architecture in seven parts: identity and roles, invention intake, fingerprints and timestamps, shared ledger and contracts, encrypted document vault, patent office and IP system connections, and dashboard and reports",
+    },
+    images: [
+      {
+        heading: "Patent Ownership and Assignment Records",
+        file: "patent-assignment-record-comparison.webp",
+        alt: "Patent ownership check: the signed assignment, the official patent register and the shared ledger are compared; if they match no action is needed, if the assignment is signed but not recorded it should be recorded, and if the owners differ a person investigates",
+      },
+      {
+        heading: "Smart Contract IP Licensing",
+        file: "patent-license-conflict-check.webp",
+        alt: "Patent license conflict check: an exclusive license for batteries in the US is active; a second US battery license and a worldwide battery license are refused, while a battery license for Germany and a medical license for the US are allowed",
+      },
+    ],
+  },
+  {
+    key: "blog-blockchain-construction-project-management",
+    source:
+      "blog-blockchain-construction-project-management-seo/11-page-content.md",
+    h1: "Blockchain in Construction Project Management",
+    path: "/blogs/blockchain-construction-project-management",
+    navLabel: "Blockchain in Construction",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Blockchain in Construction Management Guide",
+      description:
+        "How blockchain in construction handles milestones, retainage, change orders and subcontractor payments, with tested examples and honest limits.",
+    },
+    imageDir: "blogs/blockchain-construction-project-management",
+    og: "og-blockchain-construction-project-management.webp",
+    hero: {
+      file: "blockchain-construction-platform-architecture.webp",
+      alt: "Blockchain construction platform in seven parts: participant identity, project and work packages, document service, smart contracts, progress inspection, payment connection, and dashboard and audit reports",
+    },
+    images: [
+      {
+        heading: "Blockchain Milestone Verification in 10 Steps",
+        file: "construction-milestone-verification-workflow.webp",
+        alt: "Construction milestone verification workflow: a contractor claims 240,000 dollars of work to date and an independent inspector checks it; 200,000 is accepted and goes to the owner for approval, while 40,000 is disputed and stays open with a reason and report",
+      },
+      {
+        heading:
+          "Smart Contracts in Construction: How Payment Workflows Operate",
+        file: "construction-subcontractor-payment-status.webp",
+        alt: "Construction payment status flow: a payment is authorized by the contract, sent through the bank, received by the main contractor and passed on to the subcontractor, who confirms it; a returned bank transfer goes back to authorized because the debt remains",
+      },
+    ],
+  },
+  {
+    key: "blog-blockchain-digital-evidence-chain-of-custody",
+    source:
+      "blog-blockchain-digital-evidence-chain-of-custody-seo/11-page-content.md",
+    h1: "Blockchain Digital Evidence Management",
+    path: "/blogs/blockchain-digital-evidence-chain-of-custody",
+    navLabel: "Blockchain Digital Evidence",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Blockchain Digital Evidence Management Guide",
+      description:
+        "How blockchain digital evidence systems work: fingerprints, chain of custody, failed handoffs, off-chain storage and verification, with tested examples.",
+    },
+    imageDir: "blogs/blockchain-digital-evidence-chain-of-custody",
+    og: "og-blockchain-digital-evidence-chain-of-custody.webp",
+    hero: {
+      file: "blockchain-digital-evidence-architecture.webp",
+      alt: "Blockchain digital evidence system in seven layers: ingestion and validation, fingerprint and signing, identity and access, ledger and contracts, evidence repository, verification service, and dashboard and monitoring",
+    },
+    images: [
+      {
+        heading: "Blockchain Chain of Custody: From Collection to Disposal",
+        file: "chain-of-custody-transfer-workflow.webp",
+        alt: "Chain of custody transfer workflow: the custodian offers an item and the recipient recomputes the fingerprint; a match moves custody to the recipient, a mismatch keeps custody with the sender and goes to a reviewer, and no reply leaves custody with the sender and creates an alert",
+      },
+      {
+        heading: "How to Verify Digital Evidence",
+        file: "digital-evidence-derived-copies.webp",
+        alt: "Digital evidence copies: the original video keeps its own item number and fingerprint; a converted copy, a redacted clip and a transcript are each registered as new items with their own fingerprint, the method used and a link to the item they came from",
+      },
+    ],
+  },
+  {
+    key: "blog-blockchain-automotive-vehicle-history-management",
+    source:
+      "blog-blockchain-automotive-vehicle-history-management-seo/11-page-content.md",
+    h1: "Blockchain Vehicle History",
+    path: "/blogs/blockchain-automotive-vehicle-history-management",
+    navLabel: "Blockchain Vehicle History",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Blockchain Vehicle History Platform Guide",
+      description:
+        "How to build a blockchain vehicle history: signed repair records, VIN checks, odometer conflicts, ownership transfers and privacy, with tested examples.",
+    },
+    imageDir: "blogs/blockchain-automotive-vehicle-history-management",
+    og: "og-blockchain-automotive-vehicle-history-management.webp",
+    hero: {
+      file: "blockchain-vehicle-history-architecture.webp",
+      alt: "Blockchain vehicle history platform in seven layers: vehicle identity, participant registry, ledger and contracts, document store, access service, integration layer, and portals and history check",
+    },
+    images: [
+      {
+        heading: "Recording Maintenance and Repairs",
+        file: "vehicle-maintenance-record-verification.webp",
+        alt: "Vehicle maintenance record path: a workshop closes and signs a job, the contract checks the shop, work type, date and duplicate job number, and the entry is recorded; the invoice stays in an encrypted store, and later corrections link to the original entry",
+      },
+      {
+        heading: "Odometer Fraud: Why Simple Rules Fail",
+        file: "odometer-rollback-conflict.webp",
+        alt: "Odometer rollback example: two early readings of 98,000 and 112,000 are true, then the odometer is rolled back and three later readings of 71,000, 74,000 and 79,000 are false, so a majority rule would choose the wrong side and an inspection is needed",
+      },
+    ],
+  },
+  {
+    key: "blog-blockchain-renewable-energy-trading-certificates",
+    source:
+      "blog-blockchain-renewable-energy-trading-certificates-seo/11-page-content.md",
+    h1: "Blockchain Energy Trading Platform",
+    path: "/blogs/blockchain-renewable-energy-trading-certificates",
+    navLabel: "Blockchain Energy Trading Platform",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Blockchain Energy Trading Platform Guide",
+      description:
+        "How to design a blockchain energy trading platform: smart meter data, peer-to-peer settlement, certificates and corrections, with a tested example.",
+    },
+    imageDir: "blogs/blockchain-renewable-energy-trading-certificates",
+    og: "og-blockchain-renewable-energy-trading-certificates.webp",
+    hero: {
+      file: "blockchain-energy-trading-platform-architecture.webp",
+      alt: "Blockchain energy trading platform in seven layers: meters and gateways, data validation, market engine, settlement service, certificate service, ledger and contracts, and portals and connectors",
+    },
+    images: [
+      {
+        heading: "Peer-to-Peer Energy Market: A Worked Interval",
+        file: "peer-to-peer-energy-trade-settlement.webp",
+        alt: "Peer-to-peer energy trade in one 15-minute interval: 3.5 kWh is matched at 13.5 cents, clouds cut measured local supply to 2.7 kWh, buyers share that supply, the utility adds 0.6 kWh, and one balanced result is recorded",
+      },
+      {
+        heading: "Renewable Energy Certificate Lifecycle",
+        file: "renewable-energy-certificate-correction.webp",
+        alt: "Renewable energy certificate correction after retirement: 1,000 kWh is measured, one certificate is issued and retired, a correction removes 50 kWh, the retired certificate stays retired, and the next certificate waits until 1,050 kWh of new output is measured",
+      },
+    ],
+  },
+  {
+    key: "blog-blockchain-insurance-claims-automation",
+    source:
+      "blog-blockchain-insurance-claims-automation-seo/11-page-content.md",
+    h1: "Blockchain Insurance Claims Automation",
+    path: "/blogs/blockchain-insurance-claims-automation",
+    navLabel: "Blockchain Insurance Claims Automation",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Blockchain Insurance Claims Automation Guide",
+      description:
+        "How blockchain insurance claims automation works: policy contracts, evidence checks, oracles, human review and safe payouts, with a tested example.",
+    },
+    imageDir: "blogs/blockchain-insurance-claims-automation",
+    og: "og-blockchain-insurance-claims-automation.webp",
+    hero: {
+      file: "blockchain-insurance-claims-automation-hero.webp",
+      alt: "Blockchain insurance claims platform in seven parts: policy connector, claims intake, evidence store, verification services, oracle layer, claims contract, and payment and audit connectors",
+    },
+    images: [
+      {
+        heading: "How an Automated Claim Moves Through the System",
+        file: "insurance-claim-decision-flow.webp",
+        alt: "Insurance claim decision flow: a claim and outside data enter the rule check; if every rule passes the claim is approved, otherwise it goes to a person who approves or denies it with a reason; only approved claims continue to the payment checks",
+      },
+      {
+        heading: "Smart Contract Settlement and Automated Payouts",
+        file: "smart-contract-payout-gates.webp",
+        alt: "Four gates before an insurance payout: the claim is payable, the review period is over, a loss statement is on file and sanctions clearance is recent; the contract then sends one instruction, the bank pays, and the bank reference is matched back to the claim",
+      },
+    ],
+  },
+  {
     key: "blog-blockchain-digital-product-passport-development",
     source:
       "blog-blockchain-digital-product-passport-development-seo/11-page-content.md",

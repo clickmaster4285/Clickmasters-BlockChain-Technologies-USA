@@ -1,0 +1,133 @@
+// SPDX-License-Identifier: MIT
+// Teaching example for /blogs/blockchain-automotive-vehicle-history-management. NOT AUDITED.
+pragma solidity 0.8.28;
+
+import {AccessControl} from "@openzeppelin/contracts/access/AccessControl.sol";
+import {EIP712} from "@openzeppelin/contracts/utils/cryptography/EIP712.sol";
+import {ECDSA} from "@openzeppelin/contracts/utils/cryptography/ECDSA.sol";
+
+contract VehicleHistory is AccessControl, EIP712 {
+    bytes32 public constant REGISTRAR = keccak256("REGISTRAR"); // enrolls vehicles
+    bytes32 public constant ONBOARDER = keccak256("ONBOARDER"); // approves workshops
+    bytes32 public constant TITLE_AGENT = keccak256("TITLE_AGENT"); // reports the official title change
+    bytes32 public constant ARBITER = keccak256("ARBITER"); // closes disputes
+
+    struct Workshop { address signer; uint32 permits; bool active; }
+    struct Entry {
+        bytes32 vehicle; bytes32 workshop; bytes32 job; uint8 kind; uint32 odometer;
+        uint64 performedAt; bytes32 evidence; bytes32 corrects;
+    }
+    struct Stored {
+        Entry entry; uint64 recordedAt; bytes32 correctedBy; Dispute dispute;
+    }
+    enum Dispute { None, Open, Upheld, Rejected }
+
+    bytes32 private constant ENTRY_TYPE = keccak256(
+        "Entry(bytes32 vehicle,bytes32 workshop,bytes32 job,uint8 kind,uint32 odometer,uint64 performedAt,bytes32 evidence,bytes32 corrects)"
+    );
+
+    mapping(bytes32 => Workshop) public workshops;
+    mapping(bytes32 => address) public holderOf; // account holder, not legal owner
+    mapping(bytes32 => address) public offeredTo;
+    mapping(bytes32 => bool) public accepted;
+    mapping(bytes32 => Stored) private _records;
+
+    error AlreadyEnrolled(); error NotEnrolled(); error NotActive(); error NotPermitted();
+    error BadSignature(); error Duplicate(); error BadDate(); error NotYourRecord();
+    error AlreadyCorrected(); error NotHolder(); error BadState(); error Empty();
+
+    event VehicleEnrolled(bytes32 indexed vehicle, bytes32 evidence);
+    event WorkshopSet(bytes32 indexed workshop, address signer, uint32 permits, bool active);
+    event Recorded(bytes32 indexed vehicle, bytes32 indexed id, bytes32 indexed workshop, bytes32 corrects);
+    event DisputeChanged(bytes32 indexed id, Dispute state, bytes32 reason);
+    event HolderChanged(bytes32 indexed vehicle, address indexed holder, bytes32 titleReference);
+
+    constructor(address admin) EIP712("VehicleHistory", "1") { _grantRole(DEFAULT_ADMIN_ROLE, admin); }
+
+    function enroll(bytes32 vehicle, address holder, bytes32 evidence) external onlyRole(REGISTRAR) {
+        if (holderOf[vehicle] != address(0)) revert AlreadyEnrolled();
+        if (holder == address(0) || evidence == 0) revert Empty();
+        holderOf[vehicle] = holder;
+        emit VehicleEnrolled(vehicle, evidence);
+    }
+
+    function setWorkshop(bytes32 id, address signer, uint32 permits, bool active) external onlyRole(ONBOARDER) {
+        if (signer == address(0)) revert Empty();
+        workshops[id] = Workshop(signer, permits, active);
+        emit WorkshopSet(id, signer, permits, active);
+    }
+
+    function recordId(bytes32 workshop, bytes32 job) public pure returns (bytes32) {
+        return keccak256(abi.encode(workshop, job));
+    }
+
+    function submit(Entry calldata e, bytes calldata signature) external returns (bytes32 id) {
+        Workshop memory w = workshops[e.workshop];
+        if (holderOf[e.vehicle] == address(0)) revert NotEnrolled();
+        if (!w.active) revert NotActive();
+        if (e.kind > 31 || (w.permits & (uint32(1) << e.kind)) == 0) revert NotPermitted();
+        if (e.performedAt == 0 || e.performedAt > block.timestamp) revert BadDate();
+        if (e.evidence == 0) revert Empty();
+        if (ECDSA.recover(_digest(e), signature) != w.signer) revert BadSignature();
+
+        id = recordId(e.workshop, e.job);
+        if (_records[id].recordedAt != 0) revert Duplicate();
+        if (e.corrects != 0) _markCorrected(e, id);
+
+        Stored storage s = _records[id];
+        s.entry = e;
+        s.recordedAt = uint64(block.timestamp);
+        emit Recorded(e.vehicle, id, e.workshop, e.corrects);
+    }
+
+    function _markCorrected(Entry calldata e, bytes32 id) private {
+        Stored storage old = _records[e.corrects];
+        if (old.entry.workshop != e.workshop || old.entry.vehicle != e.vehicle) revert NotYourRecord();
+        if (old.correctedBy != 0) revert AlreadyCorrected();
+        old.correctedBy = id;
+    }
+
+    function _digest(Entry calldata e) private view returns (bytes32) {
+        return _hashTypedDataV4(keccak256(abi.encode(ENTRY_TYPE, e)));
+    }
+
+    function getRecord(bytes32 id) external view returns (Stored memory) { return _records[id]; }
+
+    function openDispute(bytes32 id, bytes32 reason) external {
+        Stored storage s = _records[id];
+        if (s.recordedAt == 0 || msg.sender != holderOf[s.entry.vehicle]) revert NotHolder();
+        if (s.dispute != Dispute.None) revert BadState();
+        if (reason == 0) revert Empty();
+        s.dispute = Dispute.Open;
+        emit DisputeChanged(id, Dispute.Open, reason);
+    }
+
+    function closeDispute(bytes32 id, bool upheld, bytes32 reason) external onlyRole(ARBITER) {
+        Stored storage s = _records[id];
+        if (s.dispute != Dispute.Open) revert BadState();
+        if (reason == 0) revert Empty();
+        s.dispute = upheld ? Dispute.Upheld : Dispute.Rejected;
+        emit DisputeChanged(id, s.dispute, reason);
+    }
+
+    // Seller offers, buyer accepts, then the title agent reports the official reference.
+    function offer(bytes32 vehicle, address buyer) external {
+        if (msg.sender != holderOf[vehicle]) revert NotHolder();
+        offeredTo[vehicle] = buyer; // address(0) cancels
+        accepted[vehicle] = false;
+    }
+
+    function accept(bytes32 vehicle) external {
+        if (msg.sender != offeredTo[vehicle]) revert BadState();
+        accepted[vehicle] = true;
+    }
+
+    function confirmTitle(bytes32 vehicle, address buyer, bytes32 titleReference) external onlyRole(TITLE_AGENT) {
+        if (!accepted[vehicle] || offeredTo[vehicle] != buyer) revert BadState();
+        if (titleReference == 0) revert Empty();
+        holderOf[vehicle] = buyer;
+        delete offeredTo[vehicle];
+        delete accepted[vehicle];
+        emit HolderChanged(vehicle, buyer, titleReference);
+    }
+}

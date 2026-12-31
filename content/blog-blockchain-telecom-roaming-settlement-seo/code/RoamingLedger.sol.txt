@@ -1,0 +1,170 @@
+// SPDX-License-Identifier: MIT
+pragma solidity 0.8.28;
+
+/// Teaching example. Not audited. Stores fingerprints and decisions, never usage records.
+/// It records what two operators claimed and agreed. It cannot tell whether usage was measured correctly.
+contract RoamingLedger {
+    enum Step { None, Proposed, Open, Exceptions, Agreed, Instructed, Paid }
+    uint8 constant SUBMITTER = 1;
+    uint8 constant APPROVER = 2;
+    uint8 constant TREASURY = 4;
+
+    struct User { bytes32 operator; uint8 roles; }
+    struct Period {
+        bytes32 operatorA; bytes32 operatorB; bytes32 terms; bytes32 proposer;
+        Step step; bool held; uint32 round; uint32 openExceptions; bytes32 payer; bytes32 paymentRef;
+    }
+    struct Exception_ { bytes32 period; bytes32 line; bytes32 raisedBy; bytes32 proposal; bytes32 proposedBy; bool closed; }
+
+    address public immutable admin;
+    mapping(address => User) public users;
+    mapping(bytes32 => Period) public periods;
+    mapping(bytes32 => mapping(uint32 => mapping(bytes32 => bytes32))) public statement; // period, round, operator
+    mapping(bytes32 => mapping(uint32 => mapping(bytes32 => bytes32))) public result;
+    mapping(bytes32 => mapping(uint32 => mapping(bytes32 => address))) public approvedBy;
+    mapping(bytes32 => mapping(uint32 => mapping(address => bool))) public submitted;
+    Exception_[] public exceptions;
+
+    event StatementSubmitted(bytes32 indexed period, uint32 round, bytes32 operator, bytes32 fingerprint);
+    event ResultSubmitted(bytes32 indexed period, uint32 round, bytes32 operator, bytes32 fingerprint);
+    event ResultsDiffer(bytes32 indexed period, uint32 round);
+    event ExceptionRaised(bytes32 indexed period, uint256 id, bytes32 line, bytes32 operator);
+    event ExceptionClosed(bytes32 indexed period, uint256 id, bytes32 resolution);
+    event NewRound(bytes32 indexed period, uint32 round, bytes32 operator, bytes32 reason);
+    event HoldChanged(bytes32 indexed period, bool held, bytes32 reason);
+    event SettlementInstruction(bytes32 indexed period, bytes32 payer, bytes32 agreedResult);
+    event PaymentReported(bytes32 indexed period, bytes32 reference_);
+
+    error NotAllowed(); error BadState(); error Exists(); error OnHold(); error SamePerson(); error Different();
+
+    constructor() { admin = msg.sender; }
+
+    function setUser(address who, bytes32 operator, uint8 roles) external {
+        if (msg.sender != admin) revert NotAllowed();
+        users[who] = User(operator, roles);
+    }
+
+    function _party(bytes32 id, uint8 role) internal view returns (Period storage p, bytes32 me) {
+        p = periods[id];
+        User memory u = users[msg.sender];
+        me = u.operator;
+        if (u.roles & role == 0 || me == 0 || (me != p.operatorA && me != p.operatorB)) revert NotAllowed();
+    }
+
+    /// Both operators must confirm the same terms (rates, tolerance, time zone rule) before usage is compared.
+    function propose(bytes32 id, bytes32 other, bytes32 terms) external {
+        User memory u = users[msg.sender];
+        if (u.roles & APPROVER == 0 || u.operator == 0 || other == 0 || other == u.operator) revert NotAllowed();
+        if (periods[id].step != Step.None) revert Exists();
+        Period storage p = periods[id];
+        p.operatorA = u.operator; p.operatorB = other; p.terms = terms; p.proposer = u.operator;
+        p.step = Step.Proposed; p.round = 1;
+    }
+
+    function confirmTerms(bytes32 id, bytes32 terms) external {
+        (Period storage p, bytes32 me) = _party(id, APPROVER);
+        if (p.step != Step.Proposed) revert BadState();
+        if (me == p.proposer) revert NotAllowed();
+        if (terms != p.terms) revert Different();
+        p.step = Step.Open;
+    }
+
+    /// Salted fingerprint first, figures afterwards: nobody can copy the other side's totals.
+    function submitStatement(bytes32 id, bytes32 fingerprint) external {
+        (Period storage p, bytes32 me) = _party(id, SUBMITTER);
+        if (p.step != Step.Open || fingerprint == 0) revert BadState();
+        if (statement[id][p.round][me] != 0) revert Exists();
+        statement[id][p.round][me] = fingerprint;
+        submitted[id][p.round][msg.sender] = true;
+        emit StatementSubmitted(id, p.round, me, fingerprint);
+    }
+
+    /// Each side runs the agreed calculation on its own systems and records the outcome.
+    function submitResult(bytes32 id, bytes32 fingerprint) external {
+        (Period storage p, bytes32 me) = _party(id, SUBMITTER);
+        bytes32 other = me == p.operatorA ? p.operatorB : p.operatorA;
+        if (p.step != Step.Open || fingerprint == 0) revert BadState();
+        if (statement[id][p.round][me] == 0 || statement[id][p.round][other] == 0) revert BadState();
+        if (result[id][p.round][me] != 0) revert Exists();
+        result[id][p.round][me] = fingerprint;
+        submitted[id][p.round][msg.sender] = true;
+        emit ResultSubmitted(id, p.round, me, fingerprint);
+        bytes32 theirs = result[id][p.round][other];
+        if (theirs != 0 && theirs != fingerprint) emit ResultsDiffer(id, p.round);
+    }
+
+    function raiseException(bytes32 id, bytes32 line) external returns (uint256 n) {
+        (Period storage p, bytes32 me) = _party(id, SUBMITTER | APPROVER);
+        if (p.step != Step.Open && p.step != Step.Exceptions) revert BadState();
+        n = exceptions.length;
+        exceptions.push(Exception_(id, line, me, 0, 0, false));
+        p.openExceptions++; p.step = Step.Exceptions;
+        emit ExceptionRaised(id, n, line, me);
+    }
+
+    function proposeResolution(uint256 n, bytes32 resolution) external {
+        Exception_ storage e = exceptions[n];
+        (, bytes32 me) = _party(e.period, APPROVER);
+        if (e.closed || resolution == 0) revert BadState();
+        e.proposal = resolution; e.proposedBy = me;
+    }
+
+    /// The other operator must accept the exact proposal. Silence changes nothing.
+    function acceptResolution(uint256 n, bytes32 resolution) external {
+        Exception_ storage e = exceptions[n];
+        (Period storage p, bytes32 me) = _party(e.period, APPROVER);
+        if (e.closed || e.proposal == 0) revert BadState();
+        if (me == e.proposedBy) revert NotAllowed();
+        if (e.proposal != resolution) revert Different();
+        e.closed = true; p.openExceptions--;
+        emit ExceptionClosed(e.period, n, resolution);
+    }
+
+    /// Corrections start a new round. Earlier rounds stay readable.
+    function startNewRound(bytes32 id, bytes32 reason) external {
+        (Period storage p, bytes32 me) = _party(id, APPROVER);
+        if ((p.step != Step.Open && p.step != Step.Exceptions) || p.openExceptions != 0) revert BadState();
+        p.round++; p.step = Step.Open;
+        emit NewRound(id, p.round, me, reason);
+    }
+
+    function approve(bytes32 id, bytes32 agreedResult, bytes32 payer) external {
+        (Period storage p, bytes32 me) = _party(id, APPROVER);
+        if (p.held) revert OnHold();
+        if (p.step != Step.Open) revert BadState();
+        if (submitted[id][p.round][msg.sender]) revert SamePerson();
+        if (result[id][p.round][p.operatorA] != agreedResult || result[id][p.round][p.operatorB] != agreedResult || agreedResult == 0) revert Different();
+        if (payer != p.operatorA && payer != p.operatorB) revert NotAllowed();
+        bytes32 other = me == p.operatorA ? p.operatorB : p.operatorA;
+        if (approvedBy[id][p.round][other] != address(0) && p.payer != payer) revert Different();
+        p.payer = payer;
+        approvedBy[id][p.round][me] = msg.sender;
+        if (approvedBy[id][p.round][other] != address(0)) p.step = Step.Agreed;
+    }
+
+    function setHold(bytes32 id, bool held, bytes32 reason) external {
+        (Period storage p, ) = _party(id, APPROVER);
+        if (p.step == Step.Instructed || p.step == Step.Paid) revert BadState();
+        p.held = held;
+        emit HoldChanged(id, held, reason);
+    }
+
+    /// Emits an instruction for the payer's own finance system. The contract holds no money.
+    function instruct(bytes32 id) external {
+        (Period storage p, bytes32 me) = _party(id, TREASURY);
+        if (p.held) revert OnHold();
+        if (p.step != Step.Agreed) revert BadState();
+        if (me != p.payer) revert NotAllowed();
+        p.step = Step.Instructed;
+        emit SettlementInstruction(id, p.payer, result[id][p.round][me]);
+    }
+
+    /// Only the operator that receives the money can mark it as paid.
+    function confirmReceipt(bytes32 id, bytes32 reference_) external {
+        (Period storage p, bytes32 me) = _party(id, TREASURY);
+        if (p.step != Step.Instructed || reference_ == 0) revert BadState();
+        if (me == p.payer) revert NotAllowed();
+        p.step = Step.Paid; p.paymentRef = reference_;
+        emit PaymentReported(id, reference_);
+    }
+}

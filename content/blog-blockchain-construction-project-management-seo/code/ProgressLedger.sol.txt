@@ -1,0 +1,241 @@
+// SPDX-License-Identifier: MIT
+// Teaching example for /blogs/blockchain-construction-project-management. NOT AUDITED.
+// Amounts are in cents. The contract authorizes and tracks payments; it never holds money.
+pragma solidity 0.8.28;
+
+import {AccessControl} from "@openzeppelin/contracts/access/AccessControl.sol";
+
+contract ProgressLedger is AccessControl {
+    bytes32 public constant OWNER = keccak256("OWNER"); // project owner's representative
+    bytes32 public constant CONTRACTOR = keccak256("CONTRACTOR");
+    bytes32 public constant INSPECTOR = keccak256("INSPECTOR");
+    bytes32 public constant TREASURY = keccak256("TREASURY"); // reports what the bank did
+
+    struct Line {
+        address sub; uint256 value; uint256 certified; uint256 authorized;
+        bytes32 drawing; bool openClaim;
+    }
+    enum ClaimState { None, Submitted, Inspected, Certified }
+    struct Claim { bytes32 line; uint256 claimed; uint256 verified; bytes32 drawing; ClaimState state; address by; }
+    struct Change { bytes32 line; int256 amount; int32 extraDays; bytes32 document; bytes32 ownerOrg; bytes32 contractorOrg; bool applied; }
+    enum PayState { None, Authorized, Sent, Received, PaidToSub }
+    struct Payment { bytes32 line; uint256 amount; PayState state; uint64 receivedAt; uint32 attempts; }
+
+    uint256 public retainageBps;
+    bool public scheduleAccepted;
+    uint64 public immutable passOnPeriod;
+    int256 public extraDays;
+    uint256 public claimCount;
+    uint256 public paymentCount;
+    mapping(address => bytes32) public organization;
+    mapping(bytes32 => Line) public lines;
+    mapping(uint256 => Claim) public claims;
+    mapping(bytes32 => Change) public changes;
+    mapping(uint256 => Payment) public payments;
+    mapping(bytes32 => uint256) public ticketClaim; // which claim cited a delivery ticket
+    mapping(bytes32 => bool) public usedBankRef;
+
+    error Exists(); error Missing(); error Empty(); error BadState(); error OverValue(); error StaleDrawing();
+    error SameOrganization(); error TicketUsed(); error BankRefUsed(); error OpenClaim(); error BelowCertified();
+    error NotSubcontractor(); error ReasonRequired(); error BadRate();
+
+    event LineSet(bytes32 indexed line, address indexed sub, uint256 value);
+    event ScheduleAccepted(address indexed by);
+    event DrawingIssued(bytes32 indexed line, bytes32 drawing);
+    event Claimed(uint256 indexed claim, bytes32 indexed line, uint256 cumulative, bytes32 evidence);
+    event Inspected(uint256 indexed claim, address indexed by, uint256 verified, uint256 disputed, bytes32 report);
+    event Certified(uint256 indexed claim, address indexed by, uint256 certified);
+    event ChangeProposed(bytes32 indexed change, bytes32 indexed line, int256 amount, int32 extraDays, bytes32 document);
+    event ChangeSigned(bytes32 indexed change, address indexed by);
+    event ChangeApplied(bytes32 indexed change, uint256 newValue);
+    event RetainageSet(uint256 bps, bytes32 authority);
+    event PaymentAuthorized(uint256 indexed payment, bytes32 indexed line, uint256 amount);
+    event PaymentSent(uint256 indexed payment, bytes32 bankRef, uint32 attempt);
+    event PaymentReturned(uint256 indexed payment, bytes32 reason);
+    event PaymentReceived(uint256 indexed payment);
+    event SubcontractorPaid(uint256 indexed payment, address indexed sub);
+
+    constructor(address admin, uint256 bps, uint64 passOn) {
+        if (bps > 1000) revert BadRate();
+        _grantRole(DEFAULT_ADMIN_ROLE, admin); retainageBps = bps; passOnPeriod = passOn;
+    }
+
+    function setOrganization(address who, bytes32 org) external onlyRole(DEFAULT_ADMIN_ROLE) { organization[who] = org; }
+
+    function addLine(bytes32 id, address sub, uint256 value, bytes32 drawing) external onlyRole(OWNER) {
+        if (scheduleAccepted) revert BadState(); // later work needs a signed change
+        if (lines[id].sub != address(0)) revert Exists();
+        if (id == 0 || sub == address(0) || value == 0 || drawing == 0) revert Empty();
+        lines[id] = Line(sub, value, 0, 0, drawing, false);
+        emit LineSet(id, sub, value);
+    }
+
+    // The contractor accepts the schedule of values once. Claims start after that.
+    function acceptSchedule() external onlyRole(CONTRACTOR) {
+        if (scheduleAccepted) revert BadState();
+        scheduleAccepted = true;
+        emit ScheduleAccepted(msg.sender);
+    }
+
+    function issueDrawing(bytes32 id, bytes32 drawing) external onlyRole(OWNER) {
+        if (drawing == 0) revert Empty();
+        _line(id).drawing = drawing;
+        emit DrawingIssued(id, drawing);
+    }
+
+    // Claims are cumulative: "work to date", not "work this month".
+    function claim(bytes32 id, uint256 cumulative, bytes32 drawing, bytes32 evidence, bytes32[] calldata tickets)
+        external onlyRole(CONTRACTOR) returns (uint256 n)
+    {
+        if (!scheduleAccepted) revert BadState();
+        Line storage l = _line(id);
+        if (l.openClaim) revert OpenClaim();
+        if (evidence == 0) revert Empty();
+        if (drawing != l.drawing) revert StaleDrawing();
+        if (cumulative > l.value) revert OverValue();
+        l.openClaim = true;
+        n = ++claimCount;
+        for (uint256 i; i < tickets.length; ++i) {
+            uint256 earlier = ticketClaim[tickets[i]];
+            if (earlier == n || claims[earlier].state != ClaimState.None) revert TicketUsed();
+            ticketClaim[tickets[i]] = n;
+        }
+        claims[n] = Claim(id, cumulative, 0, drawing, ClaimState.Submitted, msg.sender);
+        emit Claimed(n, id, cumulative, evidence);
+    }
+
+    // The inspector can accept part of a claim. The rest stays on record as disputed.
+    function inspect(uint256 n, uint256 verified, bytes32 report, bytes32 reason) external onlyRole(INSPECTOR) {
+        Claim storage c = claims[n];
+        if (c.state != ClaimState.Submitted) revert BadState();
+        _independent(c);
+        if (report == 0) revert Empty();
+        if (verified > c.claimed) revert OverValue();
+        if (verified != c.claimed && reason == 0) revert ReasonRequired();
+        c.verified = verified; c.state = ClaimState.Inspected;
+        emit Inspected(n, msg.sender, verified, c.claimed - verified, report);
+    }
+
+    function certify(uint256 n) external onlyRole(OWNER) {
+        Claim storage c = claims[n];
+        if (c.state != ClaimState.Inspected) revert BadState();
+        _independent(c);
+        Line storage l = lines[c.line];
+        if (c.drawing != l.drawing) revert StaleDrawing();
+        c.state = ClaimState.Certified; l.openClaim = false; l.certified = c.verified;
+        emit Certified(n, msg.sender, c.verified);
+        _authorize(c.line);
+    }
+
+    // A claim overtaken by a new drawing is closed without payment and can be resubmitted.
+    function closeStaleClaim(uint256 n) external onlyRole(OWNER) {
+        Claim storage c = claims[n];
+        if (c.state != ClaimState.Submitted && c.state != ClaimState.Inspected) revert BadState();
+        if (c.drawing == lines[c.line].drawing) revert BadState();
+        c.state = ClaimState.None; lines[c.line].openClaim = false;
+    }
+
+    function proposeChange(bytes32 id, bytes32 line, int256 amount, int32 addDays, bytes32 document) external {
+        if (!hasRole(OWNER, msg.sender)) _checkRole(CONTRACTOR);
+        _line(line);
+        if (changes[id].document != 0) revert Exists();
+        if (id == 0 || document == 0) revert Empty();
+        changes[id] = Change(line, amount, addDays, document, 0, 0, false);
+        emit ChangeProposed(id, line, amount, addDays, document);
+    }
+
+    // The contract sum moves only when both sides have signed the same document.
+    function signChange(bytes32 id, bytes32 document) external {
+        Change storage h = changes[id];
+        if (h.document == 0) revert Missing();
+        if (h.applied || h.document != document) revert BadState();
+        bytes32 o = organization[msg.sender];
+        if (o == 0) revert Empty();
+        if (hasRole(OWNER, msg.sender)) h.ownerOrg = o;
+        else { _checkRole(CONTRACTOR); h.contractorOrg = o; }
+        if (h.ownerOrg == h.contractorOrg) revert SameOrganization();
+        emit ChangeSigned(id, msg.sender);
+        if (h.ownerOrg == 0 || h.contractorOrg == 0) return;
+        Line storage l = lines[h.line];
+        if (l.openClaim) revert OpenClaim();
+        int256 next = int256(l.value) + h.amount;
+        if (next < int256(l.certified)) revert BelowCertified();
+        l.value = uint256(next); extraDays += h.extraDays; h.applied = true;
+        emit ChangeApplied(id, l.value);
+    }
+
+    function reduceRetainage(uint256 bps, bytes32 authority) external onlyRole(OWNER) {
+        if (bps >= retainageBps) revert BadRate();
+        if (authority == 0) revert Empty();
+        retainageBps = bps;
+        emit RetainageSet(bps, authority);
+    }
+
+    function releaseRetainage(bytes32 id) external onlyRole(OWNER) { _line(id); _authorize(id); }
+
+    // Due = earned to date, less retainage to date, less everything already authorized.
+    function due(bytes32 id) public view returns (int256) {
+        Line storage l = lines[id];
+        uint256 held = (l.certified * retainageBps + 5000) / 10000;
+        return int256(l.certified - held) - int256(l.authorized);
+    }
+
+    function _authorize(bytes32 id) private {
+        int256 d = due(id);
+        if (d <= 0) return; // a correction is carried into the next claim
+        Line storage l = lines[id];
+        l.authorized += uint256(d);
+        uint256 p = ++paymentCount;
+        payments[p] = Payment(id, uint256(d), PayState.Authorized, 0, 0);
+        emit PaymentAuthorized(p, id, uint256(d));
+    }
+
+    function markSent(uint256 p, bytes32 bankRef) external onlyRole(TREASURY) {
+        Payment storage y = payments[p];
+        if (y.state != PayState.Authorized) revert BadState();
+        if (bankRef == 0) revert Empty();
+        if (usedBankRef[bankRef]) revert BankRefUsed();
+        usedBankRef[bankRef] = true; y.state = PayState.Sent;
+        emit PaymentSent(p, bankRef, ++y.attempts);
+    }
+
+    // A returned transfer goes back to Authorized, even after the contractor saw the money arrive.
+    function markReturned(uint256 p, bytes32 reason) external onlyRole(TREASURY) {
+        Payment storage y = payments[p];
+        if (y.state != PayState.Sent && y.state != PayState.Received) revert BadState();
+        if (reason == 0) revert Empty();
+        y.state = PayState.Authorized; y.receivedAt = 0;
+        emit PaymentReturned(p, reason);
+    }
+
+    function confirmReceived(uint256 p) external onlyRole(CONTRACTOR) {
+        Payment storage y = payments[p];
+        if (y.state != PayState.Sent) revert BadState();
+        y.state = PayState.Received; y.receivedAt = uint64(block.timestamp);
+        emit PaymentReceived(p);
+    }
+
+    // Only the subcontractor can say that the subcontractor was paid.
+    function confirmSubPaid(uint256 p) external {
+        Payment storage y = payments[p];
+        if (lines[y.line].sub != msg.sender) revert NotSubcontractor();
+        if (y.state != PayState.Received) revert BadState();
+        y.state = PayState.PaidToSub;
+        emit SubcontractorPaid(p, msg.sender);
+    }
+
+    function overdue(uint256 p) external view returns (bool) {
+        Payment storage y = payments[p];
+        return y.state == PayState.Received && block.timestamp > y.receivedAt + passOnPeriod;
+    }
+
+    function _independent(Claim storage c) private view {
+        bytes32 o = organization[msg.sender];
+        if (o == 0 || o == organization[c.by] || o == organization[lines[c.line].sub]) revert SameOrganization();
+    }
+
+    function _line(bytes32 id) private view returns (Line storage l) {
+        l = lines[id];
+        if (l.sub == address(0)) revert Missing();
+    }
+}

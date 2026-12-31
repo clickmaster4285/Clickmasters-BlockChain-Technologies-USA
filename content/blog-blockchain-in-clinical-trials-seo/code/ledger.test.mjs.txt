@@ -1,0 +1,58 @@
+import test from "node:test"; import assert from "node:assert/strict"; import fs from "node:fs"; import { createRequire } from "node:module"; import { ethers } from "ethers";
+const ganache = createRequire(import.meta.url)("ganache"); const art = JSON.parse(fs.readFileSync("TrialVersions.json")); const id = ethers.id;
+const DAY = 86400, WRONG = 1, NOCONSENT = 2, AFTER = 4, P1 = id("salt1|p1"), P2 = id("salt2|p2");
+async function setup() {
+  const g = ganache.provider({ logging: { quiet: true }, chain: { hardfork: "shanghai" }, wallet: { seed: "trial", totalAccounts: 8 } });
+  const p = new ethers.BrowserProvider(g, undefined, { cacheTimeout: -1 });
+  const [gov, sponsor, board, siteA, siteB, siteC, out] = Object.values(g.getInitialAccounts()).map((a) => new ethers.NonceManager(new ethers.Wallet(a.secretKey, p)));
+  const adr = (x) => x.signer.address;
+  const c = await new ethers.ContractFactory(art.abi, art.bytecode, gov).deploy(adr(gov)); await c.waitForDeployment();
+  // A fixed gas limit: an estimate made in the same second as an old timestamp can be too low.
+  const tx = async (who, f, ...a) => (await c.connect(who)[f](...a, { gasLimit: 1500000 })).wait();
+  const err = async (who, f, a, name) => { try { await c.connect(who)[f].staticCall(...a); } catch (e) { assert.equal(e.revert?.name, name); return; } assert.fail("expected " + name); };
+  const now = async () => (await p.getBlock("latest")).timestamp;
+  const skip = async (s) => { await g.request({ method: "evm_increaseTime", params: [s] }); await g.request({ method: "evm_mine", params: [] }); };
+  await tx(gov, "setRole", adr(sponsor), 1); await tx(gov, "setRole", adr(board), 2);
+  for (const s of [siteA, siteB, siteC]) { await tx(gov, "setRole", adr(s), 3); await tx(gov, "setBoard", adr(s), adr(board)); }
+  const publish = (v, again = false, urgent = false) => tx(sponsor, "publish", id("protocol v" + v), id("consent v" + v), again, urgent);
+  const start = async (s, v) => { await tx(board, "approve", adr(s), v, id("decision " + v)); await tx(s, "activate", v, id("training " + v)); };
+  const rec = async (s, who, data, at, v) => { const r = await tx(s, "record", who, id(data), at, v); return c.interface.parseLog(r.logs[0]).args; };
+  await publish(1);
+  return { g, c, tx, err, now, skip, publish, start, rec, adr, gov, sponsor, board, siteA, siteB, siteC, out };
+}
+const T = (n, f) => test(n, async () => { const x = await setup(); try { await f(x); } finally { await x.g.disconnect(); } });
+const G = process.env.GROUP;
+if (!G || G === "a") {
+  T("T1 a site cannot start a version before its ethics board approves it", async (x) => { await x.err(x.siteA, "activate", [1, id("t")], "NotApproved"); await x.start(x.siteA, 1); assert.equal(await x.c.activeVersion(x.adr(x.siteA)), 1n); assert.equal(await x.c.activeVersion(x.adr(x.siteB)), 0n); });
+  T("T2 approval alone does not switch a site to the new version", async (x) => { await x.start(x.siteA, 1); await x.publish(2); await x.tx(x.board, "approve", x.adr(x.siteA), 2, id("d")); assert.equal(await x.c.activeVersion(x.adr(x.siteA)), 1n); await x.err(x.siteA, "activate", [2, ethers.ZeroHash], "BadInput"); });
+  T("T3 an old consent form cannot be used after the switch", async (x) => { await x.start(x.siteA, 1); await x.publish(2, true); await x.start(x.siteA, 2); await x.err(x.siteA, "recordConsent", [P1, 1], "NotTheActiveVersion"); await x.tx(x.siteA, "recordConsent", P1, 2); });
+  T("T4 a visit under the wrong version is recorded and flagged, not refused", async (x) => { await x.start(x.siteA, 1); await x.tx(x.siteA, "recordConsent", P1, 1); await x.publish(2); await x.start(x.siteA, 2); await x.skip(DAY); const r = await x.rec(x.siteA, P1, "visit", await x.now(), 1); assert.equal(Number(r.flags), WRONG); });
+}
+if (!G || G === "b") {
+  T("T5 a visit uploaded late is checked against the version in force on the visit date", async (x) => { await x.start(x.siteA, 1); await x.tx(x.siteA, "recordConsent", P1, 1); await x.skip(DAY); const visit = await x.now(); await x.skip(DAY); await x.publish(2, true); await x.start(x.siteA, 2); await x.skip(5 * DAY); assert.equal(Number((await x.rec(x.siteA, P1, "visit", visit, 1)).flags), 0); assert.equal(Number((await x.rec(x.siteA, P1, "visit b", visit, 2)).flags), WRONG); });
+  T("T6 people already in the trial are flagged until they consent again", async (x) => { await x.start(x.siteA, 1); await x.tx(x.siteA, "recordConsent", P1, 1); await x.publish(2, true); await x.start(x.siteA, 2); await x.skip(DAY); assert.equal(Number((await x.rec(x.siteA, P1, "v", await x.now(), 2)).flags), NOCONSENT); await x.tx(x.siteA, "recordConsent", P1, 2); await x.skip(60); assert.equal(Number((await x.rec(x.siteA, P1, "w", await x.now(), 2)).flags), 0); });
+  T("T7 a minor change does not force new consent", async (x) => { await x.start(x.siteA, 1); await x.tx(x.siteA, "recordConsent", P1, 1); await x.publish(2, false); await x.start(x.siteA, 2); await x.skip(DAY); assert.equal(Number((await x.rec(x.siteA, P1, "v", await x.now(), 2)).flags), 0); });
+  T("T8 after withdrawal earlier records stay and new ones are flagged", async (x) => { await x.start(x.siteA, 1); await x.tx(x.siteA, "recordConsent", P1, 1); await x.skip(60); const a = await x.rec(x.siteA, P1, "v", await x.now(), 1); await x.tx(x.siteA, "recordWithdrawal", P1); await x.skip(60); const b = await x.rec(x.siteA, P1, "w", await x.now(), 1); assert.equal(Number(a.flags), 0); assert.equal(Number(b.flags), AFTER); await x.err(x.siteA, "recordConsent", [P1, 1], "BadInput"); assert.equal((await x.c.getEntry(a.id)).data, id("v")); });
+}
+if (!G || G === "c") {
+  T("T9 a correction needs a reason and keeps the first entry", async (x) => { await x.start(x.siteA, 1); await x.tx(x.siteA, "recordConsent", P1, 1); await x.skip(60); const a = await x.rec(x.siteA, P1, "142", await x.now(), 1); await x.err(x.siteA, "correct", [a.id, id("124"), ethers.ZeroHash], "BadInput"); await x.tx(x.siteA, "correct", a.id, id("124"), id("digits swapped")); const old = await x.c.getEntry(a.id), next = await x.c.getEntry(old.correctedBy); assert.equal(old.data, id("142")); assert.equal(next.data, id("124")); assert.equal(next.corrects, a.id); await x.err(x.siteA, "correct", [a.id, id("125"), id("r")], "AlreadyCorrected"); });
+  T("T10 the sponsor and other sites cannot correct a site's record", async (x) => { await x.start(x.siteA, 1); await x.start(x.siteB, 1); await x.tx(x.siteA, "recordConsent", P1, 1); const a = await x.rec(x.siteA, P1, "142", await x.now(), 1); await x.err(x.sponsor, "correct", [a.id, id("1"), id("r")], "NotAllowed"); await x.err(x.siteB, "correct", [a.id, id("1"), id("r")], "NotAllowed"); });
+  T("T11 an urgent safety change may start first and is marked", async (x) => { await x.start(x.siteA, 1); await x.publish(2, true, true); const r = await x.tx(x.siteA, "activate", 2, id("call with staff")); assert.equal(x.c.interface.parseLog(r.logs[0]).args.beforeApproval, true); await x.tx(x.board, "approve", x.adr(x.siteA), 2, id("later decision")); assert.notEqual(await x.c.approvalOf(x.adr(x.siteA), 2), ethers.ZeroHash); });
+  T("T12 roles are separate and future dates are refused", async (x) => { await x.err(x.siteA, "publish", [id("p"), id("c"), false, false], "NotAllowed"); await x.err(x.sponsor, "approve", [x.adr(x.siteA), 1, id("d")], "NotAllowed"); await x.err(x.out, "record", [P1, id("d"), 1, 1], "NotAllowed"); await x.start(x.siteA, 1); await x.err(x.siteA, "record", [P1, id("d"), (await x.now()) + DAY, 1], "BadInput"); });
+}
+if (!G || G === "d") {
+  T("T13 example trial: three sites, one amendment", async (x) => {
+    for (const s of [x.siteA, x.siteB, x.siteC]) { await x.start(s, 1); await x.tx(s, "recordConsent", P1, 1); await x.tx(s, "recordConsent", P2, 1); }
+    await x.publish(2, true); const day0 = await x.now(), at = (d) => day0 + d * DAY;
+    await x.skip(12 * DAY); await x.start(x.siteA, 2); await x.tx(x.siteA, "recordConsent", P1, 2);
+    await x.skip(8 * DAY); await x.tx(x.board, "approve", x.adr(x.siteC), 2, id("d"));
+    await x.skip(20 * DAY); await x.start(x.siteB, 2); await x.skip(10 * DAY);
+    const who = async (d) => Promise.all([x.siteA, x.siteB, x.siteC].map(async (s) => Number(await x.c.versionAt(x.adr(s), at(d)))));
+    assert.deepEqual(await who(10), [1, 1, 1]); assert.deepEqual(await who(30), [2, 1, 1]); assert.deepEqual(await who(45), [2, 2, 1]);
+    const f = async (s, who, d, v, data) => Number((await x.rec(s, who, data, at(d), v)).flags);
+    assert.equal(await f(x.siteA, P1, 30, 2, "a1"), 0); assert.equal(await f(x.siteA, P2, 30, 2, "a2"), NOCONSENT);
+    assert.equal(await f(x.siteB, P1, 30, 1, "b1"), 0); assert.equal(await f(x.siteB, P1, 45, 1, "b2"), WRONG | NOCONSENT); assert.equal(await f(x.siteC, P1, 45, 2, "c1"), WRONG);
+    assert.equal(await f(x.siteC, P1, 45, 1, "c2"), 0);
+  });
+  T("T14 the ledger shows which file each version refers to", async (x) => { assert.equal((await x.c.getVersion(1)).protocol, id("protocol v1")); assert.notEqual((await x.c.getVersion(1)).protocol, id("protocol v1 ")); });
+}

@@ -1,0 +1,5 @@
+const solc=require('solc'),fs=require('fs');
+const f=n=>({contents:fs.readFileSync(n.startsWith('@')?'node_modules/'+n:n,'utf8')});
+const o=JSON.parse(solc.compile(JSON.stringify({language:'Solidity',sources:{'PatentLedger.sol':{content:fs.readFileSync('PatentLedger.sol','utf8')}},settings:{evmVersion:'shanghai',optimizer:{enabled:true,runs:200},outputSelection:{'*':{'*':['abi','evm.bytecode.object','evm.deployedBytecode.object']}}}}),{import:f}));
+for(const e of o.errors||[])console.log(e.formattedMessage);
+const c=o.contracts?.['PatentLedger.sol']?.PatentLedger;if(!c?.evm)process.exit(1);fs.writeFileSync('PatentLedger.json',JSON.stringify({abi:c.abi,bytecode:'0x'+c.evm.bytecode.object}));console.log('ok bytes',c.evm.deployedBytecode.object.length/2);

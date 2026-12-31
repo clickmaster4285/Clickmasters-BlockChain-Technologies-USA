@@ -1,0 +1,316 @@
+// SPDX-License-Identifier: MIT
+// Teaching example for /blogs/blockchain-aviation-maintenance-records-mro. NOT AUDITED.
+// Not an approved maintenance record system. It never decides that a part is airworthy:
+// approved organizations, qualified people and aviation authorities do that.
+pragma solidity 0.8.28;
+
+import {AccessControl} from "@openzeppelin/contracts/access/AccessControl.sol";
+
+contract ComponentLedger is AccessControl {
+    bytes32 public constant MEMBER = keccak256("MEMBER"); // a member company's records office
+    bytes32 public constant APPROVAL_DATA = keccak256("APPROVAL_DATA"); // copies approval status from authority lists
+
+    bytes32 public constant REVIEWER = keccak256("REVIEWER"); // agreed neutral person for stuck queries
+
+    enum Kind { Produce, Repair }
+    enum State { None, Stock, Installed, Scrapped }
+
+    struct Window { uint64 from; uint64 until; }
+    struct Certificate { bytes32 issuer; bytes32 partNumber; bytes32 document; Kind kind; uint32 quantity; bool withdrawn; }
+    struct Host { bytes32 operator; uint32 cycles; bytes32 offeredTo; } // an engine or aircraft
+    struct Part {
+        bytes32 partNumber; bytes32 holder; bytes32 host; bytes32 birth; bytes32 release; bytes32 offeredTo;
+        uint32 limit; uint32 cycles; uint32 hostAtInstall; uint32 openQueries; State state; bool released;
+    }
+    struct Correction { bytes32 target; bytes32 by; bytes32 reason; uint32 oldValue; uint32 newValue; bool isHost; bool done; }
+
+    uint32 public immutable maxStep; // largest believable jump between two readings
+
+    mapping(address => bytes32) public organization;
+    mapping(bytes32 => mapping(Kind => Window)) public approval; // organization => kind
+    mapping(address => mapping(Kind => Window)) public signatory;
+    mapping(address => bytes32) public signsFor;
+    mapping(bytes32 => Certificate) public certificates;
+    mapping(bytes32 => mapping(bytes32 => uint32)) public lot; // certificate => organization => pieces
+    mapping(bytes32 => Host) public hosts;
+    mapping(bytes32 => Part) public parts;
+    mapping(uint256 => Correction) public corrections;
+    mapping(uint256 => bytes32) public queryPart; // open query => part
+    mapping(uint256 => bytes32) public queryBy;
+    mapping(bytes32 => mapping(bytes32 => bool)) public involved; // part => companies that made, held or repaired it
+    uint256 public correctionCount;
+    uint256 public queryCount;
+
+    error Exists(); error Missing(); error NotAllowed(); error BadState(); error BadReading();
+    error TooMany(uint32 available); error Blocked(uint8 reasons); error SameParty();
+
+    event CertificateIssued(bytes32 indexed cert, bytes32 indexed issuer, address signatory, uint32 quantity, bytes32 document);
+    event CertificateWithdrawn(bytes32 indexed cert, bytes32 reason);
+    event LotMoved(bytes32 indexed cert, bytes32 indexed from, bytes32 indexed to, uint32 pieces, bytes32 shipment);
+    event UsageReported(bytes32 indexed host, uint32 cycles);
+    event HostMoved(bytes32 indexed host, bytes32 indexed from, bytes32 indexed to);
+    event PartBorn(bytes32 indexed part, bytes32 indexed cert, uint32 limit);
+    event Installed(bytes32 indexed part, bytes32 indexed host, uint32 hostCycles, uint32 partCycles);
+    event Removed(bytes32 indexed part, bytes32 indexed host, uint32 hostCycles, uint32 partCycles, bytes32 reason);
+    event OverLimit(bytes32 indexed part, uint32 partCycles, uint32 limit);
+    event Released(bytes32 indexed part, bytes32 indexed cert);
+    event PartMoved(bytes32 indexed part, bytes32 indexed from, bytes32 indexed to);
+    event CyclesMismatch(bytes32 indexed part, uint32 onPaper, uint32 onLedger);
+    event QueryOpened(uint256 indexed id, bytes32 indexed part, bytes32 by, bytes32 note);
+    event QueryClosed(uint256 indexed id, bytes32 by, bytes32 finding);
+    event CorrectionProposed(uint256 indexed id, bytes32 indexed target, uint32 oldValue, uint32 newValue, bytes32 reason);
+    event CorrectionConfirmed(uint256 indexed id, bytes32 indexed by);
+    event Scrapped(bytes32 indexed part, bytes32 evidence);
+
+    constructor(address admin, uint32 step) { _grantRole(DEFAULT_ADMIN_ROLE, admin); maxStep = step; }
+
+    // ---------------------------------------------------------------- people and approvals
+    function setOrganization(address who, bytes32 org) external onlyRole(DEFAULT_ADMIN_ROLE) { organization[who] = org; }
+
+    function setApproval(bytes32 org, Kind kind, uint64 from, uint64 until) external onlyRole(APPROVAL_DATA) {
+        approval[org][kind] = Window(from, until);
+    }
+
+    function setSignatory(address who, Kind kind, uint64 from, uint64 until) external {
+        bytes32 me = _me();
+        if (signsFor[who] != 0 && signsFor[who] != me) revert NotAllowed();
+        signsFor[who] = me;
+        signatory[who][kind] = Window(from, until);
+    }
+
+    function _me() private view returns (bytes32 o) {
+        _checkRole(MEMBER);
+        o = organization[msg.sender];
+        if (o == 0) revert Missing();
+    }
+
+    function _covers(Window memory w) private view returns (bool) { return w.from <= block.timestamp && block.timestamp < w.until; }
+
+    // ---------------------------------------------------------------- release certificates
+    function certificateId(bytes32 issuer, string calldata tracking) public pure returns (bytes32) { return keccak256(abi.encode(issuer, tracking)); }
+
+    /// Both the organization's approval and the person's authorization must cover today.
+    function issueCertificate(string calldata tracking, Kind kind, bytes32 partNumber, uint32 quantity, bytes32 document) external returns (bytes32 id) {
+        bytes32 org = signsFor[msg.sender];
+        if (org == 0 || !_covers(signatory[msg.sender][kind]) || !_covers(approval[org][kind])) revert NotAllowed();
+        if (quantity == 0 || document == 0) revert Missing();
+        id = certificateId(org, tracking);
+        if (certificates[id].issuer != 0) revert Exists();
+        certificates[id] = Certificate(org, partNumber, document, kind, quantity, false);
+        lot[id][org] = quantity;
+        emit CertificateIssued(id, org, msg.sender, quantity, document);
+    }
+
+    function withdrawCertificate(bytes32 id, bytes32 reason) external {
+        if (certificates[id].issuer != _me()) revert NotAllowed();
+        certificates[id].withdrawn = true;
+        emit CertificateWithdrawn(id, reason);
+    }
+
+    /// Pieces without serial numbers move as a quantity, so one certificate cannot cover more than it was issued for.
+    function moveLot(bytes32 id, bytes32 to, uint32 pieces, bytes32 shipment) external {
+        bytes32 me = _me();
+        if (certificates[id].issuer == 0) revert Missing();
+        if (certificates[id].withdrawn) revert BadState();
+        if (lot[id][me] < pieces) revert TooMany(lot[id][me]);
+        if (to == 0 || pieces == 0) revert Missing();
+        lot[id][me] -= pieces;
+        lot[id][to] += pieces;
+        emit LotMoved(id, me, to, pieces, shipment);
+    }
+
+    // ---------------------------------------------------------------- engines and aircraft
+    function addHost(bytes32 host, uint32 cycles) external {
+        if (hosts[host].operator != 0) revert Exists();
+        hosts[host] = Host(_me(), cycles, 0);
+        emit UsageReported(host, cycles);
+    }
+
+    function reportUsage(bytes32 host, uint32 cycles) external { _onlyOperator(host); _read(host, cycles); }
+
+    function offerHost(bytes32 host, bytes32 to) external { _onlyOperator(host); hosts[host].offeredTo = to; }
+
+    function acceptHost(bytes32 host) external {
+        bytes32 me = _me();
+        if (hosts[host].offeredTo != me) revert NotAllowed();
+        emit HostMoved(host, hosts[host].operator, me);
+        hosts[host].operator = me;
+        hosts[host].offeredTo = 0;
+    }
+
+    function _onlyOperator(bytes32 host) private view { if (hosts[host].operator != _me()) revert NotAllowed(); }
+
+    function _read(bytes32 host, uint32 cycles) private {
+        uint32 last = hosts[host].cycles;
+        if (cycles < last || cycles - last > maxStep) revert BadReading();
+        hosts[host].cycles = cycles;
+        emit UsageReported(host, cycles);
+    }
+
+    // ---------------------------------------------------------------- life-limited parts
+    function born(bytes32 part, bytes32 cert, uint32 limit) external {
+        bytes32 me = _me();
+        Certificate storage c = certificates[cert];
+        if (parts[part].state != State.None) revert Exists();
+        if (c.issuer != me || c.kind != Kind.Produce || c.withdrawn) revert NotAllowed();
+        if (limit == 0) revert Missing();
+        if (lot[cert][me] == 0) revert TooMany(0);
+        lot[cert][me]--; // the serialized piece leaves the lot
+        Part storage p = parts[part];
+        p.partNumber = c.partNumber;
+        p.holder = me;
+        p.birth = cert;
+        p.release = cert;
+        p.limit = limit;
+        p.state = State.Stock;
+        p.released = true;
+        involved[part][me] = true;
+        emit PartBorn(part, cert, limit);
+    }
+
+    function holderOf(bytes32 part) public view returns (bytes32) {
+        Part storage p = parts[part];
+        return p.state == State.Installed ? hosts[p.host].operator : p.holder;
+    }
+
+    function cyclesOf(bytes32 part) public view returns (uint32) {
+        Part storage p = parts[part];
+        if (p.state != State.Installed) return p.cycles;
+        uint32 h = hosts[p.host].cycles;
+        return h < p.hostAtInstall ? p.cycles : p.cycles + (h - p.hostAtInstall);
+    }
+
+    /// 0 means "no known record problem", which is not the same as "airworthy".
+    /// 1 not in stock, 2 no release since removal, 4 certificate withdrawn, 8 open query, 16 life used up, 32 host reading below installation
+    function recordProblems(bytes32 part) public view returns (uint8 r) {
+        Part storage p = parts[part];
+        if (p.state == State.None) revert Missing();
+        if (p.state != State.Stock) r |= 1;
+        if (!p.released) r |= 2;
+        if (certificates[p.birth].withdrawn || certificates[p.release].withdrawn) r |= 4; // a later repair does not hide a bad origin
+        if (p.openQueries > 0) r |= 8;
+        if (cyclesOf(part) >= p.limit) r |= 16;
+        if (p.state == State.Installed && hosts[p.host].cycles < p.hostAtInstall) r |= 32;
+    }
+
+    function install(bytes32 part, bytes32 host, uint32 hostCycles) external {
+        _onlyOperator(host);
+        Part storage p = parts[part];
+        uint8 r = recordProblems(part);
+        if (r != 0) revert Blocked(r);
+        if (p.holder != hosts[host].operator) revert NotAllowed();
+        _read(host, hostCycles);
+        (p.state, p.host, p.hostAtInstall, p.offeredTo) = (State.Installed, host, hostCycles, 0);
+        emit Installed(part, host, hostCycles, p.cycles);
+    }
+
+    /// A removal is a fact that already happened, so it is recorded even when it shows an overrun.
+    function remove(bytes32 part, uint32 hostCycles, bytes32 reason) external {
+        Part storage p = parts[part];
+        if (p.state != State.Installed) revert BadState();
+        _onlyOperator(p.host);
+        _read(p.host, hostCycles);
+        if (hostCycles < p.hostAtInstall) revert BadReading();
+        p.cycles += hostCycles - p.hostAtInstall;
+        (p.state, p.holder, p.released) = (State.Stock, hosts[p.host].operator, false);
+        involved[part][p.holder] = true;
+        emit Removed(part, p.host, hostCycles, p.cycles, reason);
+        if (p.cycles > p.limit) emit OverLimit(part, p.cycles, p.limit);
+        p.host = 0;
+    }
+
+    /// The repair shop must hold the part and use its own repair certificate for the same part number.
+    function release(bytes32 part, bytes32 cert) external {
+        bytes32 me = _me();
+        Part storage p = parts[part];
+        Certificate storage c = certificates[cert];
+        if (p.state != State.Stock) revert BadState();
+        if (p.holder != me || c.issuer != me || c.kind != Kind.Repair || c.withdrawn || c.partNumber != p.partNumber) revert NotAllowed();
+        if (lot[cert][me] == 0) revert TooMany(0);
+        lot[cert][me]--;
+        (p.release, p.released) = (cert, true);
+        emit Released(part, cert);
+    }
+
+    function offer(bytes32 part, bytes32 to) external {
+        Part storage p = parts[part];
+        if (p.state != State.Stock) revert BadState();
+        if (p.holder != _me()) revert NotAllowed();
+        p.offeredTo = to;
+    }
+
+    /// The receiver types in the cycles printed on the paperwork. A difference opens a query instead of hiding it.
+    function accept(bytes32 part, uint32 cyclesOnPaper) external {
+        bytes32 me = _me();
+        Part storage p = parts[part];
+        if (p.state != State.Stock || p.offeredTo != me) revert NotAllowed();
+        emit PartMoved(part, p.holder, me);
+        (p.holder, p.offeredTo) = (me, 0);
+        involved[part][me] = true;
+        if (cyclesOnPaper != p.cycles) {
+            emit CyclesMismatch(part, cyclesOnPaper, p.cycles);
+            _query(part, me, "cycles differ");
+        }
+    }
+
+    function scrap(bytes32 part, bytes32 evidence) external {
+        Part storage p = parts[part];
+        if (p.state != State.Stock) revert BadState();
+        if (p.holder != _me()) revert NotAllowed();
+        p.state = State.Scrapped;
+        emit Scrapped(part, evidence);
+    }
+
+    // ---------------------------------------------------------------- queries and corrections
+    function openQuery(bytes32 part, bytes32 note) external returns (uint256) {
+        bytes32 me = _me();
+        if (!involved[part][me]) revert NotAllowed(); // strangers cannot freeze a competitor's part
+        return _query(part, me, note);
+    }
+
+    function _query(bytes32 part, bytes32 by, bytes32 note) private returns (uint256 id) {
+        id = ++queryCount;
+        (queryPart[id], queryBy[id]) = (part, by);
+        parts[part].openQueries++;
+        emit QueryOpened(id, part, by, note);
+    }
+
+    /// The company that raised a query closes it, or the agreed reviewer. The holder cannot wave away someone else's doubt.
+    function closeQuery(uint256 id, bytes32 finding) external {
+        if (queryPart[id] == 0) revert Missing();
+        bytes32 me = hasRole(REVIEWER, msg.sender) ? REVIEWER : _me();
+        if (me != REVIEWER && queryBy[id] != me) revert NotAllowed();
+        parts[queryPart[id]].openQueries--;
+        delete queryPart[id];
+        emit QueryClosed(id, me, finding);
+    }
+
+    /// The current holder or operator proposes; a different company confirms. The old value stays in the history.
+    function proposeCorrection(bytes32 target, bool isHost, uint32 newValue, bytes32 reason) external returns (uint256 id) {
+        bytes32 me = _me();
+        if ((isHost ? hosts[target].operator : holderOf(target)) != me) revert NotAllowed();
+        if (reason == 0) revert Missing();
+        id = ++correctionCount;
+        uint32 old = isHost ? hosts[target].cycles : cyclesOf(target);
+        corrections[id] = Correction(target, me, reason, old, newValue, isHost, false);
+        emit CorrectionProposed(id, target, old, newValue, reason);
+    }
+
+    function confirmCorrection(uint256 id) external {
+        bytes32 me = _me();
+        Correction storage c = corrections[id];
+        if (c.target == 0 || c.done) revert BadState();
+        if (c.by == me) revert SameParty();
+        uint32 now_ = c.isHost ? hosts[c.target].cycles : cyclesOf(c.target);
+        if (now_ != c.oldValue) revert BadState(); // something was recorded since; propose again
+        c.done = true;
+        if (c.isHost) {
+            hosts[c.target].cycles = c.newValue;
+        } else {
+            Part storage p = parts[c.target];
+            p.cycles = c.newValue;
+            if (p.state == State.Installed) p.hostAtInstall = hosts[p.host].cycles;
+        }
+        emit CorrectionConfirmed(id, me);
+    }
+}

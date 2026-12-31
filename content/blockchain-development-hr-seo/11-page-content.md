@@ -245,6 +245,7 @@ Running costs are separate: hosting, identity verification and screening fees, p
 ## Related Services for HR Teams
 
 - [Blockchain development for education](/industries/blockchain-development-education) for diplomas, transcripts and badges issued by schools.
+- [How digital diplomas are checked, corrected and revoked](/blogs/blockchain-academic-credential-verification) for employers that verify degrees.
 - [Blockchain development for fintech](/industries/blockchain-development-fintech) for cross-border payments and stablecoin products.
 - [Blockchain customer identity management](/comparison/blockchain-customer-identity-management) for identity and verifiable credential patterns.
 - [Smart contract development](/services/smart-contract-development) for payout and registry contracts.

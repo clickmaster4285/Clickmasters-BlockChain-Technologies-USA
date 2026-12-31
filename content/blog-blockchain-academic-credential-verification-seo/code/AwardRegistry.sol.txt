@@ -1,0 +1,184 @@
+// SPDX-License-Identifier: MIT
+// Teaching example for /blogs/blockchain-academic-credential-verification. NOT AUDITED.
+// It records which institution could award what, which signing keys it used, and when batches were issued.
+// It holds no student data and cannot show that a student earned an award.
+pragma solidity 0.8.28;
+
+import {AccessControl} from "@openzeppelin/contracts/access/AccessControl.sol";
+
+contract AwardRegistry is AccessControl {
+    bytes32 public constant AUTHORITY = keccak256("AUTHORITY"); // the body that vets institutions
+
+    uint8 public constant UNKNOWN = 1; // no such confirmed batch
+    uint8 public constant KEY_NOT_TRUSTED = 2; // key was reported stolen from a time at or before the batch
+    uint8 public constant WITHDRAWN = 4; // the institution cancelled the whole batch
+
+    struct Institution { bool known; uint64 closedAt; bytes32 custodian; }
+    struct Period { uint64 from; uint64 until; } // until 0 = still open
+    struct Key { bytes32 institution; uint64 validFrom; uint64 retiredAt; uint64 stolenSince; address proposedBy; }
+    struct Batch {
+        bytes32 institution; bytes32 key; bytes32 award; bytes32 root; uint32 size; uint64 issuedAt;
+        bool withdrawn; address proposedBy; address withdrawalBy;
+    }
+    struct StatusList { bytes32 institution; bytes32 digest; uint32 version; uint64 publishedAt; }
+
+    mapping(bytes32 => Institution) public institutions;
+    mapping(address => bytes32) public officerOf;
+    mapping(bytes32 => mapping(bytes32 => Period[])) private _rights; // institution => award type
+    mapping(bytes32 => Key) public keys;
+    mapping(bytes32 => Batch) private _batches;
+    mapping(bytes32 => StatusList) public statusLists;
+
+    error Exists(); error Missing(); error NotAllowed(); error BadState(); error BadValue(); error SamePerson();
+
+    event InstitutionRegistered(bytes32 indexed institution);
+    event InstitutionClosed(bytes32 indexed institution, bytes32 indexed custodian);
+    event OfficerSet(address indexed who, bytes32 indexed institution);
+    event RightGranted(bytes32 indexed institution, bytes32 indexed award, uint64 from);
+    event RightEnded(bytes32 indexed institution, bytes32 indexed award, uint64 until);
+    event KeyActive(bytes32 indexed key, bytes32 indexed institution);
+    event KeyRetired(bytes32 indexed key);
+    event KeyStolen(bytes32 indexed key, uint64 since, address by);
+    event BatchProposed(bytes32 indexed batch, address by);
+    event BatchIssued(bytes32 indexed batch, bytes32 indexed institution, bytes32 root, uint32 size);
+    event BatchWithdrawn(bytes32 indexed batch, bytes32 reason);
+    event StatusPublished(bytes32 indexed list, uint32 version, bytes32 digest);
+
+    constructor(address admin) { _grantRole(DEFAULT_ADMIN_ROLE, admin); }
+
+    modifier officer(bytes32 inst) { if (inst == 0 || officerOf[msg.sender] != inst) revert NotAllowed(); _; }
+
+    // --- decisions of the vetting body ---------------------------------------------------------
+    function register(bytes32 inst) external onlyRole(AUTHORITY) {
+        if (inst == 0) revert BadValue();
+        if (institutions[inst].known) revert Exists();
+        institutions[inst].known = true;
+        emit InstitutionRegistered(inst);
+    }
+
+    function setOfficer(address who, bytes32 inst) external onlyRole(AUTHORITY) {
+        if (inst != 0 && !institutions[inst].known) revert Missing();
+        officerOf[who] = inst;
+        emit OfficerSet(who, inst);
+    }
+
+    function grantRight(bytes32 inst, bytes32 award) external onlyRole(AUTHORITY) {
+        if (!institutions[inst].known || institutions[inst].closedAt != 0) revert BadState();
+        Period[] storage p = _rights[inst][award];
+        if (p.length > 0 && p[p.length - 1].until == 0) revert Exists();
+        p.push(Period(uint64(block.timestamp), 0));
+        emit RightGranted(inst, award, uint64(block.timestamp));
+    }
+
+    /// Ends the right from now on. Earlier awards keep their authority.
+    function endRight(bytes32 inst, bytes32 award) external onlyRole(AUTHORITY) {
+        Period[] storage p = _rights[inst][award];
+        if (p.length == 0 || p[p.length - 1].until != 0) revert BadState();
+        p[p.length - 1].until = uint64(block.timestamp);
+        emit RightEnded(inst, award, uint64(block.timestamp));
+    }
+
+    /// After closure no batch can be issued. Only the custodian's officers can publish status lists.
+    function close(bytes32 inst, bytes32 custodian) external onlyRole(AUTHORITY) {
+        Institution storage i = institutions[inst];
+        if (!i.known || i.closedAt != 0) revert BadState();
+        if (custodian == inst || !institutions[custodian].known || institutions[custodian].closedAt != 0) revert BadValue();
+        i.closedAt = uint64(block.timestamp); i.custodian = custodian;
+        emit InstitutionClosed(inst, custodian);
+    }
+
+    function couldAward(bytes32 inst, bytes32 award, uint64 at) public view returns (bool) {
+        Period[] storage p = _rights[inst][award];
+        for (uint256 i; i < p.length; i++) if (p[i].from <= at && (p[i].until == 0 || at < p[i].until)) return true;
+        return false;
+    }
+
+    // --- signing keys --------------------------------------------------------------------------
+    function proposeKey(bytes32 inst, bytes32 key) external officer(inst) {
+        if (key == 0) revert BadValue();
+        if (institutions[inst].closedAt != 0) revert BadState();
+        if (keys[key].validFrom != 0 || (keys[key].institution != 0 && keys[key].institution != inst)) revert Exists();
+        keys[key] = Key(inst, 0, 0, 0, msg.sender);
+    }
+
+    function confirmKey(bytes32 key) external officer(keys[key].institution) {
+        Key storage k = keys[key];
+        if (k.validFrom != 0 || institutions[k.institution].closedAt != 0) revert BadState();
+        if (k.proposedBy == msg.sender) revert SamePerson();
+        k.validFrom = uint64(block.timestamp);
+        emit KeyActive(key, k.institution);
+    }
+
+    /// Normal replacement. Batches issued with the key stay good.
+    function retireKey(bytes32 key) external officer(keys[key].institution) {
+        Key storage k = keys[key];
+        if (k.validFrom == 0 || k.retiredAt != 0) revert BadState();
+        k.retiredAt = uint64(block.timestamp);
+        emit KeyRetired(key);
+    }
+
+    /// Emergency: one person is enough. The date can later move earlier, never later.
+    function reportStolen(bytes32 key, uint64 since) external {
+        Key storage k = keys[key];
+        if (k.validFrom == 0) revert Missing();
+        if (officerOf[msg.sender] != k.institution && !hasRole(AUTHORITY, msg.sender)) revert NotAllowed();
+        if (since == 0 || since > block.timestamp || (k.stolenSince != 0 && since >= k.stolenSince)) revert BadValue();
+        k.stolenSince = since;
+        if (k.retiredAt == 0) k.retiredAt = uint64(block.timestamp);
+        emit KeyStolen(key, since, msg.sender);
+    }
+
+    // --- batches: a root over many credentials, never one entry per student --------------------------
+    function proposeBatch(bytes32 id, bytes32 inst, bytes32 key, bytes32 award, bytes32 root, uint32 size) external officer(inst) {
+        if (_batches[id].institution != 0) revert Exists();
+        if (id == 0 || root == 0 || size == 0) revert BadValue();
+        if (keys[key].institution != inst) revert NotAllowed();
+        Batch storage b = _batches[id];
+        b.institution = inst; b.key = key; b.award = award; b.root = root; b.size = size; b.proposedBy = msg.sender;
+        emit BatchProposed(id, msg.sender);
+    }
+
+    function confirmBatch(bytes32 id) external officer(_batches[id].institution) {
+        Batch storage b = _batches[id];
+        if (b.issuedAt != 0) revert BadState();
+        if (b.proposedBy == msg.sender) revert SamePerson();
+        if (institutions[b.institution].closedAt != 0) revert BadState();
+        if (keys[b.key].validFrom == 0 || keys[b.key].retiredAt != 0) revert BadState();
+        if (!couldAward(b.institution, b.award, uint64(block.timestamp))) revert NotAllowed();
+        b.issuedAt = uint64(block.timestamp);
+        emit BatchIssued(id, b.institution, b.root, b.size);
+    }
+
+    /// Cancels every credential in the batch, so two officers must agree. Use a status list for one student.
+    function withdrawBatch(bytes32 id, bytes32 reason) external officer(_batches[id].institution) {
+        Batch storage b = _batches[id];
+        if (b.issuedAt == 0 || b.withdrawn) revert BadState();
+        if (b.withdrawalBy == address(0)) { b.withdrawalBy = msg.sender; return; }
+        if (b.withdrawalBy == msg.sender) revert SamePerson();
+        b.withdrawn = true;
+        emit BatchWithdrawn(id, reason);
+    }
+
+    function batchOf(bytes32 id) external view returns (Batch memory) { return _batches[id]; }
+
+    /// Zero means "no known problem with the batch". It says nothing about one student.
+    function batchProblems(bytes32 id) external view returns (uint8 p) {
+        Batch storage b = _batches[id];
+        if (b.issuedAt == 0) return UNKNOWN;
+        uint64 stolen = keys[b.key].stolenSince;
+        if (stolen != 0 && b.issuedAt >= stolen) p |= KEY_NOT_TRUSTED;
+        if (b.withdrawn) p |= WITHDRAWN;
+    }
+
+    // --- status lists: only a digest and a version, so an old copy can be recognized -----------------
+    function publishStatus(bytes32 list, bytes32 inst, uint32 version, bytes32 digest) external {
+        Institution storage i = institutions[inst];
+        bytes32 allowed = i.closedAt == 0 ? inst : i.custodian;
+        if (!i.known || officerOf[msg.sender] != allowed) revert NotAllowed();
+        StatusList storage s = statusLists[list];
+        if (s.institution != 0 && s.institution != inst) revert NotAllowed();
+        if (version != s.version + 1 || digest == 0) revert BadValue();
+        s.institution = inst; s.digest = digest; s.version = version; s.publishedAt = uint64(block.timestamp);
+        emit StatusPublished(list, version, digest);
+    }
+}

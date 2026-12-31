@@ -1,0 +1,18 @@
+// Teaching example for /blogs/blockchain-construction-project-management. Amounts are whole cents.
+import { createHash, randomBytes } from 'node:crypto';
+export const pct = (cents, bps) => Math.round((cents * bps) / 10000);
+// Cumulative method: earned to date, less retainage to date, less earlier payments.
+export const dueCumulative = (toDate, bps, paid) => toDate - pct(toDate, bps) - paid;
+// Periodic method: retainage rounded separately on every month's work.
+export const duePeriodic = (thisPeriod, bps) => thisPeriod - pct(thisPeriod, bps);
+export function application({ lines, bps, paid }) {
+  const value = lines.reduce((a, l) => a + l.value + (l.approvedChanges ?? 0), 0);
+  const done = lines.reduce((a, l) => a + l.done, 0);
+  for (const l of lines) if (l.done > l.value + (l.approvedChanges ?? 0)) throw new Error('over scheduled value: ' + l.id);
+  const held = lines.reduce((a, l) => a + pct(l.done, bps), 0);
+  return { value, done, held, due: done - held - paid, toFinish: value - done + held };
+}
+const sha = (...p) => createHash('sha256').update(p.join('\u0000')).digest('hex');
+export const plainPrice = (line, cents) => sha(line, cents);
+export const saltedPrice = (line, cents, salt = randomBytes(32).toString('hex')) => ({ salt, hash: sha(salt, line, cents) });
+export const fileHash = (buf) => createHash('sha256').update(buf).digest('hex');

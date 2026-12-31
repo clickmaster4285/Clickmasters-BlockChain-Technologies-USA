@@ -90,11 +90,11 @@ Credits from Verra, Gold Standard, the American Carbon Registry or the Climate A
 
 ### Peer-to-peer and local energy trading, within the rules
 
-Prosumers with solar and batteries can trade surplus generation with neighbours on a platform that matches offers, reads smart meters and settles automatically. In the US the practical designs are: trading the RECs or bill credits from local generation; a program run by the utility under a tariff the state commission has approved; or a licensed retail electric provider in a retail choice state passing local trades through its billing. Direct sales of electricity between households remain restricted in most states.
+Prosumers with solar and batteries can trade surplus generation with neighbours on a platform that matches offers, reads smart meters and settles automatically. In the US the practical designs are: trading the RECs or bill credits from local generation; a program run by the utility under a tariff the state commission has approved; or a licensed retail electric provider in a retail choice state passing local trades through its billing. Direct sales of electricity between households remain restricted in most states. For the engineering detail, read our guide to [designing an energy trading platform](/blogs/blockchain-renewable-energy-trading-certificates).
 
 ### Hourly certificates for 24/7 clean energy matching
 
-Buyers that want to match consumption with clean generation hour by hour need certificates that carry a timestamp. PJM-GATS, M-RETS and NAR now issue hourly certificates. A shared ledger can match hourly consumption data against hourly certificates across several registries and suppliers, flag hours that are short, and give the buyer and its auditor one matching record. The section on 24/7 matching below sets out where the standards stand.
+Buyers that want to match consumption with clean generation hour by hour need certificates that carry a timestamp. PJM-GATS, CleanCounts (formerly M-RETS) and NAR now issue hourly certificates. A shared ledger can match hourly consumption data against hourly certificates across several registries and suppliers, flag hours that are short, and give the buyer and its auditor one matching record. The section on 24/7 matching below sets out where the standards stand.
 
 ### DER aggregation records
 
@@ -306,7 +306,7 @@ They can, if the claim rests on a certificate retired in a recognized tracking s
 
 ### What is hourly or 24/7 matching, and can blockchain support it?
 
-Hourly matching pairs each hour of electricity use with clean generation in the same hour, usually in the same grid region. PJM-GATS, M-RETS and NAR now issue hourly certificates, and EnergyTag sets a standard for them. A shared ledger can match hourly consumption to hourly certificates across several registries and show which hours are short. The GHG Protocol had not finalized hourly rules by December 2026.
+Hourly matching pairs each hour of electricity use with clean generation in the same hour, usually in the same grid region. PJM-GATS, CleanCounts (formerly M-RETS) and NAR now issue hourly certificates, and EnergyTag sets a standard for them. A shared ledger can match hourly consumption to hourly certificates across several registries and show which hours are short. The GHG Protocol had not finalized hourly rules by December 2026.
 
 ### How does FERC Order 2222 affect DER aggregation platforms?
 

@@ -1,0 +1,36 @@
+import test from "node:test"; import assert from "node:assert/strict"; import fs from "node:fs"; import { createRequire } from "node:module"; import { ethers } from "ethers";
+const ganache = createRequire(import.meta.url)("ganache"); const art = JSON.parse(fs.readFileSync("RoamingLedger.json")); const id = ethers.id;
+const P = id("alba-borea-2027-03"), TERMS = id("terms"), A = id("alba"), B = id("borea");
+async function setup() {
+  const g = ganache.provider({ logging: { quiet: true }, chain: { hardfork: "shanghai" }, wallet: { seed: "roam", totalAccounts: 10 } });
+  const p = new ethers.BrowserProvider(g, undefined, { cacheTimeout: -1 });
+  const [admin, aSub, aApp, aPay, bSub, bApp, bPay, other, aBoth] = Object.values(g.getInitialAccounts()).map((a) => new ethers.NonceManager(new ethers.Wallet(a.secretKey, p)));
+  const c = await new ethers.ContractFactory(art.abi, art.bytecode, admin).deploy(); await c.waitForDeployment();
+  const tx = async (w, f, ...a) => (await c.connect(w)[f](...a)).wait();
+  const err = async (w, f, a, name) => { try { await c.connect(w)[f].staticCall(...a); } catch (e) { assert.equal(e.revert?.name, name); return; } assert.fail("expected " + name); };
+  for (const [w, o, r] of [[aSub, A, 1], [aApp, A, 2], [aPay, A, 4], [bSub, B, 1], [bApp, B, 2], [bPay, B, 4], [other, id("other"), 7], [aBoth, A, 3]]) await tx(admin, "setUser", w.signer.address, o, r);
+  const open = async () => { await tx(aApp, "propose", P, B, TERMS); await tx(bApp, "confirmTerms", P, TERMS); };
+  const round = async (ra = id("same"), rb = id("same")) => { await tx(aSub, "submitStatement", P, id("a")); await tx(bSub, "submitStatement", P, id("b")); await tx(aSub, "submitResult", P, ra); return tx(bSub, "submitResult", P, rb); };
+  const agree = async () => { await tx(aApp, "approve", P, id("same"), A); await tx(bApp, "approve", P, id("same"), A); };
+  const ev = (r) => r.logs.map((l) => c.interface.parseLog(l).name); const step = async () => (await c.periods(P)).step;
+  return { g, c, tx, err, open, round, agree, ev, step, admin, aSub, aApp, aPay, bSub, bApp, bPay, other, aBoth };
+}
+const T = (n, f) => test(n, async () => { const x = await setup(); try { await f(x); } finally { await x.g.disconnect(); } });
+const G = process.env.GROUP;
+if (G !== "b") {
+  T("L1 full path: terms, statements, results, two approvals, instruction, receipt", async (x) => { await x.open(); await x.round(); await x.agree(); assert.equal(await x.step(), 4n); assert.deepEqual(x.ev(await x.tx(x.aPay, "instruct", P)), ["SettlementInstruction"]); await x.tx(x.bPay, "confirmReceipt", P, id("ref")); assert.equal(await x.step(), 6n); });
+  T("L2 terms need the other operator and must be identical", async (x) => { await x.tx(x.aApp, "propose", P, B, TERMS); await x.err(x.aApp, "confirmTerms", [P, TERMS], "NotAllowed"); await x.err(x.bApp, "confirmTerms", [P, id("old annex")], "Different"); await x.err(x.aSub, "submitStatement", [P, id("a")], "BadState"); });
+  T("L3 an outsider can do nothing, even with every role in its own company", async (x) => { await x.open(); for (const [f, a] of [["submitStatement", [P, id("z")]], ["raiseException", [P, id("z")]], ["approve", [P, id("same"), A]], ["setHold", [P, true, id("z")]], ["instruct", [P]]]) await x.err(x.other, f, a, "NotAllowed"); });
+  T("L4 no result before both statements are in, and a statement cannot be swapped", async (x) => { await x.open(); await x.tx(x.aSub, "submitStatement", P, id("a")); await x.err(x.aSub, "submitResult", [P, id("r")], "BadState"); await x.err(x.aSub, "submitStatement", [P, id("a2")], "Exists"); });
+  T("L5 different results raise an event and block approval", async (x) => { await x.open(); assert.ok(x.ev(await x.round(id("r1"), id("r2"))).includes("ResultsDiffer")); await x.err(x.aApp, "approve", [P, id("r1"), A], "Different"); await x.err(x.bApp, "approve", [P, id("r2"), A], "Different"); });
+  T("L6 one operator cannot close its own exception, and both must accept the same wording", async (x) => { await x.open(); await x.round(); await x.tx(x.aSub, "raiseException", P, id("voice")); await x.err(x.aApp, "approve", [P, id("same"), A], "BadState"); await x.tx(x.bApp, "proposeResolution", 0, id("use annex 4")); await x.err(x.bApp, "acceptResolution", [0, id("use annex 4")], "NotAllowed"); await x.err(x.aApp, "acceptResolution", [0, id("other")], "Different"); await x.tx(x.aApp, "acceptResolution", 0, id("use annex 4")); assert.equal((await x.c.periods(P)).openExceptions, 0n); });
+}
+if (G !== "a") {
+  T("L7 a correction opens round 2 and round 1 stays readable", async (x) => { await x.open(); await x.round(id("r1"), id("r2")); await x.tx(x.aApp, "startNewRound", P, id("file of 18 March found")); await x.round(); assert.equal(await x.c.result(P, 1, A), id("r1")); assert.equal(await x.c.result(P, 2, A), id("same")); await x.agree(); assert.equal(await x.step(), 4n); });
+  T("L8 a new round cannot be used to escape an open exception", async (x) => { await x.open(); await x.tx(x.bSub, "raiseException", P, id("data")); await x.err(x.aApp, "startNewRound", [P, id("x")], "BadState"); });
+  T("L9 the person who submitted cannot approve", async (x) => { await x.open(); await x.tx(x.aBoth, "submitStatement", P, id("a")); await x.tx(x.bSub, "submitStatement", P, id("b")); await x.tx(x.aBoth, "submitResult", P, id("same")); await x.tx(x.bSub, "submitResult", P, id("same")); await x.err(x.aBoth, "approve", [P, id("same"), A], "SamePerson"); });
+  T("L10 approvals must name the same payer", async (x) => { await x.open(); await x.round(); await x.tx(x.aApp, "approve", P, id("same"), A); await x.err(x.bApp, "approve", [P, id("same"), B], "Different"); assert.equal(await x.step(), 2n); });
+  T("L11 a hold stops the instruction until it is lifted", async (x) => { await x.open(); await x.round(); await x.agree(); await x.tx(x.bApp, "setHold", P, true, id("court order")); await x.err(x.aPay, "instruct", [P], "OnHold"); await x.tx(x.bApp, "setHold", P, false, id("lifted")); await x.tx(x.aPay, "instruct", P); });
+  T("L12 no second instruction, and the payer cannot confirm its own payment", async (x) => { await x.open(); await x.round(); await x.agree(); await x.err(x.bPay, "instruct", [P], "NotAllowed"); await x.tx(x.aPay, "instruct", P); await x.err(x.aPay, "instruct", [P], "BadState"); await x.err(x.aPay, "confirmReceipt", [P, id("ref")], "NotAllowed"); });
+  T("L13 a removed user loses access at once", async (x) => { await x.open(); await x.tx(x.admin, "setUser", x.aSub.signer.address, A, 0); await x.err(x.aSub, "submitStatement", [P, id("a")], "NotAllowed"); });
+}

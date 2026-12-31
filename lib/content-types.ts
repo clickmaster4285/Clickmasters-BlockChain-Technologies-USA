@@ -40,6 +40,8 @@ type ContentBlockFields = {
   rows?: string[][];
   code?: string;
   language?: string;
+  /** Optional internal link shown after a paragraph. */
+  link?: { label: string; href: string };
 };
 
 /** A block of kind `Type` whose `Narrowed` fields replace the generic ones. */

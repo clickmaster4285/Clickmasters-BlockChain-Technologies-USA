@@ -1,0 +1,30 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {createRequire} from 'node:module';import {ethers} from 'ethers';const ganache=createRequire(import.meta.url)('ganache');
+const art=JSON.parse(fs.readFileSync('VehicleHistory.json'));const id=ethers.id,Z=ethers.ZeroHash;
+const TYPES={Entry:[['vehicle','bytes32'],['workshop','bytes32'],['job','bytes32'],['kind','uint8'],['odometer','uint32'],['performedAt','uint64'],['evidence','bytes32'],['corrects','bytes32']].map(([name,type])=>({name,type}))};
+async function setup(){const g=ganache.provider({logging:{quiet:true},chain:{hardfork:'shanghai'},wallet:{seed:'car',totalAccounts:7}});const p=new ethers.BrowserProvider(g,undefined,{cacheTimeout:-1});
+const [admin,s1,s2,owner,buyer,out,arb]=Object.values(g.getInitialAccounts()).map(a=>new ethers.NonceManager(new ethers.Wallet(a.secretKey,p)));const A=w=>w.signer.address;
+const c=await new ethers.ContractFactory(art.abi,art.bytecode,admin).deploy(A(admin));await c.waitForDeployment();for(const r of['REGISTRAR','ONBOARDER','TITLE_AGENT'])await(await c.grantRole(id(r),A(admin))).wait();await(await c.grantRole(id('ARBITER'),A(arb))).wait();
+const V=id('v1'),W=id('w1'),W2=id('w2');await(await c.enroll(V,A(owner),id('inspection'))).wait();
+// kinds: 0 service, 1 repair, 2 inspection. w1 may do 0,1; w2 may do 0
+await(await c.setWorkshop(W,A(s1),3,true)).wait();await(await c.setWorkshop(W2,A(s2),1,true)).wait();
+const now=(await p.getBlock('latest')).timestamp,chainId=(await p.getNetwork()).chainId;
+const E=(o={})=>({vehicle:V,workshop:W,job:id('job1'),kind:0,odometer:86100,performedAt:now-86400,evidence:id('doc'),corrects:Z,...o});
+const sign=async(s,e,at)=>s.signer.signTypedData({name:'VehicleHistory',version:'1',chainId,verifyingContract:at??await c.getAddress()},TYPES,e);
+const send=async(e,s=s1)=>(await c.connect(out).submit(e,await sign(s,e))).wait();
+const err=async(w,fn,args,name)=>{try{await c.connect(w)[fn].staticCall(...args)}catch(e){assert.equal(e.revert?.name,name);return}assert.fail('expected '+name)};
+const bad=async(e,name,s=s1,at)=>err(out,'submit',[e,await sign(s,e,at)],name);
+return{g,c,admin,s1,s2,owner,buyer,out,arb,A,V,W,W2,now,E,sign,send,err,bad}}
+const T=(n,f)=>test(n,async()=>{const x=await setup();try{await f(x)}finally{await x.g.disconnect()}});
+if(process.env.GROUP==='a'){
+T('01 signed record stored; same job refused twice, also with another mileage',async x=>{const r=await x.send(x.E());console.log('GAS submit',r.gasUsed);await x.bad(x.E(),'Duplicate');await x.bad(x.E({odometer:90000}),'Duplicate')});
+T('02 changed mileage, wrong signer, other contract refused',async x=>{const s=await x.sign(x.s1,x.E());await x.err(x.out,'submit',[x.E({odometer:66100}),s],'BadSignature');await x.bad(x.E(),'BadSignature',x.s2);await x.bad(x.E(),'BadSignature',x.s1,x.A(x.out))});
+T('03 service-only shop cannot file a repair or inspection',async x=>{for(const kind of[1,2])await x.bad(x.E({workshop:x.W2,kind}),'NotPermitted',x.s2);await x.send(x.E({workshop:x.W2}),x.s2)});
+T('04 removed workshop cannot file, even backdated; earlier record stays',async x=>{await x.send(x.E());await(await x.c.setWorkshop(x.W,x.A(x.s1),3,false)).wait();await x.bad(x.E({job:id('j2'),performedAt:x.now-86400*300}),'NotActive');assert.notEqual((await x.c.getRecord(await x.c.recordId(x.W,id('job1')))).recordedAt,0n)});
+T('05 future date, unknown vehicle, missing evidence refused; late filing shows both dates',async x=>{await x.bad(x.E({performedAt:x.now+99999}),'BadDate');await x.bad(x.E({vehicle:id('nope')}),'NotEnrolled');await x.bad(x.E({evidence:Z}),'Empty');await x.send(x.E({performedAt:x.now-86400*400}));const r=await x.c.getRecord(await x.c.recordId(x.W,id('job1')));assert.ok(r.recordedAt-r.entry.performedAt>=86400n*400n)});
+}else{
+T('06 correction keeps the original, only by the same shop, once',async x=>{await x.send(x.E({odometer:861000}));const o=await x.c.recordId(x.W,id('job1'));await x.bad(x.E({workshop:x.W2,job:id('f'),corrects:o}),'NotYourRecord',x.s2);await x.send(x.E({job:id('fix'),corrects:o}));const r=await x.c.getRecord(o);assert.equal(r.entry.odometer,861000n);assert.equal(r.correctedBy,await x.c.recordId(x.W,id('fix')));await x.bad(x.E({job:id('fix2'),corrects:o}),'AlreadyCorrected');await x.send(x.E({job:id('fix3'),corrects:await x.c.recordId(x.W,id('fix'))}))});
+T('07 same vehicle key refused; a false record from an approved shop accepted',async x=>{await x.err(x.admin,'enroll',[x.V,x.A(x.out),id('i')],'AlreadyEnrolled');await x.send(x.E({evidence:id('invoice for work never done')}))});
+T('08 only the holder disputes; the record stays visible',async x=>{await x.send(x.E());const o=await x.c.recordId(x.W,id('job1'));await x.err(x.out,'openDispute',[o,id('r')],'NotHolder');await(await x.c.connect(x.owner).openDispute(o,id('r'))).wait();await(await x.c.connect(x.arb).closeDispute(o,true,id('why'))).wait();const r=await x.c.getRecord(o);assert.equal(r.dispute,2n);assert.equal(r.entry.odometer,86100n)});
+T('09 holder changes only after offer, acceptance and title reference',async x=>{const v=x.V,b=x.A(x.buyer);await x.err(x.out,'offer',[v,b],'NotHolder');await(await x.c.connect(x.owner).offer(v,b)).wait();await x.err(x.admin,'confirmTitle',[v,b,id('t')],'BadState');await(await x.c.connect(x.buyer).accept(v)).wait();assert.equal(await x.c.holderOf(v),x.A(x.owner));await x.err(x.admin,'confirmTitle',[v,b,Z],'Empty');await x.err(x.owner,'confirmTitle',[v,b,id('t')],'AccessControlUnauthorizedAccount');await(await x.c.confirmTitle(v,b,id('t'))).wait();assert.equal(await x.c.holderOf(v),b)});
+T('10 changing the offer cancels the earlier acceptance',async x=>{const v=x.V;await(await x.c.connect(x.owner).offer(v,x.A(x.buyer))).wait();await(await x.c.connect(x.buyer).accept(v)).wait();await(await x.c.connect(x.owner).offer(v,x.A(x.out))).wait();await x.err(x.admin,'confirmTitle',[v,x.A(x.buyer),id('t')],'BadState');await x.err(x.admin,'confirmTitle',[v,x.A(x.out),id('t')],'BadState')});
+}

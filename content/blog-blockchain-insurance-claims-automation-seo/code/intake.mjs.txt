@@ -1,0 +1,37 @@
+import { createHash, createHmac } from "node:crypto";
+
+export const plain = (s) => createHash("sha256").update(s).digest("hex");
+
+const clean = (s) => s.toUpperCase().replace(/[^A-Z0-9]/g, "");
+
+/** Fingerprint of a loss for duplicate matching. All members must use the same rules. */
+export function lossFingerprint({ vin, lossDate, peril }, key) {
+  const facts = [clean(vin), lossDate, clean(peril)].join("|");
+  return createHmac("sha256", key).update(facts).digest("hex");
+}
+
+/** Neighbouring dates catch a claim reported a day early or late. */
+export function candidateFingerprints(loss, key) {
+  const day = Date.parse(loss.lossDate + "T00:00:00Z");
+  return [-1, 0, 1].map((d) =>
+    lossFingerprint(
+      { ...loss, lossDate: new Date(day + d * 864e5).toISOString().slice(0, 10) },
+      key,
+    ),
+  );
+}
+
+/** Routine-claim rules. They can approve or escalate. They never deny. */
+export function triage(claim, policy, rules) {
+  const reasons = [];
+  if (claim.lossDate < policy.start || claim.lossDate >= policy.end) reasons.push("NOT_IN_FORCE");
+  if (!policy.perils.includes(claim.peril)) reasons.push("PERIL_NOT_LISTED");
+  for (const d of rules.requiredDocuments)
+    if (!claim.documents.includes(d)) reasons.push("MISSING_" + d);
+  if (claim.amount > rules.autoApproveLimit) reasons.push("OVER_AUTO_LIMIT");
+  if (claim.injury) reasons.push("INJURY_REPORTED");
+  if (claim.duplicateFlag) reasons.push("POSSIBLE_DUPLICATE");
+  const net = Math.max(0, claim.amount - policy.deductible);
+  if (net === 0) reasons.push("BELOW_DEDUCTIBLE");
+  return reasons.length ? { route: "review", reasons } : { route: "approve", amount: net, reasons };
+}

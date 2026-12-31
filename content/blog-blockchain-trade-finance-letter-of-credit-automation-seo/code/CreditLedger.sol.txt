@@ -1,0 +1,344 @@
+// SPDX-License-Identifier: MIT
+// Teaching example for /blogs/blockchain-trade-finance-letter-of-credit-automation. NOT AUDITED.
+// It records what banks and companies decide. It never decides that documents comply, holds no money,
+// and does not make any document legally valid. Law, contracts and bank rules do that.
+pragma solidity 0.8.28;
+
+import {AccessControl} from "@openzeppelin/contracts/access/AccessControl.sol";
+
+contract CreditLedger is AccessControl {
+    enum Status { None, Draft, Issued, Closed }
+    enum Step { None, Open, Examining, Refused, Accepted, Prepared, Instructed, Settled }
+
+    // What the ledger can see by itself. These are warnings for the examiner, not decisions.
+    uint8 public constant MISSING = 1; // a listed document was not submitted
+    uint8 public constant LATE_SHIPMENT = 2; // shipped after the latest shipment date
+    uint8 public constant LATE_PRESENTATION = 4; // more days after shipment than allowed
+    uint8 public constant EXPIRED = 8; // completed after the expiry date
+    uint8 public constant OVER_AMOUNT = 16; // claims more than the credit has left
+
+    struct Credit {
+        bytes32 applicant; bytes32 beneficiary; bytes32 issuer; bytes32 adviser; bytes32 confirmer;
+        bytes32 terms; uint128 available; uint32 lastShipment; uint32 expiry; uint16 daysAfterShipment;
+        uint16 version; uint16 openPresentations; bool advised; Status status; address draftedBy;
+    }
+    struct Amendment {
+        bytes32 credit; bytes32 terms; uint128 available; uint32 lastShipment; uint32 expiry; uint16 baseVersion;
+        bool beneficiaryAgreed; bool confirmerAgreed; bool done;
+    }
+    struct Presentation {
+        bytes32 credit; bytes32 notice; bytes32 paymentRef; uint128 claimed; uint128 toPay; uint32 shipDay;
+        uint32 completeDay; uint32 dueDay; uint16 version; uint8 warnings; uint8 daysLeft;
+        bool waived; bool lateNotice; bool held; Step step; address preparedBy;
+    }
+    struct Bill { bytes32 carrier; bytes32 controller; bytes32 offeredTo; bool ended; }
+    struct Calendar { int32 utcOffsetHours; uint8 closedWeekdays; bool set; } // bit 0 = Sunday ... bit 6 = Saturday
+
+    uint8 public constant EXAMINATION_DAYS = 5;
+
+    mapping(address => bytes32) public organization;
+    mapping(bytes32 => Calendar) public calendars;
+    mapping(bytes32 => mapping(uint32 => bool)) public holiday; // bank => local day number
+    mapping(bytes32 => Credit) private _credits;
+    mapping(bytes32 => bytes32[]) private _required;
+    mapping(uint256 => Amendment) public amendments;
+    mapping(uint256 => Presentation) private _presentations;
+    mapping(uint256 => mapping(bytes32 => bytes32)) public document; // presentation => type => fingerprint
+    mapping(uint256 => mapping(bytes32 => uint16)) public documentVersion;
+    mapping(uint256 => bytes32) public awaitingReplacement;
+    mapping(bytes32 => Bill) public bills;
+    mapping(bytes32 => bool) public financed; // keyed invoice fingerprint
+    uint256 public amendmentCount;
+    uint256 public presentationCount;
+
+    error Exists(); error Missing(); error NotAllowed(); error BadState(); error SamePerson(); error BadValue(); error OnHold();
+
+    event Drafted(bytes32 indexed credit, bytes32 indexed issuer, address by);
+    event Issued(bytes32 indexed credit, address by);
+    event Advised(bytes32 indexed credit, bytes32 indexed adviser);
+    event AmendmentProposed(uint256 indexed id, bytes32 indexed credit);
+    event AmendmentAgreed(uint256 indexed id, bytes32 indexed by);
+    event AmendmentEnded(uint256 indexed id, bool inForce);
+    event DocumentSubmitted(uint256 indexed id, bytes32 indexed kind, uint16 version, bytes32 fingerprint);
+    event PresentationComplete(uint256 indexed id, uint8 warnings, uint32 dueDay);
+    event ReplacementRequested(uint256 indexed id, bytes32 indexed kind, uint8 daysLeft);
+    event Refused(uint256 indexed id, bytes32 notice, bool late);
+    event WaiverGiven(uint256 indexed id, bytes32 indexed applicant);
+    event AcceptedByBank(uint256 indexed id, address officer, uint8 warnings, bool afterRefusal);
+    event Hold(uint256 indexed id, bool on, bytes32 reason);
+    event PaymentPrepared(uint256 indexed id, uint128 amount, address by);
+    event PaymentInstruction(uint256 indexed id, uint128 amount, address by);
+    event PaymentReported(uint256 indexed id, bytes32 paymentRef);
+    event CreditClosed(bytes32 indexed credit);
+    event BillMoved(bytes32 indexed bill, bytes32 indexed from, bytes32 indexed to);
+    event BillEnded(bytes32 indexed bill, bool toPaper);
+    event FinancingChecked(bytes32 indexed invoiceKey, bool seenBefore);
+
+    constructor(address admin) { _grantRole(DEFAULT_ADMIN_ROLE, admin); }
+
+    modifier only(bytes32 org) { if (org == 0 || organization[msg.sender] != org) revert NotAllowed(); _; }
+
+    function setOrganization(address who, bytes32 org) external onlyRole(DEFAULT_ADMIN_ROLE) { organization[who] = org; }
+
+    // --- bank calendars -------------------------------------------------------------------------
+    function setCalendar(int32 utcOffsetHours, uint8 closedWeekdays) external {
+        bytes32 bank = organization[msg.sender];
+        if (bank == 0) revert NotAllowed();
+        if (closedWeekdays & 127 == 127 || utcOffsetHours < -12 || utcOffsetHours > 14) revert BadValue();
+        calendars[bank] = Calendar(utcOffsetHours, closedWeekdays, true);
+    }
+
+    function setHoliday(uint32 day, bool closed) external {
+        bytes32 bank = organization[msg.sender];
+        if (bank == 0) revert NotAllowed();
+        holiday[bank][day] = closed;
+    }
+
+    function localDay(bytes32 bank) public view returns (uint32) {
+        return uint32(uint256(int256(block.timestamp) + int256(calendars[bank].utcOffsetHours) * 3600) / 86400);
+    }
+
+    function isBankingDay(bytes32 bank, uint32 day) public view returns (bool) {
+        return !holiday[bank][day] && (calendars[bank].closedWeekdays >> ((day + 4) % 7)) & 1 == 0;
+    }
+
+    /// The day on which `count` banking days have passed, not counting `from` itself.
+    function addBankingDays(bytes32 bank, uint32 from, uint8 count) public view returns (uint32 day) {
+        day = from;
+        while (count > 0) { day++; if (isBankingDay(bank, day)) count--; }
+    }
+
+    // --- the credit -----------------------------------------------------------------------------
+    function draft(bytes32 id, Credit calldata c, bytes32[] calldata required) external only(c.issuer) {
+        if (_credits[id].status != Status.None) revert Exists();
+        if (!calendars[c.confirmer == 0 ? c.issuer : c.confirmer].set) revert Missing();
+        if (c.beneficiary == 0 || c.applicant == 0 || c.available == 0 || required.length == 0 || required.length > 20) revert BadValue();
+        Credit storage s = _credits[id];
+        s.applicant = c.applicant; s.beneficiary = c.beneficiary; s.issuer = c.issuer; s.adviser = c.adviser;
+        s.confirmer = c.confirmer; s.terms = c.terms; s.available = c.available; s.lastShipment = c.lastShipment;
+        s.expiry = c.expiry; s.daysAfterShipment = c.daysAfterShipment; s.version = 1;
+        s.status = Status.Draft; s.draftedBy = msg.sender;
+        _required[id] = required;
+        emit Drafted(id, c.issuer, msg.sender);
+    }
+
+    function issue(bytes32 id) external only(_credits[id].issuer) {
+        Credit storage c = _credits[id];
+        if (c.status != Status.Draft) revert BadState();
+        if (c.draftedBy == msg.sender) revert SamePerson();
+        c.status = Status.Issued;
+        emit Issued(id, msg.sender);
+    }
+
+    function advise(bytes32 id) external only(_credits[id].adviser) {
+        if (_credits[id].status != Status.Issued || _credits[id].advised) revert BadState();
+        _credits[id].advised = true;
+        emit Advised(id, _credits[id].adviser);
+    }
+
+    function creditOf(bytes32 id) external view returns (Credit memory) { return _credits[id]; }
+    function presentationOf(uint256 p) external view returns (Presentation memory) { return _presentations[p]; }
+    function requiredDocuments(bytes32 id) external view returns (bytes32[] memory) { return _required[id]; }
+    function examinerOf(bytes32 id) public view returns (bytes32) {
+        return _credits[id].confirmer == 0 ? _credits[id].issuer : _credits[id].confirmer;
+    }
+
+    // --- amendments: nothing changes until every party that must agree has agreed ------------------
+    function proposeAmendment(bytes32 id, bytes32 terms, uint128 available, uint32 lastShipment, uint32 expiry)
+        external only(_credits[id].issuer) returns (uint256 a)
+    {
+        Credit storage c = _credits[id];
+        if (c.status != Status.Issued) revert BadState();
+        a = ++amendmentCount;
+        amendments[a] = Amendment(id, terms, available, lastShipment, expiry, c.version, false, c.confirmer == 0, false);
+        emit AmendmentProposed(a, id);
+    }
+
+    function answerAmendment(uint256 a, bool agree) external {
+        Amendment storage m = amendments[a];
+        Credit storage c = _credits[m.credit];
+        bytes32 org = organization[msg.sender];
+        if (m.credit == 0) revert Missing();
+        if (org == 0 || (org != c.beneficiary && org != c.confirmer)) revert NotAllowed();
+        // A presentation under examination keeps its terms, so amendments wait until it is finished.
+        if (m.done || c.status != Status.Issued || m.baseVersion != c.version || c.openPresentations != 0) revert BadState();
+        if (!agree) { m.done = true; emit AmendmentEnded(a, false); return; }
+        if (org == c.beneficiary) m.beneficiaryAgreed = true;
+        if (org == c.confirmer) m.confirmerAgreed = true;
+        emit AmendmentAgreed(a, org);
+        if (m.beneficiaryAgreed && m.confirmerAgreed) {
+            m.done = true;
+            c.terms = m.terms; c.available = m.available; c.lastShipment = m.lastShipment; c.expiry = m.expiry;
+            c.version++;
+            emit AmendmentEnded(a, true);
+        }
+    }
+
+    // --- presentation ---------------------------------------------------------------------------
+    function openPresentation(bytes32 id, uint128 claimed, uint32 shipDay) external only(_credits[id].beneficiary) returns (uint256 p) {
+        Credit storage c = _credits[id];
+        if (c.status != Status.Issued) revert BadState();
+        p = ++presentationCount;
+        Presentation storage s = _presentations[p];
+        s.credit = id; s.claimed = claimed; s.shipDay = shipDay; s.step = Step.Open;
+    }
+
+    function submitDocument(uint256 p, bytes32 kind, bytes32 fingerprint) external only(_credits[_presentations[p].credit].beneficiary) {
+        Presentation storage s = _presentations[p];
+        if (fingerprint == 0) revert BadValue();
+        bool replacing = s.step == Step.Examining && awaitingReplacement[p] == kind && kind != 0;
+        if (s.step != Step.Open && !replacing) revert BadState();
+        document[p][kind] = fingerprint;
+        uint16 v = ++documentVersion[p][kind];
+        if (replacing) {
+            awaitingReplacement[p] = 0;
+            bytes32 bank = examinerOf(s.credit);
+            s.dueDay = addBankingDays(bank, localDay(bank), s.daysLeft);
+        }
+        emit DocumentSubmitted(p, kind, v, fingerprint);
+    }
+
+    /// The presenter's notice that everything has been sent. The examination period starts the next banking day.
+    function complete(uint256 p) external only(_credits[_presentations[p].credit].beneficiary) {
+        Presentation storage s = _presentations[p];
+        if (s.step != Step.Open) revert BadState();
+        Credit storage c = _credits[s.credit];
+        if (c.status != Status.Issued) revert BadState();
+        c.openPresentations++; s.version = c.version;
+        bytes32 bank = examinerOf(s.credit);
+        uint32 today = localDay(bank);
+        uint8 w;
+        bytes32[] storage r = _required[s.credit];
+        for (uint256 i; i < r.length; i++) if (document[p][r[i]] == 0) { w |= MISSING; break; }
+        if (s.shipDay > c.lastShipment) w |= LATE_SHIPMENT;
+        if (today > s.shipDay + c.daysAfterShipment) w |= LATE_PRESENTATION;
+        if (today > c.expiry) w |= EXPIRED;
+        if (s.claimed > c.available) w |= OVER_AMOUNT;
+        s.warnings = w; s.completeDay = today; s.dueDay = addBankingDays(bank, today, EXAMINATION_DAYS); s.step = Step.Examining;
+        emit PresentationComplete(p, w, s.dueDay);
+    }
+
+    /// The bank cannot read a file. The clock stops until the presenter sends it again.
+    function requestReplacement(uint256 p, bytes32 kind) external only(examinerOf(_presentations[p].credit)) {
+        Presentation storage s = _presentations[p];
+        bytes32 bank = organization[msg.sender];
+        uint32 today = localDay(bank);
+        if (s.step != Step.Examining || awaitingReplacement[p] != 0 || document[p][kind] == 0 || today > s.dueDay) revert BadState();
+        uint8 left;
+        for (uint32 d = today + 1; d <= s.dueDay; d++) if (isBankingDay(bank, d)) left++;
+        s.daysLeft = left; awaitingReplacement[p] = kind;
+        emit ReplacementRequested(p, kind, left);
+    }
+
+    // --- decisions made by people at the bank ------------------------------------------------------
+    /// One notice listing every discrepancy. A late notice is stored and marked, because its effect is a legal question.
+    function refuse(uint256 p, bytes32 notice) external only(examinerOf(_presentations[p].credit)) {
+        Presentation storage s = _presentations[p];
+        if (s.step != Step.Examining) revert BadState();
+        if (notice == 0) revert BadValue();
+        s.notice = notice; s.step = Step.Refused;
+        s.lateNotice = awaitingReplacement[p] == 0 && localDay(organization[msg.sender]) > s.dueDay;
+        _credits[s.credit].openPresentations--;
+        emit Refused(p, notice, s.lateNotice);
+    }
+
+    function waive(uint256 p) external only(_credits[_presentations[p].credit].applicant) {
+        if (_presentations[p].step != Step.Refused) revert BadState();
+        _presentations[p].waived = true;
+        emit WaiverGiven(p, organization[msg.sender]);
+    }
+
+    /// The officer accepts responsibility for the decision. Warnings do not block it, and stay in the event.
+    function accept(uint256 p, uint128 toPay) external only(examinerOf(_presentations[p].credit)) {
+        Presentation storage s = _presentations[p];
+        Credit storage c = _credits[s.credit];
+        bool afterRefusal = s.step == Step.Refused;
+        if (s.step != Step.Examining && !(afterRefusal && s.waived)) revert BadState();
+        if (awaitingReplacement[p] != 0 || c.status != Status.Issued) revert BadState();
+        if (toPay == 0 || toPay > s.claimed || toPay > c.available) revert BadValue();
+        if (afterRefusal) c.openPresentations++;
+        c.available -= toPay; s.toPay = toPay; s.step = Step.Accepted;
+        emit AcceptedByBank(p, msg.sender, s.warnings, afterRefusal);
+    }
+
+    function setHold(uint256 p, bool on, bytes32 reason) external only(examinerOf(_presentations[p].credit)) {
+        Step step = _presentations[p].step;
+        if (step != Step.Examining && step != Step.Accepted && step != Step.Prepared) revert BadState();
+        _presentations[p].held = on;
+        emit Hold(p, on, reason);
+    }
+
+    function preparePayment(uint256 p) external only(examinerOf(_presentations[p].credit)) {
+        Presentation storage s = _presentations[p];
+        if (s.step != Step.Accepted) revert BadState();
+        if (s.held) revert OnHold();
+        s.step = Step.Prepared; s.preparedBy = msg.sender;
+        emit PaymentPrepared(p, s.toPay, msg.sender);
+    }
+
+    /// Emits an instruction for the bank's own payment system. No funds move here.
+    function approvePayment(uint256 p) external only(examinerOf(_presentations[p].credit)) {
+        Presentation storage s = _presentations[p];
+        if (s.step != Step.Prepared) revert BadState();
+        if (s.held) revert OnHold();
+        if (s.preparedBy == msg.sender) revert SamePerson();
+        s.step = Step.Instructed;
+        emit PaymentInstruction(p, s.toPay, msg.sender);
+    }
+
+    function reportPayment(uint256 p, bytes32 paymentRef) external only(examinerOf(_presentations[p].credit)) {
+        Presentation storage s = _presentations[p];
+        if (s.step != Step.Instructed) revert BadState();
+        if (paymentRef == 0) revert BadValue();
+        s.step = Step.Settled; s.paymentRef = paymentRef;
+        _credits[s.credit].openPresentations--;
+        emit PaymentReported(p, paymentRef);
+    }
+
+    function closeCredit(bytes32 id) external only(_credits[id].issuer) {
+        Credit storage c = _credits[id];
+        if (c.status != Status.Issued || c.openPresentations != 0) revert BadState();
+        if (c.available != 0 && localDay(c.issuer) <= c.expiry) revert BadState();
+        c.status = Status.Closed;
+        emit CreditClosed(id);
+    }
+
+    // --- one controller per electronic bill of lading -----------------------------------------------
+    function issueBill(bytes32 bill, bytes32 firstHolder) external {
+        bytes32 org = organization[msg.sender];
+        if (org == 0) revert NotAllowed();
+        if (firstHolder == 0) revert BadValue();
+        if (bills[bill].carrier != 0) revert Exists();
+        bills[bill] = Bill(org, firstHolder, 0, false);
+        emit BillMoved(bill, org, firstHolder);
+    }
+
+    function offerBill(bytes32 bill, bytes32 to) external only(bills[bill].controller) {
+        if (bills[bill].ended) revert BadState();
+        bills[bill].offeredTo = to;
+    }
+
+    function acceptBill(bytes32 bill) external only(bills[bill].offeredTo) {
+        Bill storage b = bills[bill];
+        if (b.ended) revert BadState();
+        bytes32 from = b.controller;
+        b.controller = b.offeredTo; b.offeredTo = 0;
+        emit BillMoved(bill, from, b.controller);
+    }
+
+    /// The carrier must hold the bill to end it: either goods were delivered or a paper bill replaces it.
+    function endBill(bytes32 bill, bool toPaper) external only(bills[bill].carrier) {
+        Bill storage b = bills[bill];
+        if (b.ended || b.controller != b.carrier) revert BadState();
+        b.ended = true;
+        emit BillEnded(bill, toPaper);
+    }
+
+    // --- duplicate financing check -----------------------------------------------------------------
+    /// Reports that a key was seen before. It is a prompt to ask questions, not proof of fraud.
+    function checkFinancing(bytes32 invoiceKey) external {
+        if (organization[msg.sender] == 0) revert NotAllowed();
+        emit FinancingChecked(invoiceKey, financed[invoiceKey]);
+        financed[invoiceKey] = true;
+    }
+}

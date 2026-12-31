@@ -194,6 +194,7 @@ Our [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) lists a
 - [Blockchain consulting](/services/blockchain-consulting) for a use case assessment on its own.
 - [Blockchain development in Knoxville](/services/blockchain-development-company-knoxville), [in Huntsville](/services/blockchain-development-company-huntsville), [in Chattanooga](/services/blockchain-development-company-chattanooga), [in Tallahassee](/services/blockchain-development-company-tallahassee) and [in Fort Collins](/services/blockchain-development-company-fort-collins) for other city pages.
 - [Enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) for pilot and integration ranges.
+- [Digital evidence custody records](/blogs/blockchain-digital-evidence-chain-of-custody): fingerprints, handoffs and verification in detail.
 
 ## FAQ
 

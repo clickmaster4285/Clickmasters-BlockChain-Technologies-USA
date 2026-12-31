@@ -1,0 +1,39 @@
+// Teaching example for /blogs/blockchain-intellectual-property-patent-management.
+import { createHash, randomBytes } from 'node:crypto';
+const sha = (...p) => createHash('sha256').update(p.join('\u0000')).digest('hex');
+export const plain = (text) => sha(text);
+export const salted = (text, salt = randomBytes(32).toString('hex')) => ({ salt, hash: sha(salt, text) });
+export const fileHash = (buf) => createHash('sha256').update(buf).digest('hex');
+
+// Company names differ between systems. A loose match is a question for a person, not an answer.
+const norm = (n) => n.toUpperCase().replace(/[.,]/g, '').replace(/\b(INC|LLC|LTD|CORP|CORPORATION|GMBH|LIMITED|INCORPORATED)\b/g, '').replace(/\s+/g, ' ').trim();
+export function reconcile(ledger, register, today) {
+  const out = [];
+  for (const [patent, l] of Object.entries(ledger)) {
+    const r = register[patent];
+    if (!r) { out.push([patent, 'not found on register']); continue; }
+    if (r.owner === l.owner) out.push([patent, 'match']);
+    else if (norm(r.owner) === norm(l.owner)) out.push([patent, 'similar name: person to confirm']);
+    else if (l.signedOn) out.push([patent, today >= addMonths(l.signedOn, 3) ? 'unrecorded, past three months' : 'unrecorded, within three months']);
+    else out.push([patent, 'different owner: investigate']);
+  }
+  return out;
+}
+export function addMonths(iso, n) {
+  const [y, m, d] = iso.split('-').map(Number);
+  const last = new Date(Date.UTC(y, m - 1 + n + 1, 0)).getUTCDate();
+  return new Date(Date.UTC(y, m - 1 + n, Math.min(d, last))).toISOString().slice(0, 10);
+}
+
+// Royalty in cents. The rate steps down after a threshold; a yearly minimum tops up the last quarter.
+export function royalty(quarters, { rateBps, lowerBps, threshold, minimum }) {
+  let sales = 0, due = 0;
+  const lines = quarters.map((q) => {
+    const at = (s) => Math.round((Math.min(s, threshold) * rateBps + Math.max(0, s - threshold) * lowerBps) / 10000);
+    const amount = at(sales + q) - at(sales);
+    sales += q; due += amount;
+    return amount;
+  });
+  const topUp = Math.max(0, minimum - due);
+  return { lines, topUp, total: due + topUp };
+}

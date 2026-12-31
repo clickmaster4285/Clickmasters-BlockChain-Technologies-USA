@@ -83,7 +83,7 @@ TradeLens had more than 300 member organizations and still closed, because other
 
 ### Electronic bills of lading for ocean and multimodal freight
 
-For negotiable ocean bills, we connect your systems to P&I-approved eBL platforms through the DCSA standard and its interoperability annex, so the bill can pass from carrier to shipper to bank to consignee. Where a shared ledger helps, it records who controls each bill and each transfer, so every party sees the same chain of control. The legal effect comes from the platform rulebook or the governing law, not from the chain.
+For negotiable ocean bills, we connect your systems to P&I-approved eBL platforms through the DCSA standard and its interoperability annex, so the bill can pass from carrier to shipper to bank to consignee. Where a shared ledger helps, it records who controls each bill and each transfer, so every party sees the same chain of control. The legal effect comes from the platform rulebook or the governing law, not from the chain. When a bank is paying against the bill, see how it fits into a [letter of credit workflow](/blogs/blockchain-trade-finance-letter-of-credit-automation).
 
 ### Electronic BOL and proof of delivery for trucking
 

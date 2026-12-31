@@ -148,7 +148,7 @@ Design points that matter more than the format:
 - **Privacy:** fetching a whole list hides which credential is being checked. A per-credential status URL tells the issuer every time the credential is used.
 - **Availability:** if the list cannot be fetched, the verifier must choose between failing closed (refuse) and failing open (accept a possibly revoked credential). Decide per use case and cache lists within their time-to-live.
 - **Latency:** revocation takes effect when verifiers next fetch the list, not instantly.
-- **Issuer key rotation:** credentials signed with an old key stay verifiable only while that key remains resolvable as a valid historical key. Ledger-based DID methods keep that history by design; for `did:web`, the issuer has to manage it.
+- **Issuer key rotation:** credentials signed with an old key stay verifiable only while that key remains resolvable as a valid historical key. Ledger-based DID methods keep that history by design; for `did:web`, the issuer has to manage it. For long-lived records such as degrees, see [stolen keys and digital diplomas](/blogs/blockchain-academic-credential-verification).
 
 ## Selective Disclosure, Data Minimisation and Correlation
 

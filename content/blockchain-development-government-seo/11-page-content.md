@@ -87,7 +87,7 @@ Agencies can anchor a fingerprint of a record, such as a permit, inspection, mee
 
 ### Procurement audit trails
 
-Bids received, opening times, evaluator scores and award decisions can be recorded as signed fingerprints when they happen, kept confidential before award and checkable by auditors and protest reviewers. After award, the agency can publish the records the law allows and let anyone confirm they match what was recorded at the time. The step-by-step flow below shows how this works, and our [illustrative procurement case study](/case-studies/case-study-blockchain-government-procurement) shows an example scenario, not a verified result.
+Bids received, opening times, evaluator scores and award decisions can be recorded as signed fingerprints when they happen, kept confidential before award and checkable by auditors and protest reviewers. After award, the agency can publish the records the law allows and let anyone confirm they match what was recorded at the time. The step-by-step flow below shows how this works, and our [illustrative procurement case study](/case-studies/case-study-blockchain-government-procurement) shows an example scenario, not a verified result. For the design of the tender itself, see our guide to [sealed bids in an e-tendering system](/blogs/blockchain-e-tendering-system).
 
 ### Benefits eligibility and payment integrity
 
@@ -99,7 +99,7 @@ Mobile driver's licences follow the ISO/IEC 18013-5 standard, and permits and pr
 
 ### Land and property records
 
-County recorders can anchor fingerprints of recorded documents and their index entries, so title companies, lenders and courts can check that a recorded deed has not been altered since recording. The county record remains the legal record. Our [real estate page](/industries/blockchain-development-real-estate) covers deeds, title and closing in depth.
+County recorders can anchor fingerprints of recorded documents and their index entries, so title companies, lenders and courts can check that a recorded deed has not been altered since recording. The county record remains the legal record. Our [real estate page](/industries/blockchain-development-real-estate) covers deeds, title and closing in depth, and our [land registry development guide](/blogs/blockchain-land-registry-development) covers parcels, approvals, corrections and data migration.
 
 ### Election chain-of-custody and audit records
 

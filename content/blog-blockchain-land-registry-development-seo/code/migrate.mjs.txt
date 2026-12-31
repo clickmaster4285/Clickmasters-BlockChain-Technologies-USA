@@ -1,0 +1,66 @@
+// Teaching example: check old land records before anything is written to a ledger.
+import { createHash } from "node:crypto";
+const area = (p) => Math.abs(p.reduce((s, [x, y], i) => { const [a, b] = p[(i + 1) % p.length]; return s + x * b - a * y; }, 0)) / 2;
+const signed = (p) => p.reduce((s, [x, y], i) => { const [a, b] = p[(i + 1) % p.length]; return s + x * b - a * y; }, 0) / 2;
+const ccw = (p) => (signed(p) < 0 ? [...p].reverse() : p);
+
+// Overlap of two convex parcels (Sutherland-Hodgman clipping). Real parcels need a full GIS engine.
+export function overlap(a, b) {
+  let out = ccw(a); const clip = ccw(b);
+  for (let i = 0; i < clip.length && out.length; i++) {
+    const [x1, y1] = clip[i], [x2, y2] = clip[(i + 1) % clip.length];
+    const side = ([x, y]) => (x2 - x1) * (y - y1) - (y2 - y1) * (x - x1);
+    const next = [];
+    out.forEach((p, j) => {
+      const q = out[(j + 1) % out.length], sp = side(p), sq = side(q);
+      if (sp >= 0) next.push(p);
+      if ((sp > 0 && sq < 0) || (sp < 0 && sq > 0)) { const t = sp / (sp - sq); next.push([p[0] + t * (q[0] - p[0]), p[1] + t * (q[1] - p[1])]); }
+    });
+    out = next;
+  }
+  return out.length > 2 ? area(out) : 0;
+}
+
+// The same shape can be written in many ways. Fix unit, direction and starting corner before hashing.
+export function normalize(points) {
+  let p = ccw(points.map(([x, y]) => [Math.round(x * 100), Math.round(y * 100)])); // centimetres
+  if (p.length > 1 && p[0][0] === p.at(-1)[0] && p[0][1] === p.at(-1)[1]) p = p.slice(0, -1);
+  const s = p.reduce((m, q, i) => (q[0] < p[m][0] || (q[0] === p[m][0] && q[1] < p[m][1]) ? i : m), 0);
+  return [...p.slice(s), ...p.slice(0, s)];
+}
+export const fingerprint = (value, salt = "") => createHash("sha256").update(salt + JSON.stringify(value)).digest("hex");
+
+export function check(records, { minOverlap = 1, areaTolerance = 0.02 } = {}) {
+  const issues = []; const add = (type, ids, detail) => issues.push({ type, ids, detail });
+  const byParcel = new Map();
+  for (const r of records) {
+    if (!r.parcel) { add("missing parcel number", [r.ref]); } else byParcel.set(r.parcel, [...(byParcel.get(r.parcel) ?? []), r]);
+    if (!r.owner) add("missing owner", [r.ref]);
+    if (!r.scan) add("missing deed scan", [r.ref]);
+    if (r.polygon) { const a = area(r.polygon); if (Math.abs(a - r.deedArea) / r.deedArea > areaTolerance) add("area differs from deed", [r.ref], `${r.deedArea} m2 in deed, ${a} m2 on map`); }
+    else add("missing map", [r.ref]);
+  }
+  for (const [parcel, rs] of byParcel) if (rs.length > 1) add(new Set(rs.map((r) => r.owner)).size > 1 ? "two owners for one parcel" : "duplicate record", rs.map((r) => r.ref), parcel);
+  for (let i = 0; i < records.length; i++) for (let j = i + 1; j < records.length; j++) {
+    const a = records[i], b = records[j];
+    if (!a.polygon || !b.polygon || a.parcel === b.parcel) continue;
+    const m = overlap(a.polygon, b.polygon); if (m > minOverlap) add("parcels overlap", [a.ref, b.ref], `${m} m2`);
+  }
+  const bad = new Set(issues.flatMap((i) => i.ids));
+  return { issues, ready: records.filter((r) => !bad.has(r.ref)).map((r) => r.ref), review: records.filter((r) => bad.has(r.ref)).map((r) => r.ref) };
+}
+const rect = (x, y, w, h) => [[x, y], [x + w, y], [x + w, y + h], [x, y + h]];
+// Ten fictional records from an old register. Owners are codes, not people.
+export const sample = [
+  { ref: "R1", parcel: "HR-1040", owner: "A", deedArea: 1200, polygon: rect(0, 0, 40, 30), scan: true },
+  { ref: "R2", parcel: "HR-1041", owner: "B", deedArea: 1200, polygon: rect(40, 0, 40, 30), scan: true },
+  { ref: "R3", parcel: "HR-1042", owner: "C", deedArea: 1350, polygon: rect(80, 0, 45, 30), scan: true },
+  { ref: "R4", parcel: "HR-1043", owner: "D", deedArea: 1200, polygon: rect(122, 0, 40, 30), scan: true },
+  { ref: "R5", parcel: "HR-1044", owner: "E", deedArea: 1500, polygon: rect(0, 30, 40, 30), scan: true },
+  { ref: "R6", parcel: "HR-1045", owner: "F", deedArea: 1200, polygon: rect(40, 30, 40, 30), scan: true },
+  { ref: "R7", parcel: "HR-1045", owner: "G", deedArea: 1200, polygon: rect(40, 30, 40, 30), scan: true },
+  { ref: "R8", parcel: "", owner: "H", deedArea: 1200, polygon: rect(80, 30, 40, 30), scan: true },
+  { ref: "R9", parcel: "HR-1047", owner: "J", deedArea: 1200, polygon: rect(162, 30, 40, 30), scan: false },
+  { ref: "R10", parcel: "HR-1048", owner: "K", deedArea: 1200, polygon: rect(202, 30, 40, 30), scan: true },
+];
+if (process.argv[1]?.endsWith("migrate.mjs")) console.log(JSON.stringify(check(sample), null, 1));

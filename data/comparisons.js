@@ -6211,7 +6211,7 @@ Question 4: Is transaction privacy required between participants?
     content: [
       {
         type: "featuredAnswer",
-        text: "Blockchain for telecom does three jobs. Smart contracts enforce the SLA (service level agreement) on each 5G network slice automatically. Carriers settle roaming charges in near real time. And anyone involved can check usage records cryptographically. The GSMA Clearing House handles $40B+ in annual roaming settlement; blockchain moves this from monthly batches to near-real-time.",
+        text: "Blockchain for telecom does three jobs. Smart contracts enforce the SLA (service level agreement) on each 5G network slice automatically. Carriers can share one signed record of roaming terms, claims and approvals. And each partner can check that a usage statement has not been changed since it was submitted.",
       },
       {
         type: "heading",
@@ -6284,7 +6284,11 @@ Question 4: Is transaction privacy required between participants?
       },
       {
         type: "paragraph",
-        text: "Our telecom industry page covers this in more detail. The GSMA Clearing House handles $40B+ in annual roaming settlement. Blockchain moves this from monthly batch settlement to near-real-time, with usage records that each carrier can check cryptographically.",
+        text: "Today, mobile operators exchange roaming usage files, often through a clearing house, then invoice each month and settle discounts later. A permissioned ledger can add signed terms, a shared history of corrections and two-sided approval. It cannot prove that usage was measured correctly.",
+        link: {
+          label: "How blockchain roaming settlement works, with an example",
+          href: "/blogs/blockchain-telecom-roaming-settlement",
+        },
       },
     ],
 
