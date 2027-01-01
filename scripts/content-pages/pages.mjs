@@ -9882,6 +9882,151 @@ export const PAGES = [
     ],
   },
   {
+    key: "defi-bridge-security-advanced",
+    source: "defi-bridge-security-advanced-seo/11-page-content.md",
+    h1: "Cross-Chain Bridge Security",
+    path: "/services/defi-bridge-security-advanced",
+    navLabel: "Cross-Chain Bridge Security",
+    kicker: "DeFi Security",
+    dates: { published: "2026-12-31", modified: "2026-12-31" },
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/services" },
+    ],
+    meta: {
+      title: "Cross-Chain Bridge Security Review",
+      description:
+        "Cross-chain bridge security reviews for DeFi teams: verifier setup, keys, rate limits, monitoring and pause drills, built on how bridges failed in 2026.",
+    },
+    imageDir: "defi-bridge-security-advanced",
+    og: "og-defi-bridge-security-advanced.webp",
+    hero: {
+      file: "cross-chain-bridge-security-review-hero.webp",
+      alt: "Cross-chain bridge security review: a message leaves the source chain, passes the verifiers, keys and limits that decide whether it is accepted, and releases assets on the destination chain; the review covers the middle layer as well as the contracts on both sides",
+    },
+    images: [
+      {
+        heading: "What the 2026 Bridge Hacks Had in Common",
+        file: "bridge-hacks-2026-what-failed.webp",
+        alt: "What failed in three 2026 bridge incidents: at Kelp DAO in April a single verifier approved a transfer that never happened, about 292 million dollars; at the Liquid Network in September the peg paid out unbacked tokens created by a software bug, about 320 million dollars with 3,400 bitcoin returned; at AFX Trade in July five of seven validator keys were taken, 24.15 million dollars; in each case an outflow limit would have capped the loss",
+      },
+      {
+        heading: "What a Bridge Security Review Covers",
+        file: "bridge-security-review-eight-layers.webp",
+        alt: "Eight layers of a bridge security review: message verification, the verifier set, the infrastructure under the verifiers, keys and signers, upgrades and admin roles, asset accounting across chains, limits and pause controls, and monitoring and response",
+      },
+    ],
+  },
+  {
+    key: "defi-impermanent-loss-deep-dive",
+    source: "defi-impermanent-loss-deep-dive-seo/11-page-content.md",
+    h1: "Impermanent Loss",
+    path: "/services/defi-impermanent-loss-deep-dive",
+    navLabel: "Impermanent Loss Modelling",
+    kicker: "DeFi Engineering",
+    dates: { published: "2026-12-31", modified: "2026-12-31" },
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/services" },
+    ],
+    meta: {
+      title: "Impermanent Loss: Formula and Modelling",
+      description:
+        "Impermanent loss explained with the formula, checked tables for standard, weighted and concentrated pools, and loss modelling for DeFi teams.",
+    },
+    imageDir: "defi-impermanent-loss-deep-dive",
+    og: "og-defi-impermanent-loss-deep-dive.webp",
+    hero: {
+      file: "impermanent-loss-pool-vs-holding-hero.webp",
+      alt: "Impermanent loss shown as a comparison: a 10,000 dollar deposit of ETH and USDC is worth 15,000 dollars held in a wallet after ETH doubles and 14,142 dollars in a standard pool, a gap of 858 dollars or 5.7 percent",
+    },
+    images: [
+      {
+        heading: "The Impermanent Loss Formula",
+        file: "impermanent-loss-by-price-change.webp",
+        alt: "Impermanent loss by price change for a standard 50/50 pool and an 80/20 pool: 1.5 times the price gives 2.0 and 1.2 percent, 2 times gives 5.7 and 3.3 percent, 3 times gives 13.4 and 7.4 percent, 5 times gives 25.5 and 13.7 percent; a fall to half gives 5.7 and 4.3 percent",
+      },
+      {
+        heading: "Impermanent Loss in Concentrated Liquidity",
+        file: "impermanent-loss-concentrated-liquidity-multiplier.webp",
+        alt: "How a price range multiplies impermanent loss compared with a full-range pool: a range from one quarter to four times the entry price gives 2.0 times the loss, half to double gives 3.4 times, a range of 1.5 either way gives 5.4 times, 1.25 either way gives 9.5 times and 1.1 either way gives about 21 times; fee income per dollar rises by the same multiple while the price stays in range",
+      },
+    ],
+  },
+  {
+    key: "defi-vesting-attack-vectors",
+    source: "defi-vesting-attack-vectors-seo/11-page-content.md",
+    h1: "Token Vesting Contract Security",
+    path: "/services/defi-vesting-attack-vectors",
+    navLabel: "Token Vesting Contract Security",
+    kicker: "DeFi Security",
+    dates: { published: "2026-12-31", modified: "2026-12-31" },
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/services" },
+    ],
+    meta: {
+      title: "Token Vesting Contract Security Review",
+      description:
+        "Token vesting contract security: twelve attack vectors from real incidents, tested checks, and how we review or build vesting contracts.",
+    },
+    imageDir: "defi-vesting-attack-vectors",
+    og: "og-defi-vesting-attack-vectors.webp",
+    hero: {
+      file: "token-vesting-contract-security-hero.webp",
+      alt: "Token vesting contract schedule for a four-year grant of 1,000,000 tokens with a one-year cliff: nothing can be claimed on day 364, 250,000 tokens are vested on day 365, 500,000 on day 730 and the full amount on day 1,460",
+    },
+    images: [
+      {
+        heading: "Token Vesting Contract Failures: What the Record Shows",
+        file: "token-vesting-contract-failures-causes.webp",
+        alt: "Where token vesting contracts have failed, from reported incidents: an unprotected init function at DAO Maker in 2021, missing input validation at Hedgey in 2024 with 44.7 million dollars lost, misused owner rights on the DxSale legacy locker in 2026, and a share accounting error in the UNCX shared vesting pool in October 2026",
+      },
+      {
+        heading: "Twelve Attack Vectors for a Token Vesting Contract",
+        file: "token-vesting-contract-twelve-attack-vectors.webp",
+        alt: "Twelve attack vectors for a token vesting contract in four groups: access (open initialiser, single owner key, owner reaching locked tokens), accounting (revoke taking vested tokens, shared pool shares, rounding), inputs and tokens (missing input checks, fee and rebasing tokens, top-ups after start) and calls (reentrancy on release, griefing by outsiders, transfer of the grant)",
+      },
+    ],
+  },
+  {
+    key: "blockchain-content-library",
+    source: "blockchain-content-library-seo/11-page-content.md",
+    h1: "Blockchain Content Library",
+    path: "/services/resources/blockchain-content-library",
+    navLabel: "Blockchain Content Library",
+    kicker: "Library Index",
+    schema: "article",
+    dates: { published: "2026-12-31", modified: "2026-12-31" },
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Resources", path: "/resources" },
+    ],
+    meta: {
+      title: "Blockchain Content Library: Guides and Tools",
+      description:
+        "The blockchain content library: about 600 guides, cost pages, comparisons, templates and checklists, indexed by the question you need answered.",
+    },
+    imageDir: "blockchain-content-library",
+    og: "og-blockchain-content-library.webp",
+    hero: {
+      file: "blockchain-content-library-by-question-hero.webp",
+      alt: "Blockchain content library organised by question: should we use blockchain, what will it cost, how do we build it, how do we keep it secure and compliant, who should build it, and what has changed recently",
+    },
+    images: [
+      {
+        heading: "What Is in the Blockchain Content Library",
+        file: "blockchain-content-library-sections-and-counts.webp",
+        alt: "What is in the blockchain content library, counted on 31 December 2026: 114 service pages, 100 blog guides, 57 comparisons, 30 how-to guides, 28 templates, 20 case studies, 18 industry pages, 12 glossaries, 11 calculators and 10 cost guides, about 600 pages in 20 sections",
+      },
+      {
+        heading: "How the Blockchain Content Library Is Written and Checked",
+        file: "blockchain-content-library-editorial-rules.webp",
+        alt: "How the blockchain content library is written and checked: dates are shown, sources are linked, cost figures are ranges, illustrative material is labelled, code samples say whether they were tested, and uncertain facts are stated as uncertain",
+      },
+    ],
+  },
+  {
     key: "blockchain-data-marketplace-platform",
     source: "blockchain-data-marketplace-platform-seo/11-page-content.md",
     h1: "Blockchain Data Marketplace Development: Licences and Compute-to-Data",

@@ -182,7 +182,7 @@ export default function ServiceSection({ section, index }: Props) {
 
   return (
     <motion.div
-      initial={reduce ? {} : { opacity: 0, y: 16 }}
+      initial={false}
       whileInView={reduce ? {} : { opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-50px" }}
       transition={{ duration: 0.5, delay: Math.min(index, 5) * 0.08 }}

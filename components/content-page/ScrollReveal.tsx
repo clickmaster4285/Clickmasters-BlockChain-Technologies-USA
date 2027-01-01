@@ -1,8 +1,12 @@
 "use client";
 
-import { motion, useReducedMotion } from "framer-motion";
 import type { ReactNode } from "react";
+import { revealStyle, useDeferredReveal } from "@/hooks/use-deferred-reveal";
 
+/**
+ * Section fade-in for content pages and blog posts. The server HTML is always
+ * visible; see hooks/use-deferred-reveal.ts for why it must never ship hidden.
+ */
 export default function ScrollReveal({
   id,
   className,
@@ -12,21 +16,16 @@ export default function ScrollReveal({
   className: string;
   children: ReactNode;
 }) {
-  const reduceMotion = useReducedMotion();
+  const [ref, hidden] = useDeferredReveal<HTMLElement>();
 
   return (
-    <motion.section
+    <section
+      ref={ref}
       id={id}
       className={className}
-      initial={reduceMotion ? false : { opacity: 0, y: 14 }}
-      whileInView={reduceMotion ? undefined : { opacity: 1, y: 0 }}
-      // Trigger once any part is 80px into view. A fractional `amount`
-      // (was 0.12) can never be met by sections taller than ~viewport/amount
-      // (about 7,000px on a phone), which then stayed invisible.
-      viewport={{ once: true, amount: "some", margin: "0px 0px -80px 0px" }}
-      transition={{ duration: 0.45, ease: "easeOut" }}
+      style={revealStyle(hidden, { y: 14 }, 0.45)}
     >
       {children}
-    </motion.section>
+    </section>
   );
 }

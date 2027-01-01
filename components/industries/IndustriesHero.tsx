@@ -50,15 +50,9 @@ export default function IndustriesHero() {
     y: 50,
   });
 
-  const [isVisible, setIsVisible] = useState(false);
-
-  useEffect(() => {
-    const timeout = window.setTimeout(() => {
-      setIsVisible(true);
-    }, 100);
-
-    return () => window.clearTimeout(timeout);
-  }, []);
+  // Visible in the server HTML: the hero (with the H1) must never depend on
+  // JavaScript to show (hooks/use-deferred-reveal.ts explains why).
+  const isVisible = true;
 
   function handleMouseMove(event: React.MouseEvent<HTMLElement>) {
     const section = sectionRef.current;

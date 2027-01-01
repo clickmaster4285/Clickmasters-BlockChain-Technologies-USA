@@ -19,7 +19,12 @@ const QUERY_KEYS = ["page", "category", "letter", "search"] as const;
 const LISTING_REWRITE_HEADER = "x-listing-path-rewrite";
 
 /** Listings shown on one page; /<hub>/page/<n> goes back to the hub. */
-const UNPAGINATED_LISTINGS = new Set(["services", "calculators", "resources"]);
+const UNPAGINATED_LISTINGS = new Set([
+  "services",
+  "calculators",
+  "resources",
+  "listicles",
+]);
 
 export function middleware(request: NextRequest) {
   const { pathname, searchParams } = request.nextUrl;
@@ -99,7 +104,10 @@ export function middleware(request: NextRequest) {
     }
 
     const page = Number(searchParams.get("page"));
-    if (Number.isFinite(page) && page > 1) {
+    const unpaginated = UNPAGINATED_LISTINGS.has(
+      pathname.split("/").filter(Boolean)[0] ?? "",
+    );
+    if (Number.isFinite(page) && page > 1 && !unpaginated) {
       parts.push("page", String(Math.floor(page)));
     }
 

@@ -5,6 +5,7 @@ import {
   ListChecks,
   Quote,
 } from "lucide-react";
+import Link from "next/link";
 import HowToCTA from "./HowToCTA";
 import type {
   ContentBlock,
@@ -87,6 +88,17 @@ export default function HowToContent({
                     className="text-sm leading-7 text-silver sm:text-base sm:leading-8 md:text-lg"
                   >
                     {block.text}
+                    {block.link && (
+                      <>
+                        {" "}
+                        <Link
+                          href={block.link.href}
+                          className="font-semibold text-amber-base underline underline-offset-4"
+                        >
+                          {block.link.label}
+                        </Link>
+                      </>
+                    )}
                   </p>
                 );
 

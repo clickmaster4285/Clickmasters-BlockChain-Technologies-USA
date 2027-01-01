@@ -32,6 +32,8 @@ export * from "./blockchain-services";
 // | process         | convert-process.cjs            | md/process/        | 1       |
 // | md-services     | convert-services.cjs           | md/services/       | 100     |
 //
-// Regenerate any category: node scripts/convert-{category}.cjs
-// Regenerate all: for f in scripts/convert-*.cjs; do node "$f"; done
+// Do not regenerate: the data files have been edited by hand since they were
+// converted, and every convert script now refuses to run without
+// --overwrite-hand-edits, because running one would overwrite those edits.
+// Edit the data files directly instead.
 // ============================================================

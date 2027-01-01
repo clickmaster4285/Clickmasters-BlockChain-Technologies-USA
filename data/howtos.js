@@ -1461,6 +1461,7 @@ async function bridgeNFT(tokenId, destinationChainId) {
   {
     id: 9,
     slug: "how-to-create-smart-contract",
+    dateModified: "2026-12-31",
     title: "How to Create a Smart Contract — Step-by-Step Guide",
     excerpt:
       "A complete step-by-step guide to creating a smart contract — from specification through development, testing, audit, and mainnet deployment.",
@@ -1513,6 +1514,14 @@ async function bridgeNFT(tokenId, destinationChainId) {
       {
         type: "paragraph",
         text: "The specification prevents the most expensive smart contract error: building the wrong thing.",
+      },
+      {
+        type: "paragraph",
+        text: "Example: for an escrow contract, list the states (funded, disputed, resolved, released), the allowed transitions between them (funded → released, funded → disputed, disputed → resolved), the condition for each (release when both parties confirm or a timer expires; dispute only within a set window), and the edge cases (partial funding, duplicate funding, re-entrant calls). Each condition later becomes a test.",
+        link: {
+          label: "How to write a blockchain technical specification",
+          href: "/howto/how-to-write-blockchain-technical-specification",
+        },
       },
       {
         type: "heading",
@@ -1569,6 +1578,10 @@ forge init my-contract`,
       {
         type: "heading",
         text: "Step 4: Write the Contract (Weeks 2–6 depending on complexity)",
+      },
+      {
+        type: "paragraph",
+        text: "Settle the design before writing functions: storage layout (which variables, types, and mappings), access control (which roles can call which functions), upgrade path (immutable, or a proxy pattern), events (what off-chain systems need to know), and external dependencies (oracles, other contracts, token standards). Then write the interface with NatSpec comments first, and implement functions from the simplest to the most complex.",
       },
       {
         type: "paragraph",
@@ -1692,6 +1705,14 @@ slither src/MyToken.sol`,
 myth analyze src/MyToken.sol`,
       },
       {
+        type: "paragraph",
+        text: "Echidna (property-based fuzzing) checks the invariants from your specification, such as total supply never exceeding MAX_SUPPLY, against long random sequences of calls.",
+      },
+      {
+        type: "paragraph",
+        text: "Internal review: before the external audit, a senior engineer who did not write the contract reviews it against the specification and common Solidity pitfalls, such as using tx.origin for authorization, relying on block.timestamp for critical logic, and unsafe delegatecall.",
+      },
+      {
         type: "heading",
         text: "Step 7: External Security Audit (Weeks 7–10)",
       },
@@ -1733,6 +1754,18 @@ myth analyze src/MyToken.sol`,
         type: "paragraph",
         text: "Document: transaction hash, deployed contract address, block number, constructor arguments.",
       },
+      {
+        type: "heading",
+        text: "Step 10: Monitor After Deployment (Ongoing)",
+      },
+      {
+        type: "paragraph",
+        text: "Set up alerts before users arrive: admin function calls, unusual transaction patterns, and state changes above set thresholds. Tenderly and the open-source OpenZeppelin Monitor both support this (OpenZeppelin shut its hosted Defender service on 1 July 2026).",
+        link: {
+          label: "How to set up blockchain monitoring",
+          href: "/howto/how-to-set-up-blockchain-monitoring",
+        },
+      },
     ],
 
     faqs: [
@@ -1764,6 +1797,7 @@ myth analyze src/MyToken.sol`,
   {
     id: 10,
     slug: "how-to-launch-nft-collection",
+    dateModified: "2026-12-31",
     title: "How to Launch an NFT Collection — Complete Guide",
     excerpt:
       "A complete guide to launching an NFT collection — from concept through art generation, smart contract development, community building, and mint day operations.",
@@ -1889,7 +1923,7 @@ myth analyze src/MyToken.sol`,
         type: "list",
         items: [
           "Final contract audit confirmation",
-          "Load test the minting website (simulate 5,000 concurrent users)",
+          "Load test the minting website at your expected peak — at least 1.5× your allowlist size as concurrent users — with no errors or timeouts",
           "Verify contract on Etherscan",
           "Announce exact mint time (UTC) — 3-hour advance notice minimum",
         ],
@@ -1902,6 +1936,7 @@ myth analyze src/MyToken.sol`,
         type: "list",
         items: [
           "24/7 Discord monitoring (team members)",
+          "A developer on standby, watching the contract, for at least the first two hours of the public mint",
           "Gas spike monitoring (communicate if unusually high)",
           "Real-time mint counter",
           "Immediate post-mint: share on social, announce sellout time",
@@ -1949,6 +1984,16 @@ myth analyze src/MyToken.sol`,
         answer:
           "12–16 weeks from concept to mint date. Rushing to under 8 weeks typically results in: under-tested smart contract, inadequate community, missed marketing window.",
       },
+      {
+        question: "Which chain should I launch my NFT collection on?",
+        answer:
+          "Ethereum when collector trust and secondary market liquidity matter most. Polygon when low minting and trading costs matter more than the chain's reputation with collectors. Solana when your audience already trades on Solana marketplaces such as Magic Eden. The chain also decides the contract language and tooling, so choose it before the technical build starts.",
+      },
+      {
+        question: "Is a delayed reveal always necessary?",
+        answer:
+          "It is the safer default for generative collections with rarity tiers, because revealing traits during the mint lets snipers target the rarest tokens. A delayed reveal needs a reveal mechanism in the contract, and publishing a hash of the final metadata before the mint lets holders check that nothing was changed afterwards. Collections where every item is equally valuable, such as open editions, can reveal at mint.",
+      },
     ],
 
     cta: {
@@ -1962,6 +2007,7 @@ myth analyze src/MyToken.sol`,
   {
     id: 11,
     slug: "how-to-build-defi-protocol",
+    dateModified: "2026-12-31",
     title: "How to Build a DeFi Protocol — Architecture Guide",
     excerpt:
       "A complete guide to building a DeFi protocol — from economics design and architecture through development, audit, and mainnet launch.",
@@ -2012,9 +2058,11 @@ myth analyze src/MyToken.sol`,
         items: [
           "Total supply and distribution",
           "Emission schedule (linear, halving, activity-gated?)",
+          "Circulating supply modeled at months 1, 3, 6, 12, and 24 against expected demand (if supply outgrows demand in any scenario, expect sustained selling pressure)",
           "Token utility (governance, fee discount, staking reward?)",
-          "Sink mechanisms (what removes tokens from circulation?)",
+          "Sink mechanisms (what removes tokens from circulation? Compulsory sinks, such as protocol fees, hold up better than optional ones)",
           "Bear market stress test (at -70% token price, do earning incentives still support user retention?)",
+          "Liquidity and governance stress tests (what happens if one holder withdraws 30% of a pool in a single transaction, or a governance proposal tries to drain the treasury?)",
         ],
       },
       {
@@ -2052,6 +2100,10 @@ myth analyze src/MyToken.sol`,
       },
       {
         type: "paragraph",
+        text: "Map every contract before writing any. For a lending protocol, the map typically covers the pool, interest rate model, collateral manager, liquidation engine, oracle adapter, governance, and treasury. For each contract, record the state it holds, the functions it exposes, the external contracts it calls, and the events it emits.",
+      },
+      {
+        type: "paragraph",
         text: "Oracle strategy:",
       },
       {
@@ -2060,6 +2112,7 @@ myth analyze src/MyToken.sol`,
           "What external data does the protocol need? (Token prices, index rates)",
           "Chainlink Data Feeds (aggregated, off-chain-sourced prices) for collateral price, optionally cross-checked against a DEX TWAP (not spot — flash loan resistant)",
           "Circuit breakers (if oracle price deviates more than 15% in 1 hour: pause protocol)",
+          "Failure plan (what the protocol does when a feed is stale or stops updating)",
         ],
       },
       {
@@ -2185,6 +2238,11 @@ myth analyze src/MyToken.sol`,
         answer:
           "Plan for $1M in seed liquidity from investors, team treasury, or a liquidity mining incentive program. A DeFi protocol with no liquidity cannot demonstrate that the protocol works or attract organic users.",
       },
+      {
+        question: "Do I need to launch with a governance token?",
+        answer:
+          "No. Several established protocols launched without one and added it later; Uniswap, for example, launched in 2018 and introduced UNI in 2020. Releasing a governance token at the same time as the protocol tends to attract liquidity providers who sell their rewards as soon as they receive them. Consider launching the protocol first and the token once usage is established.",
+      },
     ],
 
     cta: {
@@ -2198,6 +2256,7 @@ myth analyze src/MyToken.sol`,
   {
     id: 12,
     slug: "how-to-tokenize-real-estate",
+    dateModified: "2026-12-31",
     title: "How to Tokenize Real Estate — Step-by-Step Guide",
     excerpt:
       "A complete guide to tokenizing real estate — legal structuring (SEC compliance), financial engineering (token economics), and technical infrastructure (smart contracts and investor platform).",
@@ -2230,6 +2289,10 @@ myth analyze src/MyToken.sol`,
       {
         type: "heading",
         text: "Step 1: Select the SEC Exemption (Week 1, Securities Counsel Required)",
+      },
+      {
+        type: "paragraph",
+        text: "A token that represents an ownership interest in a property is almost always a security under the Howey test, so the offering must be registered or fit an exemption. Settle this with a securities attorney experienced in digital asset offerings before any technical work begins.",
       },
       {
         type: "paragraph",
@@ -2272,6 +2335,10 @@ myth analyze src/MyToken.sol`,
         text: "Transfer restrictions: Token transfers restricted to verified eligible investors per the applicable SEC exemption. This restriction is enforced at both the legal (operating agreement) and technical (smart contract whitelist) levels.",
       },
       {
+        type: "paragraph",
+        text: "Offering documents: securities counsel also drafts the Private Placement Memorandum (PPM), the disclosure document investors receive. It describes the property, the risk factors, the management team, the financial projections, the distribution policy, and how the tokens work. Its cost is part of the securities counsel line in the cost summary below.",
+      },
+      {
         type: "heading",
         text: "Step 3: Design the Token Economics (Week 3–5)",
       },
@@ -2286,6 +2353,10 @@ myth analyze src/MyToken.sol`,
       {
         type: "paragraph",
         text: "Secondary market: P2P trading platform between verified investors, or listing on a registered ATS (tZERO, INX, Texture Capital, MERJ). Secondary market provides liquidity — tokens can be bought and sold without waiting for a property sale.",
+      },
+      {
+        type: "paragraph",
+        text: "Share classes and voting: if the offering has more than one class of interest (for example, preferred and common), use ERC-1155 or a separate token per class. If token holders vote, define in the operating agreement what they vote on and how votes are counted.",
       },
       {
         type: "heading",
@@ -2355,6 +2426,19 @@ myth analyze src/MyToken.sol`,
       },
       {
         type: "heading",
+        text: "Step 7: Manage Ongoing Compliance (After Close)",
+      },
+      {
+        type: "list",
+        items: [
+          "Quarterly distribution reports to investors",
+          "Regular reconciliation of the on-chain token register with the SPV's legal cap table",
+          "Enforcement of transfer restrictions on every transfer (tokens move only between verified eligible investors)",
+          "State blue-sky notice filings where they apply",
+        ],
+      },
+      {
+        type: "heading",
         text: "Cost Summary",
       },
       {
@@ -2386,6 +2470,11 @@ myth analyze src/MyToken.sol`,
         answer:
           "Yes — the SPV structure can hold a property transferred from an existing entity. The transfer may have tax implications; consult your tax counsel before structuring.",
       },
+      {
+        question: "Is tokenization worth it for a small property?",
+        answer:
+          "Often not on its own. Most of the costs in the summary above are fixed: legal structuring, the smart contracts, the audit, and the investor platform cost much the same whatever the property is worth. The economics improve when the same platform and legal templates are reused across several properties, so each one carries a smaller share of the fixed cost.",
+      },
     ],
 
     cta: {
@@ -2399,6 +2488,7 @@ myth analyze src/MyToken.sol`,
   {
     id: 13,
     slug: "how-to-start-crypto-exchange",
+    dateModified: "2026-12-31",
     title:
       "How to Start a Crypto Exchange in the US — Legal and Technical Guide",
     excerpt:
@@ -2459,7 +2549,7 @@ myth analyze src/MyToken.sol`,
       },
       {
         type: "paragraph",
-        text: "Required by FinCEN under the Bank Secrecy Act. Must include: written AML policy, KYC procedures (identity verification for all customers), transaction monitoring, SAR (Suspicious Activity Report) filing capability, appointing a compliance officer, and an independent annual audit.",
+        text: "Required by FinCEN under the Bank Secrecy Act. Must include: written AML policy, KYC procedures (identity verification for all customers), transaction monitoring, SAR (Suspicious Activity Report) filing capability, appointing a compliance officer, and an independent annual audit. In practice it also needs OFAC sanctions screening of customers and blockchain analytics (for example Chainalysis or Elliptic) to screen deposit and withdrawal addresses.",
       },
       {
         type: "paragraph",
@@ -2468,6 +2558,14 @@ myth analyze src/MyToken.sol`,
       {
         type: "paragraph",
         text: "Engage a law firm specializing in fintech/crypto regulation before any technical development begins. Budget: $50,000–$200,000+ for licensing counsel, depending on state strategy.",
+      },
+      {
+        type: "paragraph",
+        text: "Step 5: Banking Relationship",
+      },
+      {
+        type: "paragraph",
+        text: "Fiat deposits and withdrawals need a bank willing to serve a crypto exchange, and many banks decline. Expect to share your full AML program and business model during onboarding, and start these conversations early: the banking relationship is often harder to secure than the technology. Several crypto-focused US banks closed in 2023, so check each bank's current policy rather than relying on older lists.",
       },
       {
         type: "heading",
@@ -2484,6 +2582,10 @@ myth analyze src/MyToken.sol`,
       {
         type: "paragraph",
         text: "Chain support: Start with 3–5 assets (BTC, ETH, USDC, USDT + 1 additional). Adding each new blockchain requires: node infrastructure, wallet derivation path, deposit/withdrawal monitoring. Do not launch with 50 pairs — launch with 5 and scale.",
+      },
+      {
+        type: "paragraph",
+        text: "Liquidity strategy: A new exchange with no trading volume has wide spreads, and wide spreads attract no traders. Plan liquidity before launch: agreements with professional market makers to quote both sides of each launch pair (for a fee or rebate), a short list of launch pairs, and, where appropriate, incentives for early traders.",
       },
       {
         type: "heading",
@@ -2540,6 +2642,11 @@ myth analyze src/MyToken.sol`,
         question: "How long does it take to get a New York BitLicense?",
         answer:
           "18–36 months from application submission. NYDFS has a significant backlog. Several approved businesses have waited 3+ years. Most exchanges operate in other states before attempting the NY BitLicense.",
+      },
+      {
+        question: "What is the smallest exchange worth launching?",
+        answer:
+          "A few spot trading pairs, FinCEN MSB registration plus licenses in a small number of states, a working KYC/AML program, an ACH on-ramp, and a web interface — with mobile apps and further states added after launch. Licensing is the critical path, so most exchanges start with limited state coverage and expand as licenses arrive.",
       },
     ],
 
@@ -3059,6 +3166,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
   {
     id: 16,
     slug: "how-to-build-crypto-wallet",
+    dateModified: "2026-12-31",
     title:
       "How to Build a Crypto Wallet — Technical Architecture Guide",
     excerpt:
@@ -3091,6 +3199,14 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       },
       {
         type: "heading",
+        text: "First Decision: Who Holds the Keys",
+      },
+      {
+        type: "paragraph",
+        text: "The custody model decides the security architecture, the regulatory position, the recovery options, and who is liable if funds are lost. In the US, FinCEN's 2019 guidance treats a business that holds and transmits value on users' behalf (a hosted, custodial wallet) as a money transmitter, while software that only lets users hold their own keys generally is not. Custodial wallets can offer email-based account recovery; non-custodial wallets cannot, but the business does not hold user funds. Make this decision first, because every later choice below depends on it.",
+      },
+      {
+        type: "heading",
         text: "Non-Custodial Wallet Architecture",
       },
       {
@@ -3100,7 +3216,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       {
         type: "list",
         items: [
-          "Generate entropy (256 bits of randomness from the device's secure random number generator)",
+          "Generate entropy (256 bits of randomness from the device's secure random number generator: SecRandomCopyBytes on iOS, SecureRandom on Android)",
           "Convert to BIP-39 mnemonic (12 or 24 words)",
           "Derive seed from mnemonic using BIP-39 PBKDF2 function",
           "Derive master key from seed using BIP-32",
@@ -3187,6 +3303,33 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       },
       {
         type: "heading",
+        text: "Recovery Options",
+      },
+      {
+        type: "list",
+        items: [
+          "Seed phrase: the BIP-39 mnemonic, written down by the user — the standard for non-custodial wallets",
+          "Encrypted cloud backup: the seed encrypted on-device and stored in iCloud Keychain or Google Drive, as an optional second route",
+          "Social-login wallets (for example Web3Auth or Magic): the key is split into encrypted shares tied to a Google or Apple sign-in, so users can recover without a phrase",
+          "Custodial accounts: email and identity-based recovery, because the business holds the keys",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Development Stack",
+      },
+      {
+        type: "list",
+        items: [
+          "Mobile (non-custodial): React Native for iOS and Android, with native modules for Keychain and Keystore access",
+          "Chain libraries: viem or ethers.js for EVM chains; Solana's official JavaScript SDK for Solana",
+          "dApp connectivity: WalletConnect (Reown WalletKit)",
+          "Web wallet: React and TypeScript with the same chain libraries",
+          "Custodial backend: a Node.js or Go API with the HSM vendor's integration library or the MPC provider's SDK",
+        ],
+      },
+      {
+        type: "heading",
         text: "Cost Reference",
       },
       {
@@ -3206,6 +3349,16 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
         answer:
           "For a custom wallet app that users will use to interact with dApps: integrate WalletConnect (Reown WalletKit, the wallet-side SDK; Reown is the September 2024 rebrand of WalletConnect Inc.). Without WalletConnect, your wallet cannot connect to any external dApp — severely limiting its utility.",
       },
+      {
+        question: "How long does it take to build a crypto wallet?",
+        answer:
+          "Indicative timelines: a single-chain non-custodial mobile wallet takes 10–16 weeks, a multi-chain mobile wallet 14–22 weeks, and a custodial wallet with HSM infrastructure 18–30 weeks. Each added chain, and each regulatory requirement, extends the schedule.",
+      },
+      {
+        question: "What should a crypto wallet security audit cover?",
+        answer:
+          "Key generation (quality of randomness), key storage (encryption at rest and hardware protection), key access control (what can trigger signing), the signing flow (a clear on-screen confirmation for every transaction), API authentication for custodial wallets, and mobile app security against the OWASP MASVS standard.",
+      },
     ],
 
     cta: {
@@ -3219,6 +3372,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
   {
     id: 17,
     slug: "how-to-integrate-blockchain-existing-business",
+    dateModified: "2026-12-31",
     title:
       "How to Integrate Blockchain Into an Existing Business",
     excerpt:
@@ -3273,6 +3427,10 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       },
       {
         type: "paragraph",
+        text: "Quick filter for each candidate process: does it involve several external parties who do not fully trust each other, and would an immutable audit trail, condition-based automation, or tokenization create measurable value? Only processes that pass both tests are candidates; the rest are better served by a database, workflow, or automation tool. Expect a short list, and start with it.",
+      },
+      {
+        type: "paragraph",
         text: "What is the current-state cost? Document the annual cost of the problem you are solving — FTE time, error rates, settlement delays, intermediary fees. This becomes your ROI baseline.",
       },
       {
@@ -3312,6 +3470,19 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
         text: "Integration design: How does the blockchain interact with existing systems? Webhooks, APIs, ERP connectors, message queues?",
       },
       {
+        type: "list",
+        items: [
+          "ERP (SAP, Oracle, Dynamics): financial transaction records",
+          "Supply chain management platform: custody transfer events",
+          "Banking core: payment confirmations",
+          "Document management system: document hashes committed on-chain",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Map each system the blockchain layer will exchange data with, as above; every integration point adds cost and time, so estimate them before fixing the scope. Existing systems should never call the blockchain directly. A dedicated integration service listens for blockchain events and passes them to your systems through webhooks or message queues, turns API calls from your systems into blockchain transactions, and translates between the two data models.",
+      },
+      {
         type: "paragraph",
         text: "Change management: How do existing employees interact with the new system? What training is required?",
       },
@@ -3330,6 +3501,10 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       {
         type: "paragraph",
         text: "Start with limited scope: one department, one supplier, one use case. Validate before scaling. Most enterprise blockchain deployments roll out across business units over 6–18 months after initial deployment.",
+      },
+      {
+        type: "paragraph",
+        text: "Define the pilot's KPIs before development starts — for example settlement time, reconciliation cost, and audit preparation time, each measured against the Phase 1 baseline — so the pilot produces the evidence needed to approve the wider rollout.",
       },
     ],
 
@@ -3603,6 +3778,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
   {
     id: 20,
     slug: "how-to-choose-blockchain-development-company",
+    dateModified: "2026-12-31",
     title: "How to Choose a Blockchain Development Company",
     excerpt:
       "A complete guide to selecting a blockchain development company — 7 verification steps including mainnet deployments, audit reports, and reference checks.",
@@ -3643,6 +3819,10 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       {
         type: "paragraph",
         text: "A vendor who cannot provide Etherscan-verifiable contract addresses does not have the production deployment track record they claim.",
+      },
+      {
+        type: "paragraph",
+        text: "Ask, too, how many projects they have taken to mainnet with real users, and what they count as 'delivered': a project that was kicked off, one taken to testnet, or one running on mainnet with real activity. A project count is only meaningful once you know how it is counted.",
       },
       {
         type: "heading",
@@ -3693,6 +3873,10 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
         text: "Not provided testimonials on their website — ask for two direct client references with email and phone. Call them. Ask: 'Did the project deliver on time? What went wrong? Would you use them again?'",
       },
       {
+        type: "paragraph",
+        text: "Then ask the firm itself what went wrong on a past project and what it changed afterwards. Experienced firms have had projects that did not go to plan and can describe what they now do differently; a firm with no answer has either delivered little or is not being candid.",
+      },
+      {
         type: "heading",
         text: "Step 7: Evaluate the Communication Quality",
       },
@@ -3713,6 +3897,16 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
         answer:
           "Not linearly. Very low prices ($50–$100/hr for complex DeFi) are almost always a quality signal — blockchain security requires expensive expertise. Very high prices ($800+/hr) do not guarantee better outcomes than $250–$400/hr specialized firms. The verification steps above are more reliable than price as a quality signal.",
       },
+      {
+        question: "What post-launch support should a blockchain development company offer?",
+        answer:
+          "Support terms in writing: a structured SLA with defined response times, what is covered, and how it is priced. 'We are available if you need us' is not a support model. If your business logic is confidential, also expect a mutual NDA before the first detailed discovery session.",
+      },
+      {
+        question: "What should a discovery and proposal process look like?",
+        answer:
+          "A short introductory call, then a discovery engagement — typically a few weeks — covering detailed requirements, a regulatory assessment, and an outline of the technical architecture, followed by a fixed-scope proposal with costs broken down by phase. The specification produced in discovery is what makes a fixed price reliable.",
+      },
     ],
 
     cta: {
@@ -3726,6 +3920,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
   {
     id: 21,
     slug: "how-to-write-blockchain-business-case",
+    dateModified: "2026-12-31",
     title: "How to Write a Blockchain Business Case",
     excerpt:
       "A complete guide to writing a blockchain business case that gets executive approval — problem definition, cost analysis, solution description, financials, risk assessment, and implementation plan.",
@@ -3776,6 +3971,10 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
         text: "Document every cost component of the current-state problem:",
       },
       {
+        type: "paragraph",
+        text: "Build each line from a formula Finance can check: FTE hours per process cycle × fully loaded hourly cost; error rate × average remediation cost; settlement delay in days × daily cost of working capital; audit preparation hours × hourly cost; dispute volume × average resolution cost.",
+      },
+      {
         type: "table",
         columns: ["Cost Category", "Annual Amount", "Source/Verification"],
         rows: [
@@ -3808,7 +4007,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       },
       {
         type: "paragraph",
-        text: 'Describe what blockchain replaces or improves. Do not assume technical literacy. Use the "before and after" format:',
+        text: 'Describe what blockchain replaces or improves. Do not assume technical literacy, and do not explain how distributed ledgers work: describe what changes in the process. Use the "before and after" format:',
       },
       {
         type: "paragraph",
@@ -3825,6 +4024,10 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       {
         type: "heading",
         text: "Section 4: Projected Financials (1–2 Pages)",
+      },
+      {
+        type: "paragraph",
+        text: "Count every implementation cost: discovery and specification, development, audit, integration, legal, change management, training, and first-year and ongoing support. Then present three scenarios — conservative (50% of projected savings), base (75%), and optimistic (100%) — so approval does not depend on the best case. The worked example below shows the full-savings case.",
       },
       {
         type: "table",
@@ -3895,6 +4098,11 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
           "How do I get Finance to validate the current-state cost numbers?",
         answer:
           "Work with Finance to pull the actuals from accounts payable, payroll allocation, and working capital reports. The business case becomes much stronger when the CFO's team has contributed to the baseline numbers.",
+      },
+      {
+        question: "Should the business case include a pilot?",
+        answer:
+          "Usually, yes. A pilot-first business case asks for a smaller initial investment and defers the full investment decision until the pilot has produced evidence against the baseline. Finance committees generally approve a scoped pilot more readily than a full deployment.",
       },
     ],
 
@@ -4179,1183 +4387,6 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
 
   // ===== NEW HOW-TO GUIDES (IDs 24-36) =====
   {
-    id: 24,
-    slug: "how-to-create-smart-contract",
-    title: "How to Create a Smart Contract — Step-by-Step Guide",
-    excerpt:
-      "A complete step-by-step guide to creating a smart contract — from specification and architecture through development, testing, audit, and deployment.",
-    category: "How-To Guide",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "14 min read",
-    image: "/assets/how-to-create-smart-contract.webp",
-
-    hero: {
-      badge: "HOW-TO",
-      title:
-        "How to Create a Smart Contract — The Professional Development Process (Not Just the Tutorial)",
-      description:
-        "Online tutorials show you how to write a 50-line smart contract. This guide shows you how a production-grade smart contract is actually created — specification, architecture, development, testing, audit, and deployment. The process that prevents the $3.8 billion in annual DeFi losses from vulnerabilities that tutorials never mention.",
-    },
-
-    credibility: [
-      "Professional development process",
-      "12-step guide",
-      "Audit and security focus",
-      "Cost breakdown included",
-    ],
-
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Creating a production-grade smart contract requires 12 steps: Specification (mathematical description of behavior), Choose the right chain (Ethereum/Solidity, Solana/Rust), Design contract architecture, Set up development environment (Foundry/Hardhat), Write the contract, Write tests (95%+ coverage), Internal security review, Automated analysis (Slither, Mythril), Independent audit, Testnet deployment, Mainnet deployment, and Post-deployment monitoring. Cost: $14,000–$260,000 depending on complexity.",
-      },
-      {
-        type: "heading",
-        text: "What You Need Before Writing a Single Line of Code",
-      },
-      {
-        type: "paragraph",
-        text: "The most expensive smart contract mistakes happen before development begins. Teams that jump to code without completing these steps consistently produce contracts that are either functionally incorrect (missing edge cases) or insecure (exploitable patterns identified only in audit).",
-      },
-      {
-        type: "paragraph",
-        text: "Step 1: Write a Formal Specification",
-      },
-      {
-        type: "paragraph",
-        text: "A smart contract specification is a precise, plain-English description of every state the contract can be in, every transition between states, every condition that governs each transition, and every edge case. This is not a requirements list — it is a mathematical description of the contract's behavior.",
-      },
-      {
-        type: "paragraph",
-        text: "For a simple escrow contract: What are the states (funded, disputed, resolved, released)? What transitions exist (fund → release, fund → dispute, dispute → resolve)? What are the conditions for each transition (release: both parties confirm OR timer expires; dispute: either party triggers within 48 hours)? What are the edge cases (partial funding, duplicate funding, reentrancy attack surface)?",
-      },
-      {
-        type: "paragraph",
-        text: "The specification becomes the test suite. Every function in the contract maps to conditions in the specification.",
-      },
-      {
-        type: "paragraph",
-        text: "Step 2: Choose the Right Chain",
-      },
-      {
-        type: "paragraph",
-        text: "The chain determines the programming language, the available tools, and the gas cost structure for users. Ethereum and EVM-compatible chains: Solidity. Solana: Rust. Hyperledger Fabric: Go or JavaScript. The chain selection should be made based on your use case requirements — not developer familiarity.",
-      },
-      {
-        type: "paragraph",
-        text: "Step 3: Design the Contract Architecture",
-      },
-      {
-        type: "paragraph",
-        text: "For a single contract, architecture means: storage layout (which variables, which types, which mapping structures), access control (who can call which functions), upgrade path (immutable or proxy pattern), event design (what off-chain systems need to know about), and external dependencies (oracles, other contracts, token standards).",
-      },
-      {
-        type: "heading",
-        text: "The Development Process",
-      },
-      {
-        type: "paragraph",
-        text: "Step 4: Set Up the Development Environment",
-      },
-      {
-        type: "paragraph",
-        text: "For Solidity (Ethereum): Hardhat or Foundry. Foundry is the modern choice — faster compilation, Rust-based test runner, built-in fuzzing. OpenZeppelin for audited base contract implementations (ERC-20, ERC-721, AccessControl, ReentrancyGuard).",
-      },
-      {
-        type: "paragraph",
-        text: "Step 5: Write the Contract",
-      },
-      {
-        type: "paragraph",
-        text: "Start with the interface (function signatures and natspec documentation). Then implement the functions from the simplest to most complex. Every non-obvious decision documented inline. Follow the checks-effects-interactions pattern on every function that makes an external call.",
-      },
-      {
-        type: "paragraph",
-        text: "Step 6: Write the Tests",
-      },
-      {
-        type: "paragraph",
-        text: "Minimum 95% line coverage before moving to audit. Test the happy path, all edge cases identified in the specification, and common attack patterns (reentrancy, integer overflow, access control bypass). Foundry's fuzz testing can find edge cases that hand-written tests miss — run fuzz tests on all arithmetic functions.",
-      },
-      {
-        type: "heading",
-        text: "Security Review",
-      },
-      {
-        type: "paragraph",
-        text: "Step 7: Internal Security Review",
-      },
-      {
-        type: "paragraph",
-        text: "A senior engineer who did not write the contract reviews it against: the OWASP Smart Contract Top 10, known Solidity gotchas (tx.origin vs msg.sender, block.timestamp manipulation, delegatecall risks), and the specification for logical correctness.",
-      },
-      {
-        type: "paragraph",
-        text: "Step 8: Automated Analysis",
-      },
-      {
-        type: "paragraph",
-        text: "Run Slither (static analysis), Mythril (symbolic execution), and Echidna (property-based testing) against the contract. These tools catch known patterns that human reviewers sometimes miss.",
-      },
-      {
-        type: "paragraph",
-        text: "Step 9: Independent Security Audit",
-      },
-      {
-        type: "paragraph",
-        text: "An external firm that did not develop the contract performs a manual security review. For DeFi contracts: economic attack modeling (flash loan scenarios, oracle manipulation, governance attacks) is included. All findings classified by severity. Critical and High findings must be remediated before deployment.",
-      },
-      {
-        type: "heading",
-        text: "Deployment",
-      },
-      {
-        type: "paragraph",
-        text: "Step 10: Testnet Deployment",
-      },
-      {
-        type: "paragraph",
-        text: "Deploy to the target chain's testnet. Perform user acceptance testing with the actual front-end or integration. Verify all functions produce expected results with real transaction signing.",
-      },
-      {
-        type: "paragraph",
-        text: "Step 11: Mainnet Deployment",
-      },
-      {
-        type: "paragraph",
-        text: "Deploy the audited, testnet-validated contract to mainnet. Verify the contract on Etherscan (for public transparency and user confidence). Document the deployment: contract address, constructor parameters, deployment transaction hash, and ABI.",
-      },
-      {
-        type: "paragraph",
-        text: "Step 12: Post-Deployment Monitoring",
-      },
-      {
-        type: "paragraph",
-        text: "Set up on-chain monitoring: Tenderly or the open-source OpenZeppelin Monitor (OpenZeppelin retired its hosted Defender service on 1 July 2026) for real-time transaction monitoring and alert conditions. Configure alerts for unusual activity patterns, admin function calls, and state changes above threshold values.",
-      },
-      {
-        type: "heading",
-        text: "How Much Does This Cost?",
-      },
-      {
-        type: "paragraph",
-        text: "A simple production contract following this process: $14,000–$60,000 including audit. A complex multi-contract system: $80,000–$260,000.",
-      },
-    ],
-
-    faqs: [
-      {
-        question:
-          "Can I write a smart contract without a formal specification?",
-        answer:
-          "Yes — but the probability of an expensive audit finding or post-deployment logic error increases significantly. Specifications catch edge cases before they become deployed vulnerabilities.",
-      },
-      {
-        question: "Is Hardhat or Foundry better for Solidity development?",
-        answer:
-          "Foundry is the modern professional standard: faster compilation, native Solidity tests, superior fuzz testing, and a cleaner CLI. Hardhat has a larger plugin ecosystem and is more familiar to developers from a JavaScript background. Both are production-appropriate; most new projects now use Foundry.",
-      },
-      {
-        question: "Do I need OpenZeppelin or can I implement from scratch?",
-        answer:
-          "Use OpenZeppelin for standard implementations (ERC-20, ERC-721, AccessControl, ReentrancyGuard). These implementations have been audited thousands of times and have an extremely strong security track record. Implementing ERC-20 from scratch when OpenZeppelin's implementation exists is introducing risk for no benefit.",
-      },
-    ],
-
-    cta: {
-      title: "Ready to Create Your Smart Contract?",
-      description:
-        "Get expert guidance on developing, testing, and deploying your smart contract.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Download the Smart Contract Checklist",
-    },
-  },
-  {
-    id: 25,
-    slug: "how-to-launch-nft-collection",
-    title:
-      "How to Launch an NFT Collection — The Complete Professional Guide",
-    excerpt:
-      "A complete professional guide to launching an NFT collection — from concept through artwork, smart contract, minting site, and community management.",
-    category: "How-To Guide",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "14 min read",
-    image: "/assets/how-to-launch-nft.webp",
-
-    hero: {
-      badge: "HOW-TO",
-      title:
-        "How to Launch an NFT Collection — 10 Steps From Concept to Sold-Out Mint",
-      description:
-        "We have built NFT launch infrastructure for dozens of collections since 2022. Here is the complete professional process — from artwork to audited smart contract to a mint event that doesn't crash under 50,000 simultaneous users.",
-    },
-
-    credibility: [
-      "10-step launch process",
-      "Load testing focus",
-      "Audit requirements",
-      "Cost breakdown included",
-    ],
-
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Launching an NFT collection requires 10 steps: Define your collection and value proposition, Create artwork and traits, Store metadata on IPFS/Arweave, Write and audit the smart contract, Build the minting site, Load test before launch, Manage the allowlist, Configure and launch the mint, Verify and list on marketplaces, and Post-mint community and roadmap delivery. Total cost: $33,000–$70,000 for a 10,000-item collection.",
-      },
-      {
-        type: "heading",
-        text: "Step 1: Define Your Collection and Value Proposition",
-      },
-      {
-        type: "paragraph",
-        text: "What does holding this NFT get you? Utility (community access, product discounts, real-world events), rarity speculation (collector value for scarce unique traits), revenue sharing (royalty participation), or membership (governance, voting). Collections without a clear answer to this question fail at secondary market retention.",
-      },
-      {
-        type: "heading",
-        text: "Step 2: Create the Artwork and Traits",
-      },
-      {
-        type: "paragraph",
-        text: "For generative collections: design the base layers, trait categories, and trait values. Define the rarity distribution. Generate the collection using Art Engine or Hashlips. Ensure total combinatorial uniqueness if the collection is sold as unique items.",
-      },
-      {
-        type: "heading",
-        text: "Step 3: Store Metadata and Assets Correctly",
-      },
-      {
-        type: "paragraph",
-        text: "Upload images to IPFS or Arweave — not to your own server. Centralized metadata storage means your NFTs disappear if your server goes offline. Generate metadata JSON files following the ERC-721 metadata standard. Upload to IPFS with Pinata or NFT.Storage.",
-      },
-      {
-        type: "heading",
-        text: "Step 4: Write and Audit the Smart Contract",
-      },
-      {
-        type: "paragraph",
-        text: "Your minting contract needs: maximum supply enforcement, per-wallet mint limits, reveal mechanics (if applicable), whitelist/allowlist management (Merkle tree for gas efficiency), price configuration, and EIP-2981 royalty enforcement. Every production NFT contract requires independent audit before deployment. Budget 4–8 weeks and $8,000–$15,000 for audit.",
-      },
-      {
-        type: "heading",
-        text: "Step 5: Build Your Minting Site",
-      },
-      {
-        type: "paragraph",
-        text: "A minting site with: wallet connection (WalletConnect + MetaMask minimum), mint quantity selector, real-time supply display, transaction confirmation UI, and post-mint confirmation with token ID. The site must be load-tested — a failed mint due to server overload destroys community trust.",
-      },
-      {
-        type: "heading",
-        text: "Step 6: Load Test Before Launch",
-      },
-      {
-        type: "paragraph",
-        text: "Simulate your expected mint traffic — at minimum, your whitelist size × 1.5 as concurrent users. The minting site must not return errors or time out under this load. A mint that fails for half the participants generates refund requests, social media outrage, and permanent community damage.",
-      },
-      {
-        type: "heading",
-        text: "Step 7: Manage the Allowlist (Whitelist)",
-      },
-      {
-        type: "paragraph",
-        text: "Use a Merkle tree for on-chain allowlist verification — gas-efficient and trustless. Allowlist addresses are committed to the contract via the Merkle root. Allowlist holders get early access or discounted price.",
-      },
-      {
-        type: "heading",
-        text: "Step 8: Configure and Launch the Mint",
-      },
-      {
-        type: "paragraph",
-        text: "Set the public mint date and time. Configure gas limits appropriately for your chain. Monitor the smart contract in real time during the mint. Have a developer on standby for the first 2 hours of the public mint.",
-      },
-      {
-        type: "heading",
-        text: "Step 9: Verify and List",
-      },
-      {
-        type: "paragraph",
-        text: "Verify your contract on Etherscan/Polygonscan for user trust. Submit for listing on relevant marketplaces (OpenSea, Magic Eden, LooksRare depending on chain). Configure royalties on each marketplace.",
-      },
-      {
-        type: "heading",
-        text: "Step 10: Post-Mint Community and Roadmap Delivery",
-      },
-      {
-        type: "paragraph",
-        text: "The mint is not the end — it is the start. Deliver on stated roadmap commitments. Engage the holder community. Secondary market floor health reflects holder confidence in the project delivering on its stated value proposition.",
-      },
-    ],
-
-    faqs: [
-      {
-        question: "How much does it cost to launch an NFT collection?",
-        answer:
-          "Smart contract + minting site + audit for a 10,000-item collection: $33,000–$70,000.",
-      },
-      {
-        question: "What chain should I launch my NFT collection on?",
-        answer:
-          "Ethereum for maximum collector trust and secondary market liquidity (OpenSea, Blur). Polygon for low gas cost minting events where the user experience matters more than chain prestige. Solana for the existing Magic Eden ecosystem.",
-      },
-      {
-        question: "Do I need to reveal at mint or can I do a delayed reveal?",
-        answer:
-          "Delayed reveal (mint blind, reveal traits after mint closes) prevents sniping of high-rarity traits but requires a reveal mechanism in the contract. Instant reveal provides immediate value but allows rarity snipers to target mint transactions. Both are valid — the choice depends on your community's preferences and your rarity distribution design.",
-      },
-    ],
-
-    cta: {
-      title: "Ready to Launch Your NFT Collection?",
-      description:
-        "Get expert guidance on launching your NFT project from concept to sellout.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Download the NFT Launch Checklist",
-    },
-  },
-  {
-    id: 26,
-    slug: "how-to-build-defi-protocol",
-    title:
-      "How to Build a DeFi Protocol — From Concept to Mainnet",
-    excerpt:
-      "A complete guide to building a DeFi protocol — from economic model design through architecture, development, audit, and staged launch.",
-    category: "How-To Guide",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "16 min read",
-    image: "/assets/how-to-build-defi.webp",
-
-    hero: {
-      badge: "HOW-TO",
-      title:
-        "How to Build a DeFi Protocol — The Process That Produces Protocols That Survive Their First Market Stress Test",
-      description:
-        "We have delivered blockchain projects since 2022. Here is the correct process — starting with the economic model that most teams skip, through to the staged launch that all serious protocols use.",
-    },
-
-    credibility: [
-      "Economic model first",
-      "22-38 week timeline",
-      "Staged launch approach",
-      "Production-ready insights",
-    ],
-
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Building a DeFi protocol requires 5 phases: Economic Model Design (3-6 weeks — emission schedule, sink mechanisms, fee modeling, stress scenarios), Architecture Design (2-4 weeks — contract mapping, upgrade path, oracle strategy), Smart Contract Development (10-20 weeks — 95%+ test coverage, fork testing, invariant testing), Security Audit (4-8 weeks — economic attack modeling), and Staged Launch (testnet → limited mainnet → full launch). Total: 22-38 weeks.",
-      },
-      {
-        type: "heading",
-        text: "Phase 1: Economic Model Design (3–6 Weeks)",
-      },
-      {
-        type: "paragraph",
-        text: "Before architecture, before code, before fundraising: build a quantitative model of your protocol's token economy.",
-      },
-      {
-        type: "paragraph",
-        text: "Emission schedule modeling. At your expected player/user growth rate, what is the circulating token supply at months 1, 3, 6, 12, 24? Does supply growth outpace demand at any scenario? If yes: the protocol will experience selling pressure that your community management cannot counteract.",
-      },
-      {
-        type: "paragraph",
-        text: "Sink mechanism design. What removes tokens from circulation? Governance fees, burn mechanics, protocol-owned liquidity staking, tournament entry fees, locked collateral. Are your sinks compulsory or optional? Optional sinks are not reliable equilibrium mechanisms.",
-      },
-      {
-        type: "paragraph",
-        text: "Fee rate modeling. At target volume, does the protocol generate enough fee revenue to be sustainable? Is the fee competitive with existing protocols?",
-      },
-      {
-        type: "paragraph",
-        text: "Stress scenario simulation. What happens to the protocol's key metrics if the token price drops 70%? If a whale exits 30% of the liquidity pool in one transaction? If a governance attack attempts to drain the treasury? These scenarios should be modeled before the contracts are written.",
-      },
-      {
-        type: "paragraph",
-        text: "Output: a Protocol Economics Document — the governing specification for every contract design decision.",
-      },
-      {
-        type: "heading",
-        text: "Phase 2: Architecture Design (2–4 Weeks)",
-      },
-      {
-        type: "paragraph",
-        text: "Map every contract in the system. For a lending protocol: Pool contract, Interest Rate Model contract, Collateral Manager, Liquidation Engine, Price Oracle integration, Governance contract, Treasury. For each contract: what state does it hold, what functions does it expose, what external contracts does it call, what events does it emit?",
-      },
-      {
-        type: "paragraph",
-        text: "Design the upgrade path. Are contracts immutable or proxy-upgradeable? For DeFi, proxy upgradeability is almost always necessary — market conditions change and protocol parameters need to evolve.",
-      },
-      {
-        type: "paragraph",
-        text: "Design the oracle strategy. Which oracle provider (Chainlink, Pyth, Uniswap TWAP)? How do you handle oracle failure? What is the circuit breaker if the oracle price deviates beyond a threshold?",
-      },
-      {
-        type: "heading",
-        text: "Phase 3: Smart Contract Development (10–20 Weeks)",
-      },
-      {
-        type: "paragraph",
-        text: "Develop against the full architecture specification. Two-week sprints. Shared repository. Comprehensive test suite with minimum 95% code coverage.",
-      },
-      {
-        type: "paragraph",
-        text: "Specific DeFi testing requirements: fork testing (deploy on a fork of Ethereum mainnet with real state, test interactions with real Uniswap/Aave/Chainlink), fuzz testing (Foundry's fuzz testing to identify edge cases in arithmetic functions), and invariant testing (properties that must always be true: total supply ≤ max supply, no account has balance > total supply, collateral ratio always ≥ minimum).",
-      },
-      {
-        type: "heading",
-        text: "Phase 4: Security Audit (4–8 Weeks)",
-      },
-      {
-        type: "paragraph",
-        text: "Independent external audit with economic attack modeling. Flash loan scenarios. Oracle manipulation scenarios. Governance attack scenarios. All findings remediated and re-audited.",
-      },
-      {
-        type: "paragraph",
-        text: "Audit is not optional. It is the price of operating in a threat environment where $3.8B was lost to exploits in 2022 alone.",
-      },
-      {
-        type: "heading",
-        text: "Phase 5: Staged Launch",
-      },
-      {
-        type: "paragraph",
-        text: "Testnet launch. Full protocol deployed to testnet with simulated market conditions. Stress test the liquidation engine. Verify oracle integrations under real network conditions.",
-      },
-      {
-        type: "paragraph",
-        text: "Limited mainnet launch. Deploy with TVL cap (e.g., $1M maximum). Monitor for 4–6 weeks. Bug bounty active. Community review of parameter settings.",
-      },
-      {
-        type: "paragraph",
-        text: "Full launch. Remove or increase TVL cap. Publish full audit report. Launch governance framework.",
-      },
-    ],
-
-    faqs: [
-      {
-        question: "What is the single most common reason DeFi protocols fail?",
-        answer:
-          "Broken tokenomics — specifically, token emission rates that exceed demand, creating a sell pressure death spiral that the project cannot recover from. This is identifiable in the economic model before development begins.",
-      },
-      {
-        question: "How long does it take to build a DeFi protocol?",
-        answer:
-          "Economic modeling: 3–6 weeks. Architecture: 2–4 weeks. Development: 10–20 weeks. Audit: 4–8 weeks. Total: 22–38 weeks for a production-ready protocol.",
-      },
-      {
-        question: "Do I need to launch with a governance token?",
-        answer:
-          "No. Some of the most successful DeFi protocols launched without governance tokens and added them later. A governance token launched at the same time as the protocol creates immediate mercenary liquidity dynamics — tokens are distributed to early liquidity providers who sell when they receive them. Consider separating protocol launch from token launch.",
-      },
-    ],
-
-    cta: {
-      title: "Ready to Build Your DeFi Protocol?",
-      description:
-        "Get expert guidance on building your DeFi protocol from economics to mainnet.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Download the DeFi Architecture Guide",
-    },
-  },
-  {
-    id: 27,
-    slug: "how-to-tokenize-real-estate",
-    title:
-      "How to Tokenize Real Estate — Complete US Compliance Guide",
-    excerpt:
-      "A complete guide to tokenizing real estate in the US — from SEC compliance and SPV formation to smart contract development and investor onboarding.",
-    category: "How-To Guide",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "16 min read",
-    image: "/assets/how-to-tokenize-real-estate.webp",
-
-    hero: {
-      badge: "HOW-TO",
-      title:
-        "How to Tokenize Real Estate — The Complete US Legal and Technical Process",
-      description:
-        "Real estate tokenization is a legal and financial engineering project with a blockchain implementation — not a blockchain project with a legal review. Here is the correct sequence for a US property owner who wants to offer fractional tokenized ownership to accredited investors.",
-    },
-
-    credibility: [
-      "US legal compliance focus",
-      "8-step process",
-      "SEC exemption guidance",
-      "Cost breakdown included",
-    ],
-
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Real estate tokenization requires 8 steps: Confirm your regulatory structure (Regulation D 506(b) or 506(c) for accredited investors), Structure the SPV (Delaware LLC), Prepare offering documents (PPM), Design the token structure, Build the technology (smart contracts + investor platform), File Form D with the SEC, Conduct the offering, and Manage ongoing compliance. For properties under $2M, tokenization economics are generally not attractive.",
-      },
-      {
-        type: "heading",
-        text: "Step 1: Confirm Your Regulatory Structure (Before Anything Else)",
-      },
-      {
-        type: "paragraph",
-        text: "The token you create represents an ownership interest in a real estate asset. Under the SEC's Howey Test, this is a security. Issuing it without a valid securities exemption is a federal crime.",
-      },
-      {
-        type: "paragraph",
-        text: "For US real estate tokenization, Regulation D (506(b) or 506(c)) is the most common exemption:",
-      },
-      {
-        type: "list",
-        items: [
-          "506(b): No general solicitation; up to 35 non-accredited investors; unlimited accredited investors. No SEC registration required. File Form D within 15 days of first sale.",
-          "506(c): General solicitation permitted; accredited investors only; must verify accreditation (not self-certification).",
-        ],
-      },
-      {
-        type: "paragraph",
-        text: "Engage a securities attorney who specializes in digital asset offerings before proceeding to any technical work.",
-      },
-      {
-        type: "heading",
-        text: "Step 2: Structure the SPV",
-      },
-      {
-        type: "paragraph",
-        text: "Create a Special Purpose Vehicle (typically a Delaware LLC) to hold the specific property. The tokenized offering sells membership interests in the SPV — not direct property ownership. The SPV operating agreement governs: member rights, distribution policy, management, and transfer restrictions.",
-      },
-      {
-        type: "paragraph",
-        text: "Delaware LLC formation: $500–$1,000. SPV operating agreement drafted by securities counsel: $5,000–$15,000.",
-      },
-      {
-        type: "heading",
-        text: "Step 3: Prepare Offering Documents",
-      },
-      {
-        type: "paragraph",
-        text: "Under Regulation D, you must provide investors with a Private Placement Memorandum (PPM) — a detailed disclosure document describing: the property, the risk factors, the management team, the financial projections, the distribution policy, and the tokenization mechanism. Securities counsel drafts the PPM: $15,000–$40,000.",
-      },
-      {
-        type: "heading",
-        text: "Step 4: Design the Token Structure",
-      },
-      {
-        type: "paragraph",
-        text: "Work with your blockchain development team to design:",
-      },
-      {
-        type: "list",
-        items: [
-          "Token type: ERC-20 (fungible shares, most common for fractional ownership) or ERC-1155 (multiple share classes)",
-          "Total supply: typically 1 token per $1 of property value or per defined share unit",
-          "Transfer restrictions: whitelist-based, only KYC-verified accredited investors",
-          "Distribution mechanism: USDC distributions on a defined schedule",
-          "Governance: if token holders have voting rights, define the governance mechanism",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Step 5: Build the Technology",
-      },
-      {
-        type: "paragraph",
-        text: "Smart contracts: Token contract (ERC-20 with transfer restrictions), distribution contract (pro-rata USDC distribution), governance contract (if applicable). Audit: $12,000–$25,000.",
-      },
-      {
-        type: "paragraph",
-        text: "Investor platform: KYC/accredited investor verification (Jumio or Parallel Markets for accreditation verification), e-sign subscription agreement (DocuSign integration), investor dashboard (portfolio, distributions, documents).",
-      },
-      {
-        type: "paragraph",
-        text: "Timeline: 14–22 weeks for a single-property platform.",
-      },
-      {
-        type: "heading",
-        text: "Step 6: File Form D With the SEC",
-      },
-      {
-        type: "paragraph",
-        text: "Within 15 days of the first sale of securities. The Form D filing is public. Your offering amount and investor count are reported.",
-      },
-      {
-        type: "heading",
-        text: "Step 7: Conduct the Offering",
-      },
-      {
-        type: "paragraph",
-        text: "Investor onboarding: KYC verification → subscription agreement e-sign → investment confirmed → tokens minted to investor wallet. For 506(c): third-party accreditation verification (not self-certification) is mandatory.",
-      },
-      {
-        type: "heading",
-        text: "Step 8: Manage Ongoing Compliance",
-      },
-      {
-        type: "paragraph",
-        text: "Quarterly distribution reporting. Annual cap table maintenance. Transfer restriction enforcement (tokens can only move between whitelisted investors). State Blue Sky law compliance where applicable.",
-      },
-    ],
-
-    faqs: [
-      {
-        question:
-          "Can retail (non-accredited) investors participate in US real estate tokenization?",
-        answer:
-          "Under Regulation A+ (up to $75M per year, with SEC-qualified offering circular) or Regulation CF (up to $5M per year through a registered funding portal). Both are significantly more expensive to set up than Regulation D. For most first-time tokenization projects, Regulation D (accredited investors only) is the starting point.",
-      },
-      {
-        question: "How long does the legal process take?",
-        answer:
-          "SPV formation: 2 weeks. PPM drafting and review: 4–8 weeks. First close after subscription agreements: ongoing. The legal and technical development can run in parallel — legal structure can be designed simultaneously with technical architecture.",
-      },
-      {
-        question:
-          "What is the minimum property value for tokenization to make economic sense?",
-        answer:
-          "The fixed costs of tokenization (legal: $40,000–$80,000, technology: $80,000–$200,000) mean that properties below $2M generally do not produce attractive economics unless the platform is built to handle multiple properties (where the per-property cost drops significantly).",
-      },
-    ],
-
-    cta: {
-      title: "Ready to Tokenize Your Real Estate?",
-      description:
-        "Get expert guidance on tokenizing real estate, with an offering structure set by your securities counsel.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Download the Real Estate Tokenization Guide",
-    },
-  },
-  {
-    id: 28,
-    slug: "how-to-start-crypto-exchange",
-    title:
-      "How to Start a Crypto Exchange — Complete US Legal and Technical Guide",
-    excerpt:
-      "A complete guide to starting a US crypto exchange — legal entity formation, FinCEN MSB registration, state money transmitter licenses, technology development, and launch strategy.",
-    category: "How-To Guide",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "18 min read",
-    image: "/assets/how-to-start-exchange.webp",
-
-    hero: {
-      badge: "HOW-TO",
-      title:
-        "How to Start a Crypto Exchange in the US — Licensing, Technology, and Launch Sequence",
-      description:
-        "Starting a US crypto exchange involves three parallel workstreams: legal entity formation and regulatory licensing, technology development, and liquidity strategy. We have delivered exchange infrastructure for US-facing platforms since 2022. Here is the complete process — in the correct order.",
-    },
-
-    credibility: [
-      "US legal compliance focus",
-      "FinCEN MSB guidance",
-      "State MTL roadmap",
-      "Cost breakdown included",
-    ],
-
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Starting a US crypto exchange requires: Legal entity formation (FinCEN MSB registration, state MTLs — $50,000–$200,000, 6-18 months), Banking relationship (crypto-friendly bank), Technology development (matching engine, wallet infrastructure, KYC/AML, trading interface — $220,000–$620,000, 22-36 weeks), Liquidity strategy (market maker partnerships), and Security audit. Minimum viable launch: 3-5 spot trading pairs, 3-5 states, basic KYC/AML.",
-      },
-      {
-        type: "heading",
-        text: "Step 1: Legal Entity and Regulatory Assessment",
-      },
-      {
-        type: "paragraph",
-        text: "FinCEN MSB Registration (Federal)",
-      },
-      {
-        type: "paragraph",
-        text: "Any entity that exchanges cryptocurrency for fiat or other cryptocurrencies for US persons must register with FinCEN as a Money Services Business. Registration is free and online. Required: written AML program, designated compliance officer, transaction monitoring, SAR filing capability.",
-      },
-      {
-        type: "paragraph",
-        text: "State Money Transmitter Licenses",
-      },
-      {
-        type: "paragraph",
-        text: "Most states require money transmitter licenses for entities transmitting crypto. Licenses must be obtained state-by-state. Requirements vary: bonding ($10,000–$1,000,000+ depending on state), net worth requirements, background checks. New York's BitLicense is the most demanding. Some states have no specific crypto licensing requirement; most do.",
-      },
-      {
-        type: "paragraph",
-        text: "Timeline: FinCEN registration: 1–2 weeks. State MTL acquisition: 6–18 months for a full national rollout. Many exchanges launch in lenient states first and add states as licenses are obtained.",
-      },
-      {
-        type: "paragraph",
-        text: "Legal Cost: $50,000–$200,000 for initial multi-state licensing strategy and applications.",
-      },
-      {
-        type: "heading",
-        text: "Step 2: Banking Relationship",
-      },
-      {
-        type: "paragraph",
-        text: "A bank account that accepts crypto exchange-related fiat is the most difficult operational challenge US exchanges face. Most traditional banks decline crypto exchange relationships. Options: Signature Bank (limited availability post-2023 closure), Silvergate (closed 2023), newer crypto-friendly banks (Cross River Bank, Customers Bank), or neo-banks (Mercury with crypto disclosure). Expect to disclose full AML program and business model.",
-      },
-      {
-        type: "heading",
-        text: "Step 3: Technology Development",
-      },
-      {
-        type: "paragraph",
-        text: "Core components: Matching engine, wallet infrastructure (hot/cold), KYC/AML integration, trading interface, API. Development timeline: 22–36 weeks for a custom exchange; 10–16 weeks for white-label.",
-      },
-      {
-        type: "paragraph",
-        text: "KYC/AML provider: Jumio, Onfido, or Sumsub for identity verification. Chainalysis or Elliptic for blockchain transaction monitoring.",
-      },
-      {
-        type: "paragraph",
-        text: "Fiat on/off-ramp: ACH integration (Plaid, Synapse), wire transfer, potentially debit card (requires separate card processing relationship).",
-      },
-      {
-        type: "heading",
-        text: "Step 4: Liquidity Strategy",
-      },
-      {
-        type: "paragraph",
-        text: "A new exchange with no trading volume has no price discovery and wide spreads — which attracts no traders. Options: market maker partnerships (professional market makers provide two-sided liquidity for a fee or rebate), initial trading pair curation (launch with 3–5 pairs, not 50), and liquidity mining programs (incentivize early traders with token rewards).",
-      },
-      {
-        type: "heading",
-        text: "Step 5: Compliance Program Implementation",
-      },
-      {
-        type: "paragraph",
-        text: "Written AML program. Designated compliance officer. Transaction monitoring implementation and threshold setting. SAR filing workflow. OFAC sanctions screening. Ongoing staff AML training.",
-      },
-      {
-        type: "heading",
-        text: "Step 6: Security Audit and Launch",
-      },
-      {
-        type: "paragraph",
-        text: "Security audit of all system surfaces. Penetration test. Soft launch (limited users, reduced withdrawal limits). Monitor for 4 weeks. Full public launch.",
-      },
-    ],
-
-    faqs: [
-      {
-        question: "How much does it cost to start a crypto exchange?",
-        answer:
-          "Legal and regulatory: $50,000–$200,000. Technology (custom): $220,000–$620,000. Technology (white-label): $70,000–$130,000. Total: $320,000–$820,000+ for a custom exchange launch.",
-      },
-      {
-        question: "How long does it take?",
-        answer:
-          "Technology: 10–36 weeks. Legal (FinCEN): 1–2 weeks. State licensing: 6–18 months. The licensing timeline is the critical path — most exchanges launch with limited state coverage and expand as licenses are obtained.",
-      },
-      {
-        question: "What is the minimum viable exchange to launch with?",
-        answer:
-          "3–5 spot trading pairs. FinCEN MSB registration plus 3–5 states with favorable regulatory environments. Basic KYC/AML. ACH fiat on-ramp. Web interface (no mobile app at launch). This minimum viable configuration can be reached in 16–24 weeks with a white-label exchange.",
-      },
-    ],
-
-    cta: {
-      title: "Ready to Start Your Crypto Exchange?",
-      description:
-        "Get expert guidance on building a crypto exchange designed to support US registration, licensing and AML requirements.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Download the Exchange Startup Guide",
-    },
-  },
-  {
-    id: 31,
-    slug: "how-to-build-crypto-wallet",
-    title: "How to Build a Crypto Wallet App",
-    excerpt:
-      "A complete guide to building a crypto wallet app — architecture decisions, key management, development stack, and security requirements.",
-    category: "How-To Guide",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "14 min read",
-    image: "/assets/how-to-build-wallet.webp",
-
-    hero: {
-      badge: "HOW-TO",
-      title:
-        "How to Build a Crypto Wallet App — Architecture Decisions, Key Management, and Development Process",
-      description:
-        "The architecture decisions made in week one of a crypto wallet project determine its security, regulatory status, and user experience for its entire lifespan. Here is how to make them correctly — and what the professional development process looks like.",
-    },
-
-    credibility: [
-      "Custody model guidance",
-      "Multi-chain architecture",
-      "Secure Enclave/Keystore integration",
-      "Cost and timeline reference",
-    ],
-
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Building a crypto wallet requires three key decisions: Custody model (non-custodial: user holds keys, regulatory simpler; custodial: business holds keys, FinCEN MSB required), Multi-chain architecture (design from day one — BIP-44 HD derivation), and Recovery mechanism (BIP-39 seed phrase + optional encrypted cloud backup). Development timeline: 10-30 weeks. Cost: $47,000–$250,000+ depending on custody model and features.",
-      },
-      {
-        type: "heading",
-        text: "Decision 1: Custody Model (Most Important Decision)",
-      },
-      {
-        type: "paragraph",
-        text: "Non-custodial: user holds keys. Custodial: your business holds keys. This decision determines: security architecture (HSM/MPC required for custodial at scale), regulatory classification (custodial = FinCEN MSB in the US), user experience (custodial = email/password recovery possible), and liability (custodial = your business is responsible for fund security).",
-      },
-      {
-        type: "heading",
-        text: "Decision 2: Multi-Chain Architecture",
-      },
-      {
-        type: "paragraph",
-        text: "Design for multi-chain from day one. Adding chains after launch costs 20–40% per chain in retrofitting versus 10–15% per additional chain when designed from the start. Use BIP-44 hierarchical deterministic key derivation — one seed phrase generates all chain-specific keys.",
-      },
-      {
-        type: "heading",
-        text: "Decision 3: Recovery Mechanism",
-      },
-      {
-        type: "paragraph",
-        text: "Non-custodial: BIP-39 mnemonic seed phrase (12–24 words) + optional encrypted cloud backup (iCloud Keychain, Google Drive encryption). Social login wallet (Magic Link, Web3Auth): Google/Apple authentication + encrypted key shares.",
-      },
-      {
-        type: "heading",
-        text: "Key Management Implementation",
-      },
-      {
-        type: "paragraph",
-        text: "Non-custodial mobile wallet:",
-      },
-      {
-        type: "list",
-        items: [
-          "Generate entropy from secure random number generator (iOS: SecRandomCopyBytes, Android: SecureRandom)",
-          "Derive BIP-39 mnemonic",
-          "Derive BIP-44 HD wallet for each supported chain",
-          "Store encrypted private key material in device secure enclave (iOS: Secure Enclave, Android: StrongBox/TEE)",
-          "Never expose key material to application layer",
-        ],
-      },
-      {
-        type: "paragraph",
-        text: "Custodial wallet (institutional grade):",
-      },
-      {
-        type: "list",
-        items: [
-          "Generate keys inside HSM (AWS CloudHSM, Azure Dedicated HSM, or on-premise Thales)",
-          "Keys never leave the HSM — all signing operations performed inside the HSM",
-          "MPC for withdrawals above threshold: key shares held by business, user, and third-party custodian",
-          "Multi-signature authorization for withdrawals above configured limit",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Development Stack",
-      },
-      {
-        type: "paragraph",
-        text: "Mobile (non-custodial): React Native (cross-platform iOS/Android) with WalletConnect (Reown WalletKit) for dApp connectivity. Native modules for secure enclave access. Ethers.js or viem for Ethereum, @solana/web3.js for Solana.",
-      },
-      {
-        type: "paragraph",
-        text: "Web wallet: React + TypeScript. Ethers.js or viem. WalletConnect.",
-      },
-      {
-        type: "paragraph",
-        text: "Custodial backend: Node.js or Go API. HSM integration library (per HSM vendor). Chainlink or equivalent for oracle price feeds.",
-      },
-    ],
-
-    faqs: [
-      {
-        question: "How long does it take to build a crypto wallet?",
-        answer:
-          "Non-custodial mobile (single chain): 10–16 weeks. Multi-chain mobile: 14–22 weeks. Custodial with HSM: 18–30 weeks.",
-      },
-      {
-        question: "What security audit does a crypto wallet need?",
-        answer:
-          "Key generation security (randomness quality), key storage security (encryption at rest), key access control (who can trigger signing), transaction signing flow (UI confirmation required for every transaction), API authentication (if custodial), mobile app security (OWASP MASVS compliance).",
-      },
-    ],
-
-    cta: {
-      title: "Ready to Build Your Crypto Wallet?",
-      description:
-        "Get expert guidance on building a secure, production-grade crypto wallet.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Download the Wallet Architecture Guide",
-    },
-  },
-  {
-    id: 32,
-    slug: "how-to-integrate-blockchain-existing-business",
-    title:
-      "How to Integrate Blockchain Into Your Existing Business",
-    excerpt:
-      "A complete guide to integrating blockchain into an existing business — identifying the right processes, mapping integration requirements, and implementing a pilot.",
-    category: "How-To Guide",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "12 min read",
-    image: "/assets/how-to-integrate-blockchain.webp",
-
-    hero: {
-      badge: "HOW-TO",
-      title:
-        "How to Integrate Blockchain Into Your Existing Business — Without Replacing Your Existing Systems",
-      description:
-        "Blockchain integration does not mean replacing your ERP, CRM, or existing technology. It means adding an immutable, auditable layer to the specific processes where multi-party trust, automation, or auditability creates business value. Here is how to identify those processes and integrate correctly.",
-    },
-
-    credibility: [
-      "4-step integration process",
-      "Process assessment framework",
-      "API-first design",
-      "12-16 week pilot timeline",
-    ],
-
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Integrating blockchain into an existing business requires 4 steps: Identify the right process (2x2 assessment — multi-party trust + measurable business value), Map integration requirements (ERP, supply chain, banking core, document management — each is a cost driver), Choose the minimum viable implementation (one process, one deployment, 12-16 weeks), and API-first integration design (blockchain events → webhook → existing system). Blockchain is additive — not a replacement.",
-      },
-      {
-        type: "heading",
-        text: "Step 1: Identify the Right Process (Not Every Process)",
-      },
-      {
-        type: "paragraph",
-        text: "Blockchain creates value in a narrow set of conditions. Start with a 2×2 assessment of your key business processes:",
-      },
-      {
-        type: "paragraph",
-        text: "Axis 1: Does this process involve multiple external parties who do not fully trust each other?",
-      },
-      {
-        type: "paragraph",
-        text: "Axis 2: Would an immutable audit trail, automated condition-based execution, or tokenization of an asset create measurable business value?",
-      },
-      {
-        type: "paragraph",
-        text: "Processes that answer YES to both: blockchain candidates. Processes that answer NO to either: database, workflow, or automation tools are a better fit.",
-      },
-      {
-        type: "paragraph",
-        text: "For most businesses, 1–3 processes pass this filter. That is the correct starting scope.",
-      },
-      {
-        type: "heading",
-        text: "Step 2: Map the Integration Requirements",
-      },
-      {
-        type: "paragraph",
-        text: "Blockchain does not replace your existing systems — it extends them. Map every system that the blockchain layer will need to exchange data with:",
-      },
-      {
-        type: "list",
-        items: [
-          "ERP (SAP, Oracle, Dynamics): for financial transaction records",
-          "Supply chain management platform: for custody transfer events",
-          "Banking core: for payment confirmation",
-          "Document management system: for document hash commitments",
-        ],
-      },
-      {
-        type: "paragraph",
-        text: "Each integration point is a cost and a timeline driver. Estimate integration complexity before finalizing the project scope.",
-      },
-      {
-        type: "heading",
-        text: "Step 3: Choose the Minimum Viable Implementation",
-      },
-      {
-        type: "paragraph",
-        text: "Start with the smallest implementation that validates the business case. One process. One blockchain deployment. Measurable KPIs defined before development begins. Target timeline: 12–16 weeks.",
-      },
-      {
-        type: "paragraph",
-        text: "The pilot produces evidence: did settlement time decrease? Did reconciliation cost decrease? Did audit preparation time decrease? Evidence justifies the investment in broader deployment.",
-      },
-      {
-        type: "heading",
-        text: "Step 4: API-First Integration Design",
-      },
-      {
-        type: "paragraph",
-        text: "All blockchain integrations into existing enterprise systems use an API layer:",
-      },
-      {
-        type: "list",
-        items: [
-          "Blockchain events → webhook → your existing system",
-          "Your existing system → API call → blockchain transaction",
-        ],
-      },
-      {
-        type: "paragraph",
-        text: "The blockchain is never accessed directly from your ERP. A dedicated integration service receives and processes all blockchain data, translating between blockchain events and your existing system's data model.",
-      },
-    ],
-
-    faqs: [
-      {
-        question: "Does integrating blockchain require replacing our ERP?",
-        answer:
-          "No. The blockchain adds an audit and automation layer alongside your ERP — connected via API. Your ERP continues to run your operations. The blockchain provides immutability and multi-party auditability on specific record types.",
-      },
-      {
-        question: "How long does blockchain integration take?",
-        answer:
-          "A focused pilot integrating one process with one existing system: 12–16 weeks. Full multi-process enterprise platform: 24–40 weeks.",
-      },
-      {
-        question: "What is the ROI of blockchain integration?",
-        answer:
-          "The ROI depends entirely on the process. For settlement reconciliation with documented FTE cost and error rate: typically 12–24 months payback. For compliance audit trail preparation with documented cost: often 6–12 months. For supply chain fraud prevention: quantified annually.",
-      },
-    ],
-
-    cta: {
-      title: "Ready to Integrate Blockchain Into Your Business?",
-      description:
-        "Get expert guidance on assessing, planning, and implementing blockchain integration.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Download the Integration Assessment Guide",
-    },
-  },
-  {
-    id: 33,
-    slug: "how-to-launch-a-token",
-    title:
-      "How to Launch a Token — Complete US Legal and Technical Guide",
-    excerpt:
-      "A complete guide to launching a token in the US — legal classification, tokenomics design, smart contract development, and distribution strategy.",
-    category: "How-To Guide",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "16 min read",
-    image: "/assets/how-to-launch-token.webp",
-
-    hero: {
-      badge: "HOW-TO",
-      title:
-        "How to Launch a Token in 2025 — Legal Classification, Technical Development, and Distribution",
-      description:
-        "The first question in any token launch is not 'which chain?' or 'what supply?' — it is 'is this token a security under US law?' The answer determines everything that follows. After 1,000+ projects since 2022, here is the correct sequence.",
-    },
-
-    credibility: [
-      "SEC compliance guidance",
-      "Howey Test explained",
-      "Tokenomics design",
-      "Cost breakdown: $40,000–$120,000",
-    ],
-
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Launching a token requires: Legal classification (Howey Test — is it a security?), Token structure (utility, governance, or security), Tokenomics design (supply, distribution, vesting, emission), Smart contract development (ERC-20 + features, $20,000–$60,000 including audit), Legal structure (Regulation D for private sale, $20,000–$60,000), and Distribution (airdrop, private sale, DEX launch, or IEO). Total technical and legal cost: $40,000–$120,000 before exchange listing costs.",
-      },
-      {
-        type: "heading",
-        text: "Step 1: Determine if Your Token Is a Security",
-      },
-      {
-        type: "paragraph",
-        text: "The SEC applies the Howey Test: a token is a security if it is an investment of money in a common enterprise with an expectation of profits from the efforts of others.",
-      },
-      {
-        type: "paragraph",
-        text: "High security risk: Tokens sold to raise capital, where buyers expect price appreciation based on the project team's efforts. Investment contracts where token holders participate in revenue or profits.",
-      },
-      {
-        type: "paragraph",
-        text: "Lower security risk: Utility tokens that have immediate, functional use within an existing platform. Governance tokens for an already-operational, decentralized protocol where no central team's efforts are expected to drive value.",
-      },
-      {
-        type: "paragraph",
-        text: "Consult a securities attorney before any public announcement of your token. The SEC has pursued enforcement against projects that had already publicly announced (and in some cases completed) token sales.",
-      },
-      {
-        type: "heading",
-        text: "Step 2: Choose Your Token Structure",
-      },
-      {
-        type: "paragraph",
-        text: "Utility token: Provides access to a specific product or service. No equity claim, no income right. Lower regulatory risk if the utility is genuine and the platform is operational at launch.",
-      },
-      {
-        type: "paragraph",
-        text: "Governance token: Provides voting rights on protocol parameters. Regulatory status is under active debate — the SEC has pursued enforcement against some governance tokens.",
-      },
-      {
-        type: "paragraph",
-        text: "Security token: Explicitly represents an investment claim. Must be issued under an SEC exemption (Regulation D, Regulation A+). Can only be traded on registered securities exchanges or registered alternative trading systems.",
-      },
-      {
-        type: "heading",
-        text: "Step 3: Design Tokenomics",
-      },
-      {
-        type: "paragraph",
-        text: "Define: total supply, initial circulating supply, allocation distribution (team, investors, treasury, community, liquidity), vesting schedules, emission schedule (for inflationary tokens), governance parameters. Model the impact of unlocks on circulating supply and token price. A large team or investor unlock at month 12 that creates immediate sell pressure is a predictable event that must be managed in the design phase.",
-      },
-      {
-        type: "heading",
-        text: "Step 4: Develop the Smart Contract",
-      },
-      {
-        type: "paragraph",
-        text: "ERC-20 (Ethereum and EVM chains) is the standard for fungible tokens. Beyond the ERC-20 base: vesting contracts for team and investor allocations, treasury multisig, governance integration (OpenZeppelin's ERC20Votes for on-chain governance), burn mechanism if in scope. Independent audit required before deployment: $8,000–$25,000 for a standard token contract suite.",
-      },
-      {
-        type: "heading",
-        text: "Step 5: Distribution",
-      },
-      {
-        type: "paragraph",
-        text: "Airdrop: Distribute tokens to existing community members or wallet holders. Marketing event with no direct revenue.",
-      },
-      {
-        type: "paragraph",
-        text: "Private sale: Raise capital from accredited investors before public launch. Requires valid securities exemption if tokens are securities.",
-      },
-      {
-        type: "paragraph",
-        text: "Public launch on DEX: Provide initial liquidity on Uniswap or equivalent. Price discovery by market. Announcement without general solicitation if Regulation D securities.",
-      },
-      {
-        type: "paragraph",
-        text: "IEO (Initial Exchange Offering): Launch on a centralized exchange (Coinbase, Binance, Kraken). Requires exchange relationship and listing due diligence.",
-      },
-    ],
-
-    faqs: [
-      {
-        question: "Do I need to register my token with the SEC?",
-        answer:
-          "If your token is a security, you either register it (expensive and time-consuming) or sell it under an exemption (Regulation D, Regulation A+, Regulation CF). Most token launches use Regulation D for the initial private sale to US investors.",
-      },
-      {
-        question: "What is the cost of launching a token?",
-        answer:
-          "Smart contract (ERC-20 + vesting + governance): $20,000–$60,000 including audit. Legal (securities assessment + Reg D structure): $20,000–$60,000. DEX liquidity provision: variable (capital cost). Total technical and legal: $40,000–$120,000 before exchange listing costs.",
-      },
-      {
-        question:
-          "What happens if the SEC classifies our token as a security after launch?",
-        answer:
-          "The SEC can pursue: disgorgement of funds raised, civil penalties, registration requirements, and trading restrictions. Founders may face personal liability. Retroactive securities registration is possible but expensive ($100,000+). Prevention through pre-launch legal review is orders of magnitude cheaper.",
-      },
-    ],
-
-    cta: {
-      title: "Ready to Launch Your Token?",
-      description:
-        "Get expert guidance on launching your token, with the legal structure set by your securities counsel.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Download the Token Launch Checklist",
-    },
-  },
-  {
     id: 34,
     slug: "how-to-build-web3-app",
     title:
@@ -5481,302 +4512,6 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       description: "Get expert guidance on building a production-ready dApp.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Web3 Development Guide",
-    },
-  },
-  {
-    id: 35,
-    slug: "how-to-choose-blockchain-development-company",
-    title: "How to Choose a Blockchain Development Company",
-    excerpt:
-      "A complete guide to selecting a blockchain development company — 8 questions that separate credible vendors from expensive mistakes.",
-    category: "How-To Guide",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "14 min read",
-    image: "/assets/how-to-choose-blockchain-dev.webp",
-
-    hero: {
-      badge: "HOW-TO",
-      title:
-        "How to Choose a Blockchain Development Company — 8 Questions That Separate Credible Vendors From Expensive Mistakes",
-      description:
-        "The blockchain development vendor market includes some of the world's most experienced specialists and some of the most capable resume-fabricators in tech. After 1,000+ projects since 2022, here is how to tell the difference.",
-    },
-
-    credibility: [
-      "8 verification questions",
-      "1,000+ project experience",
-      "Audit report evaluation",
-      "Vendor comparison table",
-    ],
-
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Choosing a blockchain development company requires 8 questions: Production project count (50+ mainnet projects is meaningful), Code from production systems (test coverage standards, audit process), Audit inclusion (mandatory — not optional), Specification phase (formal spec before development), Pricing model (fixed-scope with change requests), Post-launch support (structured SLA), NDAs before discovery (mutual NDA), and Failure experience (what they learned from projects that didn't go as planned).",
-      },
-      {
-        type: "heading",
-        text: "Question 1: How many production blockchain projects have you delivered?",
-      },
-      {
-        type: "paragraph",
-        text: "The correct answer includes a number — not 'many projects' or 'extensive experience.' Ask for the number. Ask what 'delivered' means (scoped and kicked off? taken to testnet? taken to mainnet with real user activity?). 50+ production mainnet projects is a meaningful threshold. Under 10: junior. Over 200: experienced. Claims of 1,000+ should be verifiable — ask to understand how they count projects.",
-      },
-      {
-        type: "heading",
-        text: "Question 2: Can you show me code from a production system?",
-      },
-      {
-        type: "paragraph",
-        text: "An experienced blockchain development firm has a track record of audited production code. They cannot show you proprietary client code — but they can show you their approach to smart contract architecture, their test coverage standards, and their audit process on a representative past project. If they cannot articulate this, they do not have a repeatable process.",
-      },
-      {
-        type: "heading",
-        text: "Question 3: Do you include a security audit in your scope?",
-      },
-      {
-        type: "paragraph",
-        text: "If the answer is 'audits are optional and priced separately': this is a vendor that will sell you code without the safety net that makes production deployment responsible. Security audits are not optional for production smart contracts. A vendor who frames them as optional is optimizing their price, not your security.",
-      },
-      {
-        type: "heading",
-        text: "Question 4: How do you handle the specification phase?",
-      },
-      {
-        type: "paragraph",
-        text: "The correct answer describes a formal specification document produced before development begins. If the answer is 'we gather requirements and start coding': the vendor is planning to scope on the fly and charge change requests for everything that was not in the original mental model.",
-      },
-      {
-        type: "heading",
-        text: "Question 5: What is your pricing model?",
-      },
-      {
-        type: "paragraph",
-        text: "Fixed-scope with documented change request process: reduces your risk. Time-and-materials with no cap: transfers all scope risk to you. If a vendor gives you T&M pricing for a blockchain project without a cap and without a detailed specification, every ambiguity in the requirements will cost extra.",
-      },
-      {
-        type: "heading",
-        text: "Question 6: What is your process for post-launch support?",
-      },
-      {
-        type: "paragraph",
-        text: "The correct answer describes a structured SLA with defined response times, scope (what is covered), and pricing. 'We are available if you need us' is not a support model.",
-      },
-      {
-        type: "heading",
-        text: "Question 7: Do you sign NDAs before discovery?",
-      },
-      {
-        type: "paragraph",
-        text: "Any vendor that will not sign a mutual NDA before learning about your project is not appropriate for a business with competitive or confidential business logic. The answer should be 'yes — mutual NDA signed before the first discovery call.'",
-      },
-      {
-        type: "heading",
-        text: "Question 8: What have you built that failed, and what did you learn?",
-      },
-      {
-        type: "paragraph",
-        text: "This is the most revealing question. Experienced vendors have had projects that did not go as planned — and they have systems in place to prevent the same failure mode from recurring. A vendor who cannot answer this question has either not delivered enough projects to have failures, or is not honest about their track record.",
-      },
-      {
-        type: "heading",
-        text: "What ClickMasters Offers on Each Criterion",
-      },
-      {
-        type: "table",
-        columns: ["Criterion", "Our Position"],
-        rows: [
-          ["Production projects", "1,000+ projects delivered company-wide since 2022 (all project types, not only blockchain)"],
-          ["Audit inclusion", "Mandatory — never optional"],
-          [
-            "Specification process",
-            "Formal Spec Document before development begins",
-          ],
-          ["Pricing", "Fixed-scope with documented change request process"],
-          ["Post-launch", "Structured SLA — defined in project scoping"],
-          ["NDA", "Mutual NDA signed before discovery call"],
-          [
-            "Failure experience",
-            "Real projects since 2022, documented learnings",
-          ],
-        ],
-      },
-    ],
-
-    faqs: [
-      {
-        question:
-          "What red flags should I look for in a blockchain development company?",
-        answer:
-          "Quotes with no audit line item. Time-and-materials with no cap. No formal specification phase. Inability to name specific production projects they have delivered. Guarantees of timeline or price before completing discovery. Offshore teams with no senior architect oversight.",
-      },
-      {
-        question: "How do I verify a vendor's claimed experience?",
-        answer:
-          "Ask for GitHub repositories of open-source components they have contributed to. Ask for references from clients they have served (NDA permitting). Ask to see their audit reports from past projects. Ask which audit firms they have worked with and verify the reports exist on those firms' public report databases.",
-      },
-      {
-        question: "What should I expect from a discovery and proposal process?",
-        answer:
-          "A credible vendor discovery process: 30-minute initial call (understanding the project at a high level), followed by 2–4 week discovery engagement (detailed requirements, regulatory assessment, technical architecture outline), followed by a fixed-scope proposal with phase-level cost breakdown. If a vendor sends a fixed-price proposal after a 30-minute call, the proposal is based on assumptions, not your actual requirements.",
-      },
-    ],
-
-    cta: {
-      title: "Need Help Choosing a Blockchain Development Company?",
-      description:
-        "Get expert guidance on selecting the right partner for your blockchain project.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Download the Vendor Evaluation Checklist",
-    },
-  },
-  {
-    id: 36,
-    slug: "how-to-write-blockchain-business-case",
-    title:
-      "How to Write a Blockchain Business Case for Your Board",
-    excerpt:
-      "A complete guide to writing a blockchain business case that your CFO will approve — current-state cost documentation, blockchain-enabled future state, cost of implementation, ROI calculation, and risk assessment.",
-    category: "How-To Guide",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "12 min read",
-    image: "/assets/how-to-write-business-case.webp",
-
-    hero: {
-      badge: "HOW-TO",
-      title:
-        "How to Write a Blockchain Business Case That Your CFO Will Approve",
-      description:
-        "The blockchain business case that gets approved is not the one that explains how blockchain works. It is the one that documents the current-state cost, models the blockchain-enabled cost reduction, and presents a payback calculation the CFO can validate.",
-    },
-
-    credibility: [
-      "5-section business case",
-      "CFO-verifiable numbers",
-      "NPV and payback calculation",
-      "Template included",
-    ],
-
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "A blockchain business case requires 5 sections: Current State Cost Documentation (FTE hours, error rates, settlement delays, compliance costs — CFO-verifiable), Blockchain-Enabled Future State (specific process changes: settlement 5 days → 4 hours, reconciliation 6 FTE → 1 FTE), Cost of Implementation (discovery, development, audit, integration, legal, training), ROI Calculation (annual saving - annual cost = net saving, payback period), and Risk Assessment (implementation, technology, regulatory risk with mitigation). Payback for well-scoped projects: 6-18 months.",
-      },
-      {
-        type: "heading",
-        text: "Section 1: Current State Cost Documentation",
-      },
-      {
-        type: "paragraph",
-        text: "This is the most important section — and the one most blockchain proposals skip. Document the current process cost with specificity:",
-      },
-      {
-        type: "list",
-        items: [
-          "FTE hours per process cycle × fully-loaded cost per hour = annual FTE cost",
-          "Error rate × average remediation cost = annual error cost",
-          "Settlement delay in days × working capital cost per day = annual working capital cost",
-          "Compliance preparation hours per audit × cost per hour = annual audit cost",
-          "Dispute volume × average resolution cost = annual dispute cost",
-        ],
-      },
-      {
-        type: "paragraph",
-        text: "Total current-state cost: the baseline your ROI is measured against.",
-      },
-      {
-        type: "heading",
-        text: "Section 2: Blockchain-Enabled Future State",
-      },
-      {
-        type: "paragraph",
-        text: "Describe specifically what the blockchain implementation changes. Settlement time: 5 days → 4 hours. Reconciliation: manual 6 FTE → 1 FTE exception management. Error rate: 2.3% → 0.1%. Audit preparation: 3 weeks → 4 hours.",
-      },
-      {
-        type: "paragraph",
-        text: "Do not describe what blockchain is. Do not explain how distributed ledger technology works. Describe what changes in the process.",
-      },
-      {
-        type: "heading",
-        text: "Section 3: Cost of Implementation",
-      },
-      {
-        type: "paragraph",
-        text: "Discovery and specification: $18,000–$30,000. Development: $X. Audit: $Y. Integration: $Z. Total implementation cost: $X.",
-      },
-      {
-        type: "paragraph",
-        text: "Include: legal costs (if applicable), change management costs, training costs, and ongoing support costs (year 1 and ongoing).",
-      },
-      {
-        type: "heading",
-        text: "Section 4: ROI Calculation",
-      },
-      {
-        type: "paragraph",
-        text: "Annual cost saving (from Section 1 vs Section 2 delta). Annual implementation cost (amortized over 5 years + ongoing support). Net annual saving: saving minus cost. Payback period: total implementation cost / annual net saving.",
-      },
-      {
-        type: "paragraph",
-        text: "Present three scenarios: conservative (50% of projected saving), base case (75%), optimistic (100%).",
-      },
-      {
-        type: "heading",
-        text: "Section 5: Risk Assessment",
-      },
-      {
-        type: "paragraph",
-        text: "Implementation risk: timeline overrun, scope creep, integration complexity. Mitigation: pilot-first approach, fixed-scope contract, experienced vendor.",
-      },
-      {
-        type: "paragraph",
-        text: "Technology risk: blockchain platform selection, smart contract security. Mitigation: established enterprise platform (Hyperledger Fabric), independent audit.",
-      },
-      {
-        type: "paragraph",
-        text: "Regulatory risk: evolving blockchain regulatory environment in relevant jurisdiction. Mitigation: regulatory assessment in discovery phase, regulatory counsel.",
-      },
-      {
-        type: "heading",
-        text: "The Payback Calculation Template",
-      },
-      {
-        type: "paragraph",
-        text: "A financial services firm processing 1,000 cross-border payments per month at $45 average cost:",
-      },
-      {
-        type: "list",
-        items: [
-          "Current annual cost: $540,000 (direct fees) + $280,000 (6 FTE reconciliation) + $90,000 (error remediation) = $910,000",
-          "Post-blockchain cost: $12,000 (gas/infrastructure) + $60,000 (1 FTE oversight) + $4,000 (residual errors) = $76,000",
-          "Annual saving: $834,000",
-          "Implementation cost: $280,000",
-          "Payback: 4.0 months",
-        ],
-      },
-    ],
-
-    faqs: [
-      {
-        question: "What ROI is typical for enterprise blockchain?",
-        answer:
-          "For processes with significant manual reconciliation cost: 6–18 months payback is typical for well-scoped projects. For supply chain traceability: 18–36 months payback (savings are more diffuse). For compliance cost reduction: 12–24 months.",
-      },
-      {
-        question: "Should the business case include a pilot?",
-        answer:
-          "Yes. A pilot-first business case is more credible: it asks for a smaller initial investment ($100,000–$180,000 for a pilot vs. $300,000+ for full deployment) and defers the full investment decision until there is evidence. Most finance committees approve pilots more readily than full deployments.",
-      },
-    ],
-
-    cta: {
-      title: "Ready to Write Your Blockchain Business Case?",
-      description:
-        "Get expert guidance on building a business case that gets executive approval.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Download the Business Case Template",
     },
   },
   // ============================================================

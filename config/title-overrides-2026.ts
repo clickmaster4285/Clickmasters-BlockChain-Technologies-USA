@@ -582,7 +582,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/example-engagements":
     "Example Blockchain Engagements and Costs | ClickMasters",
   "/services/defi-impermanent-loss-deep-dive":
-    "Impermanent Loss: Math and Mitigation | ClickMasters",
+    "Impermanent Loss: Formula and Modelling | ClickMasters",
   "/services/employee-stock-option-tokenization-esop":
     "ESOP Tokenization: On-Chain Options, Vesting | ClickMasters",
   "/services/enterprise-blockchain-governance":

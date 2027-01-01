@@ -23,7 +23,7 @@ export default function ServiceTimeline({ phases }: Props) {
           {phases.map((p, i) => (
             <motion.li
               key={p.phase}
-              initial={reduce ? {} : { opacity: 0, x: -12 }}
+              initial={false}
               whileInView={reduce ? {} : { opacity: 1, x: 0 }}
               viewport={{ once: true, margin: "-30px" }}
               transition={{ duration: 0.4, delay: i * 0.08 }}

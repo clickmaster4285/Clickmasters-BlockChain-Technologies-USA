@@ -127,6 +127,7 @@ Case study library grid
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions): the Fabric supply chain, government and healthcare studies.
 - [DeFi development](/services/defi-development-company): the lending, vault and token launch studies.
 - [Blockchain case study template](/templates/blockchain-case-study-template): a structure for writing up your own project.
+- [Blockchain content library](/services/resources/blockchain-content-library): the full index of guides, cost pages and templates.
 
 ## Frequently Asked Questions
 

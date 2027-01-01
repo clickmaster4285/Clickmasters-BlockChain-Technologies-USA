@@ -5064,23 +5064,15 @@ const rawServices: RawService[] = [
     },
   },
   {
-    title: "Blockchain Content Library",
+    title: "Blockchain Content Library: Guides and Tools",
     slug: "resources/blockchain-content-library",
+    description:
+      "The blockchain content library: about 600 guides, cost pages, comparisons, templates and checklists, indexed by the question you need answered.",
+    excerpt:
+      "The full index of ClickMasters' blockchain guides, cost pages, comparisons, templates and checklists, organised by the question you have.",
     url: "/services/resources/blockchain-content-library/",
-    schema: ["Article", "BreadcrumbList"],
-    internalLinks: [
-      "/blockchain-development-services/",
-      "/enterprise-blockchain-solutions/",
-      "/hire-blockchain-developers/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "Content Coverage Summary",
-        content:
-          "Browse practical blockchain development resources covering services, industry applications, technical implementation, regulatory considerations, and planning tools.\n\n**Service Pages:** Smart contract development, DeFi protocols, NFT systems, crypto wallets, exchanges, enterprise blockchain, and blockchain consulting.\n\n**Industry Applications:** Explore blockchain use cases and implementation considerations across finance, healthcare, supply chain, real estate, energy, retail, media, gaming, government, and manufacturing.\n\n**Technical Guides:** Learn about Solidity patterns, security considerations, DeFi design, tokenomics, zero-knowledge proofs, cross-chain interoperability, and Layer 2 development.\n\n**Regulatory and Compliance:** Review topics such as US regulatory frameworks, EU MiCA, healthcare privacy, and defense-sector requirements.\n\n**Tools and Resources:** Use planning guides, ROI calculators, deployment checklists, audit preparation material, developer resources, and glossaries.",
-      },
-    ],
+    schema: ["Article", "FAQPage", "BreadcrumbList"],
+    internalLinks: ["/blockchain-development-services/"],
     cta: {
       text: "Book a Free Strategy Call →",
       type: "primary",
@@ -7497,44 +7489,17 @@ const rawServices: RawService[] = [
     },
   },
   {
-    title:
-      "DeFi Bridge Security — Anatomy of $1.2B in Bridge Exploits and the Architecture That Prevents Them",
+    title: "Cross-Chain Bridge Security Review",
     slug: "defi-bridge-security-advanced",
+    description:
+      "Cross-chain bridge security reviews for DeFi teams: verifier setup, keys, rate limits, monitoring and pause drills, built on how bridges failed in 2026.",
+    excerpt:
+      "Security reviews for bridges and bridge integrations: verifier settings, keys, upgrade roles, outflow limits, monitoring and a practiced pause drill.",
     url: "/defi-bridge-security-advanced/",
-    schema: ["Article", "FAQPage", "BreadcrumbList"],
+    schema: ["Service", "FAQPage", "BreadcrumbList"],
     internalLinks: [
-      "/blockchain-bridge-development/",
-      "/cross-chain-bridge-architecture/",
-      "/defi-protocol-security/",
-      "/blockchain-security/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "Exploit Analysis",
-        content:
-          "Bridges have lost more than any other DeFi category — Ronin ($625M), Wormhole ($320M), Nomad ($190M), Harmony ($100M) — about $1.24B across these four incidents alone. All had different technical vulnerabilities. Here is the attack anatomy and the defense architecture.\n\n**Ronin Bridge ($625M, March 2022):**\nThe Ronin bridge required 5-of-9 validator signatures. An attacker compromised 5 validators — including 4 controlled by Axie Infinity's parent company (Sky Mavis) that had been given access 'temporarily' and never had access revoked.\n\n*Root cause:* Excessive trust concentration (4 of 9 validators in one company) + process failure (temporary access made permanent).\n\n*Defense:* Geographic and institutional validator diversity. Formal review process for any validator permission change. Automated revocation of temporary access grants.\n\n---\n\n**Wormhole Bridge ($320M, February 2022):**\nWormhole's guardian signature verification function had a bug where it accepted 'unchecked' program accounts on Solana. The attacker created a fake 'Sysvar' account that passed signature verification — allowing them to mint 120,000 wETH without depositing any ETH as backing.\n\n*Root cause:* Insufficient validation of account ownership in Solana's account-based architecture (very different from Ethereum's model — Solana programs must verify account ownership explicitly).\n\n*Defense:* Solana-specific: verify every account's owner matches the expected program. Full audit by engineers experienced with Solana's account model (not just EVM engineers).\n\n---\n\n**Nomad Bridge ($190M, August 2022):**\nAn upgrade to Nomad's smart contract introduced a bug: the 'trusted root' for message verification was initialized to `0x0` (the zero bytes). This meant ANY message could be considered valid — no actual proof required. One user discovered this by accident; then hundreds of others copied the exploit transaction, draining the bridge.\n\n*Root cause:* Upgrade introduced a critical bug; the zero-value root passed the validity check.\n\n*Defense:* Upgrade testing must verify all invariants still hold post-upgrade. Zero-value inputs must be explicitly rejected. Post-upgrade invariant tests are mandatory.\n\n---\n\n**Harmony Horizon Bridge ($100M, June 2022):**\nHarmony's bridge used a 2-of-5 multisig. Attacker compromised 2 signing keys (stored as hot keys on cloud infrastructure). 2-of-5 threshold was met → bridge drained.\n\n*Root cause:* Hot key storage of critical signing keys. 2-of-5 threshold too low (one insider or two compromised machines = total loss).\n\n*Defense:* HSM-backed keys. Minimum 5-of-9 threshold. Keys in geographically distributed, institutionally diverse custody.",
-      },
-      {
-        type: "text",
-        heading: "The Secure Bridge Specification",
-        content:
-          "EXAMPLE POLICY: illustrative starting values, not an industry standard. Size every threshold to your bridge's value at risk and review it with your auditors.\n\nVALIDATOR REQUIREMENTS:\n- Minimum 9 validators\n- Maximum 30% of validators from any single institution/geography\n- All validator keys in HSM (not hot keys)\n- Validator key rotation every 6 months\n- Multi-party approval for any validator set change\n\nWITHDRAWAL CONTROLS:\n- Small withdrawals (<$10,000): immediate after threshold validator signatures\n- Medium withdrawals ($10,000–$100,000): 1-hour delay\n- Large withdrawals (>$100,000): 24-hour delay\n- Very large (>$1,000,000): 7-day delay + governance notification\n\nTVL LIMITS (first 12 months):\n- Month 1-3: $5M maximum TVL\n- Month 4-6: $25M maximum TVL\n- Month 7-12: $100M maximum TVL\n- Raise limits in steps after a period of clean operation; keep a ceiling\n\nMONITORING:\n- Real-time alert on any single withdrawal > $100,000\n- Alert on withdrawal velocity > $1M/hour\n- Automatic circuit breaker: pause all outbound messages if velocity > $5M/hour",
-      },
-    ],
-    faqs: [
-      {
-        question: "Should I build my own bridge or use LayerZero/Axelar?",
-        answer:
-          "For most applications: use an existing bridge. Building a secure bridge is a large project, and the operational security burden (validator management, monitoring, incident response) is ongoing. The Wormhole, LayerZero, and Axelar teams have dedicated security teams. Unless your application has requirements they cannot meet: use an existing protocol.",
-      },
-    ],
-    relatedGuides: [
-      {
-        label: "Cross-chain yield aggregator architecture",
-        href: "/blogs/cross-chain-yield-aggregator-architecture",
-        desc: "Net yield versus advertised APY, liquidity routing, capital in transit, bridge risk scoring and failure handling.",
-      },
+      "/defi-development-company/",
+      "/blockchain-disaster-recovery-planning/",
     ],
     cta: {
       text: "Book a Free Strategy Call →",
@@ -8466,78 +8431,17 @@ const rawServices: RawService[] = [
     },
   },
   {
-    title:
-      "Impermanent Loss — Complete Mathematical Derivation and Mitigation Strategies",
+    title: "Impermanent Loss: Formula and Modelling",
     slug: "defi-impermanent-loss-deep-dive",
+    description:
+      "Impermanent loss explained with the formula, checked tables for standard, weighted and concentrated pools, and loss modelling for DeFi teams.",
+    excerpt:
+      "The impermanent loss formula with checked tables, plus loss models, dynamic fee logic and LP analytics for teams that design pools or fund liquidity.",
     url: "/defi-impermanent-loss-deep-dive/",
-    schema: ["Article", "FAQPage", "BreadcrumbList"],
+    schema: ["Service", "FAQPage", "BreadcrumbList"],
     internalLinks: [
-      "/amm-dex-development/",
-      "/amm-pricing-math/",
+      "/concentrated-liquidity-market-making/",
       "/defi-development-company/",
-      "/defi-yield-farming-mechanics/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "The Mathematical Derivation",
-        content:
-          "Impermanent loss is the most misunderstood risk in DeFi. Here is the exact formula, worked numerical examples, and the strategies that production protocols use to mitigate it.\n\nFor a standard x·y=k AMM pool with two assets:\n\n**Setup:**\n- You deposit 1 ETH ($2,000) + 2,000 USDC into an ETH/USDC pool\n- Initial price: $2,000 per ETH\n- Your share: some percentage of total pool\n\n**After ETH price moves to P₁:**\nThe AMM always holds the pool in balance. If ETH price rises to P₁, the AMM ratio shifts:\n- New ETH quantity: x₁ = x₀ × √(P₀/P₁)\n- New USDC quantity: y₁ = y₀ × √(P₁/P₀)\n\n**Your portfolio value at new price P₁ (as LP):**\nV_LP = 2 × x₁ × P₁ = 2 × x₀ × √(P₀ × P₁)\n\n**Your portfolio value if you had just held (HODL):**\nV_HODL = x₀ × P₁ + y₀\n\n**Impermanent loss ratio:**\nIL = V_LP / V_HODL - 1 = 2√(P₁/P₀) / (1 + P₁/P₀) - 1",
-      },
-      {
-        type: "table",
-        heading: "Impermanent Loss Table",
-        rows: [
-          { "Price Change": "No change (1×)", "IL %": "0.00%" },
-          { "Price Change": "1.25× price", "IL %": "-0.6%" },
-          { "Price Change": "1.5× price", "IL %": "-2.0%" },
-          { "Price Change": "2× price", "IL %": "-5.7%" },
-          { "Price Change": "3× price", "IL %": "-13.4%" },
-          { "Price Change": "4× price", "IL %": "-20.0%" },
-          { "Price Change": "5× price", "IL %": "-25.5%" },
-          { "Price Change": "10× price", "IL %": "-42.5%" },
-          { "Price Change": "0.5× price", "IL %": "-5.7%" },
-          { "Price Change": "0.25× price", "IL %": "-20.0%" },
-        ],
-      },
-      {
-        type: "text",
-        heading: "When IL Becomes 'Permanent'",
-        content:
-          "Impermanent loss is only truly 'impermanent' if prices return to their entry level. The loss is:\n- **Impermanent:** if you never withdraw and price returns to entry\n- **Realized/permanent:** if you withdraw while prices differ from entry\n\nFor most ETH/USDC LP positions: if ETH doubles during your LP period and you withdraw, the 5.7% IL is real. You earned trading fees, but also suffered 5.7% IL relative to HODL.",
-      },
-      {
-        type: "code",
-        heading: "Is It Worth It? The Fee vs IL Breakeven",
-        language: "python",
-        content:
-          'def fee_breakeven_days(\n    initial_value_usd,\n    price_change_ratio,  # e.g., 2.0 for 2x price\n    daily_trading_fees_usd\n):\n    il_percent = abs(2 * (price_change_ratio ** 0.5) / (1 + price_change_ratio) - 1)\n    il_usd = initial_value_usd * il_percent\n  \n    breakeven_days = il_usd / daily_trading_fees_usd\n  \n    return {\n        "il_percent": il_percent * 100,\n        "il_usd": il_usd,\n        "breakeven_days": breakeven_days\n    }\n\n# Example: $10,000 in ETH/USDC pool, ETH 2x, $20/day fees\nresult = fee_breakeven_days(10000, 2.0, 20)\n# IL: 5.7% = $570\n# Breakeven: 28.5 days of fees needed to offset the IL',
-      },
-      {
-        type: "text",
-        heading: "Mitigation Strategies",
-        content:
-          "**1. Stablecoin pairs (no IL):** USDC/USDT or USDC/DAI pairs have near-zero impermanent loss because both assets are pegged to $1. The trade-off: lower trading fees (thinner spread).\n\n**2. Concentrated liquidity ranges:** Uniswap V3 lets you set price ranges. Narrow range = more fees per dollar, but higher IL risk if price exits range (you end up 100% in one asset).\n\n**3. Correlated asset pairs:** ETH/stETH or WBTC/renBTC move together — lower divergence = lower IL. Higher fee income per dollar than stablecoins but not zero IL.\n\n**4. Single-asset yield (avoid IL entirely):** Aave/Compound lending earns yield without IL risk. Lower return ceiling but no exposure to LP-specific risk.",
-      },
-    ],
-    faqs: [
-      {
-        question: "Does impermanent loss disappear if I wait long enough?",
-        answer:
-          "Only if prices return to entry levels. In practice, ETH has historically trended up over 4-year periods — meaning long-term ETH/USDC LPs have experienced more IL than if they had just held. Short-duration LP positions in high-fee pools can capture more in fees than they lose to IL, but this requires active management.",
-      },
-    ],
-    relatedGuides: [
-      {
-        label: "How to backtest concentrated liquidity strategies",
-        href: "/blogs/concentrated-liquidity-strategy-backtesting",
-        desc: "Backtest it net of IL, LVR and costs: hold and rebalancing benchmarks, event data, stress and out-of-sample tests.",
-      },
-      {
-        label: "Automated liquidity management for concentrated liquidity",
-        href: "/blogs/automated-liquidity-management-concentrated-liquidity",
-        desc: "Why each rebalance locks in impermanent loss, and how a rebalancer decides whether moving the range pays.",
-      },
     ],
     cta: {
       text: "Book a Free Strategy Call →",
@@ -8545,62 +8449,17 @@ const rawServices: RawService[] = [
     },
   },
   {
-    title:
-      "Token Vesting Attack Vectors — Security Patterns for Production Vesting Contracts",
+    title: "Token Vesting Contract Security Review",
     slug: "defi-vesting-attack-vectors",
+    description:
+      "Token vesting contract security: twelve attack vectors from real incidents, tested checks, and how we review or build vesting contracts.",
+    excerpt:
+      "The attack vectors that have drained real vesting and lock contracts, the checks that stop them, and vesting contract reviews and builds.",
     url: "/defi-vesting-attack-vectors/",
-    schema: ["Article", "FAQPage", "BreadcrumbList"],
+    schema: ["Service", "FAQPage", "BreadcrumbList"],
     internalLinks: [
       "/defi-development-company/",
-      "/smart-contract-audit-process/",
-      "/gamefi-token-vesting/",
-      "/defi-protocol-security/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "Attack Vector 1: Cliff Bypass via Timestamp Manipulation",
-        content:
-          'Vesting contracts hold millions in team and investor tokens. A vesting vulnerability is catastrophic — early release dumps the market, destroys confidence, and may constitute a legal breach of investor agreements. Here are the documented attack classes and defenses.\n\n**The vulnerability:** Using `block.timestamp` for cliff enforcement. Validators can manipulate block timestamps by ±12 seconds. For a cliff of 180 days (15,552,000 seconds), a 12-second manipulation is negligible. But if the cliff is implemented incorrectly as `block.number` (block count), validator manipulation can be more significant.\n\n**The dangerous pattern:**\n\n```solidity\n// VULNERABLE: Using block number for cliff (blocks are not fixed time)\nfunction release() external {\n    require(block.number >= startBlock + CLIFF_BLOCKS, "Cliff not reached");\n    // ...\n}\n```\n\n**The correct pattern:**\n\n```solidity\n// CORRECT: Using block.timestamp for cliff\nfunction release() external {\n    require(\n        block.timestamp >= startTime + cliffDuration,\n        "Cliff period not reached"\n    );\n    // Note: 12-second timestamp manipulation is negligible for day/month cliffs\n    // ...\n}\n```',
-      },
-      {
-        type: "text",
-        heading: "Attack Vector 2: Integer Arithmetic Truncation",
-        content:
-          "**The vulnerability:** Solidity integer division truncates (rounds down). Accumulated rounding errors over many release cycles can cause a beneficiary to receive slightly less than entitled.\n\n**The dangerous pattern:**\n\n```solidity\n// POTENTIALLY INACCURATE for small amounts or many cycles\nfunction vestedAmount() internal view returns (uint256) {\n    uint256 timeElapsed = block.timestamp - startTime;\n    return totalAmount * timeElapsed / vestingDuration; // Truncation!\n}\n```\n\n**The safer pattern:**\n\n```solidity\n// PREFERRED: Calculate based on total vested minus already released\nfunction releasable() public view returns (uint256) {\n    uint256 currentTime = block.timestamp;\n  \n    if (currentTime < startTime + cliffDuration) return 0;\n  \n    uint256 vestedFraction;\n    if (currentTime >= startTime + vestingDuration) {\n        vestedFraction = totalAmount; // Fully vested: pay exact remainder\n    } else {\n        uint256 elapsed = currentTime - startTime;\n        vestedFraction = (totalAmount * elapsed) / vestingDuration;\n    }\n  \n    // Return the difference (not re-calculating each time)\n    return vestedFraction - released;\n}\n```",
-      },
-      {
-        type: "text",
-        heading: "Attack Vector 3: Reentrancy in Release Functions",
-        content:
-          '**The vulnerability:** If the vesting contract sends ETH (not ERC-20 tokens), the `call{value: amount}("")` can re-enter the release function before `released` is updated.\n\n**The dangerous pattern:**\n\n```solidity\nfunction release() external {\n    uint256 amount = releasable();\n  \n    // WRONG: External call before state update\n    (bool success, ) = payable(beneficiary).call{value: amount}("");\n    require(success, "Transfer failed");\n  \n    released += amount; // Updated AFTER the call — reentrancy risk!\n}\n```\n\n**The correct pattern:**\n\n```solidity\nfunction release() external nonReentrant {\n    uint256 amount = releasable();\n    require(amount > 0, "Nothing to release");\n  \n    // CORRECT: Update state BEFORE external call (CEI pattern)\n    released += amount;\n  \n    (bool success, ) = payable(beneficiary).call{value: amount}("");\n    require(success, "Transfer failed");\n}\n```',
-      },
-      {
-        type: "text",
-        heading: "Attack Vector 4: Missing Access Control on Revoke",
-        content:
-          '**The vulnerability:** The `revoke()` function should only be callable by the owner (typically a Safe multisig). If accessible to the beneficiary or any address, they can front-run a revocation and extract all remaining tokens.\n\n**The correct pattern:**\n\n```solidity\nfunction revoke(bytes32 scheduleId) external onlyOwner { // MUST be owner only\n    VestingSchedule storage schedule = vestingSchedules[scheduleId];\n    require(schedule.revocable, "Not revocable");\n    require(!schedule.revoked, "Already revoked");\n  \n    uint256 releasable = _computeReleasable(schedule);\n    if (releasable > 0) {\n        // Pay out what\'s already vested\n        schedule.released += releasable;\n        token.transfer(schedule.beneficiary, releasable);\n    }\n  \n    uint256 unreleased = schedule.totalAmount - schedule.released;\n    schedule.revoked = true;\n    token.transfer(owner(), unreleased);\n}\n```',
-      },
-      {
-        type: "text",
-        heading: "Attack Vector 5: Vesting Schedule Cloning",
-        content:
-          "**The vulnerability:** If `scheduleId` is computed from parameters that an attacker can control (e.g., a simple counter they can predict), they could potentially overwrite an existing schedule.\n\n**The correct pattern:**\n\n```solidity\n// Use a combination that includes owner-controlled entropy\nscheduleId = keccak256(abi.encodePacked(\n    beneficiary,\n    totalAmount,\n    startTime,\n    vestingScheduleCount, // Monotonically increasing, controlled by owner\n    block.timestamp       // Adds unpredictability\n));\nvestingScheduleCount++;\n```",
-      },
-      {
-        type: "text",
-        heading: "Pre-Deployment Vesting Security Checklist",
-        content:
-          "- [ ] CEI pattern enforced in all release functions\n- [ ] `nonReentrant` modifier on release and revoke\n- [ ] `onlyOwner` (or equivalent) on revoke\n- [ ] Cliff uses `block.timestamp`, not `block.number`\n- [ ] Final release releases exact remainder (not calculated amount)\n- [ ] Schedule IDs use entropy the attacker cannot control\n- [ ] Test: attempt to release before cliff (must revert)\n- [ ] Test: release at exactly cliff + 1 second (must succeed)\n- [ ] Test: release after full vest period (must release exact remainder)\n- [ ] Test: revoke mid-vesting (vested portion to beneficiary, remainder to owner)\n- [ ] Test: revoke then attempt release (must revert)",
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "Should team tokens use a revocable or irrevocable vesting schedule?",
-        answer:
-          "Revocable for active team members (allows reclamation if someone leaves before cliff). Irrevocable for departed team members who have passed their cliff (they have earned those tokens through their contribution period). This matches standard equity practice: unvested shares clawed back on departure, vested shares remain.",
-      },
+      "/defi-staking-distribution-architecture/",
     ],
     cta: {
       text: "Book a Free Strategy Call →",

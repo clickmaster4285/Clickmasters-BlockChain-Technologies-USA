@@ -73,7 +73,7 @@ export default function TemplateHero({
 
   return (
     <motion.section
-      initial="hidden"
+      initial={false}
       animate="visible"
       variants={containerVariants}
       className="group/hero relative isolate overflow-hidden rounded-[2rem] border border-neutral-800 bg-[#000000] p-5 backdrop-blur-2xl sm:p-7 md:rounded-[2.7rem] md:p-10 lg:p-12 transition-all duration-500 hover:border-amber-500/20"
@@ -220,7 +220,7 @@ export default function TemplateHero({
 
         {/* Right Animated Stack Layer */}
         <motion.div
-          initial={{ opacity: 0, scale: 0.95 }}
+          initial={false}
           animate={{ opacity: 1, scale: 1 }}
           transition={{
             delay: 0.25,

@@ -1,7 +1,8 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
 import Link from "next/link";
+import { useDeferredReveal } from "@/hooks/use-deferred-reveal";
 import { ArrowRight, Check, X } from "lucide-react";
 
 /**
@@ -55,25 +56,11 @@ const rows = [
   },
 ];
 
+// Rows are visible in the server HTML; they are hidden for the slide-in only
+// after mount, when the list starts below the fold (hooks/use-deferred-reveal.ts).
 function useInView<T extends Element>() {
-  const ref = useRef<T>(null);
-  const [seen, setSeen] = useState(false);
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    const io = new IntersectionObserver(
-      ([e]) => {
-        if (e.isIntersecting) {
-          setSeen(true);
-          io.disconnect();
-        }
-      },
-      { rootMargin: "0px 0px -15% 0px" },
-    );
-    io.observe(el);
-    return () => io.disconnect();
-  }, []);
-  return [ref, seen] as const;
+  const [ref, hidden] = useDeferredReveal<T>("0px 0px -15% 0px");
+  return [ref, !hidden] as const;
 }
 
 export function Comparison() {

@@ -16,7 +16,7 @@ export default function ServiceTestimonials({ testimonials }: Props) {
         {testimonials.map((t, i) => (
           <motion.blockquote
             key={t.by}
-            initial={reduce ? {} : { opacity: 0, y: 12 }}
+            initial={false}
             whileInView={reduce ? {} : { opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-30px" }}
             transition={{ duration: 0.5, delay: i * 0.1 }}

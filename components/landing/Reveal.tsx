@@ -7,8 +7,12 @@
  * Dec 2026 remediation (unused-JS item): these used framer-motion, which put a
  * 42 KB chunk on the homepage only for these fade-ins. They now use CSS
  * transitions with the same start states, durations, easing and stagger
- * timings, driven by one shared IntersectionObserver. The server-rendered HTML
- * starts in the same hidden state as before, and reduced-motion users get the
+ * timings, driven by one shared IntersectionObserver.
+ *
+ * 31 Dec 2026: the server-rendered HTML is now always visible. Only sections
+ * that start below the fold are hidden, and only after this code has run in
+ * the browser (hooks/use-deferred-reveal.ts explains the deploy-day ranking
+ * drops the old hidden-by-default HTML caused). Reduced-motion users get the
  * content without animation.
  */
 
@@ -19,66 +23,11 @@ import {
   type CSSProperties,
   type ReactNode,
 } from "react";
-
-/* ── Shared IntersectionObserver singleton ── */
-
-const observers = new Map<string, IntersectionObserver>();
-const observedCallbacks = new Map<Element, () => void>();
-
-function getObserver(rootMargin: string): IntersectionObserver {
-  let observer = observers.get(rootMargin);
-  if (!observer) {
-    observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
-          const cb = observedCallbacks.get(entry.target);
-          if (cb) {
-            cb();
-            observer!.unobserve(entry.target);
-            observedCallbacks.delete(entry.target);
-          }
-        });
-      },
-      { rootMargin, threshold: 0 },
-    );
-    observers.set(rootMargin, observer);
-  }
-  return observer;
-}
-
-function prefersReducedMotion() {
-  return (
-    typeof window !== "undefined" &&
-    window.matchMedia("(prefers-reduced-motion: reduce)").matches
-  );
-}
-
-function useSharedInView(
-  ref: React.RefObject<Element | null>,
-  margin: string,
-): boolean {
-  const [inView, setInView] = useState(false);
-
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    if (prefersReducedMotion()) {
-      setInView(true);
-      return;
-    }
-    const observer = getObserver(margin);
-    observedCallbacks.set(el, () => setInView(true));
-    observer.observe(el);
-    return () => {
-      observer.unobserve(el);
-      observedCallbacks.delete(el);
-    };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
-
-  return inView;
-}
+import {
+  isOnScreen,
+  prefersReducedMotion,
+  useDeferredReveal,
+} from "@/hooks/use-deferred-reveal";
 
 const EASE_OUT = "cubic-bezier(0, 0, 0.58, 1)"; // framer-motion "easeOut"
 
@@ -92,15 +41,12 @@ type Props = {
 };
 
 export function Reveal({ children, className, delay = 0, y = 40 }: Props) {
-  const ref = useRef<HTMLDivElement>(null);
-  const inView = useSharedInView(ref, "-80px");
-  const style: CSSProperties = inView
-    ? {
-        opacity: 1,
-        transform: "none",
+  const [ref, hidden] = useDeferredReveal<HTMLDivElement>("-80px");
+  const style: CSSProperties = hidden
+    ? { opacity: 0, transform: `translateY(${y}px)` }
+    : {
         transition: `opacity 0.6s ${EASE_OUT} ${delay}s, transform 0.6s ${EASE_OUT} ${delay}s`,
-      }
-    : { opacity: 0, transform: `translateY(${y}px)` };
+      };
 
   return (
     <div ref={ref} className={className} style={style}>
@@ -118,19 +64,16 @@ export function StaggerContainer({
   children: ReactNode;
   className?: string;
 }) {
-  const ref = useRef<HTMLDivElement>(null);
-  const inView = useSharedInView(ref, "-50px");
+  const [ref, hidden] = useDeferredReveal<HTMLDivElement>("-50px");
 
   return (
     <div
       ref={ref}
       data-stagger=""
-      data-in={inView ? "" : undefined}
+      data-in={hidden ? undefined : ""}
       className={className}
       style={
-        inView
-          ? { opacity: 1, transition: `opacity 0.3s ${EASE_OUT}` }
-          : { opacity: 0 }
+        hidden ? { opacity: 0 } : { transition: `opacity 0.3s ${EASE_OUT}` }
       }
     >
       {children}
@@ -148,23 +91,26 @@ export function StaggerItem({
   className?: string;
 }) {
   const ref = useRef<HTMLDivElement>(null);
-  const [visible, setVisible] = useState(false);
+  // Visible in the server HTML. Hidden only when, after mount, its container
+  // starts below the fold (the container makes the same check and removes
+  // data-in); shown again when the container scrolls in and sets data-in.
+  const [visible, setVisible] = useState(true);
   const [index, setIndex] = useState(0);
 
   useEffect(() => {
     const el = ref.current;
     const container = el?.closest("[data-stagger]");
-    if (!el || !container) {
-      setVisible(true);
-      return;
-    }
+    if (!el || !container) return;
     setIndex(
       Array.from(container.querySelectorAll("[data-stagger-item]")).indexOf(el),
     );
-    if (container.hasAttribute("data-in") || prefersReducedMotion()) {
-      setVisible(true);
+    if (
+      typeof IntersectionObserver === "undefined" ||
+      prefersReducedMotion() ||
+      isOnScreen(container)
+    )
       return;
-    }
+    setVisible(false);
     const mo = new MutationObserver(() => {
       if (container.hasAttribute("data-in")) {
         setVisible(true);
@@ -184,9 +130,6 @@ export function StaggerItem({
       style={
         visible
           ? {
-              opacity: 1,
-              filter: "none",
-              transform: "none",
               transition: `opacity 0.5s ${EASE_OUT} ${delay}s, filter 0.5s ${EASE_OUT} ${delay}s, transform 0.5s ${EASE_OUT} ${delay}s`,
             }
           : { opacity: 0, filter: "blur(8px)", transform: "translateY(20px)" }
@@ -206,8 +149,7 @@ export function RevealText({
   children: ReactNode;
   className?: string;
 }) {
-  const ref = useRef<HTMLDivElement>(null);
-  const inView = useSharedInView(ref, "-80px");
+  const [ref, hidden] = useDeferredReveal<HTMLDivElement>("-80px");
   const ease = "cubic-bezier(0.25, 0.46, 0.45, 0.94)";
 
   return (
@@ -215,13 +157,12 @@ export function RevealText({
       ref={ref}
       className={className}
       style={
-        inView
-          ? {
+        hidden
+          ? { clipPath: "inset(0 0 100% 0)", opacity: 0 }
+          : {
               clipPath: "inset(0 0 0% 0)",
-              opacity: 1,
               transition: `clip-path 1s ${ease}, opacity 1s ${ease}`,
             }
-          : { clipPath: "inset(0 0 100% 0)", opacity: 0 }
       }
     >
       {children}
