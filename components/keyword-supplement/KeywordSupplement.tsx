@@ -1,5 +1,6 @@
 import { Blocks, Inlines } from "@/components/content-page/Blocks";
 import TableOfContents from "@/components/content-page/TableOfContents";
+import { tocLabels } from "@/lib/toc-labels";
 import type { Inline } from "@/data/content-pages";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { getKeywordSupplement } from "@/lib/keyword-supplement";
@@ -7,12 +8,6 @@ import { faqPageSchema } from "@/lib/structured-data";
 
 const plain = (nodes: Inline[]): string =>
   nodes.map((n) => ("v" in n ? n.v : plain(n.c))).join("");
-
-/** Shortens long H2s for the contents list ("A: B" → "A"), as blog posts do. */
-const tocLabel = (title: string) => {
-  const short = title.split(/:\s|\s—\s/)[0];
-  return short.length > 12 ? short : title;
-};
 
 const FAQ_ID = "supplement-faq-heading";
 
@@ -36,11 +31,9 @@ export default function KeywordSupplement({
   const data = getKeywordSupplement(path);
   if (!data || (!data.sections.length && !data.faqs.length)) return null;
 
+  const labels = tocLabels(data.sections.map((s) => plain(s.title)));
   const toc = [
-    ...data.sections.map((s) => ({
-      id: s.id,
-      label: tocLabel(plain(s.title)),
-    })),
+    ...data.sections.map((s, i) => ({ id: s.id, label: labels[i] })),
     ...(data.faqs.length ? [{ id: FAQ_ID, label: "More questions" }] : []),
   ];
   // A contents bar only earns its space on longer blocks.

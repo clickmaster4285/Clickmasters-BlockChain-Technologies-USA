@@ -88,7 +88,7 @@ Record a fingerprint (hash) of each final document, signature packet or notice o
 
 ### Evidence and chain-of-custody records
 
-Record each acquisition, transfer, copy and analysis of digital evidence as a hashed, time-ordered entry that both sides can inspect. This supports authentication under Federal Rules of Evidence 901 and 902(14) and state statutes, and makes gaps in custody visible. Investigations involving crypto assets add on-chain tracing, usually done with specialised analytics vendors.
+Record each acquisition, transfer, copy and analysis of digital evidence as a hashed, time-ordered entry that both sides can inspect. This supports authentication under Federal Rules of Evidence 901 and 902(14) and state statutes, and makes gaps in custody visible. Our guide to [digital evidence and chain-of-custody design](/blogs/blockchain-digital-evidence-chain-of-custody) explains the engineering. Investigations involving crypto assets add on-chain tracing, usually done with specialised analytics vendors.
 
 ### Escrow and settlement records
 
@@ -108,7 +108,7 @@ Delaware has allowed corporations to keep stock ledgers on distributed electroni
 
 ### IP timestamps and licensing records
 
-Anchor hashes of designs, source code, manuscripts and invention records to show they existed by a certain date, and record licence grants and royalty splits. A timestamp is evidence of prior existence. It does not register copyright, file a patent or a trademark, or prove who created the work.
+Anchor hashes of designs, source code, manuscripts and invention records to show they existed by a certain date, and record licence grants and royalty splits. A timestamp is evidence of prior existence. It does not register copyright, file a patent or a trademark, or prove who created the work. Our guide to [patent ownership and licensing records](/blogs/blockchain-intellectual-property-patent-management) covers assignments and license conflicts.
 
 ## How Blockchain Document Attestation Works, Step by Step
 

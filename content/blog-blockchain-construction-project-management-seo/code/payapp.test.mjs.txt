@@ -1,0 +1,12 @@
+import test from 'node:test';import assert from 'node:assert/strict';import * as p from './payapp.mjs';
+test('N1 worked example: 400,000 line, 200,000 verified, 30,000 change, closeout',()=>{const L=(done,ch=0)=>[{id:'footings',value:40000000,approvedChanges:ch,done}];
+let a=p.application({lines:L(20000000),bps:1000,paid:0});assert.equal(a.due,18000000);
+a=p.application({lines:L(43000000,3000000),bps:1000,paid:18000000});assert.equal(a.due,20700000);assert.equal(a.value,43000000);
+a=p.application({lines:L(43000000,3000000),bps:0,paid:38700000});assert.equal(a.due,4300000);assert.equal(18000000+20700000+4300000,43000000)});
+test('N2 unapproved change cannot be billed',()=>assert.throws(()=>p.application({lines:[{id:'f',value:40000000,done:43000000}],bps:1000,paid:0}),/over scheduled/));
+test('N3 rounding retainage monthly drifts from the cumulative figure',()=>{let mism=0,max=0,net=0;const lines=60,months=24;let seed=7;const r=()=>(seed=(seed*48271)%2147483647)/2147483647;
+for(let i=0;i<lines;i++){let toDate=0,per=0;for(let m=0;m<months;m++){const w=1+Math.floor(r()*5000000);toDate+=w;per+=p.pct(w,750)}const d=per-p.pct(toDate,750);if(d)mism++;max=Math.max(max,Math.abs(d));net+=d}
+console.log(`DRIFT ${mism} of ${lines} lines differ, largest ${max} cents, net ${net}`);assert.ok(mism>0)});
+test('N4 correction: a lower certified value is recovered from the next claim',()=>{assert.equal(p.dueCumulative(19000000,1000,18000000),-900000);assert.equal(p.dueCumulative(24000000,1000,18000000),3600000)});
+test('N5 a plain price hash can be guessed, a salted one cannot be matched',()=>{const h=p.plainPrice('steel',18745000);let g=0,t=performance.now();for(let c=0;c<=50000000;c+=10000/2){g++;if(p.plainPrice('steel',c)===h)break}console.log('GUESS',g,'ms',Math.round(performance.now()-t));assert.ok(g<10001);const s=p.saltedPrice('steel',18745000);assert.notEqual(s.hash,p.saltedPrice('steel',18745000).hash);assert.equal(p.saltedPrice('steel',18745000,s.salt).hash,s.hash)});
+test('N6 re-exported drawing: same content, different file date, different hash',()=>{const d=x=>Buffer.from(`%PDF drawing S-201 rev C\n/CreationDate(${x})`);assert.notEqual(p.fileHash(d('D:20261201')),p.fileHash(d('D:20261202')))});

@@ -62,8 +62,13 @@ function withAdditions(item: ComparisonItem): ComparisonItem {
   }
   if (add.neither?.length) content.push(...add.neither);
   const faqs = [...(item.faqs || []), ...(add.faqs_add || [])];
-  // The guide changed on this date, so its Article dateModified says so.
-  return { ...item, content, faqs, dateModified: ADDITIONS_DATE };
+  // The guide changed on this date, so its Article dateModified says so,
+  // unless the entry itself was edited later.
+  const dateModified =
+    item.dateModified && item.dateModified > ADDITIONS_DATE
+      ? item.dateModified
+      : ADDITIONS_DATE;
+  return { ...item, content, faqs, dateModified };
 }
 
 const ADDITIONS_DATE = "2026-12-18";

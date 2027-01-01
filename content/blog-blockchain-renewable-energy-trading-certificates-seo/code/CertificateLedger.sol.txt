@@ -1,0 +1,123 @@
+// SPDX-License-Identifier: MIT
+pragma solidity 0.8.28;
+
+import {AccessControl} from "@openzeppelin/contracts/access/AccessControl.sol";
+import {EIP712} from "@openzeppelin/contracts/utils/cryptography/EIP712.sol";
+import {ECDSA} from "@openzeppelin/contracts/utils/cryptography/ECDSA.sol";
+
+/// Teaching example, not audited. An internal record, not a recognized registry.
+/// Signed 15-minute readings build up to certificates of 1 MWh each.
+contract CertificateLedger is AccessControl, EIP712 {
+    bytes32 public constant ISSUER = keccak256("ISSUER");
+    bytes32 private constant READING_TYPE =
+        keccak256("Reading(bytes32 meter,uint64 start,uint64 wattHours,uint32 revision)");
+
+    uint64 public constant INTERVAL = 900; // seconds, UTC
+    uint64 public constant CERT_WH = 1_000_000;
+
+    struct Meter {
+        address signer;
+        address owner;
+        uint64 maxWh; // most the equipment can produce in one interval
+        int256 netWh; // reported minus certified; negative means over-issued
+    }
+
+    struct Reading {
+        uint64 wattHours;
+        uint32 revision; // 0 means nothing recorded
+    }
+
+    struct Certificate {
+        address owner;
+        bytes32 meter;
+        bytes32 claim; // who used it and for what period; set once at retirement
+    }
+
+    mapping(bytes32 => Meter) public meters;
+    mapping(bytes32 => bytes32) public meterOfAsset;
+    mapping(bytes32 => mapping(uint64 => Reading)) public readings;
+    mapping(uint256 => Certificate) public certificates;
+    uint256 public issued;
+
+    event MeterApproved(bytes32 indexed meter, bytes32 indexed asset, address owner);
+    event ReadingRecorded(bytes32 indexed meter, uint64 start, uint64 wattHours, uint32 revision);
+    event Issued(uint256 indexed id, bytes32 indexed meter, address owner);
+    event Transferred(uint256 indexed id, address from, address to);
+    event Retired(uint256 indexed id, address by, bytes32 claim);
+
+    error AlreadyRegistered();
+    error UnknownMeter();
+    error BadInterval();
+    error AboveCapacity();
+    error BadRevision();
+    error BadSigner();
+    error NotEnoughEnergy();
+    error NotOwner();
+    error AlreadyRetired();
+    error EmptyClaim();
+
+    constructor(address admin) EIP712("CertificateLedger", "1") {
+        _grantRole(DEFAULT_ADMIN_ROLE, admin);
+    }
+
+    /// `asset` identifies the physical equipment, so it cannot be enrolled twice.
+    function approveMeter(bytes32 meter, bytes32 asset, address signer, address owner, uint64 maxWh)
+        external
+        onlyRole(ISSUER)
+    {
+        if (meters[meter].signer != address(0) || meterOfAsset[asset] != 0) revert AlreadyRegistered();
+        meterOfAsset[asset] = meter;
+        meters[meter] = Meter(signer, owner, maxWh, 0);
+        emit MeterApproved(meter, asset, owner);
+    }
+
+    /// The first reading is revision 1. A correction must be the next revision.
+    function record(bytes32 meter, uint64 start, uint64 wattHours, uint32 revision, bytes calldata sig)
+        external
+    {
+        Meter storage m = meters[meter];
+        if (m.signer == address(0)) revert UnknownMeter();
+        if (start % INTERVAL != 0 || start + INTERVAL > block.timestamp) revert BadInterval();
+        if (wattHours > m.maxWh) revert AboveCapacity();
+        Reading storage r = readings[meter][start];
+        if (revision != r.revision + 1) revert BadRevision();
+        bytes32 digest = _hashTypedDataV4(
+            keccak256(abi.encode(READING_TYPE, meter, start, wattHours, revision))
+        );
+        if (ECDSA.recover(digest, sig) != m.signer) revert BadSigner();
+
+        m.netWh += int256(uint256(wattHours)) - int256(uint256(r.wattHours));
+        r.wattHours = wattHours;
+        r.revision = revision;
+        emit ReadingRecorded(meter, start, wattHours, revision);
+    }
+
+    /// One certificate per full MWh. A shortfall from corrections must be made up first.
+    function issue(bytes32 meter) external onlyRole(ISSUER) returns (uint256 id) {
+        Meter storage m = meters[meter];
+        if (m.netWh < int256(uint256(CERT_WH))) revert NotEnoughEnergy();
+        m.netWh -= int256(uint256(CERT_WH));
+        id = ++issued;
+        certificates[id] = Certificate(m.owner, meter, 0);
+        emit Issued(id, meter, m.owner);
+    }
+
+    function transfer(uint256 id, address to) external {
+        Certificate storage c = _usable(id);
+        c.owner = to;
+        emit Transferred(id, msg.sender, to);
+    }
+
+    function retire(uint256 id, bytes32 claim) external {
+        Certificate storage c = _usable(id);
+        if (claim == 0) revert EmptyClaim();
+        c.claim = claim;
+        emit Retired(id, msg.sender, claim);
+    }
+
+    function _usable(uint256 id) private view returns (Certificate storage c) {
+        c = certificates[id];
+        if (c.owner != msg.sender) revert NotOwner();
+        if (c.claim != 0) revert AlreadyRetired();
+    }
+}

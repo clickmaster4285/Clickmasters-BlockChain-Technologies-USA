@@ -152,6 +152,7 @@ Our [blockchain development process](/process) sets out each phase and its exit 
 - [Blockchain engineering](/services/blockchain-engineering): every engineering track in one overview
 - [Blockchain case studies](/case-studies): projects by industry and outcome
 - [How blockchain is transforming industries](/blogs/how-blockchain-is-transforming-industries): sector-by-sector analysis
+- [Blockchain content library](/services/resources/blockchain-content-library): the full index of guides, cost pages and tools
 
 ## Frequently Asked Questions
 

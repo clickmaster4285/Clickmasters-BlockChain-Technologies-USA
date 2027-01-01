@@ -103,6 +103,7 @@ Complaints about evaluation and scoring are not something a timestamp can settle
 ## Related Pages
 
 - [Blockchain development for government](/industries/blockchain-development-government): where ledgers fit in public-sector work.
+- [Blockchain e-tendering system design](/blogs/blockchain-e-tendering-system): who holds the opening key, late bids, and evaluation.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions): permissioned networks like this one.
 - [Enterprise blockchain governance](/process/enterprise-blockchain-governance): who runs nodes, who decides, and how members join.
 - [Clinical trial blockchain case study](/case-studies/case-study-clinical-trial-blockchain): an audit trail an administrator could no longer alter.

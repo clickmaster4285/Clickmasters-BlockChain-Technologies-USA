@@ -367,6 +367,7 @@ Related reading:
 - [Blockchain QA and testing strategy](/services/blockchain-qa-testing-strategy) for test plans covering contracts, integrations and failure cases.
 - [Smart contract development](/services/smart-contract-development) for the payment and registry contracts themselves.
 - [Nonprofit grant cost allocation](/blogs/nonprofit-grant-cost-allocation) for splitting shared costs across grants and reconciling them.
+- [Construction milestones and subcontractor payments](/blogs/blockchain-construction-project-management) for building projects with retainage and change orders.
 - [Blockchain oracle integration](/process/blockchain-oracle-integration) if a milestone depends on data from an outside source.
 
 ## Plan Your Milestone Verification Workflow

@@ -1,0 +1,32 @@
+// Teaching tools for /blogs/blockchain-aviation-maintenance-records-mro. Fictional data. NOT an approved record system.
+import {createHash} from 'node:crypto';
+export const sha=b=>createHash('sha256').update(b).digest('hex');
+/** Same data, same text: sort the keys, trim the values. */
+export const canonical=o=>JSON.stringify(Object.fromEntries(Object.keys(o).sort().map(k=>[k,typeof o[k]==='string'?o[k].trim():o[k]])));
+
+/** Compare the certificate that came with the part with the issuer's own record. */
+export function compareCertificate(received,issuer){
+  if(!issuer)return{result:'unknown to issuer',fields:[]};
+  const fields=Object.keys(issuer).filter(k=>String(received[k]??'').trim()!==String(issuer[k]).trim());
+  return{result:fields.length?'different':'match',fields};
+}
+
+/** Walk one part's history (dates as YYYY-MM-DD) and list what does not fit. */
+export function checkHistory(h){
+  const out=[],e=[...h.installations].sort((a,b)=>a.on<b.on?-1:1);let total=0;
+  e.forEach((x,i)=>{
+    const off=x.off??'9999-12-31';
+    if(x.offReading!==undefined){
+      const used=x.offReading-x.onReading;
+      if(used<0)out.push(`${x.host}: reading runs backwards`);else total+=used;
+    }
+    const n=e[i+1];
+    if(!n)return;
+    if(n.on<off)out.push(`on ${x.host} and ${n.host} at the same time`);
+    else if(!(h.releases??[]).some(r=>r>=off&&r<=n.on))out.push(`no release between ${x.host} and ${n.host}`);
+    const days=(Date.parse(n.on)-Date.parse(off))/864e5;
+    if(days>(h.maxQuietDays??365))out.push(`${Math.round(days)} days with no record`);
+  });
+  if(h.statedCycles!==undefined&&h.statedCycles!==total)out.push(`stated ${h.statedCycles}, history adds up to ${total}`);
+  return{total,problems:out};
+}

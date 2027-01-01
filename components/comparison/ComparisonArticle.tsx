@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { CheckCircle2, Code2, HelpCircle, Layers3 } from "lucide-react";
 import ComparisonCTA from "./ComparisonCTA";
 import { getComparisonCta } from "@/lib/comparison";
@@ -105,6 +106,17 @@ function renderContent(blocks: ContentBlock[]) {
             className="my-5 text-base leading-8 text-silver md:text-lg"
           >
             {block.text}
+            {block.link && (
+              <>
+                {" "}
+                <Link
+                  href={block.link.href}
+                  className="font-semibold text-amber-base underline underline-offset-4"
+                >
+                  {block.link.label}
+                </Link>
+              </>
+            )}
           </p>
         );
       case "list":

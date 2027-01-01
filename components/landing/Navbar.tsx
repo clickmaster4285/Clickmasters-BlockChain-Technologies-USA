@@ -748,7 +748,7 @@ export function Navbar() {
             className="inline-flex h-10 items-center gap-2 whitespace-nowrap rounded-full px-3 text-sm font-semibold text-text-primary outline-none transition-colors hover:bg-amber-glow focus-visible:ring-2 focus-visible:ring-amber-base/60"
           >
             <Phone aria-hidden="true" className="h-4 w-4" />
-            <span className="hidden sm:inline xl:hidden 2xl:inline">
+            <span className="hidden sm:inline xl:hidden min-[115rem]:inline">
               {siteConfig.phone.display}
             </span>
           </a>
@@ -757,15 +757,19 @@ export function Navbar() {
             onClick={contactCta.onCtaClick}
             className="hidden items-center gap-2 whitespace-nowrap rounded-full bg-amber-base px-4 py-2.5 text-sm font-semibold text-white shadow-[0_8px_24px_-8px_rgba(217,119,6,0.55)] outline-none transition-all duration-200 hover:-translate-y-0.5 hover:bg-amber-dim focus-visible:ring-2 focus-visible:ring-amber-base focus-visible:ring-offset-2 sm:inline-flex"
           >
-            {/* 1280-1535px: the desktop menu shares the row, and the full
-                label pushed the button past the header (Dec 2026 brief,
-                Stage 12). A neutral short label: consulting pages must not
+            {/* The full label only fits at 1024-1279px (no desktop menu) and
+                from 1840px (115rem). Elsewhere it pushed the button past the
+                header. A neutral short label: consulting pages must not
                 describe the enquiry as "free". */}
-            <span className="xl:hidden 2xl:inline">{contactCta.label}</span>
-            <span className="hidden xl:inline 2xl:hidden">Book a Call</span>
+            <span className="hidden lg:inline xl:hidden min-[115rem]:inline">
+              {contactCta.label}
+            </span>
+            <span className="lg:hidden xl:inline min-[115rem]:hidden">
+              Book a Call
+            </span>
             <ArrowRight
               aria-hidden="true"
-              className="h-4 w-4 xl:hidden 2xl:block"
+              className="hidden h-4 w-4 lg:block xl:hidden min-[115rem]:block"
             />
           </Link>
 

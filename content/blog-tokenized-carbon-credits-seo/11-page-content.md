@@ -318,6 +318,7 @@ Digital MRV uses tools such as sensors, satellite images and software to measure
 - [Blockchain for regenerative agriculture](/services/blockchain-regenerative-agriculture): practice records and soil carbon evidence.
 - [Blockchain data marketplace platforms](/services/blockchain-data-marketplace-platform): licensing and controlled access to datasets.
 - [Blockchain development for energy](/industries/blockchain-development-energy): carbon credit and renewable certificate platforms, with costs.
+- [Trading renewable energy and certificates](/blogs/blockchain-renewable-energy-trading-certificates): meter data, local settlement and corrections.
 - [Carbon credit tokenization scenario](/case-studies/case-study-carbon-credit-tokenization): a registry that issues its own tokens.
 
 ## Plan the Registry Side First

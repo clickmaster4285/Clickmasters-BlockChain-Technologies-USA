@@ -23,7 +23,7 @@ export default function ServiceFAQ({ items }: Props) {
           return (
             <motion.div
               key={item.question}
-              initial={reduce ? {} : { opacity: 0, y: 8 }}
+              initial={false}
               whileInView={reduce ? {} : { opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-20px" }}
               transition={{ duration: 0.4, delay: i * 0.06 }}

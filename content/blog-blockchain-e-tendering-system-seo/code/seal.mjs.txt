@@ -1,0 +1,74 @@
+// Teaching example. Use reviewed libraries and hardware security modules in a real system.
+// The opening key is created jointly by the key holders. The full key never exists in one place.
+import { hkdfSync, createCipheriv, createDecipheriv, createHash, randomBytes } from "node:crypto";
+import { ed25519, RistrettoPoint as Point } from "@noble/curves/ed25519";
+
+const N = ed25519.CURVE.n, G = Point.BASE;
+const mod = (a) => ((a % N) + N) % N;
+const number = (bytes) => mod(BigInt("0x" + Buffer.from(bytes).toString("hex")));
+const secret = () => number(randomBytes(64)) || secret();
+const power = (b, e) => { let r = 1n; for (b = mod(b); e > 0n; e >>= 1n, b = mod(b * b)) if (e & 1n) r = mod(r * b); return r; };
+const times = (P, k) => (mod(k) === 0n ? Point.ZERO : P.multiply(mod(k)));
+const challenge = (...points) => number(createHash("sha512").update(points.map((p) => p.toHex()).join("|")).digest());
+
+// Step 1. Each holder makes a private polynomial, publishes commitments and sends one share to each holder.
+export function deal(needed, total) {
+  const c = Array.from({ length: needed }, secret);
+  const at = (x) => c.reduceRight((sum, v) => mod(sum * BigInt(x) + v), 0n);
+  return { commitments: c.map((v) => times(G, v)), shares: Array.from({ length: total }, (_, i) => at(i + 1)) };
+}
+const expected = (commitments, x) => commitments.reduce((sum, C, i) => sum.add(times(C, BigInt(x) ** BigInt(i))), Point.ZERO);
+// Step 2. Every holder checks the shares received. A wrong share points to its sender.
+export const shareIsValid = (commitments, x, share) => times(G, share).equals(expected(commitments, x));
+
+export function setup(needed, total, deals = Array.from({ length: total }, () => deal(needed, total))) {
+  deals.forEach((d, from) => d.shares.forEach((s, i) => { if (!shareIsValid(d.commitments, i + 1, s)) throw new Error("bad share from holder " + (from + 1)); }));
+  return {
+    publicKey: deals.reduce((sum, d) => sum.add(d.commitments[0]), Point.ZERO),
+    holders: Array.from({ length: total }, (_, i) => ({ x: i + 1, share: mod(deals.reduce((s, d) => s + d.shares[i], 0n)) })),
+    checks: Array.from({ length: total }, (_, i) => deals.reduce((sum, d) => sum.add(expected(d.commitments, i + 1)), Point.ZERO)),
+  };
+}
+
+const pad = (text, block = 4096) => { const b = Buffer.from(text), out = Buffer.alloc(Math.ceil((b.length + 4) / block) * block); out.writeUInt32BE(b.length); b.copy(out, 4); return out; };
+const unpad = (b) => b.subarray(4, 4 + b.readUInt32BE()).toString();
+const derive = (point) => Buffer.from(hkdfSync("sha256", point.toRawBytes(), Buffer.alloc(0), "tender-bid-v2", 32));
+
+// The label ties the encrypted bid to one tender and one supplier.
+export function encrypt(publicKey, label, text) {
+  const r = secret(), iv = randomBytes(12), c = createCipheriv("aes-256-gcm", derive(times(publicKey, r)), iv);
+  c.setAAD(Buffer.from(label));
+  const data = Buffer.concat([c.update(pad(text)), c.final()]);
+  return { R: times(G, r), iv, data, tag: c.getAuthTag() };
+}
+// Step 3. Each holder answers for one bid without revealing the share, and proves that the answer is right.
+export function partial(holder, R) {
+  const k = secret(), D = times(R, holder.share), Y = times(G, holder.share);
+  const e = challenge(Y, R, D, times(G, k), times(R, k));
+  return { x: holder.x, D, e, z: mod(k + e * holder.share) };
+}
+export const partialIsValid = (Y, R, p) => p.e === challenge(Y, R, p.D, times(G, p.z).subtract(times(Y, p.e)), times(R, p.z).subtract(times(p.D, p.e)));
+
+// Step 4. Enough valid answers open the bid.
+export function open(parts, label, m) {
+  const point = parts.reduce((sum, a) => {
+    let w = 1n;
+    for (const b of parts) if (b.x !== a.x) w = mod(w * BigInt(b.x) * power(BigInt(b.x - a.x), N - 2n));
+    return sum.add(times(a.D, w));
+  }, Point.ZERO);
+  const d = createDecipheriv("aes-256-gcm", derive(point), m.iv);
+  d.setAAD(Buffer.from(label)); d.setAuthTag(m.tag);
+  return unpad(Buffer.concat([d.update(m.data), d.final()]));
+}
+export const sha = (v) => createHash("sha256").update(v).digest("hex");
+
+// Price points = lowest price / this price * price weight. Quality points = quality / 100 * quality weight.
+export function rank(bids, priceWeight) {
+  const low = Math.min(...bids.map((b) => b.price));
+  return bids.map((b) => ({ name: b.name, points: Math.round(((low / b.price) * priceWeight + (b.quality / 100) * (100 - priceWeight)) * 100) / 100 })).sort((a, b) => b.points - a.points);
+}
+export const example = [
+  { name: "Aldo", price: 480000, quality: 70 },
+  { name: "Birch", price: 520000, quality: 88 },
+  { name: "Cedar", price: 610000, quality: 92 },
+];

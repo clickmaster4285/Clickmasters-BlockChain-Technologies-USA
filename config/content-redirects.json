@@ -275,6 +275,8 @@
     "/comparison/public-vs-private-blockchain-enterprise": "/comparison/public-vs-private-blockchain",
     "/comparison/proof-of-work-vs-proof-of-stake-enterprise": "/comparison/proof-of-work-vs-proof-of-stake-business",
     "/comparison/blockchain-vs-traditional-database-comprehensive": "/comparison/blockchain-vs-traditional-database",
-    "/comparison/page/3": "/comparison/page/2"
+    "/comparison/page/3": "/comparison/page/2",
+    "/listicles/page/2": "/listicles",
+    "/comparison/how-to-launch-a-token": "/howto/how-to-launch-a-token"
   }
 }

@@ -19,7 +19,7 @@ export default function Hero({ service }: { service: Service }) {
 
   return (
     <motion.header
-      initial={reduce ? {} : { opacity: 0, y: 8 }}
+      initial={false}
       animate={reduce ? {} : { opacity: 1, y: 0 }}
       transition={{ duration: 0.55 }}
       className="rounded-3xl overflow-hidden p-8 shadow-glow bg-gradient-to-r from-surface/80 via-bg-base to-amber-base/60"

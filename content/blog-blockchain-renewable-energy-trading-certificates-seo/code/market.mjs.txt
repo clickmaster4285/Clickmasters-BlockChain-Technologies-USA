@@ -1,0 +1,48 @@
+/** Quantities are whole watt-hours. Prices are cents per kWh. Money is in millicents. */
+const sum = (rows, f) => rows.reduce((t, r) => t + f(r), 0);
+
+/** One batch per interval: cheapest offers meet highest bids at a single price. */
+export function match(offers, bids) {
+  const sell = offers.map((o) => ({ ...o, sold: 0 })).sort((a, b) => a.price - b.price);
+  const buy = bids.map((b) => ({ ...b, bought: 0 })).sort((a, b) => b.price - a.price);
+  let i = 0, j = 0, low, high;
+  while (i < sell.length && j < buy.length && sell[i].price <= buy[j].price) {
+    const wh = Math.min(sell[i].wh - sell[i].sold, buy[j].wh - buy[j].bought);
+    sell[i].sold += wh;
+    buy[j].bought += wh;
+    [low, high] = [sell[i].price, buy[j].price];
+    if (sell[i].sold === sell[i].wh) i++;
+    if (buy[j].bought === buy[j].wh) j++;
+  }
+  return { sell, buy, price: low === undefined ? null : (low + high) / 2 };
+}
+
+/** Splits `total` by weight in whole units. Leftover units go to the largest remainders. */
+export function share(total, weights) {
+  const all = weights.reduce((a, b) => a + b, 0);
+  if (!all) return weights.map(() => 0);
+  const out = weights.map((w) => Math.floor((total * w) / all));
+  const order = weights
+    .map((w, i) => [((total * w) % all) / all, i])
+    .sort((a, b) => b[0] - a[0] || a[1] - b[1]);
+  for (let k = 0, left = total - out.reduce((a, b) => a + b, 0); k < left; k++) out[order[k][1]]++;
+  return out;
+}
+
+/** Settles on what the meters measured, not on what was offered. */
+export function settle({ sell, buy, price }, metered, tariff) {
+  const canGive = sell.map((s) => Math.min(s.sold, metered[s.id]));
+  const canTake = buy.map((b) => Math.min(b.bought, metered[b.id]));
+  const local = Math.min(sum(canGive, (x) => x), sum(canTake, (x) => x));
+  const give = share(local, canGive);
+  const take = share(local, canTake);
+  const sellers = sell.map((s, i) => {
+    const grid = metered[s.id] - give[i];
+    return { id: s.id, local: give[i], grid, money: give[i] * price + grid * tariff.export };
+  });
+  const buyers = buy.map((b, i) => {
+    const grid = metered[b.id] - take[i];
+    return { id: b.id, local: take[i], grid, money: -(take[i] * (price + tariff.network) + grid * tariff.retail) };
+  });
+  return { local, sellers, buyers, networkFee: local * tariff.network };
+}

@@ -1,3 +1,12 @@
+// Legacy generator (November 2026). The data file this script writes has since
+// been edited by hand, so running it would overwrite those edits. It refuses to
+// run unless --overwrite-hand-edits is passed.
+if (!process.argv.includes("--overwrite-hand-edits")) {
+  console.error(
+    "Refusing to run: this would overwrite hand-edited data. Pass --overwrite-hand-edits to run anyway.",
+  );
+  process.exit(1);
+}
 const fs = require("fs"),
   path = require("path");
 const MD = path.join(__dirname, "..", "md", "technology");

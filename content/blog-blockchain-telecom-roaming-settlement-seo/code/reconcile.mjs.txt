@@ -1,0 +1,53 @@
+// Teaching example. Money is in ten-thousandths of a euro (BigInt), so no rounding surprises.
+import { createHash, createHmac } from "node:crypto";
+
+/** Billing month in UTC, from a local timestamp that carries its offset. */
+export const billingMonth = (iso) => new Date(iso).toISOString().slice(0, 7);
+/** The mistake: cutting the month on the visited network's local date. */
+export const localMonth = (iso) => iso.slice(0, 7);
+
+/** Roll records up per service and day. A repeated record id is reported, not added twice. */
+export function aggregate(records, month) {
+  const seen = new Set(), duplicates = [], days = new Map();
+  for (const r of records) {
+    if (billingMonth(r.start) !== month) continue;
+    if (seen.has(r.id)) { duplicates.push(r.id); continue; }
+    seen.add(r.id);
+    const k = `${r.service}|${new Date(r.start).toISOString().slice(0, 10)}`;
+    days.set(k, (days.get(k) ?? 0) + r.units);
+  }
+  return { days, duplicates };
+}
+
+/** Compare two statements line by line and say why each line differs. */
+export function reconcile(home, visited, toleranceBps) {
+  const keys = [...new Set([...Object.keys(home), ...Object.keys(visited)])].sort();
+  return keys.map((line) => {
+    const h = home[line], v = visited[line];
+    if (!h || !v) return { line, status: "review", reasons: [h ? "missing at visited" : "missing at home"] };
+    const reasons = [];
+    if (h.rate !== v.rate) reasons.push("rate");
+    const gap = Math.abs(h.units - v.units);
+    if (gap * 10000 > toleranceBps * Math.max(h.units, v.units)) reasons.push("usage");
+    const claimed = BigInt(v.units) * BigInt(v.rate), expected = BigInt(h.units) * BigInt(h.rate);
+    return { line, gap, claimed, expected, difference: claimed - expected, reasons,
+      status: reasons.length ? "review" : gap ? "within tolerance" : "match" };
+  });
+}
+
+/** Which days explain a gap? */
+export const daysThatDiffer = (h, v) =>
+  [...new Set([...h.keys(), ...v.keys()])].filter((k) => (h.get(k) ?? 0) !== (v.get(k) ?? 0)).sort();
+
+/** The payable total. Refuses to run while any line still needs review. */
+export function payable(lines) {
+  if (lines.some((l) => l.status === "review")) throw new Error("open exceptions");
+  return lines.reduce((s, l) => s + l.claimed, 0n);
+}
+
+const canon = (v) => typeof v === "bigint" ? `"${v}n"` : Array.isArray(v) ? `[${v.map(canon)}]`
+  : v && typeof v === "object" ? `{${Object.keys(v).sort().map((k) => JSON.stringify(k) + ":" + canon(v[k]))}}` : JSON.stringify(v);
+/** Salted fingerprint: without the salt, small totals could be guessed and checked. */
+export const fingerprint = (value, salt) => "0x" + createHmac("sha256", salt).update(canon(value)).digest("hex");
+export const plainHash = (value) => "0x" + createHash("sha256").update(canon(value)).digest("hex");
+export const euros = (n) => (Number(n) / 10000).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });

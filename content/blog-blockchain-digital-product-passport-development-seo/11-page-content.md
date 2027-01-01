@@ -397,6 +397,7 @@ There is no general US requirement like the EU's. A US company is affected when 
 - [Blockchain engineering](/services/blockchain-engineering): contracts, infrastructure and operations across the stack.
 - [Blockchain development for supply chain](/industries/blockchain-development-supply-chain): supplier evidence, recalls and origin records.
 - [Pharmaceutical serialization on blockchain](/blogs/pharmaceutical-serialization-blockchain): item-level identity in a regulated supply chain.
+- [Vehicle maintenance and ownership records](/blogs/blockchain-automotive-vehicle-history-management): signed service history after a car is sold.
 - [Enterprise blockchain integration](/blogs/enterprise-blockchain-integration): keeping ERP and ledger records in sync.
 
 ## Plan Your Product Passport With Us

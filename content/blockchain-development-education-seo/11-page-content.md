@@ -68,7 +68,7 @@ The pattern: programs that lasted were run or backed by an institution or govern
 
 ### 1. A valid signature on a false credential
 
-A signature proves which key signed a credential. It does not prove that the key belongs to an accredited school, or that the school's records are honest. A diploma mill can sign its own credentials perfectly, a stolen issuer key can sign anything, and in Operation Nightingale the fake diplomas came from real schools. The W3C standard says it plainly: a credential being verifiable "does not imply the truth of claims" in it ([W3C](https://www.w3.org/TR/vc-data-model-2.0/)). The fix is outside the code: link each issuer key to an accredited institution in a registry verifiers trust, keep signing keys in hardware with named custodians, and plan how a compromised key is replaced and its credentials re-checked.
+A signature proves which key signed a credential. It does not prove that the key belongs to an accredited school, or that the school's records are honest. A diploma mill can sign its own credentials perfectly, a stolen issuer key can sign anything, and in Operation Nightingale the fake diplomas came from real schools. The W3C standard says it plainly: a credential being verifiable "does not imply the truth of claims" in it ([W3C](https://www.w3.org/TR/vc-data-model-2.0/)). The fix is outside the code: link each issuer key to an accredited institution in a registry verifiers trust, keep signing keys in hardware with named custodians, and plan how a compromised key is replaced and its credentials re-checked. Our guide to [blockchain credential verification](/blogs/blockchain-academic-credential-verification) tests what happens to older diplomas when a key is stolen.
 
 ### 2. Student data written where it cannot be deleted
 
@@ -241,6 +241,7 @@ Running costs are separate: hosting and monitoring, key management services, any
 
 - [Blockchain development for HR](/industries/blockchain-development-hr) for employer-side credential checks and hiring workflows.
 - [Blockchain development for government](/industries/blockchain-development-government) for licences, IDs and public-sector records.
+- [Invention and patent records](/blogs/blockchain-intellectual-property-patent-management) for disclosures, joint ownership and licensing between research partners.
 - [Blockchain customer identity management](/comparison/blockchain-customer-identity-management) for self-sovereign identity and verifiable credential patterns.
 - [Smart contract development](/services/smart-contract-development) for issuer registries and anchoring contracts.
 - [Crypto wallet development](/services/crypto-wallet-development) for learner wallet apps.

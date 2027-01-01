@@ -1,0 +1,240 @@
+// SPDX-License-Identifier: MIT
+pragma solidity 0.8.28;
+
+/// Teaching example. Not audited. Not legal advice.
+/// It records and orders decisions. It does not judge bids or choose a winner.
+contract SealedTender {
+    enum Role { None, Officer, Approver, Evaluator, ReviewBody, Registrar }
+    enum Stage { None, Bidding, Evaluation, Standstill, Signed, Cancelled }
+
+    struct Tender {
+        Stage stage;
+        uint32 version;      // rises with every amendment
+        uint32 round;        // rises with every new evaluation
+        uint32 bids;         // bids that were not withdrawn
+        uint32 handled;      // bids opened, or marked unreadable with a reason
+        uint32 scores;       // scores received in this round
+        uint32 panel;        // number of evaluators required
+        uint64 deadline;
+        uint64 standstillEnd;
+        bool held;
+        bytes32 documents;
+        bytes32 report;      // evaluation report proposed for approval
+        address firstApprover;
+    }
+    struct Bid {
+        bytes32 seal;
+        uint32 version;
+        uint64 receivedAt;
+        bool handled;
+        bytes32 bundle;      // fingerprint of the opened bid
+    }
+
+    address public immutable governance;
+    uint64 public immutable minNotice;      // time suppliers get after a change
+    uint64 public immutable standstill;     // waiting time before signature
+    mapping(address => Role) public roleOf;
+    mapping(address => uint64) public eligibleUntil;
+    mapping(bytes32 => Tender) public tenders;
+    mapping(bytes32 => mapping(address => Bid)) public bids;
+    mapping(bytes32 => mapping(uint32 => mapping(address => bytes32))) public scoreOf;
+
+    event Published(bytes32 indexed id, uint32 version, bytes32 documents, uint64 deadline);
+    event Received(bytes32 indexed id, address indexed supplier, bytes32 seal, uint64 at);
+    event Withdrawn(bytes32 indexed id, address indexed supplier);
+    event Opened(bytes32 indexed id, address indexed supplier, bytes32 bundle);
+    event Unreadable(bytes32 indexed id, address indexed supplier, bytes32 reason);
+    event Scored(bytes32 indexed id, uint32 round, address indexed evaluator);
+    event ReportApproved(bytes32 indexed id, uint32 round, bytes32 report);
+    event NewRound(bytes32 indexed id, uint32 round, bytes32 reason);
+    event HoldChanged(bytes32 indexed id, bool held, bytes32 decision);
+    event Closed(bytes32 indexed id, Stage stage, bytes32 detail);
+
+    error NotAllowed();
+    error WrongStage();
+    error TooLate();
+    error TooEarly();
+    error OldDocuments();
+    error NotEligible();
+    error SealMismatch();
+    error BidsNotHandled();
+    error ScoresMissing();
+    error SamePerson();
+    error OnHold();
+    error BadInput();
+
+    constructor(address _governance, uint64 _minNotice, uint64 _standstill) {
+        governance = _governance;
+        minNotice = _minNotice;
+        standstill = _standstill;
+    }
+
+    modifier only(Role r) {
+        if (roleOf[msg.sender] != r) revert NotAllowed();
+        _;
+    }
+
+    function setRole(address who, Role role) external {
+        if (msg.sender != governance) revert NotAllowed();
+        roleOf[who] = role;
+    }
+
+    /// The registrar repeats a decision made by an outside authority. Zero revokes it.
+    function setEligible(address supplier, uint64 until) external only(Role.Registrar) {
+        eligibleUntil[supplier] = until;
+    }
+
+    function publish(bytes32 id, bytes32 documents, uint64 deadline, uint32 panel) external only(Role.Officer) {
+        Tender storage t = tenders[id];
+        if (t.stage != Stage.None) revert WrongStage();
+        if (documents == 0 || panel == 0 || deadline < block.timestamp + minNotice) revert BadInput();
+        t.stage = Stage.Bidding;
+        t.version = 1;
+        t.round = 1;
+        t.panel = panel;
+        t.documents = documents;
+        t.deadline = deadline;
+        emit Published(id, 1, documents, deadline);
+    }
+
+    /// A change gives everyone enough time and never shortens the deadline.
+    function amend(bytes32 id, bytes32 documents, uint64 deadline) external only(Role.Officer) {
+        Tender storage t = tenders[id];
+        if (t.stage != Stage.Bidding) revert WrongStage();
+        if (block.timestamp >= t.deadline) revert TooLate();
+        if (documents == 0 || deadline < t.deadline || deadline < block.timestamp + minNotice) revert BadInput();
+        t.version++;
+        t.documents = documents;
+        t.deadline = deadline;
+        emit Published(id, t.version, documents, deadline);
+    }
+
+    function sealFor(bytes32 id, address supplier, uint32 version, bytes32 bundle, bytes32 salt)
+        public
+        pure
+        returns (bytes32)
+    {
+        return keccak256(abi.encode(id, supplier, version, bundle, salt));
+    }
+
+    function submit(bytes32 id, bytes32 seal, uint32 version) external {
+        Tender storage t = tenders[id];
+        if (t.stage != Stage.Bidding) revert WrongStage();
+        if (block.timestamp >= t.deadline) revert TooLate();
+        if (eligibleUntil[msg.sender] < t.deadline) revert NotEligible();
+        if (version != t.version) revert OldDocuments();
+        if (seal == 0) revert BadInput();
+        Bid storage b = bids[id][msg.sender];
+        if (b.seal == 0) t.bids++;
+        b.seal = seal;
+        b.version = version;
+        b.receivedAt = uint64(block.timestamp);
+        emit Received(id, msg.sender, seal, uint64(block.timestamp));
+    }
+
+    function withdraw(bytes32 id) external {
+        Tender storage t = tenders[id];
+        if (t.stage != Stage.Bidding) revert WrongStage();
+        if (block.timestamp >= t.deadline) revert TooLate();
+        if (bids[id][msg.sender].seal == 0) revert BadInput();
+        delete bids[id][msg.sender];
+        t.bids--;
+        emit Withdrawn(id, msg.sender);
+    }
+
+    function openBid(bytes32 id, address supplier, bytes32 bundle, bytes32 salt) external only(Role.Officer) {
+        Bid storage b = _handle(id, supplier);
+        if (sealFor(id, supplier, b.version, bundle, salt) != b.seal) revert SealMismatch();
+        b.bundle = bundle;
+        emit Opened(id, supplier, bundle);
+    }
+
+    /// A bid that cannot be opened needs a public reason. It cannot be skipped in silence.
+    function markUnreadable(bytes32 id, address supplier, bytes32 reason) external only(Role.Officer) {
+        if (reason == 0) revert BadInput();
+        _handle(id, supplier);
+        emit Unreadable(id, supplier, reason);
+    }
+
+    function _handle(bytes32 id, address supplier) private returns (Bid storage b) {
+        Tender storage t = tenders[id];
+        if (t.stage != Stage.Bidding) revert WrongStage();
+        if (block.timestamp < t.deadline) revert TooEarly();
+        b = bids[id][supplier];
+        if (b.seal == 0 || b.handled) revert BadInput();
+        b.handled = true;
+        t.handled++;
+    }
+
+    function startEvaluation(bytes32 id) external only(Role.Officer) {
+        Tender storage t = tenders[id];
+        if (t.stage != Stage.Bidding) revert WrongStage();
+        if (block.timestamp < t.deadline) revert TooEarly();
+        if (t.handled != t.bids) revert BidsNotHandled();
+        t.stage = Stage.Evaluation;
+    }
+
+    /// Each evaluator records a fingerprint of a private score sheet, once per round.
+    function score(bytes32 id, bytes32 sheet) external only(Role.Evaluator) {
+        Tender storage t = tenders[id];
+        if (t.stage != Stage.Evaluation) revert WrongStage();
+        if (sheet == 0 || scoreOf[id][t.round][msg.sender] != 0) revert BadInput();
+        scoreOf[id][t.round][msg.sender] = sheet;
+        t.scores++;
+        emit Scored(id, t.round, msg.sender);
+    }
+
+    function approve(bytes32 id, bytes32 report) external only(Role.Approver) {
+        Tender storage t = tenders[id];
+        if (t.stage != Stage.Evaluation) revert WrongStage();
+        if (t.scores < t.panel) revert ScoresMissing();
+        if (report == 0) revert BadInput();
+        if (t.firstApprover == address(0)) {
+            t.firstApprover = msg.sender;
+            t.report = report;
+            return;
+        }
+        if (t.firstApprover == msg.sender) revert SamePerson();
+        if (t.report != report) revert BadInput();
+        t.stage = Stage.Standstill;
+        t.standstillEnd = uint64(block.timestamp) + standstill;
+        emit ReportApproved(id, t.round, report);
+    }
+
+    function setHold(bytes32 id, bool held, bytes32 decision) external only(Role.ReviewBody) {
+        if (tenders[id].stage == Stage.None || decision == 0) revert BadInput();
+        tenders[id].held = held;
+        emit HoldChanged(id, held, decision);
+    }
+
+    /// The review body can order a new evaluation. The earlier round stays readable.
+    function newRound(bytes32 id, bytes32 reason) external only(Role.ReviewBody) {
+        Tender storage t = tenders[id];
+        if (t.stage != Stage.Evaluation && t.stage != Stage.Standstill) revert WrongStage();
+        if (reason == 0) revert BadInput();
+        t.stage = Stage.Evaluation;
+        t.round++;
+        t.scores = 0;
+        t.firstApprover = address(0);
+        t.report = 0;
+        emit NewRound(id, t.round, reason);
+    }
+
+    function sign(bytes32 id, bytes32 contractFile) external only(Role.Officer) {
+        Tender storage t = tenders[id];
+        if (t.stage != Stage.Standstill) revert WrongStage();
+        if (t.held) revert OnHold();
+        if (block.timestamp < t.standstillEnd) revert TooEarly();
+        if (contractFile == 0) revert BadInput();
+        t.stage = Stage.Signed;
+        emit Closed(id, Stage.Signed, contractFile);
+    }
+
+    function cancel(bytes32 id, bytes32 reason) external only(Role.Officer) {
+        Tender storage t = tenders[id];
+        if (t.stage == Stage.None || t.stage >= Stage.Signed) revert WrongStage();
+        if (reason == 0) revert BadInput();
+        t.stage = Stage.Cancelled;
+        emit Closed(id, Stage.Cancelled, reason);
+    }
+}

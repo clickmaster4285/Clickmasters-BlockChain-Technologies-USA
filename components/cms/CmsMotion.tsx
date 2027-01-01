@@ -1,24 +1,22 @@
 "use client";
 // components/cms/CmsMotion.tsx
 // settings.motion for CMS sections: fade-up | fade-in | slide-in | slide-left |
-// slide-right | zoom | none. Plays once when scrolled into view. With
-// prefers-reduced-motion only the opacity fade runs (MotionConfig "user").
-import { MotionConfig, motion } from "framer-motion";
+// slide-right | zoom | none. Plays once when scrolled into view. The server
+// HTML is always visible (hooks/use-deferred-reveal.ts); reduced-motion users
+// get no animation.
 import type { ReactNode } from "react";
+import { revealStyle, useDeferredReveal } from "@/hooks/use-deferred-reveal";
 
-const VARIANTS: Record<
-  string,
-  { opacity: number; x?: number; y?: number; scale?: number }
-> = {
-  "fade-up": { opacity: 0, y: 28 },
-  "fade-in": { opacity: 0 },
-  fade: { opacity: 0 },
-  "slide-in": { opacity: 0, x: -40 },
-  "slide-left": { opacity: 0, x: -40 },
-  "slide-right": { opacity: 0, x: 40 },
-  "slide-up": { opacity: 0, y: 48 },
-  zoom: { opacity: 0, scale: 0.94 },
-  "zoom-in": { opacity: 0, scale: 0.94 },
+const VARIANTS: Record<string, { x?: number; y?: number; scale?: number }> = {
+  "fade-up": { y: 28 },
+  "fade-in": {},
+  fade: {},
+  "slide-in": { x: -40 },
+  "slide-left": { x: -40 },
+  "slide-right": { x: 40 },
+  "slide-up": { y: 48 },
+  zoom: { scale: 0.94 },
+  "zoom-in": { scale: 0.94 },
 };
 
 export default function CmsMotion({
@@ -29,17 +27,11 @@ export default function CmsMotion({
   children: ReactNode;
 }) {
   const from = VARIANTS[kind];
+  const [ref, hidden] = useDeferredReveal<HTMLDivElement>("0px 0px -60px 0px");
   if (!from) return <>{children}</>;
   return (
-    <MotionConfig reducedMotion="user">
-      <motion.div
-        initial={from}
-        whileInView={{ opacity: 1, x: 0, y: 0, scale: 1 }}
-        viewport={{ once: true, margin: "-60px" }}
-        transition={{ duration: 0.6, ease: "easeOut" }}
-      >
-        {children}
-      </motion.div>
-    </MotionConfig>
+    <div ref={ref} style={revealStyle(hidden, from, 0.6)}>
+      {children}
+    </div>
   );
 }

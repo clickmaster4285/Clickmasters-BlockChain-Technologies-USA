@@ -107,6 +107,7 @@ Auditor time alone is unlikely to justify a system like this. The business case 
 ## Related Pages
 
 - [Blockchain development for healthcare](/industries/blockchain-development-healthcare): where ledgers fit in regulated health data.
+- [Tracking protocol versions across trial sites](/blogs/blockchain-in-clinical-trials): amendments, consent form versions and data corrections, with tested examples.
 - [Healthcare data exchange ledgers](/services/healthcare-data-exchange-blockchain): consent registries, record locators and audit anchoring between organizations that share patient data.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions): permissioned networks for multi-party records.
 - [Enterprise blockchain governance](/process/enterprise-blockchain-governance): who runs nodes and approves changes.

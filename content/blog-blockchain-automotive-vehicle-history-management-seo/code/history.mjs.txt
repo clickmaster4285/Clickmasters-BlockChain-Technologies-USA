@@ -1,0 +1,39 @@
+// Off-chain rules for vehicle history. Teaching example, not audited.
+import { createHash, createHmac } from "node:crypto";
+
+const VALUE = {};
+"0123456789".split("").forEach((c) => (VALUE[c] = +c));
+Object.assign(VALUE, { A: 1, B: 2, C: 3, D: 4, E: 5, F: 6, G: 7, H: 8, J: 1, K: 2, L: 3, M: 4, N: 5, P: 7, R: 9, S: 2, T: 3, U: 4, V: 5, W: 6, X: 7, Y: 8, Z: 9 });
+export const VIN_CHARS = Object.keys(VALUE);
+const WEIGHT = [8, 7, 6, 5, 4, 3, 2, 10, 0, 9, 8, 7, 6, 5, 4, 3, 2];
+
+// 49 CFR 565.15(c): position 9 is a check digit for US-market vehicles.
+export function checkDigit(vin) {
+  const r = [...vin].reduce((s, c, i) => s + VALUE[c] * WEIGHT[i], 0) % 11;
+  return r === 10 ? "X" : String(r);
+}
+export const cleanVin = (v) => v.toUpperCase().replace(/[^A-Z0-9]/g, "");
+export function vinProblem(raw) {
+  const v = cleanVin(raw);
+  if (!/^[A-HJ-NPR-Z0-9]{17}$/.test(v)) return "format";
+  return v[8] === checkDigit(v) ? null : "check digit";
+}
+export const plainKey = (vin) => createHash("sha256").update(vin).digest("hex");
+export const vehicleKey = (secret, vin) => createHmac("sha256", secret).update(cleanVin(vin)).digest("hex");
+export const fingerprint = (salt, bytes) => createHash("sha256").update(salt).update(bytes).digest("hex");
+
+// Sort by the day the work was done, then report every pair that runs backwards.
+// It does not choose which reading is true.
+export function mileageConflicts(records) {
+  const r = records.filter((x) => !x.correctedBy).sort((a, b) => a.day - b.day);
+  const out = [];
+  for (let i = 1; i < r.length; i++) for (let j = 0; j < i; j++)
+    if (r[i].odometer < r[j].odometer) out.push([r[j].id, r[i].id]);
+  return out;
+}
+
+const SHARED = ["id", "day", "recordedDay", "kind", "odometer", "workshop", "correctedBy", "dispute"];
+export function buyerView(records, grant, viewer, vehicle, today) {
+  if (grant.viewer !== viewer || grant.vehicle !== vehicle || grant.revoked || today > grant.lastDay) throw new Error("no access");
+  return records.filter((r) => r.vehicle === vehicle).map((r) => Object.fromEntries(SHARED.filter((k) => k in r).map((k) => [k, r[k]])));
+}

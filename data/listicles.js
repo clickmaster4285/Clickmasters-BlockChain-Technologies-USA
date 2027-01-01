@@ -503,6 +503,7 @@ export const listicles = [
       "10 Questions to Ask Before Hiring a Blockchain Development Firm",
     excerpt:
       "These 10 questions take 45 minutes to ask and can save you $200,000+ in misdirected development spend or a deployed exploit. Ask all of them before signing any contract.",
+    dateModified: "2026-12-31",
     category: "Business",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -539,6 +540,10 @@ export const listicles = [
       },
       {
         type: "paragraph",
+        text: "On Etherscan, check who deployed each contract and when, whether the source code is verified, and whether real users have transacted with it. Ask which of the contracts is closest to your project.",
+      },
+      {
+        type: "paragraph",
         text: "Red flag: delay, excuses, or addresses that point to tokens with no usage.",
       },
       {
@@ -552,6 +557,10 @@ export const listicles = [
       {
         type: "paragraph",
         text: 'Red flag: "We handle security internally" or an audit report from an unknown firm not published on the audit firm\'s website.',
+      },
+      {
+        type: "paragraph",
+        text: "Also ask what happens if an audit finds Critical issues close to launch. A good answer: Critical and High findings are fixed and re-checked by the auditor before launch, and audit time is in the schedule from the start. \"We handle it case by case\" is not an answer.",
       },
       {
         type: "heading",
@@ -680,6 +689,26 @@ export const listicles = [
       {
         type: "paragraph",
         text: 'Red flag: "100%" (no one is 100% on time) or inability to answer with real data.',
+      },
+      {
+        type: "heading",
+        text: "Before You Sign: Three Follow-Up Questions",
+      },
+      {
+        type: "paragraph",
+        text: "Once a firm has passed the ten questions above, these three cover the contract itself.",
+      },
+      {
+        type: "paragraph",
+        text: "'What does the contract include, and what does it exclude?' Scope should be defined by the technical specification. Costs that sit outside the development fee should be listed as exclusions: RPC and node providers, oracle subscriptions, the independent audit (quoted by the audit firm), and legal fees.",
+      },
+      {
+        type: "paragraph",
+        text: "'How are payments tied to milestones?' Payments should follow delivered milestones, such as specification sign-off, testnet deployment, and mainnet launch. Be wary of a firm that asks for most of the fee before any work is delivered.",
+      },
+      {
+        type: "paragraph",
+        text: "'Has any protocol you delivered been exploited, and how was it handled?' A past incident is not disqualifying if the firm disclosed it promptly and helped fix it. An incident you discover yourself during due diligence, after the firm did not mention it, is.",
       },
     ],
 
@@ -3392,147 +3421,6 @@ export const listicles = [
         "Get expert guidance on building a business case that gets executive approval.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the ROI Framework Template",
-    },
-  },
-  {
-    id: 22,
-    slug: "questions-before-hiring-blockchain-firm",
-    title:
-      "10 Questions to Ask Before Hiring a Blockchain Development Company",
-    excerpt:
-      "Before signing a contract with any blockchain development firm, ask these questions. The answers reveal who can actually deliver and who will take your money.",
-    category: "Business",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "12 min read",
-    image: "/assets/questions-hire-firm.webp",
-
-    hero: {
-      badge: "LISTICLE",
-      title:
-        "10 Questions to Ask Before Hiring a Blockchain Development Company",
-      description:
-        "Before signing a contract with any blockchain development firm, ask these questions. The answers reveal who can actually deliver and who will take your money.",
-    },
-
-    credibility: [
-      "10 verification questions",
-      "Red flags identified",
-      "Production track record focus",
-      "Audit experience verification",
-    ],
-
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Before hiring a blockchain development firm, ask 10 questions: Show me Etherscan links for your three most comparable deployed contracts (non-negotiable — real on-chain deployments). Which audit firm did you use and can you share the published report? Who will actually write my smart contracts? What is your change request process? Can you give me two direct references from comparable projects? What is your test coverage standard? How do you handle security audit findings? What does your contract include and exclude? How do you structure payment milestones? Has any protocol you delivered been exploited?",
-      },
-      {
-        type: "heading",
-        text: "Question 1: 'Show me the Etherscan links for your three most comparable deployed contracts.'",
-      },
-      {
-        type: "paragraph",
-        text: "Non-negotiable. Any firm that has delivered production blockchain projects has verifiable on-chain deployments. The links should show: who deployed the contract, when, whether the source code is verified, and whether it has been used in production (transactions visible).",
-      },
-      {
-        type: "paragraph",
-        text: "What a good answer looks like: Three specific Etherscan links with brief project descriptions.",
-      },
-      {
-        type: "paragraph",
-        text: 'What a bad answer looks like: "We can show you our portfolio under NDA."',
-      },
-      {
-        type: "heading",
-        text: "Question 2: 'Which security audit firm did you use, and can you share the published report?'",
-      },
-      {
-        type: "paragraph",
-        text: "Professional firms publish their audit reports publicly. The audit report should show: which firm audited, when, what findings were discovered, and confirmation of remediation for Critical/High findings.",
-      },
-      {
-        type: "paragraph",
-        text: "What a good answer looks like: A link to a published Trail of Bits, Consensys Diligence, or comparable firm audit report.",
-      },
-      {
-        type: "paragraph",
-        text: 'What a bad answer looks like: "We do internal audits" or "Our clients prefer to keep audits private."',
-      },
-      {
-        type: "heading",
-        text: "Question 3: 'Who will actually write my smart contracts? Can I speak with them directly?'",
-      },
-      {
-        type: "paragraph",
-        text: "The firm's name brand is irrelevant — the specific engineers who will write your code matter. Ask for names, GitHub profiles, and a 30-minute technical call before signing.",
-      },
-      {
-        type: "heading",
-        text: "Question 4: 'What is your process if we need to change requirements mid-project?'",
-      },
-      {
-        type: "paragraph",
-        text: "The answer should be: a formal Change Order process with written estimates before implementation. Any answer suggesting \"we're flexible, we'll work it out\" means scope creep with uncontrolled costs.",
-      },
-      {
-        type: "heading",
-        text: "Question 5: 'Can you give me two direct references from comparable projects — people I can call?'",
-      },
-      {
-        type: "paragraph",
-        text: "Testimonials are worthless. Direct references you can call are valuable. A good reference asks: Did the project come in on budget? On timeline? Would you hire them again? Did they communicate well during problems?",
-      },
-      {
-        type: "heading",
-        text: "Question 6: 'What is your test coverage standard? Can you show me an example test suite?'",
-      },
-      {
-        type: "paragraph",
-        text: "Professional firms should be able to show: 95%+ line coverage, fuzz tests on critical math, and invariant tests. A firm that says 'we don't do test coverage tracking' is not building production-quality code.",
-      },
-      {
-        type: "heading",
-        text: "Question 7: 'How do you handle security audit findings? What happens if Critical findings are discovered close to launch?'",
-      },
-      {
-        type: "paragraph",
-        text: "Good answer: All Critical findings are remediated before launch; we build audit time into the project schedule from the start. Bad answer: We handle it case-by-case.",
-      },
-      {
-        type: "heading",
-        text: "Question 8: 'What does your contract include and explicitly exclude?'",
-      },
-      {
-        type: "paragraph",
-        text: "Scope should be defined in a Technical Specification Document. Infrastructure costs (RPC providers, oracle subscriptions), audit fees (separate vendor), and legal fees should be explicitly excluded from the development contract.",
-      },
-      {
-        type: "heading",
-        text: "Question 9: 'How do you structure payment milestones?'",
-      },
-      {
-        type: "paragraph",
-        text: "Professional milestone-based payment: 25% at signing, 25% at TSD approval, 25% at testnet deployment, 25% at production. Avoid: large upfront payment with final delivery. Avoid: any firm insisting on 50%+ upfront.",
-      },
-      {
-        type: "heading",
-        text: "Question 10: 'Has any protocol you delivered been exploited?'",
-      },
-      {
-        type: "paragraph",
-        text: "If yes: how did they handle it? Did they disclose immediately? Did they help remediate? A past exploit is not disqualifying if the firm handled it transparently. An undisclosed exploit discovered by you during due diligence is disqualifying.",
-      },
-    ],
-
-    faqs: [],
-
-    cta: {
-      title: "Need Help Choosing the Right Blockchain Partner?",
-      description:
-        "Get expert guidance on selecting the right development firm for your project.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Download the Vendor Evaluation Checklist",
     },
   },
   {

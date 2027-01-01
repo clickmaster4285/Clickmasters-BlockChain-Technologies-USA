@@ -3573,7 +3573,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Buyers that want to match consumption with clean generation hour by hour need certificates that carry a timestamp. PJM-GATS, M-RETS and NAR now issue hourly certificates. A shared ledger can match hourly consumption data against hourly certificates across several registries and suppliers, flag hours that are short, and give the buyer and its auditor one matching record. The section on 24/7 matching below sets out where the standards stand."
+        text: "Buyers that want to match consumption with clean generation hour by hour need certificates that carry a timestamp. PJM-GATS, CleanCounts (formerly M-RETS) and NAR now issue hourly certificates. A shared ledger can match hourly consumption data against hourly certificates across several registries and suppliers, flag hours that are short, and give the buyer and its auditor one matching record. The section on 24/7 matching below sets out where the standards stand."
       },
       {
         type: "subheading",
@@ -4066,7 +4066,7 @@ const industries = [
       },
       {
         question: "What is hourly or 24/7 matching, and can blockchain support it?",
-        answer: "Hourly matching pairs each hour of electricity use with clean generation in the same hour, usually in the same grid region. PJM-GATS, M-RETS and NAR now issue hourly certificates, and EnergyTag sets a standard for them. A shared ledger can match hourly consumption to hourly certificates across several registries and show which hours are short. The GHG Protocol had not finalized hourly rules by December 2026."
+        answer: "Hourly matching pairs each hour of electricity use with clean generation in the same hour, usually in the same grid region. PJM-GATS, CleanCounts (formerly M-RETS) and NAR now issue hourly certificates, and EnergyTag sets a standard for them. A shared ledger can match hourly consumption to hourly certificates across several registries and show which hours are short. The GHG Protocol had not finalized hourly rules by December 2026."
       },
       {
         question: "How does FERC Order 2222 affect DER aggregation platforms?",

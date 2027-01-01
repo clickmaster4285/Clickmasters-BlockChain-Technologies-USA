@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 type Item = { id: string; label: string };
 
@@ -14,6 +14,7 @@ export default function TableOfContents({
   fill?: boolean;
 }) {
   const [active, setActive] = useState(items[0]?.id);
+  const listRef = useRef<HTMLOListElement>(null);
 
   useEffect(() => {
     const els = items
@@ -33,6 +34,25 @@ export default function TableOfContents({
     return () => observer.disconnect();
   }, [items]);
 
+  // Keep the active item in view. Scrolls the list only: scrollIntoView could
+  // also move the page.
+  useEffect(() => {
+    const list = listRef.current;
+    const link = list?.querySelector<HTMLElement>('[aria-current="true"]');
+    if (!list || !link || list.scrollHeight <= list.clientHeight) return;
+    const listBox = list.getBoundingClientRect();
+    const linkBox = link.getBoundingClientRect();
+    const offset =
+      linkBox.top - listBox.top - (list.clientHeight - linkBox.height) / 2;
+    const reduceMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+    list.scrollTo({
+      top: list.scrollTop + offset,
+      behavior: reduceMotion ? "auto" : "smooth",
+    });
+  }, [active]);
+
   return (
     <nav
       aria-label="On this page"
@@ -44,6 +64,7 @@ export default function TableOfContents({
         On this page
       </p>
       <ol
+        ref={listRef}
         className={`mt-4 space-y-0.5 overflow-y-auto pr-1 ${
           fill ? "min-h-0 flex-1" : "max-h-[calc(100vh-15rem)]"
         }`}

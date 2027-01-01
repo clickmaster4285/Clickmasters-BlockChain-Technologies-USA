@@ -221,6 +221,7 @@ It can be evidence that a document existed and has not changed, but it is not a 
 
 - [Blockchain for real estate agents and brokerages](/services/blockchain-development-real-estate-agents): earnest money records, signed wire instructions, agreement trails and commission splits
 - [Blockchain development for real estate](/industries/blockchain-development-real-estate): deed and title records, tokenization and closing settlement for title companies, sponsors and recorders
+- [Blockchain land registry development](/blogs/blockchain-land-registry-development): how a registry itself can manage parcels, transfers and corrections
 - [Smart contract escrow for real estate](/case-studies/case-study-smart-contract-escrow-real-estate): a closing workflow case study
 - [Does your business need blockchain?](/blogs/does-my-business-need-blockchain): a feasibility checklist
 

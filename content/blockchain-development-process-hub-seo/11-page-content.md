@@ -198,6 +198,7 @@ We reply with the phases your project needs, a range for each, and an estimate f
 - [Blockchain testing services](/services/blockchain-qa-testing-strategy): phase 4 in depth.
 - [Hire a smart contract auditor](/hire/hire-smart-contract-auditor): what to look for in phase 5.
 - [How to write a blockchain technical specification](/howto/how-to-write-blockchain-technical-specification): inputs for phase 2.
+- [Blockchain content library](/services/resources/blockchain-content-library): every guide, checklist and template, indexed by question.
 
 ## Frequently Asked Questions
 

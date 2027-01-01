@@ -26,6 +26,7 @@ import { Blocks, CtaButtons, Figure, Inlines } from "./Blocks";
 import ServiceEnquiryForm from "./ServiceEnquiryForm";
 import ScrollReveal from "./ScrollReveal";
 import TableOfContents from "./TableOfContents";
+import { tocLabels } from "@/lib/toc-labels";
 import PillarLinks from "./PillarLinks";
 
 const plain = (nodes: Inline[]): string =>
@@ -84,12 +85,6 @@ function splitIntro(blocks: Block[]) {
   }
   return { hero, rest };
 }
-
-/** Shortens long H2s for the table of contents ("A: B" → "A"). */
-const tocLabel = (title: string) => {
-  const short = title.split(/:\s|\s—\s/)[0];
-  return short.length > 12 ? short : title;
-};
 
 function Hero({ page, blocks }: { page: ContentPageData; blocks: Block[] }) {
   const firstP = blocks.findIndex((b) => b.t === "p" && !isNote(b));
@@ -358,8 +353,9 @@ export default function ContentPage({
   const glance = page.hero.blocks.find((b) => b.t === "quote");
   const intro = splitIntro(page.hero.blocks);
 
+  const labels = tocLabels(main.map((s) => plain(s.title)));
   const toc = [
-    ...main.map((s) => ({ id: s.id, label: tocLabel(plain(s.title)) })),
+    ...main.map((s, i) => ({ id: s.id, label: labels[i] })),
     ...(faq ? [{ id: faq.id, label: "FAQ" }] : []),
   ];
 

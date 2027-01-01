@@ -363,6 +363,7 @@ The cost depends on the number of members, the number of release paths each must
 - [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup): channels, endorsement policies and private data collections
 - [Smart contract development](/services/smart-contract-development): contracts that are tested and reviewed before a network relies on them
 - [On-chain vs off-chain storage](/comparison/on-chain-vs-off-chain-storage): what belongs on a ledger in general
+- [Consent form versions in clinical trials](/blogs/blockchain-in-clinical-trials): when an amendment means people must consent again
 - [Clinical trial blockchain case study](/case-studies/case-study-clinical-trial-blockchain): consent and data integrity in a research setting
 
 ## Plan a Consent Registry for Your Network

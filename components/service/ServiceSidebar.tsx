@@ -14,7 +14,7 @@ export default function ServiceSidebar({ items }: Props) {
       {items.map((group, gi) => (
         <motion.div
           key={group.title}
-          initial={reduce ? {} : { opacity: 0, x: 12 }}
+          initial={false}
           whileInView={reduce ? {} : { opacity: 1, x: 0 }}
           viewport={{ once: true, margin: "-30px" }}
           transition={{ duration: 0.5, delay: gi * 0.1 }}

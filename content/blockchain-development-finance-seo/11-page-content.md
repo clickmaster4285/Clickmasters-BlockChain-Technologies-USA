@@ -93,7 +93,7 @@ Mechanism: counterparties that each keep their own records of the same trades wr
 
 ### Trade finance documents
 
-Mechanism: letters of credit, bills of lading and invoices become shared digital records, and payment is released when the documents match the contract terms. Outcome: fewer couriered documents and manual checks. Given the consortium failures above, we recommend this only where one bank, one corporate group or an existing platform will carry the network costs.
+Mechanism: letters of credit, bills of lading and invoices become shared digital records, and payment is released when the documents match the contract terms. Outcome: fewer couriered documents and manual checks. Given the consortium failures above, we recommend this only where one bank, one corporate group or an existing platform will carry the network costs. Our guide to [blockchain trade finance and letters of credit](/blogs/blockchain-trade-finance-letter-of-credit-automation) shows which steps software can automate and which stay with the bank.
 
 ### Permissioned access to on-chain lending and liquidity
 

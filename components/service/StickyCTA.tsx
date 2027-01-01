@@ -17,7 +17,7 @@ export default function StickyCTA({
 
   return (
     <motion.div
-      initial={reduce ? {} : { opacity: 0, y: 8 }}
+      initial={false}
       animate={reduce ? {} : { opacity: 1, y: 0 }}
       transition={{ duration: 0.45 }}
       className="rounded-2xl border border-border bg-surface p-6 sticky top-32 relative"

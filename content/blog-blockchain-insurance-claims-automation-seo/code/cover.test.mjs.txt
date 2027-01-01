@@ -1,0 +1,56 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {createRequire} from 'node:module';
+import {ethers} from 'ethers';const ganache=createRequire(import.meta.url)('ganache');
+const art=JSON.parse(fs.readFileSync('WindCover.json'));const id=ethers.id,b32=ethers.encodeBytes32String;const DAY=86400;
+async function setup(){
+  const g=ganache.provider({logging:{quiet:true},chain:{hardfork:'shanghai'},wallet:{seed:'wind',totalAccounts:10}});
+  const p=new ethers.BrowserProvider(g,undefined,{cacheTimeout:-1});
+  const keys=Object.values(g.getInitialAccounts()).map(a=>new ethers.Wallet(a.secretKey,p)).map(w=>new ethers.NonceManager(w));
+  const [admin,pol,adj,comp,pay,r1,r2,r3,out]=keys;
+  const c=await new ethers.ContractFactory(art.abi,art.bytecode,admin).deploy(admin.signer.address);await c.waitForDeployment();
+  for(const [r,ws] of [['POLICY_ADMIN',[pol]],['ADJUSTER',[adj]],['COMPLIANCE',[comp]],['PAYMENTS',[pay]],['REPORTER',[r1,r2,r3]]])for(const w of ws)await(await c.grantRole(id(r),w.signer.address)).wait();
+  const now=async()=>(await p.getBlock('latest')).timestamp;const t0=await now();
+  const policy=o=>({station:id('STATION-A'),termsHash:id('wording v3'),start:t0-30*DAY,end:t0+335*DAY,lowTrigger:900,highTrigger:1100,lowPayout:2500000n,highPayout:10000000n,limitLeft:10000000n,...o});
+  const P=id('policy-1');const add=async(k=P,o={})=>(await c.connect(pol).registerPolicy(k,policy(o))).wait();
+  const net=await p.getNetwork();
+  const sign=async(rs,gs,ev,at,o={})=>{const d={name:'WindCover',version:'1',chainId:net.chainId,verifyingContract:await c.getAddress(),...o.domain};const T={Reading:[{name:'station',type:'bytes32'},{name:'eventId',type:'bytes32'},{name:'gust',type:'uint32'},{name:'observedAt',type:'uint64'}]};
+    const a=await Promise.all(rs.map(async(r,i)=>({a:r.signer.address,g:gs[i],s:await r.signer.signTypedData(d,T,{station:o.station??id('STATION-A'),eventId:ev,gust:gs[i],observedAt:at})})));
+    if(!o.raw)a.sort((x,y)=>BigInt(x.a)<BigInt(y.a)?-1:1);return[a.map(x=>x.g),at,a.map(x=>x.s)]};
+  const ev=id('storm-1');
+  const run=async(gs,o={})=>{const at=o.at??t0-3600;const k=o.policy??P,e=o.ev??ev;const args=await sign(o.rs??[r1,r2,r3].slice(0,gs.length),gs,e,at,o);const tx=await c.connect(out).evaluate(k,e,...args);const rc=await tx.wait();return{claim:await c.claimIdOf(k,e),gas:rc.gasUsed,args}};
+  const skip=async s=>{await p.send('evm_increaseTime',[s]);await p.send('evm_mine',[])};
+  const st=async k=>Number((await c.claims(k)).status);
+  const err=async(who,fn,args,name)=>{try{await c.connect(who)[fn].staticCall(...args)}catch(e){const d=e.data??e.info?.error?.data?.result??e.info?.error?.data;const n=e.revert?.name??(typeof d==='string'?c.interface.parseError(d)?.name:undefined);assert.equal(n,name);return}assert.fail('expected '+name)};
+  return{g,p,c,admin,pol,adj,comp,pay,r1,r2,r3,out,P,ev,t0,add,sign,run,skip,st,err,now}}
+const S={Review:1,Payable:2,NotTriggered:3,Denied:4,Instructed:5,Paid:6};
+const T=(n,f)=>test(n,{concurrency:false},async()=>{const x=await setup();try{await f(x)}finally{await x.g.disconnect()}});
+const ready=async(x,k)=>{await(await x.c.connect(x.pol).recordLossStatement(k,id('statement'))).wait();await x.skip(3*DAY+5);await(await x.c.connect(x.comp).recordClearance(k)).wait()};
+export{T,S,id,b32,DAY,ready,assert,ethers};
+const G=process.env.GROUP;
+if(G==='a'){
+T('01 full path: evaluated, cleared, instructed, paid',async x=>{await x.add();const{claim,gas}=await x.run([943,948]);assert.equal(await x.st(claim),S.Payable);assert.equal((await x.c.claims(claim)).amount,2500000n);await ready(x,claim);const i=await(await x.c.connect(x.pay).instructPayment(claim)).wait();const f=await(await x.c.connect(x.pay).confirmPayment(claim,id('ACH-1'))).wait();assert.equal(await x.st(claim),S.Paid);console.log('GAS evaluate2',gas,'instruct',i.gasUsed,'confirm',f.gasUsed)});
+T('02 boundary: 89.9 pays 0, 90.0 pays 25,000, 109.9 pays 25,000, 110.0 pays 100,000',async x=>{await x.add();for(const[g,a]of[[899,0n],[900,2500000n],[1099,2500000n],[1100,10000000n]])assert.equal(await x.c.owed(x.P,g),a)});
+T('03 sources more than 5 mph apart go to review',async x=>{await x.add();const{claim}=await x.run([930,1000]);assert.equal(await x.st(claim),S.Review)});
+T('04 sources either side of a trigger go to review even when close',async x=>{await x.add();const{claim}=await x.run([898,903]);assert.equal(await x.st(claim),S.Review)});
+}
+if(G==='a2'){
+T('05 same event cannot be evaluated twice',async x=>{await x.add();const{args}=await x.run([943,948]);await x.err(x.out,'evaluate',[x.P,x.ev,...args],'AlreadyExists')});
+T('06 same storm under a second event id IS accepted and only the limit stops it',async x=>{await x.add(x.P,{limitLeft:20000000n});await x.run([1150,1150]);const{claim}=await x.run([1150,1150],{ev:id('storm-1-again')});assert.equal(await x.st(claim),S.Payable)});
+T('07 one signer twice, or an unapproved signer, is refused',async x=>{await x.add();const a=await x.sign([x.r1,x.r1],[943,943],x.ev,x.t0-3600);await x.err(x.out,'evaluate',[x.P,x.ev,...a],'BadSigners');const b=await x.sign([x.r1,x.out],[943,943],x.ev,x.t0-3600);await x.err(x.out,'evaluate',[x.P,x.ev,...b],'BadSigners')});
+T('08 signature for another contract or station is refused',async x=>{await x.add();const a=await x.sign([x.r1,x.r2],[943,943],x.ev,x.t0-3600,{domain:{verifyingContract:x.out.signer.address}});await x.err(x.out,'evaluate',[x.P,x.ev,...a],'BadSigners');const b=await x.sign([x.r1,x.r2],[943,943],x.ev,x.t0-3600,{station:id('STATION-B')});await x.err(x.out,'evaluate',[x.P,x.ev,...b],'BadSigners')});
+}
+if(G==='d'){
+T('24 leaving out a dissenting third reading still produces a payout',async x=>{await x.add();const full=await x.sign([x.r1,x.r2,x.r3],[905,904,840],x.ev,x.t0-3600);const all=await x.run([905,904,840],{ev:id('all')});assert.equal(await x.st(all.claim),S.Review);const{claim}=await x.run([905,904]);assert.equal(await x.st(claim),S.Payable);assert.equal(full[0].length,3)});
+}
+if(G==='b'){
+T('09 event outside the policy period is refused',async x=>{await x.add();const a=await x.sign([x.r1,x.r2],[943,943],x.ev,x.t0-31*DAY);await x.err(x.out,'evaluate',[x.P,x.ev,...a],'NotCovered')});
+T('10 storm before cancellation stays covered when processed after it',async x=>{await x.add();const n=await x.now();await(await x.c.connect(x.pol).cancel(x.P,n+DAY)).wait();await x.skip(5*DAY);const{claim}=await x.run([943,948]);assert.equal(await x.st(claim),S.Payable);const a=await x.sign([x.r1,x.r2],[943,943],id('storm-2'),n+2*DAY);await x.err(x.out,'evaluate',[x.P,id('storm-2'),...a],'NotCovered')});
+T('11 payment refused: window open, no loss statement, stale clearance',async x=>{await x.add();const{claim}=await x.run([943,948]);await x.err(x.pay,'instructPayment',[claim],'WindowOpen');await x.skip(3*DAY+5);await x.err(x.pay,'instructPayment',[claim],'NoLossStatement');await(await x.c.connect(x.pol).recordLossStatement(claim,id('s'))).wait();await x.err(x.pay,'instructPayment',[claim],'ClearanceStale');await(await x.c.connect(x.comp).recordClearance(claim)).wait();await x.skip(DAY+60);await x.err(x.pay,'instructPayment',[claim],'ClearanceStale')});
+T('12 payment cannot be instructed twice',async x=>{await x.add();const{claim}=await x.run([943,948]);await ready(x,claim);await(await x.c.connect(x.pay).instructPayment(claim)).wait();await x.err(x.pay,'instructPayment',[claim],'WrongStatus')});
+}
+if(G==='b2'){
+T('13 adjuster stops a payable claim, limit is restored, person denies with a reason',async x=>{await x.add();const{claim}=await x.run([943,948]);await(await x.c.connect(x.adj).escalate(claim,b32('STATION_FAULT'))).wait();assert.equal((await x.c.policies(x.P)).limitLeft,10000000n);await x.err(x.adj,'decide',[claim,false,0,ethers.ZeroHash],'WrongStatus');await(await x.c.connect(x.adj).decide(claim,false,0,b32('STATION_FAULT'))).wait();assert.equal(await x.st(claim),S.Denied)});
+T('14 a not-triggered result can be challenged and approved by a person',async x=>{await x.add();const{claim}=await x.run([850,852]);assert.equal(await x.st(claim),S.NotTriggered);await(await x.c.connect(x.adj).escalate(claim,b32('READING_REVISED'))).wait();await(await x.c.connect(x.adj).decide(claim,true,2500000n,b32('READING_REVISED'))).wait();assert.equal(await x.st(claim),S.Payable)});
+T('15 two reporters signing the same wrong value DO trigger a payout',async x=>{await x.add();const{claim}=await x.run([1150,1150]);assert.equal((await x.c.claims(claim)).amount,10000000n)});
+T('16 second storm over the remaining limit goes to review, not a silent short payment',async x=>{await x.add();await x.run([943,948]);const{claim}=await x.run([1150,1150],{ev:id('storm-2')});assert.equal(await x.st(claim),S.Review);await x.err(x.adj,'decide',[claim,true,10000000n,b32('X')],'OverLimit');await(await x.c.connect(x.adj).decide(claim,true,7500000n,b32('LIMIT_REMAINING'))).wait();assert.equal((await x.c.policies(x.P)).limitLeft,0n)});
+T('17 roles: payments cannot decide, adjuster cannot pay, reporter cannot do either',async x=>{await x.add();const{claim}=await x.run([943,1000]);for(const w of[x.pay,x.r1,x.comp])await x.err(w,'decide',[claim,true,1,b32('X')],'AccessControlUnauthorizedAccount');for(const w of[x.adj,x.r1,x.comp])await x.err(w,'instructPayment',[claim],'AccessControlUnauthorizedAccount')});
+}
